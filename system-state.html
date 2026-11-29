@@ -3,7 +3,7 @@
 <script src="assets/stegverse-node-continuity.js"></script>
 <div id="hub-notice">
 <h1>System-state projection</h1>
-<p>This surface is <strong>ecosystem-bound</strong>. The projection is viewable only through nodes within the StegVerse ecosystem — the operator's own healthy node, the Build Lane nodes, and the nodes of its four domains. No external node has access.</p>
+<p>This surface renders the projection's <strong>public view</strong> — verdict, surface inventory, and chain anchors — through nodes within the StegVerse ecosystem. The full projection requires ecosystem standing and is not served publicly.</p>
 </div>
 <div id="hub-stale" style="display:none">
 <h1>System-state projection</h1>
@@ -177,8 +177,8 @@ function showStale(){
 }
 function project(base){
   Promise.all([
-    fetch(base + "/projection/head", {cache: "no-store"}).then(function(r){ return r.json(); }),
-    fetch(base + "/system-state.json", {cache: "no-store"}).then(function(r){ return r.text(); })
+    fetch(base + "/projection/public-head", {cache: "no-store"}).then(function(r){ return r.json(); }),
+    fetch(base + "/system-state.public.json", {cache: "no-store"}).then(function(r){ return r.text(); })
   ]).then(function(res){
     var head = res[0];
     var bytes = new TextEncoder().encode(canonicalizeText(res[1]));
@@ -186,7 +186,7 @@ function project(base){
       var hex = Array.prototype.map.call(new Uint8Array(buf), function(b){
         return b.toString(16).padStart(2, "0");
       }).join("");
-      if (!head || hex !== head.state_hash){ showStale(); return; }
+      if (!head || hex !== head.public_state_hash){ showStale(); return; }
       return fetch(base + "/", {cache: "no-store"})
         .then(function(r){ return r.text(); })
         .then(function(html){
