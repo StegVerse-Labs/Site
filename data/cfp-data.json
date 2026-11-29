@@ -2,9 +2,9 @@
   "schema_version": "2.0.0",
   "season": 2026,
   "phase": "CFP_RANKINGS",
-  "last_updated": "2026-11-29T03:17:10Z",
+  "last_updated": "2026-11-29T03:29:02Z",
   "freshness": {
-    "generated_at": "2026-11-29T03:17:10Z",
+    "generated_at": "2026-11-29T03:29:02Z",
     "current_season_only": true,
     "historical_rankings_carried_forward": false,
     "rankings_state": "PUBLISHED_CURRENT_SEASON",
@@ -317,7 +317,7 @@
       "ap_rank": 12,
       "coaches_rank": 12,
       "sv_rank": 8,
-      "conference_record": "6-2",
+      "conference_record": "7-2",
       "next_opponent": null,
       "next_date": null,
       "next_home": null
@@ -705,19 +705,6 @@
   "conferences": [],
   "games": [
     {
-      "id": "6603835",
-      "home": "Western Mich.",
-      "away": "Miami (OH)",
-      "home_score": 24,
-      "away_score": 28,
-      "home_record": "",
-      "away_record": "",
-      "status": "FINAL",
-      "kickoff": "2026-11-25T00:00:00Z",
-      "conference": "mac",
-      "note": "Miami (OH) Western Mich."
-    },
-    {
       "id": "6640471",
       "home": "Eastern Mich.",
       "away": "Kent St.",
@@ -729,6 +716,19 @@
       "kickoff": "2026-11-25T00:00:00Z",
       "conference": "mac",
       "note": "Kent St. Eastern Mich."
+    },
+    {
+      "id": "6603835",
+      "home": "Western Mich.",
+      "away": "Miami (OH)",
+      "home_score": 24,
+      "away_score": 28,
+      "home_record": "",
+      "away_record": "",
+      "status": "FINAL",
+      "kickoff": "2026-11-25T00:00:00Z",
+      "conference": "mac",
+      "note": "Miami (OH) Western Mich."
     },
     {
       "id": "6604322",
@@ -757,6 +757,32 @@
       "note": "Tulsa UTSA"
     },
     {
+      "id": "6604359",
+      "home": "Akron",
+      "away": "Buffalo",
+      "home_score": 9,
+      "away_score": 17,
+      "home_record": "",
+      "away_record": "",
+      "status": "FINAL",
+      "kickoff": "2026-11-27T17:00:00Z",
+      "conference": "mac",
+      "note": "Buffalo Akron"
+    },
+    {
+      "id": "6604344",
+      "home": "Ole Miss",
+      "away": "Mississippi St.",
+      "home_score": 41,
+      "away_score": 17,
+      "home_record": "",
+      "away_record": "",
+      "status": "FINAL",
+      "kickoff": "2026-11-27T17:00:00Z",
+      "conference": "sec",
+      "note": "Mississippi St. Ole Miss"
+    },
+    {
       "id": "6603611",
       "home": "Iowa",
       "away": "Nebraska",
@@ -781,32 +807,6 @@
       "kickoff": "2026-11-27T17:00:00Z",
       "conference": "mac",
       "note": "Toledo Ohio"
-    },
-    {
-      "id": "6604344",
-      "home": "Ole Miss",
-      "away": "Mississippi St.",
-      "home_score": 41,
-      "away_score": 17,
-      "home_record": "",
-      "away_record": "",
-      "status": "FINAL",
-      "kickoff": "2026-11-27T17:00:00Z",
-      "conference": "sec",
-      "note": "Mississippi St. Ole Miss"
-    },
-    {
-      "id": "6604359",
-      "home": "Akron",
-      "away": "Buffalo",
-      "home_score": 9,
-      "away_score": 17,
-      "home_record": "",
-      "away_record": "",
-      "status": "FINAL",
-      "kickoff": "2026-11-27T17:00:00Z",
-      "conference": "mac",
-      "note": "Buffalo Akron"
     },
     {
       "id": "6604349",
@@ -913,17 +913,17 @@
       "note": "West Virginia Utah"
     },
     {
-      "id": "6640405",
-      "home": "North Carolina",
-      "away": "NC State",
-      "home_score": 35,
-      "away_score": 6,
+      "id": "6604240",
+      "home": "Charlotte",
+      "away": "Navy",
+      "home_score": 26,
+      "away_score": 28,
       "home_record": "",
       "away_record": "",
       "status": "FINAL",
       "kickoff": "2026-11-28T17:00:00Z",
-      "conference": "acc",
-      "note": "NC State North Carolina"
+      "conference": "american",
+      "note": "Navy Charlotte"
     },
     {
       "id": "6604313",
@@ -939,45 +939,6 @@
       "note": "Boston College Miami (FL)"
     },
     {
-      "id": "6604308",
-      "home": "Ohio St.",
-      "away": "Michigan",
-      "home_score": 45,
-      "away_score": 0,
-      "home_record": "",
-      "away_record": "",
-      "status": "FINAL",
-      "kickoff": "2026-11-28T17:00:00Z",
-      "conference": "big-ten",
-      "note": "Michigan Ohio St."
-    },
-    {
-      "id": "6640732",
-      "home": "Wyoming",
-      "away": "UConn",
-      "home_score": 10,
-      "away_score": 17,
-      "home_record": "",
-      "away_record": "",
-      "status": "FINAL",
-      "kickoff": "2026-11-28T17:00:00Z",
-      "conference": "mountain-west",
-      "note": "UConn Wyoming"
-    },
-    {
-      "id": "6604240",
-      "home": "Charlotte",
-      "away": "Navy",
-      "home_score": 26,
-      "away_score": 28,
-      "home_record": "",
-      "away_record": "",
-      "status": "FINAL",
-      "kickoff": "2026-11-28T17:00:00Z",
-      "conference": "american",
-      "note": "Navy Charlotte"
-    },
-    {
       "id": "6604146",
       "home": "Syracuse",
       "away": "Notre Dame",
@@ -989,6 +950,19 @@
       "kickoff": "2026-11-28T17:00:00Z",
       "conference": "acc",
       "note": "Notre Dame Syracuse"
+    },
+    {
+      "id": "6604308",
+      "home": "Ohio St.",
+      "away": "Michigan",
+      "home_score": 45,
+      "away_score": 0,
+      "home_record": "",
+      "away_record": "",
+      "status": "FINAL",
+      "kickoff": "2026-11-28T17:00:00Z",
+      "conference": "big-ten",
+      "note": "Michigan Ohio St."
     },
     {
       "id": "6604098",
@@ -1004,17 +978,30 @@
       "note": "Louisville Kentucky"
     },
     {
-      "id": "6603789",
-      "home": "Ga. Southern",
-      "away": "Louisiana Tech",
-      "home_score": 41,
-      "away_score": 3,
+      "id": "6640405",
+      "home": "North Carolina",
+      "away": "NC State",
+      "home_score": 35,
+      "away_score": 6,
       "home_record": "",
       "away_record": "",
       "status": "FINAL",
       "kickoff": "2026-11-28T17:00:00Z",
-      "conference": "sun-belt",
-      "note": "Louisiana Tech Ga. Southern"
+      "conference": "acc",
+      "note": "NC State North Carolina"
+    },
+    {
+      "id": "6640732",
+      "home": "Wyoming",
+      "away": "UConn",
+      "home_score": 10,
+      "away_score": 17,
+      "home_record": "",
+      "away_record": "",
+      "status": "FINAL",
+      "kickoff": "2026-11-28T17:00:00Z",
+      "conference": "mountain-west",
+      "note": "UConn Wyoming"
     },
     {
       "id": "6603900",
@@ -1028,6 +1015,19 @@
       "kickoff": "2026-11-28T17:00:00Z",
       "conference": "mac",
       "note": "Central Mich. Ball St."
+    },
+    {
+      "id": "6603789",
+      "home": "Ga. Southern",
+      "away": "Louisiana Tech",
+      "home_score": 41,
+      "away_score": 3,
+      "home_record": "",
+      "away_record": "",
+      "status": "FINAL",
+      "kickoff": "2026-11-28T17:00:00Z",
+      "conference": "sun-belt",
+      "note": "Louisiana Tech Ga. Southern"
     },
     {
       "id": "6604091",
@@ -1056,19 +1056,6 @@
       "note": "LSU Arkansas"
     },
     {
-      "id": "6603710",
-      "home": "ULM",
-      "away": "Marshall",
-      "home_score": 17,
-      "away_score": 27,
-      "home_record": "",
-      "away_record": "",
-      "status": "FINAL",
-      "kickoff": "2026-11-28T18:00:00Z",
-      "conference": "sun-belt",
-      "note": "Marshall ULM"
-    },
-    {
       "id": "6603921",
       "home": "Old Dominion",
       "away": "Southern Miss.",
@@ -1095,6 +1082,19 @@
       "note": "Fla. Atlantic East Carolina"
     },
     {
+      "id": "6603710",
+      "home": "ULM",
+      "away": "Marshall",
+      "home_score": 17,
+      "away_score": 27,
+      "home_record": "",
+      "away_record": "",
+      "status": "FINAL",
+      "kickoff": "2026-11-28T18:00:00Z",
+      "conference": "sun-belt",
+      "note": "Marshall ULM"
+    },
+    {
       "id": "6604172",
       "home": "Western Ky.",
       "away": "Kennesaw St.",
@@ -1106,19 +1106,6 @@
       "kickoff": "2026-11-28T18:00:00Z",
       "conference": "cusa",
       "note": "Kennesaw St. Western Ky."
-    },
-    {
-      "id": "6603755",
-      "home": "Georgia St.",
-      "away": "Louisiana",
-      "home_score": 38,
-      "away_score": 40,
-      "home_record": "",
-      "away_record": "",
-      "status": "FINAL",
-      "kickoff": "2026-11-28T19:00:00Z",
-      "conference": "sun-belt",
-      "note": "Louisiana Georgia St."
     },
     {
       "id": "6603856",
@@ -1134,30 +1121,30 @@
       "note": "Sam Houston FIU"
     },
     {
-      "id": "6603635",
-      "home": "Colorado",
-      "away": "UCF",
-      "home_score": 47,
-      "away_score": 28,
-      "home_record": "",
-      "away_record": "",
-      "status": "FINAL",
-      "kickoff": "2026-11-28T19:00:00Z",
-      "conference": "big-12",
-      "note": "UCF Colorado"
-    },
-    {
-      "id": "6604187",
-      "home": "Missouri St.",
-      "away": "Liberty",
-      "home_score": 29,
-      "away_score": 52,
+      "id": "6640474",
+      "home": "Middle Tenn.",
+      "away": "New Mexico St.",
+      "home_score": 49,
+      "away_score": 35,
       "home_record": "",
       "away_record": "",
       "status": "FINAL",
       "kickoff": "2026-11-28T19:00:00Z",
       "conference": "cusa",
-      "note": "Liberty Missouri St."
+      "note": "New Mexico St. Middle Tenn."
+    },
+    {
+      "id": "6603755",
+      "home": "Georgia St.",
+      "away": "Louisiana",
+      "home_score": 38,
+      "away_score": 40,
+      "home_record": "",
+      "away_record": "",
+      "status": "FINAL",
+      "kickoff": "2026-11-28T19:00:00Z",
+      "conference": "sun-belt",
+      "note": "Louisiana Georgia St."
     },
     {
       "id": "6603865",
@@ -1173,17 +1160,17 @@
       "note": "Army West Point Rice"
     },
     {
-      "id": "6603665",
-      "home": "Iowa St.",
-      "away": "Kansas St.",
-      "home_score": 38,
-      "away_score": 20,
+      "id": "6604187",
+      "home": "Missouri St.",
+      "away": "Liberty",
+      "home_score": 29,
+      "away_score": 52,
       "home_record": "",
       "away_record": "",
       "status": "FINAL",
       "kickoff": "2026-11-28T19:00:00Z",
-      "conference": "big-12",
-      "note": "Kansas St. Iowa St."
+      "conference": "cusa",
+      "note": "Liberty Missouri St."
     },
     {
       "id": "6603942",
@@ -1199,30 +1186,30 @@
       "note": "Coastal Carolina James Madison"
     },
     {
-      "id": "6640474",
-      "home": "Middle Tenn.",
-      "away": "New Mexico St.",
-      "home_score": 49,
-      "away_score": 35,
+      "id": "6603665",
+      "home": "Iowa St.",
+      "away": "Kansas St.",
+      "home_score": 38,
+      "away_score": 20,
       "home_record": "",
       "away_record": "",
       "status": "FINAL",
       "kickoff": "2026-11-28T19:00:00Z",
-      "conference": "cusa",
-      "note": "New Mexico St. Middle Tenn."
+      "conference": "big-12",
+      "note": "Kansas St. Iowa St."
     },
     {
-      "id": "6603932",
-      "home": "Clemson",
-      "away": "South Carolina",
-      "home_score": 21,
-      "away_score": 17,
+      "id": "6603635",
+      "home": "Colorado",
+      "away": "UCF",
+      "home_score": 47,
+      "away_score": 28,
       "home_record": "",
       "away_record": "",
       "status": "FINAL",
-      "kickoff": "2026-11-28T20:00:00Z",
-      "conference": "acc",
-      "note": "South Carolina Clemson"
+      "kickoff": "2026-11-28T19:00:00Z",
+      "conference": "big-12",
+      "note": "UCF Colorado"
     },
     {
       "id": "6603810",
@@ -1238,6 +1225,19 @@
       "note": "Virginia Virginia Tech"
     },
     {
+      "id": "6603932",
+      "home": "Clemson",
+      "away": "South Carolina",
+      "home_score": 21,
+      "away_score": 17,
+      "home_record": "",
+      "away_record": "",
+      "status": "FINAL",
+      "kickoff": "2026-11-28T20:00:00Z",
+      "conference": "acc",
+      "note": "South Carolina Clemson"
+    },
+    {
       "id": "6640759",
       "home": "Arkansas St.",
       "away": "Troy",
@@ -1251,17 +1251,17 @@
       "note": "Troy Arkansas St."
     },
     {
-      "id": "6604258",
-      "home": "BYU",
-      "away": "Cincinnati",
-      "home_score": 42,
-      "away_score": 10,
+      "id": "6640622",
+      "home": "Georgia",
+      "away": "Georgia Tech",
+      "home_score": 63,
+      "away_score": 0,
       "home_record": "",
       "away_record": "",
       "status": "FINAL",
       "kickoff": "2026-11-28T20:30:00Z",
-      "conference": "big-12",
-      "note": "Cincinnati BYU"
+      "conference": "sec",
+      "note": "Georgia Tech Georgia"
     },
     {
       "id": "6604125",
@@ -1290,32 +1290,6 @@
       "note": "SMU Stanford"
     },
     {
-      "id": "6603766",
-      "home": "Maryland",
-      "away": "Penn St.",
-      "home_score": 26,
-      "away_score": 27,
-      "home_record": "",
-      "away_record": "",
-      "status": "FINAL",
-      "kickoff": "2026-11-28T20:30:00Z",
-      "conference": "big-ten",
-      "note": "Penn St. Maryland"
-    },
-    {
-      "id": "6603877",
-      "home": "Bowling Green",
-      "away": "Massachusetts",
-      "home_score": 13,
-      "away_score": 16,
-      "home_record": "",
-      "away_record": "",
-      "status": "FINAL",
-      "kickoff": "2026-11-28T20:30:00Z",
-      "conference": "mac",
-      "note": "Massachusetts Bowling Green"
-    },
-    {
       "id": "6604081",
       "home": "Delaware",
       "away": "Jacksonville St.",
@@ -1329,17 +1303,17 @@
       "note": "Jacksonville St. Delaware"
     },
     {
-      "id": "6603733",
-      "home": "South Fla.",
-      "away": "Tulane",
-      "home_score": 34,
-      "away_score": 24,
+      "id": "6604258",
+      "home": "BYU",
+      "away": "Cincinnati",
+      "home_score": 42,
+      "away_score": 10,
       "home_record": "",
       "away_record": "",
       "status": "FINAL",
       "kickoff": "2026-11-28T20:30:00Z",
-      "conference": "american",
-      "note": "Tulane South Fla."
+      "conference": "big-12",
+      "note": "Cincinnati BYU"
     },
     {
       "id": "6603912",
@@ -1355,6 +1329,45 @@
       "note": "UTEP NIU"
     },
     {
+      "id": "6603877",
+      "home": "Bowling Green",
+      "away": "Massachusetts",
+      "home_score": 13,
+      "away_score": 16,
+      "home_record": "",
+      "away_record": "",
+      "status": "FINAL",
+      "kickoff": "2026-11-28T20:30:00Z",
+      "conference": "mac",
+      "note": "Massachusetts Bowling Green"
+    },
+    {
+      "id": "6603766",
+      "home": "Maryland",
+      "away": "Penn St.",
+      "home_score": 26,
+      "away_score": 27,
+      "home_record": "",
+      "away_record": "",
+      "status": "FINAL",
+      "kickoff": "2026-11-28T20:30:00Z",
+      "conference": "big-ten",
+      "note": "Penn St. Maryland"
+    },
+    {
+      "id": "6603733",
+      "home": "South Fla.",
+      "away": "Tulane",
+      "home_score": 34,
+      "away_score": 24,
+      "home_record": "",
+      "away_record": "",
+      "status": "FINAL",
+      "kickoff": "2026-11-28T20:30:00Z",
+      "conference": "american",
+      "note": "Tulane South Fla."
+    },
+    {
       "id": "6603677",
       "home": "Wake Forest",
       "away": "Duke",
@@ -1366,19 +1379,6 @@
       "kickoff": "2026-11-28T20:30:00Z",
       "conference": "acc",
       "note": "Duke Wake Forest"
-    },
-    {
-      "id": "6640622",
-      "home": "Georgia",
-      "away": "Georgia Tech",
-      "home_score": 63,
-      "away_score": 0,
-      "home_record": "",
-      "away_record": "",
-      "status": "FINAL",
-      "kickoff": "2026-11-28T20:30:00Z",
-      "conference": "sec",
-      "note": "Georgia Tech Georgia"
     },
     {
       "id": "6603743",
@@ -1436,11 +1436,11 @@
       "id": "6603843",
       "home": "Oklahoma St.",
       "away": "Kansas",
-      "home_score": 34,
+      "home_score": 49,
       "away_score": 41,
       "home_record": "",
       "away_record": "",
-      "status": "OT 15:00",
+      "status": "2OT 15:00",
       "kickoff": "2026-11-28T23:15:00Z",
       "conference": "big-12",
       "note": "Kansas Oklahoma St."
@@ -1463,10 +1463,10 @@
       "home": "Indiana",
       "away": "Purdue",
       "home_score": 41,
-      "away_score": 7,
+      "away_score": 14,
       "home_record": "",
       "away_record": "",
-      "status": "4TH 02:19",
+      "status": "FINAL",
       "kickoff": "2026-11-29T00:00:00Z",
       "conference": "big-ten",
       "note": "Purdue Indiana"
@@ -1475,11 +1475,11 @@
       "id": "6604032",
       "home": "Vanderbilt",
       "away": "Tennessee",
-      "home_score": 9,
+      "home_score": 12,
       "away_score": 26,
       "home_record": "",
       "away_record": "",
-      "status": "4TH 03:52",
+      "status": "4TH 01:43",
       "kickoff": "2026-11-29T00:00:00Z",
       "conference": "sec",
       "note": "Tennessee Vanderbilt"
@@ -1489,10 +1489,10 @@
       "home": "California",
       "away": "Pittsburgh",
       "home_score": 20,
-      "away_score": 10,
+      "away_score": 17,
       "home_record": "",
       "away_record": "",
-      "status": "4TH 12:14",
+      "status": "4TH 09:32",
       "kickoff": "2026-11-29T00:30:00Z",
       "conference": "acc",
       "note": "Pittsburgh California"
@@ -1505,7 +1505,7 @@
       "away_score": 21,
       "home_record": "",
       "away_record": "",
-      "status": "3RD 03:59",
+      "status": "4TH 15:00",
       "kickoff": "2026-11-29T00:30:00Z",
       "conference": "sec",
       "note": "Auburn Alabama"
@@ -1515,10 +1515,10 @@
       "home": "Oregon",
       "away": "Washington",
       "home_score": 13,
-      "away_score": 20,
+      "away_score": 27,
       "home_record": "",
       "away_record": "",
-      "status": "3RD 00:46",
+      "status": "4TH 13:31",
       "kickoff": "2026-11-29T00:30:00Z",
       "conference": "big-ten",
       "note": "Washington Oregon"
@@ -1527,11 +1527,11 @@
       "id": "6640496",
       "home": "UNLV",
       "away": "Nevada",
-      "home_score": 10,
+      "home_score": 17,
       "away_score": 7,
       "home_record": "",
       "away_record": "",
-      "status": "2ND 01:17",
+      "status": "2ND 00:31",
       "kickoff": "2026-11-29T02:00:00Z",
       "conference": "mountain-west",
       "note": "Nevada UNLV"
@@ -1540,11 +1540,11 @@
       "id": "6640763",
       "home": "Arizona",
       "away": "Arizona St.",
-      "home_score": 28,
+      "home_score": 35,
       "away_score": 7,
       "home_record": "",
       "away_record": "",
-      "status": "2ND 07:55",
+      "status": "2ND 04:32",
       "kickoff": "2026-11-29T02:00:00Z",
       "conference": "big-12",
       "note": "Arizona St. Arizona"
@@ -1557,7 +1557,7 @@
       "away_score": 6,
       "home_record": "",
       "away_record": "",
-      "status": "2ND 14:55",
+      "status": "2ND 09:40",
       "kickoff": "2026-11-29T02:30:00Z",
       "conference": "big-12",
       "note": "Baylor Houston"
@@ -1566,11 +1566,11 @@
       "id": "6679552",
       "home": "Utah St.",
       "away": "Texas St.",
-      "home_score": 0,
+      "home_score": 3,
       "away_score": 3,
       "home_record": "",
       "away_record": "",
-      "status": "1ST 02:17",
+      "status": "2ND 13:50",
       "kickoff": "2026-11-29T02:30:00Z",
       "conference": "pac-12",
       "note": "Texas St. Utah St."
@@ -1579,11 +1579,11 @@
       "id": "6679543",
       "home": "Fresno St.",
       "away": "Oregon St.",
-      "home_score": null,
-      "away_score": null,
+      "home_score": 0,
+      "away_score": 0,
       "home_record": "",
       "away_record": "",
-      "status": "10:00 PM ET",
+      "status": "1ST 08:42",
       "kickoff": "2026-11-29T03:00:00Z",
       "conference": "pac-12",
       "note": "Oregon St. Fresno St."
