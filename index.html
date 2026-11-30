@@ -42,7 +42,7 @@
     .chat-panel{border:1px solid var(--border);border-radius:18px;background:var(--surface);overflow:hidden}
     .chat-log{min-height:340px;max-height:58vh;overflow:auto;padding:16px;display:grid;gap:12px;background:#0b1220}
     .chat-message{max-width:88%;padding:12px 14px;border-radius:15px;line-height:1.5;white-space:pre-wrap}
-    .chat-message.system{justify-self:start;background:#172033}
+    .chat-message.system{justify-self:start;background:#172033;max-width:100%;width:100%}
     .chat-message.user{justify-self:end;background:#1d4475}
     .composer{display:flex;gap:9px;padding:12px;border-top:1px solid var(--border);background:#0c1320}
     .composer textarea{flex:1;min-height:52px;max-height:150px;resize:vertical;border:1px solid var(--border2);border-radius:13px;background:#080d16;color:var(--text);font:inherit;padding:12px}
@@ -101,20 +101,19 @@
       </div>
       <p class="scope-status">Gateway state: the SDK gateway this page's client expects is bound today to a proving instance that is not publicly reachable; the production binding is a node in the principal's custody. The binding state of record is data/ecochat/gateway-binding.json — no live-activation claim is made from this page.</p>
     </details>
+    <section class="chat-panel" aria-label="EOS — the EcOSystem Chat">
+      <div class="chat-log" id="chatLog" aria-live="polite">
+        <div class="chat-message system"><div class="body">My responses will be here.</div></div>
+      </div>
+      <form class="composer" id="chatForm">
+        <textarea id="messageInput" name="message" placeholder="How can I assist?" aria-label="How can I assist?"></textarea>
+        <button class="sv-btn sv-btn-primary" type="submit">Send</button>
+      </form>
+    </section>
     <section class="starter-grid" aria-label="Example questions">
       <button class="starter" type="button" data-chat-prompt="How do I use this chat?">How do I use this chat?</button>
       <button class="starter" type="button" data-chat-prompt="What is StegVerse?">What is StegVerse?</button>
       <button class="starter" type="button" data-chat-prompt="What is My KV?">What is My KV?</button>
-    </section>
-    <section class="chat-panel" aria-label="EOS — the EcOSystem Chat">
-      <div class="chat-log" id="chatLog" aria-live="polite">
-        <div class="chat-message system"><div class="body">Tell me what you need help with.</div></div>
-      </div>
-      <form class="composer" id="chatForm">
-        <label class="sr-only" for="messageInput">Your question</label>
-        <textarea id="messageInput" name="message" placeholder="Type your question…"></textarea>
-        <button class="sv-btn sv-btn-primary" type="submit">Send</button>
-      </form>
     </section>
     <p class="privacy-note">Don’t enter passwords, security codes, private keys, or other account credentials here.</p>
     <nav class="more-links" aria-label="More of StegVerse">
