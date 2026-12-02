@@ -2,9 +2,9 @@
   "schema_version": "2.0.0",
   "season": 2026,
   "phase": "CFP_RANKINGS",
-  "last_updated": "2026-12-02T03:23:01Z",
+  "last_updated": "2026-12-02T03:48:04Z",
   "freshness": {
-    "generated_at": "2026-12-02T03:23:01Z",
+    "generated_at": "2026-12-02T03:48:04Z",
     "current_season_only": true,
     "historical_rankings_carried_forward": false,
     "rankings_state": "PUBLISHED_CURRENT_SEASON",
@@ -810,8 +810,8 @@
     },
     {
       "id": "6679619",
-      "home": "UCLA",
-      "away": "Indiana",
+      "home": "Indiana",
+      "away": "UCLA",
       "home_score": null,
       "away_score": null,
       "home_record": "",
@@ -819,7 +819,7 @@
       "status": "8:00 PM ET",
       "kickoff": "2026-12-06T01:00:00Z",
       "conference": "big-ten",
-      "note": "Indiana UCLA"
+      "note": "UCLA Indiana"
     },
     {
       "id": "6679620",
