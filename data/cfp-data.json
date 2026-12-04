@@ -2,15 +2,13 @@
   "schema_version": "2.0.0",
   "season": 2026,
   "phase": "CFP_RANKINGS",
-  "last_updated": "2026-12-03T23:56:02Z",
+  "last_updated": "2026-12-04T00:56:41Z",
   "freshness": {
-    "generated_at": "2026-12-03T23:56:02Z",
+    "generated_at": "2026-12-04T00:56:41Z",
     "current_season_only": true,
     "historical_rankings_carried_forward": false,
     "rankings_state": "PUBLISHED_CURRENT_SEASON",
-    "source_errors": {
-      "next_games": "ValueError: ESPN scoreboard payload carries no current week number"
-    },
+    "source_errors": {},
     "supporting_source_observed": true
   },
   "sources": [
@@ -78,9 +76,9 @@
       "coaches_rank": 2,
       "sv_rank": 1,
       "conference_record": "9-0",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "Texas Tech",
+      "next_date": "2026-12-05T01:00Z",
+      "next_home": true
     },
     {
       "seed": 3,
@@ -218,9 +216,9 @@
       "coaches_rank": 8,
       "sv_rank": 13,
       "conference_record": "8-1",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "Utah",
+      "next_date": "2026-12-05T01:00Z",
+      "next_home": false
     },
     {
       "seed": 10,
