@@ -1,0 +1,36 @@
+{
+  "schema": "stegverse.site.paper-provenance.v1",
+  "paper": "Provable Delivery on a Disconnected Moon: A Receipt-Pair Custody Layer for Delay-Tolerant Lunar Communications",
+  "edition": "Generation 05 (2026-12-03)",
+  "files": [
+    {
+      "path": "lunar-comms.pdf",
+      "bytes": 69809,
+      "sha256": "27e6334a1f24fe742c2b28db487c917316131e2b2e39a4c08154d625695602f3",
+      "git_blob_sha1": "d09263aaac6dde323a785f54b819ca530cc64f56",
+      "pages": 16,
+      "derived_from": "Generation 05 publication text built 2026-12-03 from Generation 04 (paper build tree gen05/paper, MD5 5986a3d9c5929aa5c6da09171ba103a0); byte-identical to the copy the owner uploaded to the coordinator the same day (MD5 verified MATCH)"
+    }
+  ],
+  "publication_status": "PUBLISHED",
+  "publication": {
+    "date": "2026-12-03",
+    "route": "Owner direction in main chat, 2026-12-03: add the updated paper to the Site papers page; the owner shares the resulting link on the StegVerse Facebook page",
+    "pages": [
+      "papers/lunar-comms/"
+    ]
+  },
+  "patent": {
+    "status": "Patent pending",
+    "application": "U.S. Provisional Application No. 64/211,678, filed December 3, 2026 (confirmation 4153)"
+  },
+  "authority": {
+    "cosv_status": "NOT_ESTABLISHED",
+    "workercoordinator_claim_fence": "NOT_ESTABLISHED",
+    "manifest_allow": "NOT_ESTABLISHED"
+  },
+  "custody": {
+    "interim_host": "https://eos.stegverse.org/papers/lunar-comms.pdf (byte-identical, SHA-256 verified from the public surface at publication)",
+    "in_repo_binary": "PENDING: the GitHub connector write doors are text-only (push_files rejects non-UTF-8); the PDF binary is to be committed at papers/lunar-comms/lunar-comms.pdf by a binary-capable route, after which the landing page link reverts to the in-repo relative path. The git_blob_sha1 recorded for the file is the deterministic blob identity of its bytes."
+  }
+}
