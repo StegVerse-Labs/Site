@@ -2,9 +2,9 @@
   "schema_version": "2.0.0",
   "season": 2026,
   "phase": "CFP_RANKINGS",
-  "last_updated": "2026-12-04T23:55:21Z",
+  "last_updated": "2026-12-05T00:34:21Z",
   "freshness": {
-    "generated_at": "2026-12-04T23:55:21Z",
+    "generated_at": "2026-12-05T00:34:21Z",
     "current_season_only": true,
     "historical_rankings_carried_forward": false,
     "rankings_state": "PUBLISHED_CURRENT_SEASON",
@@ -56,9 +56,9 @@
       "coaches_rank": 1,
       "sv_rank": 3,
       "conference_record": "8-1",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "Texas",
+      "next_date": "2026-12-05T21:00Z",
+      "next_home": true
     },
     {
       "seed": 2,
@@ -76,9 +76,9 @@
       "coaches_rank": 2,
       "sv_rank": 1,
       "conference_record": "9-0",
-      "next_opponent": "Texas Tech",
-      "next_date": "2026-12-05T01:00Z",
-      "next_home": true
+      "next_opponent": null,
+      "next_date": null,
+      "next_home": null
     },
     {
       "seed": 3,
@@ -96,9 +96,9 @@
       "coaches_rank": 5,
       "sv_rank": 5,
       "conference_record": "7-2",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "Georgia",
+      "next_date": "2026-12-05T21:00Z",
+      "next_home": false
     },
     {
       "seed": 4,
@@ -156,9 +156,9 @@
       "coaches_rank": 4,
       "sv_rank": 2,
       "conference_record": "9-0",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "Wake Forest",
+      "next_date": "2026-12-05T17:00Z",
+      "next_home": true
     },
     {
       "seed": 7,
@@ -176,9 +176,9 @@
       "coaches_rank": 7,
       "sv_rank": 11,
       "conference_record": "8-1",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "Miami",
+      "next_date": "2026-12-05T17:00Z",
+      "next_home": false
     },
     {
       "seed": 8,
@@ -216,9 +216,9 @@
       "coaches_rank": 8,
       "sv_rank": 13,
       "conference_record": "8-1",
-      "next_opponent": "Utah",
-      "next_date": "2026-12-05T01:00Z",
-      "next_home": false
+      "next_opponent": null,
+      "next_date": null,
+      "next_home": null
     },
     {
       "seed": 10,
@@ -256,9 +256,9 @@
       "coaches_rank": 9,
       "sv_rank": 8,
       "conference_record": "7-2",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "UCLA",
+      "next_date": "2026-12-06T01:00Z",
+      "next_home": true
     },
     {
       "seed": 12,
@@ -316,9 +316,9 @@
       "coaches_rank": 14,
       "sv_rank": 4,
       "conference_record": "7-2",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "Indiana",
+      "next_date": "2026-12-06T01:00Z",
+      "next_home": false
     },
     {
       "seed": 15,
@@ -706,11 +706,11 @@
       "id": "6679554",
       "home": "Liberty",
       "away": "Jacksonville St.",
-      "home_score": 3,
-      "away_score": 0,
+      "home_score": 10,
+      "away_score": 3,
       "home_record": "",
       "away_record": "",
-      "status": "2ND 10:03",
+      "status": "2ND 00:02",
       "kickoff": "2026-12-04T23:00:00Z",
       "conference": "cusa",
       "note": "Jacksonville St. Liberty"
@@ -719,11 +719,11 @@
       "id": "6679610",
       "home": "Ga. Southern",
       "away": "Louisiana Tech",
-      "home_score": null,
-      "away_score": null,
+      "home_score": 14,
+      "away_score": 7,
       "home_record": "",
       "away_record": "",
-      "status": "7:00 PM ET",
+      "status": "1ST 05:24",
       "kickoff": "2026-12-05T00:00:00Z",
       "conference": "sun-belt",
       "note": "Louisiana Tech Ga. Southern"
