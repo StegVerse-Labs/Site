@@ -2,9 +2,9 @@
   "schema_version": "2.0.0",
   "season": 2026,
   "phase": "CFP_RANKINGS",
-  "last_updated": "2026-12-05T20:25:18Z",
+  "last_updated": "2026-12-05T20:40:19Z",
   "freshness": {
-    "generated_at": "2026-12-05T20:25:18Z",
+    "generated_at": "2026-12-05T20:40:19Z",
     "current_season_only": true,
     "historical_rankings_carried_forward": false,
     "rankings_state": "PUBLISHED_CURRENT_SEASON",
@@ -775,7 +775,7 @@
       "away_score": 34,
       "home_record": "",
       "away_record": "",
-      "status": "4TH 09:23",
+      "status": "FINAL",
       "kickoff": "2026-12-05T17:00:00Z",
       "conference": "acc",
       "note": "Wake Forest Miami (FL)"
@@ -785,10 +785,10 @@
       "home": "Buffalo",
       "away": "Toledo",
       "home_score": 16,
-      "away_score": 10,
+      "away_score": 17,
       "home_record": "",
       "away_record": "",
-      "status": "4TH 04:31",
+      "status": "4TH 01:56",
       "kickoff": "2026-12-05T17:00:00Z",
       "conference": "mac",
       "note": "Toledo Buffalo"
