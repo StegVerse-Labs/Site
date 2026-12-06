@@ -1,22 +1,22 @@
 {
-  "acknowledgment_id": "ACK-SITE-BC915F288745CBB58287",
+  "acknowledgment_id": "ACK-SITE-05981E911D6EEB968D0E",
   "authority": {
     "owned_by_destination": true,
     "source_may_self_acknowledge": false
   },
-  "destination_commit": "51f33bd176f85ad36d5cc02b97bdf414ddb01032",
+  "destination_commit": "1d44c71df02b18439690df1ff676f558b3daa463",
   "destination_repository": "StegVerse-Labs/Site",
   "source_publication": {
     "path": "publication/compendium.json",
     "repository": "StegVerse-Labs/Executive_Rhetoric_Ledger",
-    "sha256": "bc915f288745cbb582871384a5895fabdf26e311a725112d720d120afee58d09"
+    "sha256": "05981e911d6eeb968d0efe4fe16a73a9cf61ef35879b314e7a88b0dda8b0d141"
   },
   "status": "acknowledged",
   "target_path": "public/data/executive-rhetoric-ledger/compendium.json",
   "validation": {
     "content_hash_matches": true,
     "destination_checks_passed": true,
-    "validated_at": "2026-07-20T07:20:00Z",
-    "validator": "site-destination-owned-sync"
+    "validated_at": "2026-12-06T14:18:31Z",
+    "validator": "site-destination-workflow"
   }
 }
