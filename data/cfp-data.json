@@ -2,13 +2,15 @@
   "schema_version": "2.0.0",
   "season": 2026,
   "phase": "CFP_RANKINGS",
-  "last_updated": "2026-12-05T23:55:20Z",
+  "last_updated": "2026-12-06T00:36:23Z",
   "freshness": {
-    "generated_at": "2026-12-05T23:55:20Z",
+    "generated_at": "2026-12-06T00:36:23Z",
     "current_season_only": true,
     "historical_rankings_carried_forward": false,
     "rankings_state": "PUBLISHED_CURRENT_SEASON",
-    "source_errors": {},
+    "source_errors": {
+      "next_games": "ValueError: ESPN scoreboard payload carries no current week number"
+    },
     "supporting_source_observed": true
   },
   "sources": [
@@ -256,9 +258,9 @@
       "coaches_rank": 9,
       "sv_rank": 8,
       "conference_record": "7-2",
-      "next_opponent": "UCLA",
-      "next_date": "2026-12-06T01:00Z",
-      "next_home": true
+      "next_opponent": null,
+      "next_date": null,
+      "next_home": null
     },
     {
       "seed": 12,
@@ -316,9 +318,9 @@
       "coaches_rank": 14,
       "sv_rank": 4,
       "conference_record": "7-2",
-      "next_opponent": "Indiana",
-      "next_date": "2026-12-06T01:00Z",
-      "next_home": false
+      "next_opponent": null,
+      "next_date": null,
+      "next_home": null
     },
     {
       "seed": 15,
@@ -797,11 +799,11 @@
       "id": "6679618",
       "home": "Georgia",
       "away": "Texas",
-      "home_score": 24,
-      "away_score": 10,
+      "home_score": 27,
+      "away_score": 17,
       "home_record": "",
       "away_record": "",
-      "status": "3RD 15:00",
+      "status": "4TH 02:00",
       "kickoff": "2026-12-05T21:00:00Z",
       "conference": "sec",
       "note": "Texas Georgia"
