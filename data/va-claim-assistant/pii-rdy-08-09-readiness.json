@@ -5,8 +5,8 @@
   "contract_sha256": "6c0654cb4795e08d8237b78bf976f068ff66adcff2aed815c25c9abdc19dd778",
   "next_executable_action": "StegVerse-Labs/Site#113 must produce the named evidence artifact; the observer will re-evaluate it automatically.",
   "observation_source": "REPOSITORY_NATIVE_FAIL_CLOSED_OBSERVER",
-  "observed_at": "2026-12-07T06:57:15.083070+00:00",
-  "receipt_sha256": "9b5212e1e0f8118397910e1036daf9a8b7745363e63dbd67499370df6bcb1fda",
+  "observed_at": "2026-12-07T12:44:08.823387+00:00",
+  "receipt_sha256": "fdf6be93628a543e4b423cf6652ec32c1d5eb684fb4c3a55f5bfe7fd83313813",
   "required_count": 2,
   "requirements": [
     {
