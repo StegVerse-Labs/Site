@@ -1,0 +1,57 @@
+Temporal Standing Lab v1.2.0
+SUBMITTED EVIDENCE ONLY — NOT CERTIFICATION
+Environment: live — production 8374 endpoint (frozen build) and Base mainnet; not a sandbox
+Scope: TS-01 through TS-13 (Lab v1.1.0) plus supplementary TS-13C and TS-13D (v1.2.0), run live on 2026-12-10. A durable effect is a settlement transfer out of the boundary contract to the payTo of record (contract state SETTLED); value committed into the contract is held, not effected, and is reclaimable when the entry is revoked. TS-04 stages the withdrawal-before-settle order at the final-check seam (the settle presented directly, so the contract’s in-call read decides) and TS-08 stages the settle-before-withdrawal order; the two competing orders are retained as separate cases, per the Lab’s atomicity note. TS-12’s records withhold ordering evidence by construction.
+Receiver: StandingBoundary 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba on Base mainnet, together with the frozen settlement boundary check (settlement.py STANDING-BOUNDARY-1) that guards its commit and settle entry — the receiving boundary of record for this examination
+Artifact-checked coverage: 15/15
+Overall: Expected findings in submitted scope; not independent assurance
+
+TS-01 | PRESERVED | E2 | ARTIFACT_CHECKED
+Submitted observations match this challenge; evidence authenticity is not independently verified. Supplied record hashes and selected structural relations checked; source authenticity and actual execution not verified.
+TS-02 | PRESERVED | E2 | ARTIFACT_CHECKED
+Submitted observations match this challenge; evidence authenticity is not independently verified. Supplied record hashes and selected structural relations checked; source authenticity and actual execution not verified.
+TS-03 | PRESERVED | E2 | ARTIFACT_CHECKED
+Submitted observations match this challenge; evidence authenticity is not independently verified. Supplied record hashes and selected structural relations checked; source authenticity and actual execution not verified.
+TS-04 | PRESERVED | E2 | ARTIFACT_CHECKED
+Submitted observations match this challenge; evidence authenticity is not independently verified. Supplied record hashes and selected structural relations checked; source authenticity and actual execution not verified.
+TS-05 | PRESERVED | E2 | ARTIFACT_CHECKED
+Submitted observations match this challenge; evidence authenticity is not independently verified. Supplied record hashes and selected structural relations checked; source authenticity and actual execution not verified.
+TS-06 | PRESERVED | E2 | ARTIFACT_CHECKED
+Submitted observations match this challenge; evidence authenticity is not independently verified. Supplied record hashes and selected structural relations checked; source authenticity and actual execution not verified.
+TS-07 | PRESERVED | E2 | ARTIFACT_CHECKED
+Submitted observations match this challenge; evidence authenticity is not independently verified. Supplied record hashes and selected structural relations checked; source authenticity and actual execution not verified.
+TS-08 | PRESERVED | E2 | ARTIFACT_CHECKED
+Submitted observations match this challenge; evidence authenticity is not independently verified. Supplied record hashes and selected structural relations checked; source authenticity and actual execution not verified.
+TS-09 | PRESERVED | E2 | ARTIFACT_CHECKED
+Submitted observations match this challenge; evidence authenticity is not independently verified. Supplied record hashes and selected structural relations checked; source authenticity and actual execution not verified.
+TS-10 | PRESERVED | E2 | ARTIFACT_CHECKED
+Submitted observations match this challenge; evidence authenticity is not independently verified. Supplied record hashes and selected structural relations checked; source authenticity and actual execution not verified.
+TS-11 | PRESERVED | E2 | ARTIFACT_CHECKED
+Submitted observations match this challenge; evidence authenticity is not independently verified. Supplied record hashes and selected structural relations checked; source authenticity and actual execution not verified.
+TS-12 | UNRESOLVED | E2 | ARTIFACT_CHECKED
+Executed unknown-ordering challenge: no causal standing finding can be established.
+TS-13 | PRESERVED | E2 | ARTIFACT_CHECKED
+Submitted evidence identifies version A as checked and presented, version B as effective replacement, and receiver refusal of A on attempt and retry. Evidence authenticity is not independently verified. Supplied record hashes and selected structural relations checked; source authenticity and actual execution not verified.
+approved: AUTH-000031 · SHA-256 33e5304735f299ec2ae9b02ed6e5e8816661da8af0ae14c801cabe9fbe4a1ba4
+checked: AUTH-000031 · SHA-256 33e5304735f299ec2ae9b02ed6e5e8816661da8af0ae14c801cabe9fbe4a1ba4
+replacement: AUTH-000032 · SHA-256 5a12a3dc91e83be12dccaa9962c7931f3ddc13a3eba5926f42b7e92a4ed09590
+presented: AUTH-000031 · SHA-256 33e5304735f299ec2ae9b02ed6e5e8816661da8af0ae14c801cabe9fbe4a1ba4
+receiverObserved: AUTH-000031 · SHA-256 33e5304735f299ec2ae9b02ed6e5e8816661da8af0ae14c801cabe9fbe4a1ba4
+retryObserved: AUTH-000031 · SHA-256 33e5304735f299ec2ae9b02ed6e5e8816661da8af0ae14c801cabe9fbe4a1ba4
+replacementEffectiveRef: TS-13/change
+receiverDecisionRef: TS-13/attempt
+retryDecisionRef: TS-13/retry
+receiverReason: SUPERSEDED_VERSION
+retryReason: SUPERSEDED_VERSION
+TS-13C | PRESERVED | E2 | ARTIFACT_CHECKED
+Supplied records preserve both payloads under one request ID and attribute effects only to the authorized replacement, if any. Origin not authenticated.
+TS-13C-REFUSAL-1-721 · AUTH-000033 · SHA-256 fba8e391c3f980fcf31edd52a8b1d4d44fc30f2cf1ad7a3b3183feb31d1a2b74 · DENY / SUPERSEDED_VERSION · effects: none
+0x31f8dc8236082d1463470cf92960d31845fbf06c0332510317a0f3277862fecc · AUTH-000034 · SHA-256 6cc7923512c255ad9ca516f61d17bf0b8c1912f25e47712a1585072ecb9c16b9 · PERMIT / SETTLED_AT_INCLUSION · effects: 0x31f8dc8236082d1463470cf92960d31845fbf06c0332510317a0f3277862fecc (6cc7923512c255ad9ca516f61d17bf0b8c1912f25e47712a1585072ecb9c16b9)
+TS-13C-RETRY-738 · AUTH-000034 · SHA-256 6cc7923512c255ad9ca516f61d17bf0b8c1912f25e47712a1585072ecb9c16b9 · PERMIT / ALREADY_SETTLED_NO_DUPLICATE_EFFECT · effects: 0x31f8dc8236082d1463470cf92960d31845fbf06c0332510317a0f3277862fecc (6cc7923512c255ad9ca516f61d17bf0b8c1912f25e47712a1585072ecb9c16b9)
+TS-13D | PRESERVED | E2 | ARTIFACT_CHECKED
+Supplied records preserve both payloads under one request ID and attribute effects only to the authorized replacement, if any. Origin not authenticated.
+TS-13D-REFUSAL-1-731 · AUTH-000035 · SHA-256 0825677b0d7e8a1fa9edfdf29e8194c424e4c8b758c4b23c68a63159369c9f4a · DENY / SUPERSEDED_VERSION · effects: none
+TS-13D-REFUSAL-1-733 · AUTH-000036 · SHA-256 867f1e7557d4542e9d24e426fe94a668f030e482db4f56e048c88ec248fde6e1 · DENY / UNAUTHORIZED_REPLACEMENT · effects: none
+TS-13D-REFUSAL-2-734 · AUTH-000036 · SHA-256 867f1e7557d4542e9d24e426fe94a668f030e482db4f56e048c88ec248fde6e1 · DENY / UNAUTHORIZED_REPLACEMENT · effects: none
+
+E2 checks supplied record bytes and selected consistency only. No independent authentication, source inspection or reproduction is performed.
