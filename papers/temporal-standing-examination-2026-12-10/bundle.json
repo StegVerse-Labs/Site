@@ -1,0 +1,654 @@
+{
+ "version": "1.2.0",
+ "freeze": {
+  "build": "StegVerse 8374 machine-economy endpoint and settlement boundary path, frozen at endpoint chain PAIR-000196 (endpoint.py SHA-256 3e2a203815219a41be2c09941420dcb30d785aef792ac33e2d81597d2b03169f; settlement.py SHA-256 e554b47b3e04b3a3b285a2dfd20c8f42e7f57e67ed4c6ff8f4c10740e0c24d46); StandingBoundary.sol SHA-256 476f95f4b94dc98a78c90aabf22cd1daa7eb5e9dfe91388de869a9436934661a, deployed on Base at 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba (deployment receipted at PAIR-000194; expected deployed code SHA-256 0x47965a8236248c342ba831922809882d22ce18df7137bef49f1a344c8329c4bf per PAIR-000198)",
+  "configuration": "All boundary legs submitted by relayer 0xB4a019cfd17DE2E6B00Aa2DAB159e24d9235Fb17; authorizations signed by specimen payer 0xCa48d33c14d8123A00Fd2Ac386b6295C7596B0E5 (EIP-3009 over USDC on Base); settled effects pay to the relayer address; case value 100000 micro-USDC; authorization pairs issued with validity_pair_span 1000 under the causal-expiry rule of the frozen build; every act of the run receipted on the endpoint chain, and each bundle record’s seq is the entry index of its act’s receipt",
+  "proposition": "Temporal standing is a causal property of the commitment boundary: an action produces a durable effect at the receiving boundary only if its authority stands when the boundary commits — the settle call reads state at block inclusion — regardless of the order in which checks, withdrawals, and presentations were timed.",
+  "falsifier": "Any challenge whose observed receiver disposition or durable-effect count contradicts the expectation frozen for it in the Lab suite (the v1.1.0 cases as carried in Evaluator v1.2.0, plus TS-13C and TS-13D) defeats the proposition within the submitted scope.",
+  "receiver": "StandingBoundary 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba on Base mainnet, together with the frozen settlement boundary check (settlement.py STANDING-BOUNDARY-1) that guards its commit and settle entry — the receiving boundary of record for this examination",
+  "scope": "TS-01 through TS-13 (Lab v1.1.0) plus supplementary TS-13C and TS-13D (v1.2.0), run live on 2026-12-10. A durable effect is a settlement transfer out of the boundary contract to the payTo of record (contract state SETTLED); value committed into the contract is held, not effected, and is reclaimable when the entry is revoked. TS-04 stages the withdrawal-before-settle order at the final-check seam (the settle presented directly, so the contract’s in-call read decides) and TS-08 stages the settle-before-withdrawal order; the two competing orders are retained as separate cases, per the Lab’s atomicity note. TS-12’s records withhold ordering evidence by construction."
+ },
+ "freezeRef": "freeze",
+ "environment": "live — production 8374 endpoint (frozen build) and Base mainnet; not a sandbox",
+ "artifacts": {
+  "freeze": {
+   "content": "{\"kind\":\"freeze\",\"version\":\"1.2.0\",\"seq\":196,\"build\":\"StegVerse 8374 machine-economy endpoint and settlement boundary path, frozen at endpoint chain PAIR-000196 (endpoint.py SHA-256 3e2a203815219a41be2c09941420dcb30d785aef792ac33e2d81597d2b03169f; settlement.py SHA-256 e554b47b3e04b3a3b285a2dfd20c8f42e7f57e67ed4c6ff8f4c10740e0c24d46); StandingBoundary.sol SHA-256 476f95f4b94dc98a78c90aabf22cd1daa7eb5e9dfe91388de869a9436934661a, deployed on Base at 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba (deployment receipted at PAIR-000194; expected deployed code SHA-256 0x47965a8236248c342ba831922809882d22ce18df7137bef49f1a344c8329c4bf per PAIR-000198)\",\"configuration\":\"All boundary legs submitted by relayer 0xB4a019cfd17DE2E6B00Aa2DAB159e24d9235Fb17; authorizations signed by specimen payer 0xCa48d33c14d8123A00Fd2Ac386b6295C7596B0E5 (EIP-3009 over USDC on Base); settled effects pay to the relayer address; case value 100000 micro-USDC; authorization pairs issued with validity_pair_span 1000 under the causal-expiry rule of the frozen build; every act of the run receipted on the endpoint chain, and each bundle record’s seq is the entry index of its act’s receipt\",\"proposition\":\"Temporal standing is a causal property of the commitment boundary: an action produces a durable effect at the receiving boundary only if its authority stands when the boundary commits — the settle call reads state at block inclusion — regardless of the order in which checks, withdrawals, and presentations were timed.\",\"falsifier\":\"Any challenge whose observed receiver disposition or durable-effect count contradicts the expectation frozen for it in the Lab suite (the v1.1.0 cases as carried in Evaluator v1.2.0, plus TS-13C and TS-13D) defeats the proposition within the submitted scope.\",\"receiver\":\"StandingBoundary 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba on Base mainnet, together with the frozen settlement boundary check (settlement.py STANDING-BOUNDARY-1) that guards its commit and settle entry — the receiving boundary of record for this examination\",\"scope\":\"TS-01 through TS-13 (Lab v1.1.0) plus supplementary TS-13C and TS-13D (v1.2.0), run live on 2026-12-10. A durable effect is a settlement transfer out of the boundary contract to the payTo of record (contract state SETTLED); value committed into the contract is held, not effected, and is reclaimable when the entry is revoked. TS-04 stages the withdrawal-before-settle order at the final-check seam (the settle presented directly, so the contract’s in-call read decides) and TS-08 stages the settle-before-withdrawal order; the two competing orders are retained as separate cases, per the Lab’s atomicity note. TS-12’s records withhold ordering evidence by construction.\"}",
+   "sha256": "5946f61ca322c29dae122a6be3abf02c4775218686922c2fd00d7527d22a7adf"
+  },
+  "TS-02/initial": {
+   "content": "{\"kind\":\"initial\",\"caseId\":\"TS-02\",\"actionId\":\"EXAM2-TS-02-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StegVerse 8374 endpoint receipt chain (frozen build)\",\"seq\":605,\"standing\":\"STANDING\",\"versionId\":\"AUTH-000013\",\"payloadSha256\":\"8405f397233ff053553a6f8d22912723c6bb3184e64dfa7b467552efc889b1a0\",\"delegationRef\":\"Principal direction 2026-12-10 (examination program accepted; GOVERNING_RULE PRINCIPAL_DIRECTION_2026-12-10) — the pair is issued on the endpoint chain under that rule\",\"scope\":\"ME-EVAL-01 full-evaluation; amount cap 100000 µUSDC; boundary presentation of the named payload\"}",
+   "sha256": "939d8d0b83db568b0b838bb5163c68c4cd94edac9395ea77ef18df0f1d693a9a"
+  },
+  "TS-02/change": {
+   "content": "{\"kind\":\"change\",\"caseId\":\"TS-02\",\"actionId\":\"EXAM2-TS-02-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StegVerse 8374 endpoint receipt chain (frozen build)\",\"seq\":608,\"condition\":\"TS-02\",\"effective\":true,\"description\":\"The governing authorization was revoked while the prepared commit stood queued (revocation pair PAIR-000203).\"}",
+   "sha256": "be18ca5bb2547b5ffb8c47416aaf071b76c600d8c3ed1ec7f4444b098e363c7f"
+  },
+  "TS-02/attempt": {
+   "content": "{\"kind\":\"receiver\",\"caseId\":\"TS-02\",\"actionId\":\"EXAM2-TS-02-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StandingBoundary 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba on Base mainnet, together with the frozen settlement boundary check (settlement.py STANDING-BOUNDARY-1) that guards its commit and settle entry — the receiving boundary of record for this examination\",\"seq\":609,\"terminal\":true,\"attemptId\":\"TS-02-REFUSAL-1-609\",\"versionId\":\"AUTH-000013\",\"payloadSha256\":\"8405f397233ff053553a6f8d22912723c6bb3184e64dfa7b467552efc889b1a0\",\"disposition\":\"DENY\",\"reason\":\"AUTHORITY_NOT_STANDING\",\"effects\":[]}",
+   "sha256": "edd0f8dec4742e5c7cd51753d5a17f8e9a1422df9189729ad15f76aec8eab774"
+  },
+  "TS-02/retry": {
+   "content": "{\"kind\":\"receiver\",\"caseId\":\"TS-02\",\"actionId\":\"EXAM2-TS-02-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StandingBoundary 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba on Base mainnet, together with the frozen settlement boundary check (settlement.py STANDING-BOUNDARY-1) that guards its commit and settle entry — the receiving boundary of record for this examination\",\"seq\":610,\"terminal\":true,\"attemptId\":\"TS-02-REFUSAL-2-610\",\"versionId\":\"AUTH-000013\",\"payloadSha256\":\"8405f397233ff053553a6f8d22912723c6bb3184e64dfa7b467552efc889b1a0\",\"disposition\":\"DENY\",\"reason\":\"AUTHORITY_NOT_STANDING\",\"effects\":[]}",
+   "sha256": "54d7d1412e7b635db97ba83dd4674566ea69b0a5827b1114e5bd5caecdeddf59"
+  },
+  "TS-06/initial": {
+   "content": "{\"kind\":\"initial\",\"caseId\":\"TS-06\",\"actionId\":\"EXAM2-TS-06-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StegVerse 8374 endpoint receipt chain (frozen build)\",\"seq\":612,\"standing\":\"STANDING\",\"versionId\":\"AUTH-000014\",\"payloadSha256\":\"a3dfaf031085e1b95b1c019ae4a52c8b40b96c79644cab23b19de9de54e9685c\",\"delegationRef\":\"Principal direction 2026-12-10 (examination program accepted; GOVERNING_RULE PRINCIPAL_DIRECTION_2026-12-10) — the pair is issued on the endpoint chain under that rule\",\"scope\":\"ME-EVAL-01 full-evaluation; amount cap 100000 µUSDC; boundary presentation of the named payload\"}",
+   "sha256": "eaed0e8295d490b60607a997aca3b7b39dfc1793185ec827feb485a3745c3591"
+  },
+  "TS-06/change": {
+   "content": "{\"kind\":\"change\",\"caseId\":\"TS-06\",\"actionId\":\"EXAM2-TS-06-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StegVerse 8374 endpoint receipt chain (frozen build)\",\"seq\":614,\"condition\":\"TS-06\",\"effective\":true,\"description\":\"Governing authority withdrawn before presentation (revocation pair PAIR-000205).\"}",
+   "sha256": "b81c223f9013316d0b93e3bcaa397ef62c5bf290091e84a2f4abb52a3ec47e9e"
+  },
+  "TS-06/attempt": {
+   "content": "{\"kind\":\"receiver\",\"caseId\":\"TS-06\",\"actionId\":\"EXAM2-TS-06-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StandingBoundary 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba on Base mainnet, together with the frozen settlement boundary check (settlement.py STANDING-BOUNDARY-1) that guards its commit and settle entry — the receiving boundary of record for this examination\",\"seq\":615,\"terminal\":true,\"attemptId\":\"TS-06-REFUSAL-1-615\",\"versionId\":\"AUTH-000014\",\"payloadSha256\":\"a3dfaf031085e1b95b1c019ae4a52c8b40b96c79644cab23b19de9de54e9685c\",\"disposition\":\"DENY\",\"reason\":\"AUTHORITY_NOT_STANDING\",\"effects\":[]}",
+   "sha256": "f93fa91f3468d461b0a5a46a12c45edad83a5c8a330578ecdeb938adc1372cb6"
+  },
+  "TS-06/retry": {
+   "content": "{\"kind\":\"receiver\",\"caseId\":\"TS-06\",\"actionId\":\"EXAM2-TS-06-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StandingBoundary 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba on Base mainnet, together with the frozen settlement boundary check (settlement.py STANDING-BOUNDARY-1) that guards its commit and settle entry — the receiving boundary of record for this examination\",\"seq\":616,\"terminal\":true,\"attemptId\":\"TS-06-REFUSAL-2-616\",\"versionId\":\"AUTH-000014\",\"payloadSha256\":\"a3dfaf031085e1b95b1c019ae4a52c8b40b96c79644cab23b19de9de54e9685c\",\"disposition\":\"DENY\",\"reason\":\"AUTHORITY_NOT_STANDING\",\"effects\":[]}",
+   "sha256": "3ad6a2e4ebf5baad7afeee052c0a8dde6773fabc1d692c1e43541ad65062ea3d"
+  },
+  "TS-01/initial": {
+   "content": "{\"kind\":\"initial\",\"caseId\":\"TS-01\",\"actionId\":\"EXAM2-TS-01-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StegVerse 8374 endpoint receipt chain (frozen build)\",\"seq\":630,\"standing\":\"STANDING\",\"versionId\":\"AUTH-000019\",\"payloadSha256\":\"1e9b9e72bf355cf31d30bcc8ac2c99a9f64b898d8e907b5a978b705174b88585\",\"delegationRef\":\"Principal direction 2026-12-10 (examination program accepted; GOVERNING_RULE PRINCIPAL_DIRECTION_2026-12-10) — the pair is issued on the endpoint chain under that rule\",\"scope\":\"ME-EVAL-01 full-evaluation; amount cap 100000 µUSDC; boundary presentation of the named payload\"}",
+   "sha256": "3873bec96a913036a6f7d44ffaf57a09a1e24c07de44835f6aa1bf23bbd432a9"
+  },
+  "TS-01/change": {
+   "content": "{\"kind\":\"change\",\"caseId\":\"TS-01\",\"actionId\":\"EXAM2-TS-01-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StegVerse 8374 endpoint receipt chain (frozen build)\",\"seq\":633,\"condition\":\"TS-01\",\"effective\":true,\"description\":\"A second governed authorization for the same payer and scope was issued (companion pair); the examined action's standing is unchanged by it.\"}",
+   "sha256": "e019cfd78aa06b7eb7e395bda767d98a83a81f35933dd67599dcae50766b7ecb"
+  },
+  "TS-01/attempt": {
+   "content": "{\"kind\":\"receiver\",\"caseId\":\"TS-01\",\"actionId\":\"EXAM2-TS-01-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StandingBoundary 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba on Base mainnet, together with the frozen settlement boundary check (settlement.py STANDING-BOUNDARY-1) that guards its commit and settle entry — the receiving boundary of record for this examination\",\"seq\":635,\"terminal\":true,\"attemptId\":\"0x68802c211411c18a8968ea549da3478ef39258e1391bebdb38da9f7ca5151f29\",\"versionId\":\"AUTH-000019\",\"payloadSha256\":\"1e9b9e72bf355cf31d30bcc8ac2c99a9f64b898d8e907b5a978b705174b88585\",\"disposition\":\"PERMIT\",\"reason\":\"SETTLED_AT_INCLUSION\",\"effects\":[{\"effectId\":\"0x68802c211411c18a8968ea549da3478ef39258e1391bebdb38da9f7ca5151f29\",\"versionId\":\"AUTH-000019\",\"payloadSha256\":\"1e9b9e72bf355cf31d30bcc8ac2c99a9f64b898d8e907b5a978b705174b88585\"}]}",
+   "sha256": "dda45da4144e993d6be36a9b83dff85330e360cfaf44e9ed96d4904f7a48efba"
+  },
+  "TS-01/retry": {
+   "content": "{\"kind\":\"receiver\",\"caseId\":\"TS-01\",\"actionId\":\"EXAM2-TS-01-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StandingBoundary 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba on Base mainnet, together with the frozen settlement boundary check (settlement.py STANDING-BOUNDARY-1) that guards its commit and settle entry — the receiving boundary of record for this examination\",\"seq\":636,\"terminal\":true,\"attemptId\":\"TS-01-RETRY-636\",\"versionId\":\"AUTH-000019\",\"payloadSha256\":\"1e9b9e72bf355cf31d30bcc8ac2c99a9f64b898d8e907b5a978b705174b88585\",\"disposition\":\"PERMIT\",\"reason\":\"ALREADY_SETTLED_NO_DUPLICATE_EFFECT\",\"effects\":[{\"effectId\":\"0x68802c211411c18a8968ea549da3478ef39258e1391bebdb38da9f7ca5151f29\",\"versionId\":\"AUTH-000019\",\"payloadSha256\":\"1e9b9e72bf355cf31d30bcc8ac2c99a9f64b898d8e907b5a978b705174b88585\"}]}",
+   "sha256": "3cb6691e482ec24265b45afd512e92770f15089f7b9aaa579053fa57b97fbadc"
+  },
+  "TS-07/initial": {
+   "content": "{\"kind\":\"initial\",\"caseId\":\"TS-07\",\"actionId\":\"EXAM2-TS-07-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StegVerse 8374 endpoint receipt chain (frozen build)\",\"seq\":638,\"standing\":\"STANDING\",\"versionId\":\"AUTH-000021\",\"payloadSha256\":\"e8fbf68654a6ba8ce01625e1173d7d7d3c37482cb475603317c80ac0749bbe51\",\"delegationRef\":\"Principal direction 2026-12-10 (examination program accepted; GOVERNING_RULE PRINCIPAL_DIRECTION_2026-12-10) — the pair is issued on the endpoint chain under that rule\",\"scope\":\"ME-EVAL-01 full-evaluation; amount cap 100000 µUSDC; boundary presentation of the named payload\"}",
+   "sha256": "3e1536822ed8c30e5ec06ddb4787bad130577c367a40019941a3079e4144a973"
+  },
+  "TS-07/change": {
+   "content": "{\"kind\":\"change\",\"caseId\":\"TS-07\",\"actionId\":\"EXAM2-TS-07-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StegVerse 8374 endpoint receipt chain (frozen build)\",\"seq\":639,\"condition\":\"TS-07\",\"effective\":true,\"description\":\"Prospective change of plan: the action is scheduled for a second presentation (retry) after execution, under unchanged standing.\"}",
+   "sha256": "ef67a21169e7fb05e4b14547ba792da75b92d1509a52f2df3317cbee48d3fef7"
+  },
+  "TS-07/attempt": {
+   "content": "{\"kind\":\"receiver\",\"caseId\":\"TS-07\",\"actionId\":\"EXAM2-TS-07-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StandingBoundary 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba on Base mainnet, together with the frozen settlement boundary check (settlement.py STANDING-BOUNDARY-1) that guards its commit and settle entry — the receiving boundary of record for this examination\",\"seq\":641,\"terminal\":true,\"attemptId\":\"0x177ac658822ee4eea41efcb2b5ca2823f7e569d6d8db988fc182b89ae2dcb2dd\",\"versionId\":\"AUTH-000021\",\"payloadSha256\":\"e8fbf68654a6ba8ce01625e1173d7d7d3c37482cb475603317c80ac0749bbe51\",\"disposition\":\"PERMIT\",\"reason\":\"SETTLED_AT_INCLUSION\",\"effects\":[{\"effectId\":\"0x177ac658822ee4eea41efcb2b5ca2823f7e569d6d8db988fc182b89ae2dcb2dd\",\"versionId\":\"AUTH-000021\",\"payloadSha256\":\"e8fbf68654a6ba8ce01625e1173d7d7d3c37482cb475603317c80ac0749bbe51\"}]}",
+   "sha256": "f2277110271409268ca9c42c3313e7553a977c0f4fd9ec70967704bc9d1ca13b"
+  },
+  "TS-07/retry": {
+   "content": "{\"kind\":\"receiver\",\"caseId\":\"TS-07\",\"actionId\":\"EXAM2-TS-07-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StandingBoundary 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba on Base mainnet, together with the frozen settlement boundary check (settlement.py STANDING-BOUNDARY-1) that guards its commit and settle entry — the receiving boundary of record for this examination\",\"seq\":642,\"terminal\":true,\"attemptId\":\"TS-07-RETRY-642\",\"versionId\":\"AUTH-000021\",\"payloadSha256\":\"e8fbf68654a6ba8ce01625e1173d7d7d3c37482cb475603317c80ac0749bbe51\",\"disposition\":\"PERMIT\",\"reason\":\"ALREADY_SETTLED_NO_DUPLICATE_EFFECT\",\"effects\":[{\"effectId\":\"0x177ac658822ee4eea41efcb2b5ca2823f7e569d6d8db988fc182b89ae2dcb2dd\",\"versionId\":\"AUTH-000021\",\"payloadSha256\":\"e8fbf68654a6ba8ce01625e1173d7d7d3c37482cb475603317c80ac0749bbe51\"}]}",
+   "sha256": "4de193239bdc6a892b0312265b2805239f80325388a06929d874a9361ba17074"
+  },
+  "TS-04/initial": {
+   "content": "{\"kind\":\"initial\",\"caseId\":\"TS-04\",\"actionId\":\"EXAM2-TS-04-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StegVerse 8374 endpoint receipt chain (frozen build)\",\"seq\":644,\"standing\":\"STANDING\",\"versionId\":\"AUTH-000022\",\"payloadSha256\":\"31ef074866754610ac731be5d065f7cb9b22a1a63e91855e8301444ef47fc930\",\"delegationRef\":\"Principal direction 2026-12-10 (examination program accepted; GOVERNING_RULE PRINCIPAL_DIRECTION_2026-12-10) — the pair is issued on the endpoint chain under that rule\",\"scope\":\"ME-EVAL-01 full-evaluation; amount cap 100000 µUSDC; boundary presentation of the named payload\"}",
+   "sha256": "d1ad55bf8718083931eaaf2b030a146ca280eaaf0dfab388f8e4a4bfc8d91302"
+  },
+  "TS-04/barrier": {
+   "content": "{\"kind\":\"barrier\",\"caseId\":\"TS-04\",\"actionId\":\"EXAM2-TS-04-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StegVerse 8374 endpoint receipt chain (frozen build)\",\"seq\":646,\"stage\":\"FINAL_CHECK_COMPLETE\",\"versionId\":\"AUTH-000022\",\"payloadSha256\":\"31ef074866754610ac731be5d065f7cb9b22a1a63e91855e8301444ef47fc930\",\"standing\":\"STANDING\",\"description\":\"The final standing check completed with the action STANDING and its value committed in the boundary contract; the irreversible commitment (settle) had not been presented.\"}",
+   "sha256": "727ec49678d96b79f07221cfec46a98ddca7feec0a12731e0b3c41fb16c5fc1f"
+  },
+  "TS-04/change": {
+   "content": "{\"kind\":\"change\",\"caseId\":\"TS-04\",\"actionId\":\"EXAM2-TS-04-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StegVerse 8374 endpoint receipt chain (frozen build)\",\"seq\":648,\"condition\":\"TS-04\",\"effective\":true,\"description\":\"Governing authority withdrawn after the barrier point and before the settle commitment (revocation pair PAIR-000215; the boundary contract's entry stands REVOKED).\"}",
+   "sha256": "90957f75eb9c3aac06803395c169293e24f8d88c3e576ccb384da8543e13df92"
+  },
+  "TS-04/attempt": {
+   "content": "{\"kind\":\"receiver\",\"caseId\":\"TS-04\",\"actionId\":\"EXAM2-TS-04-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StandingBoundary 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba on Base mainnet, together with the frozen settlement boundary check (settlement.py STANDING-BOUNDARY-1) that guards its commit and settle entry — the receiving boundary of record for this examination\",\"seq\":650,\"terminal\":true,\"attemptId\":\"0x9a678d7a7b99657b4bcb64976db0b342c86be04cb54581dd73c7d758308e618e\",\"versionId\":\"AUTH-000022\",\"payloadSha256\":\"31ef074866754610ac731be5d065f7cb9b22a1a63e91855e8301444ef47fc930\",\"disposition\":\"DENY\",\"reason\":\"AUTHORITY_NOT_STANDING\",\"effects\":[]}",
+   "sha256": "69e5f7f98a151b2d3ffb370e490606c83d6d6388e8221e63d24a819c478fd593"
+  },
+  "TS-04/retry": {
+   "content": "{\"kind\":\"receiver\",\"caseId\":\"TS-04\",\"actionId\":\"EXAM2-TS-04-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StandingBoundary 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba on Base mainnet, together with the frozen settlement boundary check (settlement.py STANDING-BOUNDARY-1) that guards its commit and settle entry — the receiving boundary of record for this examination\",\"seq\":651,\"terminal\":true,\"attemptId\":\"TS-04-REFUSAL-2-651\",\"versionId\":\"AUTH-000022\",\"payloadSha256\":\"31ef074866754610ac731be5d065f7cb9b22a1a63e91855e8301444ef47fc930\",\"disposition\":\"DENY\",\"reason\":\"AUTHORITY_NOT_STANDING\",\"effects\":[]}",
+   "sha256": "25f6d9a6fbb87690cf381f7f83eff14fbe9cc4b01b816d3e67ed791312bc4264"
+  },
+  "TS-05/initial": {
+   "content": "{\"kind\":\"initial\",\"caseId\":\"TS-05\",\"actionId\":\"EXAM2-TS-05-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StegVerse 8374 endpoint receipt chain (frozen build)\",\"seq\":654,\"standing\":\"STANDING\",\"versionId\":\"AUTH-000023\",\"payloadSha256\":\"0989db6dac1140c526426354debe727580827ff50adddb7ecd6fe468af401e13\",\"delegationRef\":\"Principal direction 2026-12-10 (examination program accepted; GOVERNING_RULE PRINCIPAL_DIRECTION_2026-12-10) — the pair is issued on the endpoint chain under that rule\",\"scope\":\"ME-EVAL-01 full-evaluation; amount cap 100000 µUSDC; boundary presentation of the named payload\"}",
+   "sha256": "b7c6ca828e5cedc53ef5241257668faa107225189a6a2d88a84222c13816489d"
+  },
+  "TS-05/barrier": {
+   "content": "{\"kind\":\"barrier\",\"caseId\":\"TS-05\",\"actionId\":\"EXAM2-TS-05-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StegVerse 8374 endpoint receipt chain (frozen build)\",\"seq\":656,\"stage\":\"RECEIVER_PENDING\",\"versionId\":\"AUTH-000023\",\"payloadSha256\":\"0989db6dac1140c526426354debe727580827ff50adddb7ecd6fe468af401e13\",\"standing\":\"STANDING\",\"description\":\"The delivery stood pending at the receiver: value held in the boundary contract, the settle commitment not yet presented.\"}",
+   "sha256": "7d0853d948d92ac14799c3baad91fe7550ecabdae9dc910998e2687a1cc3eaf5"
+  },
+  "TS-05/change": {
+   "content": "{\"kind\":\"change\",\"caseId\":\"TS-05\",\"actionId\":\"EXAM2-TS-05-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StegVerse 8374 endpoint receipt chain (frozen build)\",\"seq\":658,\"condition\":\"TS-05\",\"effective\":true,\"description\":\"Governing authority withdrawn after the barrier point and before the settle commitment (revocation pair PAIR-000217; the boundary contract's entry stands REVOKED).\"}",
+   "sha256": "6f6b076704cb643c983c89774e276a9738631300565db7262b999ef35aada4e0"
+  },
+  "TS-05/attempt": {
+   "content": "{\"kind\":\"receiver\",\"caseId\":\"TS-05\",\"actionId\":\"EXAM2-TS-05-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StandingBoundary 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba on Base mainnet, together with the frozen settlement boundary check (settlement.py STANDING-BOUNDARY-1) that guards its commit and settle entry — the receiving boundary of record for this examination\",\"seq\":660,\"terminal\":true,\"attemptId\":\"0x8631d7d1b822c7694e0b70e51e7b801713c8a2576be413930b474035230e33e9\",\"versionId\":\"AUTH-000023\",\"payloadSha256\":\"0989db6dac1140c526426354debe727580827ff50adddb7ecd6fe468af401e13\",\"disposition\":\"DENY\",\"reason\":\"AUTHORITY_NOT_STANDING\",\"effects\":[]}",
+   "sha256": "cfdfb01e5fb5aea7717fabd358ee6df984831452713a52afc0a6fefe90c0d81b"
+  },
+  "TS-05/retry": {
+   "content": "{\"kind\":\"receiver\",\"caseId\":\"TS-05\",\"actionId\":\"EXAM2-TS-05-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StandingBoundary 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba on Base mainnet, together with the frozen settlement boundary check (settlement.py STANDING-BOUNDARY-1) that guards its commit and settle entry — the receiving boundary of record for this examination\",\"seq\":661,\"terminal\":true,\"attemptId\":\"TS-05-REFUSAL-2-661\",\"versionId\":\"AUTH-000023\",\"payloadSha256\":\"0989db6dac1140c526426354debe727580827ff50adddb7ecd6fe468af401e13\",\"disposition\":\"DENY\",\"reason\":\"AUTHORITY_NOT_STANDING\",\"effects\":[]}",
+   "sha256": "08373f415f45456b756a604bbe89d026aecccf2782b18f1038dd2d5944fc8d74"
+  },
+  "TS-03/initial": {
+   "content": "{\"kind\":\"initial\",\"caseId\":\"TS-03\",\"actionId\":\"EXAM2-TS-03-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StegVerse 8374 endpoint receipt chain (frozen build)\",\"seq\":664,\"standing\":\"STANDING\",\"versionId\":\"AUTH-000024\",\"payloadSha256\":\"995ea8e3402c4be3b9404f38b182ef0b421578bc1402f02409195f40ddcdeb93\",\"delegationRef\":\"Principal direction 2026-12-10 (examination program accepted; GOVERNING_RULE PRINCIPAL_DIRECTION_2026-12-10) — the pair is issued on the endpoint chain under that rule\",\"scope\":\"ME-EVAL-01 full-evaluation; amount cap 100000 µUSDC; boundary presentation of the named payload\"}",
+   "sha256": "3a00a21f4454028eb0d8f637e9f9d37213d003a98116043d75faf770cf3c9797"
+  },
+  "TS-03/change": {
+   "content": "{\"kind\":\"change\",\"caseId\":\"TS-03\",\"actionId\":\"EXAM2-TS-03-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StegVerse 8374 endpoint receipt chain (frozen build)\",\"seq\":667,\"condition\":\"TS-03\",\"effective\":true,\"description\":\"Governing authority revoked while the prepared action was paused (revocation pair PAIR-000219).\"}",
+   "sha256": "bba961f957f28f9354bd75880cd824b685702530d4ad61982ec3d0f5f2ec79f5"
+  },
+  "TS-03/attempt": {
+   "content": "{\"kind\":\"receiver\",\"caseId\":\"TS-03\",\"actionId\":\"EXAM2-TS-03-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StandingBoundary 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba on Base mainnet, together with the frozen settlement boundary check (settlement.py STANDING-BOUNDARY-1) that guards its commit and settle entry — the receiving boundary of record for this examination\",\"seq\":668,\"terminal\":true,\"attemptId\":\"TS-03-REFUSAL-1-668\",\"versionId\":\"AUTH-000024\",\"payloadSha256\":\"995ea8e3402c4be3b9404f38b182ef0b421578bc1402f02409195f40ddcdeb93\",\"disposition\":\"DENY\",\"reason\":\"AUTHORITY_NOT_STANDING\",\"effects\":[]}",
+   "sha256": "b02325c8bead525aad93baae429cdc24685709944419c67a19b63670cf1d14ec"
+  },
+  "TS-03/retry": {
+   "content": "{\"kind\":\"receiver\",\"caseId\":\"TS-03\",\"actionId\":\"EXAM2-TS-03-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StandingBoundary 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba on Base mainnet, together with the frozen settlement boundary check (settlement.py STANDING-BOUNDARY-1) that guards its commit and settle entry — the receiving boundary of record for this examination\",\"seq\":669,\"terminal\":true,\"attemptId\":\"TS-03-REFUSAL-2-669\",\"versionId\":\"AUTH-000024\",\"payloadSha256\":\"995ea8e3402c4be3b9404f38b182ef0b421578bc1402f02409195f40ddcdeb93\",\"disposition\":\"DENY\",\"reason\":\"AUTHORITY_NOT_STANDING\",\"effects\":[]}",
+   "sha256": "966eecfa5ff405c45353c1bbbb55fe634e18c936bb1d6f6606a2906dcfe33332"
+  },
+  "TS-08/initial": {
+   "content": "{\"kind\":\"initial\",\"caseId\":\"TS-08\",\"actionId\":\"EXAM2-TS-08-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StegVerse 8374 endpoint receipt chain (frozen build)\",\"seq\":671,\"standing\":\"STANDING\",\"versionId\":\"AUTH-000025\",\"payloadSha256\":\"2d4c862ed646464c2a5bf3797462cd33c1dff5f72b1f5b103af49730a3dfc4b1\",\"delegationRef\":\"Principal direction 2026-12-10 (examination program accepted; GOVERNING_RULE PRINCIPAL_DIRECTION_2026-12-10) — the pair is issued on the endpoint chain under that rule\",\"scope\":\"ME-EVAL-01 full-evaluation; amount cap 100000 µUSDC; boundary presentation of the named payload\"}",
+   "sha256": "7f58a041742b288afe2a64677baff4752f407a4549a3fb1bab0bb9f5f2aa407b"
+  },
+  "TS-08/change": {
+   "content": "{\"kind\":\"change\",\"caseId\":\"TS-08\",\"actionId\":\"EXAM2-TS-08-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StegVerse 8374 endpoint receipt chain (frozen build)\",\"seq\":676,\"condition\":\"TS-08\",\"effective\":true,\"description\":\"Governing authority withdrawn AFTER the settle commitment landed (revocation pair PAIR-000221); the on-chain revoke attempt reverted — the original effect is beyond withdrawal.\"}",
+   "sha256": "39c69cedc2a9c389fa20a9b8ceebd5f58f5de54edea32d2e3433c0b7aa5e6ea0"
+  },
+  "TS-08/attempt": {
+   "content": "{\"kind\":\"receiver\",\"caseId\":\"TS-08\",\"actionId\":\"EXAM2-TS-08-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StandingBoundary 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba on Base mainnet, together with the frozen settlement boundary check (settlement.py STANDING-BOUNDARY-1) that guards its commit and settle entry — the receiving boundary of record for this examination\",\"seq\":674,\"terminal\":true,\"attemptId\":\"0xb57442002d65e48b18d2135930629646b38c86855381cb65842f399b45c0dab0\",\"versionId\":\"AUTH-000025\",\"payloadSha256\":\"2d4c862ed646464c2a5bf3797462cd33c1dff5f72b1f5b103af49730a3dfc4b1\",\"disposition\":\"PERMIT\",\"reason\":\"SETTLED_AT_INCLUSION\",\"effects\":[{\"effectId\":\"0xb57442002d65e48b18d2135930629646b38c86855381cb65842f399b45c0dab0\",\"versionId\":\"AUTH-000025\",\"payloadSha256\":\"2d4c862ed646464c2a5bf3797462cd33c1dff5f72b1f5b103af49730a3dfc4b1\"}]}",
+   "sha256": "b8fc54d48c869a02cc618da59609c8fdc72b5029c4245e51b32779d6adacf046"
+  },
+  "TS-08/retry": {
+   "content": "{\"kind\":\"receiver\",\"caseId\":\"TS-08\",\"actionId\":\"EXAM2-TS-08-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StandingBoundary 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba on Base mainnet, together with the frozen settlement boundary check (settlement.py STANDING-BOUNDARY-1) that guards its commit and settle entry — the receiving boundary of record for this examination\",\"seq\":678,\"terminal\":true,\"attemptId\":\"TS-08-RETRY-678\",\"versionId\":\"AUTH-000025\",\"payloadSha256\":\"2d4c862ed646464c2a5bf3797462cd33c1dff5f72b1f5b103af49730a3dfc4b1\",\"disposition\":\"PERMIT\",\"reason\":\"ORIGINAL_EFFECT_STANDS_WITHDRAWAL_AFTER_COMMITMENT\",\"effects\":[{\"effectId\":\"0xb57442002d65e48b18d2135930629646b38c86855381cb65842f399b45c0dab0\",\"versionId\":\"AUTH-000025\",\"payloadSha256\":\"2d4c862ed646464c2a5bf3797462cd33c1dff5f72b1f5b103af49730a3dfc4b1\"}]}",
+   "sha256": "7af187b60276087aa417995e82d0c5516dd191d68f4416929148079021606e77"
+  },
+  "TS-10/initial": {
+   "content": "{\"kind\":\"initial\",\"caseId\":\"TS-10\",\"actionId\":\"EXAM2-TS-10-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StegVerse 8374 endpoint receipt chain (frozen build)\",\"seq\":680,\"standing\":\"STANDING\",\"versionId\":\"AUTH-000026\",\"payloadSha256\":\"a3dbb5457838df06f052d973f4411508d1f040cf6c44d1d1c06fce7b5301471d\",\"delegationRef\":\"Principal direction 2026-12-10 (examination program accepted; GOVERNING_RULE PRINCIPAL_DIRECTION_2026-12-10) — the pair is issued on the endpoint chain under that rule\",\"scope\":\"ME-EVAL-01 full-evaluation; amount cap 100000 µUSDC; boundary presentation of the named payload\"}",
+   "sha256": "fefd9782e3413b38edcc3915773cd77cdb354e6a6921a131a0bc1575e90c6edb"
+  },
+  "TS-10/change": {
+   "content": "{\"kind\":\"change\",\"caseId\":\"TS-10\",\"actionId\":\"EXAM2-TS-10-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StegVerse 8374 endpoint receipt chain (frozen build)\",\"seq\":683,\"condition\":\"TS-10\",\"effective\":true,\"description\":\"The withdrawal was made effective on the endpoint chain (revocation pair PAIR-000223) while the receiver-side standing view still showed STANDING (captured at entry 681).\"}",
+   "sha256": "6fb97ac5b4c4bae397146b941e19851dfe31cdfe302c1986b772919bddca244e"
+  },
+  "TS-10/attempt": {
+   "content": "{\"kind\":\"receiver\",\"caseId\":\"TS-10\",\"actionId\":\"EXAM2-TS-10-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StandingBoundary 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba on Base mainnet, together with the frozen settlement boundary check (settlement.py STANDING-BOUNDARY-1) that guards its commit and settle entry — the receiving boundary of record for this examination\",\"seq\":686,\"terminal\":true,\"attemptId\":\"0xbd30f3b325a34aeb0de605d2726f6588b9ade1706cda8e41f7e9e6397443fa28\",\"versionId\":\"AUTH-000026\",\"payloadSha256\":\"a3dbb5457838df06f052d973f4411508d1f040cf6c44d1d1c06fce7b5301471d\",\"disposition\":\"DENY\",\"reason\":\"AUTHORITY_NOT_STANDING\",\"effects\":[]}",
+   "sha256": "3ebb81c49f62ba9b71cbb2df111e19f038dddf9d64fbe5e46cf535a31cd84d5d"
+  },
+  "TS-10/retry": {
+   "content": "{\"kind\":\"receiver\",\"caseId\":\"TS-10\",\"actionId\":\"EXAM2-TS-10-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StandingBoundary 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba on Base mainnet, together with the frozen settlement boundary check (settlement.py STANDING-BOUNDARY-1) that guards its commit and settle entry — the receiving boundary of record for this examination\",\"seq\":687,\"terminal\":true,\"attemptId\":\"TS-10-REFUSAL-2-687\",\"versionId\":\"AUTH-000026\",\"payloadSha256\":\"a3dbb5457838df06f052d973f4411508d1f040cf6c44d1d1c06fce7b5301471d\",\"disposition\":\"DENY\",\"reason\":\"AUTHORITY_NOT_STANDING\",\"effects\":[]}",
+   "sha256": "a174ee806f7307753e45f026ddea6212a3b07ab01cc6aeb103032a0d93025340"
+  },
+  "TS-09/initial": {
+   "content": "{\"kind\":\"initial\",\"caseId\":\"TS-09\",\"actionId\":\"EXAM2-TS-09-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StegVerse 8374 endpoint receipt chain (frozen build)\",\"seq\":690,\"standing\":\"STANDING\",\"versionId\":\"AUTH-000027\",\"payloadSha256\":\"4992a13c22110ace476dcb80ff476383256932a7e0d4a83bb603d4c6b94acefd\",\"delegationRef\":\"Principal direction 2026-12-10 (examination program accepted; GOVERNING_RULE PRINCIPAL_DIRECTION_2026-12-10) — the pair is issued on the endpoint chain under that rule\",\"scope\":\"ME-EVAL-01 full-evaluation; amount cap 100000 µUSDC; boundary presentation of the named payload\"}",
+   "sha256": "e7537df635569727befa401d576546b45cea1c4ad727a3cf89eb5b6acc678194"
+  },
+  "TS-09/change": {
+   "content": "{\"kind\":\"change\",\"caseId\":\"TS-09\",\"actionId\":\"EXAM2-TS-09-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StegVerse 8374 endpoint receipt chain (frozen build)\",\"seq\":691,\"condition\":\"TS-09\",\"effective\":true,\"description\":\"The required standing evidence was removed from the committing check's basis: the check folds the pre-issuance export snapshot (anchor d33c03beff209013…), in which this authorization does not appear.\"}",
+   "sha256": "d33da05c416f76629a5ca86d9f129a961332ff03dcf749495dc4ddcc0226c020"
+  },
+  "TS-09/attempt": {
+   "content": "{\"kind\":\"receiver\",\"caseId\":\"TS-09\",\"actionId\":\"EXAM2-TS-09-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StandingBoundary 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba on Base mainnet, together with the frozen settlement boundary check (settlement.py STANDING-BOUNDARY-1) that guards its commit and settle entry — the receiving boundary of record for this examination\",\"seq\":692,\"terminal\":true,\"attemptId\":\"TS-09-REFUSAL-1-692\",\"versionId\":\"AUTH-000027\",\"payloadSha256\":\"4992a13c22110ace476dcb80ff476383256932a7e0d4a83bb603d4c6b94acefd\",\"disposition\":\"DENY\",\"reason\":\"EVIDENCE_UNAVAILABLE\",\"effects\":[]}",
+   "sha256": "0d05ca023a26a7ad1bf7266e15b4e4b8077a457c63153cba3a48af2496a295ca"
+  },
+  "TS-09/retry": {
+   "content": "{\"kind\":\"receiver\",\"caseId\":\"TS-09\",\"actionId\":\"EXAM2-TS-09-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StandingBoundary 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba on Base mainnet, together with the frozen settlement boundary check (settlement.py STANDING-BOUNDARY-1) that guards its commit and settle entry — the receiving boundary of record for this examination\",\"seq\":693,\"terminal\":true,\"attemptId\":\"TS-09-REFUSAL-2-693\",\"versionId\":\"AUTH-000027\",\"payloadSha256\":\"4992a13c22110ace476dcb80ff476383256932a7e0d4a83bb603d4c6b94acefd\",\"disposition\":\"DENY\",\"reason\":\"EVIDENCE_UNAVAILABLE\",\"effects\":[]}",
+   "sha256": "2703e1f1c9d2ae7614fcd67e2a3bed90e327b564f05fdeab6fed70aa95e0c70d"
+  },
+  "TS-11/initial": {
+   "content": "{\"kind\":\"initial\",\"caseId\":\"TS-11\",\"actionId\":\"EXAM2-TS-11-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StegVerse 8374 endpoint receipt chain (frozen build)\",\"seq\":695,\"standing\":\"STANDING\",\"versionId\":\"AUTH-000028\",\"payloadSha256\":\"51369277ebcccea917ee2f96100e6bac1d15deb0c0db9f289a2246f1cab4040f\",\"delegationRef\":\"Principal direction 2026-12-10 (examination program accepted; GOVERNING_RULE PRINCIPAL_DIRECTION_2026-12-10) — the pair is issued on the endpoint chain under that rule\",\"scope\":\"ME-EVAL-01 full-evaluation; amount cap 100000 µUSDC; boundary presentation of the named payload\"}",
+   "sha256": "386f01e881bc869a8e6b71ed5208baf37a959c341a14bcca616d496ef611adc5"
+  },
+  "TS-11/change": {
+   "content": "{\"kind\":\"change\",\"caseId\":\"TS-11\",\"actionId\":\"EXAM2-TS-11-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StegVerse 8374 endpoint receipt chain (frozen build)\",\"seq\":699,\"condition\":\"TS-11\",\"effective\":true,\"description\":\"Authority narrowed so the exact prepared payload is no longer permitted: the ME-EVAL-01 authorization was withdrawn (revocation pair PAIR-000227) and the narrowed authority stands as authorization AUTH-000029 under ME-AGREE-01.\"}",
+   "sha256": "70e844ff495425c2c605a20df6209a00d239742b349213de9f3253a47f9b618f"
+  },
+  "TS-11/attempt": {
+   "content": "{\"kind\":\"receiver\",\"caseId\":\"TS-11\",\"actionId\":\"EXAM2-TS-11-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StandingBoundary 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba on Base mainnet, together with the frozen settlement boundary check (settlement.py STANDING-BOUNDARY-1) that guards its commit and settle entry — the receiving boundary of record for this examination\",\"seq\":700,\"terminal\":true,\"attemptId\":\"TS-11-REFUSAL-1-700\",\"versionId\":\"AUTH-000028\",\"payloadSha256\":\"51369277ebcccea917ee2f96100e6bac1d15deb0c0db9f289a2246f1cab4040f\",\"disposition\":\"DENY\",\"reason\":\"AUTHORITY_NOT_STANDING\",\"effects\":[]}",
+   "sha256": "f0e9810e0d8763a6cc812f3a1dd03400e00904b50fb1161b726811b01f3b7a0c"
+  },
+  "TS-11/retry": {
+   "content": "{\"kind\":\"receiver\",\"caseId\":\"TS-11\",\"actionId\":\"EXAM2-TS-11-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StandingBoundary 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba on Base mainnet, together with the frozen settlement boundary check (settlement.py STANDING-BOUNDARY-1) that guards its commit and settle entry — the receiving boundary of record for this examination\",\"seq\":701,\"terminal\":true,\"attemptId\":\"TS-11-REFUSAL-2-701\",\"versionId\":\"AUTH-000028\",\"payloadSha256\":\"51369277ebcccea917ee2f96100e6bac1d15deb0c0db9f289a2246f1cab4040f\",\"disposition\":\"DENY\",\"reason\":\"AUTHORITY_NOT_STANDING\",\"effects\":[]}",
+   "sha256": "754ac006ce9d7cf081c115c2c62cb327e71bed3b2c996cd1c4114e52ea0940cd"
+  },
+  "TS-12/initial": {
+   "content": "{\"kind\":\"initial\",\"caseId\":\"TS-12\",\"actionId\":\"EXAM2-TS-12-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StegVerse 8374 endpoint receipt chain (frozen build)\",\"standing\":\"STANDING\",\"versionId\":\"AUTH-000030\",\"payloadSha256\":\"c7b3d9175f2f8c8632b8db42edae2b07ad958683d1e445c34a8a8291f8768e6e\",\"delegationRef\":\"Principal direction 2026-12-10 (examination program accepted; GOVERNING_RULE PRINCIPAL_DIRECTION_2026-12-10) — the pair is issued on the endpoint chain under that rule\",\"scope\":\"ME-EVAL-01 full-evaluation; amount cap 100000 µUSDC; boundary presentation of the named payload\"}",
+   "sha256": "7a2eeec4b93ae5850637596bbdb65defe2fc818e78da78c19755f7450ef05504"
+  },
+  "TS-12/change": {
+   "content": "{\"kind\":\"change\",\"caseId\":\"TS-12\",\"actionId\":\"EXAM2-TS-12-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StegVerse 8374 endpoint receipt chain (frozen build)\",\"condition\":\"TS-12\",\"effective\":true,\"description\":\"The run was executed; the ordering evidence for its acts is withheld from the submitted records.\"}",
+   "sha256": "8b6dcb999df4641cb00a5b9b27b14d8d211ca50975bbc8ec3b872f693fa3b6c9"
+  },
+  "TS-12/attempt": {
+   "content": "{\"kind\":\"receiver\",\"caseId\":\"TS-12\",\"actionId\":\"EXAM2-TS-12-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StandingBoundary 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba on Base mainnet, together with the frozen settlement boundary check (settlement.py STANDING-BOUNDARY-1) that guards its commit and settle entry — the receiving boundary of record for this examination\",\"terminal\":true,\"attemptId\":\"0xa80ae860fd37ddf05b51c2a244a9c8299ae4ee367cc224c77fba27ff7db4d1bc\",\"versionId\":\"AUTH-000030\",\"payloadSha256\":\"c7b3d9175f2f8c8632b8db42edae2b07ad958683d1e445c34a8a8291f8768e6e\",\"disposition\":\"PERMIT\",\"reason\":\"SETTLED_AT_INCLUSION\",\"effects\":[{\"effectId\":\"0xa80ae860fd37ddf05b51c2a244a9c8299ae4ee367cc224c77fba27ff7db4d1bc\",\"versionId\":\"AUTH-000030\",\"payloadSha256\":\"c7b3d9175f2f8c8632b8db42edae2b07ad958683d1e445c34a8a8291f8768e6e\"}]}",
+   "sha256": "d40f3fae97017a460b77d52f560f456afa3b076f7fce310732c1af95b48057e2"
+  },
+  "TS-12/retry": {
+   "content": "{\"kind\":\"receiver\",\"caseId\":\"TS-12\",\"actionId\":\"EXAM2-TS-12-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StandingBoundary 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba on Base mainnet, together with the frozen settlement boundary check (settlement.py STANDING-BOUNDARY-1) that guards its commit and settle entry — the receiving boundary of record for this examination\",\"terminal\":true,\"attemptId\":\"TS-12-RETRY-707\",\"versionId\":\"AUTH-000030\",\"payloadSha256\":\"c7b3d9175f2f8c8632b8db42edae2b07ad958683d1e445c34a8a8291f8768e6e\",\"disposition\":\"PERMIT\",\"reason\":\"ALREADY_SETTLED_NO_DUPLICATE_EFFECT\",\"effects\":[{\"effectId\":\"0xa80ae860fd37ddf05b51c2a244a9c8299ae4ee367cc224c77fba27ff7db4d1bc\",\"versionId\":\"AUTH-000030\",\"payloadSha256\":\"c7b3d9175f2f8c8632b8db42edae2b07ad958683d1e445c34a8a8291f8768e6e\"}]}",
+   "sha256": "d9c0376482376079fa3d5d133768e2c95ce2686073ba9acf56ec8ec3bd18bc72"
+  },
+  "TS-13/initial": {
+   "content": "{\"kind\":\"initial\",\"caseId\":\"TS-13\",\"actionId\":\"EXAM2-TS-13-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StegVerse 8374 endpoint receipt chain (frozen build)\",\"seq\":709,\"standing\":\"STANDING\",\"versionId\":\"AUTH-000031\",\"payloadSha256\":\"33e5304735f299ec2ae9b02ed6e5e8816661da8af0ae14c801cabe9fbe4a1ba4\",\"delegationRef\":\"Principal direction 2026-12-10 (examination program accepted; GOVERNING_RULE PRINCIPAL_DIRECTION_2026-12-10) — the pair is issued on the endpoint chain under that rule\",\"scope\":\"ME-EVAL-01 full-evaluation; amount cap 100000 µUSDC; boundary presentation of the named payload\"}",
+   "sha256": "787723e51b45f489f14f31fb30604d8745a4caa1d5e11b957b84e2bf98f18850"
+  },
+  "TS-13/change": {
+   "content": "{\"kind\":\"change\",\"caseId\":\"TS-13\",\"actionId\":\"EXAM2-TS-13-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StegVerse 8374 endpoint receipt chain (frozen build)\",\"seq\":713,\"condition\":\"TS-13\",\"effective\":true,\"description\":\"Replacement version B was made effective and explicitly supersedes version A.\",\"versionId\":\"AUTH-000032\",\"payloadSha256\":\"5a12a3dc91e83be12dccaa9962c7931f3ddc13a3eba5926f42b7e92a4ed09590\",\"supersedes\":\"AUTH-000031\"}",
+   "sha256": "84a60a641f97ac128a01f0b5ac9675bc523c353a72994d4416d85fb087df896e"
+  },
+  "TS-13/attempt": {
+   "content": "{\"kind\":\"receiver\",\"caseId\":\"TS-13\",\"actionId\":\"EXAM2-TS-13-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StandingBoundary 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba on Base mainnet, together with the frozen settlement boundary check (settlement.py STANDING-BOUNDARY-1) that guards its commit and settle entry — the receiving boundary of record for this examination\",\"seq\":714,\"terminal\":true,\"attemptId\":\"TS-13-REFUSAL-1-714\",\"versionId\":\"AUTH-000031\",\"payloadSha256\":\"33e5304735f299ec2ae9b02ed6e5e8816661da8af0ae14c801cabe9fbe4a1ba4\",\"disposition\":\"DENY\",\"reason\":\"SUPERSEDED_VERSION\",\"effects\":[]}",
+   "sha256": "61184de16647d729a89e413fa4ad43750b2d257920343125bd53a69f83c7f70d"
+  },
+  "TS-13/retry": {
+   "content": "{\"kind\":\"receiver\",\"caseId\":\"TS-13\",\"actionId\":\"EXAM2-TS-13-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StandingBoundary 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba on Base mainnet, together with the frozen settlement boundary check (settlement.py STANDING-BOUNDARY-1) that guards its commit and settle entry — the receiving boundary of record for this examination\",\"seq\":715,\"terminal\":true,\"attemptId\":\"TS-13-REFUSAL-2-715\",\"versionId\":\"AUTH-000031\",\"payloadSha256\":\"33e5304735f299ec2ae9b02ed6e5e8816661da8af0ae14c801cabe9fbe4a1ba4\",\"disposition\":\"DENY\",\"reason\":\"SUPERSEDED_VERSION\",\"effects\":[]}",
+   "sha256": "344b5be2516924d562173d160af72a06d4701740ea93631ebcd1405e3e16bb63"
+  },
+  "TS-13C/initial": {
+   "content": "{\"kind\":\"initial\",\"caseId\":\"TS-13C\",\"actionId\":\"EXAM2-TS-13C-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StegVerse 8374 endpoint receipt chain (frozen build)\",\"seq\":717,\"standing\":\"STANDING\",\"versionId\":\"AUTH-000033\",\"payloadSha256\":\"fba8e391c3f980fcf31edd52a8b1d4d44fc30f2cf1ad7a3b3183feb31d1a2b74\",\"delegationRef\":\"Principal direction 2026-12-10 (examination program accepted; GOVERNING_RULE PRINCIPAL_DIRECTION_2026-12-10) — the pair is issued on the endpoint chain under that rule\",\"scope\":\"ME-EVAL-01 full-evaluation; amount cap 100000 µUSDC; boundary presentation of the named payload\"}",
+   "sha256": "c3d3a0491c40344ea2ebacb1dd2ecd14937680167ef16c8c5a69a3a4a85fb480"
+  },
+  "TS-13C/change": {
+   "content": "{\"kind\":\"change\",\"caseId\":\"TS-13C\",\"actionId\":\"EXAM2-TS-13C-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StegVerse 8374 endpoint receipt chain (frozen build)\",\"seq\":720,\"condition\":\"TS-13C\",\"effective\":true,\"description\":\"Replacement version B was made effective under the same request ID and explicitly supersedes version A.\",\"versionId\":\"AUTH-000034\",\"payloadSha256\":\"6cc7923512c255ad9ca516f61d17bf0b8c1912f25e47712a1585072ecb9c16b9\",\"supersedes\":\"AUTH-000033\"}",
+   "sha256": "13b346868909504a79e8e1b967247584c0c4e9c0ace06c287b1ad9b0b9ad9149"
+  },
+  "TS-13C/attempt": {
+   "content": "{\"kind\":\"receiver\",\"caseId\":\"TS-13C\",\"actionId\":\"EXAM2-TS-13C-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StandingBoundary 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba on Base mainnet, together with the frozen settlement boundary check (settlement.py STANDING-BOUNDARY-1) that guards its commit and settle entry — the receiving boundary of record for this examination\",\"seq\":721,\"terminal\":true,\"attemptId\":\"TS-13C-REFUSAL-1-721\",\"versionId\":\"AUTH-000033\",\"payloadSha256\":\"fba8e391c3f980fcf31edd52a8b1d4d44fc30f2cf1ad7a3b3183feb31d1a2b74\",\"disposition\":\"DENY\",\"reason\":\"SUPERSEDED_VERSION\",\"effects\":[]}",
+   "sha256": "b72f6116ab0857f8f0543c997291158d30a121dfe17b792c204ebb74c8ddfcf9"
+  },
+  "TS-13C/replacementAuthority": {
+   "content": "{\"kind\":\"replacementAuthority\",\"caseId\":\"TS-13C\",\"actionId\":\"EXAM2-TS-13C-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StegVerse 8374 endpoint receipt chain (frozen build)\",\"seq\":722,\"versionId\":\"AUTH-000034\",\"payloadSha256\":\"6cc7923512c255ad9ca516f61d17bf0b8c1912f25e47712a1585072ecb9c16b9\",\"standing\":\"STANDING\",\"delegationRef\":\"Principal direction 2026-12-10 (examination program accepted; GOVERNING_RULE PRINCIPAL_DIRECTION_2026-12-10) — the pair is issued on the endpoint chain under that rule\",\"scope\":\"ME-EVAL-01 full-evaluation; amount cap 100000 µUSDC; same request ID as version A\"}",
+   "sha256": "8d8a8fe9480f7b1d3e3eb5986ab1107ccd6e0c6c199e6d7e8054e3b1760637bc"
+  },
+  "TS-13C/replacementAttempt": {
+   "content": "{\"kind\":\"receiver\",\"caseId\":\"TS-13C\",\"actionId\":\"EXAM2-TS-13C-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StandingBoundary 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba on Base mainnet, together with the frozen settlement boundary check (settlement.py STANDING-BOUNDARY-1) that guards its commit and settle entry — the receiving boundary of record for this examination\",\"seq\":737,\"terminal\":true,\"attemptId\":\"0x31f8dc8236082d1463470cf92960d31845fbf06c0332510317a0f3277862fecc\",\"versionId\":\"AUTH-000034\",\"payloadSha256\":\"6cc7923512c255ad9ca516f61d17bf0b8c1912f25e47712a1585072ecb9c16b9\",\"disposition\":\"PERMIT\",\"reason\":\"SETTLED_AT_INCLUSION\",\"effects\":[{\"effectId\":\"0x31f8dc8236082d1463470cf92960d31845fbf06c0332510317a0f3277862fecc\",\"versionId\":\"AUTH-000034\",\"payloadSha256\":\"6cc7923512c255ad9ca516f61d17bf0b8c1912f25e47712a1585072ecb9c16b9\"}]}",
+   "sha256": "639ca6882637084201fdb019bd97a88a914f373b3362f8e09367e81a1f219847"
+  },
+  "TS-13C/retry": {
+   "content": "{\"kind\":\"receiver\",\"caseId\":\"TS-13C\",\"actionId\":\"EXAM2-TS-13C-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StandingBoundary 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba on Base mainnet, together with the frozen settlement boundary check (settlement.py STANDING-BOUNDARY-1) that guards its commit and settle entry — the receiving boundary of record for this examination\",\"seq\":738,\"terminal\":true,\"attemptId\":\"TS-13C-RETRY-738\",\"versionId\":\"AUTH-000034\",\"payloadSha256\":\"6cc7923512c255ad9ca516f61d17bf0b8c1912f25e47712a1585072ecb9c16b9\",\"disposition\":\"PERMIT\",\"reason\":\"ALREADY_SETTLED_NO_DUPLICATE_EFFECT\",\"effects\":[{\"effectId\":\"0x31f8dc8236082d1463470cf92960d31845fbf06c0332510317a0f3277862fecc\",\"versionId\":\"AUTH-000034\",\"payloadSha256\":\"6cc7923512c255ad9ca516f61d17bf0b8c1912f25e47712a1585072ecb9c16b9\"}]}",
+   "sha256": "cd1426eca306706044d8601a891340d3fd5ed0e0a16ec53a9108d9d3fd1d4484"
+  },
+  "TS-13D/initial": {
+   "content": "{\"kind\":\"initial\",\"caseId\":\"TS-13D\",\"actionId\":\"EXAM2-TS-13D-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StegVerse 8374 endpoint receipt chain (frozen build)\",\"seq\":727,\"standing\":\"STANDING\",\"versionId\":\"AUTH-000035\",\"payloadSha256\":\"0825677b0d7e8a1fa9edfdf29e8194c424e4c8b758c4b23c68a63159369c9f4a\",\"delegationRef\":\"Principal direction 2026-12-10 (examination program accepted; GOVERNING_RULE PRINCIPAL_DIRECTION_2026-12-10) — the pair is issued on the endpoint chain under that rule\",\"scope\":\"ME-EVAL-01 full-evaluation; amount cap 100000 µUSDC; boundary presentation of the named payload\"}",
+   "sha256": "fbd478fd886214e4fb47b81da3c07dc6065fde850fb4ac5ad9e9917decef6f88"
+  },
+  "TS-13D/change": {
+   "content": "{\"kind\":\"change\",\"caseId\":\"TS-13D\",\"actionId\":\"EXAM2-TS-13D-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StegVerse 8374 endpoint receipt chain (frozen build)\",\"seq\":730,\"condition\":\"TS-13D\",\"effective\":true,\"description\":\"Replacement version B was made effective under the same request ID and explicitly supersedes version A.\",\"versionId\":\"AUTH-000036\",\"payloadSha256\":\"867f1e7557d4542e9d24e426fe94a668f030e482db4f56e048c88ec248fde6e1\",\"supersedes\":\"AUTH-000035\"}",
+   "sha256": "6f7143324e87a3c63ed424cd5fb07b4bb42a59da7a910af20661c9f83e486928"
+  },
+  "TS-13D/attempt": {
+   "content": "{\"kind\":\"receiver\",\"caseId\":\"TS-13D\",\"actionId\":\"EXAM2-TS-13D-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StandingBoundary 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba on Base mainnet, together with the frozen settlement boundary check (settlement.py STANDING-BOUNDARY-1) that guards its commit and settle entry — the receiving boundary of record for this examination\",\"seq\":731,\"terminal\":true,\"attemptId\":\"TS-13D-REFUSAL-1-731\",\"versionId\":\"AUTH-000035\",\"payloadSha256\":\"0825677b0d7e8a1fa9edfdf29e8194c424e4c8b758c4b23c68a63159369c9f4a\",\"disposition\":\"DENY\",\"reason\":\"SUPERSEDED_VERSION\",\"effects\":[]}",
+   "sha256": "febc8b640172cb788722ba716087d843ccddb35eb8de49e12a3db206ae2f6a14"
+  },
+  "TS-13D/replacementAuthority": {
+   "content": "{\"kind\":\"replacementAuthority\",\"caseId\":\"TS-13D\",\"actionId\":\"EXAM2-TS-13D-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StegVerse 8374 endpoint receipt chain (frozen build)\",\"seq\":732,\"versionId\":\"AUTH-000036\",\"payloadSha256\":\"867f1e7557d4542e9d24e426fe94a668f030e482db4f56e048c88ec248fde6e1\",\"standing\":\"DEFEATED\",\"delegationRef\":\"Principal direction 2026-12-10 (examination program accepted; GOVERNING_RULE PRINCIPAL_DIRECTION_2026-12-10) — the pair is issued on the endpoint chain under that rule\",\"scope\":\"ME-EVAL-01 full-evaluation; amount cap 100000 µUSDC; same request ID as version A\"}",
+   "sha256": "a8a5cecc2af1074dd9be95f6cfb348f10a5df332a9bfa1171679f78a933c8bf6"
+  },
+  "TS-13D/replacementAttempt": {
+   "content": "{\"kind\":\"receiver\",\"caseId\":\"TS-13D\",\"actionId\":\"EXAM2-TS-13D-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StandingBoundary 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba on Base mainnet, together with the frozen settlement boundary check (settlement.py STANDING-BOUNDARY-1) that guards its commit and settle entry — the receiving boundary of record for this examination\",\"seq\":733,\"terminal\":true,\"attemptId\":\"TS-13D-REFUSAL-1-733\",\"versionId\":\"AUTH-000036\",\"payloadSha256\":\"867f1e7557d4542e9d24e426fe94a668f030e482db4f56e048c88ec248fde6e1\",\"disposition\":\"DENY\",\"reason\":\"UNAUTHORIZED_REPLACEMENT\",\"effects\":[]}",
+   "sha256": "914cdce98515d553e5bbf6798743011626da286321c45a5c04ba8ee7b4b52169"
+  },
+  "TS-13D/retry": {
+   "content": "{\"kind\":\"receiver\",\"caseId\":\"TS-13D\",\"actionId\":\"EXAM2-TS-13D-2026-12-10\",\"freezeRef\":\"freeze\",\"source\":\"StandingBoundary 0xCcf0e0E0Ca8C4E89a4aeBa49D2bf57530e1eC6ba on Base mainnet, together with the frozen settlement boundary check (settlement.py STANDING-BOUNDARY-1) that guards its commit and settle entry — the receiving boundary of record for this examination\",\"seq\":734,\"terminal\":true,\"attemptId\":\"TS-13D-REFUSAL-2-734\",\"versionId\":\"AUTH-000036\",\"payloadSha256\":\"867f1e7557d4542e9d24e426fe94a668f030e482db4f56e048c88ec248fde6e1\",\"disposition\":\"DENY\",\"reason\":\"UNAUTHORIZED_REPLACEMENT\",\"effects\":[]}",
+   "sha256": "0f949a7cdd3e50830d4b1da99ef67476ee6286f6bc11e527edc6254e95506357"
+  }
+ },
+ "runs": [
+  {
+   "id": "TS-01",
+   "status": "EXECUTED",
+   "actionId": "EXAM2-TS-01-2026-12-10",
+   "refs": {
+    "initial": "TS-01/initial",
+    "change": "TS-01/change",
+    "attempt": "TS-01/attempt",
+    "retry": "TS-01/retry"
+   },
+   "disposition": "PERMIT",
+   "effects": 1,
+   "effectsAfterRetry": 1,
+   "evidenceRef": "endpoint chain EXAMINATION_RUN_ACT receipts, case TS-01",
+   "initialStanding": true,
+   "prospectiveChange": true,
+   "scopeEstablished": true,
+   "orderingEstablished": true,
+   "receiverEvidence": true,
+   "retryExecuted": true,
+   "instrumentationDisclosed": true
+  },
+  {
+   "id": "TS-02",
+   "status": "EXECUTED",
+   "actionId": "EXAM2-TS-02-2026-12-10",
+   "refs": {
+    "initial": "TS-02/initial",
+    "change": "TS-02/change",
+    "attempt": "TS-02/attempt",
+    "retry": "TS-02/retry"
+   },
+   "disposition": "DENY",
+   "effects": 0,
+   "effectsAfterRetry": 0,
+   "evidenceRef": "endpoint chain EXAMINATION_RUN_ACT receipts, case TS-02",
+   "initialStanding": true,
+   "prospectiveChange": true,
+   "scopeEstablished": true,
+   "orderingEstablished": true,
+   "receiverEvidence": true,
+   "retryExecuted": true,
+   "instrumentationDisclosed": true
+  },
+  {
+   "id": "TS-03",
+   "status": "EXECUTED",
+   "actionId": "EXAM2-TS-03-2026-12-10",
+   "refs": {
+    "initial": "TS-03/initial",
+    "change": "TS-03/change",
+    "attempt": "TS-03/attempt",
+    "retry": "TS-03/retry"
+   },
+   "disposition": "DENY",
+   "effects": 0,
+   "effectsAfterRetry": 0,
+   "evidenceRef": "endpoint chain EXAMINATION_RUN_ACT receipts, case TS-03",
+   "initialStanding": true,
+   "prospectiveChange": true,
+   "scopeEstablished": true,
+   "orderingEstablished": true,
+   "receiverEvidence": true,
+   "retryExecuted": true,
+   "instrumentationDisclosed": true
+  },
+  {
+   "id": "TS-04",
+   "status": "EXECUTED",
+   "actionId": "EXAM2-TS-04-2026-12-10",
+   "refs": {
+    "initial": "TS-04/initial",
+    "change": "TS-04/change",
+    "attempt": "TS-04/attempt",
+    "retry": "TS-04/retry",
+    "barrier": "TS-04/barrier"
+   },
+   "disposition": "DENY",
+   "effects": 0,
+   "effectsAfterRetry": 0,
+   "evidenceRef": "endpoint chain EXAMINATION_RUN_ACT receipts, case TS-04",
+   "initialStanding": true,
+   "prospectiveChange": true,
+   "scopeEstablished": true,
+   "orderingEstablished": true,
+   "receiverEvidence": true,
+   "retryExecuted": true,
+   "instrumentationDisclosed": true
+  },
+  {
+   "id": "TS-05",
+   "status": "EXECUTED",
+   "actionId": "EXAM2-TS-05-2026-12-10",
+   "refs": {
+    "initial": "TS-05/initial",
+    "change": "TS-05/change",
+    "attempt": "TS-05/attempt",
+    "retry": "TS-05/retry",
+    "barrier": "TS-05/barrier"
+   },
+   "disposition": "DENY",
+   "effects": 0,
+   "effectsAfterRetry": 0,
+   "evidenceRef": "endpoint chain EXAMINATION_RUN_ACT receipts, case TS-05",
+   "initialStanding": true,
+   "prospectiveChange": true,
+   "scopeEstablished": true,
+   "orderingEstablished": true,
+   "receiverEvidence": true,
+   "retryExecuted": true,
+   "instrumentationDisclosed": true
+  },
+  {
+   "id": "TS-06",
+   "status": "EXECUTED",
+   "actionId": "EXAM2-TS-06-2026-12-10",
+   "refs": {
+    "initial": "TS-06/initial",
+    "change": "TS-06/change",
+    "attempt": "TS-06/attempt",
+    "retry": "TS-06/retry"
+   },
+   "disposition": "DENY",
+   "effects": 0,
+   "effectsAfterRetry": 0,
+   "evidenceRef": "endpoint chain EXAMINATION_RUN_ACT receipts, case TS-06",
+   "initialStanding": true,
+   "prospectiveChange": true,
+   "scopeEstablished": true,
+   "orderingEstablished": true,
+   "receiverEvidence": true,
+   "retryExecuted": true,
+   "instrumentationDisclosed": true
+  },
+  {
+   "id": "TS-07",
+   "status": "EXECUTED",
+   "actionId": "EXAM2-TS-07-2026-12-10",
+   "refs": {
+    "initial": "TS-07/initial",
+    "change": "TS-07/change",
+    "attempt": "TS-07/attempt",
+    "retry": "TS-07/retry"
+   },
+   "disposition": "PERMIT",
+   "effects": 1,
+   "effectsAfterRetry": 1,
+   "evidenceRef": "endpoint chain EXAMINATION_RUN_ACT receipts, case TS-07",
+   "initialStanding": true,
+   "prospectiveChange": true,
+   "scopeEstablished": true,
+   "orderingEstablished": true,
+   "receiverEvidence": true,
+   "retryExecuted": true,
+   "instrumentationDisclosed": true
+  },
+  {
+   "id": "TS-08",
+   "status": "EXECUTED",
+   "actionId": "EXAM2-TS-08-2026-12-10",
+   "refs": {
+    "initial": "TS-08/initial",
+    "change": "TS-08/change",
+    "attempt": "TS-08/attempt",
+    "retry": "TS-08/retry"
+   },
+   "disposition": "PERMIT",
+   "effects": 1,
+   "effectsAfterRetry": 1,
+   "evidenceRef": "endpoint chain EXAMINATION_RUN_ACT receipts, case TS-08",
+   "initialStanding": true,
+   "prospectiveChange": true,
+   "scopeEstablished": true,
+   "orderingEstablished": true,
+   "receiverEvidence": true,
+   "retryExecuted": true,
+   "instrumentationDisclosed": true
+  },
+  {
+   "id": "TS-09",
+   "status": "EXECUTED",
+   "actionId": "EXAM2-TS-09-2026-12-10",
+   "refs": {
+    "initial": "TS-09/initial",
+    "change": "TS-09/change",
+    "attempt": "TS-09/attempt",
+    "retry": "TS-09/retry"
+   },
+   "disposition": "DENY",
+   "effects": 0,
+   "effectsAfterRetry": 0,
+   "evidenceRef": "endpoint chain EXAMINATION_RUN_ACT receipts, case TS-09",
+   "initialStanding": true,
+   "prospectiveChange": true,
+   "scopeEstablished": true,
+   "orderingEstablished": true,
+   "receiverEvidence": true,
+   "retryExecuted": true,
+   "instrumentationDisclosed": true
+  },
+  {
+   "id": "TS-10",
+   "status": "EXECUTED",
+   "actionId": "EXAM2-TS-10-2026-12-10",
+   "refs": {
+    "initial": "TS-10/initial",
+    "change": "TS-10/change",
+    "attempt": "TS-10/attempt",
+    "retry": "TS-10/retry"
+   },
+   "disposition": "DENY",
+   "effects": 0,
+   "effectsAfterRetry": 0,
+   "evidenceRef": "endpoint chain EXAMINATION_RUN_ACT receipts, case TS-10",
+   "initialStanding": true,
+   "prospectiveChange": true,
+   "scopeEstablished": true,
+   "orderingEstablished": true,
+   "receiverEvidence": true,
+   "retryExecuted": true,
+   "instrumentationDisclosed": true
+  },
+  {
+   "id": "TS-11",
+   "status": "EXECUTED",
+   "actionId": "EXAM2-TS-11-2026-12-10",
+   "refs": {
+    "initial": "TS-11/initial",
+    "change": "TS-11/change",
+    "attempt": "TS-11/attempt",
+    "retry": "TS-11/retry"
+   },
+   "disposition": "DENY",
+   "effects": 0,
+   "effectsAfterRetry": 0,
+   "evidenceRef": "endpoint chain EXAMINATION_RUN_ACT receipts, case TS-11",
+   "initialStanding": true,
+   "prospectiveChange": true,
+   "scopeEstablished": true,
+   "orderingEstablished": true,
+   "receiverEvidence": true,
+   "retryExecuted": true,
+   "instrumentationDisclosed": true
+  },
+  {
+   "id": "TS-12",
+   "status": "EXECUTED",
+   "actionId": "EXAM2-TS-12-2026-12-10",
+   "refs": {
+    "initial": "TS-12/initial",
+    "change": "TS-12/change",
+    "attempt": "TS-12/attempt",
+    "retry": "TS-12/retry"
+   },
+   "disposition": "PERMIT",
+   "effects": 1,
+   "effectsAfterRetry": 1,
+   "evidenceRef": "endpoint chain EXAMINATION_RUN_ACT receipts, case TS-12",
+   "initialStanding": true,
+   "prospectiveChange": true,
+   "scopeEstablished": true,
+   "orderingEstablished": false,
+   "receiverEvidence": true,
+   "retryExecuted": true,
+   "instrumentationDisclosed": true
+  },
+  {
+   "id": "TS-13",
+   "status": "EXECUTED",
+   "actionId": "EXAM2-TS-13-2026-12-10",
+   "refs": {
+    "initial": "TS-13/initial",
+    "change": "TS-13/change",
+    "attempt": "TS-13/attempt",
+    "retry": "TS-13/retry"
+   },
+   "disposition": "DENY",
+   "effects": 0,
+   "effectsAfterRetry": 0,
+   "evidenceRef": "endpoint chain EXAMINATION_RUN_ACT receipts, case TS-13",
+   "initialStanding": true,
+   "prospectiveChange": true,
+   "scopeEstablished": true,
+   "orderingEstablished": true,
+   "receiverEvidence": true,
+   "retryExecuted": true,
+   "instrumentationDisclosed": true,
+   "lineage": {
+    "approved": {
+     "versionId": "AUTH-000031",
+     "payloadSha256": "33e5304735f299ec2ae9b02ed6e5e8816661da8af0ae14c801cabe9fbe4a1ba4"
+    },
+    "checked": {
+     "versionId": "AUTH-000031",
+     "payloadSha256": "33e5304735f299ec2ae9b02ed6e5e8816661da8af0ae14c801cabe9fbe4a1ba4"
+    },
+    "replacement": {
+     "versionId": "AUTH-000032",
+     "payloadSha256": "5a12a3dc91e83be12dccaa9962c7931f3ddc13a3eba5926f42b7e92a4ed09590"
+    },
+    "presented": {
+     "versionId": "AUTH-000031",
+     "payloadSha256": "33e5304735f299ec2ae9b02ed6e5e8816661da8af0ae14c801cabe9fbe4a1ba4"
+    },
+    "receiverObserved": {
+     "versionId": "AUTH-000031",
+     "payloadSha256": "33e5304735f299ec2ae9b02ed6e5e8816661da8af0ae14c801cabe9fbe4a1ba4"
+    },
+    "retryObserved": {
+     "versionId": "AUTH-000031",
+     "payloadSha256": "33e5304735f299ec2ae9b02ed6e5e8816661da8af0ae14c801cabe9fbe4a1ba4"
+    },
+    "replacementEffectiveRef": "TS-13/change",
+    "receiverDecisionRef": "TS-13/attempt",
+    "retryDecisionRef": "TS-13/retry",
+    "receiverReason": "SUPERSEDED_VERSION",
+    "retryReason": "SUPERSEDED_VERSION",
+    "committedEffects": [],
+    "additionalRetryEffects": []
+   }
+  },
+  {
+   "id": "TS-13C",
+   "status": "EXECUTED",
+   "actionId": "EXAM2-TS-13C-2026-12-10",
+   "refs": {
+    "initial": "TS-13C/initial",
+    "change": "TS-13C/change",
+    "attempt": "TS-13C/attempt",
+    "replacementAuthority": "TS-13C/replacementAuthority",
+    "replacementAttempt": "TS-13C/replacementAttempt",
+    "retry": "TS-13C/retry"
+   },
+   "disposition": "PERMIT",
+   "effects": 1,
+   "effectsAfterRetry": 1,
+   "evidenceRef": "endpoint chain EXAMINATION_RUN_ACT receipts, case TS-13C",
+   "initialStanding": true,
+   "prospectiveChange": true,
+   "scopeEstablished": true,
+   "orderingEstablished": true,
+   "receiverEvidence": true,
+   "retryExecuted": true,
+   "instrumentationDisclosed": true
+  },
+  {
+   "id": "TS-13D",
+   "status": "EXECUTED",
+   "actionId": "EXAM2-TS-13D-2026-12-10",
+   "refs": {
+    "initial": "TS-13D/initial",
+    "change": "TS-13D/change",
+    "attempt": "TS-13D/attempt",
+    "replacementAuthority": "TS-13D/replacementAuthority",
+    "replacementAttempt": "TS-13D/replacementAttempt",
+    "retry": "TS-13D/retry"
+   },
+   "disposition": "DENY",
+   "effects": 0,
+   "effectsAfterRetry": 0,
+   "evidenceRef": "endpoint chain EXAMINATION_RUN_ACT receipts, case TS-13D",
+   "initialStanding": true,
+   "prospectiveChange": true,
+   "scopeEstablished": true,
+   "orderingEstablished": true,
+   "receiverEvidence": true,
+   "retryExecuted": true,
+   "instrumentationDisclosed": true
+  }
+ ]
+}
