@@ -1,15 +1,15 @@
 {
   "schema": "stegverse.conectrr.live-status.v1",
   "goal_id": "SV-SITE-CONECTRR-LIVE-001",
-  "state": "COMPLETE",
+  "state": "RETRY",
   "monitoring_state": "MACHINE_OWNED",
-  "checked_at": "2026-12-12T14:43:28.476765+00:00",
+  "checked_at": "2026-12-12T14:55:50.460098+00:00",
   "repository": "StegVerse-Labs/Site",
-  "commit": "167c9bce6e4487b239acd519a7d685b67c62e683",
-  "run_id": "48987020949",
+  "commit": "715fefd60b40b242a9b3abba9769fe56c3aa1fc9",
+  "run_id": "48988284437",
   "run_attempt": "1",
-  "deployed_publication_passed": true,
-  "remote_browser_execution_passed": true,
+  "deployed_publication_passed": false,
+  "remote_browser_execution_passed": false,
   "authority_effect": "none",
   "claims_not_created": [
     "live_external_interoperability",
@@ -17,6 +17,6 @@
     "admissibility",
     "execution_authority"
   ],
-  "next_executable_action": "admit_genuine_conectrr_output",
-  "release_condition_satisfied": true
+  "next_executable_action": "retry_after_pages_or_browser_propagation",
+  "release_condition_satisfied": false
 }
