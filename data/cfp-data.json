@@ -2,15 +2,13 @@
   "schema_version": "2.0.0",
   "season": 2026,
   "phase": "CFP_RANKINGS",
-  "last_updated": "2026-12-13T07:55:29Z",
+  "last_updated": "2026-12-13T08:20:56Z",
   "freshness": {
-    "generated_at": "2026-12-13T07:55:29Z",
+    "generated_at": "2026-12-13T08:20:56Z",
     "current_season_only": true,
     "historical_rankings_carried_forward": false,
     "rankings_state": "PUBLISHED_CURRENT_SEASON",
-    "source_errors": {
-      "next_games": "ValueError: ESPN scoreboard payload carries no current week number"
-    },
+    "source_errors": {},
     "supporting_source_observed": true
   },
   "sources": [
@@ -58,9 +56,9 @@
       "coaches_rank": 1,
       "sv_rank": 3,
       "conference_record": "8-1",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "TBD",
+      "next_date": "2027-01-01T21:00Z",
+      "next_home": true
     },
     {
       "seed": 2,
@@ -78,9 +76,9 @@
       "coaches_rank": 2,
       "sv_rank": 1,
       "conference_record": "9-0",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "TBD",
+      "next_date": "2026-12-31T00:30Z",
+      "next_home": true
     },
     {
       "seed": 3,
@@ -98,9 +96,9 @@
       "coaches_rank": 3,
       "sv_rank": 7,
       "conference_record": "",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "TBD",
+      "next_date": "2027-01-01T17:00Z",
+      "next_home": true
     },
     {
       "seed": 4,
@@ -118,9 +116,9 @@
       "coaches_rank": 4,
       "sv_rank": 11,
       "conference_record": "8-1",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "TBD",
+      "next_date": "2027-01-02T01:00Z",
+      "next_home": true
     },
     {
       "seed": 5,
@@ -138,9 +136,9 @@
       "coaches_rank": 8,
       "sv_rank": 5,
       "conference_record": "7-2",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "Boise State",
+      "next_date": "2026-12-19T20:30Z",
+      "next_home": true
     },
     {
       "seed": 6,
@@ -158,9 +156,9 @@
       "coaches_rank": 5,
       "sv_rank": 12,
       "conference_record": "7-2",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "Iowa",
+      "next_date": "2026-12-19T17:00Z",
+      "next_home": true
     },
     {
       "seed": 7,
@@ -178,9 +176,9 @@
       "coaches_rank": 6,
       "sv_rank": 2,
       "conference_record": "9-0",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "Texas Tech",
+      "next_date": "2026-12-20T00:30Z",
+      "next_home": true
     },
     {
       "seed": 8,
@@ -198,9 +196,9 @@
       "coaches_rank": 10,
       "sv_rank": 9,
       "conference_record": "7-2",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "Indiana",
+      "next_date": "2026-12-19T01:00Z",
+      "next_home": true
     },
     {
       "seed": 9,
@@ -218,9 +216,9 @@
       "coaches_rank": 7,
       "sv_rank": 8,
       "conference_record": "7-2",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "BYU",
+      "next_date": "2026-12-19T01:00Z",
+      "next_home": false
     },
     {
       "seed": 10,
@@ -238,9 +236,9 @@
       "coaches_rank": 9,
       "sv_rank": 13,
       "conference_record": "8-1",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "Miami",
+      "next_date": "2026-12-20T00:30Z",
+      "next_home": false
     },
     {
       "seed": 11,
@@ -258,9 +256,9 @@
       "coaches_rank": 11,
       "sv_rank": 18,
       "conference_record": "7-2",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "Tennessee",
+      "next_date": "2026-12-19T17:00Z",
+      "next_home": false
     },
     {
       "seed": 12,
@@ -278,9 +276,9 @@
       "coaches_rank": 12,
       "sv_rank": 20,
       "conference_record": "6-3",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "Ole Miss",
+      "next_date": "2026-12-31T20:45Z",
+      "next_home": false
     },
     {
       "seed": 13,
@@ -298,9 +296,9 @@
       "coaches_rank": 13,
       "sv_rank": 6,
       "conference_record": "6-3",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "Cincinnati",
+      "next_date": "2026-12-18T19:30Z",
+      "next_home": true
     },
     {
       "seed": 14,
@@ -318,9 +316,9 @@
       "coaches_rank": 18,
       "sv_rank": 36,
       "conference_record": "6-3",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "Wisconsin",
+      "next_date": "2027-01-02T17:00Z",
+      "next_home": false
     },
     {
       "seed": 15,
@@ -338,9 +336,9 @@
       "coaches_rank": 14,
       "sv_rank": 4,
       "conference_record": "7-2",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "SMU",
+      "next_date": "2026-12-31T19:00Z",
+      "next_home": true
     },
     {
       "seed": 16,
@@ -358,9 +356,9 @@
       "coaches_rank": 15,
       "sv_rank": 23,
       "conference_record": "6-3",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "Duke",
+      "next_date": "2026-12-28T22:00Z",
+      "next_home": true
     },
     {
       "seed": 17,
@@ -378,9 +376,9 @@
       "coaches_rank": 20,
       "sv_rank": 14,
       "conference_record": "6-3",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "Houston",
+      "next_date": "2026-12-30T02:00Z",
+      "next_home": true
     },
     {
       "seed": 18,
@@ -398,9 +396,9 @@
       "coaches_rank": 16,
       "sv_rank": 21,
       "conference_record": "6-3",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "Oregon",
+      "next_date": "2026-12-30T02:00Z",
+      "next_home": false
     },
     {
       "seed": 19,
@@ -418,9 +416,9 @@
       "coaches_rank": 19,
       "sv_rank": 19,
       "conference_record": "5-4",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "Nebraska",
+      "next_date": "2026-12-31T17:00Z",
+      "next_home": false
     },
     {
       "seed": 20,
@@ -458,9 +456,9 @@
       "coaches_rank": 17,
       "sv_rank": 17,
       "conference_record": "5-4",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "USC",
+      "next_date": "2026-12-31T20:45Z",
+      "next_home": true
     },
     {
       "seed": 22,
@@ -478,9 +476,9 @@
       "coaches_rank": 21,
       "sv_rank": 58,
       "conference_record": "5-4",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "Arizona State",
+      "next_date": "2026-12-23T01:30Z",
+      "next_home": true
     },
     {
       "seed": 23,
@@ -498,9 +496,9 @@
       "coaches_rank": 25,
       "sv_rank": 28,
       "conference_record": "5-4",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "Louisville",
+      "next_date": "2026-12-30T16:30Z",
+      "next_home": true
     },
     {
       "seed": 24,
@@ -518,9 +516,9 @@
       "coaches_rank": 24,
       "sv_rank": 15,
       "conference_record": "5-4",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "Penn State",
+      "next_date": "2026-12-30T20:00Z",
+      "next_home": true
     },
     {
       "seed": 25,
@@ -538,9 +536,9 @@
       "coaches_rank": null,
       "sv_rank": 44,
       "conference_record": "6-3",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "Oklahoma",
+      "next_date": "2027-01-02T17:00Z",
+      "next_home": true
     }
   ],
   "polls": [
