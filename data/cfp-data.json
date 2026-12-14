@@ -2,13 +2,14 @@
   "schema_version": "2.0.0",
   "season": 2026,
   "phase": "CFP_RANKINGS",
-  "last_updated": "2026-12-14T20:28:04Z",
+  "last_updated": "2026-12-14T20:41:26Z",
   "freshness": {
-    "generated_at": "2026-12-14T20:28:04Z",
+    "generated_at": "2026-12-14T20:41:26Z",
     "current_season_only": true,
     "historical_rankings_carried_forward": false,
     "rankings_state": "PUBLISHED_CURRENT_SEASON",
     "source_errors": {
+      "standings": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
       "next_games": "ValueError: ESPN scoreboard payload carries no current week number"
     },
     "supporting_source_observed": true
@@ -57,7 +58,7 @@
       "ap_rank": 1,
       "coaches_rank": 1,
       "sv_rank": 3,
-      "conference_record": "8-1",
+      "conference_record": "",
       "next_opponent": null,
       "next_date": null,
       "next_home": null
@@ -77,7 +78,7 @@
       "ap_rank": 2,
       "coaches_rank": 2,
       "sv_rank": 1,
-      "conference_record": "9-0",
+      "conference_record": "",
       "next_opponent": null,
       "next_date": null,
       "next_home": null
@@ -117,7 +118,7 @@
       "ap_rank": 4,
       "coaches_rank": 4,
       "sv_rank": 11,
-      "conference_record": "8-1",
+      "conference_record": "",
       "next_opponent": null,
       "next_date": null,
       "next_home": null
@@ -137,7 +138,7 @@
       "ap_rank": 5,
       "coaches_rank": 8,
       "sv_rank": 5,
-      "conference_record": "7-2",
+      "conference_record": "",
       "next_opponent": null,
       "next_date": null,
       "next_home": null
@@ -157,7 +158,7 @@
       "ap_rank": 7,
       "coaches_rank": 5,
       "sv_rank": 12,
-      "conference_record": "7-2",
+      "conference_record": "",
       "next_opponent": null,
       "next_date": null,
       "next_home": null
@@ -177,7 +178,7 @@
       "ap_rank": 6,
       "coaches_rank": 6,
       "sv_rank": 2,
-      "conference_record": "9-0",
+      "conference_record": "",
       "next_opponent": null,
       "next_date": null,
       "next_home": null
@@ -197,7 +198,7 @@
       "ap_rank": 10,
       "coaches_rank": 10,
       "sv_rank": 9,
-      "conference_record": "7-2",
+      "conference_record": "",
       "next_opponent": null,
       "next_date": null,
       "next_home": null
@@ -217,7 +218,7 @@
       "ap_rank": 8,
       "coaches_rank": 7,
       "sv_rank": 8,
-      "conference_record": "7-2",
+      "conference_record": "",
       "next_opponent": null,
       "next_date": null,
       "next_home": null
@@ -237,7 +238,7 @@
       "ap_rank": 9,
       "coaches_rank": 9,
       "sv_rank": 13,
-      "conference_record": "8-1",
+      "conference_record": "",
       "next_opponent": null,
       "next_date": null,
       "next_home": null
@@ -257,7 +258,7 @@
       "ap_rank": 11,
       "coaches_rank": 11,
       "sv_rank": 18,
-      "conference_record": "7-2",
+      "conference_record": "",
       "next_opponent": null,
       "next_date": null,
       "next_home": null
@@ -277,7 +278,7 @@
       "ap_rank": 12,
       "coaches_rank": 12,
       "sv_rank": 20,
-      "conference_record": "6-3",
+      "conference_record": "",
       "next_opponent": null,
       "next_date": null,
       "next_home": null
@@ -297,7 +298,7 @@
       "ap_rank": 13,
       "coaches_rank": 13,
       "sv_rank": 6,
-      "conference_record": "6-3",
+      "conference_record": "",
       "next_opponent": null,
       "next_date": null,
       "next_home": null
@@ -317,7 +318,7 @@
       "ap_rank": 17,
       "coaches_rank": 18,
       "sv_rank": 36,
-      "conference_record": "6-3",
+      "conference_record": "",
       "next_opponent": null,
       "next_date": null,
       "next_home": null
@@ -337,7 +338,7 @@
       "ap_rank": 15,
       "coaches_rank": 14,
       "sv_rank": 4,
-      "conference_record": "7-2",
+      "conference_record": "",
       "next_opponent": null,
       "next_date": null,
       "next_home": null
@@ -357,7 +358,7 @@
       "ap_rank": 14,
       "coaches_rank": 15,
       "sv_rank": 23,
-      "conference_record": "6-3",
+      "conference_record": "",
       "next_opponent": null,
       "next_date": null,
       "next_home": null
@@ -377,7 +378,7 @@
       "ap_rank": 20,
       "coaches_rank": 20,
       "sv_rank": 14,
-      "conference_record": "6-3",
+      "conference_record": "",
       "next_opponent": null,
       "next_date": null,
       "next_home": null
@@ -397,7 +398,7 @@
       "ap_rank": 16,
       "coaches_rank": 16,
       "sv_rank": 21,
-      "conference_record": "6-3",
+      "conference_record": "",
       "next_opponent": null,
       "next_date": null,
       "next_home": null
@@ -417,7 +418,7 @@
       "ap_rank": 18,
       "coaches_rank": 19,
       "sv_rank": 19,
-      "conference_record": "5-4",
+      "conference_record": "",
       "next_opponent": null,
       "next_date": null,
       "next_home": null
@@ -437,7 +438,7 @@
       "ap_rank": 22,
       "coaches_rank": 22,
       "sv_rank": 16,
-      "conference_record": "6-3",
+      "conference_record": "",
       "next_opponent": null,
       "next_date": null,
       "next_home": null
@@ -457,7 +458,7 @@
       "ap_rank": 24,
       "coaches_rank": 17,
       "sv_rank": 17,
-      "conference_record": "5-4",
+      "conference_record": "",
       "next_opponent": null,
       "next_date": null,
       "next_home": null
@@ -477,7 +478,7 @@
       "ap_rank": 19,
       "coaches_rank": 21,
       "sv_rank": 58,
-      "conference_record": "5-4",
+      "conference_record": "",
       "next_opponent": null,
       "next_date": null,
       "next_home": null
@@ -497,7 +498,7 @@
       "ap_rank": 23,
       "coaches_rank": 25,
       "sv_rank": 28,
-      "conference_record": "5-4",
+      "conference_record": "",
       "next_opponent": null,
       "next_date": null,
       "next_home": null
@@ -517,7 +518,7 @@
       "ap_rank": null,
       "coaches_rank": 24,
       "sv_rank": 15,
-      "conference_record": "5-4",
+      "conference_record": "",
       "next_opponent": null,
       "next_date": null,
       "next_home": null
@@ -537,7 +538,7 @@
       "ap_rank": null,
       "coaches_rank": null,
       "sv_rank": 44,
-      "conference_record": "6-3",
+      "conference_record": "",
       "next_opponent": null,
       "next_date": null,
       "next_home": null
