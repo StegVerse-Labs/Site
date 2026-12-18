@@ -2,15 +2,13 @@
   "schema_version": "2.0.0",
   "season": 2026,
   "phase": "CFP_RANKINGS",
-  "last_updated": "2026-12-17T23:55:15Z",
+  "last_updated": "2026-12-18T00:30:41Z",
   "freshness": {
-    "generated_at": "2026-12-17T23:55:15Z",
+    "generated_at": "2026-12-18T00:30:41Z",
     "current_season_only": true,
     "historical_rankings_carried_forward": false,
     "rankings_state": "PUBLISHED_CURRENT_SEASON",
-    "source_errors": {
-      "next_games": "ValueError: ESPN scoreboard payload carries no current week number"
-    },
+    "source_errors": {},
     "supporting_source_observed": true
   },
   "sources": [
@@ -198,9 +196,9 @@
       "coaches_rank": 10,
       "sv_rank": 9,
       "conference_record": "7-2",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "Indiana",
+      "next_date": "2026-12-19T01:00Z",
+      "next_home": true
     },
     {
       "seed": 9,
@@ -218,9 +216,9 @@
       "coaches_rank": 7,
       "sv_rank": 8,
       "conference_record": "7-2",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "BYU",
+      "next_date": "2026-12-19T01:00Z",
+      "next_home": false
     },
     {
       "seed": 10,
@@ -298,9 +296,9 @@
       "coaches_rank": 13,
       "sv_rank": 6,
       "conference_record": "6-3",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "Cincinnati",
+      "next_date": "2026-12-18T19:30Z",
+      "next_home": true
     },
     {
       "seed": 14,
