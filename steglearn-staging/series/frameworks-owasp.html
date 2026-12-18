@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 42: Frameworks II: OWASP Top 10 and API Security Top 10 · StegLearn</title>
+</head>
+<body>
+<main>
+<h1>Lesson 42: Frameworks II: OWASP Top 10 and API Security Top 10</h1>
+<p>This lesson stands in the StegLearn pay-as-you-go series. The reading and the practice on your own device are free. The workstation part stands behind the resource gate described on this page, under the series&#x27; boundary rule: as free as it can be up to the point where additional resources must be presented for the lesson. Its subject is the OWASP row of the roadmap&#x27;s frameworks table: the OWASP Top 10 and the API Security Top 10, the catalogue of common web and API failure patterns that Lessons 37 and 38 taught one defect at a time. Its fixture is ten synthetic findings, seven web and three API (SHA-256 5daaddeb7706f4bb4a36196c9b9b11547d972130b894ba70938d910f5730be58).</p>
+<h2>A catalogue is a shared vocabulary for defects</h2>
+<p>Counted by category, the fixture reads: A01 Broken Access Control 2, A03 Injection 2, A02 Cryptographic Failures 1, A07 Authentication Failures 1, A10 SSRF 1 on the web list; API1 Broken Object Level Authorisation 1, API3 Excessive Data Exposure 1, API7 Security Misconfiguration 1 on the API list. Ten findings, four at high severity. The catalogue&#x27;s use is exactly this count: a team that names its findings in the shared vocabulary can compare two reviews, two releases, or two systems, because the categories hold still while the findings move. Lessons 37 and 38 supplied the referents: A03 is the injection lesson&#x27;s subject, A01 and API1 are the same broken-access-control defect read for a page and for an object API, and A10 is Lesson 38&#x27;s SSRF.</p>
+<table>
+<tr><th>StegArchitecture form</th><th>Traditional-runtime counterpart</th></tr>
+<tr><td>A finding named in a shared catalogue at the crossing where it is recorded, the category standing in the receipt</td><td>A scanner or review report tagged with OWASP categories, the same naming</td></tr>
+<tr><td>A category count over a named fixture, so two counts can be compared like for like</td><td>A Top 10 coverage report in an assessment, the same count</td></tr>
+<tr><td>A severity weighting stated as a rule on the face, its totals recomputed from the findings</td><td>A risk-scoring rubric in a vulnerability programme, the same stated rule</td></tr>
+<tr><td>The defect the catalogue does not yet name: the record holds findings in the current categories and no entry for the pattern the next edition will add (ABSENT_NAMED)</td><td>No counterpart: a catalogue is revised on its own cycle; the unnamed pattern is absent from every tool built on the current edition too</td></tr>
+</table>
+<h2>The pieces, in words</h2>
+<p>Ranking under a stated rule: the lesson weights high 3, medium 2, low 1, and the weighted totals read A01 at 5, A03 at 4, A07 and API1 at 3 each, and the rest at 2 or 1, a total of 22. The weighting is a rule the face states, not a fact the findings contain; another programme may weight otherwise, and the receipts keep the raw severities so any other weighting can be recomputed from the same record. That separation, raw record below and stated rule above, is what makes two programmes&#x27; rankings comparable even when their rules differ.</p>
+<p>The API list is read separately for the roadmap&#x27;s reason: API failures concentrate where objects meet authorisation, and the fixture&#x27;s API high finding is API1, the object-level form of A01. A catalogue read whole teaches the general patterns; read in its two lists, it teaches where each surface&#x27;s defects cluster.</p>
+<p>The catalogue also supplies Project 3&#x27;s report vocabulary: its five weaknesses name themselves in this lesson&#x27;s categories (A01 and API1 for access control, A07 for authentication failures, A03 for injection), so the project&#x27;s before state can be read in the shared vocabulary by any reader who holds this lesson, without the project having to redefine its terms.</p>
+<h2>Practice on your own device</h2>
+<p>These five acts run on any machine you already hold. Nothing additional is presented, so under the series&#x27; boundary rule they are free.</p>
+<p>1. State the category counts for the seven web findings and the three API findings.</p>
+<p>2. Which lessons in this phase supply the referents for A03, A01, and A10?</p>
+<p>3. Apply the weighting (high 3, medium 2, low 1) to A01&#x27;s two findings (high and medium) and state its total.</p>
+<p>4. State the total weighted score and the number of high findings.</p>
+<p>5. Why are the raw severities kept in the record when a weighted total is printed?</p>
+<section class="gate">
+<h2>The resource gate</h2>
+<p>Here the lesson changes kind. Everything above ran on a machine you already hold. The workstation part provisions a StegVM for your Node ID: an additional resource, presented for this lesson. Under the boundary rule, as free as it can be up to the point where additional resources must be presented for the lesson, the payment begins exactly here, at the act that provisions the workstation, and the stack it must cover stands on this face, derived, not stipulated.</p>
+<p>Receipted actions: the workstation part receipts fourteen crossings at the receipt rung of 0.0005 (spin-up, twelve acts, teardown) and one full evaluation at 0.015, the evaluation that folds the lesson&#x27;s chain and grades its state entire: 14 x 0.0005 + 1 x 0.015 = 0.0220, in USDT on the 4LPH4 rail, mirrored in USDC on the 8374 router.</p>
+<p>Compute, measured, not priced from a table: on this host, spin-up with replay of the 14 receipts took between 0.142 and 0.181 seconds across three trials, and the full cycle (spin-up, the twelve acts, teardown) between 1.24 and 1.27 seconds (PHASE3__MEASUREMENTS.md, stegvm folder, this series). A production hosting measures the same quantities on its own substrate and derives its compute term from its reconciled payables pool, by the ledger&#x27;s stated allocation rule.</p>
+<p>Margin: MARGIN_TERM, a percentage of the derived stack, always collected, covering StegVerse LLC&#x27;s payables. The percentage is the company&#x27;s to state; it is not invented on this page. The price you are quoted at the gate is the derived stack with the margin term applied, and the derivation travels with the quote.</p>
+<p>The $0.50 validation act stands separate and optional, as everywhere in this series: a graded determination of the lesson&#x27;s assessment, receipted against your Node ID, feeding the series&#x27; badges. It is not part of the gate stack.</p>
+</section>
+<h2>The workstation: the catalogue applied and ranked, receipted</h2>
+<p>The workstation is a StegVM: an ephemeral instance provisioned for your Node ID when the gate&#x27;s crossing settles. Every act inside it is receipted into a hash chain under your Node ID. The instance is stateless; the record is the state. Spin a new instance up and it replays your receipts to the last available receipt and materializes the same folded state; teardown destroys the instance and loses nothing, because nothing lived only in the instance. The twelve acts:</p>
+<p>1. Write the fixture, findings.txt (ten findings), into the instance.<br>
+2. Name it: its SHA-256, which must read 5daaddeb7706f4bb4a36196c9b9b11547d972130b894ba70938d910f5730be58.<br>
+3. Write owasp.py: the findings counted by category, web and API separately.<br>
+4. Run it: A01 and A03 at 2 each, ten findings in all.<br>
+5. Write rank.py: the stated weighting applied.<br>
+6. Run it: A01 weighted 5, total weighted 22.<br>
+7. Write apicheck.py: the API findings read separately.<br>
+8. Run it: three API findings, one high, ids f8 to f10.<br>
+9. Write verify.py: the totals recomputed independently.<br>
+10. Run it: recount 10 findings, 4 high, agreement printed.<br>
+11. Write the lesson&#x27;s card, owasp-card.json, and run it.<br>
+12. Hash the state entire.</p>
+<p>On completion the instance holds the fixture, the three scripts, the verification, and the card. Your chain stands at 14 receipts, and the folded state is the lab&#x27;s manifest.</p>
+<h2>What this lesson proves, and what it does not prove</h2>
+<p>It proves that the stated fixture counts and ranks as printed under the stated weighting, recomputed in the verification act.</p>
+<p>It does not prove the catalogue is complete; its own ABSENT_NAMED row says the opposite. Category names and ordering are the OWASP projects&#x27; as the roadmap cites them; this lesson applies a stated subset and invents no categories.</p>
+<h2>Assessment</h2>
+<p>1. State the two largest web categories and their counts.</p>
+<p>2. API1 and A01 name closely related defects. State the relation in one sentence.</p>
+<p>3. State the weighting rule, A01&#x27;s weighted total, and the grand total.</p>
+<p>4. How many findings are high severity, and which act recounts them?</p>
+<p>5. In the workstation run, which act reads the API list separately, and why does the lesson keep the two lists&#x27; counts separate?</p>
+<p>6. Name the ABSENT_NAMED row and what cycle it points to.</p>
+</main>
+</body>
+</html>

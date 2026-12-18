@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 37: Web Vulnerabilities I: Injection, Traversal, Deserialisation · StegLearn</title>
+</head>
+<body>
+<main>
+<h1>Lesson 37: Web Vulnerabilities I: Injection, Traversal, Deserialisation</h1>
+<p>This lesson stands in the StegLearn pay-as-you-go series. The reading and the practice on your own device are free. The workstation part stands behind the resource gate described on this page, under the series&#x27; boundary rule: as free as it can be up to the point where additional resources must be presented for the lesson. Its subject is the first half of the roadmap&#x27;s web-vulnerabilities bullet, SPLIT in two on the Phase 2 precedent and named here: this lesson takes injection, path traversal, and insecure deserialisation, the vulnerabilities that arrive through untrusted input; Lesson 38 takes broken access control, XSS, CSRF, and SSRF. Its fixture is four synthetic seed rows for an in-memory database built inside the instance (SHA-256 f1907a17041efc718e11bcf1d6562787f9ff2b571a40c5a0a1739850c3027175). Every demonstration runs against the lesson&#x27;s own fixtures in your own instance; no act touches any other system.</p>
+<h2>Input that becomes instruction</h2>
+<p>Injection is data read as code. The lesson builds a four-row table in memory and asks it two ways for a name supplied by an attacker string, quote OR quote-one-equals-one: built into the query text by string formatting, the query returns all 4 rows, because the input changed the query&#x27;s structure; bound as a parameter, the same input returns 0 rows, because a parameter can only ever be a value, and an ordinary name returns its 1 row. The fix is not filtering the input; it is the structural separation of code from data, and the counts are the whole lesson: 4, 0, 1.</p>
+<table>
+<tr><th>StegArchitecture form</th><th>Traditional-runtime counterpart</th></tr>
+<tr><td>A query whose code and data cross as separate, named parts, the separation standing in the receipt</td><td>A parameterised query or an ORM binding, the same separation</td></tr>
+<tr><td>A requested path decided by containment arithmetic over the record of what the lab holds</td><td>A static-file handler with a document root, the same containment check</td></tr>
+<tr><td>A deserialisation format chosen for what it cannot express, the choice named in the record</td><td>A JSON or schema-bound codec in place of a native object format</td></tr>
+<tr><td>Whether input from the world carries an instruction this record has not seen: the record holds the fixtures it created and no entry describing inputs not yet written (ABSENT_NAMED)</td><td>No counterpart: a runtime validates the inputs it receives; the next input is not in its validation log either</td></tr>
+</table>
+<h2>The pieces, in words</h2>
+<p>Path traversal is the same confusion in a filesystem. Four synthetic requested names are decided by path arithmetic alone, nothing outside the lab is read: notes.txt, which the lab holds, is allowed; two names that climb out of the lab&#x27;s files directory are blocked; and a missing name is blocked. Allowed 1, blocked 3. The check is containment: the resolved path must stand inside the stated root, a comparison of paths, not a search for dot-dot sequences, which is why it also refuses the merely missing file on the same rule.</p>
+<p>Insecure deserialisation is the confusion in its strongest form: a format that rebuilds objects can rebuild behaviour. The lesson&#x27;s own script creates a pickle whose loading runs the instruction it carries, and loading it inside the instance creates the marker file it names: pickle_load_created_file True, an act performed by data. The same content carried as JSON loads as keys and values only, and creates nothing. The pickle is created by the lesson, in the instance, and harms nothing but a marker file in a lab directory; it stands as the smallest complete specimen of why untrusted bytes are never fed to a format that can express execution.</p>
+<p>The roadmap&#x27;s hands-on list stands behind this lesson&#x27;s form: curl, browser developer tools, and the deliberately vulnerable practice lab are its named instruments, and this lesson&#x27;s lab is that practice form, self-created and self-contained. The named external tools (OWASP ZAP and Burp Suite among them) stand as a remainder for authorised environments, named in Lesson 45&#x27;s report terms.</p>
+<h2>Practice on your own device</h2>
+<p>These five acts run on any machine you already hold. Nothing additional is presented, so under the series&#x27; boundary rule they are free.</p>
+<p>1. State the three counts of the injection demonstration (vulnerable, parameterised attacker input, parameterised ordinary name) and what structural fact separates the first from the other two.</p>
+<p>2. Why is filtering for quote characters a weaker fix than parameter binding? Answer in terms of code and data.</p>
+<p>3. The traversal check allows 1 of 4 names. State the containment rule and why the missing file is refused by the same rule.</p>
+<p>4. The pickle load created a file. What property of the format made that possible, and what property of JSON made its load create nothing?</p>
+<p>5. Name the common shape of all three vulnerabilities in this lesson, in one sentence.</p>
+<section class="gate">
+<h2>The resource gate</h2>
+<p>Here the lesson changes kind. Everything above ran on a machine you already hold. The workstation part provisions a StegVM for your Node ID: an additional resource, presented for this lesson. Under the boundary rule, as free as it can be up to the point where additional resources must be presented for the lesson, the payment begins exactly here, at the act that provisions the workstation, and the stack it must cover stands on this face, derived, not stipulated.</p>
+<p>Receipted actions: the workstation part receipts fourteen crossings at the receipt rung of 0.0005 (spin-up, twelve acts, teardown) and one full evaluation at 0.015, the evaluation that folds the lesson&#x27;s chain and grades its state entire: 14 x 0.0005 + 1 x 0.015 = 0.0220, in USDT on the 4LPH4 rail, mirrored in USDC on the 8374 router.</p>
+<p>Compute, measured, not priced from a table: on this host, spin-up with replay of the 14 receipts took between 0.140 and 0.154 seconds across three trials, and the full cycle (spin-up, the twelve acts, teardown) between 1.26 and 1.31 seconds (PHASE3__MEASUREMENTS.md, stegvm folder, this series). A production hosting measures the same quantities on its own substrate and derives its compute term from its reconciled payables pool, by the ledger&#x27;s stated allocation rule.</p>
+<p>Margin: MARGIN_TERM, a percentage of the derived stack, always collected, covering StegVerse LLC&#x27;s payables. The percentage is the company&#x27;s to state; it is not invented on this page. The price you are quoted at the gate is the derived stack with the margin term applied, and the derivation travels with the quote.</p>
+<p>The $0.50 validation act stands separate and optional, as everywhere in this series: a graded determination of the lesson&#x27;s assessment, receipted against your Node ID, feeding the series&#x27; badges. It is not part of the gate stack.</p>
+</section>
+<h2>The workstation: three input vulnerabilities, shown and closed, receipted</h2>
+<p>The workstation is a StegVM: an ephemeral instance provisioned for your Node ID when the gate&#x27;s crossing settles. Every act inside it is receipted into a hash chain under your Node ID. The instance is stateless; the record is the state. Spin a new instance up and it replays your receipts to the last available receipt and materializes the same folded state; teardown destroys the instance and loses nothing, because nothing lived only in the instance. The twelve acts:</p>
+<p>1. Write the fixture, seeds.txt (four synthetic user rows), into the instance.<br>
+2. Name it: its SHA-256, which must read f1907a17041efc718e11bcf1d6562787f9ff2b571a40c5a0a1739850c3027175.<br>
+3. Write injection.py: the in-memory table, the formatted query, and the parameterised queries.<br>
+4. Run it: vulnerable 4 rows, parameterised attacker input 0, ordinary name 1.<br>
+5. Write traversal.py: the containment decision over four synthetic names.<br>
+6. Run it: allowed 1, blocked 3.<br>
+7. Write deser.py: the lesson&#x27;s own pickle and its JSON counterpart.<br>
+8. Run it: the pickle load creates its marker file; the JSON load creates nothing.<br>
+9. Write verify.py: the parameterised count and the traversal decision recomputed independently.<br>
+10. Run it: recount 0 rows, traversal blocked, agreement printed.<br>
+11. Write the lesson&#x27;s card, injection-card.json, and run it.<br>
+12. Hash the state entire.</p>
+<p>On completion the instance holds the fixture, the three scripts, the marker the pickle created, the verification, and the card. Your chain stands at 14 receipts, and the folded state is the lab&#x27;s manifest.</p>
+<h2>What this lesson proves, and what it does not prove</h2>
+<p>It proves that on the lesson&#x27;s own fixtures the three vulnerabilities behave as printed and their standard fixes close them: the counts, the containment decisions, and the deserialisation contrast all recompute.</p>
+<p>It does not prove any other system is vulnerable or safe; no other system was touched. It does not prove parameter binding is the only correct defence in depth; it is the structural fix this lesson teaches, with validation as a second layer the reading names.</p>
+<h2>Assessment</h2>
+<p>1. State the injection counts 4, 0, and 1 and what each query did differently.</p>
+<p>2. The traversal rule is containment, not pattern search. State the rule and one name it blocks that contains no dot-dot sequence.</p>
+<p>3. What did the pickle load do, and who created the pickle?</p>
+<p>4. Why is the JSON load&#x27;s creating nothing a property of the format and not of the data?</p>
+<p>5. In the workstation run, which act creates the in-memory database, and under whose Node ID do its receipts stand?</p>
+<p>6. This lesson is half of a split roadmap bullet. Name the split, and which four vulnerabilities the other half carries.</p>
+</main>
+</body>
+</html>
