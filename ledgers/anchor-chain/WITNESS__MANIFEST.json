@@ -1,0 +1,36 @@
+{
+  "chain_entries": 292,
+  "chain_head": "2de49681a8ad553cb85e2bd75916dd35643b22eca8449727ac05e7c82b7f9b22",
+  "files": {
+    "RULE__ARTIFACT__ANCHOR__WRITER__01.md": "626b4959a9f953dbe728a7c1c0ac73f8a42f3e9d5f4b18c8505e77c8144070a9",
+    "SPEC__ADDENDUM__CURES__01.md": "018a39382644e22e78fae55646ebc1bb57eb1259c7db1219983060e958610401",
+    "SPEC__CUSTODY__ISSUANCE__01.md": "7355d60315e937d73ae2e4ebd4701bbe6f73537548cb89b6803d87571b0b0988",
+    "SPEC__DISTRIBUTED__SOLVING__01.md": "162c73dea78f1a0f069f72cbdd8242f99f2bf5fccf8f29adaf029a805cc40942",
+    "SPEC__GOVERNED__REJOIN__01.md": "882b9db97a770c9e147f3bf4c71f6779ac27abb871273278706777ddfe46e6f8",
+    "SPEC__NESTED__GOVERNED__FORK__01.md": "f50228bc4b4b7bf774a763a06bdd110fd0e3a5b575b6f138d8efe7d10b14c2fd",
+    "SPEC__PACKAGE__COMPOSITION__01.md": "b8dba5aca7f73c52027be88ab5ef2dae2a79c1a9e0aef7d0c99061ddb84d9c24",
+    "chain.jsonl": "490dc6b2cc3c4227e67e0be8d779015f0a9cb12b356dfce8a77d6dbc77226ad4",
+    "refusals.jsonl": "474c71875079d136ddef568affc1810619d94b6b28e27c325440ec389d95ebce",
+    "verify_witness.py": "9042bdb5b0b337d7f0791a4d17d3163e89e2a13ceb6bbc9061b452db6d5c142b"
+  },
+  "generation": "GEN 03 (CURE-2 generation, 2026-12-18)",
+  "governing_rule_artifact": {
+    "adoption_entry_seq": 292,
+    "date": "2026-12-18",
+    "file": "RULE__ARTIFACT__ANCHOR__WRITER__01.md",
+    "identifier": "ANCHOR__WRITER__RULE__01",
+    "note": "First generation exported under the named rule. Entries 1-291 carry ABSENT_NAMED as written; entry 292 anchors the artifact digest and is the first entry under the named rule. The writer loads the artifact and verifies its digest against its pin before naming it; it fails closed on mismatch.",
+    "sha256": "626b4959a9f953dbe728a7c1c0ac73f8a42f3e9d5f4b18c8505e77c8144070a9"
+  },
+  "note": "GEN 03 supersedes both GEN 02 byte-sets for distribution (the Drive GEN 02 bundle at the 257 head and the 291-head re-export that rode the same generation name - the collision named in Vibe Addendum A1 to ANCHOR-CHAIN-ASSESSMENT-001). Verify: python3 verify_witness.py chain.jsonl refusals.jsonl - expect verdict MATCH with refusals_export REDACTED.",
+  "package": "StegVerse Anchor Chain witness package",
+  "redaction_form": "REJECTED_VALUE_WITHHELD with commitment = SHA-256 of the decoded value bytes; the live refusals chain is unchanged and stands under custody; redacted entry hashes stand as recorded",
+  "refusals_entries": 30,
+  "refusals_export": "REDACTED",
+  "refusals_head": "0f69cfaac964e8e76867cd10a888ceb4c636a9e6068ee710cff6e3032360005f",
+  "refusals_redacted": [
+    17,
+    18,
+    26
+  ]
+}

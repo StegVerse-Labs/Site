@@ -1,0 +1,21 @@
+{
+  "chain": "DCAC - Digital Currency Anchor Chain",
+  "chain_entries": 9,
+  "chain_head": "b1091b1fe46e545a99c19780a18bb22d24428bccf97810428232f83ce74e1892",
+  "files": {
+    "RULE__ARTIFACT__DCAC__01.md": "b20fba517f16ef9c25b681acae830997d0d6c8e53c33fbfdd779ad30e92c521d",
+    "chain.jsonl": "d6e855a7506b7c7d75c15478a5a8a465854a0e370845b84fbae1c5f1bb513b6a",
+    "refusals.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "verify_dcac.py": "1c6f3caf6bf224e389eb129dcdbbc2c9154b2b57d56f8b410471c7c9d1c4ced2"
+  },
+  "generation": "GEN 05 (all seven payment rails welded, 2026-12-18)",
+  "governing_rule_artifact": {
+    "date": "2026-12-18",
+    "identifier": "DCAC__RULE__01",
+    "sha256": "b20fba517f16ef9c25b681acae830997d0d6c8e53c33fbfdd779ad30e92c521d"
+  },
+  "note": "Chain at 9 entries: genesis; seq 2 the 8374 rail terminal (25005b2975dc53eb23a0ae6d4ddf8c9e2ab3509ac100fd42c6c15afa7e992560); seq 3 the 4LPH4 rail terminal (ed5837a7ea752089e8af9744149d4fa94be0a2f1998e6a46b685106e57535c75); seq 4 the 8374 router ledger terminal (fe410ec96199561b47052ce4bb036883953213bae24d18538087d9ac5c0f614e); seq 5-9 the genesis terminals of the Solana (da4d1d76dd2bd9eb81b2d50c47a93a4de2490bafc574aec0f0763297699031ac), Ethereum (c2fb55f181bb3bef49ae6d71d5f3661e7476ed3178f7c6dab11769a45b6cda59), Polygon (db4f5773ba4f9ca74ebcaf3c90eda317f8973d775905d0c8bd6fdb43053e3b31), Arbitrum (e458260cdebd568aae17ef05de98c2ad045bd1717e34001730c1b81ca42f236f) and BNB Chain (bbe7cfdaa01ec9b989164e9f79dd50620388c2d38256fedc59d3b0f979fde54f) rails. All nine also stand welded into the StegVerse anchor chain (seq 293-300). Verify: python3 verify_dcac.py chain.jsonl refusals.jsonl - expect MATCH, 9 entries.",
+  "package": "DCAC witness package",
+  "refusals_entries": 0,
+  "refusals_head": "GENESIS"
+}

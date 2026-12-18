@@ -1,0 +1,162 @@
+{
+  "carried": "2026-12-18",
+  "form": "Snapshots at the heads stated in each ledger's own record, hash-manifested, readback-verified after push. The live writers remain on their serving surfaces; this carriage makes every ledger's record readable from this repository at query time. Personal-information check: the mail receipt chain carries hashes only (no names, addresses, or message content); orders and documents were NOT carried. The anchor chain's raw refusals file was NOT carried; its witness-form (REDACTED) refusals stand in its place. No keys or sealed material of any kind are in this carriage.",
+  "heads": {
+    "4lph4": "22 pairs, 70 entries, MATCH, terminal ed5837a7ea752089e8af9744149d4fa94be0a2f1998e6a46b685106e57535c75",
+    "8374-endpoint": "658 pairs, 1586 entries, MATCH, terminal 25005b2975dc53eb23a0ae6d4ddf8c9e2ab3509ac100fd42c6c15afa7e992560",
+    "anchor-chain": "300 entries, MATCH, head d46415ba95db15ab025234e168440e9abc321c6679c1729ea6536c10d5009135 (refusals in witness GEN 03 form: 291-entry witness, REDACTED [17, 18, 26])",
+    "arbitrum": "genesis, MATCH, e458260cdebd568aae17ef05de98c2ad045bd1717e34001730c1b81ca42f236f",
+    "bnb": "genesis, MATCH, bbe7cfdaa01ec9b989164e9f79dd50620388c2d38256fedc59d3b0f979fde54f",
+    "chamber": "1271 entries, MATCH, head d7fd824b2500464e9e643f6409944e248f056d032f8eb9490fe0d488edb37e2e",
+    "dcac": "9 entries, MATCH, head b1091b1fe46e545a99c19780a18bb22d24428bccf97810428232f83ce74e1892 (witness GEN 05 form included)",
+    "ethereum": "genesis, MATCH, c2fb55f181bb3bef49ae6d71d5f3661e7476ed3178f7c6dab11769a45b6cda59",
+    "polygon": "genesis, MATCH, db4f5773ba4f9ca74ebcaf3c90eda317f8973d775905d0c8bd6fdb43053e3b31",
+    "router": "manifest only (see router/SEGMENTS__MANIFEST.json), terminal fe410ec96199561b47052ce4bb036883953213bae24d18538087d9ac5c0f614e",
+    "skap-signing": "69 pairs, 138 entries, MATCH, terminal 4805496a652e4be953ee31c1f806830670615ef4e7116e5f688f9c1590559aa4",
+    "solana": "genesis, MATCH, da4d1d76dd2bd9eb81b2d50c47a93a4de2490bafc574aec0f0763297699031ac",
+    "stegverse-mail": "receipt chain as filed on its surface at carriage time (hash-only entries)"
+  },
+  "ledgers": {
+    "4lph4": {
+      "files": {
+        "segment-0001.jsonl": {
+          "bytes": 90159,
+          "sha256": "4c811497620bd175109a8371fdf8e7f6192ad793e718eaa7143c84ca7b6c9356"
+        }
+      }
+    },
+    "8374-endpoint": {
+      "files": {
+        "segment-0001.jsonl": {
+          "bytes": 1012752,
+          "sha256": "f349cbe372f7cd7be01b3597702fdf1bc2f82509d1b71a98c55931ee840af514"
+        },
+        "segment-0002.jsonl": {
+          "bytes": 1246503,
+          "sha256": "b599c5dab688055c536f4067f973480c8e5b7fa475f78ca431532002d83e556b"
+        },
+        "segment-0003.jsonl": {
+          "bytes": 985936,
+          "sha256": "09d27c440a23ab48043a045ed38437cb55de5b82dab4da37523501d6c3894004"
+        },
+        "segment-0004.jsonl": {
+          "bytes": 184501,
+          "sha256": "7128aeb0f835611d5f9e57f1bc4d93ac188f963e27ae960b2b132cefed1d3fbc"
+        }
+      }
+    },
+    "anchor-chain": {
+      "files": {
+        "WITNESS__MANIFEST.json": {
+          "bytes": 2614,
+          "sha256": "8eaf9f61e58e1c50df4c3ba0b8c0d172496a9ed9a8c10baa07172ad4b3412a84"
+        },
+        "chain.jsonl": {
+          "bytes": 392683,
+          "sha256": "801b358c6d4f6b1550eb1ab8447c224f95653caa8d75d0aaa719c0a62544771a"
+        },
+        "refusals.jsonl": {
+          "bytes": 60121,
+          "sha256": "474c71875079d136ddef568affc1810619d94b6b28e27c325440ec389d95ebce"
+        }
+      }
+    },
+    "arbitrum": {
+      "files": {
+        "pairchain.jsonl": {
+          "bytes": 511,
+          "sha256": "774d2cf796a7cee0243aca9826291a5d2f109aa674e32e70ef785b049ea9feac"
+        }
+      }
+    },
+    "bnb": {
+      "files": {
+        "pairchain.jsonl": {
+          "bytes": 508,
+          "sha256": "95636509091115d46cdb8dce07f7fee5ffc17f273bf5df056b503f3a365556cd"
+        }
+      }
+    },
+    "chamber": {
+      "files": {
+        "kv_assistant_chain.jsonl": {
+          "bytes": 2640431,
+          "sha256": "0cd740e022d5a667f8fd33c9197ee7fcbd9ce35d6a625e0da96f4a9e3fced755"
+        }
+      }
+    },
+    "dcac": {
+      "files": {
+        "RULE__ARTIFACT__DCAC__01.md": {
+          "bytes": 2775,
+          "sha256": "b20fba517f16ef9c25b681acae830997d0d6c8e53c33fbfdd779ad30e92c521d"
+        },
+        "WITNESS__MANIFEST.json": {
+          "bytes": 1819,
+          "sha256": "e9b20d1f03742529fba0f803df4990d4055f9aeedfafe24e92dd74b15b5b1805"
+        },
+        "chain.jsonl": {
+          "bytes": 8219,
+          "sha256": "d6e855a7506b7c7d75c15478a5a8a465854a0e370845b84fbae1c5f1bb513b6a"
+        },
+        "refusals.jsonl": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "verify_dcac.py": {
+          "bytes": 1904,
+          "sha256": "1c6f3caf6bf224e389eb129dcdbbc2c9154b2b57d56f8b410471c7c9d1c4ced2"
+        }
+      }
+    },
+    "ethereum": {
+      "files": {
+        "pairchain.jsonl": {
+          "bytes": 511,
+          "sha256": "ede5e97a53d3ccb6510c0f17821ae2213453239b867bb374312e077cf5467a53"
+        }
+      }
+    },
+    "polygon": {
+      "files": {
+        "pairchain.jsonl": {
+          "bytes": 508,
+          "sha256": "8a4058217c6916a2bc4cdae6ed5f20c0340eeab02b0b94e5f3bc4f122e8a5384"
+        }
+      }
+    },
+    "router": {
+      "files": {
+        "SEGMENTS__MANIFEST.json": {
+          "bytes": 1177,
+          "sha256": "dfd9fd797a5fbd4d1c1e8ad1792e0c4f6712837b44b4a8f2b8cc64491fc8aa51"
+        }
+      }
+    },
+    "skap-signing": {
+      "files": {
+        "segment-0001.jsonl": {
+          "bytes": 113932,
+          "sha256": "f67e5b7c9d3410961dc6e48e13c0b9667b5d6aafd313e1a10190fd6759d5a40c"
+        }
+      }
+    },
+    "solana": {
+      "files": {
+        "pairchain.jsonl": {
+          "bytes": 490,
+          "sha256": "2f91d653e9ab7cec990af3eb9c2e4d549cda4de23eca6ad2db4bb5f3caa45bc2"
+        }
+      }
+    },
+    "stegverse-mail": {
+      "files": {
+        "chain.jsonl": {
+          "bytes": 23545,
+          "sha256": "21b234070668a53b40f796b039a7b168f7e483c586e106d791f71185a9897dfa"
+        }
+      }
+    }
+  },
+  "package": "StegVerse ledger records carried to Site"
+}

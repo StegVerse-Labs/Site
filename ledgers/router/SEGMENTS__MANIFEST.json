@@ -1,0 +1,27 @@
+{
+  "carriage_form": "MANIFEST ONLY \u2014 the full record (114.6 MB across 3 segments) is not carried as git files; it serves at its own surface and its terminal stands welded into both anchor chains (AC seq 295, DCAC seq 4). This manifest fixes the record's identity at carriage time; full-record repo carriage is a separate engineering question (segment splitting or LFS), not silently flattened into this grade.",
+  "entries": 1410,
+  "ledger": "8374 router layer (relay and settle layer over the 8374 rail)",
+  "receipt_pairs": 705,
+  "segments": [
+    {
+      "bytes": 1060490,
+      "file": "segment-0001.jsonl",
+      "lines": 500,
+      "sha256": "e215c708580e76384efacec45eea3b275346825e7a4e27cc11dc59bf3437981e"
+    },
+    {
+      "bytes": 48066056,
+      "file": "segment-0002.jsonl",
+      "lines": 500,
+      "sha256": "c85008f7d849b8be1de5168841d7de7021bcf20388bf0c1095bc96be6aa6e3da"
+    },
+    {
+      "bytes": 65522020,
+      "file": "segment-0003.jsonl",
+      "lines": 410,
+      "sha256": "4661e33602f4efbf0e89a6d68d98859e51a31b1a37be1ef8ec4e05b2361ef31f"
+    }
+  ],
+  "terminal_anchor": "fe410ec96199561b47052ce4bb036883953213bae24d18538087d9ac5c0f614e"
+}
