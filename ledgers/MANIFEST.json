@@ -11,7 +11,7 @@
     "dcac": "9 entries, MATCH, head b1091b1fe46e545a99c19780a18bb22d24428bccf97810428232f83ce74e1892 (witness GEN 05 form included)",
     "ethereum": "genesis, MATCH, c2fb55f181bb3bef49ae6d71d5f3661e7476ed3178f7c6dab11769a45b6cda59",
     "polygon": "genesis, MATCH, db4f5773ba4f9ca74ebcaf3c90eda317f8973d775905d0c8bd6fdb43053e3b31",
-    "router": "manifest only (see router/SEGMENTS__MANIFEST.json), terminal fe410ec96199561b47052ce4bb036883953213bae24d18538087d9ac5c0f614e",
+    "router": "two points carried (ledgers/router/POINTS.json: genesis entry + terminal entry, terminal fe410ec96199561b47052ce4bb036883953213bae24d18538087d9ac5c0f614e) + segment manifest (ledgers/router/SEGMENTS__MANIFEST.json); the interior is reconstructed by the segment mechanism from the record at its serving surface \u2014 size is not a carriage criterion",
     "skap-signing": "69 pairs, 138 entries, MATCH, terminal 4805496a652e4be953ee31c1f806830670615ef4e7116e5f688f9c1590559aa4",
     "solana": "genesis, MATCH, da4d1d76dd2bd9eb81b2d50c47a93a4de2490bafc574aec0f0763297699031ac",
     "stegverse-mail": "receipt chain as filed on its surface at carriage time (hash-only entries)"
@@ -127,6 +127,10 @@
     },
     "router": {
       "files": {
+        "POINTS.json": {
+          "bytes": 4022,
+          "sha256": "aa400fdc64a3784f06e12ecedc030014a4506c20b336584eb6a9fd495df8ddc8"
+        },
         "SEGMENTS__MANIFEST.json": {
           "bytes": 1177,
           "sha256": "dfd9fd797a5fbd4d1c1e8ad1792e0c4f6712837b44b4a8f2b8cc64491fc8aa51"

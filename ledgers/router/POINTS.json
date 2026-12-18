@@ -1,0 +1,87 @@
+{
+  "entries": 1410,
+  "interior_source": "The router record at its serving surface (router service, receipts segments 1-3); the segment manifest beside this file fixes each segment's SHA-256.",
+  "leading_point": {
+    "entry": {
+      "content": {
+        "crossing": {
+          "action": "evaluate",
+          "counterparty": "cleanroom-bot-q-router",
+          "resource": "https://8374.stegverse.org/crossing",
+          "router": "8374.@router",
+          "scope_ref": "ME-EVAL-01",
+          "scope_requested": "receipt-only",
+          "seller_origin": "https://8374.stegverse.org",
+          "settlement_mode": "relay",
+          "tier": "receipt-only"
+        },
+        "disposition": "FAIL_CLOSED",
+        "executed": false,
+        "index_in_pair": 0,
+        "kind": "REFUSAL_ATTEMPT",
+        "pair_class": "EVALUATION",
+        "pair_id": "PAIR-000001",
+        "recorded_by": "8374.@router (StegVerse LLC)",
+        "router": "8374.@router",
+        "side": "attempt",
+        "ts": "2026-11-19T18:44:18.662442+00:00"
+      },
+      "hash": "9678d4a383f483aee3430610b60105adaf4e9ab3c961ccf2f548cad00719f8d7",
+      "i": 1,
+      "prev": "GENESIS"
+    },
+    "line": 1,
+    "segment": "segment-0001.jsonl"
+  },
+  "ledger": "8374 router layer (relay and settle layer over the 8374 rail)",
+  "mechanism": "Between any two points along the same chain, a segment exists and the interior can be recomputed exactly to the resolution specified on the leading edge of the segment (Rigel, 2026-12-17). This file carries the two points; the interior is reconstructed by the segment mechanism, never stored wholesale. Genesis is the ideal leading point.",
+  "receipt_pairs": 705,
+  "terminal_anchor": "fe410ec96199561b47052ce4bb036883953213bae24d18538087d9ac5c0f614e",
+  "terminal_point": {
+    "entry": {
+      "content": {
+        "disposition": "SETTLEMENT_FAILED",
+        "index_in_pair": 1,
+        "kind": "SETTLEMENT_FAILURE_PARENT_ANCHOR",
+        "pair_anchor": "59e1d4038326dd851734a650692b68b515c5c40bfc62edc73d56d78a4c7b3441",
+        "pair_class": "SETTLEMENT",
+        "pair_id": "PAIR-000705",
+        "recorded_by": "8374.@router (StegVerse LLC)",
+        "router": "8374.@router",
+        "settlement": {
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "attempted": true,
+          "build": "ROUTER-V1",
+          "error": "eth_estimateGas: execution reverted: ERC20: transfer amount exceeds balance",
+          "failed_predicate": "the transferWithAuthorization call simulates successfully against the live USDC contract",
+          "failure_code": "SETTLEMENT_SIMULATION_REVERTED",
+          "mode": "self-relayer",
+          "nonce": "0x6440f6099a6bd91b77f81e57de2327cb184ae76c13c4eca8b869aab0055921ad",
+          "owning_goal": "MACHINE-ECONOMY-ENTRY-01 / GATE-2",
+          "payTo": "0x7721aB66161e60fCcA59CCe2A86817cbdd9b16Be",
+          "relayer": "0x41373698C8700330B56bDB5D186B6E63d2cCd936",
+          "relayer_balance_wei": 14312449703724063,
+          "required_evidence_or_repair": "the authorization's on-chain predicates failed (nonce already used on-chain, window closed on-chain, or payer balance below the authorized value); a fresh funded authorization is required",
+          "rpc": "https://base-rpc.publicnode.com",
+          "settlement_state": "FAILED_TERMINAL",
+          "status": "FAIL_CLOSED",
+          "terminal_confirmed": true,
+          "terminal_evidence": {
+            "authorization_state": "unconsumed",
+            "authorized_value_micro_usdc": 1843,
+            "payer_balance_micro_usdc": 0
+          },
+          "value_micro_usdc": 1843
+        },
+        "settles_pair_id": "PAIR-000703",
+        "side": "parent_anchor",
+        "ts": "2026-12-17T10:03:57.190612+00:00"
+      },
+      "hash": "fe410ec96199561b47052ce4bb036883953213bae24d18538087d9ac5c0f614e",
+      "i": 1410,
+      "prev": "59e1d4038326dd851734a650692b68b515c5c40bfc62edc73d56d78a4c7b3441"
+    },
+    "line": 1410,
+    "segment": "segment-0003.jsonl"
+  }
+}
