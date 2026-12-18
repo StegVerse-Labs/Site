@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 36: Cryptographic Basics · StegLearn</title>
+</head>
+<body>
+<main>
+<h1>Lesson 36: Cryptographic Basics</h1>
+<p>This lesson stands in the StegLearn pay-as-you-go series. The reading and the practice on your own device are free. The workstation part stands behind the resource gate described on this page, under the series&#x27; boundary rule: as free as it can be up to the point where additional resources must be presented for the lesson. Its subject is the roadmap&#x27;s cryptography bullet: hashing, encryption, digital signatures, key exchange, and TLS concepts. Its fixture is one line of text, written and hash-named inside the instance (SHA-256 e958a42d6f3ceb2d26233735783cea9532684d05a4a5aaca5f02a1de48007744). Every act is local: the only certificate is self-signed for localhost inside the instance, and no network connection is made anywhere in this lesson.</p>
+<h2>Four different acts that all get called crypto</h2>
+<p>Hashing is one-way summarising: SHA-256 of the fixture is e958a42d..., and changing a single digit in the message (40 to 41) produces 6973a563..., a hash differing in 59 of its 64 hex positions, the avalanche effect that makes a hash a fingerprint rather than a summary with slack. Encryption is reversible under a key: the lesson encrypts the fixture with AES-256 in CBC mode through the pinned environment&#x27;s OpenSSL (a stated lab passphrase, no salt, so the ciphertext is deterministic and its SHA-256, 16323392..., is a citable figure), and decryption returns the original byte for byte. A signature binds a key to a message: the lesson&#x27;s keyed hash (HMAC with SHA-256, the symmetric form, named as such on this face) is cebcd0a3... for the fixture; the genuine message verifies and a tampered amount does not. Key derivation stretches a passphrase into a key of stated length: the derived key&#x27;s hex runs 64 characters.</p>
+<table>
+<tr><th>StegArchitecture form</th><th>Traditional-runtime counterpart</th></tr>
+<tr><td>A hash computed at a crossing and standing as the record&#x27;s name for its content</td><td>A checksum, a content address, or a git blob name, the same act</td></tr>
+<tr><td>A signature verified at a crossing, the verification recomputed by the reader</td><td>A TLS handshake&#x27;s signatures or a signed release artefact, verified the same way</td></tr>
+<tr><td>A key derived under stated parameters, the parameters standing with the derivation</td><td>A KDF in a password store or a key hierarchy, the same construction</td></tr>
+<tr><td>The secrecy of a key that never crosses: the record can hold a key&#x27;s fingerprint and no entry that proves the key itself never left its holder (ABSENT_NAMED)</td><td>No counterpart: a runtime holds keys in memory or an HSM; non-disclosure is not a log entry in either</td></tr>
+</table>
+<h2>The pieces, in words</h2>
+<p>The asymmetric forms are read, and their absence from the acts is named rather than gestured at. A digital signature in its usual form uses a private key to sign and a public key to verify, so verification needs no shared secret; the workstation&#x27;s HMAC form shares one secret between signer and verifier, which teaches the verification discipline and not the custody asymmetry. Key exchange is the protocol act of arriving at a shared secret over a channel both parties assume is overheard, the Diffie-Hellman construction and its elliptic-curve forms; it is a multi-party protocol and this lesson&#x27;s single instance does not perform it. TLS is the composition the reading assembles: a handshake that authenticates a certificate, exchanges keys, and then encrypts the session, which is why the workstation&#x27;s last act mints the certificate such a handshake would present.</p>
+<p>That certificate is self-signed for localhost, subject and issuer both CN = localhost, generated inside the instance with a 2048-bit key and a stated 30-day life. Self-signing is the honest lab form: the certificate&#x27;s mathematics is real, and its trust is exactly nothing beyond the instance, because no authority vouches for it. The lesson&#x27;s point stands in that contrast: a certificate&#x27;s cryptography and a certificate&#x27;s trust are two different properties, and TLS presents both at once.</p>
+<p>The four acts also divide by what protects them: a hash is protected by the mathematics of its construction, an encryption by the secrecy of its key, a signature by the custody of its key, and a derivation by the cost of its parameters. Naming which protection each act leans on is the beginning of judging any real construction that claims the same names.</p>
+<h2>Practice on your own device</h2>
+<p>These five acts run on any machine you already hold. Nothing additional is presented, so under the series&#x27; boundary rule they are free.</p>
+<p>1. State the fixture&#x27;s SHA-256 and how many hex positions differ after one digit changes, and what that property is called.</p>
+<p>2. Which of the four acts (hash, encryption, signature, derivation) is reversible, and under what?</p>
+<p>3. The tampered message fails signature verification. State what was changed and what the verifier compared.</p>
+<p>4. State the difference between the lesson&#x27;s HMAC signature and an asymmetric signature, in terms of who holds what.</p>
+<p>5. The lab certificate is self-signed. State its subject, and why its trust is nothing beyond the instance even though its mathematics is real.</p>
+<section class="gate">
+<h2>The resource gate</h2>
+<p>Here the lesson changes kind. Everything above ran on a machine you already hold. The workstation part provisions a StegVM for your Node ID: an additional resource, presented for this lesson. Under the boundary rule, as free as it can be up to the point where additional resources must be presented for the lesson, the payment begins exactly here, at the act that provisions the workstation, and the stack it must cover stands on this face, derived, not stipulated.</p>
+<p>Receipted actions: the workstation part receipts fourteen crossings at the receipt rung of 0.0005 (spin-up, twelve acts, teardown) and one full evaluation at 0.015, the evaluation that folds the lesson&#x27;s chain and grades its state entire: 14 x 0.0005 + 1 x 0.015 = 0.0220, in USDT on the 4LPH4 rail, mirrored in USDC on the 8374 router.</p>
+<p>Compute, measured, not priced from a table: on this host, spin-up with replay of the 14 receipts took between 0.134 and 0.142 seconds across three trials, and the full cycle (spin-up, the twelve acts, teardown) between 1.72 and 1.98 seconds (PHASE3__MEASUREMENTS.md, stegvm folder, this series). A production hosting measures the same quantities on its own substrate and derives its compute term from its reconciled payables pool, by the ledger&#x27;s stated allocation rule.</p>
+<p>Margin: MARGIN_TERM, a percentage of the derived stack, always collected, covering StegVerse LLC&#x27;s payables. The percentage is the company&#x27;s to state; it is not invented on this page. The price you are quoted at the gate is the derived stack with the margin term applied, and the derivation travels with the quote.</p>
+<p>The $0.50 validation act stands separate and optional, as everywhere in this series: a graded determination of the lesson&#x27;s assessment, receipted against your Node ID, feeding the series&#x27; badges. It is not part of the gate stack.</p>
+</section>
+<h2>The workstation: hash, sign, encrypt, certify, receipted</h2>
+<p>The workstation is a StegVM: an ephemeral instance provisioned for your Node ID when the gate&#x27;s crossing settles. Every act inside it is receipted into a hash chain under your Node ID. The instance is stateless; the record is the state. Spin a new instance up and it replays your receipts to the last available receipt and materializes the same folded state; teardown destroys the instance and loses nothing, because nothing lived only in the instance. The twelve acts:</p>
+<p>1. Write the fixture, message.txt (one line), into the instance.<br>
+2. Name it: its SHA-256, which must read e958a42d6f3ceb2d26233735783cea9532684d05a4a5aaca5f02a1de48007744.<br>
+3. Write hash.py: the hash, the one-digit change, and the avalanche count.<br>
+4. Run it: 59 of 64 hex positions differ; the same input gives the same hash.<br>
+5. Write sign.py: the keyed signature, its verification, the tamper, and key derivation.<br>
+6. Run it: signature cebcd0a3...; genuine verifies, tampered does not.<br>
+7. Write tls.py: AES-256 encryption and decryption, then a self-signed localhost certificate.<br>
+8. Run it: ciphertext SHA-256 16323392...; decryption returns the original; subject and issuer both CN = localhost.<br>
+9. Write verify.py: the hash, the signature, and the round trip recomputed independently.<br>
+10. Run it: all three recount, agreement printed.<br>
+11. Write the lesson&#x27;s card, crypto-card.json, and run it.<br>
+12. Hash the state entire.</p>
+<p>On completion the instance holds the fixture, the three scripts, the certificate artefacts, the verification, and the card. Your chain stands at 14 receipts, and the folded state is the lab&#x27;s manifest.</p>
+<h2>What this lesson proves, and what it does not prove</h2>
+<p>It proves that the stated constructions behave as printed on the hash-bound fixture: the avalanche count, the signature&#x27;s acceptance and rejection, and the encryption round trip all recompute in the verification act.</p>
+<p>It does not prove the lab passphrase or lab keys are safe to use anywhere; they are stated teaching values. It does not perform key exchange or an asymmetric signature, and it does not establish trust in the self-signed certificate, which has none beyond the instance by construction.</p>
+<h2>Assessment</h2>
+<p>1. State the avalanche count and what input change produced it.</p>
+<p>2. Hashing and encryption differ in reversibility. State the difference and what each is for.</p>
+<p>3. The signature in the acts is the symmetric form. Name it, and state what the asymmetric form changes about who must hold a secret.</p>
+<p>4. What does TLS compose, in the reading&#x27;s three parts?</p>
+<p>5. In the workstation run, which act mints the certificate, and what two names does it carry as subject and issuer?</p>
+<p>6. Which row of the counterpart table is ABSENT_NAMED, and why can no log entry fill it?</p>
+</main>
+</body>
+</html>

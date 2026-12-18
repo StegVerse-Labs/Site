@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anchor Lesson 3: The Governed Rejoin · StegLearn</title>
+</head>
+<body>
+<main>
+<h1>Anchor Lesson 3: The Governed Rejoin</h1>
+<p>This lesson stands in the StegLearn anchor lessons. The reading and the practice on your own device are free; the workstation part stands behind the resource gate described on this page. Its subject is the governed rejoin (build W-9, spec SPEC__GOVERNED__REJOIN__01): a fork dealt the complete disposition set at key generation, six segments, one per disposition, whose rejoin is a solving, not a merge. Its record is three live forks: Fork A at anchor 97 terminating ALLOW at 104, Fork B at 105 terminating DENY at 112, and Fork C at 113 terminating FAIL_CLOSED at 120. Nothing in this lesson touches any system but your own instance. The workstation fixture is written and hash-named inside the instance (SHA-256 7ea2b366daf3f33bc6756baa5809d3fb7b94a3202596c1c383aa0f33f755a818).</p>
+<h2>Six segments, one solving</h2>
+<p>A governed fork declares six segments, one for each disposition in the complete set: ALLOW, NOT_ALLOW, DENY, NOT_DENY, NONCE, and FAIL_CLOSED. NONCE is a carried, intended member of the set, at parity cost, not an error. At key generation each segment is dealt a key; the segment&#x27;s value is an iterated hash, HMAC-SHA-512 from the key, iterated SHA-512 to a depth of the close&#x27;s span count plus one, the plus one being the key&#x27;s own hash creation. The fork&#x27;s face carries the segments&#x27; labels and commitments in the clear; it never carries a value or a key. One segment is the carrier: the package is sealed to its value, and the package&#x27;s release is its carrier&#x27;s solving. Which segment carries is declared on the face, as is whether the package is a sole instance or a carriage copy: Fork A is a sole instance, Fork B a carriage copy.</p>
+<p>Exhaustion is derived, never committed. The budget is computed from the manifest at the attempt: the sum, over the five non-governor segments, of each segment&#x27;s declared span plus one. Fork A&#x27;s budget derives to 19 and its solving spends exactly 19. Fork B derives 16 and terminates DENY at 112, naming its mismatched segment, because a presented value did not match its commitment; its package stands unrecovered. Fork C derives a budget of 17 against a required 21 and terminates FAIL_CLOSED at 120. The FAIL_CLOSED segment is the governor: unmetered, it is the control boundary necessary for rejoin, the rate limiter of the form. All six dispositions are calculated at the rejoin, simultaneously, and must match; the carrier segment&#x27;s disposition characterizes the rejoin.</p>
+<table>
+<tr><th>StegArchitecture form</th><th>Traditional-runtime counterpart</th></tr>
+<tr><td>Dispositions dealt as keyed, committed segments at generation, solved simultaneously at the rejoin</td><td>A policy engine evaluating rules at request time against a standing rule set</td></tr>
+<tr><td>Exhaustion derived from the manifest at the attempt, the FAIL_CLOSED segment as the governor</td><td>A rate limiter with a configured quota, the quota a number in a config file</td></tr>
+<tr><td>The package sealed to the carrier segment&#x27;s value; release is the carrier&#x27;s solving</td><td>An encrypted payload with its key held by a key service, released on a policy decision</td></tr>
+<tr><td>Whether the six keys were generated exactly as the face declares: the record holds commitments and no entry that settles the generation act itself (ABSENT_NAMED)</td><td>No counterpart: a key ceremony is attested by its participants; the attestation is not a recomputation</td></tr>
+</table>
+<h2>The pieces, in words</h2>
+<p>There are exactly three terminal forms. ALLOW: every presented value matches its commitment within the derived budget, and the carrier&#x27;s value unseals the package. DENY: a presented value does not match, the terminal names the segment, and nothing is released. FAIL_CLOSED: the required work exceeds the derived budget, exhaustion is reached, and the governor&#x27;s segment is where the solving stops. A governed fork admits no plain rejoin (refused, REJOIN_GOVERNED_FORM), no solving on fewer than six keys (GOVERNED_KEYS_INCOMPLETE, nothing dissipated, the fork stands unterminated), and no second attempt (GOVERNED_REJOIN_TERMINAL_STANDS, the first terminal is final). Fork A&#x27;s record carries all three refusals beside its terminal, at refusals 12, 13, and 14.</p>
+<p>Segment count grades the form: one segment is the lowest grade, and six, the complete disposition space, is the highest. That grading is why this lesson&#x27;s fork carries six segments where Lesson 1&#x27;s carried two: the governed form is the fork-join form with the complete space dealt at generation, so that whatever the act&#x27;s outcome is, its segment already stands, keyed and committed, before the act is attempted.</p>
+<h2>Practice on your own device</h2>
+<p>These five acts run on any machine you already hold. Nothing additional is presented, so under the series' boundary rule they are free.</p>
+<p>1. Fork A&#x27;s declared spans are 3, 2, 4, 2, 3, and 2, the last being the governor&#x27;s. Derive its budget and state the rule you used.</p>
+<p>2. Fork C required 21 against a budget of 17. State its terminal form and which segment is the boundary where solving stops.</p>
+<p>3. A governed fork is presented with five of its six keys. What happens, and what is the fork&#x27;s state afterwards?</p>
+<p>4. Fork B&#x27;s package stands unrecovered although its digest matches. Which terminal form is that, and what does the terminal name?</p>
+<p>5. What does NONCE&#x27;s presence in the dealt set, at parity cost, say about what the set is for?</p>
+<section class="gate">
+<h2>The resource gate</h2>
+<p>Here the lesson changes kind. Everything above ran on a machine you already hold. The workstation part provisions a StegVM for your Node ID: an additional resource, presented for this lesson. Under the boundary rule, as free as it can be up to the point where additional resources must be presented for the lesson, the payment begins exactly here, at the act that provisions the workstation, and the stack it must cover stands on this face, derived, not stipulated.</p>
+<p>Receipted actions: the workstation part receipts fourteen crossings at the receipt rung of 0.0005 (spin-up, twelve acts, teardown) and one full evaluation at 0.015, the evaluation that folds the lesson&#x27;s chain and grades its state entire: 14 x 0.0005 + 1 x 0.015 = 0.0220, in USDT on the 4LPH4 rail, mirrored in USDC on the 8374 router.</p>
+<p>Compute, measured, not priced from a table: on this host, spin-up with replay of the 14 receipts took between 0.054 and 0.064 seconds across three trials, and the full cycle (spin-up, the twelve acts, teardown) between 1.02 and 1.40 seconds (ANCHOR__MEASUREMENTS.md, stegvm folder, this set). A production hosting measures the same quantities on its own substrate and derives its compute term from its reconciled payables pool, by the ledger&#x27;s stated allocation rule.</p>
+<p>Margin: MARGIN_TERM, a percentage of the derived stack, always collected, covering StegVerse LLC&#x27;s payables. The percentage is the company&#x27;s to state; it is not invented on this page. The price you are quoted at the gate is the derived stack with the margin term applied, and the derivation travels with the quote.</p>
+<p>The $0.50 validation act stands separate and optional, as everywhere in this series: a graded determination of the lesson&#x27;s assessment, receipted against your Node ID, feeding the series&#x27; badges. It is not part of the gate stack.</p>
+</section>
+<h2>The workstation: a governed solving in miniature, receipted</h2>
+<p>The workstation is a StegVM: an ephemeral instance provisioned for your Node ID when the gate&#x27;s crossing settles. Every act inside it is receipted into a hash chain under your Node ID. The instance is stateless; the record is the state. Spin a new instance up and it replays your receipts to the last available receipt and materializes the same folded state; teardown destroys the instance and loses nothing, because nothing lived only in the instance. The twelve acts:</p>
+<p>1. Write the fixture, manifest.txt (Fork A&#x27;s manifest and the three live terminals), into the instance.<br>
+2. Name it: its SHA-256, which must read 7ea2b366daf3f33bc6756baa5809d3fb7b94a3202596c1c383aa0f33f755a818.<br>
+3. Write governed.py: the six-segment miniature, values iterated from lab keys, commitments computed, the budget derived.<br>
+4. Run it: budget 19, spend equals budget, package recovered, disposition ALLOW.<br>
+5. Write outcomes.py: the DENY case naming its segment, and the FAIL_CLOSED case at required 21 against budget 17.<br>
+6. Run it: mismatched segment named, FAIL_CLOSED at exhaustion, the governor the boundary.<br>
+7. Write live.py: the three live forks read from the fixture.<br>
+8. Run it: A ALLOW at 104, B DENY at 112, C FAIL_CLOSED at 120.<br>
+9. Write verify.py: the budget re-derived from the fixture alone.<br>
+10. Run it: recount budget 19, agreement printed.<br>
+11. Write the lesson&#x27;s card, governed-card.json, and run it: the figures standing with the fixture&#x27;s hash.<br>
+12. Hash the state entire: every file in the lab, named by its SHA-256.</p>
+<p>On completion the instance holds the fixture, the three scripts, the verification, and the card. Your chain stands at 14 receipts, and the folded state is the lab&#x27;s manifest.</p>
+<h2>What this lesson proves, and what it does not prove</h2>
+<p>It proves that the lab&#x27;s governed miniature derives its budget from its manifest, solves to ALLOW when every value matches, names its segment on DENY, and terminates FAIL_CLOSED when required work exceeds the derived budget.</p>
+<p>It does not prove the live forks&#x27; keys were generated as their faces declare; commitments bind values, not generation ceremonies. It is demonstration scale: six segments, one chain, one host. Endpoint compromise and implementation error are outside what any of these lessons prove, here as everywhere in the set.</p>
+<h2>Assessment</h2>
+<p>1. Derive Fork A&#x27;s budget from its spans, stating the governor&#x27;s treatment.</p>
+<p>2. Name the three terminal forms and the condition of each.</p>
+<p>3. What is the depth of a segment&#x27;s value, and what is the plus one?</p>
+<p>4. What refuses a solving attempted with five keys, and what is dissipated in that attempt?</p>
+<p>5. In the workstation run, which act receipts the fixture&#x27;s hash, and what does that let a later reader check?</p>
+<p>6. This page&#x27;s counterpart table holds one row marked ABSENT_NAMED. Which row, and why is there no counterpart to put in its place?</p>
+</main>
+</body>
+</html>
