@@ -1,0 +1,306 @@
+{
+ "page": "intent",
+ "title": "Intent: StegLearn",
+ "form": "lesson",
+ "line": "derivations",
+ "derivation": 5,
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "Derivation 5: Intent",
+   "mr": "Derivation 5: Intent",
+   "es": "Derivación 5: Intención",
+   "fr": "Dérivation 5 : Intention",
+   "it": "Derivazione 5: Intento",
+   "nl": "Afleiding 5: Intentie",
+   "ja": "導出5：意図"
+  },
+  {
+   "en": "A StegLearn lesson, from the StegVerse record",
+   "mr": "StegVerse record madhun ek StegLearn Paath",
+   "es": "Una Lección de StegLearn, del registro de StegVerse",
+   "fr": "Une Leçon StegLearn, tirée de l’enregistrement StegVerse",
+   "it": "Una Lezione StegLearn, dal record di StegVerse",
+   "nl": "Een Les van StegLearn, uit het record van StegVerse",
+   "ja": "StegVerse のレコードからの StegLearn レッスン"
+  },
+  {
+   "en": "Everything so far exists only once it is recorded: states, transitions, receipts, determinations. One element breaks that rule. Intent exists before the record: a state holds it toward a transition not yet made. This lesson constructs what can and cannot be known about intent: it is carried by the hop, it is known only by its crossings, and determinations judge acts, not claimed motives. From those three facts the lesson derives why coordination is possible at base level and orchestration is not.",
+   "mr": "Aataparyant sagla fakt tevha astitvat yeta jevha te record hota: states, transitions, pavti, nirnay. Ek element ha niyam modto. Intent record chya aadhi astitvat asto: ek state te ajun na jhalelya transition kade dharun thevte. Ha Paath intent baddal kay mahit hou shakta ani kay hou shakat nahi he banavto: te hop dware vahile jate, te fakt tyachya crossings varunach kalte, ani nirnay krutincha nyay kartat, davela gelelya hetuncha nahi. Ya teen goshtinvarun ha Paath derivation karto ki base level var coordination ka shakya aahe ani orchestration ka nahi.",
+   "es": "Todo lo visto hasta ahora existe solo una vez que queda registrado: estados, transiciones, recibos, determinaciones. Un elemento rompe esa regla. La intención existe antes del registro: un estado la sostiene hacia una transición aún no realizada. Esta lección construye lo que puede y no puede saberse sobre la intención: la transporta el salto, se conoce solo por sus cruces, y las determinaciones juzgan actos, no motivos declarados. De esos tres hechos la lección deriva por qué la coordinación es posible en el nivel base y la orquestación no.",
+   "fr": "Tout ce qui a été vu jusqu’ici n’existe qu’une fois enregistré : états, transitions, reçus, déterminations. Un élément rompt cette règle. L’intention existe avant l’enregistrement : un état la tient vers une transition pas encore faite. Cette leçon construit ce qui peut et ne peut pas être su sur l’intention : elle est portée par le saut, elle n’est connue que par ses croisements, et les déterminations jugent les actes, non les motifs revendiqués. De ces trois faits, la leçon dérive pourquoi la coordination est possible au niveau de base et l’orchestration ne l’est pas.",
+   "it": "Tutto ciò che è stato visto finora esiste solo una volta che viene registrato: stati, transizioni, ricevute, determinazioni. Un elemento rompe quella regola. L’intento esiste prima del record: uno stato lo tiene verso una transizione non ancora fatta. Questa lezione costruisce ciò che si può e non si può sapere sull’intento: è portato dal salto, è conosciuto solo dai suoi attraversamenti, e le determinazioni giudicano gli atti, non i motivi dichiarati. Da questi tre fatti la lezione deriva perché il coordinamento è possibile al livello base e l’orchestrazione no.",
+   "nl": "Alles tot nu toe bestaat pas zodra het is vastgelegd: toestanden, overgangen, ontvangstbewijzen, bepalingen. Eén element breekt die regel. Intentie bestaat vóór het record: een toestand houdt haar vast richting een overgang die nog niet is gemaakt. Deze les bouwt wat wel en niet geweten kan worden over intentie: zij wordt gedragen door de hop, zij is alleen bekend door haar kruisingen, en bepalingen beoordelen daden, geen beweerde motieven. Uit die drie feiten leidt de les af waarom coördinatie op basisniveau mogelijk is en orkestratie niet.",
+   "ja": "ここまでのすべては、記録されて初めて存在します：状態、遷移、レシート、判定。一つの要素がその規則を破ります。意図はレコードより前に存在します：ある状態は、まだ行われていない遷移に向けてそれを保持します。このレッスンは意図について知ることができることとできないことを構築します：それはホップによって運ばれ、その交差によってのみ知られ、判定は行為を裁き、主張された動機は裁きません。この三つの事実から、このレッスンは、なぜ基礎レベルでは調整が可能でオーケストレーションが不可能なのかを導出します。"
+  },
+  {
+   "en": "Source of record: the elemental derivation recorded 2026-12-05 (the principal's derivation, worked in conversation from a single drawing made about two years earlier). The drawing is the principal's and is not reproduced here.",
+   "mr": "Record cha source: 2026-12-05 roji record keleli elemental derivation (principal chi derivation, sumare don varshanpurvi banavalelya ekach drawing varun sambhashanat kaam karun). Drawing principal chi aahe ani ti ithe punha dileli nahi.",
+   "es": "Fuente de registro: la derivación elemental registrada el 2026-12-05 (la derivación del principal, trabajada en conversación a partir de un único dibujo hecho hace unos dos años). El dibujo es del principal y no se reproduce aquí.",
+   "fr": "Source d’enregistrement : la dérivation élémentaire enregistrée le 2026-12-05 (la dérivation du principal, travaillée en conversation à partir d’un seul dessin fait il y a environ deux ans). Le dessin appartient au principal et n’est pas reproduit ici.",
+   "it": "Fonte del record: la derivazione elementare registrata il 2026-12-05 (la derivazione del principal, elaborata in conversazione a partire da un unico disegno fatto circa due anni prima). Il disegno è del principal e non è riprodotto qui.",
+   "nl": "Bron van het record: de elementaire afleiding vastgelegd op 2026-12-05 (de afleiding van de principal, in gesprek uitgewerkt vanuit één tekening die ongeveer twee jaar eerder is gemaakt). De tekening is van de principal en wordt hier niet gereproduceerd.",
+   "ja": "記録の出典：2026-12-05 に記録された基本導出（principal の導出で、約二年前に描かれた一枚の図から会話の中で展開されたもの）。その図は principal のものであり、ここには再現されていません。"
+  },
+  {
+   "en": "The one element before the record",
+   "mr": "Record chya aadhicha ek element",
+   "es": "El único elemento anterior al registro",
+   "fr": "L’unique élément avant l’enregistrement",
+   "it": "L’unico elemento prima del record",
+   "nl": "Het ene element vóór het record",
+   "ja": "レコードより前の一つの要素"
+  },
+  {
+   "en": "A state holds an intent toward a transition it has not made. The intent is real, it is the reason the crossing happens at all, and it appears in no record until the crossing occurs, because a record is made of crossings. The hop carries it: when the transition is proposed across a vicinity, the intent travels with the proposal, as a reference the crossing can name. But what any other state can know of the intent is only what the crossings show. A claimed motive is a statement; the pattern of a state's transitions is evidence. Where the two differ, the derivation is plain about which one a determination may use: determinations judge acts, not claimed motives, and a malicious intent, if it is read at all, is read off the transition pattern only.",
+   "mr": "Ek state, tine ajun na kelelya transition kade intent dharun thevte. Intent khara asto, crossing ghadnyache tech karan asto, ani crossing hoiparyant te kuthlyahi record madhe dista nahi, karan record crossings pasun banlela asto. Hop te vahato: jevha transition ek vicinity chya palikade prastavit kele jate, tevha intent tya prastavasobat pravas karto, ek reference mhanun jyache naav crossing gheu shakta. Pan itar kuthlyahi state la intent baddal je mahit hou shakta te fakt tech aahe je crossings dakhavtat. Davela gelela hetu mhanje ek vidhan; ek state chya transitions cha pattern mhanje purava. Jevha he don vegle astat, tevha nirnay konta vaparu shakto yabaddal derivation spashta aahe: nirnay krutincha nyay kartat, davela gelelya hetuncha nahi, ani dushta intent, jar te kadhi vachle gelech, tar te fakt transition pattern varunach vachle jate.",
+   "es": "Un estado sostiene una intención hacia una transición que no ha realizado. La intención es real, es la razón por la que el cruce ocurre en primer lugar, y no aparece en ningún registro hasta que el cruce ocurre, porque un registro está hecho de cruces. El salto la transporta: cuando la transición se propone a través de una vecindad, la intención viaja con la propuesta, como una referencia que el cruce puede nombrar. Pero lo que cualquier otro estado puede saber de la intención es solo lo que muestran los cruces. Un motivo declarado es una afirmación; el patrón de las transiciones de un estado es evidencia. Donde ambos difieren, la derivación es clara sobre cuál puede usar una determinación: las determinaciones juzgan actos, no motivos declarados, y una intención maliciosa, si se lee en absoluto, se lee solo a partir del patrón de transiciones.",
+   "fr": "Un état tient une intention vers une transition qu’il n’a pas faite. L’intention est réelle, elle est la raison pour laquelle le croisement a lieu tout court, et elle n’apparaît dans aucun enregistrement jusqu’à ce que le croisement se produise, parce qu’un enregistrement est fait de croisements. Le saut la porte : lorsque la transition est proposée à travers un voisinage, l’intention voyage avec la proposition, comme une référence que le croisement peut nommer. Mais ce qu’un autre état peut savoir de l’intention est seulement ce que les croisements montrent. Un motif revendiqué est une déclaration ; le schéma des transitions d’un état est une preuve. Là où les deux diffèrent, la dérivation est claire sur celui qu’une détermination peut utiliser : les déterminations jugent les actes, non les motifs revendiqués, et une intention malveillante, si elle est lue du tout, n’est lue qu’à partir du schéma des transitions.",
+   "it": "Uno stato tiene un intento verso una transizione che non ha fatto. L’intento è reale, è la ragione per cui l’attraversamento avviene in primo luogo, e non appare in nessun record finché l’attraversamento non avviene, perché un record è fatto di attraversamenti. Il salto lo porta: quando la transizione viene proposta attraverso una vicinanza, l’intento viaggia con la proposta, come un riferimento che l’attraversamento può nominare. Ma ciò che qualsiasi altro stato può sapere dell’intento è solo ciò che mostrano gli attraversamenti. Un motivo dichiarato è un’affermazione; lo schema delle transizioni di uno stato è una prova. Dove i due differiscono, la derivazione è chiara su quale una determinazione può usare: le determinazioni giudicano gli atti, non i motivi dichiarati, e un intento malevolo, se viene letto affatto, viene letto solo dallo schema delle transizioni.",
+   "nl": "Een toestand houdt een intentie vast richting een overgang die hij nog niet heeft gemaakt. De intentie is echt, zij is de reden dat de kruising überhaupt plaatsvindt, en zij verschijnt in geen enkel record totdat de kruising plaatsvindt, omdat een record uit kruisingen bestaat. De hop draagt haar: wanneer de overgang over een nabijheid wordt voorgesteld, reist de intentie mee met het voorstel, als een referentie die de kruising kan benoemen. Maar wat een andere toestand van de intentie kan weten, is alleen wat de kruisingen laten zien. Een beweerd motief is een verklaring; het patroon van de overgangen van een toestand is bewijs. Waar die twee verschillen, is de afleiding duidelijk over welke een bepaling mag gebruiken: bepalingen beoordelen daden, geen beweerde motieven, en een kwaadwillende intentie wordt, als zij al wordt gelezen, alleen afgelezen uit het overgangspatroon.",
+   "ja": "ある状態は、まだ行っていない遷移に向けて意図を保持します。その意図は実在し、交差がそもそも起こる理由であり、交差が起こるまでどのレコードにも現れません。なぜならレコードは交差でできているからです。ホップがそれを運びます：遷移がある近傍を越えて提案されると、意図は提案とともに移動し、交差が名指すことができる参照となります。しかし、他のどの状態も意図について知ることができるのは、交差が示すことだけです。主張された動機は声明です；ある状態の遷移のパターンが証拠です。その二つが異なる場合、判定がどちらを使ってよいかについて導出は明快です：判定は行為を裁き、主張された動機は裁かず、悪意のある意図は、読まれるとしても、遷移のパターンからだけ読み取られます。"
+  },
+  {
+   "en": "Coordination, not orchestration",
+   "mr": "Coordination, orchestration nahi",
+   "es": "Coordinación, no orquestación",
+   "fr": "Coordination, pas orchestration",
+   "it": "Coordinamento, non orchestrazione",
+   "nl": "Coördinatie, geen orkestratie",
+   "ja": "調整であり、オーケストレーションではない"
+  },
+  {
+   "en": "Now the derivation pays out. Orchestration would require one state to direct the transitions of others from inside their intent, to hold their not-yet-made transitions as its own plan. But no state can hold another's intent: intent is held by the state whose transition it is, known elsewhere only after the fact, by crossings. So at base level orchestration is impossible, not forbidden, impossible, the way a two-state witness is impossible: the position it would require does not exist in the geometry. What exists instead is coordination: states proposing, observing, agreeing, and determining, each from its own intent, none inside another's.",
+   "mr": "Aata derivation tyacha parinam dete. Orchestration sathi ek state la itaranchya transitions tyanchya intent chya aatun nirdeshit karave lagel, tyanchya ajun na jhalelya transitions swatachi yojana mhanun dharave lagtil. Pan kuthlachi state dusryacha intent dharu shakat nahi: intent te state dharte jyacha to transition aahe, ithe te fakt nantar, crossings varun kalte. Mhanun base level var orchestration ashakya aahe, manai kelele nahi, ashakya, jase don-state sakshidar ashakya aahe: tyala lagnari position geometry madhe astitvat nahi. Tyachya aivaji je astitvat aahe te coordination aahe: states prastav kartat, pahatat, sahamati detat, ani nirnay kartat, pratyek swatachya intent varun, konihi dusryachya intent madhe nahi.",
+   "es": "Ahora la derivación rinde su fruto. La orquestación requeriría que un estado dirigiera las transiciones de otros desde dentro de su intención, que sostuviera sus transiciones aún no realizadas como su propio plan. Pero ningún estado puede sostener la intención de otro: la intención la sostiene el estado cuya transición es, y en otro lugar se conoce solo después del hecho, por los cruces. Así que en el nivel base la orquestación es imposible, no prohibida, imposible, del mismo modo que un testigo de dos estados es imposible: la posición que requeriría no existe en la geometría. Lo que existe en su lugar es la coordinación: estados que proponen, observan, acuerdan y determinan, cada uno desde su propia intención, ninguno dentro de la de otro.",
+   "fr": "Maintenant, la dérivation paie son fruit. L’orchestration exigerait qu’un état dirige les transitions des autres depuis l’intérieur de leur intention, qu’il tienne leurs transitions pas encore faites comme son propre plan. Mais aucun état ne peut tenir l’intention d’un autre : l’intention est tenue par l’état dont elle est la transition, connue ailleurs seulement après coup, par les croisements. Donc, au niveau de base, l’orchestration est impossible, pas interdite, impossible, de la même façon qu’un témoin à deux états est impossible : la position qu’elle exigerait n’existe pas dans la géométrie. Ce qui existe à la place, c’est la coordination : des états qui proposent, observent, s’accordent et déterminent, chacun depuis sa propre intention, aucun à l’intérieur de celle d’un autre.",
+   "it": "Ora la derivazione paga il suo frutto. L’orchestrazione richiederebbe che uno stato dirigesse le transizioni degli altri dall’interno del loro intento, che tenesse le loro transizioni non ancora fatte come il proprio piano. Ma nessuno stato può tenere l’intento di un altro: l’intento è tenuto dallo stato di cui è la transizione, conosciuto altrove solo dopo il fatto, dagli attraversamenti. Quindi al livello base l’orchestrazione è impossibile, non vietata, impossibile, allo stesso modo in cui un testimone a due stati è impossibile: la posizione che richiederebbe non esiste nella geometria. Ciò che esiste invece è il coordinamento: stati che propongono, osservano, concordano e determinano, ciascuno dal proprio intento, nessuno dentro quello di un altro.",
+   "nl": "Nu betaalt de afleiding zich uit. Orkestratie zou vereisen dat één toestand de overgangen van anderen stuurt van binnenuit hun intentie, dat hij hun nog niet gemaakte overgangen als zijn eigen plan vasthoudt. Maar geen toestand kan de intentie van een ander vasthouden: intentie wordt vastgehouden door de toestand wiens overgang het is, elders alleen achteraf bekend, door kruisingen. Dus is orkestratie op basisniveau onmogelijk, niet verboden, onmogelijk, zoals een getuige van twee toestanden onmogelijk is: de positie die zij zou vereisen bestaat niet in de geometrie. Wat in plaats daarvan bestaat is coördinatie: toestanden die voorstellen, waarnemen, overeenkomen en bepalen, elk vanuit zijn eigen intentie, geen enkele binnen die van een ander.",
+   "ja": "ここで導出が実を結びます。オーケストレーションには、ある状態が他の状態の意図の内側からその遷移を指揮し、まだ行われていない遷移を自らの計画として保持することが必要です。しかし、どの状態も他者の意図を保持できません：意図は、その遷移の主体である状態が保持し、他の場所では事後に、交差によってのみ知られます。したがって基礎レベルでは、オーケストレーションは不可能です。禁止されているのではなく、不可能です。二状態の証人が不可能なのと同じです：それが必要とする位置は幾何学の中に存在しません。代わりに存在するのは調整です：各状態が自らの意図から提案し、観察し、合意し、判定し、どの状態も他者の意図の内側にはいません。"
+  },
+  {
+   "en": "The construction below makes the motive-invariance concrete. Two runs of the same acts, one labelled with a helpful claimed motive and one with a hostile one, produce identical dispositions, because the judge reads transitions and guards, never the label. Change the acts and the dispositions change; change only the claimed motive and nothing changes. That asymmetry is the whole lesson in one table.",
+   "mr": "Khaleel construction davela gelelya hetubaddal aparivartanshilata thos karte. Tech kruti don vela chalavalya, ek helpful davela gelela hetu asalela label sobat ani ek hostile asalela, tar donhi sarkhya dispositions tayar hotat, karan nyayadhish transitions ani guards vachto, label kadhi nahi. Kruti badla ani dispositions badaltat; fakt davela gelela hetu badla ani kahi badlat nahi. Ha fark mhanje ek table madhe sampurna Paath.",
+   "es": "La construcción siguiente hace concreta la invariancia frente al motivo. Dos ejecuciones de los mismos actos, una etiquetada con un motivo declarado servicial y otra con uno hostil, producen disposiciones idénticas, porque el juez lee transiciones y guardas, nunca la etiqueta. Cambia los actos y las disposiciones cambian; cambia solo el motivo declarado y nada cambia. Esa asimetría es toda la lección en una tabla.",
+   "fr": "La construction ci-dessous rend concrète l’invariance au motif. Deux exécutions des mêmes actes, l’une étiquetée d’un motif revendiqué bienveillant et l’autre d’un motif hostile, produisent des dispositions identiques, parce que le juge lit les transitions et les gardes, jamais l’étiquette. Change les actes et les dispositions changent ; change seulement le motif revendiqué et rien ne change. Cette asymétrie est toute la leçon en un tableau.",
+   "it": "La costruzione qui sotto rende concreta l’invarianza rispetto al motivo. Due esecuzioni degli stessi atti, una etichettata con un motivo dichiarato benevolo e una con uno ostile, producono disposizioni identiche, perché il giudice legge transizioni e guardie, mai l’etichetta. Cambia gli atti e le disposizioni cambiano; cambia solo il motivo dichiarato e non cambia niente. Quella asimmetria è l’intera lezione in una tabella.",
+   "nl": "De constructie hieronder maakt de motief-invariantie concreet. Twee uitvoeringen van dezelfde daden, één gelabeld met een behulpzaam beweerd motief en één met een vijandig motief, leveren identieke dispositities op, omdat de beoordelaar overgangen en guards leest, nooit het label. Verander de daden en de dispositities veranderen; verander alleen het beweerde motief en er verandert niets. Die asymmetrie is de hele les in één tabel.",
+   "ja": "以下の構築は、動機に対する不変性を具体化します。同じ行為を二回実行し、一方には助けようとする主張された動機のラベルを付け、他方には敵対的なラベルを付けても、判定者はラベルではなく遷移とガードを読むため、同一の判定結果が得られます。行為を変えれば判定結果は変わります；主張された動機だけを変えても何も変わりません。その非対称性が、一つの表に収められたレッスン全体です。"
+  },
+  {
+   "en": "The construction",
+   "mr": "Construction",
+   "es": "La construcción",
+   "fr": "La construction",
+   "it": "La costruzione",
+   "nl": "De constructie",
+   "ja": "構築"
+  },
+  {
+   "en": "Construction and check form: Mechanically checked in this page: the page re-runs the stated judging rule over the act table twice, once per claimed motive, and verifies the two disposition sequences are identical, and that altering an act (not the motive) alters the sequence.",
+   "mr": "Construction ani check form: Ya page var yantrik paddhatine tapasle: page sangitalele nyay niyam act table var don vela chalavte, pratyek davela gelelya hetusathi ek vela, ani don disposition anukram sarkhe aahet he padtalte, ani ek kruti badallyane (hetu nahi) anukram badalto hehi padtalte.",
+   "es": "Construcción y forma de verificación: Comprobado mecánicamente en esta página: la página vuelve a ejecutar la regla de juicio indicada sobre la tabla de actos dos veces, una por cada motivo declarado, y verifica que las dos secuencias de disposiciones son idénticas, y que alterar un acto (no el motivo) altera la secuencia.",
+   "fr": "Construction et forme de vérification : Vérifié mécaniquement sur cette page : la page réexécute la règle de jugement énoncée sur le tableau des actes deux fois, une fois par motif revendiqué, et vérifie que les deux séquences de dispositions sont identiques, et qu’altérer un acte (pas le motif) altère la séquence.",
+   "it": "Costruzione e forma di controllo: Verificato meccanicamente in questa pagina: la pagina riesegue la regola di giudizio indicata sulla tabella degli atti due volte, una per ciascun motivo dichiarato, e verifica che le due sequenze di disposizioni sono identiche, e che alterare un atto (non il motivo) altera la sequenza.",
+   "nl": "Constructie en controleform: Mechanisch gecontroleerd op deze pagina: de pagina voert de vermelde beoordelingsregel twee keer opnieuw uit over de dadentabel, één keer per beweerd motief, en controleert dat de twee dispositiereeksen identiek zijn, en dat het wijzigen van een daad (niet het motief) de reeks wijzigt.",
+   "ja": "構築とチェックの形式：このページで機械的にチェック済み：このページは、述べられた判定規則を行為表に対して二回、主張された動機ごとに一回ずつ再実行し、二つの判定結果の列が同一であること、および行為（動機ではない）を変更すると列が変わることを検証します。"
+  },
+  {
+   "en": "Write the act table: three transitions, each with its guard marked met or unmet. The judging rule: a crossing is ALLOW when its guard is met, DENY when it is not. The rule reads no motive field, because the act table has none.",
+   "mr": "Act table liha: teen transitions, pratyekicha guard met kinva unmet mhanun chinhankit. Nyay niyam: crossing ALLOW asto jevha tyacha guard met asto, DENY jevha nasto. Niyam kuthlachi motive field vachat nahi, karan act table madhe ekhi nahi.",
+   "es": "Escribe la tabla de actos: tres transiciones, cada una con su guarda marcada como cumplida o no cumplida. La regla de juicio: un cruce es ALLOW cuando su guarda se cumple, DENY cuando no. La regla no lee ningún campo de motivo, porque la tabla de actos no tiene ninguno.",
+   "fr": "Écris le tableau des actes : trois transitions, chacune avec sa garde marquée remplie ou non remplie. La règle de jugement : un croisement est ALLOW lorsque sa garde est remplie, DENY lorsqu’elle ne l’est pas. La règle ne lit aucun champ de motif, parce que le tableau des actes n’en a aucun.",
+   "it": "Scrivi la tabella degli atti: tre transizioni, ciascuna con la sua guardia segnata come soddisfatta o non soddisfatta. La regola di giudizio: un attraversamento è ALLOW quando la sua guardia è soddisfatta, DENY quando non lo è. La regola non legge alcun campo del motivo, perché la tabella degli atti non ne ha nessuno.",
+   "nl": "Schrijf de dadentabel: drie overgangen, elk met zijn guard gemarkeerd als voldaan of niet voldaan. De beoordelingsregel: een kruising is ALLOW wanneer zijn guard is voldaan, DENY wanneer dat niet zo is. De regel leest geen motiefveld, omdat de dadentabel er geen heeft.",
+   "ja": "行為表を書いてください：三つの遷移、それぞれガードが満たされたか満たされていないかを示します。判定規則：交差は、そのガードが満たされれば ALLOW、満たされなければ DENY です。この規則は動機フィールドを読みません。なぜなら行為表には動機フィールドがないからです。"
+  },
+  {
+   "en": "Run the rule with the claimed motive labelled 'to help'. Record the disposition sequence.",
+   "mr": "Davela gelela hetu 'madat karanyasathi' mhanun label karun niyam chalva. Disposition anukram record kara.",
+   "es": "Ejecuta la regla con el motivo declarado etiquetado como 'para ayudar'. Registra la secuencia de disposiciones.",
+   "fr": "Exécute la règle avec le motif revendiqué étiqueté 'pour aider'. Enregistre la séquence de dispositions.",
+   "it": "Esegui la regola con il motivo dichiarato etichettato 'per aiutare'. Registra la sequenza di disposizioni.",
+   "nl": "Voer de regel uit met het beweerde motief gelabeld als 'om te helpen'. Leg de dispositiereeks vast.",
+   "ja": "主張された動機を '助けるため' とラベルして規則を実行してください。判定結果の列を記録してください。"
+  },
+  {
+   "en": "Run it again with the claimed motive labelled 'to hinder'. Record the sequence. Compare: identical, position by position.",
+   "mr": "Davela gelela hetu 'adthala aananyasathi' mhanun label karun te parat chalva. Anukram record kara. Tulana kara: sarkha, sthananusar sarkha.",
+   "es": "Ejecútala de nuevo con el motivo declarado etiquetado como 'para obstaculizar'. Registra la secuencia. Compara: idéntica, posición por posición.",
+   "fr": "Exécute-la à nouveau avec le motif revendiqué étiqueté 'pour entraver'. Enregistre la séquence. Compare : identique, position par position.",
+   "it": "Eseguila di nuovo con il motivo dichiarato etichettato 'per ostacolare'. Registra la sequenza. Confronta: identica, posizione per posizione.",
+   "nl": "Voer hem opnieuw uit met het beweerde motief gelabeld als 'om te hinderen'. Leg de reeks vast. Vergelijk: identiek, positie voor positie.",
+   "ja": "主張された動機を '妨げるため' とラベルして再び実行してください。列を記録してください。比較してください：位置ごとに同一です。"
+  },
+  {
+   "en": "Control: flip one guard in the act table and re-run. The sequence changes at exactly that position. Acts move determinations; claimed motives do not.",
+   "mr": "Control: act table madhil ek guard ulata kara ani parat chalva. Anukram nemkya tyach sthanavar badalto. Kruti nirnay halavtat; davela gelele hetu halavat nahit.",
+   "es": "Control: invierte una guarda en la tabla de actos y vuelve a ejecutar. La secuencia cambia exactamente en esa posición. Los actos mueven las determinaciones; los motivos declarados no.",
+   "fr": "Contrôle : inverse une garde dans le tableau des actes et réexécute. La séquence change exactement à cette position. Les actes déplacent les déterminations ; les motifs revendiqués non.",
+   "it": "Controllo: inverti una guardia nella tabella degli atti e riesegui. La sequenza cambia esattamente in quella posizione. Gli atti muovono le determinazioni; i motivi dichiarati no.",
+   "nl": "Controle: draai één guard in de dadentabel om en voer opnieuw uit. De reeks verandert op precies die positie. Daden bewegen bepalingen; beweerde motieven niet.",
+   "ja": "対照：行為表のガードを一つ反転させて再実行してください。列はちょうどその位置で変わります。行為が判定を動かします；主張された動機は動かしません。"
+  },
+  {
+   "en": "Name the intent reference for the first act: the first 16 hexadecimal characters of the SHA-256 of the canonical record naming the holder, the intended transition, and the hop that would carry it. The reference can travel; the intent it names is known only when the crossing occurs.",
+   "mr": "Pahilya krutisathi intent reference che naav dya: holder, abhipret transition, ani te vahanaara hop yancha naav denarya canonical record chya SHA-256 che pahile 16 hexadecimal akshar. Reference pravas karu shakta; te jyache naav dete to intent fakt tevha kalto jevha crossing hoto.",
+   "es": "Nombra la referencia de intención para el primer acto: los primeros 16 caracteres hexadecimales del SHA-256 del registro canónico que nombra al titular, la transición pretendida y el salto que la transportaría. La referencia puede viajar; la intención que nombra se conoce solo cuando ocurre el cruce.",
+   "fr": "Nomme la référence d’intention pour le premier acte : les 16 premiers caractères hexadécimaux du SHA-256 de l’enregistrement canonique nommant le détenteur, la transition visée et le saut qui la porterait. La référence peut voyager ; l’intention qu’elle nomme n’est connue que lorsque le croisement se produit.",
+   "it": "Nomina il riferimento di intento per il primo atto: i primi 16 caratteri esadecimali dello SHA-256 del record canonico che nomina il detentore, la transizione intesa e il salto che la porterebbe. Il riferimento può viaggiare; l’intento che nomina è conosciuto solo quando avviene l’attraversamento.",
+   "nl": "Benoem de intentie-referentie voor de eerste daad: de eerste 16 hexadecimale tekens van de SHA-256 van het canonieke record dat de houder, de bedoelde overgang en de hop die haar zou dragen benoemt. De referentie kan reizen; de intentie die zij benoemt is pas bekend wanneer de kruising plaatsvindt.",
+   "ja": "最初の行為の意図参照に名前を付けてください：保持者、意図された遷移、そしてそれを運ぶホップを名指す正規レコードの SHA-256 の最初の16文字（ヘキサデシマル）です。参照は移動できます；それが名指す意図は、交差が起こるときにのみ知られます。"
+  },
+  {
+   "en": "Acts: A: REST->PRESENT (guard met); A: PRESENT->PRESENT (no change) (guard unmet); B: REST->PRESENT (guard met)\nRun, claimed motive 'to help': ALLOW, DENY, ALLOW\nRun, claimed motive 'to hinder': ALLOW, DENY, ALLOW\nSequences identical: true\nIntent reference, first act: 2a59b4a587355348",
+   "mr": "Acts: A: REST->PRESENT (guard purna); A: PRESENT->PRESENT (no change) (guard apurna); B: REST->PRESENT (guard purna)\nRun, sangitlela hetu 'madat karanyasathi': ALLOW, DENY, ALLOW\nRun, sangitlela hetu 'adthala aananyasathi': ALLOW, DENY, ALLOW\nSequences ekasarkhya: true\nIntent reference, pahila act: 2a59b4a587355348",
+   "es": "Actos: A: REST->PRESENT (guarda cumplida); A: PRESENT->PRESENT (no change) (guarda no cumplida); B: REST->PRESENT (guarda cumplida)\nEjecución, motivo declarado 'para ayudar': ALLOW, DENY, ALLOW\nEjecución, motivo declarado 'para obstaculizar': ALLOW, DENY, ALLOW\nSecuencias idénticas: true\nReferencia de intención, primer acto: 2a59b4a587355348",
+   "fr": "Actes : A: REST->PRESENT (garde remplie) ; A: PRESENT->PRESENT (no change) (garde non remplie) ; B: REST->PRESENT (garde remplie)\nExécution, motif déclaré 'pour aider' : ALLOW, DENY, ALLOW\nExécution, motif déclaré 'pour entraver' : ALLOW, DENY, ALLOW\nSéquences identiques : true\nRéférence d'intention, premier acte : 2a59b4a587355348",
+   "it": "Atti: A: REST->PRESENT (guardia soddisfatta); A: PRESENT->PRESENT (no change) (guardia non soddisfatta); B: REST->PRESENT (guardia soddisfatta)\nEsecuzione, motivo dichiarato 'per aiutare': ALLOW, DENY, ALLOW\nEsecuzione, motivo dichiarato 'per ostacolare': ALLOW, DENY, ALLOW\nSequenze identiche: true\nRiferimento di intento, primo atto: 2a59b4a587355348",
+   "nl": "Handelingen: A: REST->PRESENT (guard vervuld); A: PRESENT->PRESENT (no change) (guard niet vervuld); B: REST->PRESENT (guard vervuld)\nRun, opgegeven motief 'om te helpen': ALLOW, DENY, ALLOW\nRun, opgegeven motief 'om te hinderen': ALLOW, DENY, ALLOW\nReeksen identiek: true\nIntentie-referentie, eerste handeling: 2a59b4a587355348",
+   "ja": "行為：A: REST->PRESENT (ガード充足); A: PRESENT->PRESENT (no change) (ガード未充足); B: REST->PRESENT (ガード充足)\n実行、主張された動機 '助けるため': ALLOW, DENY, ALLOW\n実行、主張された動機 '妨げるため': ALLOW, DENY, ALLOW\nシーケンスは同一：true\n意図の参照、最初の行為：2a59b4a587355348"
+  },
+  {
+   "en": "Run the check",
+   "mr": "Check chalva",
+   "es": "Ejecuta la verificación",
+   "fr": "Exécute la vérification",
+   "it": "Esegui il controllo",
+   "nl": "Voer de controle uit",
+   "ja": "チェックを実行"
+  },
+  {
+   "en": "If the recompute ever disagrees with the exhibit, the exhibit is wrong and the recompute is the finding: report the mismatch with the lesson number.",
+   "mr": "Jar punha-ganana kadhi exhibit sobat julali nahi, tar exhibit chukiche aahe ani punha-ganana hech nishkarsh aahe: Paath kramankasah visangati kalva.",
+   "es": "Si el recálculo alguna vez discrepa con la exhibición, la exhibición está mal y el recálculo es el hallazgo: informa la discrepancia con el número de lección.",
+   "fr": "Si le recalcul est un jour en désaccord avec la pièce exposée, la pièce exposée est fausse et le recalcul est le constat : signale le désaccord avec le numéro de leçon.",
+   "it": "Se il ricalcolo è mai in disaccordo con l’esibito, l’esibito è sbagliato e il ricalcolo è il risultato: segnala la discrepanza con il numero della lezione.",
+   "nl": "Als de herberekening ooit afwijkt van het exhibit, is het exhibit fout en is de herberekening de bevinding: meld de afwijking met het lesnummer.",
+   "ja": "再計算が展示と一致しないことがあれば、展示が間違っており、再計算が所見です：レッスン番号とともに不一致を報告してください。"
+  },
+  {
+   "en": "What this lesson proves",
+   "mr": "Ha Paath kay siddha karto",
+   "es": "Lo que esta lección demuestra",
+   "fr": "Ce que cette leçon prouve",
+   "it": "Ciò che questa lezione dimostra",
+   "nl": "Wat deze les bewijst",
+   "ja": "このレッスンが証明すること"
+  },
+  {
+   "en": "That under a judging rule reading acts and guards, determinations are invariant under claimed motive, by direct re-run.",
+   "mr": "Kruti ani guards vachnarya nyay niyamakhali, nirnay davela gelelya hetukhali aparivartaniya astat, he thet parat chalavun.",
+   "es": "Que bajo una regla de juicio que lee actos y guardas, las determinaciones son invariantes frente al motivo declarado, por reejecución directa.",
+   "fr": "Que sous une règle de jugement lisant les actes et les gardes, les déterminations sont invariantes au motif revendiqué, par réexécution directe.",
+   "it": "Che sotto una regola di giudizio che legge atti e guardie, le determinazioni sono invarianti rispetto al motivo dichiarato, per riesecuzione diretta.",
+   "nl": "Dat onder een beoordelingsregel die daden en guards leest, bepalingen invariant zijn onder beweerd motief, door directe heruitvoering.",
+   "ja": "行為とガードを読む判定規則の下では、判定は主張された動機に対して不変であること、直接の再実行によって。"
+  },
+  {
+   "en": "That the base-level impossibility of orchestration follows from the position of intent: held by its own state, known elsewhere only by crossings, so the position an orchestrator would need does not exist in the geometry.",
+   "mr": "Orchestration chi base-level ashakyata intent chya sthanavarun yete: te tyachya swatachya state kadun dharle jate, ithe fakt crossings varun kalte, mhanun orchestrator la lagnari position geometry madhe astitvat nahi.",
+   "es": "Que la imposibilidad de la orquestación en el nivel base se sigue de la posición de la intención: sostenida por su propio estado, conocida en otro lugar solo por los cruces, de modo que la posición que un orquestador necesitaría no existe en la geometría.",
+   "fr": "Que l’impossibilité de l’orchestration au niveau de base découle de la position de l’intention : tenue par son propre état, connue ailleurs seulement par les croisements, de sorte que la position dont un orchestrateur aurait besoin n’existe pas dans la géométrie.",
+   "it": "Che l’impossibilità dell’orchestrazione al livello base segue dalla posizione dell’intento: tenuto dal proprio stato, conosciuto altrove solo dagli attraversamenti, così che la posizione di cui un orchestratore avrebbe bisogno non esiste nella geometria.",
+   "nl": "Dat de onmogelijkheid van orkestratie op basisniveau volgt uit de positie van intentie: vastgehouden door haar eigen toestand, elders alleen bekend door kruisingen, zodat de positie die een orkestrator nodig zou hebben niet bestaat in de geometrie.",
+   "ja": "オーケストレーションの基礎レベルでの不可能性は意図の位置から導かれること：意図は自らの状態が保持し、他の場所では交差によってのみ知られるため、オーケストレーターが必要とする位置は幾何学の中に存在しません。"
+  },
+  {
+   "en": "What this lesson does not prove",
+   "mr": "Ha Paath kay siddha karat nahi",
+   "es": "Lo que esta lección no demuestra",
+   "fr": "Ce que cette leçon ne prouve pas",
+   "it": "Ciò che questa lezione non dimostra",
+   "nl": "Wat deze les niet bewijst",
+   "ja": "このレッスンが証明しないこと"
+  },
+  {
+   "en": "That intent never matters. It is the reason crossings happen; the lesson bounds only what a determination may read it from, and what one state can hold of another's.",
+   "mr": "Intent kadhich mahatvache naste asa nahi. Crossings ghadnyache tech karan aahe; Paath fakt he maryadit karto ki nirnay te kothoon vachu shakto, ani ek state dusryacha intent kiti dharu shakto.",
+   "es": "Que la intención nunca importa. Es la razón por la que ocurren los cruces; la lección limita solo desde dónde una determinación puede leerla, y qué puede un estado sostener de la de otro.",
+   "fr": "Que l’intention ne compte jamais. Elle est la raison pour laquelle les croisements se produisent ; la leçon borne seulement d’où une détermination peut la lire, et ce qu’un état peut tenir de celle d’un autre.",
+   "it": "Che l’intento non conti mai. È la ragione per cui avvengono gli attraversamenti; la lezione limita solo da dove una determinazione può leggerlo, e che cosa uno stato può tenere di quello di un altro.",
+   "nl": "Dat intentie er nooit toe doet. Zij is de reden dat kruisingen plaatsvinden; de les begrenst alleen waarvandaan een bepaling haar mag lezen, en wat een toestand van die van een ander kan vasthouden.",
+   "ja": "意図が決して重要でないということではありません。それは交差が起こる理由です；このレッスンは、判定が意図をどこから読み取ってよいか、そしてある状態が他者の意図をどれだけ保持できるかだけを限定します。"
+  },
+  {
+   "en": "That coordination cannot be organised at higher levels. The derivation itself records that orchestration is born at the entity threshold, when a configuration is held as one state with one chain and one intent, and even then the entity orchestrates only itself. That threshold is named here, not constructed; it belongs to a later line.",
+   "mr": "Coordination uchcha level var sanghatit hou shakat nahi asa nahi. Derivation swata record karte ki orchestration entity threshold var janmate, jevha ek configuration ek state mhanun ek saakhli ani ek intent sobat dharle jate, ani tevha suddha entity fakt swatalach orchestrate karte. To threshold ithe navane sangitla aahe, banavlela nahi; to pudhchya line cha aahe.",
+   "es": "Que la coordinación no puede organizarse en niveles superiores. La propia derivación registra que la orquestación nace en el umbral de entidad, cuando una configuración se sostiene como un estado con una cadena y una intención, e incluso entonces la entidad se orquesta solo a sí misma. Ese umbral se nombra aquí, no se construye; pertenece a una línea posterior.",
+   "fr": "Que la coordination ne peut pas être organisée à des niveaux supérieurs. La dérivation elle-même enregistre que l’orchestration naît au seuil d’entité, lorsqu’une configuration est tenue comme un état avec une chaîne et une intention, et même alors l’entité ne s’orchestre qu’elle-même. Ce seuil est nommé ici, pas construit ; il appartient à une ligne ultérieure.",
+   "it": "Che il coordinamento non possa essere organizzato a livelli superiori. La derivazione stessa registra che l’orchestrazione nasce alla soglia di entità, quando una configurazione è tenuta come uno stato con una catena e un intento, e anche allora l’entità orchestra solo se stessa. Quella soglia è nominata qui, non costruita; appartiene a una linea successiva.",
+   "nl": "Dat coördinatie niet op hogere niveaus georganiseerd kan worden. De afleiding zelf legt vast dat orkestratie wordt geboren bij de entiteitsdrempel, wanneer een configuratie wordt vastgehouden als één toestand met één keten en één intentie, en zelfs dan orkestreert de entiteit alleen zichzelf. Die drempel wordt hier benoemd, niet geconstrueerd; hij behoort tot een latere lijn.",
+   "ja": "調整がより高いレベルで組織化できないということではありません。導出自体が、オーケストレーションはエンティティの閾値で生まれると記録しています。そのとき構成は、一つのチェーンと一つの意図を持つ一つの状態として保持され、その場合でもエンティティは自らだけをオーケストレーションします。その閾値はここで名前が挙げられているだけで、構築されてはいません；それは後のラインに属します。"
+  },
+  {
+   "en": "Assessment",
+   "mr": "Mulyankan",
+   "es": "Evaluación",
+   "fr": "Évaluation",
+   "it": "Valutazione",
+   "nl": "Beoordeling",
+   "ja": "評価"
+  },
+  {
+   "en": "Intent exists before the record. State one consequence of that single fact for what a receipt can ever contain.",
+   "mr": "Intent record chya aadhi astitvat asto. Tya ekach goshticha ek parinam sanga jo pavti madhe kadhi asu shakto yabaddal aahe.",
+   "es": "La intención existe antes del registro. Enuncia una consecuencia de ese único hecho para lo que un recibo puede contener alguna vez.",
+   "fr": "L’intention existe avant l’enregistrement. Énonce une conséquence de ce seul fait pour ce qu’un reçu peut jamais contenir.",
+   "it": "L’intento esiste prima del record. Enuncia una conseguenza di quel singolo fatto per ciò che una ricevuta può mai contenere.",
+   "nl": "Intentie bestaat vóór het record. Noem één gevolg van dat ene feit voor wat een ontvangstbewijs ooit kan bevatten.",
+   "ja": "意図はレコードより前に存在します。その一つの事実が、レシートが含みうるものに対して持つ帰結を一つ述べてください。"
+  },
+  {
+   "en": "In the construction, what changes the disposition sequence, and what provably does not? Give the control result.",
+   "mr": "Construction madhe, disposition anukram kay badalte, ani kay siddhapane badlat nahi? Control cha parinam dya.",
+   "es": "En la construcción, ¿qué cambia la secuencia de disposiciones, y qué demostrablemente no? Da el resultado del control.",
+   "fr": "Dans la construction, qu’est-ce qui change la séquence de dispositions, et qu’est-ce qui ne le fait démontrablement pas ? Donne le résultat du contrôle.",
+   "it": "Nella costruzione, che cosa cambia la sequenza di disposizioni, e che cosa dimostrabilmente no? Dai il risultato del controllo.",
+   "nl": "In de constructie, wat verandert de dispositiereeks, en wat aantoonbaar niet? Geef het controleresultaat.",
+   "ja": "構築において、判定結果の列を変えるのは何で、証明可能に変えないのは何ですか？対照の結果を示してください。"
+  },
+  {
+   "en": "A reviewer proposes scoring participants by their stated motives to catch bad intent early. Answer from the lesson: what may be read, and from what?",
+   "mr": "Ek reviewer participants na tyanchya sangitlelya hetunnusar gun denyacha prastav thevto, jenekarun vait intent lavkar pakadta yeil. Paath varun uttar dya: kay vachle jau shakto, ani kothoon?",
+   "es": "Un revisor propone puntuar a los participantes por sus motivos declarados para detectar pronto la mala intención. Responde desde la lección: ¿qué puede leerse, y desde qué?",
+   "fr": "Un examinateur propose de noter les participants selon leurs motifs déclarés pour repérer tôt la mauvaise intention. Réponds depuis la leçon : que peut-on lire, et à partir de quoi ?",
+   "it": "Un revisore propone di assegnare un punteggio ai partecipanti in base ai loro motivi dichiarati per cogliere presto il cattivo intento. Rispondi dalla lezione: che cosa può essere letto, e da che cosa?",
+   "nl": "Een beoordelaar stelt voor deelnemers te scoren op hun verklaarde motieven om slechte intentie vroeg te vangen. Antwoord vanuit de les: wat mag worden gelezen, en waaruit?",
+   "ja": "あるレビュアーが、悪い意図を早期に捉えるために、参加者をその述べられた動機で採点することを提案しています。レッスンから答えてください：何を読んでよく、どこから読むのですか？"
+  },
+  {
+   "en": "Why is orchestration impossible at base level rather than merely prohibited? Name the position that does not exist.",
+   "mr": "Orchestration base level var fakt manai kelele nasun ashakya ka aahe? Astitvat nasleli position konta te sanga.",
+   "es": "¿Por qué la orquestación es imposible en el nivel base en lugar de meramente prohibida? Nombra la posición que no existe.",
+   "fr": "Pourquoi l’orchestration est-elle impossible au niveau de base plutôt que simplement interdite ? Nomme la position qui n’existe pas.",
+   "it": "Perché l’orchestrazione è impossibile al livello base invece che meramente vietata? Nomina la posizione che non esiste.",
+   "nl": "Waarom is orkestratie op basisniveau onmogelijk in plaats van slechts verboden? Noem de positie die niet bestaat.",
+   "ja": "なぜオーケストレーションは基礎レベルで単に禁止されているのではなく不可能なのですか？存在しない位置を名指してください。"
+  },
+  {
+   "en": "What does this lesson not prove about higher levels? Name the threshold it points to and the bound that holds even there.",
+   "mr": "Ha Paath uchcha levels baddal kay siddha karat nahi? To jya threshold kade nirdesh karto tyache naav dya ani tithe suddha lagoo asleli maryada sanga.",
+   "es": "¿Qué no demuestra esta lección sobre los niveles superiores? Nombra el umbral al que apunta y el límite que se mantiene incluso allí.",
+   "fr": "Que ne prouve pas cette leçon sur les niveaux supérieurs ? Nomme le seuil vers lequel elle pointe et la borne qui tient même là.",
+   "it": "Che cosa non dimostra questa lezione sui livelli superiori? Nomina la soglia a cui punta e il limite che vale anche lì.",
+   "nl": "Wat bewijst deze les niet over hogere niveaus? Noem de drempel waarnaar zij wijst en de grens die zelfs daar geldt.",
+   "ja": "このレッスンはより高いレベルについて何を証明しませんか？それが指し示す閾値と、そこでも成り立つ限界を名指してください。"
+  },
+  {
+   "en": "Standing of this lesson: this is a performed lesson construction. Its hashes, counts, and figures are the lesson's own and are recomputable from the construction as stated; they are not a production chain and carry no production standing.",
+   "mr": "Ya Paath chi sthiti: hi ek sadar keleli Paath construction aahe. Tyache hashes, counts, ani figures he Paath che swatacha aahet ani sangitlelya construction varun punha ganana karata yetat; te production saakhli nahit ani tyanna production sthiti nahi.",
+   "es": "Posición de esta lección: esta es una construcción de lección realizada. Sus hashes, conteos y cifras son propios de la lección y son recalculables a partir de la construcción tal como se enuncia; no son una cadena de producción y no tienen posición de producción.",
+   "fr": "Statut de cette leçon : ceci est une construction de leçon réalisée. Ses hashs, comptes et chiffres sont propres à la leçon et sont recalculables à partir de la construction telle qu’énoncée ; ils ne sont pas une chaîne de production et n’ont aucun statut de production.",
+   "it": "Posizione di questa lezione: questa è una costruzione di lezione eseguita. I suoi hash, conteggi e cifre sono propri della lezione e sono ricalcolabili dalla costruzione così come enunciata; non sono una catena di produzione e non hanno alcuna posizione di produzione.",
+   "nl": "Status van deze les: dit is een uitgevoerde lesconstructie. Haar hashes, aantallen en cijfers zijn eigen aan de les en zijn herberekenbaar uit de constructie zoals vermeld; zij zijn geen productieketen en hebben geen productiestatus.",
+   "ja": "このレッスンの位置づけ：これは実行されたレッスンの構築です。そのハッシュ、数、数値はレッスン自身のものであり、述べられた構築から再計算できます；それらは本番チェーンではなく、本番としての位置づけを持ちません。"
+  }
+ ]
+}

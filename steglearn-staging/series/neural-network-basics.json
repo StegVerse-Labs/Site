@@ -1,0 +1,378 @@
+{
+ "page": "neural-network-basics",
+ "title": "Lesson 30: Neural Network Basics",
+ "form": "lesson",
+ "series": "pay-as-you-go",
+ "phase": "Phase 2",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "Lesson 30: Neural Network Basics",
+   "mr": "Dhada 30: Neural Network Basics",
+   "es": "Lección 30: Fundamentos de redes neuronales",
+   "fr": "Leçon 30 : Bases des réseaux de neurones",
+   "it": "Lezione 30: Fondamenti delle reti neurali",
+   "nl": "Les 30: Basis van neurale netwerken",
+   "ja": "レッスン 30：ニューラルネットワークの基礎"
+  },
+  {
+   "en": "This lesson stands in the StegLearn pay-as-you-go series. The reading and the practice on your own device are free. The workstation part stands behind the resource gate described on this page, under the series' boundary rule: as free as it can be up to the point where additional resources must be presented for the lesson. Its subject is neural network basics: tensors, layers, activations, loss, backpropagation, optimisers, and regularisation, in the roadmap's order. The networks here are built from the standard library alone, small enough that every number in them can be inspected, because a first network should be one the student can hold whole.",
+   "mr": "Ha dhada StegLearn chya pay-as-you-go series madhe ubha aahe. Vachan aani tumchya swatachya device varil practice mofat aahe. Workstation cha bhag ya page var varnan kelelya resource gate chya mage ubha aahe, series chya boundary rule khali: dhadyasathi additional resources present karave lagtil tya point parant shakya titke mofat. Tyacha vishay neural network basics aahe: tensors, layers, activations, loss, backpropagation, optimisers, aani regularisation, roadmap chya kramane. Ithe networks fakt standard library madhun banavle ahet, pratyek aakda tyanchyat tapasata yeil itke chhote, karan pahile network vidyarthyane sampurna dharata yeil ase asave.",
+   "es": "Esta lección se encuentra en la serie de pago por uso de StegLearn. La lectura y la práctica en tu propio dispositivo son gratuitas. La parte de la estación de trabajo se encuentra tras la puerta de recursos descrita en esta página, bajo la regla de límite de la serie: tan gratuita como pueda ser hasta el punto en que deban presentarse recursos adicionales para la lección. Su tema son los fundamentos de las redes neuronales: tensores, capas, activaciones, pérdida, retropropagación, optimizadores y regularización, en el orden de la hoja de ruta. Las redes aquí se construyen solo con la biblioteca estándar, lo bastante pequeñas para que cada número en ellas pueda inspeccionarse, porque una primera red debe ser una que el estudiante pueda abarcar entera.",
+   "fr": "Cette leçon se trouve dans la série au paiement à l'usage de StegLearn. La lecture et la pratique sur votre propre appareil sont gratuites. La partie poste de travail se trouve derrière la porte de ressources décrite sur cette page, sous la règle de limite de la série : aussi gratuite qu'elle peut l'être jusqu'au point où des ressources supplémentaires doivent être présentées pour la leçon. Son sujet est les bases des réseaux de neurones : tenseurs, couches, activations, perte, rétropropagation, optimiseurs et régularisation, dans l'ordre de la feuille de route. Les réseaux ici sont construits à partir de la seule bibliothèque standard, assez petits pour que chaque nombre en eux puisse être inspecté, parce qu'un premier réseau doit être un réseau que l'étudiant peut tenir entier.",
+   "it": "Questa lezione si trova nella serie a consumo di StegLearn. La lettura e la pratica sul proprio dispositivo sono gratuite. La parte della postazione di lavoro si trova dietro il cancello di risorse descritto in questa pagina, sotto la regola di confine della serie: gratuita quanto può esserlo fino al punto in cui devono essere presentate risorse aggiuntive per la lezione. Il suo argomento sono i fondamenti delle reti neurali: tensori, strati, attivazioni, perdita, retropropagazione, ottimizzatori e regolarizzazione, nell'ordine della tabella di marcia. Le reti qui sono costruite solo con la libreria standard, abbastanza piccole perché ogni numero in esse possa essere ispezionato, perché una prima rete deve essere una che lo studente può tenere intera.",
+   "nl": "Deze les staat in de pay-as-you-go-serie van StegLearn. Het lezen en het oefenen op je eigen apparaat zijn gratis. Het werkstationdeel staat achter de resource gate die op deze pagina wordt beschreven, onder de grensregel van de serie: zo gratis als het kan zijn tot het punt waarop aanvullende resources voor de les moeten worden gepresenteerd. Het onderwerp is de basis van neurale netwerken: tensors, layers, activations, loss, backpropagation, optimisers en regularisation, in de volgorde van de roadmap. De netwerken hier zijn alleen uit de standard library gebouwd, klein genoeg dat elk getal erin kan worden geïnspecteerd, omdat een eerste netwerk er een moet zijn dat de student in zijn geheel kan vasthouden.",
+   "ja": "このレッスンは StegLearn の従量課金シリーズにあります。読み物と自分の端末での練習は無料です。ワークステーション部分は、このページに記述されたリソースゲートの背後にあり、シリーズの境界ルールの下にあります。すなわち、レッスンのために追加のリソースを提示しなければならない地点までは、可能な限り無料です。その主題はニューラルネットワークの基礎です。テンソル、層、活性化、損失、誤差逆伝播、オプティマイザ、正則化を、ロードマップの順序で扱います。ここでのネットワークは標準ライブラリのみから構築され、その中のすべての数字を検査できるほど小さく作られています。最初のネットワークは、生徒が全体を把握できるものであるべきだからです。"
+  },
+  {
+   "en": "A network that learns what a line cannot",
+   "mr": "Ek network je resha shiku shakat nahi te shikto",
+   "es": "Una red que aprende lo que una línea no puede",
+   "fr": "Un réseau qui apprend ce qu'une droite ne peut pas",
+   "it": "Una rete che impara ciò che una linea non può",
+   "nl": "Een netwerk dat leert wat een lijn niet kan",
+   "ja": "直線には学べないことを学ぶネットワーク"
+  },
+  {
+   "en": "XOR is the classic separator of linear from non-linear: no line divides its four points correctly, and a network with one hidden layer of four sigmoid units can. Draw the weights from seed 3, train by gradient descent at rate 0.5 for 3000 epochs over the four cases, and the loss falls from 0.406353 to 0.002365; the outputs read [0.0355, 0.9481, 0.9535, 0.0578] against targets [0, 1, 1, 0]. Backpropagation is Lesson 20's chain rule applied layer by layer, and this lesson checks it the way Lesson 20 checked the gradient: the analytic gradient for one weight, -0.04734450, against the finite difference of the loss itself, -0.04734450, agreeing to the printed precision. The backward pass is the forward pass's own derivative, or the training is fiction; here it is receipted as the former. A tensor, at this size, is only an array with a shape; the word earns its keep when the shapes are checked the way the receipts check hashes.",
+   "mr": "XOR ha linear la non-linear pasun vegala karnara classic aahe: ekahi resha tyachya chaar points barobar ritine vibhagat nahi, aani chaar sigmoid units chya ek hidden layer aslele network karu shakto. Seed 3 pasun weights kadha, chaar cases var rate 0.5 ne gradient descent ne 3000 epochs train kara, aani loss 0.406353 varun 0.002365 var padto; outputs targets [0, 1, 1, 0] viruddha [0.0355, 0.9481, 0.9535, 0.0578] vachatat. Backpropagation mhanje Lesson 20 cha chain rule layer nusar lagoo kelela, aani ha dhada to Lesson 20 ne gradient tapaslya tya paddhatine tapasto: eka weight sathi analytic gradient, -0.04734450, loss chya swatachya finite difference viruddha, -0.04734450, print kelelya precision parant julato. Backward pass ha forward pass cha swatacha derivative aahe, nahitar training kalpanik aahe; ithe to aadhlacha mhanun receipt kelela aahe. Tensor, ya aakarala, fakt shape asalela array aahe; jevha shapes receipts hashes tapastat tya paddhatine tapaslya jatat tevha shabd tyache kam kamavto.",
+   "es": "XOR es el separador clásico de lo lineal y lo no lineal: ninguna línea divide correctamente sus cuatro puntos, y una red con una capa oculta de cuatro unidades sigmoideas puede hacerlo. Extrae los pesos de la semilla 3, entrena por descenso de gradiente a tasa 0.5 durante 3000 épocas sobre los cuatro casos, y la pérdida cae de 0.406353 a 0.002365; las salidas se leen [0.0355, 0.9481, 0.9535, 0.0578] frente a los objetivos [0, 1, 1, 0]. La retropropagación es la regla de la cadena de la Lección 20 aplicada capa por capa, y esta lección la comprueba como la Lección 20 comprobó el gradiente: el gradiente analítico para un peso, -0.04734450, frente a la diferencia finita de la propia pérdida, -0.04734450, en acuerdo hasta la precisión impresa. La pasada hacia atrás es la derivada de la propia pasada hacia adelante, o el entrenamiento es ficción; aquí está registrada como lo primero. Un tensor, a este tamaño, es solo un arreglo con una forma; la palabra se gana su lugar cuando las formas se comprueban como los recibos comprueban los hashes.",
+   "fr": "XOR est le séparateur classique du linéaire et du non-linéaire : aucune droite ne divise correctement ses quatre points, et un réseau avec une couche cachée de quatre unités sigmoïdes le peut. Tirez les poids de la graine 3, entraînez par descente de gradient au taux 0.5 pendant 3000 époques sur les quatre cas, et la perte tombe de 0.406353 à 0.002365 ; les sorties se lisent [0.0355, 0.9481, 0.9535, 0.0578] contre les cibles [0, 1, 1, 0]. La rétropropagation est la règle de la chaîne de la Leçon 20 appliquée couche par couche, et cette leçon la vérifie comme la Leçon 20 a vérifié le gradient : le gradient analytique pour un poids, -0.04734450, contre la différence finie de la perte elle-même, -0.04734450, en accord jusqu'à la précision imprimée. La passe arrière est la dérivée propre de la passe avant, ou l'entraînement est une fiction ; ici elle est reçue comme la première. Un tenseur, à cette taille, n'est qu'un tableau avec une forme ; le mot gagne sa place quand les formes sont vérifiées comme les reçus vérifient les hashes.",
+   "it": "XOR è il classico separatore del lineare dal non lineare: nessuna linea divide correttamente i suoi quattro punti, e una rete con uno strato nascosto di quattro unità sigmoidi può farlo. Estrai i pesi dal seme 3, addestra con discesa del gradiente a tasso 0.5 per 3000 epoche sui quattro casi, e la perdita cade da 0.406353 a 0.002365; le uscite si leggono [0.0355, 0.9481, 0.9535, 0.0578] contro gli obiettivi [0, 1, 1, 0]. La retropropagazione è la regola della catena della Lezione 20 applicata strato per strato, e questa lezione la verifica come la Lezione 20 ha verificato il gradiente: il gradiente analitico per un peso, -0.04734450, contro la differenza finita della perdita stessa, -0.04734450, in accordo fino alla precisione stampata. Il passaggio all'indietro è la derivata propria del passaggio in avanti, o l'addestramento è finzione; qui è registrato come la prima. Un tensore, a questa dimensione, è solo un array con una forma; la parola si guadagna il suo posto quando le forme sono verificate come le ricevute verificano gli hash.",
+   "nl": "XOR is de klassieke scheider van lineair en niet-lineair: geen lijn verdeelt zijn vier punten correct, en een netwerk met één hidden layer van vier sigmoid units kan dat wel. Trek de weights uit seed 3, train met gradient descent tegen rate 0.5 gedurende 3000 epochs over de vier gevallen, en de loss valt van 0.406353 naar 0.002365; de outputs lezen [0.0355, 0.9481, 0.9535, 0.0578] tegen targets [0, 1, 1, 0]. Backpropagation is de chain rule van Les 20, laag voor laag toegepast, en deze les controleert haar zoals Les 20 de gradient controleerde: de analytische gradient voor één weight, -0.04734450, tegen de finite difference van de loss zelf, -0.04734450, overeenstemmend tot de afgedrukte precisie. De backward pass is de eigen afgeleide van de forward pass, of de training is fictie; hier is ze als het eerste gereceipt. Een tensor is, op deze grootte, alleen een array met een shape; het woord verdient zijn plaats wanneer de shapes worden gecontroleerd zoals de receipts hashes controleren.",
+   "ja": "XOR は線形と非線形を分ける古典的なものです。その 四点を正しく分ける直線は存在せず、四つのシグモイドユニットからなる 一つの隠れ層を持つネットワークならできます。seed 3 から重みを引き、四つのケースに対して rate 0.5 の勾配降下で 3000 epochs 訓練すると、損失は 0.406353 から 0.002365 へ下がり、出力はターゲット [0, 1, 1, 0] に対して [0.0355, 0.9481, 0.9535, 0.0578] と読みます。誤差逆伝播はレッスン 20 の連鎖律を層ごとに適用したもので、このレッスンはレッスン 20 が勾配をチェックしたのと同じ方法でそれをチェックします。一つの重みに対する解析的勾配 -0.04734450 と、損失自体の有限差分 -0.04734450 は、印刷された精度まで一致します。逆向きのパスは順向きのパスの自身の微分であり、そうでなければ訓練は虚構です。ここでは前者としてレシートされています。テンソルは、この大きさでは、形を持つ配列にすぎません。その言葉が意味を持つのは、形が、レシートがハッシュをチェックするのと同じようにチェックされるときです。"
+  },
+  {
+   "en": "StegArchitecture form | Traditional-runtime counterpart",
+   "mr": "StegArchitecture form | paramparik-runtime counterpart",
+   "es": "Forma StegArchitecture | Equivalente en tiempo de ejecución tradicional",
+   "fr": "Forme StegArchitecture | Équivalent en exécution traditionnelle",
+   "it": "Forma StegArchitecture | Equivalente nel runtime tradizionale",
+   "nl": "StegArchitecture-vorm | Tegenhanger in traditionele runtime",
+   "ja": "StegArchitecture の形 | 従来ランタイムの対応物"
+  },
+  {
+   "en": "A network as a stated construction: shapes, seed, rate, and epochs in the receipt, its weights a derived artifact of the record | A model defined in a framework, its weights saved as a checkpoint",
+   "mr": "Network sangitleli rachna mhanun: shapes, seed, rate, aani epochs receipt madhe, tyache weights record cha derived artifact | Framework madhe paribhashit model, tyache weights checkpoint mhanun save kelele",
+   "es": "Una red como construcción declarada: formas, semilla, tasa y épocas en el recibo, sus pesos un artefacto derivado del registro | Un modelo definido en un marco, sus pesos guardados como punto de control",
+   "fr": "Un réseau comme construction énoncée : formes, graine, taux et époques dans le reçu, ses poids un artefact dérivé du registre | Un modèle défini dans un cadre, ses poids enregistrés comme point de contrôle",
+   "it": "Una rete come costruzione dichiarata: forme, seme, tasso ed epoche nella ricevuta, i suoi pesi un artefatto derivato del registro | Un modello definito in un framework, i suoi pesi salvati come checkpoint",
+   "nl": "Een netwerk als een vermelde constructie: shapes, seed, rate en epochs in het receipt, zijn weights een afgeleid artefact van het record | Een model gedefinieerd in een framework, zijn weights opgeslagen als een checkpoint",
+   "ja": "述べられた構築物としてのネットワーク：形、seed、rate、epochs がレシートの中にあり、その重みは記録の導出された成果物である | フレームワークで定義されたモデル、その重みはチェックポイントとして保存される"
+  },
+  {
+   "en": "Backpropagation checked against the loss's own finite differences, the check receipted | A gradient check in a framework's test suite, the same discipline",
+   "mr": "Backpropagation loss chya swatachya finite differences viruddha tapaslela, check receipt kelela | Framework chya test suite madhil gradient check, tech shist",
+   "es": "La retropropagación comprobada contra las diferencias finitas de la propia pérdida, la comprobación registrada | Una comprobación de gradiente en la suite de pruebas de un marco, la misma disciplina",
+   "fr": "La rétropropagation vérifiée contre les différences finies propres de la perte, la vérification reçue | Une vérification de gradient dans la suite de tests d'un cadre, la même discipline",
+   "it": "La retropropagazione verificata contro le differenze finite proprie della perdita, la verifica registrata | Una verifica del gradiente nella suite di test di un framework, la stessa disciplina",
+   "nl": "Backpropagation gecontroleerd tegen de eigen finite differences van de loss, de controle gereceipt | Een gradient check in de testsuite van een framework, dezelfde discipline",
+   "ja": "誤差逆伝播は損失自身の有限差分に対してチェックされ、そのチェックはレシートされる | フレームワークのテストスイートにおける勾配チェック、同じ規律"
+  },
+  {
+   "en": "A trained network's weights folded into the state like any other artifact, hashable and replayable | A checkpoint file in a model registry",
+   "mr": "Train kelelya network che weights itar konatyahi artifact pramane state madhe fold kelele, hash karata yenare aani replay karata yenare | Model registry madhil checkpoint file",
+   "es": "Los pesos de una red entrenada plegados en el estado como cualquier otro artefacto, hasheables y reproducibles | Un archivo de punto de control en un registro de modelos",
+   "fr": "Les poids d'un réseau entraîné pliés dans l'état comme tout autre artefact, hachables et rejouables | Un fichier de point de contrôle dans un registre de modèles",
+   "it": "I pesi di una rete addestrata ripiegati nello stato come qualsiasi altro artefatto, sottoponibili a hash e riproducibili | Un file di checkpoint in un registro di modelli",
+   "nl": "De weights van een getraind netwerk in de staat gevouwen zoals elk ander artefact, hashbaar en replaybaar | Een checkpointbestand in een model registry",
+   "ja": "訓練されたネットワークの重みは、他の成果物と同様に状態の中に畳まれ、ハッシュ可能でリプレイ可能である | モデルレジストリにおけるチェックポイントファイル"
+  },
+  {
+   "en": "What a hidden unit represents: the record holds the weights and the outputs and no entry that assigns a meaning to a unit (ABSENT_NAMED) | No counterpart: interpretability of hidden units is an open problem in a runtime too; the absence is named here",
+   "mr": "Hidden unit kay darshavte: record weights aani outputs thevate aani unit la arth denari ekahi entry nahi (ABSENT_NAMED) | Counterpart nahi: hidden units chi arthlavnuk runtime madhehi ughadi samasya aahe; anupasthiti ithe naav dili aahe",
+   "es": "Lo que representa una unidad oculta: el registro guarda los pesos y las salidas y ninguna entrada que asigne un significado a una unidad (ABSENT_NAMED) | Sin equivalente: la interpretabilidad de las unidades ocultas es un problema abierto también en un tiempo de ejecución; la ausencia se nombra aquí",
+   "fr": "Ce qu'une unité cachée représente : le registre garde les poids et les sorties et aucune entrée qui assigne un sens à une unité (ABSENT_NAMED) | Aucun équivalent : l'interprétabilité des unités cachées est un problème ouvert dans un exécution aussi ; l'absence est nommée ici",
+   "it": "Cosa rappresenta un'unità nascosta: il registro conserva i pesi e le uscite e nessuna voce che assegni un significato a un'unità (ABSENT_NAMED) | Nessun equivalente: l'interpretabilità delle unità nascoste è un problema aperto anche in un runtime; l'assenza è nominata qui",
+   "nl": "Wat een hidden unit vertegenwoordigt: het record bewaart de weights en de outputs en geen entry die een betekenis aan een unit toekent (ABSENT_NAMED) | Geen tegenhanger: de interpreteerbaarheid van hidden units is ook in een runtime een open probleem; de afwezigheid wordt hier benoemd",
+   "ja": "隠れユニットが何を表すか：記録は重みと出力を保持し、ユニットに意味を割り当てるエントリは一つもない（ABSENT_NAMED） | 対応物なし：隠れユニットの解釈可能性はランタイムでも未解決の問題であり、その不在はここで名指される"
+  },
+  {
+   "en": "The pieces, in words",
+   "mr": "Tukde, shabdat",
+   "es": "Las piezas, en palabras",
+   "fr": "Les pièces, en mots",
+   "it": "I pezzi, a parole",
+   "nl": "De stukken, in woorden",
+   "ja": "要素を、言葉で"
+  },
+  {
+   "en": "The same machinery then meets the mango record: a 1-3-1 network with tanh hidden units, seed 5, rate 0.05, 4000 epochs, fitting kilograms from standardized price. Its training MAE is 1.7741 against the line's 1.8964. The lesson states the grade's limit in the same breath: this is a training score from a model with more parameters than the line, on 18 rows, with no held-out grading, so it establishes that the machinery runs and fits, and nothing about July. Lesson 08 exists precisely to grade claims like this one, and the network has not been put to it.",
+   "mr": "Tech yantrana mag mango record la bhette: tanh hidden units aslele 1-3-1 network, seed 5, rate 0.05, 4000 epochs, standardized price varun kilograms fit karte. Tyache training MAE reshechya 1.8964 viruddha 1.7741 aahe. Dhada tyach shwasat grade chi maryada sangto: he reshepeksha jaast parameters asalelya model che, 18 rows var, held-out grading shivay che training score aahe, mhanun he yantrana chalte aani fit hote hech sthapit karte, aani July baddal kahich nahi. Asha davyanna grade karnya sathich Lesson 08 astitvat aahe, aani network tyala ajun thevle gelele nahi.",
+   "es": "La misma maquinaria se encuentra entonces con el registro del mango: una red 1-3-1 con unidades ocultas tanh, semilla 5, tasa 0.05, 4000 épocas, que ajusta kilogramos desde el precio estandarizado. Su MAE de entrenamiento es 1.7741 frente al 1.8964 de la línea. La lección declara el límite de la calificación en el mismo aliento: esto es una puntuación de entrenamiento de un modelo con más parámetros que la línea, sobre 18 filas, sin calificación con datos reservados, así que establece que la maquinaria funciona y ajusta, y nada sobre julio. La Lección 08 existe precisamente para calificar afirmaciones como esta, y la red no ha sido sometida a ella.",
+   "fr": "La même machinerie rencontre alors le registre de la mangue : un réseau 1-3-1 avec des unités cachées tanh, graine 5, taux 0.05, 4000 époques, ajustant les kilogrammes à partir du prix standardisé. Son MAE d'entraînement est 1.7741 contre 1.8964 pour la droite. La leçon énonce la limite de la note dans le même souffle : c'est un score d'entraînement d'un modèle avec plus de paramètres que la droite, sur 18 lignes, sans notation sur données réservées, donc il établit que la machinerie fonctionne et ajuste, et rien sur juillet. La Leçon 08 existe précisément pour noter des affirmations comme celle-ci, et le réseau n'y a pas été soumis.",
+   "it": "La stessa macchina incontra poi il registro del mango: una rete 1-3-1 con unità nascoste tanh, seme 5, tasso 0.05, 4000 epoche, che adatta i chilogrammi dal prezzo standardizzato. Il suo MAE di addestramento è 1.7741 contro 1.8964 della linea. La lezione dichiara il limite del voto nello stesso respiro: questo è un punteggio di addestramento di un modello con più parametri della linea, su 18 righe, senza valutazione su dati riservati, quindi stabilisce che la macchina funziona e si adatta, e nulla su luglio. La Lezione 08 esiste proprio per valutare affermazioni come questa, e la rete non le è stata sottoposta.",
+   "nl": "Dezelfde machinerie ontmoet dan het mango-record: een 1-3-1-netwerk met tanh hidden units, seed 5, rate 0.05, 4000 epochs, dat kilogrammen fit uit gestandaardiseerde prijs. Zijn training MAE is 1.7741 tegen de 1.8964 van de lijn. De les vermeldt de grens van het cijfer in dezelfde adem: dit is een training score van een model met meer parameters dan de lijn, op 18 rows, zonder held-out beoordeling, dus het stelt vast dat de machinerie draait en fit, en niets over juli. Les 08 bestaat juist om claims als deze te beoordelen, en het netwerk is er niet aan onderworpen.",
+   "ja": "同じ仕組みは次にマンゴーの記録に出会います。tanh 隠れユニットを持つ 1-3-1 ネットワーク、seed 5、rate 0.05、4000 epochs で、標準化された価格からキログラムをフィットします。その訓練 MAE は直線の 1.8964 に対して 1.7741 です。このレッスンは同じ息でその評価の限界を述べます。これは直線より多くのパラメータを持つモデルの、18 行に対する、ホールドアウト評価のない訓練スコアであり、仕組みが動き、フィットすることを確立しますが、七月については何も確立しません。レッスン 08 はまさにこのような主張を評価するために存在し、このネットワークはまだそれにかけられていません。"
+  },
+  {
+   "en": "The optimiser here is plain gradient descent, the whole batch's gradient each epoch. Its settings (rate, epochs, seed, shapes) are named in the receipts because they are part of the result: at another seed the XOR network's loss lands elsewhere, and a quoted final loss without its seed is the ensemble lesson's hidden term again. Regularisation, the roadmap's last item, is named and bounded honestly: no penalty term is fitted in this lesson; the small shapes and the stated epochs are the restraint used here, and a fitted penalty is named as a remainder rather than gestured at.",
+   "mr": "Ithe optimiser sadha gradient descent aahe, pratyek epoch sampurna batch cha gradient. Tyachya settings (rate, epochs, seed, shapes) receipts madhe naav dilya ahet karan tya nikalacha bhag ahet: dusrya seed var XOR network cha loss ithe tari padto, aani seed shivay quote kelela antim loss mhanje ensemble dhadyacha laplela term punha. Regularisation, roadmap cha shevatcha mudda, pramanik pane naav dilela aani maryadit aahe: ya dhadyat penalty term fit kelela nahi; chhote shapes aani sangitlele epochs ha ithe vapralela restraint aahe, aani fit kelela penalty ha ishara karnyaeivaji remainder mhanun naav dilela aahe.",
+   "es": "El optimizador aquí es el descenso de gradiente simple, el gradiente de todo el lote en cada época. Sus ajustes (tasa, épocas, semilla, formas) se nombran en los recibos porque forman parte del resultado: con otra semilla la pérdida de la red XOR cae en otro lugar, y una pérdida final citada sin su semilla es de nuevo el término oculto de la lección de conjuntos. La regularización, el último elemento de la hoja de ruta, se nombra y se delimita honestamente: en esta lección no se ajusta ningún término de penalización; las formas pequeñas y las épocas declaradas son la contención usada aquí, y una penalización ajustada se nombra como resto en lugar de insinuarse.",
+   "fr": "L'optimiseur ici est la descente de gradient simple, le gradient du lot entier à chaque époque. Ses réglages (taux, époques, graine, formes) sont nommés dans les reçus parce qu'ils font partie du résultat : à une autre graine, la perte du réseau XOR tombe ailleurs, et une perte finale citée sans sa graine est de nouveau le terme caché de la leçon sur les ensembles. La régularisation, dernier élément de la feuille de route, est nommée et bornée honnêtement : aucun terme de pénalité n'est ajusté dans cette leçon ; les petites formes et les époques énoncées sont la retenue utilisée ici, et une pénalité ajustée est nommée comme un reste plutôt que suggérée.",
+   "it": "L'ottimizzatore qui è la semplice discesa del gradiente, il gradiente dell'intero lotto a ogni epoca. Le sue impostazioni (tasso, epoche, seme, forme) sono nominate nelle ricevute perché fanno parte del risultato: con un altro seme la perdita della rete XOR cade altrove, e una perdita finale citata senza il suo seme è di nuovo il termine nascosto della lezione sugli insiemi. La regolarizzazione, l'ultimo elemento della tabella di marcia, è nominata e delimitata onestamente: in questa lezione non viene adattato alcun termine di penalità; le forme piccole e le epoche dichiarate sono il contenimento usato qui, e una penalità adattata è nominata come resto invece di essere accennata.",
+   "nl": "De optimiser hier is gewone gradient descent, de gradient van de hele batch elke epoch. Zijn settings (rate, epochs, seed, shapes) worden in de receipts benoemd omdat ze deel van het resultaat zijn: bij een andere seed landt de loss van het XOR-netwerk elders, en een geciteerde eind-loss zonder zijn seed is opnieuw de verborgen term van de ensemble-les. Regularisation, het laatste item van de roadmap, wordt eerlijk benoemd en begrensd: in deze les wordt geen penalty term gefit; de kleine shapes en de vermelde epochs zijn de restraint die hier wordt gebruikt, en een gefitte penalty wordt als een remainder benoemd in plaats van aangeduid.",
+   "ja": "ここでのオプティマイザは単純な勾配降下であり、各エポックでバッチ全体の勾配を用います。その設定（rate、epochs、seed、形）は結果の一部であるため、レシートの中で名指されます。別の seed では XOR ネットワークの損失は別の場所に落ち、seed なしに引用された最終損失は、アンサンブルのレッスンの隠れた項が再び現れたものです。正則化はロードマップの最後の項目であり、正直に名指され、範囲が定められます。このレッスンではペナルティ項はフィットされません。ここで用いられる抑制は小さい形と述べられた epochs であり、フィットされたペナルティは、ほのめかされるのではなく、残余として名指されます。"
+  },
+  {
+   "en": "Activations are where the non-linearity lives: sigmoid in the XOR network, tanh in the regression network, each chosen and stated. Without them, stacked layers collapse to a single linear rule, which is Lesson 19's matrix product saying so: a composition of linear maps is linear, and XOR would remain unlearnable at any depth.",
+   "mr": "Activations mhanje jithe non-linearity rahate: XOR network madhe sigmoid, regression network madhe tanh, pratyek nivadlele aani sangitlele. Tyan shivay, stacked layers ekach linear rule madhe modtat, Lesson 19 cha matrix product tech sangto: linear maps chi rachna linear aahe, aani XOR konatyahi depth var na shikata yenara rahil asta.",
+   "es": "Las activaciones son donde vive la no linealidad: sigmoide en la red XOR, tanh en la red de regresión, cada una elegida y declarada. Sin ellas, las capas apiladas colapsan en una sola regla lineal, que es lo que dice el producto de matrices de la Lección 19: una composición de aplicaciones lineales es lineal, y XOR seguiría siendo inaprendible a cualquier profundidad.",
+   "fr": "Les activations sont là où vit la non-linéarité : sigmoïde dans le réseau XOR, tanh dans le réseau de régression, chacune choisie et énoncée. Sans elles, les couches empilées s'effondrent en une seule règle linéaire, ce que dit le produit matriciel de la Leçon 19 : une composition d'applications linéaires est linéaire, et XOR resterait inapprenable à toute profondeur.",
+   "it": "Le attivazioni sono dove vive la non linearità: sigmoide nella rete XOR, tanh nella rete di regressione, ciascuna scelta e dichiarata. Senza di esse, gli strati impilati collassano in una singola regola lineare, che è ciò che dice il prodotto di matrici della Lezione 19: una composizione di mappe lineari è lineare, e XOR resterebbe non apprendibile a qualsiasi profondità.",
+   "nl": "Activations zijn waar de niet-lineariteit woont: sigmoid in het XOR-netwerk, tanh in het regressienetwerk, elk gekozen en vermeld. Zonder hen storten gestapelde layers in tot één lineaire regel, wat het matrixproduct van Les 19 zegt: een compositie van lineaire afbeeldingen is lineair, en XOR zou op elke diepte onleerbaar blijven.",
+   "ja": "活性化は非線形性が宿る場所です。XOR ネットワークでは sigmoid、回帰ネットワークでは tanh で、それぞれ選ばれ、述べられます。それらがなければ、積み重なった層は単一の線形ルールへ崩壊します。それはレッスン 19 の行列積が言うことです。線形写像の合成は線形であり、XOR はどの深さでも学習不可能なままだったでしょう。"
+  },
+  {
+   "en": "Practice on your own device",
+   "mr": "Tumchya swatachya device var practice kara",
+   "es": "Práctica en tu propio dispositivo",
+   "fr": "Pratique sur votre propre appareil",
+   "it": "Pratica sul proprio dispositivo",
+   "nl": "Oefenen op je eigen apparaat",
+   "ja": "自分の端末で練習"
+  },
+  {
+   "en": "These five acts run on any machine you already hold, or with paper and a calculator for the small ones. Nothing additional is presented, so under the series' boundary rule they are free.",
+   "mr": "He paach acts tumchyakade aadhich asalelya konatyahi machine var chaltat, kinva chhotya goshtinsathi paper aani calculator ne. Kahich additional present kele jat nahi, mhanun series chya boundary rule nusar te mofat ahet.",
+   "es": "Estos cinco actos se ejecutan en cualquier máquina que ya tengas, o con papel y una calculadora para los pequeños. No se presenta nada adicional, así que bajo la regla de límite de la serie son gratuitos.",
+   "fr": "Ces cinq actes s'exécutent sur n'importe quelle machine que vous possédez déjà, ou avec du papier et une calculatrice pour les petits. Rien de supplémentaire n'est présenté, donc sous la règle de limite de la série ils sont gratuits.",
+   "it": "Questi cinque atti si eseguono su qualsiasi macchina tu abbia già, o con carta e una calcolatrice per quelli piccoli. Non viene presentato nulla di aggiuntivo, quindi sotto la regola di confine della serie sono gratuiti.",
+   "nl": "Deze vijf handelingen draaien op elke machine die je al hebt, of met papier en een rekenmachine voor de kleine. Er wordt niets aanvullends gepresenteerd, dus onder de grensregel van de serie zijn ze gratis.",
+   "ja": "この 五つの行為は、すでに持っているどのマシンでも実行でき、小さいものについては紙と計算機でもできます。追加で提示されるものは何もないため、シリーズの境界ルールの下で無料です。"
+  },
+  {
+   "en": "1. XOR's four cases: state why no single line separates the 1s from the 0s, in one or two sentences a sceptic would accept.",
+   "mr": "1. XOR che chaar cases: ekahi resha 1s la 0s pasun ka vegale karu shakat nahi, sanshayvadyala manya hoil asha ek kinva don vakyat sanga.",
+   "es": "1. Los cuatro casos de XOR: declara por qué ninguna línea única separa los 1 de los 0, en una o dos frases que un escéptico aceptaría.",
+   "fr": "1. Les quatre cas de XOR : dites pourquoi aucune droite unique ne sépare les 1 des 0, en une ou deux phrases qu'un sceptique accepterait.",
+   "it": "1. I quattro casi di XOR: dichiara perché nessuna singola linea separa gli 1 dagli 0, in una o due frasi che uno scettico accetterebbe.",
+   "nl": "1. De vier gevallen van XOR: vermeld waarom geen enkele lijn de 1s van de 0s scheidt, in één of twee zinnen die een scepticus zou accepteren.",
+   "ja": "1. XOR の 四つのケース：単一の直線が 1 と 0 を分けられない理由を、懐疑的な人が受け入れる一文か二文で述べてください。"
+  },
+  {
+   "en": "2. The sigmoid of 0 is 0.5 and of 2 is about 0.8808. Verify the second from the definition 1/(1+e^-x) and state the function's range.",
+   "mr": "2. 0 cha sigmoid 0.5 aahe aani 2 cha sumare 0.8808 aahe. Vyakhya 1/(1+e^-x) madhun dusra verify kara aani function chi range sanga.",
+   "es": "2. La sigmoide de 0 es 0.5 y la de 2 es aproximadamente 0.8808. Verifica la segunda desde la definición 1/(1+e^-x) y declara el rango de la función.",
+   "fr": "2. La sigmoïde de 0 est 0.5 et celle de 2 est environ 0.8808. Vérifiez la seconde à partir de la définition 1/(1+e^-x) et dites le domaine de valeurs de la fonction.",
+   "it": "2. La sigmoide di 0 è 0.5 e quella di 2 è circa 0.8808. Verifica la seconda dalla definizione 1/(1+e^-x) e dichiara l'intervallo della funzione.",
+   "nl": "2. De sigmoid van 0 is 0.5 en van 2 is ongeveer 0.8808. Verifieer de tweede uit de definitie 1/(1+e^-x) en vermeld het bereik van de functie.",
+   "ja": "2. 0 の sigmoid は 0.5 で、2 の sigmoid は約 0.8808 です。定義 1/(1+e^-x) から後者を検証し、その関数の値域を述べてください。"
+  },
+  {
+   "en": "3. The gradient check's two figures agree to the printed precision. State what each of the two figures is a computation of.",
+   "mr": "3. Gradient check che don aakde print kelelya precision parant julatat. Don aakdyan paiki pratyek kashachi ganana aahe te sanga.",
+   "es": "3. Las dos cifras de la comprobación de gradiente coinciden hasta la precisión impresa. Declara de qué es un cálculo cada una de las dos cifras.",
+   "fr": "3. Les deux chiffres de la vérification de gradient concordent jusqu'à la précision imprimée. Dites de quoi chacun des deux chiffres est un calcul.",
+   "it": "3. Le due cifre della verifica del gradiente concordano fino alla precisione stampata. Dichiara di cosa è un calcolo ciascuna delle due cifre.",
+   "nl": "3. De twee cijfers van de gradient check stemmen overeen tot de afgedrukte precisie. Vermeld waarvan elk van de twee cijfers een berekening is.",
+   "ja": "3. 勾配チェックの 二つの数字は印刷された精度まで一致します。その 二つの数字のそれぞれが何の計算であるか述べてください。"
+  },
+  {
+   "en": "4. The network's training MAE beats the line's. State the three qualifications the lesson attaches to that sentence.",
+   "mr": "4. Network che training MAE reshela haravate. Dhada tya vakyala jodto tya teen patrata sanga.",
+   "es": "4. El MAE de entrenamiento de la red supera al de la línea. Declara las tres salvedades que la lección adjunta a esa frase.",
+   "fr": "4. Le MAE d'entraînement du réseau bat celui de la droite. Énoncez les trois réserves que la leçon attache à cette phrase.",
+   "it": "4. Il MAE di addestramento della rete batte quello della linea. Dichiara le tre qualifiche che la lezione allega a quella frase.",
+   "nl": "4. De training MAE van het netwerk verslaat die van de lijn. Vermeld de drie kwalificaties die de les aan die zin hecht.",
+   "ja": "4. ネットワークの訓練 MAE は直線のものを上回ります。このレッスンがその文に付ける 三つの限定を述べてください。"
+  },
+  {
+   "en": "5. Count the XOR network's parameters: 4x2 weights and 4 biases in the first layer, 4 weights and 1 bias in the second. Total them and state why the count belongs in an honest report of the fit.",
+   "mr": "5. XOR network che parameters moja: pahilya layer madhe 4x2 weights aani 4 biases, dusrya madhe 4 weights aani 1 bias. Tyanchi total kara aani fit chya pramanik ahvalat count ka yeto te sanga.",
+   "es": "5. Cuenta los parámetros de la red XOR: 4x2 pesos y 4 sesgos en la primera capa, 4 pesos y 1 sesgo en la segunda. Súmalos y declara por qué el conteo pertenece a un informe honesto del ajuste.",
+   "fr": "5. Comptez les paramètres du réseau XOR : 4x2 poids et 4 biais dans la première couche, 4 poids et 1 biais dans la seconde. Totalisez-les et dites pourquoi le compte appartient à un rapport honnête de l'ajustement.",
+   "it": "5. Conta i parametri della rete XOR: 4x2 pesi e 4 bias nel primo strato, 4 pesi e 1 bias nel secondo. Somma il totale e dichiara perché il conteggio appartiene a un resoconto onesto dell'adattamento.",
+   "nl": "5. Tel de parameters van het XOR-netwerk: 4x2 weights en 4 biases in de eerste layer, 4 weights en 1 bias in de tweede. Tel ze op en vermeld waarom het aantal thuishoort in een eerlijk rapport van de fit.",
+   "ja": "5. XOR ネットワークのパラメータを数えてください：第一層に 4x2 の重みと 4 つのバイアス、第二層に 4 つの重みと 1 つのバイアスです。合計し、その数がフィットの正直な報告に属する理由を述べてください。"
+  },
+  {
+   "en": "The resource gate",
+   "mr": "Resource gate",
+   "es": "La puerta de recursos",
+   "fr": "La porte de ressources",
+   "it": "Il cancello di risorse",
+   "nl": "De resource gate",
+   "ja": "リソースゲート"
+  },
+  {
+   "en": "Here the lesson changes kind. Everything above ran on a machine you already hold. The workstation part provisions a StegVM for your Node ID: an additional resource, presented for this lesson. Under the boundary rule, as free as it can be up to the point where additional resources must be presented for the lesson, the payment begins exactly here, at the act that provisions the workstation, and the stack it must cover stands on this face, derived, not stipulated.",
+   "mr": "Ithe dhada prakar badalto. Varche sagla tumchyakade aadhich asalelya machine var chalale. Workstation cha bhag tumchya Node ID sathi StegVM provision karto: ek additional resource, ya dhadyasathi present kelela. Boundary rule nusar, dhadyasathi additional resources present karave lagtil tya point parant shakya titke mofat, payment nemke ithe suru hote, workstation provision karnarya act var, aani tyala cover karava lagnara stack ya face var ubha aahe, derived, stipulated nahi.",
+   "es": "Aquí la lección cambia de tipo. Todo lo anterior se ejecutó en una máquina que ya tienes. La parte de la estación de trabajo aprovisiona una StegVM para tu Node ID: un recurso adicional, presentado para esta lección. Bajo la regla de límite, tan gratuita como pueda ser hasta el punto en que deban presentarse recursos adicionales para la lección, el pago comienza exactamente aquí, en el acto que aprovisiona la estación de trabajo, y la pila que debe cubrir se encuentra en este frente, derivada, no estipulada.",
+   "fr": "Ici la leçon change de nature. Tout ce qui précède s'est exécuté sur une machine que vous possédez déjà. La partie poste de travail provisionne une StegVM pour votre Node ID : une ressource supplémentaire, présentée pour cette leçon. Sous la règle de limite, aussi gratuite qu'elle peut l'être jusqu'au point où des ressources supplémentaires doivent être présentées pour la leçon, le paiement commence exactement ici, à l'acte qui provisionne le poste de travail, et la pile qu'il doit couvrir se trouve sur cette face, dérivée, non stipulée.",
+   "it": "Qui la lezione cambia tipo. Tutto quanto sopra si è eseguito su una macchina che hai già. La parte della postazione di lavoro approvvigiona una StegVM per il tuo Node ID: una risorsa aggiuntiva, presentata per questa lezione. Sotto la regola di confine, gratuita quanto può esserlo fino al punto in cui devono essere presentate risorse aggiuntive per la lezione, il pagamento inizia esattamente qui, all'atto che approvvigiona la postazione di lavoro, e la pila che deve coprire si trova su questa faccia, derivata, non stipulata.",
+   "nl": "Hier verandert de les van soort. Alles hierboven draaide op een machine die je al hebt. Het werkstationdeel provisioneert een StegVM voor je Node ID: een aanvullende resource, gepresenteerd voor deze les. Onder de grensregel, zo gratis als het kan zijn tot het punt waarop aanvullende resources voor de les moeten worden gepresenteerd, begint de betaling precies hier, bij de handeling die het werkstation provisioneert, en de stack die hij moet dekken staat op deze face, afgeleid, niet gestipuleerd.",
+   "ja": "ここでレッスンの種類が変わります。上記のすべては、すでに持っているマシンで実行されました。ワークステーション部分は、あなたの Node ID のために StegVM をプロビジョニングします。これは追加のリソースであり、このレッスンのために提示されます。境界ルールの下、レッスンのために追加のリソースを提示しなければならない地点までは可能な限り無料であり、支払いはまさにここ、ワークステーションをプロビジョニングする行為から始まります。そしてそれがカバーしなければならないスタックはこの表面に立っており、導出されたものであって、規定されたものではありません。"
+  },
+  {
+   "en": "Receipted actions: the workstation part receipts fourteen crossings at the receipt rung of 0.0005 (spin-up, twelve acts, teardown) and one full evaluation at 0.015, the evaluation that folds the lesson's chain and grades its state entire: 14 x 0.0005 + 1 x 0.015 = 0.0220, in USDT on the 4LPH4 rail, mirrored in USDC on the 8374 router.",
+   "mr": "Receipted actions: workstation cha bhag receipt rung 0.0005 var chauda crossings receipt karto (spin-up, baara acts, teardown) aani 0.015 var ek full evaluation, je mulyankan dhadyachi chain fold karte aani tyachi state sampurna grade karte: 14 x 0.0005 + 1 x 0.015 = 0.0220, 4LPH4 rail var USDT madhe, 8374 router var USDC madhe mirrored.",
+   "es": "Acciones con recibo: la parte de la estación de trabajo registra catorce cruces en el peldaño de recibo de 0.0005 (puesta en marcha, doce actos, desmontaje) y una evaluación completa a 0.015, la evaluación que pliega la cadena de la lección y califica su estado entero: 14 x 0.0005 + 1 x 0.015 = 0.0220, en USDT en el riel 4LPH4, reflejado en USDC en el enrutador 8374.",
+   "fr": "Actions reçues : la partie poste de travail reçoit quatorze franchissements au barreau de reçu de 0.0005 (démarrage, douze actes, démontage) et une évaluation complète à 0.015, l'évaluation qui plie la chaîne de la leçon et note son état entier : 14 x 0.0005 + 1 x 0.015 = 0.0220, en USDT sur le rail 4LPH4, reflété en USDC sur le routeur 8374.",
+   "it": "Azioni con ricevuta: la parte della postazione di lavoro registra quattordici attraversamenti al gradino di ricevuta di 0.0005 (avvio, dodici atti, smantellamento) e una valutazione completa a 0.015, la valutazione che ripiega la catena della lezione e valuta il suo stato intero: 14 x 0.0005 + 1 x 0.015 = 0.0220, in USDT sul binario 4LPH4, rispecchiato in USDC sul router 8374.",
+   "nl": "Receipted actions: het werkstationdeel receipt veertien crossings op de receipt rung van 0.0005 (spin-up, twaalf handelingen, teardown) en één full evaluation op 0.015, de evaluatie die de keten van de les vouwt en haar staat in haar geheel beoordeelt: 14 x 0.0005 + 1 x 0.015 = 0.0220, in USDT op de 4LPH4-rail, gespiegeld in USDC op de 8374-router.",
+   "ja": "レシート付き行為：ワークステーション部分は、レシートラング 0.0005 で 十四回の crossing（スピンアップ、十二の行為、ティアダウン）と、0.015 で 一回の完全評価をレシートします。その評価はレッスンのチェーンを畳み、その状態全体を評価します。14 x 0.0005 + 1 x 0.015 = 0.0220、4LPH4 レール上の USDT で、8374 ルーター上で USDC にミラーされます。"
+  },
+  {
+   "en": "Compute, measured, not priced from a table: on this host, spin-up with replay of the 14 receipts took between 0.152 and 0.161 seconds across three trials, and the full cycle (spin-up, the twelve acts, teardown) between 1.76 and 2.01 seconds (PHASE2__MEASUREMENTS.md, stegvm folder, this series). A production hosting measures the same quantities on its own substrate and derives its compute term from its reconciled payables pool, by the ledger's stated allocation rule.",
+   "mr": "Compute, mojlele, table madhun kimmat lavleli nahi: ya host var, 14 receipts chya replay sah spin-up teen trials madhe 0.152 aani 0.161 seconds chya darmyan ghetle, aani full cycle (spin-up, baara acts, teardown) 1.76 aani 2.01 seconds chya darmyan (PHASE2__MEASUREMENTS.md, stegvm folder, hi series). Production hosting tech praman tyachya swatachya substrate var mojte aani ledger chya sangitlelya allocation rule nusar tyachya reconciled payables pool madhun tyacha compute term derive karte.",
+   "es": "Cómputo, medido, no valorado desde una tabla: en este host, la puesta en marcha con reproducción de los 14 recibos tomó entre 0.152 y 0.161 segundos en tres ensayos, y el ciclo completo (puesta en marcha, los doce actos, desmontaje) entre 1.76 y 2.01 segundos (PHASE2__MEASUREMENTS.md, carpeta stegvm, esta serie). Un alojamiento de producción mide las mismas cantidades en su propio sustrato y deriva su término de cómputo de su fondo de cuentas por pagar reconciliado, según la regla de asignación declarada del libro mayor.",
+   "fr": "Calcul, mesuré, non tarifé d'après un tableau : sur cet hôte, le démarrage avec rejeu des 14 reçus a pris entre 0.152 et 0.161 secondes sur trois essais, et le cycle complet (démarrage, les douze actes, démontage) entre 1.76 et 2.01 secondes (PHASE2__MEASUREMENTS.md, dossier stegvm, cette série). Un hébergement de production mesure les mêmes quantités sur son propre substrat et dérive son terme de calcul de son fonds de dettes reconcilié, selon la règle d'allocation énoncée du grand livre.",
+   "it": "Calcolo, misurato, non prezzato da una tabella: su questo host, l'avvio con la riproduzione delle 14 ricevute ha richiesto tra 0.152 e 0.161 secondi in tre prove, e il ciclo completo (avvio, i dodici atti, smantellamento) tra 1.76 e 2.01 secondi (PHASE2__MEASUREMENTS.md, cartella stegvm, questa serie). Un hosting di produzione misura le stesse quantità sul proprio substrato e deriva il suo termine di calcolo dal suo fondo di debiti riconciliato, secondo la regola di allocazione dichiarata del registro.",
+   "nl": "Compute, gemeten, niet geprijsd uit een tabel: op deze host duurde spin-up met replay van de 14 receipts tussen 0.152 en 0.161 seconden over drie trials, en de volledige cyclus (spin-up, de twaalf handelingen, teardown) tussen 1.76 en 2.01 seconden (PHASE2__MEASUREMENTS.md, stegvm-map, deze serie). Een productiehosting meet dezelfde hoeveelheden op haar eigen substraat en leidt haar compute-term af uit haar verzoende payables-pool, volgens de vermelde allocatieregel van het ledger.",
+   "ja": "コンピュートは、測定されたものであり、表から価格付けされたものではありません。このホストでは、14 件のレシートのリプレイを伴うスピンアップは 三回の試行で 0.152 秒から 0.161 秒の間かかり、フルサイクル（スピンアップ、十二の行為、ティアダウン）は 1.76 秒から 2.01 秒の間かかりました（PHASE2__MEASUREMENTS.md、stegvm フォルダ、このシリーズ）。本番ホスティングは自らの基盤上で同じ量を測定し、台帳の述べられた配分ルールにより、調整済みの支払プールからそのコンピュート項を導出します。"
+  },
+  {
+   "en": "Margin: MARGIN_TERM, a percentage of the derived stack, always collected, covering StegVerse LLC's payables. The percentage is the company's to state; it is not invented on this page. The price you are quoted at the gate is the derived stack with the margin term applied, and the derivation travels with the quote.",
+   "mr": "Margin: MARGIN_TERM, derived stack chi takkevari, nehmi gola keli jate, StegVerse LLC chya payables cover karte. Takkevari company ne sangaychi aahe; ti ya page var shodhli jaat nahi. Gate var tumhala quote keleli kimmat margin term lagoo kelela derived stack aahe, aani derivation quote sobat pravas karte.",
+   "es": "Margen: MARGIN_TERM, un porcentaje de la pila derivada, siempre cobrado, que cubre las cuentas por pagar de StegVerse LLC. El porcentaje corresponde declararlo a la empresa; no se inventa en esta página. El precio que se te cotiza en la puerta es la pila derivada con el término de margen aplicado, y la derivación viaja con la cotización.",
+   "fr": "Marge : MARGIN_TERM, un pourcentage de la pile dérivée, toujours collecté, couvrant les dettes de StegVerse LLC. Le pourcentage appartient à l'entreprise de l'énoncer ; il n'est pas inventé sur cette page. Le prix qui vous est coté à la porte est la pile dérivée avec le terme de marge appliqué, et la dérivation voyage avec la cotation.",
+   "it": "Margine: MARGIN_TERM, una percentuale della pila derivata, sempre riscosso, che copre i debiti di StegVerse LLC. La percentuale spetta all'azienda dichiararla; non è inventata in questa pagina. Il prezzo che ti viene quotato al cancello è la pila derivata con il termine di margine applicato, e la derivazione viaggia con la quotazione.",
+   "nl": "Marge: MARGIN_TERM, een percentage van de afgeleide stack, altijd geïnd, dat de payables van StegVerse LLC dekt. Het percentage is aan het bedrijf om te vermelden; het wordt niet op deze pagina verzonnen. De prijs die je aan de gate wordt geoffreerd is de afgeleide stack met de marge-term toegepast, en de afleiding reist mee met de offerte.",
+   "ja": "マージン：MARGIN_TERM、導出されたスタックのパーセンテージであり、常に徴収され、StegVerse LLC の支払債務をカバーします。そのパーセンテージは会社が述べるべきものであり、このページで発明されるものではありません。ゲートであなたに提示される価格は、マージン項が適用された導出スタックであり、その導出は見積もりとともに移動します。"
+  },
+  {
+   "en": "The $0.50 validation act stands separate and optional, as everywhere in this series: a graded determination of the lesson's assessment, receipted against your Node ID, feeding the series' badges. It is not part of the gate stack.",
+   "mr": "$0.50 validation act vegala aani optional ubha aahe, ya series madhe sarvatra kelya pramane: dhadyachya assessment chi graded determination, tumchya Node ID viruddha receipt keleli, series chya badges la puravte. To gate stack cha bhag nahi.",
+   "es": "El acto de validación de $0.50 se mantiene separado y opcional, como en toda esta serie: una determinación calificada de la evaluación de la lección, registrada contra tu Node ID, que alimenta las insignias de la serie. No forma parte de la pila de la puerta.",
+   "fr": "L'acte de validation de $0.50 se tient séparé et optionnel, comme partout dans cette série : une détermination notée de l'évaluation de la leçon, reçue contre votre Node ID, alimentant les badges de la série. Il ne fait pas partie de la pile de la porte.",
+   "it": "L'atto di convalida da $0.50 resta separato e opzionale, come ovunque in questa serie: una determinazione valutata della verifica della lezione, registrata contro il tuo Node ID, che alimenta i badge della serie. Non fa parte della pila del cancello.",
+   "nl": "De validatiehandeling van $0.50 staat apart en optioneel, zoals overal in deze serie: een beoordeelde bepaling van de assessment van de les, gereceipt tegen je Node ID, die de badges van de serie voedt. Ze maakt geen deel uit van de gate stack.",
+   "ja": "$0.50 の検証行為は独立して任意であり、このシリーズの至るところと同様です。それはレッスンの評価に対するグレード付き決定であり、あなたの Node ID に対してレシートされ、シリーズのバッジに供給されます。ゲートスタックの一部ではありません。"
+  },
+  {
+   "en": "The workstation: a network built, checked, and graded, receipted",
+   "mr": "Workstation: network banavlela, tapaslela, aani grade kelela, receipt kelela",
+   "es": "La estación de trabajo: una red construida, comprobada y calificada, con recibo",
+   "fr": "Le poste de travail : un réseau construit, vérifié et noté, reçu",
+   "it": "La postazione di lavoro: una rete costruita, verificata e valutata, con ricevuta",
+   "nl": "Het werkstation: een netwerk gebouwd, gecontroleerd en beoordeeld, gereceipt",
+   "ja": "ワークステーション：構築され、チェックされ、評価されたネットワーク、レシート付き"
+  },
+  {
+   "en": "The workstation is a StegVM: an ephemeral instance provisioned for your Node ID when the gate's crossing settles. Every act inside it is receipted into a hash chain under your Node ID. The instance is stateless; the record is the state. Spin a new instance up and it replays your receipts to the last available receipt and materializes the same folded state; teardown destroys the instance and loses nothing, because nothing lived only in the instance. The twelve acts:",
+   "mr": "Workstation mhanje StegVM: gate che crossing settle zalyavar tumchya Node ID sathi provision kelela ephemeral instance. Tyachya aatil pratyek act tumchya Node ID khali hash chain madhe receipt kelela asto. Instance stateless aahe; record mhanje state. Navin instance spin kara aani to tumchya receipts shevatchya uplabdha receipt paryant replay karto aani tech folded state materialize karto; teardown instance nasht karte aani kahich harvat nahi, karan kahich fakt instance madhe jagle navte. Baara acts:",
+   "es": "La estación de trabajo es una StegVM: una instancia efímera aprovisionada para tu Node ID cuando el cruce de la puerta se liquida. Cada acto dentro de ella se registra en una cadena de hashes bajo tu Node ID. La instancia no tiene estado; el registro es el estado. Pon en marcha una instancia nueva y reproduce tus recibos hasta el último recibo disponible y materializa el mismo estado plegado; el desmontaje destruye la instancia y no pierde nada, porque nada vivía solo en la instancia. Los doce actos:",
+   "fr": "Le poste de travail est une StegVM : une instance éphémère provisionnée pour votre Node ID quand le franchissement de la porte se règle. Chaque acte en son sein est reçu dans une chaîne de hachage sous votre Node ID. L'instance est sans état ; le registre est l'état. Lancez une nouvelle instance et elle rejoue vos reçus jusqu'au dernier reçu disponible et matérialise le même état plié ; le démontage détruit l'instance et ne perd rien, parce que rien ne vivait seulement dans l'instance. Les douze actes :",
+   "it": "La postazione di lavoro è una StegVM: un'istanza effimera approvvigionata per il tuo Node ID quando l'attraversamento del cancello si liquida. Ogni atto al suo interno è registrato in una catena di hash sotto il tuo Node ID. L'istanza è senza stato; il registro è lo stato. Avvia una nuova istanza e riproduce le tue ricevute fino all'ultima ricevuta disponibile e materializza lo stesso stato ripiegato; lo smantellamento distrugge l'istanza e non perde nulla, perché nulla viveva solo nell'istanza. I dodici atti:",
+   "nl": "Het werkstation is een StegVM: een ephemeral instance die voor je Node ID wordt geprovisioneerd wanneer de crossing van de gate settleert. Elke handeling erin wordt gereceipt in een hash chain onder je Node ID. De instance is stateless; het record is de staat. Spin een nieuwe instance op en hij speelt je receipts opnieuw af tot de laatste beschikbare receipt en materialiseert dezelfde gevouwen staat; teardown vernietigt de instance en verliest niets, omdat niets alleen in de instance leefde. De twaalf handelingen:",
+   "ja": "ワークステーションは StegVM です。ゲートの crossing が決済されるときにあなたの Node ID のためにプロビジョニングされる一時的なインスタンスです。その中のすべての行為は、あなたの Node ID の下でハッシュチェーンにレシートされます。インスタンスはステートレスであり、記録が状態です。新しいインスタンスを立ち上げると、最後に利用可能なレシートまであなたのレシートをリプレイし、同じ畳まれた状態を具体化します。ティアダウンはインスタンスを破壊しますが、何も失いません。何もインスタンスの中だけに生きていたわけではないからです。十二の行為："
+  },
+  {
+   "en": "1. Write the cleaned set into the instance, byte for byte.\n2. Name it: its SHA-256, which must read 7c677837e2f13a631ad82277ee7ff45de34a8d5abfa613e2c2b7ed39b15d28ba.\n3. Write xor.py: the 2-4-1 network, seed 3, 3000 epochs, and the weights written to xor-weights.json.\n4. Run it: loss 0.406353 to 0.002365; outputs [0.0355, 0.9481, 0.9535, 0.0578].\n5. Write gradcheck.py: one weight's gradient, analytically and by finite differences.\n6. Run it: -0.04734450 by both, agreement printed.\n7. Write reg.py: the 1-3-1 network on the mango rows.\n8. Run it: training MAE 1.7741 against the line's 1.8964, graded as a training score.\n9. Write verify.py: the forward pass recomputed from the weights file by a separate implementation.\n10. Run it: the outputs reproduced exactly, the loss recounted, agreement printed.\n11. Write the lesson's card, networks-card.json, and run it.\n12. Hash the state entire, weights included.",
+   "mr": "1. Swachha set instance madhe liha, aksharasha.\n2. Tyala naav dya: tyacha SHA-256, jo 7c677837e2f13a631ad82277ee7ff45de34a8d5abfa613e2c2b7ed39b15d28ba vachla pahije.\n3. xor.py liha: 2-4-1 network, seed 3, 3000 epochs, aani weights xor-weights.json madhe lihilele.\n4. To chalva: loss 0.406353 te 0.002365; outputs [0.0355, 0.9481, 0.9535, 0.0578].\n5. gradcheck.py liha: eka weight cha gradient, vishleshanatmak ritine aani finite differences ne.\n6. To chalva: donhi ni -0.04734450, agreement print kelela.\n7. reg.py liha: mango rows var 1-3-1 network.\n8. To chalva: training MAE 1.7741 reshechya 1.8964 viruddha, training score mhanun grade kelela.\n9. verify.py liha: forward pass weights file varun vegalya implementation ne punha mojlela.\n10. To chalva: outputs nemke punha tayar jhale, loss punha mojla, agreement print kelela.\n11. Dhadyache card, networks-card.json, liha aani chalva.\n12. State sampurna hash kara, weights sah.",
+   "es": "1. Escribe el conjunto limpio en la instancia, byte por byte.\n2. Nómbralo: su SHA-256, que debe leerse 7c677837e2f13a631ad82277ee7ff45de34a8d5abfa613e2c2b7ed39b15d28ba.\n3. Escribe xor.py: la red 2-4-1, semilla 3, 3000 épocas, y los pesos escritos en xor-weights.json.\n4. Ejecútalo: pérdida de 0.406353 a 0.002365; salidas [0.0355, 0.9481, 0.9535, 0.0578].\n5. Escribe gradcheck.py: el gradiente de un peso, analíticamente y por diferencias finitas.\n6. Ejecútalo: -0.04734450 por ambas vías, acuerdo impreso.\n7. Escribe reg.py: la red 1-3-1 sobre las filas del mango.\n8. Ejecútalo: MAE de entrenamiento 1.7741 frente al 1.8964 de la línea, calificado como puntuación de entrenamiento.\n9. Escribe verify.py: la pasada hacia adelante recomputada desde el archivo de pesos por una implementación separada.\n10. Ejecútalo: las salidas reproducidas exactamente, la pérdida recontada, acuerdo impreso.\n11. Escribe la tarjeta de la lección, networks-card.json, y ejecútala.\n12. Hashea el estado entero, pesos incluidos.",
+   "fr": "1. Écrivez l'ensemble nettoyé dans l'instance, octet par octet.\n2. Nommez-le : son SHA-256, qui doit se lire 7c677837e2f13a631ad82277ee7ff45de34a8d5abfa613e2c2b7ed39b15d28ba.\n3. Écrivez xor.py : le réseau 2-4-1, graine 3, 3000 époques, et les poids écrits dans xor-weights.json.\n4. Exécutez-le : perte de 0.406353 à 0.002365 ; sorties [0.0355, 0.9481, 0.9535, 0.0578].\n5. Écrivez gradcheck.py : le gradient d'un poids, analytiquement et par différences finies.\n6. Exécutez-le : -0.04734450 par les deux voies, accord imprimé.\n7. Écrivez reg.py : le réseau 1-3-1 sur les lignes de la mangue.\n8. Exécutez-le : MAE d'entraînement 1.7741 contre 1.8964 pour la droite, noté comme score d'entraînement.\n9. Écrivez verify.py : la passe avant recalculée depuis le fichier des poids par une implémentation séparée.\n10. Exécutez-le : les sorties reproduites exactement, la perte recomptée, accord imprimé.\n11. Écrivez la carte de la leçon, networks-card.json, et exécutez-la.\n12. Hachez l'état entier, poids inclus.",
+   "it": "1. Scrivi l'insieme pulito nell'istanza, byte per byte.\n2. Nominalo: il suo SHA-256, che deve leggersi 7c677837e2f13a631ad82277ee7ff45de34a8d5abfa613e2c2b7ed39b15d28ba.\n3. Scrivi xor.py: la rete 2-4-1, seme 3, 3000 epoche, e i pesi scritti in xor-weights.json.\n4. Eseguilo: perdita da 0.406353 a 0.002365; uscite [0.0355, 0.9481, 0.9535, 0.0578].\n5. Scrivi gradcheck.py: il gradiente di un peso, analiticamente e per differenze finite.\n6. Eseguilo: -0.04734450 per entrambe le vie, accordo stampato.\n7. Scrivi reg.py: la rete 1-3-1 sulle righe del mango.\n8. Eseguilo: MAE di addestramento 1.7741 contro 1.8964 della linea, valutato come punteggio di addestramento.\n9. Scrivi verify.py: il passaggio in avanti ricalcolato dal file dei pesi con un'implementazione separata.\n10. Eseguilo: le uscite riprodotte esattamente, la perdita ricontata, accordo stampato.\n11. Scrivi la scheda della lezione, networks-card.json, ed eseguila.\n12. Esegui l'hash dello stato intero, pesi inclusi.",
+   "nl": "1. Schrijf de opgeschoonde set in de instance, byte voor byte.\n2. Noem haar: haar SHA-256, die 7c677837e2f13a631ad82277ee7ff45de34a8d5abfa613e2c2b7ed39b15d28ba moet lezen.\n3. Schrijf xor.py: het 2-4-1-netwerk, seed 3, 3000 epochs, en de weights geschreven naar xor-weights.json.\n4. Voer het uit: loss 0.406353 naar 0.002365; outputs [0.0355, 0.9481, 0.9535, 0.0578].\n5. Schrijf gradcheck.py: de gradient van één weight, analytisch en via finite differences.\n6. Voer het uit: -0.04734450 via beide, overeenstemming afgedrukt.\n7. Schrijf reg.py: het 1-3-1-netwerk op de mango rows.\n8. Voer het uit: training MAE 1.7741 tegen de 1.8964 van de lijn, beoordeeld als een training score.\n9. Schrijf verify.py: de forward pass opnieuw berekend uit het weights-bestand door een afzonderlijke implementatie.\n10. Voer het uit: de outputs exact gereproduceerd, de loss opnieuw geteld, overeenstemming afgedrukt.\n11. Schrijf de kaart van de les, networks-card.json, en voer haar uit.\n12. Hash de staat in haar geheel, weights inbegrepen.",
+   "ja": "1. クリーニングされたセットをインスタンスに、バイト単位で書き込んでください。\n2. 名前を付けてください：その SHA-256 は 7c677837e2f13a631ad82277ee7ff45de34a8d5abfa613e2c2b7ed39b15d28ba と読めなければなりません。\n3. xor.py を書いてください：2-4-1 ネットワーク、seed 3、3000 epochs、重みは xor-weights.json に書き込まれます。\n4. それを実行してください：損失 0.406353 から 0.002365、出力 [0.0355, 0.9481, 0.9535, 0.0578]。\n5. gradcheck.py を書いてください：一つの重みの勾配を、解析的に、そして有限差分で。\n6. それを実行してください：両方で -0.04734450、一致が印刷されます。\n7. reg.py を書いてください：マンゴーの行に対する 1-3-1 ネットワーク。\n8. それを実行してください：訓練 MAE 1.7741、直線の 1.8964 に対して、訓練スコアとして評価されます。\n9. verify.py を書いてください：重みファイルから別の実装で順向きパスを再計算します。\n10. それを実行してください：出力が正確に再現され、損失が数え直され、一致が印刷されます。\n11. レッスンのカード networks-card.json を書き、実行してください。\n12. 状態全体を、重みを含めてハッシュしてください。"
+  },
+  {
+   "en": "On completion the instance holds the two networks' scripts, the weights, the gradient check, the verification, and the card. Your chain stands at 14 receipts, and the folded state is the lab's manifest.",
+   "mr": "Purn zalyavar instance don networks che scripts, weights, gradient check, verification, aani card thevate. Tumchi chain 14 receipts var ubhi aahe, aani folded state lab cha manifest aahe.",
+   "es": "Al completarse, la instancia contiene los scripts de las dos redes, los pesos, la comprobación de gradiente, la verificación y la tarjeta. Tu cadena se encuentra en 14 recibos, y el estado plegado es el manifiesto del laboratorio.",
+   "fr": "À l'achèvement, l'instance contient les scripts des deux réseaux, les poids, la vérification de gradient, la vérification et la carte. Votre chaîne se tient à 14 reçus, et l'état plié est le manifeste du laboratoire.",
+   "it": "Al completamento l'istanza contiene gli script delle due reti, i pesi, la verifica del gradiente, la verifica e la scheda. La tua catena si trova a 14 ricevute, e lo stato ripiegato è il manifesto del laboratorio.",
+   "nl": "Bij voltooiing bevat de instance de scripts van de twee netwerken, de weights, de gradient check, de verificatie en de kaart. Je keten staat op 14 receipts, en de gevouwen staat is het manifest van het lab.",
+   "ja": "完了すると、インスタンスは 二つのネットワークのスクリプト、重み、勾配チェック、検証、カードを保持します。あなたのチェーンは 14 件のレシートに立ち、畳まれた状態はラボのマニフェストです。"
+  },
+  {
+   "en": "What this lesson proves, and what it does not prove",
+   "mr": "Ha dhada kay siddha karto, aani kay siddha karat nahi",
+   "es": "Lo que esta lección prueba, y lo que no prueba",
+   "fr": "Ce que cette leçon prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova questa lezione, e cosa non prova",
+   "nl": "Wat deze les bewijst, en wat ze niet bewijst",
+   "ja": "このレッスンが証明すること、そして証明しないこと"
+  },
+  {
+   "en": "It proves that a network built from stated parts at a stated seed learns XOR as printed, that its backpropagation agrees with the loss's own finite differences, and that its forward pass recomputes from the receipted weights by separate code.",
+   "mr": "He siddha karte ki sangitlelya bhaganpasun sangitlelya seed var banavlele network print kelya pramane XOR shikto, tyache backpropagation loss chya swatachya finite differences shi julte, aani tyacha forward pass receipt kelelya weights varun vegalya code ne punha mojla jato.",
+   "es": "Prueba que una red construida con piezas declaradas y una semilla declarada aprende XOR como está impreso, que su retropropagación concuerda con las diferencias finitas de la propia pérdida, y que su pasada hacia adelante se recomputa desde los pesos registrados mediante código separado.",
+   "fr": "Elle prouve qu'un réseau construit à partir de pièces énoncées à une graine énoncée apprend XOR comme imprimé, que sa rétropropagation concorde avec les différences finies propres de la perte, et que sa passe avant se recalcule depuis les poids reçus par un code séparé.",
+   "it": "Prova che una rete costruita da parti dichiarate a un seme dichiarato impara XOR come stampato, che la sua retropropagazione concorda con le differenze finite proprie della perdita, e che il suo passaggio in avanti si ricalcola dai pesi registrati con codice separato.",
+   "nl": "Het bewijst dat een netwerk, gebouwd uit vermelde delen bij een vermelde seed, XOR leert zoals afgedrukt, dat zijn backpropagation overeenstemt met de eigen finite differences van de loss, en dat zijn forward pass opnieuw wordt berekend uit de gereceipte weights door afzonderlijke code.",
+   "ja": "それは、述べられた部品から述べられた seed で構築されたネットワークが印刷された通りに XOR を学習すること、その誤差逆伝播が損失自身の有限差分と一致すること、そしてその順向きパスがレシートされた重みから別のコードで再計算されることを証明します。"
+  },
+  {
+   "en": "It does not prove the regression network generalises; its grade is a training score and the lesson says so. It does not fit a regularisation penalty, which stands as a named remainder.",
+   "mr": "Regression network generalize karte he he siddha karat nahi; tyacha grade training score aahe aani dhada tase sangto. Regularisation penalty te fit karat nahi, jo naav dilela remainder mhanun ubha aahe.",
+   "es": "No prueba que la red de regresión generalice; su calificación es una puntuación de entrenamiento y la lección lo dice. No ajusta una penalización de regularización, que se mantiene como resto nombrado.",
+   "fr": "Elle ne prouve pas que le réseau de régression généralise ; sa note est un score d'entraînement et la leçon le dit. Elle n'ajuste pas de pénalité de régularisation, qui se tient comme un reste nommé.",
+   "it": "Non prova che la rete di regressione generalizzi; il suo voto è un punteggio di addestramento e la lezione lo dice. Non adatta una penalità di regolarizzazione, che resta come resto nominato.",
+   "nl": "Het bewijst niet dat het regressienetwerk generaliseert; zijn cijfer is een training score en de les zegt dat. Het fit geen regularisation penalty, die als een benoemde remainder staat.",
+   "ja": "それは回帰ネットワークが汎化することを証明しません。その評価は訓練スコアであり、レッスンはそう述べています。正則化ペナルティをフィットすることもせず、それは名指された残余として立ちます。"
+  },
+  {
+   "en": "Assessment",
+   "mr": "Assessment",
+   "es": "Evaluación",
+   "fr": "Évaluation",
+   "it": "Verifica",
+   "nl": "Assessment",
+   "ja": "評価課題"
+  },
+  {
+   "en": "1. Why can a line not learn XOR, and what does the hidden layer add, in the language of Lesson 19?",
+   "mr": "1. Resha XOR ka shiku shakat nahi, aani hidden layer kay jodto, Lesson 19 chya bhashet?",
+   "es": "1. ¿Por qué una línea no puede aprender XOR, y qué añade la capa oculta, en el lenguaje de la Lección 19?",
+   "fr": "1. Pourquoi une droite ne peut-elle pas apprendre XOR, et qu'ajoute la couche cachée, dans le langage de la Leçon 19 ?",
+   "it": "1. Perché una linea non può imparare XOR, e cosa aggiunge lo strato nascosto, nel linguaggio della Lezione 19?",
+   "nl": "1. Waarom kan een lijn XOR niet leren, en wat voegt de hidden layer toe, in de taal van Les 19?",
+   "ja": "1. 直線が XOR を学べないのはなぜですか。そして隠れ層は何を加えますか。レッスン 19 の言葉で答えてください。"
+  },
+  {
+   "en": "2. State the gradient check's two figures and what their agreement establishes.",
+   "mr": "2. Gradient check che don aakde sanga aani tyancha julava kay sthapit karto.",
+   "es": "2. Declara las dos cifras de la comprobación de gradiente y qué establece su acuerdo.",
+   "fr": "2. Énoncez les deux chiffres de la vérification de gradient et ce que leur accord établit.",
+   "it": "2. Dichiara le due cifre della verifica del gradiente e cosa stabilisce il loro accordo.",
+   "nl": "2. Vermeld de twee cijfers van de gradient check en wat hun overeenstemming vaststelt.",
+   "ja": "2. 勾配チェックの 二つの数字を述べ、その一致が何を確立するか述べてください。"
+  },
+  {
+   "en": "3. The XOR network has how many parameters, and why is the count part of the result?",
+   "mr": "3. XOR network madhe kiti parameters ahet, aani count nikalacha bhag ka aahe?",
+   "es": "3. ¿Cuántos parámetros tiene la red XOR, y por qué el conteo forma parte del resultado?",
+   "fr": "3. Le réseau XOR a combien de paramètres, et pourquoi le compte fait-il partie du résultat ?",
+   "it": "3. Quanti parametri ha la rete XOR, e perché il conteggio fa parte del risultato?",
+   "nl": "3. Hoeveel parameters heeft het XOR-netwerk, en waarom maakt het aantal deel uit van het resultaat?",
+   "ja": "3. XOR ネットワークにはパラメータがいくつあり、その数が結果の一部であるのはなぜですか？"
+  },
+  {
+   "en": "4. The regression network beats the line 1.7741 to 1.8964. Give the lesson grade of that claim, exactly.",
+   "mr": "4. Regression network reshela 1.7741 te 1.8964 ne haravate. Tya davyacha dhadyacha grade dya, nemka.",
+   "es": "4. La red de regresión supera a la línea por 1.7741 a 1.8964. Da la calificación de la lección para esa afirmación, exactamente.",
+   "fr": "4. Le réseau de régression bat la droite 1.7741 à 1.8964. Donnez la note de la leçon pour cette affirmation, exactement.",
+   "it": "4. La rete di regressione batte la linea da 1.7741 a 1.8964. Dai il voto della lezione per quell'affermazione, esattamente.",
+   "nl": "4. Het regressienetwerk verslaat de lijn met 1.7741 tegen 1.8964. Geef het cijfer van de les voor die claim, exact.",
+   "ja": "4. 回帰ネットワークは 1.7741 対 1.8964 で直線を上回ります。その主張に対するレッスンの評価を、正確に述べてください。"
+  },
+  {
+   "en": "5. In the workstation run, the weights are written to a file and the verification reads them back. Which acts, and what does that make the weights, in the record's terms?",
+   "mr": "5. Workstation run madhe, weights file madhe lihile jatat aani verification te parat vachate. Konte acts, aani tyamule weights record chya drushtine kay hotat?",
+   "es": "5. En la ejecución de la estación de trabajo, los pesos se escriben en un archivo y la verificación los lee de vuelta. ¿Qué actos, y qué hace eso de los pesos, en los términos del registro?",
+   "fr": "5. Dans l'exécution du poste de travail, les poids sont écrits dans un fichier et la vérification les relit. Quels actes, et qu'est-ce que cela fait des poids, dans les termes du registre ?",
+   "it": "5. Nell'esecuzione della postazione di lavoro, i pesi sono scritti in un file e la verifica li rilegge. Quali atti, e cosa rende ciò i pesi, nei termini del registro?",
+   "nl": "5. In de werkstation-run worden de weights naar een bestand geschreven en leest de verificatie ze terug. Welke handelingen, en wat maakt dat de weights, in de termen van het record?",
+   "ja": "5. ワークステーションの実行では、重みはファイルに書き込まれ、検証がそれを読み戻します。どの行為ですか。そしてそれにより重みは、記録の観点では何になりますか？"
+  },
+  {
+   "en": "6. Name this lesson's ABSENT_NAMED row. What would an entry that fills it have to be?",
+   "mr": "6. Ya dhadyachya ABSENT_NAMED row che naav sanga. Ti bharnari entry kay asavi lagel?",
+   "es": "6. Nombra la fila ABSENT_NAMED de esta lección. ¿Qué tendría que ser una entrada que la llenara?",
+   "fr": "6. Nommez la ligne ABSENT_NAMED de cette leçon. Que devrait être une entrée qui la remplirait ?",
+   "it": "6. Nomina la riga ABSENT_NAMED di questa lezione. Cosa dovrebbe essere una voce che la riempisse?",
+   "nl": "6. Noem de ABSENT_NAMED row van deze les. Wat zou een entry die haar vult moeten zijn?",
+   "ja": "6. このレッスンの ABSENT_NAMED の行を名指してください。それを埋めるエントリはどのようなものでなければならないですか？"
+  }
+ ]
+}

@@ -1,0 +1,297 @@
+{
+ "page": "the-third-state",
+ "title": "The Third State: StegLearn",
+ "form": "lesson",
+ "line": "derivations",
+ "derivation": 3,
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "Derivation 3: The Third State",
+   "mr": "Derivation 3: Tisra State",
+   "es": "Derivación 3: El tercer estado",
+   "fr": "Dérivation 3 : Le troisième état",
+   "it": "Derivazione 3: Il terzo stato",
+   "nl": "Afleiding 3: De derde toestand",
+   "ja": "導出 3: 第三の状態"
+  },
+  {
+   "en": "A StegLearn lesson, from the StegVerse record",
+   "mr": "StegVerse record madhun ek StegLearn Paath",
+   "es": "Una Lección de StegLearn, del registro de StegVerse",
+   "fr": "Une Leçon StegLearn, tirée de l’enregistrement StegVerse",
+   "it": "Una Lezione StegLearn, dal record di StegVerse",
+   "nl": "Een Les van StegLearn, uit het record van StegVerse",
+   "ja": "StegVerse のレコードから、StegLearn のレッスン"
+  },
+  {
+   "en": "The witness of Lesson 2 cannot float free of the geometry. A perspective must be somewhere, and somewhere is a state. So the witness is a third state, and the minimum configuration of the whole derivation is three states and two roles: participant and observer. This lesson builds that minimum, and shows the roles moving: a role is held per crossing, never as an identity a state carries.",
+   "mr": "Paath 2 cha sakshidar geometry pasun vegla tarangu shakat nahi. Ek drushtikon kuthetari asayla hava, ani kuthetari mhanje ek state. Mhanun sakshidar ha tisra state aahe, ani sampurna derivation chi kiman rachna mhanje teen state ani don bhoomika: participant ani observer. Ha Paath te kiman bandhto, ani bhoomika kashya haltaat te dakhavto: bhoomika pratyek crossing la dharli jaate, state sobat gheun firnari olakh mhanun kadhich nahi.",
+   "es": "El testigo de la Lección 2 no puede flotar libre de la geometría. Una perspectiva debe estar en algún lugar, y ese algún lugar es un estado. Así que el testigo es un tercer estado, y la configuración mínima de toda la derivación es tres estados y dos roles: participante y observador. Esta lección construye ese mínimo y muestra cómo se mueven los roles: un rol se ocupa por cruce, nunca como una identidad que un estado lleva consigo.",
+   "fr": "Le témoin de la Leçon 2 ne peut pas flotter libre de la géométrie. Une perspective doit être quelque part, et ce quelque part est un état. Le témoin est donc un troisième état, et la configuration minimale de toute la dérivation est trois états et deux rôles : participant et observateur. Cette leçon construit ce minimum et montre les rôles en mouvement : un rôle est tenu par croisement, jamais comme une identité qu’un état porte.",
+   "it": "Il testimone della Lezione 2 non può fluttuare libero dalla geometria. Una prospettiva deve trovarsi da qualche parte, e quel qualche parte è uno stato. Quindi il testimone è un terzo stato, e la configurazione minima dell’intera derivazione è tre stati e due ruoli: partecipante e osservatore. Questa lezione costruisce quel minimo e mostra i ruoli in movimento: un ruolo è ricoperto per attraversamento, mai come un’identità che uno stato porta con sé.",
+   "nl": "De getuige van Les 2 kan niet los van de geometrie zweven. Een perspectief moet ergens zijn, en ergens is een toestand. Dus de getuige is een derde toestand, en de minimale configuratie van de hele afleiding is drie toestanden en twee rollen: deelnemer en waarnemer. Deze les bouwt dat minimum en laat zien hoe de rollen bewegen: een rol wordt per kruising bekleed, nooit als een identiteit die een toestand met zich meedraagt.",
+   "ja": "レッスン2の証人は、幾何から離れて浮かぶことはできません。視点はどこかに存在しなければならず、そのどこかとは状態です。したがって証人は第三の状態であり、導出全体の最小構成は三つの状態と二つの役割、すなわち参加者と観察者です。このレッスンではその最小構成を構築し、役割がどのように移るかを示します。役割は交差ごとに保持されるものであり、状態が担うアイデンティティとして保持されることは決してありません。"
+  },
+  {
+   "en": "Source of record: the elemental derivation recorded 2026-12-05 (the principal's derivation, worked in conversation from a single drawing made about two years earlier). The drawing is the principal's and is not reproduced here.",
+   "mr": "Record cha source: 2026-12-05 la record keleli elemental derivation (principal chi derivation, sumare don varshanpurvi kadhlelya ekach drawing varun sambhashanat kaam keleli). Te drawing principal che aahe ani te ithe punha dilele nahi.",
+   "es": "Fuente de registro: la derivación elemental registrada el 2026-12-05 (la derivación del principal, trabajada en conversación a partir de un único dibujo hecho unos dos años antes). El dibujo es del principal y no se reproduce aquí.",
+   "fr": "Source d’enregistrement : la dérivation élémentaire enregistrée le 2026-12-05 (la dérivation du principal, travaillée en conversation à partir d’un seul dessin réalisé environ deux ans plus tôt). Le dessin appartient au principal et n’est pas reproduit ici.",
+   "it": "Fonte del record: la derivazione elementale registrata il 2026-12-05 (la derivazione del principal, elaborata in conversazione a partire da un unico disegno realizzato circa due anni prima). Il disegno è del principal e non è riprodotto qui.",
+   "nl": "Bron van het record: de elementaire afleiding vastgelegd op 2026-12-05 (de afleiding van de principal, in gesprek uitgewerkt aan de hand van één enkele tekening die ongeveer twee jaar eerder is gemaakt). De tekening is van de principal en wordt hier niet weergegeven.",
+   "ja": "記録の出典：2026-12-05 に記録された基本導出（principal の導出で、約二年前に描かれた一枚の図をもとに会話の中で展開されたもの）。その図は principal のものであり、ここには再掲しません。"
+  },
+  {
+   "en": "Why the minimum is three",
+   "mr": "Kiman teen ka aahe",
+   "es": "Por qué el mínimo es tres",
+   "fr": "Pourquoi le minimum est trois",
+   "it": "Perché il minimo è tre",
+   "nl": "Waarom het minimum drie is",
+   "ja": "なぜ最小が三なのか"
+  },
+  {
+   "en": "Try to build reflection with two states. A and B observe each other and agree; that is a pair. But the binding means something outside the two only under a witness, and the witness's observation comes from a position. A position in this geometry is a state: it exists, it can transition, it can hold a role at a crossing. There is no fourth kind of place for the witness to stand. So the minimum is not two states plus a viewpoint; it is three states.",
+   "mr": "Don state sobat reflection bandhnyacha prayatna kara. A ani B ekmekanna pahatat ani sahmat hotat; te ek pair aahe. Pan binding la tya doghanchya baher kahitari arth fakt sakshidara khali yeto, ani sakshidarache nirikshan ek position varun yete. Ya geometry madhe position mhanje ek state: te astitvat aahe, te transition karu shakte, te crossing la ek bhoomika dharu shakte. Sakshidarala ubhe rahnyasathi chauthya prakarchi jaga nahi. Mhanun kiman mhanje don state adhik ek drushtikon nahi; te teen state aahe.",
+   "es": "Intenta construir la reflexión con dos estados. A y B se observan mutuamente y están de acuerdo; eso es un par. Pero la vinculación significa algo fuera de los dos solo bajo un testigo, y la observación del testigo procede de una posición. Una posición en esta geometría es un estado: existe, puede realizar una transición, puede ocupar un rol en un cruce. No hay un cuarto tipo de lugar donde el testigo pueda situarse. Así que el mínimo no es dos estados más un punto de vista; es tres estados.",
+   "fr": "Essaie de construire la réflexion avec deux états. A et B s’observent l’un l’autre et sont d’accord ; c’est une paire. Mais la liaison ne signifie quelque chose en dehors des deux que sous un témoin, et l’observation du témoin vient d’une position. Une position dans cette géométrie est un état : il existe, il peut effectuer une transition, il peut tenir un rôle à un croisement. Il n’existe aucun quatrième type d’endroit où le témoin puisse se tenir. Le minimum n’est donc pas deux états plus un point de vue ; c’est trois états.",
+   "it": "Prova a costruire la riflessione con due stati. A e B si osservano a vicenda e concordano; quella è una coppia. Ma il vincolo significa qualcosa al di fuori dei due solo sotto un testimone, e l’osservazione del testimone proviene da una posizione. Una posizione in questa geometria è uno stato: esiste, può effettuare una transizione, può ricoprire un ruolo a un attraversamento. Non esiste un quarto tipo di luogo in cui il testimone possa stare. Quindi il minimo non è due stati più un punto di vista; è tre stati.",
+   "nl": "Probeer reflectie te bouwen met twee toestanden. A en B observeren elkaar en zijn het eens; dat is een paar. Maar de binding betekent alleen onder een getuige iets buiten de twee, en de waarneming van de getuige komt vanuit een positie. Een positie in deze geometrie is een toestand: hij bestaat, hij kan een overgang maken, hij kan een rol bekleden bij een kruising. Er is geen vierde soort plek waar de getuige kan staan. Dus het minimum is niet twee toestanden plus een gezichtspunt; het is drie toestanden.",
+   "ja": "二つの状態で内省を構築してみてください。A と B は互いを観察し、合意します。それがペアです。しかし、その結びつきがその二つの外側で意味を持つのは証人の下でのみであり、証人の観察はある位置から来ます。この幾何における位置とは状態です。すなわち、存在し、遷移でき、交差において役割を保持できます。証人が立つための第四の種類の場所はありません。したがって最小とは、二つの状態に視点を加えたものではなく、三つの状態です。"
+  },
+  {
+   "en": "With three states come exactly two roles. The participant is in the crossing; the observer stands at the crossing and witnesses it. Two roles, no more, because a crossing divides the world into those crossing and the one watching the crossing. Lesson 4 asks what a fourth state adds; it is not a third role of the same kind.",
+   "mr": "Teen state sobat nemkya don bhoomika yetat. Participant crossing madhe asto; observer crossing la ubha rahato ani tyacha sakshidar hoto. Don bhoomika, adhik nahi, kaaran ek crossing jagala crossing karnare ani crossing pahnara ek asha bhagat vibhagte. Paath 4 vicharto ki chautha state kay adhik jodto; ti tyach prakarchi tisri bhoomika nahi.",
+   "es": "Con tres estados vienen exactamente dos roles. El participante está en el cruce; el observador se sitúa en el cruce y lo presencia. Dos roles, no más, porque un cruce divide el mundo entre quienes cruzan y el que observa el cruce. La Lección 4 pregunta qué añade un cuarto estado; no es un tercer rol del mismo tipo.",
+   "fr": "Avec trois états viennent exactement deux rôles. Le participant est dans le croisement ; l’observateur se tient au croisement et en est le témoin. Deux rôles, pas davantage, parce qu’un croisement divise le monde entre ceux qui croisent et celui qui regarde le croisement. La Leçon 4 demande ce qu’un quatrième état ajoute ; ce n’est pas un troisième rôle du même type.",
+   "it": "Con tre stati arrivano esattamente due ruoli. Il partecipante è nell’attraversamento; l’osservatore sta all’attraversamento e ne è testimone. Due ruoli, non di più, perché un attraversamento divide il mondo tra coloro che attraversano e colui che osserva l’attraversamento. La Lezione 4 chiede che cosa aggiunge un quarto stato; non è un terzo ruolo dello stesso tipo.",
+   "nl": "Met drie toestanden komen precies twee rollen. De deelnemer is in de kruising; de waarnemer staat bij de kruising en is er getuige van. Twee rollen, niet meer, omdat een kruising de wereld verdeelt in degenen die kruisen en degene die naar de kruising kijkt. Les 4 vraagt wat een vierde toestand toevoegt; het is geen derde rol van dezelfde soort.",
+   "ja": "三つの状態には、ちょうど二つの役割が伴います。参加者は交差の中におり、観察者は交差のそばに立ち、それを目撃します。役割は二つだけで、それ以上はありません。なぜなら、交差は世界を、交差する者たちと、その交差を見ている一人とに分けるからです。レッスン4では、第四の状態が何を加えるのかを問います。それは同じ種類の第三の役割ではありません。"
+  },
+  {
+   "en": "Roles are held per crossing",
+   "mr": "Bhoomika pratyek crossing nusar dharlya jaatat",
+   "es": "Los roles se ocupan por cruce",
+   "fr": "Les rôles sont tenus par croisement",
+   "it": "I ruoli sono ricoperti per attraversamento",
+   "nl": "Rollen worden per kruising bekleed",
+   "ja": "役割は交差ごとに保持される"
+  },
+  {
+   "en": "In the construction below, one triad, A, B, and W, runs three crossings, and the observer's seat rotates: W observes the first, A the second, B the third. Count the holdings and a plain fact appears: every state observes exactly once and participates exactly twice. No state is the observer; each state holds the observer role at one crossing and the participant role at two. Roles held as identity would freeze the geometry into a hierarchy; roles held per crossing keep every state in both relations, and when every state holds both roles across its crossings, the geometry unfolds, which is the RTG of Lesson 8 seen from inside.",
+   "mr": "Khaleel rachne madhe, ek triad, A, B, ani W, teen crossing chalavte, ani observer chi jaga firte: W pahila pahato, A dusra, B tisra. Holdings moza ani ek sadhi gosht disun yete: pratyek state nemke ekda pahato ani nemke donada participant hoto. Kuthlachi state ha observer nahi; pratyek state ek crossing la observer chi bhoomika dharto ani don crossing la participant chi bhoomika dharto. Bhoomika olakh mhanun dharlya tar geometry ek hierarchy madhe gothun jaeel; bhoomika pratyek crossing nusar dharlya tar pratyek state donhi sambandhat rahto, ani jevha pratyek state aaplya crossing madhe donhi bhoomika dharto, tevha geometry ughadte, je Paath 8 cha RTG aatun pahilela aahe.",
+   "es": "En la construcción siguiente, una tríada, A, B y W, ejecuta tres cruces, y el asiento del observador rota: W observa el primero, A el segundo, B el tercero. Cuenta las ocupaciones y aparece un hecho sencillo: cada estado observa exactamente una vez y participa exactamente dos veces. Ningún estado es el observador; cada estado ocupa el rol de observador en un cruce y el rol de participante en dos. Los roles ocupados como identidad congelarían la geometría en una jerarquía; los roles ocupados por cruce mantienen a cada estado en ambas relaciones, y cuando cada estado ocupa ambos roles a lo largo de sus cruces, la geometría se despliega, que es el RTG de la Lección 8 visto desde dentro.",
+   "fr": "Dans la construction ci-dessous, une triade, A, B et W, exécute trois croisements, et le siège de l’observateur tourne : W observe le premier, A le deuxième, B le troisième. Compte les tenues et un fait simple apparaît : chaque état observe exactement une fois et participe exactement deux fois. Aucun état n’est l’observateur ; chaque état tient le rôle d’observateur à un croisement et le rôle de participant à deux. Des rôles tenus comme identité figeraient la géométrie en une hiérarchie ; des rôles tenus par croisement maintiennent chaque état dans les deux relations, et quand chaque état tient les deux rôles au fil de ses croisements, la géométrie se déploie, ce qui est le RTG de la Leçon 8 vu de l’intérieur.",
+   "it": "Nella costruzione seguente, una triade, A, B e W, esegue tre attraversamenti, e il posto dell’osservatore ruota: W osserva il primo, A il secondo, B il terzo. Conta le volte in cui i ruoli sono ricoperti e appare un fatto semplice: ogni stato osserva esattamente una volta e partecipa esattamente due volte. Nessuno stato è l’osservatore; ogni stato ricopre il ruolo di osservatore a un attraversamento e il ruolo di partecipante a due. Ruoli ricoperti come identità congelerebbero la geometria in una gerarchia; ruoli ricoperti per attraversamento mantengono ogni stato in entrambe le relazioni, e quando ogni stato ricopre entrambi i ruoli lungo i suoi attraversamenti, la geometria si dispiega, che è l’RTG della Lezione 8 visto dall’interno.",
+   "nl": "In de constructie hieronder voert één triade, A, B en W, drie kruisingen uit, en de zetel van de waarnemer roteert: W observeert de eerste, A de tweede, B de derde. Tel de bekledingen en er verschijnt een eenvoudig feit: elke toestand observeert precies één keer en neemt precies twee keer deel. Geen enkele toestand is de waarnemer; elke toestand bekleedt de rol van waarnemer bij één kruising en de rol van deelnemer bij twee. Rollen die als identiteit worden bekleed, zouden de geometrie bevriezen tot een hiërarchie; rollen die per kruising worden bekleed, houden elke toestand in beide relaties, en wanneer elke toestand beide rollen over haar kruisingen bekleedt, ontvouwt de geometrie zich, wat de RTG van Les 8 is, van binnenuit gezien.",
+   "ja": "以下の構築では、一つの三つ組み、A、B、W が三つの交差を実行し、観察者の席が回転します。W が一番目を観察し、A が二番目を、B が三番目を観察します。保持の回数を数えると、単純な事実が現れます。各状態はちょうど一回観察し、ちょうど二回参加します。どの状態も「観察者」そのものではありません。各状態は一つの交差で観察者の役割を保持し、二つの交差で参加者の役割を保持します。役割をアイデンティティとして保持すれば、幾何は階層へと凍りついてしまうでしょう。役割を交差ごとに保持すれば、各状態は両方の関係の中に留まり、各状態がその交差を通じて両方の役割を保持するとき、幾何は展開します。それが、内側から見たレッスン8の RTG です。"
+  },
+  {
+   "en": "The construction",
+   "mr": "Rachna",
+   "es": "La construcción",
+   "fr": "La construction",
+   "it": "La costruzione",
+   "nl": "De constructie",
+   "ja": "構築"
+  },
+  {
+   "en": "Construction and check form: Mechanically checked in this page: the page recounts the role holdings from the crossing table as printed and verifies the rotation (each state observes exactly once, participates exactly twice).",
+   "mr": "Rachna ani tapas form: Ya page var yantrik paddhatine tapaslele: page chhaplelya crossing table varun bhoomika holdings punha mozte ani rotation tapaste (pratyek state nemke ekda pahato, nemke donada participant hoto).",
+   "es": "Forma de construcción y verificación: Comprobado mecánicamente en esta página: la página recuenta las ocupaciones de roles a partir de la tabla de cruces tal como está impresa y verifica la rotación (cada estado observa exactamente una vez, participa exactamente dos veces).",
+   "fr": "Forme de construction et de vérification : Vérifié mécaniquement dans cette page : la page recompte les tenues de rôle à partir du tableau des croisements tel qu’imprimé et vérifie la rotation (chaque état observe exactement une fois, participe exactement deux fois).",
+   "it": "Forma di costruzione e verifica: Verificato meccanicamente in questa pagina: la pagina riconta le volte in cui i ruoli sono ricoperti a partire dalla tabella degli attraversamenti così come è stampata e verifica la rotazione (ogni stato osserva esattamente una volta, partecipa esattamente due volte).",
+   "nl": "Constructie- en controleform: Mechanisch gecontroleerd op deze pagina: de pagina hertelt de rolbekledingen uit de kruisingstabel zoals afgedrukt en controleert de rotatie (elke toestand observeert precies één keer, neemt precies twee keer deel).",
+   "ja": "構築とチェックの形式：このページで機械的にチェック済み：ページは、印刷された交差表から役割の保持を数え直し、回転を検証します（各状態はちょうど一回観察し、ちょうど二回参加します）。"
+  },
+  {
+   "en": "Lay out the triad: states A, B, W. Crossing 1: participants A and B, observer W.",
+   "mr": "Triad manda: state A, B, W. Crossing 1: participant A ani B, observer W.",
+   "es": "Dispón la tríada: estados A, B, W. Cruce 1: participantes A y B, observador W.",
+   "fr": "Dispose la triade : états A, B, W. Croisement 1 : participants A et B, observateur W.",
+   "it": "Disponi la triade: stati A, B, W. Attraversamento 1: partecipanti A e B, osservatore W.",
+   "nl": "Leg de triade uit: toestanden A, B, W. Kruising 1: deelnemers A en B, waarnemer W.",
+   "ja": "三つ組みを配置します。状態 A、B、W。交差 1：参加者 A と B、観察者 W。"
+  },
+  {
+   "en": "Crossing 2: participants B and W, observer A. Crossing 3: participants W and A, observer B.",
+   "mr": "Crossing 2: participant B ani W, observer A. Crossing 3: participant W ani A, observer B.",
+   "es": "Cruce 2: participantes B y W, observador A. Cruce 3: participantes W y A, observador B.",
+   "fr": "Croisement 2 : participants B et W, observateur A. Croisement 3 : participants W et A, observateur B.",
+   "it": "Attraversamento 2: partecipanti B e W, osservatore A. Attraversamento 3: partecipanti W e A, osservatore B.",
+   "nl": "Kruising 2: deelnemers B en W, waarnemer A. Kruising 3: deelnemers W en A, waarnemer B.",
+   "ja": "交差 2：参加者 B と W、観察者 A。交差 3：参加者 W と A、観察者 B。"
+  },
+  {
+   "en": "Count, per state, observer holdings and participant holdings across the three crossings.",
+   "mr": "Pratyek state nusar, teen crossing madhe observer holdings ani participant holdings moza.",
+   "es": "Cuenta, por estado, las ocupaciones de observador y las ocupaciones de participante a lo largo de los tres cruces.",
+   "fr": "Compte, par état, les tenues d’observateur et les tenues de participant sur les trois croisements.",
+   "it": "Conta, per stato, le volte in cui è ricoperto il ruolo di osservatore e le volte in cui è ricoperto il ruolo di partecipante lungo i tre attraversamenti.",
+   "nl": "Tel, per toestand, de waarnemerbekledingen en de deelnemerbekledingen over de drie kruisingen.",
+   "ja": "状態ごとに、三つの交差を通じた観察者の保持と参加者の保持を数えてください。"
+  },
+  {
+   "en": "Check the rotation: observer holdings 1, 1, 1; participant holdings 2, 2, 2. No state holds a role at every crossing.",
+   "mr": "Rotation tapasa: observer holdings 1, 1, 1; participant holdings 2, 2, 2. Kuthlachi state pratyek crossing la bhoomika dharat nahi.",
+   "es": "Verifica la rotación: ocupaciones de observador 1, 1, 1; ocupaciones de participante 2, 2, 2. Ningún estado ocupa un rol en cada cruce.",
+   "fr": "Vérifie la rotation : tenues d’observateur 1, 1, 1 ; tenues de participant 2, 2, 2. Aucun état ne tient un rôle à chaque croisement.",
+   "it": "Verifica la rotazione: volte da osservatore 1, 1, 1; volte da partecipante 2, 2, 2. Nessuno stato ricopre un ruolo a ogni attraversamento.",
+   "nl": "Controleer de rotatie: waarnemerbekledingen 1, 1, 1; deelnemerbekledingen 2, 2, 2. Geen enkele toestand bekleedt een rol bij elke kruising.",
+   "ja": "回転をチェックしてください。観察者の保持 1、1、1。参加者の保持 2、2、2。すべての交差で役割を保持する状態はありません。"
+  },
+  {
+   "en": "Crossings: 1: participants A,B, observer W; 2: participants B,W, observer A; 3: participants W,A, observer B\nObserver holdings: A=1, B=1, W=1\nParticipant holdings: A=2, B=2, W=2\nStates: 3. Roles: 2. Minimum confirmed by construction.",
+   "mr": "Crossings: 1: participants A,B, observer W; 2: participants B,W, observer A; 3: participants W,A, observer B\nObserver mhanun: A=1, B=1, W=1\nParticipant mhanun: A=2, B=2, W=2\nStates: 3. Bhumika: 2. Kiman he bandhkamane nakki zale.",
+   "es": "Cruces: 1: participantes A,B, observador W; 2: participantes B,W, observador A; 3: participantes W,A, observador B\nComo observador: A=1, B=1, W=1\nComo participante: A=2, B=2, W=2\nEstados: 3. Roles: 2. Mínimo confirmado por construcción.",
+   "fr": "Croisements : 1 : participants A,B, observateur W ; 2 : participants B,W, observateur A ; 3 : participants W,A, observateur B\nEn tant qu'observateur : A=1, B=1, W=1\nEn tant que participant : A=2, B=2, W=2\nÉtats : 3. Rôles : 2. Minimum confirmé par la construction.",
+   "it": "Attraversamenti: 1: partecipanti A,B, osservatore W; 2: partecipanti B,W, osservatore A; 3: partecipanti W,A, osservatore B\nCome osservatore: A=1, B=1, W=1\nCome partecipante: A=2, B=2, W=2\nStati: 3. Ruoli: 2. Minimo confermato dalla costruzione.",
+   "nl": "Kruisingen: 1: deelnemers A,B, waarnemer W; 2: deelnemers B,W, waarnemer A; 3: deelnemers W,A, waarnemer B\nAls waarnemer: A=1, B=1, W=1\nAls deelnemer: A=2, B=2, W=2\nToestanden: 3. Rollen: 2. Minimum bevestigd door de constructie.",
+   "ja": "交差：1：参加者 A,B、観察者 W；2：参加者 B,W、観察者 A；3：参加者 W,A、観察者 B\n観察者として：A=1、B=1、W=1\n参加者として：A=2、B=2、W=2\n状態：3。役割：2。最小構成が構築によって確認された。"
+  },
+  {
+   "en": "Run the check",
+   "mr": "Tapas chalva",
+   "es": "Ejecuta la verificación",
+   "fr": "Exécute la vérification",
+   "it": "Esegui la verifica",
+   "nl": "Voer de controle uit",
+   "ja": "チェックを実行"
+  },
+  {
+   "en": "If the recompute ever disagrees with the exhibit, the exhibit is wrong and the recompute is the finding: report the mismatch with the lesson number.",
+   "mr": "Punha ganana kadhi exhibit sobat julali nahi, tar exhibit chukiche aahe ani punha ganana hech finding aahe: Paath kramankasah mismatch report kara.",
+   "es": "Si el recálculo alguna vez discrepa de la exhibición, la exhibición está mal y el recálculo es el hallazgo: informa de la discrepancia con el número de la lección.",
+   "fr": "Si le recalcul est un jour en désaccord avec la pièce exposée, la pièce exposée est fausse et le recalcul est le constat : signale l’écart avec le numéro de la leçon.",
+   "it": "Se il ricalcolo è mai in disaccordo con l’esposizione, l’esposizione è sbagliata e il ricalcolo è il risultato: segnala la discrepanza con il numero della lezione.",
+   "nl": "Als de herberekening ooit afwijkt van het exhibit, is het exhibit fout en is de herberekening de bevinding: meld de afwijking met het lesnummer.",
+   "ja": "再計算が展示と食い違うことがあれば、展示が誤りであり、再計算が所見です。レッスン番号とともに不一致を報告してください。"
+  },
+  {
+   "en": "What this lesson proves",
+   "mr": "Ha Paath kay siddha karto",
+   "es": "Lo que esta lección demuestra",
+   "fr": "Ce que cette leçon prouve",
+   "it": "Che cosa dimostra questa lezione",
+   "nl": "Wat deze les bewijst",
+   "ja": "このレッスンが証明すること"
+  },
+  {
+   "en": "That three states and two roles suffice for witnessed crossings in which every state stands in both relations.",
+   "mr": "Teen state ani don bhoomika he sakshidar asalelya crossing sathi purese aahet jya madhe pratyek state donhi sambandhat ubha rahto.",
+   "es": "Que tres estados y dos roles bastan para cruces presenciados en los que cada estado se sitúa en ambas relaciones.",
+   "fr": "Que trois états et deux rôles suffisent pour des croisements attestés dans lesquels chaque état se tient dans les deux relations.",
+   "it": "Che tre stati e due ruoli bastano per attraversamenti testimoniati in cui ogni stato si trova in entrambe le relazioni.",
+   "nl": "Dat drie toestanden en twee rollen volstaan voor kruisingen met getuige waarin elke toestand in beide relaties staat.",
+   "ja": "すべての状態が両方の関係に立つ、証人のいる交差には、三つの状態と二つの役割で十分であること。"
+  },
+  {
+   "en": "That roles can rotate per crossing with no state frozen into one role: role as a holding, not an identity, demonstrated by count.",
+   "mr": "Bhoomika pratyek crossing nusar firu shaktat, kuthlachi state ekach bhoomike madhe gothlela nahi: bhoomika mhanje holding, olakh nahi, he mojnine dakhavlele aahe.",
+   "es": "Que los roles pueden rotar por cruce sin que ningún estado quede congelado en un solo rol: el rol como ocupación, no como identidad, demostrado por el conteo.",
+   "fr": "Que les rôles peuvent tourner par croisement sans qu’aucun état soit figé dans un seul rôle : le rôle comme tenue, non comme identité, démontré par le compte.",
+   "it": "Che i ruoli possono ruotare per attraversamento senza che nessuno stato resti congelato in un solo ruolo: il ruolo come ricopertura, non come identità, dimostrato dal conteggio.",
+   "nl": "Dat rollen per kruising kunnen roteren zonder dat een toestand in één rol bevroren raakt: rol als bekleding, niet als identiteit, aangetoond door de telling.",
+   "ja": "どの状態も一つの役割に凍りつくことなく、役割が交差ごとに回転できること。役割とは保持であり、アイデンティティではないことが、数によって示されること。"
+  },
+  {
+   "en": "What this lesson does not prove",
+   "mr": "Ha Paath kay siddha karat nahi",
+   "es": "Lo que esta lección no demuestra",
+   "fr": "Ce que cette leçon ne prouve pas",
+   "it": "Che cosa questa lezione non dimostra",
+   "nl": "Wat deze les niet bewijst",
+   "ja": "このレッスンが証明しないこと"
+  },
+  {
+   "en": "That two states can never exchange reliable information. The claim is about this geometry: without a third position there is no witness, so no binding that means anything outside the two.",
+   "mr": "Don state kadhich vishwasarh mahiti devan-ghevan karu shakat nahit. Ha daava ya geometry baddal aahe: tisrya position shivay sakshidar nahi, mhanun tya doghanchya baher arth asleli binding nahi.",
+   "es": "Que dos estados nunca pueden intercambiar información fiable. La afirmación trata de esta geometría: sin una tercera posición no hay testigo, así que no hay vinculación que signifique algo fuera de los dos.",
+   "fr": "Que deux états ne peuvent jamais échanger d’informations fiables. L’affirmation porte sur cette géométrie : sans troisième position, il n’y a pas de témoin, donc aucune liaison qui signifie quoi que ce soit en dehors des deux.",
+   "it": "Che due stati non possono mai scambiarsi informazioni affidabili. L’affermazione riguarda questa geometria: senza una terza posizione non c’è testimone, quindi nessun vincolo che significhi qualcosa al di fuori dei due.",
+   "nl": "Dat twee toestanden nooit betrouwbare informatie kunnen uitwisselen. De bewering gaat over deze geometrie: zonder een derde positie is er geen getuige, dus geen binding die buiten de twee iets betekent.",
+   "ja": "二つの状態が信頼できる情報を決して交換できないこと。その主張はこの幾何についてのものです。第三の位置がなければ証人は存在せず、したがってその二つの外側で意味を持つ結びつきも存在しません。"
+  },
+  {
+   "en": "That rotation is required. A fixed observer is constructible; the construction shows rotation is possible and what it preserves, not that every triad must rotate.",
+   "mr": "Rotation aavashyak aahe. Ek sthir observer bandhata yeto; rachna dakhavte ki rotation shakya aahe ani te kay tikavte, pratyek triad ne rotation karaylach have ase nahi.",
+   "es": "Que la rotación es necesaria. Un observador fijo es construible; la construcción muestra que la rotación es posible y lo que preserva, no que cada tríada deba rotar.",
+   "fr": "Que la rotation est requise. Un observateur fixe est constructible ; la construction montre que la rotation est possible et ce qu’elle préserve, non que chaque triade doive tourner.",
+   "it": "Che la rotazione sia richiesta. Un osservatore fisso è costruibile; la costruzione mostra che la rotazione è possibile e che cosa preserva, non che ogni triade debba ruotare.",
+   "nl": "Dat rotatie vereist is. Een vaste waarnemer is te construeren; de constructie laat zien dat rotatie mogelijk is en wat zij behoudt, niet dat elke triade moet roteren.",
+   "ja": "回転が必要であること。固定された観察者は構築可能です。構築が示すのは、回転が可能であることと、それが何を保つかであり、すべての三つ組みが回転しなければならないということではありません。"
+  },
+  {
+   "en": "Assessment",
+   "mr": "Mulyankan",
+   "es": "Evaluación",
+   "fr": "Évaluation",
+   "it": "Valutazione",
+   "nl": "Beoordeling",
+   "ja": "評価"
+  },
+  {
+   "en": "State the argument for the minimum in one paragraph: why can the witness not be a viewpoint instead of a state?",
+   "mr": "Kiman sathi yuktivad ek paragraph madhe sanga: sakshidar state aivaji drushtikon ka asu shakat nahi?",
+   "es": "Expón el argumento a favor del mínimo en un párrafo: ¿por qué el testigo no puede ser un punto de vista en lugar de un estado?",
+   "fr": "Énonce l’argument en faveur du minimum en un paragraphe : pourquoi le témoin ne peut-il pas être un point de vue au lieu d’un état ?",
+   "it": "Esponi l’argomento a favore del minimo in un paragrafo: perché il testimone non può essere un punto di vista invece di uno stato?",
+   "nl": "Geef het argument voor het minimum in één alinea: waarom kan de getuige geen gezichtspunt zijn in plaats van een toestand?",
+   "ja": "最小についての論拠を一段落で述べてください。なぜ証人は、状態ではなく視点であることはできないのでしょうか？"
+  },
+  {
+   "en": "From the crossing table, recount the observer and participant holdings for W. Show your count.",
+   "mr": "Crossing table varun, W sathi observer ani participant holdings punha moza. Tumchi mojani dakhva.",
+   "es": "A partir de la tabla de cruces, recuenta las ocupaciones de observador y de participante de W. Muestra tu conteo.",
+   "fr": "À partir du tableau des croisements, recompte les tenues d’observateur et de participant de W. Montre ton compte.",
+   "it": "Dalla tabella degli attraversamenti, riconta le volte di W come osservatore e come partecipante. Mostra il tuo conteggio.",
+   "nl": "Hertel uit de kruisingstabel de waarnemer- en deelnemerbekledingen voor W. Laat je telling zien.",
+   "ja": "交差表から、W の観察者の保持と参加者の保持を数え直してください。あなたの数を提示してください。"
+  },
+  {
+   "en": "A design gives one state the observer role permanently and calls it the auditor. In this lesson's terms, what has that design done to the role, and what does it lose?",
+   "mr": "Ek design ek state la kayam observer chi bhoomika dete ani tyala auditor mhante. Ya Paath chya bhashet, tya design ne bhoomike sobat kay kele aahe, ani te kay gamavte?",
+   "es": "Un diseño da a un estado el rol de observador de forma permanente y lo llama el auditor. En los términos de esta lección, ¿qué ha hecho ese diseño con el rol, y qué pierde?",
+   "fr": "Un design donne à un état le rôle d’observateur de façon permanente et l’appelle l’auditeur. Dans les termes de cette leçon, qu’a fait ce design du rôle, et que perd-il ?",
+   "it": "Un progetto assegna a uno stato il ruolo di osservatore in modo permanente e lo chiama revisore. Nei termini di questa lezione, che cosa ha fatto quel progetto al ruolo, e che cosa perde?",
+   "nl": "Een ontwerp geeft één toestand permanent de rol van waarnemer en noemt haar de auditor. In de termen van deze les, wat heeft dat ontwerp met de rol gedaan, en wat verliest het?",
+   "ja": "ある設計は、一つの状態に観察者の役割を恒久的に与え、それを監査者と呼びます。このレッスンの言葉で言えば、その設計は役割に何をしたことになり、何を失うのでしょうか？"
+  },
+  {
+   "en": "How many roles are there at this level, and what divides the world into exactly that many?",
+   "mr": "Ya level la kiti bhoomika aahet, ani kay jagala nemkya titkya bhagat vibhagte?",
+   "es": "¿Cuántos roles hay en este nivel, y qué divide el mundo en exactamente ese número?",
+   "fr": "Combien de rôles y a-t-il à ce niveau, et qu’est-ce qui divise le monde en exactement ce nombre ?",
+   "it": "Quanti ruoli ci sono a questo livello, e che cosa divide il mondo in esattamente quel numero?",
+   "nl": "Hoeveel rollen zijn er op dit niveau, en wat verdeelt de wereld in precies dat aantal?",
+   "ja": "この階層にはいくつの役割があり、何が世界をちょうどその数に分けるのでしょうか？"
+  },
+  {
+   "en": "What does this lesson not prove about fixed-observer designs?",
+   "mr": "Sthir-observer design baddal ha Paath kay siddha karat nahi?",
+   "es": "¿Qué no demuestra esta lección sobre los diseños de observador fijo?",
+   "fr": "Que ne prouve pas cette leçon au sujet des designs à observateur fixe ?",
+   "it": "Che cosa non dimostra questa lezione sui progetti con osservatore fisso?",
+   "nl": "Wat bewijst deze les niet over ontwerpen met een vaste waarnemer?",
+   "ja": "固定観察者の設計について、このレッスンが証明しないことは何ですか？"
+  },
+  {
+   "en": "Standing of this lesson: this is a performed lesson construction. Its hashes, counts, and figures are the lesson's own and are recomputable from the construction as stated; they are not a production chain and carry no production standing.",
+   "mr": "Ya Paath chi standing: hi ek performed lesson rachna aahe. Tiche hash, mojani ani aakde he Paath che swata che aahet ani sangitlelya rachne varun punha mojata yetat; ti production saakhli nahi ani tila production standing nahi.",
+   "es": "Posición de esta lección: esta es una construcción de lección ejecutada. Sus hashes, conteos y cifras son propios de la lección y son recalculables a partir de la construcción tal como está enunciada; no son una cadena de producción y no tienen posición de producción.",
+   "fr": "Statut de cette leçon : ceci est une construction de leçon exécutée. Ses hashs, comptes et chiffres sont propres à la leçon et sont recalculables à partir de la construction telle qu’énoncée ; ils ne constituent pas une chaîne de production et n’ont aucun statut de production.",
+   "it": "Posizione di questa lezione: questa è una costruzione di lezione eseguita. I suoi hash, conteggi e cifre sono propri della lezione e sono ricalcolabili dalla costruzione così come enunciata; non sono una catena di produzione e non hanno alcuna posizione di produzione.",
+   "nl": "Status van deze les: dit is een uitgevoerde lesconstructie. Haar hashes, tellingen en cijfers zijn van de les zelf en zijn opnieuw te berekenen uit de constructie zoals vermeld; zij zijn geen productieketen en hebben geen productiestatus.",
+   "ja": "このレッスンの位置づけ：これは実行されたレッスンの構築です。そのハッシュ、数、数値はレッスン自体のものであり、述べられた構築から再計算できます。それらは本番チェーンではなく、本番としての位置づけを持ちません。"
+  }
+ ]
+}

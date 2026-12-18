@@ -1,0 +1,306 @@
+{
+ "page": "the-levels",
+ "title": "The Levels: StegLearn",
+ "form": "lesson",
+ "line": "derivations",
+ "derivation": 6,
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "Derivation 6: The Levels",
+   "mr": "Derivation 6: The Levels",
+   "es": "Derivación 6: Los Niveles",
+   "fr": "Dérivation 6 : Les Niveaux",
+   "it": "Derivazione 6: I Livelli",
+   "nl": "Afleiding 6: De Niveaus",
+   "ja": "導出6：階層"
+  },
+  {
+   "en": "A StegLearn lesson, from the StegVerse record",
+   "mr": "StegVerse record madhun ek StegLearn Paath",
+   "es": "Una Lección de StegLearn, del registro de StegVerse",
+   "fr": "Une Leçon StegLearn, tirée de l’enregistrement StegVerse",
+   "it": "Una Lezione StegLearn, dal record di StegVerse",
+   "nl": "Een Les van StegLearn, uit het record van StegVerse",
+   "ja": "StegVerse のレコードからの StegLearn レッスン"
+  },
+  {
+   "en": "The derivation now names its levels, and each name is a definition earned by an earlier lesson. A NODE is the enablement of state transitions by vicinity. An APP is two vicinities that agree, from the most basic form up to the triad. A BROWSER is the fourth state crossing the same node, and its shape is the tetrahedron. This lesson constructs each level from the pieces already built, and counts the tetrahedron honestly: four faces, at most four apps in the simple browser, one faced and three held as tabs.",
+   "mr": "Derivation aata tyachya levels chi nave dete, ani pratyek naav mhanje aadhichya Paath ne milavaleli vyakhya. NODE mhanje vicinity dware state transitions saksham hone. APP mhanje don vicinities jya sahamati detat, sarvat moolbhut swarupapasun triad paryant. BROWSER mhanje toch node crossing karnara chautha state, ani tyacha aakar tetrahedron aahe. Ha Paath pratyek level aadhich banavalelya tukdyanpasun banavto, ani tetrahedron chi pramanikpane ganana karto: chaar faces, simple browser madhe jastit jast chaar apps, ek faced ani teen tabs mhanun dharleli.",
+   "es": "La derivación ahora nombra sus niveles, y cada nombre es una definición ganada por una lección anterior. Un NODE es la habilitación de transiciones de estado por vecindad. Un APP es dos vecindades que acuerdan, desde la forma más básica hasta la tríada. Un BROWSER es el cuarto estado que cruza el mismo nodo, y su forma es el tetraedro. Esta lección construye cada nivel a partir de las piezas ya construidas, y cuenta el tetraedro con honestidad: cuatro caras, como máximo cuatro apps en el navegador simple, una enfrentada y tres mantenidas como pestañas.",
+   "fr": "La dérivation nomme maintenant ses niveaux, et chaque nom est une définition gagnée par une leçon antérieure. Un NODE est l’habilitation des transitions d’état par le voisinage. Un APP est deux voisinages qui s’accordent, de la forme la plus basique jusqu’à la triade. Un BROWSER est le quatrième état traversant le même nœud, et sa forme est le tétraèdre. Cette leçon construit chaque niveau à partir des pièces déjà construites, et compte le tétraèdre honnêtement : quatre faces, au plus quatre apps dans le navigateur simple, une présentée de face et trois tenues comme onglets.",
+   "it": "La derivazione ora nomina i suoi livelli, e ogni nome è una definizione guadagnata da una lezione precedente. Un NODE è l’abilitazione delle transizioni di stato tramite la vicinanza. Un APP è due vicinanze che concordano, dalla forma più basilare fino alla triade. Un BROWSER è il quarto stato che attraversa lo stesso nodo, e la sua forma è il tetraedro. Questa lezione costruisce ciascun livello dai pezzi già costruiti, e conta il tetraedro onestamente: quattro facce, al massimo quattro app nel browser semplice, una affacciata e tre tenute come schede.",
+   "nl": "De afleiding benoemt nu haar niveaus, en elke naam is een definitie verdiend door een eerdere les. Een NODE is het mogelijk maken van toestandsovergangen door nabijheid. Een APP is twee nabijheden die overeenkomen, van de meest basale vorm tot de triade. Een BROWSER is de vierde toestand die dezelfde node kruist, en haar vorm is de tetraëder. Deze les bouwt elk niveau uit de al gebouwde stukken, en telt de tetraëder eerlijk: vier vlakken, hoogstens vier apps in de eenvoudige browser, één getoond en drie als tabbladen vastgehouden.",
+   "ja": "導出はここでその階層に名前を付けます。各名前は、以前のレッスンによって獲得された定義です。NODE は、近傍による状態遷移の可能化です。APP は合意する二つの近傍であり、最も基本的な形から三つ組みまであります。BROWSER は同じ node を交差する四番目の状態であり、その形は四面体です。このレッスンは、すでに構築された部品から各階層を構築し、四面体を正直に数えます：四つの面、単純なブラウザには最大で四つのアプリ、一つは正面に向けられ、三つはタブとして保持されます。"
+  },
+  {
+   "en": "Source of record: the elemental derivation recorded 2026-12-05 (the principal's derivation, worked in conversation from a single drawing made about two years earlier). The drawing is the principal's and is not reproduced here.",
+   "mr": "Record cha source: 2026-12-05 roji record keleli elemental derivation (principal chi derivation, sumare don varshanpurvi banavalelya ekach drawing varun sambhashanat kaam karun). Drawing principal chi aahe ani ti ithe punha dileli nahi.",
+   "es": "Fuente de registro: la derivación elemental registrada el 2026-12-05 (la derivación del principal, trabajada en conversación a partir de un único dibujo hecho hace unos dos años). El dibujo es del principal y no se reproduce aquí.",
+   "fr": "Source d’enregistrement : la dérivation élémentaire enregistrée le 2026-12-05 (la dérivation du principal, travaillée en conversation à partir d’un seul dessin fait il y a environ deux ans). Le dessin appartient au principal et n’est pas reproduit ici.",
+   "it": "Fonte del record: la derivazione elementare registrata il 2026-12-05 (la derivazione del principal, elaborata in conversazione a partire da un unico disegno fatto circa due anni prima). Il disegno è del principal e non è riprodotto qui.",
+   "nl": "Bron van het record: de elementaire afleiding vastgelegd op 2026-12-05 (de afleiding van de principal, in gesprek uitgewerkt vanuit één tekening die ongeveer twee jaar eerder is gemaakt). De tekening is van de principal en wordt hier niet gereproduceerd.",
+   "ja": "記録の出典：2026-12-05 に記録された基本導出（principal の導出で、約二年前に描かれた一枚の図から会話の中で展開されたもの）。その図は principal のものであり、ここには再現されていません。"
+  },
+  {
+   "en": "Node and app",
+   "mr": "Node ani app",
+   "es": "Nodo y app",
+   "fr": "Nœud et app",
+   "it": "Nodo e app",
+   "nl": "Node en app",
+   "ja": "ノードとアプリ"
+  },
+  {
+   "en": "NODE: the enablement of state transitions by vicinity. A node is not a machine and not a place in the administrative sense; it is the fact that states within a vicinity can transition and be observed transitioning, Lessons 1 and 2 generalised. Where there is no vicinity there are no hops, and without hops nothing else in this line exists.",
+   "mr": "NODE: vicinity dware state transitions saksham hone. Node mhanje machine nahi ani prashasakiya arthane jaga nahi; te mhanje ha fact ki ek vicinity madhil states transition karu shaktat ani transition kartana pahile jau shaktat, Paath 1 ani 2 samanyikrut. Jithe vicinity nahi tithe hops nahit, ani hops shivay ya line madhil dusra kahi astitvat nahi.",
+   "es": "NODE: la habilitación de transiciones de estado por vecindad. Un nodo no es una máquina ni un lugar en el sentido administrativo; es el hecho de que los estados dentro de una vecindad pueden transitar y ser observados transitando, las Lecciones 1 y 2 generalizadas. Donde no hay vecindad no hay saltos, y sin saltos nada más en esta línea existe.",
+   "fr": "NODE : l’habilitation des transitions d’état par le voisinage. Un nœud n’est pas une machine ni un lieu au sens administratif ; c’est le fait que des états au sein d’un voisinage peuvent transitionner et être observés en transition, les Leçons 1 et 2 généralisées. Là où il n’y a pas de voisinage, il n’y a pas de sauts, et sans sauts rien d’autre dans cette ligne n’existe.",
+   "it": "NODE: l’abilitazione delle transizioni di stato tramite la vicinanza. Un nodo non è una macchina né un luogo in senso amministrativo; è il fatto che gli stati all’interno di una vicinanza possono transitare ed essere osservati mentre transitano, le Lezioni 1 e 2 generalizzate. Dove non c’è vicinanza non ci sono salti, e senza salti nient’altro in questa linea esiste.",
+   "nl": "NODE: het mogelijk maken van toestandsovergangen door nabijheid. Een node is geen machine en geen plaats in administratieve zin; het is het feit dat toestanden binnen een nabijheid kunnen overgaan en waargenomen kunnen worden terwijl ze overgaan, Les 1 en 2 gegeneraliseerd. Waar geen nabijheid is, zijn er geen hops, en zonder hops bestaat er niets anders in deze lijn.",
+   "ja": "NODE：近傍による状態遷移の可能化。ノードは機械ではなく、管理的な意味での場所でもありません；それは、近傍の中の状態が遷移でき、遷移しているところを観察できるという事実であり、レッスン1と2を一般化したものです。近傍がないところにはホップはなく、ホップがなければこのラインの他の何も存在しません。"
+  },
+  {
+   "en": "APP: two vicinities that agree. At its most basic, two positions whose observations of a crossing derive the same joint state, the pair of Lesson 2 read as a level. At its fullest basic form, the triad: three states, witnessed crossings, the app symmetric in an equilateral triangle, each vertex a state, each edge a hop, agreement constitutive at every edge. An app is not a program in this grammar; it is an agreement that stands.",
+   "mr": "APP: don vicinities jya sahamati detat. Tyachya sarvat moolbhut staravar, don positions jyanchya ek crossing chya nirikshananvarun tech joint state derivation hote, Paath 2 cha pair ek level mhanun vachlela. Tyachya purna moolbhut swarupat, triad: teen states, sakshidar asaleli crossings, app samabahu trikonat samamit, pratyek vertex ek state, pratyek edge ek hop, pratyek edge var sahamati ghatak. App ya vyakaranat program nahi; ti ubhi rahanari sahamati aahe.",
+   "es": "APP: dos vecindades que acuerdan. En su nivel más básico, dos posiciones cuyas observaciones de un cruce derivan el mismo estado conjunto, el par de la Lección 2 leído como un nivel. En su forma básica completa, la tríada: tres estados, cruces atestiguados, la app simétrica en un triángulo equilátero, cada vértice un estado, cada arista un salto, el acuerdo constitutivo en cada arista. Una app no es un programa en esta gramática; es un acuerdo que se sostiene.",
+   "fr": "APP : deux voisinages qui s’accordent. À son niveau le plus basique, deux positions dont les observations d’un croisement dérivent le même état conjoint, la paire de la Leçon 2 lue comme un niveau. Dans sa forme basique complète, la triade : trois états, des croisements attestés par témoin, l’app symétrique dans un triangle équilatéral, chaque sommet un état, chaque arête un saut, l’accord constitutif à chaque arête. Une app n’est pas un programme dans cette grammaire ; c’est un accord qui tient.",
+   "it": "APP: due vicinanze che concordano. Al suo livello più basilare, due posizioni le cui osservazioni di un attraversamento derivano lo stesso stato congiunto, la coppia della Lezione 2 letta come un livello. Nella sua forma basilare completa, la triade: tre stati, attraversamenti testimoniati, l’app simmetrica in un triangolo equilatero, ogni vertice uno stato, ogni spigolo un salto, l’accordo costitutivo a ogni spigolo. Un’app non è un programma in questa grammatica; è un accordo che sta.",
+   "nl": "APP: twee nabijheden die overeenkomen. Op haar meest basale niveau, twee posities waarvan de waarnemingen van een kruising dezelfde gezamenlijke toestand afleiden, het paar van Les 2 gelezen als een niveau. In haar volledige basale vorm, de triade: drie toestanden, getuigde kruisingen, de app symmetrisch in een gelijkzijdige driehoek, elke hoekpunt een toestand, elke rand een hop, overeenkomst constitutief aan elke rand. Een app is geen programma in deze grammatica; het is een overeenkomst die staat.",
+   "ja": "APP：合意する二つの近傍。最も基本的なレベルでは、ある交差に対する観察が同じ共同状態を導出する二つの位置であり、レッスン2のペアを一つの階層として読んだものです。その完全な基本形では三つ組み：三つの状態、証人された交差、正三角形の中で対称なアプリ、各頂点が状態、各辺がホップ、すべての辺で合意が構成的です。この文法ではアプリはプログラムではありません；それは成り立つ合意です。"
+  },
+  {
+   "en": "Browser: the tetrahedron",
+   "mr": "Browser: tetrahedron",
+   "es": "Navegador: el tetraedro",
+   "fr": "Navigateur : le tétraèdre",
+   "it": "Browser: il tetraedro",
+   "nl": "Browser: de tetraëder",
+   "ja": "ブラウザ：四面体"
+  },
+  {
+   "en": "BROWSER: the fourth state crossing the same node, Lesson 4's determiner position read as a level. Four states in mutual vicinity form a tetrahedron: every pair joined by an edge, every triple bounding a face. Count from the construction: 4 vertices, 6 edges, 4 faces, and the Euler count for the solid, 4 - 6 + 4 = 2, as it must be. Each face is a triad, an app in the sense above, so the simple browser holds at most four apps: one faced, the face the browser currently presents, and three held as tabs, present and addressable but not faced. Beyond the simple browser, tetrahedra compose, sharing faces, and the composition count is as concrete as the single solid's: two tetrahedra sharing one face stand on 5 distinct vertices, not 8.",
+   "mr": "BROWSER: toch node crossing karnara chautha state, Paath 4 chi determiner position ek level mhanun vachleli. Paraspar vicinity madhil chaar states tetrahedron banavtat: pratyek pair ek edge ne jodlele, pratyek triple ek face la maryada ghalte. Construction varun gana: 4 vertices, 6 edges, 4 faces, ani ghana sati Euler count, 4 - 6 + 4 = 2, jase asayla have. Pratyek face mhanje triad, varchya arthane ek app, mhanun simple browser jastit jast chaar apps dharato: ek faced, browser sadhya sadar karato to face, ani teen tabs mhanun dharleli, upasthit ani patta lavata yenyajogi pan faced nahi. Simple browser chya pudhe, tetrahedra ekatra yetat, faces samayik kartat, ani composition count ek ghana itkach thos aahe: ek face samayik karnare don tetrahedra 5 veglya vertices var ubhe astat, 8 var nahi.",
+   "es": "BROWSER: el cuarto estado que cruza el mismo nodo, la posición del determinador de la Lección 4 leída como un nivel. Cuatro estados en vecindad mutua forman un tetraedro: cada par unido por una arista, cada triple delimitando una cara. Cuenta desde la construcción: 4 vértices, 6 aristas, 4 caras, y la cuenta de Euler para el sólido, 4 - 6 + 4 = 2, como debe ser. Cada cara es una tríada, una app en el sentido anterior, así que el navegador simple contiene como máximo cuatro apps: una enfrentada, la cara que el navegador presenta actualmente, y tres mantenidas como pestañas, presentes y direccionables pero no enfrentadas. Más allá del navegador simple, los tetraedros se componen, compartiendo caras, y la cuenta de composición es tan concreta como la del sólido único: dos tetraedros que comparten una cara se apoyan en 5 vértices distintos, no 8.",
+   "fr": "BROWSER : le quatrième état traversant le même nœud, la position du déterminateur de la Leçon 4 lue comme un niveau. Quatre états en voisinage mutuel forment un tétraèdre : chaque paire jointe par une arête, chaque triple délimitant une face. Compte depuis la construction : 4 sommets, 6 arêtes, 4 faces, et le compte d’Euler pour le solide, 4 - 6 + 4 = 2, comme il se doit. Chaque face est une triade, une app au sens ci-dessus, donc le navigateur simple tient au plus quatre apps : une présentée de face, la face que le navigateur présente actuellement, et trois tenues comme onglets, présentes et adressables mais non présentées de face. Au-delà du navigateur simple, les tétraèdres se composent, partageant des faces, et le compte de composition est aussi concret que celui du solide unique : deux tétraèdres partageant une face se tiennent sur 5 sommets distincts, pas 8.",
+   "it": "BROWSER: il quarto stato che attraversa lo stesso nodo, la posizione del determinatore della Lezione 4 letta come un livello. Quattro stati in vicinanza reciproca formano un tetraedro: ogni coppia unita da uno spigolo, ogni tripla che delimita una faccia. Conta dalla costruzione: 4 vertici, 6 spigoli, 4 facce, e il conteggio di Euler per il solido, 4 - 6 + 4 = 2, come deve essere. Ogni faccia è una triade, un’app nel senso sopra, quindi il browser semplice tiene al massimo quattro app: una affacciata, la faccia che il browser presenta attualmente, e tre tenute come schede, presenti e indirizzabili ma non affacciate. Oltre il browser semplice, i tetraedri si compongono, condividendo facce, e il conteggio di composizione è concreto quanto quello del singolo solido: due tetraedri che condividono una faccia stanno su 5 vertici distinti, non 8.",
+   "nl": "BROWSER: de vierde toestand die dezelfde node kruist, de bepalerpositie van Les 4 gelezen als een niveau. Vier toestanden in wederzijdse nabijheid vormen een tetraëder: elk paar verbonden door een rand, elk drietal dat een vlak begrenst. Tel vanuit de constructie: 4 hoekpunten, 6 randen, 4 vlakken, en de Euler-telling voor het lichaam, 4 - 6 + 4 = 2, zoals het moet zijn. Elk vlak is een triade, een app in de zin hierboven, dus de eenvoudige browser houdt hoogstens vier apps: één getoond, het vlak dat de browser momenteel presenteert, en drie als tabbladen vastgehouden, aanwezig en adresseerbaar maar niet getoond. Voorbij de eenvoudige browser stellen tetraëders zich samen, vlakken delend, en de samenstellingstelling is even concreet als die van het enkele lichaam: twee tetraëders die één vlak delen staan op 5 verschillende hoekpunten, niet 8.",
+   "ja": "BROWSER：同じ node を交差する四番目の状態であり、レッスン4の決定者の位置を一つの階層として読んだものです。相互の近傍にある四つの状態が四面体を形成します：すべてのペアは辺で結ばれ、すべての三つ組みは面を区切ります。構築から数えてください：頂点4、辺6、面4、そして立体に対する Euler の数、4 - 6 + 4 = 2、当然そうなります。各面は三つ組みであり、上記の意味でのアプリです。したがって単純なブラウザは最大で四つのアプリを保持します：一つは正面に向けられ、それはブラウザが現在提示している面であり、三つはタブとして保持され、存在しアドレス指定可能ですが正面には向けられていません。単純なブラウザを超えると、四面体は面を共有しながら合成され、合成の数は単一の立体の数と同じくらい具体的です：一つの面を共有する二つの四面体は、8ではなく5つの異なる頂点の上に立ちます。"
+  },
+  {
+   "en": "The construction",
+   "mr": "Construction",
+   "es": "La construcción",
+   "fr": "La construction",
+   "it": "La costruzione",
+   "nl": "De constructie",
+   "ja": "構築"
+  },
+  {
+   "en": "Construction and check form: Mechanically checked in this page: the page enumerates the edges and faces from the four-vertex set by combination, verifies the counts and the Euler figure, and verifies the shared-face composition count.",
+   "mr": "Construction ani check form: Ya page var yantrik paddhatine tapasle: page chaar-vertex set varun sanyogane edges ani faces chi yadi karte, counts ani Euler figure padtalte, ani samayik-face composition count padtalte.",
+   "es": "Construcción y forma de verificación: Comprobado mecánicamente en esta página: la página enumera las aristas y las caras del conjunto de cuatro vértices por combinación, verifica los conteos y la cifra de Euler, y verifica el conteo de composición de cara compartida.",
+   "fr": "Construction et forme de vérification : Vérifié mécaniquement sur cette page : la page énumère les arêtes et les faces de l’ensemble à quatre sommets par combinaison, vérifie les comptes et le chiffre d’Euler, et vérifie le compte de composition à face partagée.",
+   "it": "Costruzione e forma di controllo: Verificato meccanicamente in questa pagina: la pagina enumera gli spigoli e le facce dall’insieme di quattro vertici per combinazione, verifica i conteggi e la cifra di Euler, e verifica il conteggio di composizione a faccia condivisa.",
+   "nl": "Constructie en controleform: Mechanisch gecontroleerd op deze pagina: de pagina somt de randen en vlakken uit de verzameling van vier hoekpunten op door combinatie, controleert de aantallen en het Euler-getal, en controleert het aantal van de samenstelling met gedeeld vlak.",
+   "ja": "構築とチェックの形式：このページで機械的にチェック済み：このページは、四頂点の集合から組み合わせによって辺と面を列挙し、その数と Euler の数値を検証し、面を共有する合成の数を検証します。"
+  },
+  {
+   "en": "Take four states in mutual vicinity: S1, S2, S3, S4.",
+   "mr": "Paraspar vicinity madhe chaar states ghya: S1, S2, S3, S4.",
+   "es": "Toma cuatro estados en vecindad mutua: S1, S2, S3, S4.",
+   "fr": "Prends quatre états en voisinage mutuel : S1, S2, S3, S4.",
+   "it": "Prendi quattro stati in vicinanza reciproca: S1, S2, S3, S4.",
+   "nl": "Neem vier toestanden in wederzijdse nabijheid: S1, S2, S3, S4.",
+   "ja": "相互の近傍にある四つの状態を取ってください：S1、S2、S3、S4。"
+  },
+  {
+   "en": "Enumerate the edges: every pair of vertices. Count them: 6.",
+   "mr": "Edges chi yadi kara: vertices cha pratyek pair. Te gana: 6.",
+   "es": "Enumera las aristas: cada par de vértices. Cuéntalas: 6.",
+   "fr": "Énumère les arêtes : chaque paire de sommets. Compte-les : 6.",
+   "it": "Enumera gli spigoli: ogni coppia di vertici. Contali: 6.",
+   "nl": "Som de randen op: elk paar hoekpunten. Tel ze: 6.",
+   "ja": "辺を列挙してください：頂点のすべてのペア。数えてください：6。"
+  },
+  {
+   "en": "Enumerate the faces: every triple of vertices. Count them: 4. Each face is a triad, an app; mark one as faced and three as tabs.",
+   "mr": "Faces chi yadi kara: vertices cha pratyek triple. Te gana: 4. Pratyek face mhanje triad, ek app; eka la faced mhanun ani teen la tabs mhanun chinhankit kara.",
+   "es": "Enumera las caras: cada triple de vértices. Cuéntalas: 4. Cada cara es una tríada, una app; marca una como enfrentada y tres como pestañas.",
+   "fr": "Énumère les faces : chaque triple de sommets. Compte-les : 4. Chaque face est une triade, une app ; marque-en une comme présentée de face et trois comme onglets.",
+   "it": "Enumera le facce: ogni tripla di vertici. Contale: 4. Ogni faccia è una triade, un’app; segna una come affacciata e tre come schede.",
+   "nl": "Som de vlakken op: elk drietal hoekpunten. Tel ze: 4. Elk vlak is een triade, een app; markeer één als getoond en drie als tabbladen.",
+   "ja": "面を列挙してください：頂点のすべての三つ組み。数えてください：4。各面は三つ組み、すなわちアプリです；一つを正面に向けられたものとして、三つをタブとして印を付けてください。"
+  },
+  {
+   "en": "Verify the solid: vertices - edges + faces = 4 - 6 + 4 = 2.",
+   "mr": "Ghana padtala: vertices - edges + faces = 4 - 6 + 4 = 2.",
+   "es": "Verifica el sólido: vértices - aristas + caras = 4 - 6 + 4 = 2.",
+   "fr": "Vérifie le solide : sommets - arêtes + faces = 4 - 6 + 4 = 2.",
+   "it": "Verifica il solido: vertici - spigoli + facce = 4 - 6 + 4 = 2.",
+   "nl": "Controleer het lichaam: hoekpunten - randen + vlakken = 4 - 6 + 4 = 2.",
+   "ja": "立体を検証してください：頂点 - 辺 + 面 = 4 - 6 + 4 = 2。"
+  },
+  {
+   "en": "Compose: join a second tetrahedron on one shared face. Distinct vertices: 4 + 4 - 3 shared = 5.",
+   "mr": "Compose kara: dusra tetrahedron ek samayik face var joda. Vegle vertices: 4 + 4 - 3 shared = 5.",
+   "es": "Componer: une un segundo tetraedro en una cara compartida. Vértices distintos: 4 + 4 - 3 compartidos = 5.",
+   "fr": "Compose : joins un second tétraèdre sur une face partagée. Sommets distincts : 4 + 4 - 3 partagés = 5.",
+   "it": "Componi: unisci un secondo tetraedro su una faccia condivisa. Vertici distinti: 4 + 4 - 3 condivisi = 5.",
+   "nl": "Stel samen: voeg een tweede tetraëder toe op één gedeeld vlak. Verschillende hoekpunten: 4 + 4 - 3 gedeeld = 5.",
+   "ja": "合成してください：共有する面で二つ目の四面体を接合してください。異なる頂点：4 + 4 - 3 共有 = 5。"
+  },
+  {
+   "en": "Vertices: S1, S2, S3, S4 (4)\nEdges: S1S2, S1S3, S1S4, S2S3, S2S4, S3S4 (6)\nFaces: S1S2S3, S1S2S4, S1S3S4, S2S3S4 (4)\nEuler: 4 - 6 + 4 = 2\nFaced faces: 1; held as tabs: 3\nTwo tetrahedra sharing a face: 5 distinct vertices",
+   "mr": "Vertices: S1, S2, S3, S4 (4)\nEdges: S1S2, S1S3, S1S4, S2S3, S2S4, S3S4 (6)\nFaces: S1S2S3, S1S2S4, S1S3S4, S2S3S4 (4)\nEuler: 4 - 6 + 4 = 2\nSamor asaleli faces: 1; tabs mhanun dharleli: 3\nEk face share karnare don tetrahedra: 5 vegale vertices",
+   "es": "Vértices: S1, S2, S3, S4 (4)\nAristas: S1S2, S1S3, S1S4, S2S3, S2S4, S3S4 (6)\nCaras: S1S2S3, S1S2S4, S1S3S4, S2S3S4 (4)\nEuler: 4 - 6 + 4 = 2\nCaras enfrentadas: 1; guardadas como pestañas: 3\nDos tetraedros que comparten una cara: 5 vértices distintos",
+   "fr": "Sommets : S1, S2, S3, S4 (4)\nArêtes : S1S2, S1S3, S1S4, S2S3, S2S4, S3S4 (6)\nFaces : S1S2S3, S1S2S4, S1S3S4, S2S3S4 (4)\nEuler: 4 - 6 + 4 = 2\nFaces présentées : 1 ; gardées comme onglets : 3\nDeux tétraèdres partageant une face : 5 sommets distincts",
+   "it": "Vertici: S1, S2, S3, S4 (4)\nSpigoli: S1S2, S1S3, S1S4, S2S3, S2S4, S3S4 (6)\nFacce: S1S2S3, S1S2S4, S1S3S4, S2S3S4 (4)\nEuler: 4 - 6 + 4 = 2\nFacce rivolte: 1; tenute come schede: 3\nDue tetraedri che condividono una faccia: 5 vertici distinti",
+   "nl": "Hoekpunten: S1, S2, S3, S4 (4)\nRibben: S1S2, S1S3, S1S4, S2S3, S2S4, S3S4 (6)\nVlakken: S1S2S3, S1S2S4, S1S3S4, S2S3S4 (4)\nEuler: 4 - 6 + 4 = 2\nGerichte vlakken: 1; als tabbladen gehouden: 3\nTwee tetraëders die een vlak delen: 5 afzonderlijke hoekpunten",
+   "ja": "頂点：S1, S2, S3, S4 (4)\n辺：S1S2, S1S3, S1S4, S2S3, S2S4, S3S4 (6)\n面：S1S2S3, S1S2S4, S1S3S4, S2S3S4 (4)\nEuler: 4 - 6 + 4 = 2\n向けられた面：1；タブとして保持：3\n面を共有する二つの四面体：異なる頂点は 5"
+  },
+  {
+   "en": "Run the check",
+   "mr": "Check chalva",
+   "es": "Ejecuta la verificación",
+   "fr": "Exécute la vérification",
+   "it": "Esegui il controllo",
+   "nl": "Voer de controle uit",
+   "ja": "チェックを実行"
+  },
+  {
+   "en": "If the recompute ever disagrees with the exhibit, the exhibit is wrong and the recompute is the finding: report the mismatch with the lesson number.",
+   "mr": "Jar punha-ganana kadhi exhibit sobat julali nahi, tar exhibit chukiche aahe ani punha-ganana hech nishkarsh aahe: Paath kramankasah visangati kalva.",
+   "es": "Si el recálculo alguna vez discrepa con la exhibición, la exhibición está mal y el recálculo es el hallazgo: informa la discrepancia con el número de lección.",
+   "fr": "Si le recalcul est un jour en désaccord avec la pièce exposée, la pièce exposée est fausse et le recalcul est le constat : signale le désaccord avec le numéro de leçon.",
+   "it": "Se il ricalcolo è mai in disaccordo con l’esibito, l’esibito è sbagliato e il ricalcolo è il risultato: segnala la discrepanza con il numero della lezione.",
+   "nl": "Als de herberekening ooit afwijkt van het exhibit, is het exhibit fout en is de herberekening de bevinding: meld de afwijking met het lesnummer.",
+   "ja": "再計算が展示と一致しないことがあれば、展示が間違っており、再計算が所見です：レッスン番号とともに不一致を報告してください。"
+  },
+  {
+   "en": "What this lesson proves",
+   "mr": "Ha Paath kay siddha karto",
+   "es": "Lo que esta lección demuestra",
+   "fr": "Ce que cette leçon prouve",
+   "it": "Ciò che questa lezione dimostra",
+   "nl": "Wat deze les bewijst",
+   "ja": "このレッスンが証明すること"
+  },
+  {
+   "en": "That the level definitions are constructible from the earlier lessons' pieces: vicinity (node), agreement (app), the fourth state at the same node (browser).",
+   "mr": "Level vyakhya aadhichya Paathan chya tukdyanpasun banavta yetat: vicinity (node), sahamati (app), tyach node varil chautha state (browser).",
+   "es": "Que las definiciones de nivel son construibles a partir de las piezas de las lecciones anteriores: vecindad (nodo), acuerdo (app), el cuarto estado en el mismo nodo (navegador).",
+   "fr": "Que les définitions de niveau sont constructibles à partir des pièces des leçons antérieures : voisinage (nœud), accord (app), le quatrième état au même nœud (navigateur).",
+   "it": "Che le definizioni di livello sono costruibili dai pezzi delle lezioni precedenti: vicinanza (nodo), accordo (app), il quarto stato allo stesso nodo (browser).",
+   "nl": "Dat de niveaudefinities construeerbaar zijn uit de stukken van de eerdere lessen: nabijheid (node), overeenkomst (app), de vierde toestand bij dezelfde node (browser).",
+   "ja": "階層の定義が以前のレッスンの部品から構築可能であること：近傍（ノード）、合意（アプリ）、同じ node における四番目の状態（ブラウザ）。"
+  },
+  {
+   "en": "That the simple browser's capacity is a count, not a metaphor: four faces, one faced, three as tabs, and composition beyond it by shared faces with exact vertex counts.",
+   "mr": "Simple browser chi kshamata mhanje count aahe, rupak nahi: chaar faces, ek faced, teen tabs mhanun, ani tyachya pudhe samayik faces dware composition, nemkya vertex counts sah.",
+   "es": "Que la capacidad del navegador simple es un conteo, no una metáfora: cuatro caras, una enfrentada, tres como pestañas, y composición más allá de ella por caras compartidas con conteos exactos de vértices.",
+   "fr": "Que la capacité du navigateur simple est un compte, pas une métaphore : quatre faces, une présentée de face, trois comme onglets, et une composition au-delà par des faces partagées avec des comptes exacts de sommets.",
+   "it": "Che la capacità del browser semplice è un conteggio, non una metafora: quattro facce, una affacciata, tre come schede, e composizione oltre di essa tramite facce condivise con conteggi esatti dei vertici.",
+   "nl": "Dat de capaciteit van de eenvoudige browser een aantal is, geen metafoor: vier vlakken, één getoond, drie als tabbladen, en samenstelling daar voorbij via gedeelde vlakken met exacte aantallen hoekpunten.",
+   "ja": "単純なブラウザの容量は比喩ではなく数であること：四つの面、一つは正面に向けられ、三つはタブとして、そしてそれを超える合成は、正確な頂点数を伴う共有面によること。"
+  },
+  {
+   "en": "What this lesson does not prove",
+   "mr": "Ha Paath kay siddha karat nahi",
+   "es": "Lo que esta lección no demuestra",
+   "fr": "Ce que cette leçon ne prouve pas",
+   "it": "Ciò che questa lezione non dimostra",
+   "nl": "Wat deze les niet bewijst",
+   "ja": "このレッスンが証明しないこと"
+  },
+  {
+   "en": "That any shipped software bearing these names implements this geometry. The lesson defines the levels in the derivation's grammar; grading a product against them is a separate act with its own evidence.",
+   "mr": "Ya navancha kuthlacha pathavlela software ha geometry amalat aanato asa nahi. Paath levels chi vyakhya derivation chya vyakaranat karato; tyanchya viruddha ek product che mulyankan karane mhanje swatacha purava asaleli vegli kruti.",
+   "es": "Que cualquier software enviado que lleve estos nombres implementa esta geometría. La lección define los niveles en la gramática de la derivación; calificar un producto contra ellos es un acto separado con su propia evidencia.",
+   "fr": "Que tout logiciel livré portant ces noms met en œuvre cette géométrie. La leçon définit les niveaux dans la grammaire de la dérivation ; noter un produit par rapport à eux est un acte séparé avec sa propre preuve.",
+   "it": "Che qualsiasi software rilasciato che porta questi nomi implementi questa geometria. La lezione definisce i livelli nella grammatica della derivazione; valutare un prodotto rispetto a essi è un atto separato con la propria evidenza.",
+   "nl": "Dat enige geleverde software die deze namen draagt deze geometrie implementeert. De les definieert de niveaus in de grammatica van de afleiding; een product daartegen beoordelen is een afzonderlijke daad met zijn eigen bewijs.",
+   "ja": "これらの名前を持つ出荷されたソフトウェアがこの幾何学を実装しているということではありません。このレッスンは導出の文法の中で階層を定義します；製品をそれらに対して評価することは、それ自身の証拠を持つ別個の行為です。"
+  },
+  {
+   "en": "That four is a limit on browsers generally. It is the count for the simple tetrahedron; composition is the derivation's own way past it.",
+   "mr": "Chaar mhanje sarvasadharanpane browsers var maryada nahi. To simple tetrahedron sati count aahe; composition mhanje derivation cha swatacha tyachya pudhe janyacha marg.",
+   "es": "Que cuatro es un límite para los navegadores en general. Es el conteo para el tetraedro simple; la composición es la propia manera de la derivación de ir más allá.",
+   "fr": "Que quatre est une limite pour les navigateurs en général. C’est le compte pour le tétraèdre simple ; la composition est la propre façon de la dérivation d’aller au-delà.",
+   "it": "Che quattro sia un limite per i browser in generale. È il conteggio per il tetraedro semplice; la composizione è il modo proprio della derivazione di andare oltre.",
+   "nl": "Dat vier een grens is voor browsers in het algemeen. Het is het aantal voor de eenvoudige tetraëder; samenstelling is de eigen manier van de afleiding om er voorbij te gaan.",
+   "ja": "四がブラウザ一般に対する限界であるということではありません。それは単純な四面体に対する数です；合成は、それを超えるための導出自身の方法です。"
+  },
+  {
+   "en": "Assessment",
+   "mr": "Mulyankan",
+   "es": "Evaluación",
+   "fr": "Évaluation",
+   "it": "Valutazione",
+   "nl": "Beoordeling",
+   "ja": "評価"
+  },
+  {
+   "en": "Define NODE, APP, and BROWSER in the derivation's terms, one sentence each, without using the words program, server, or window.",
+   "mr": "NODE, APP, ani BROWSER chi vyakhya derivation chya shabdat dya, pratyeki ek vakya, program, server, kinva window he shabd na vaparta.",
+   "es": "Define NODE, APP y BROWSER en los términos de la derivación, una oración cada uno, sin usar las palabras programa, servidor o ventana.",
+   "fr": "Définis NODE, APP et BROWSER dans les termes de la dérivation, une phrase chacun, sans utiliser les mots programme, serveur ou fenêtre.",
+   "it": "Definisci NODE, APP e BROWSER nei termini della derivazione, una frase ciascuno, senza usare le parole programma, server o finestra.",
+   "nl": "Definieer NODE, APP en BROWSER in de termen van de afleiding, elk één zin, zonder de woorden programma, server of venster te gebruiken.",
+   "ja": "NODE、APP、BROWSER を導出の言葉で定義してください。各一文で、プログラム、サーバー、ウィンドウという言葉を使わずに。"
+  },
+  {
+   "en": "From the four-vertex set, enumerate the faces yourself and count them. Which face would you face, and what are the other three, in the browser's terms?",
+   "mr": "Chaar-vertex set varun, faces chi swata yadi kara ani te gana. Tumhi konta face faced karal, ani browser chya shabdat itar teen kay astat?",
+   "es": "Desde el conjunto de cuatro vértices, enumera tú mismo las caras y cuéntalas. ¿Qué cara enfrentarías, y qué son las otras tres, en los términos del navegador?",
+   "fr": "À partir de l’ensemble à quatre sommets, énumère toi-même les faces et compte-les. Quelle face présenterais-tu de face, et que sont les trois autres, dans les termes du navigateur ?",
+   "it": "Dall’insieme di quattro vertici, enumera tu stesso le facce e contale. Quale faccia affacceresti, e che cosa sono le altre tre, nei termini del browser?",
+   "nl": "Som uit de verzameling van vier hoekpunten zelf de vlakken op en tel ze. Welk vlak zou je tonen, en wat zijn de andere drie, in de termen van de browser?",
+   "ja": "四頂点の集合から、自分で面を列挙して数えてください。どの面を正面に向けますか、そしてブラウザの言葉では他の三つは何ですか？"
+  },
+  {
+   "en": "Verify the Euler figure from the construction's counts. What would a different result have meant for the construction?",
+   "mr": "Construction chya counts varun Euler figure padtala. Vegla parinam aala asta tar construction sati tyacha arth kay asla asta?",
+   "es": "Verifica la cifra de Euler a partir de los conteos de la construcción. ¿Qué habría significado un resultado diferente para la construcción?",
+   "fr": "Vérifie le chiffre d’Euler à partir des comptes de la construction. Qu’aurait signifié un résultat différent pour la construction ?",
+   "it": "Verifica la cifra di Euler dai conteggi della costruzione. Che cosa avrebbe significato un risultato diverso per la costruzione?",
+   "nl": "Controleer het Euler-getal vanuit de aantallen van de constructie. Wat zou een ander resultaat voor de constructie hebben betekend?",
+   "ja": "構築の数から Euler の数値を検証してください。異なる結果だった場合、構築にとって何を意味したでしょうか？"
+  },
+  {
+   "en": "Two tetrahedra share an edge instead of a face. How many distinct vertices? (Derive it the same way: shared vertices are counted once.)",
+   "mr": "Don tetrahedra face aivaji edge samayik kartat. Kiti vegle vertices? (Tech paddhatine derivation kara: samayik vertices ekdach ganle jatat.)",
+   "es": "Dos tetraedros comparten una arista en lugar de una cara. ¿Cuántos vértices distintos? (Derívalo del mismo modo: los vértices compartidos se cuentan una vez.)",
+   "fr": "Deux tétraèdres partagent une arête au lieu d’une face. Combien de sommets distincts ? (Dérive-le de la même façon : les sommets partagés sont comptés une fois.)",
+   "it": "Due tetraedri condividono uno spigolo invece di una faccia. Quanti vertici distinti? (Derivalo allo stesso modo: i vertici condivisi sono contati una volta.)",
+   "nl": "Twee tetraëders delen een rand in plaats van een vlak. Hoeveel verschillende hoekpunten? (Leid het op dezelfde manier af: gedeelde hoekpunten worden één keer geteld.)",
+   "ja": "二つの四面体が面ではなく辺を共有します。異なる頂点はいくつですか？（同じ方法で導出してください：共有される頂点は一回だけ数えます。）"
+  },
+  {
+   "en": "What does this lesson not prove about products that carry these level names?",
+   "mr": "Ha Paath ya level nave vahanaarya products baddal kay siddha karat nahi?",
+   "es": "¿Qué no demuestra esta lección sobre los productos que llevan estos nombres de nivel?",
+   "fr": "Que ne prouve pas cette leçon sur les produits qui portent ces noms de niveau ?",
+   "it": "Che cosa non dimostra questa lezione sui prodotti che portano questi nomi di livello?",
+   "nl": "Wat bewijst deze les niet over producten die deze niveau-namen dragen?",
+   "ja": "このレッスンは、これらの階層名を持つ製品について何を証明しませんか？"
+  },
+  {
+   "en": "Standing of this lesson: this is a performed lesson construction. Its hashes, counts, and figures are the lesson's own and are recomputable from the construction as stated; they are not a production chain and carry no production standing.",
+   "mr": "Ya Paath chi sthiti: hi ek sadar keleli Paath construction aahe. Tyache hashes, counts, ani figures he Paath che swatacha aahet ani sangitlelya construction varun punha ganana karata yetat; te production saakhli nahit ani tyanna production sthiti nahi.",
+   "es": "Posición de esta lección: esta es una construcción de lección realizada. Sus hashes, conteos y cifras son propios de la lección y son recalculables a partir de la construcción tal como se enuncia; no son una cadena de producción y no tienen posición de producción.",
+   "fr": "Statut de cette leçon : ceci est une construction de leçon réalisée. Ses hashs, comptes et chiffres sont propres à la leçon et sont recalculables à partir de la construction telle qu’énoncée ; ils ne sont pas une chaîne de production et n’ont aucun statut de production.",
+   "it": "Posizione di questa lezione: questa è una costruzione di lezione eseguita. I suoi hash, conteggi e cifre sono propri della lezione e sono ricalcolabili dalla costruzione così come enunciata; non sono una catena di produzione e non hanno alcuna posizione di produzione.",
+   "nl": "Status van deze les: dit is een uitgevoerde lesconstructie. Haar hashes, aantallen en cijfers zijn eigen aan de les en zijn herberekenbaar uit de constructie zoals vermeld; zij zijn geen productieketen en hebben geen productiestatus.",
+   "ja": "このレッスンの位置づけ：これは実行されたレッスンの構築です。そのハッシュ、数、数値はレッスン自身のものであり、述べられた構築から再計算できます；それらは本番チェーンではなく、本番としての位置づけを持ちません。"
+  }
+ ]
+}

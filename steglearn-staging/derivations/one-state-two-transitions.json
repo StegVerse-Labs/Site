@@ -1,0 +1,306 @@
+{
+ "page": "one-state-two-transitions",
+ "title": "One State, Two Transitions: StegLearn",
+ "form": "lesson",
+ "line": "derivations",
+ "derivation": 1,
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "Derivation 1: One State, Two Transitions",
+   "mr": "Derivation 1: Ek State, Don Transition",
+   "es": "Derivación 1: Un estado, dos transiciones",
+   "fr": "Dérivation 1 : Un état, deux transitions",
+   "it": "Derivazione 1: Uno stato, due transizioni",
+   "nl": "Afleiding 1: Eén toestand, twee overgangen",
+   "ja": "導出 1: 一つの状態、二つの遷移"
+  },
+  {
+   "en": "A StegLearn lesson, from the StegVerse record",
+   "mr": "StegVerse record madhun ek StegLearn Paath",
+   "es": "Una lección de StegLearn, del registro de StegVerse",
+   "fr": "Une leçon StegLearn, tirée de l’enregistrement StegVerse",
+   "it": "Una lezione StegLearn, dal record di StegVerse",
+   "nl": "Een StegLearn-les, uit het StegVerse-record",
+   "ja": "StegVerse レコードからの StegLearn レッスン"
+  },
+  {
+   "en": "The derivation begins with almost nothing. A state is existence: to be a state is to be. A transition is a state changing, and a receipt is the necessary relationship between two state transitions, the proof recorded onto reality that binds them. This lesson constructs exactly that: two transitions, one receipt, and the smallest chain, and then shows the chain standing alone, its receipt reading as self-observation.",
+   "mr": "Derivation jawaljawal kahich naslyapasun suru hote. State mhanje existence: state asane mhanje asane. Transition mhanje state badalne, ani pavti mhanje don state transition madhil aavashyak sambandh, vastavavar nondavlela purava jo tyanna bandhato. Ha Paath nemke tech bandhato: don transition, ek pavti, ani sarvat lahan saakhli, ani mag saakhli ekati ubhi asaleli dakhavto, tichi pavti swataha-che observation mhanun vachata yete.",
+   "es": "La derivación comienza con casi nada. Un estado es existencia: ser un estado es ser. Una transición es un estado que cambia, y un recibo es la relación necesaria entre dos transiciones de estado, la prueba registrada en la realidad que las une. Esta lección construye exactamente eso: dos transiciones, un recibo y la cadena más pequeña, y luego muestra la cadena en pie por sí sola, con su recibo leído como autoobservación.",
+   "fr": "La dérivation commence avec presque rien. Un état est existence : être un état, c’est être. Une transition est un état qui change, et un reçu est la relation nécessaire entre deux transitions d’état, la preuve enregistrée dans la réalité qui les lie. Cette leçon construit exactement cela : deux transitions, un reçu et la plus petite chaîne, puis montre la chaîne se tenant seule, son reçu se lisant comme une auto-observation.",
+   "it": "La derivazione inizia con quasi nulla. Uno stato è esistenza: essere uno stato è essere. Una transizione è uno stato che cambia, e una ricevuta è la relazione necessaria tra due transizioni di stato, la prova registrata nella realtà che le lega. Questa lezione costruisce esattamente questo: due transizioni, una ricevuta e la catena più piccola, e poi mostra la catena in piedi da sola, con la sua ricevuta che si legge come auto-osservazione.",
+   "nl": "De afleiding begint met bijna niets. Een toestand is bestaan: een toestand zijn is zijn. Een overgang is een toestand die verandert, en een ontvangstbewijs is de noodzakelijke relatie tussen twee toestandsovergangen, het bewijs dat in de werkelijkheid is vastgelegd en ze verbindt. Deze les bouwt precies dat: twee overgangen, één ontvangstbewijs en de kleinste keten, en laat dan zien hoe de keten op zichzelf staat, waarbij het ontvangstbewijs leest als zelfwaarneming.",
+   "ja": "導出はほとんど何もないところから始まります。状態とは存在です。状態であることは、存在することです。遷移とは状態が変化することであり、レシートとは二つの状態遷移の間の必要な関係であり、それらを結びつける現実に記録された証明です。このレッスンはまさにそれを構築します。二つの遷移、一つのレシート、そして最も小さいチェーンです。そしてチェーンが単独で立っている様子を示し、そのレシートは自己観察として読めます。"
+  },
+  {
+   "en": "Source of record: the elemental derivation recorded 2026-12-05 (the principal's derivation, worked in conversation from a single drawing made about two years earlier). The drawing is the principal's and is not reproduced here.",
+   "mr": "Record cha source: 2026-12-05 roji nondavleli elemental derivation (principal yanchi derivation, sumare don varshanpurvi kadhlelya ekach drawing varun sambhashanat kaam keleli). Drawing principal yanche aahe ani te ithe punha dilele nahi.",
+   "es": "Fuente de registro: la derivación elemental registrada el 2026-12-05 (la derivación del principal, trabajada en conversación a partir de un único dibujo realizado hace unos dos años). El dibujo es del principal y no se reproduce aquí.",
+   "fr": "Source de l’enregistrement : la dérivation élémentaire enregistrée le 2026-12-05 (la dérivation du principal, travaillée en conversation à partir d’un seul dessin réalisé il y a environ deux ans). Le dessin est celui du principal et n’est pas reproduit ici.",
+   "it": "Fonte del record: la derivazione elementare registrata il 2026-12-05 (la derivazione del principal, elaborata in conversazione a partire da un unico disegno realizzato circa due anni prima). Il disegno è del principal e non è riprodotto qui.",
+   "nl": "Bron van het record: de elementaire afleiding vastgelegd op 2026-12-05 (de afleiding van de principal, in gesprek uitgewerkt aan de hand van één tekening die ongeveer twee jaar eerder is gemaakt). De tekening is van de principal en wordt hier niet weergegeven.",
+   "ja": "レコードの出典: 2026-12-05 に記録された基本導出（principal の導出であり、約二年前に描かれた一枚の図から会話の中で展開されたもの）。その図は principal のものであり、ここには再掲しません。"
+  },
+  {
+   "en": "Existence first",
+   "mr": "Aadhi existence",
+   "es": "Primero la existencia",
+   "fr": "L’existence d’abord",
+   "it": "Prima l’esistenza",
+   "nl": "Eerst het bestaan",
+   "ja": "まず存在"
+  },
+  {
+   "en": "Nothing in this line is asserted before it is constructed. The first construction is a state, A, at REST. REST is not nothing: A exists at REST, because a state is existence, whatever its current value. A transition is A changing value, REST to PRESENT. One transition alone, though, relates nothing to anything. The derivation's first claim is that a receipt is the necessary relationship between two state transitions: the receipt is what makes two changes one event in reality, rather than two private changes that happen to be written near each other.",
+   "mr": "Ya line madhle kahich te bandhlya aadhi sangitle jaat nahi. Pahili construction mhanje ek state, A, REST var. REST mhanje kahich nahi asa nahi: A REST var astitvat aahe, karan state mhanje existence, tyache sadhyache mulya kahihi aso. Transition mhanje A che mulya badalne, REST pasun PRESENT kade. Matra ekach transition ekata kahalach kashashi jodat nahi. Derivation cha pahila dava mhanje pavti mhanje don state transition madhil aavashyak sambandh: pavti mulech don badal vastavat ek ghatna banatat, ekamekajaval lihilele don khajgi badal mhanun rahat nahi.",
+   "es": "Nada en esta línea se afirma antes de construirse. La primera construcción es un estado, A, en REST. REST no es nada: A existe en REST, porque un estado es existencia, sea cual sea su valor actual. Una transición es A cambiando de valor, de REST a PRESENT. Sin embargo, una sola transición no relaciona nada con nada. La primera afirmación de la derivación es que un recibo es la relación necesaria entre dos transiciones de estado: el recibo es lo que hace que dos cambios sean un solo evento en la realidad, en lugar de dos cambios privados que casualmente están escritos uno cerca del otro.",
+   "fr": "Rien dans cette ligne n’est affirmé avant d’être construit. La première construction est un état, A, à REST. REST n’est pas rien : A existe à REST, parce qu’un état est existence, quelle que soit sa valeur actuelle. Une transition est A qui change de valeur, de REST à PRESENT. Une seule transition, cependant, ne relie rien à rien. La première affirmation de la dérivation est qu’un reçu est la relation nécessaire entre deux transitions d’état : le reçu est ce qui fait de deux changements un seul événement dans la réalité, plutôt que deux changements privés qui se trouvent écrits l’un près de l’autre.",
+   "it": "Nulla in questa linea viene affermato prima di essere costruito. La prima costruzione è uno stato, A, a REST. REST non è nulla: A esiste a REST, perché uno stato è esistenza, qualunque sia il suo valore attuale. Una transizione è A che cambia valore, da REST a PRESENT. Una sola transizione, però, non mette in relazione nulla con nulla. La prima affermazione della derivazione è che una ricevuta è la relazione necessaria tra due transizioni di stato: la ricevuta è ciò che rende due cambiamenti un unico evento nella realtà, anziché due cambiamenti privati che si trovano scritti uno vicino all’altro.",
+   "nl": "Niets in deze lijn wordt beweerd voordat het is gebouwd. De eerste constructie is een toestand, A, op REST. REST is niet niets: A bestaat op REST, omdat een toestand bestaan is, wat de huidige waarde ook is. Een overgang is A die van waarde verandert, van REST naar PRESENT. Eén overgang alleen brengt echter niets met iets in verband. De eerste bewering van de afleiding is dat een ontvangstbewijs de noodzakelijke relatie tussen twee toestandsovergangen is: het ontvangstbewijs maakt van twee veranderingen één gebeurtenis in de werkelijkheid, in plaats van twee privéveranderingen die toevallig dicht bij elkaar zijn geschreven.",
+   "ja": "このラインでは、何も構築される前に主張されることはありません。最初の構築は、REST にある状態 A です。REST は無ではありません。状態とは存在であり、その現在の値が何であれ、A は REST において存在します。遷移とは A が値を変えること、REST から PRESENT へ変わることです。しかし、遷移が一つだけでは、何も何かと関係づけられません。導出の最初の主張は、レシートとは二つの状態遷移の間の必要な関係であるということです。レシートこそが、二つの変化を現実における一つの出来事にし、たまたま近くに書かれた二つの私的な変化のままにはしません。"
+  },
+  {
+   "en": "So the construction needs a second state, B, also changing REST to PRESENT, and one receipt binding the two transitions. The receipt does not copy the transitions or summarise them; it names them, and its identifier is derived from exactly what it binds, so any other content would derive a different identifier.",
+   "mr": "Mhanun construction la dusra state, B, lagto, jo dekhil REST pasun PRESENT kade badalto, ani don transition na bandhnari ek pavti lagte. Pavti transition chi copy karat nahi kinva tyancha saaransh karat nahi; ti tyanna nav dete, ani ticha identifier nemka ti je bandhte tyapasunch derive hoto, mhanun dusra kahihi content asla tar dusrach identifier derive hoil.",
+   "es": "Así que la construcción necesita un segundo estado, B, que también cambia de REST a PRESENT, y un recibo que una las dos transiciones. El recibo no copia las transiciones ni las resume; las nombra, y su identificador se deriva exactamente de lo que une, de modo que cualquier otro contenido derivaría un identificador diferente.",
+   "fr": "La construction a donc besoin d’un second état, B, qui change lui aussi de REST à PRESENT, et d’un reçu liant les deux transitions. Le reçu ne copie pas les transitions et ne les résume pas ; il les nomme, et son identifiant est dérivé exactement de ce qu’il lie, de sorte que tout autre contenu dériverait un identifiant différent.",
+   "it": "Quindi la costruzione ha bisogno di un secondo stato, B, che cambia anch’esso da REST a PRESENT, e di una ricevuta che leghi le due transizioni. La ricevuta non copia le transizioni né le riassume; le nomina, e il suo identificatore è derivato esattamente da ciò che lega, così che qualsiasi altro contenuto deriverebbe un identificatore diverso.",
+   "nl": "De constructie heeft dus een tweede toestand nodig, B, die ook verandert van REST naar PRESENT, en één ontvangstbewijs dat de twee overgangen verbindt. Het ontvangstbewijs kopieert de overgangen niet en vat ze niet samen; het benoemt ze, en de identificatie ervan is afgeleid uit precies wat het verbindt, zodat elke andere inhoud een andere identificatie zou opleveren.",
+   "ja": "したがって、この構築には二つ目の状態 B が必要であり、B も REST から PRESENT へ変化し、二つの遷移を結びつける一つのレシートが必要です。レシートは遷移をコピーしたり要約したりしません。それらに名前を与え、その識別子は結びつけるものそのものから導出されるため、他の内容であれば異なる識別子が導出されます。"
+  },
+  {
+   "en": "The chain standing alone",
+   "mr": "Saakhli ekati ubhi",
+   "es": "La cadena en pie por sí sola",
+   "fr": "La chaîne se tenant seule",
+   "it": "La catena in piedi da sola",
+   "nl": "De keten die op zichzelf staat",
+   "ja": "単独で立つチェーン"
+  },
+  {
+   "en": "Carry the two transitions into a two-entry chain: each entry names its predecessor, and each entry's hash is computed over its own canonical content. Fold the chain, recomputing every hash and applying every transition in order, and the fold ends with both states PRESENT and every link verified. Nothing outside the chain was consulted. That is the derivation's second claim, in miniature: a chain can stand alone, and its receipt is self-observation, the chain observing its own transitions by recording them.",
+   "mr": "Don transition don-entry saakhli madhe nya: pratyek entry tichya aadhichya entry la nav dete, ani pratyek entry cha hash tichya swatachya canonical content varun mojala jato. Saakhli fold kara, pratyek hash punha mojta ani pratyek transition kramane lagu karun, ani fold shevti donhi state PRESENT astat ani pratyek link tapasleli aste. Saakhli baher kahich vicharle gele nahi. Ha derivation cha dusra dava aahe, lahan swarupat: saakhli ekati ubhi rahu shakte, ani tichi pavti mhanje swataha-che observation, saakhli tichya swatachya transition nondavun swatalach pahate.",
+   "es": "Lleva las dos transiciones a una cadena de dos entradas: cada entrada nombra a su predecesora, y el hash de cada entrada se calcula sobre su propio contenido canónico. Pliega la cadena, recalculando cada hash y aplicando cada transición en orden, y el pliegue termina con ambos estados en PRESENT y cada eslabón verificado. No se consultó nada fuera de la cadena. Esa es la segunda afirmación de la derivación, en miniatura: una cadena puede sostenerse por sí sola, y su recibo es autoobservación, la cadena observando sus propias transiciones al registrarlas.",
+   "fr": "Porte les deux transitions dans une chaîne de deux entrées : chaque entrée nomme son prédécesseur, et le hash de chaque entrée est calculé sur son propre contenu canonique. Plie la chaîne, en recalculant chaque hash et en appliquant chaque transition dans l’ordre, et le pli se termine avec les deux états à PRESENT et chaque maillon vérifié. Rien en dehors de la chaîne n’a été consulté. C’est la deuxième affirmation de la dérivation, en miniature : une chaîne peut se tenir seule, et son reçu est une auto-observation, la chaîne observant ses propres transitions en les enregistrant.",
+   "it": "Porta le due transizioni in una catena di due voci: ogni voce nomina il suo predecessore, e l’hash di ogni voce è calcolato sul suo stesso contenuto canonico. Piega la catena, ricalcolando ogni hash e applicando ogni transizione in ordine, e la piegatura termina con entrambi gli stati a PRESENT e ogni anello verificato. Non è stato consultato nulla al di fuori della catena. Questa è la seconda affermazione della derivazione, in miniatura: una catena può stare in piedi da sola, e la sua ricevuta è auto-osservazione, la catena che osserva le proprie transizioni registrandole.",
+   "nl": "Breng de twee overgangen in een keten van twee invoeren: elke invoer benoemt zijn voorganger, en de hash van elke invoer wordt berekend over zijn eigen canonieke inhoud. Vouw de keten, waarbij je elke hash opnieuw berekent en elke overgang in volgorde toepast, en de vouwing eindigt met beide toestanden op PRESENT en elke schakel geverifieerd. Er is niets buiten de keten geraadpleegd. Dat is de tweede bewering van de afleiding, in het klein: een keten kan op zichzelf staan, en het ontvangstbewijs ervan is zelfwaarneming, de keten die zijn eigen overgangen waarneemt door ze vast te leggen.",
+   "ja": "二つの遷移を二エントリのチェーンに入れます。各エントリはその前任者を名指しし、各エントリのハッシュはその独自の正規内容に基づいて計算されます。チェーンを畳み、各ハッシュを再計算し、各遷移を順番に適用すると、畳み込みは両方の状態が PRESENT で、すべてのリンクが検証された状態で終わります。チェーンの外部は何も参照されませんでした。これが導出の二つ目の主張を小さく表したものです。チェーンは単独で立つことができ、そのレシートは自己観察、すなわちチェーンが自らの遷移を記録することで自らを観察することです。"
+  },
+  {
+   "en": "Self-observation is not yet reflection. What a lone chain cannot do is see itself from a second position; that takes a pair, and it is the next lesson's construction.",
+   "mr": "Swataha-che observation mhanje ajun reflection nahi. Ekati saakhli je karu shakat nahi te mhanje swatalach dusrya sthanavarun pahane; tyasathi pair lagte, ani ti pudhchya Paath chi construction aahe.",
+   "es": "La autoobservación aún no es reflexión. Lo que una cadena sola no puede hacer es verse a sí misma desde una segunda posición; eso requiere un par, y es la construcción de la siguiente lección.",
+   "fr": "L’auto-observation n’est pas encore la réflexion. Ce qu’une chaîne seule ne peut pas faire, c’est se voir depuis une seconde position ; cela demande une paire, et c’est la construction de la leçon suivante.",
+   "it": "L’auto-osservazione non è ancora riflessione. Ciò che una catena da sola non può fare è vedersi da una seconda posizione; per quello serve una coppia, ed è la costruzione della lezione successiva.",
+   "nl": "Zelfwaarneming is nog geen reflectie. Wat een keten alleen niet kan, is zichzelf vanuit een tweede positie zien; daarvoor is een paar nodig, en dat is de constructie van de volgende les.",
+   "ja": "自己観察はまだ内省ではありません。単独のチェーンにできないことは、第二の位置から自分自身を見ることです。それにはペアが必要であり、それが次のレッスンの構築です。"
+  },
+  {
+   "en": "The construction",
+   "mr": "Construction",
+   "es": "La construcción",
+   "fr": "La construction",
+   "it": "La costruzione",
+   "nl": "De constructie",
+   "ja": "構築"
+  },
+  {
+   "en": "Construction and check form: Mechanically checked in this page: the page recomputes the receipt identifier and both chain hashes from the canonical records shown, and folds the chain. The same figures recompute with any SHA-256 tool from the records as printed.",
+   "mr": "Construction ani tapasani cha prakar: Ya page var yantrik paddhatine tapaslele: page dakhavlelya canonical record varun pavti identifier ani donhi saakhli hash punha mojto, ani saakhli fold karto. Tech aakde dakhavlelya record varun konatyahi SHA-256 tool ne punha mojta yetat.",
+   "es": "Forma de construcción y verificación: Comprobado mecánicamente en esta página: la página recalcula el identificador del recibo y ambos hashes de la cadena a partir de los registros canónicos mostrados, y pliega la cadena. Las mismas cifras se recalculan con cualquier herramienta SHA-256 a partir de los registros tal como están impresos.",
+   "fr": "Forme de construction et de vérification : Vérifié mécaniquement sur cette page : la page recalcule l’identifiant du reçu et les deux hashs de la chaîne à partir des enregistrements canoniques montrés, et plie la chaîne. Les mêmes chiffres se recalculent avec n’importe quel outil SHA-256 à partir des enregistrements tels qu’imprimés.",
+   "it": "Forma di costruzione e verifica: Verificato meccanicamente in questa pagina: la pagina ricalcola l’identificatore della ricevuta ed entrambi gli hash della catena dai record canonici mostrati, e piega la catena. Le stesse cifre si ricalcolano con qualsiasi strumento SHA-256 dai record così come sono stampati.",
+   "nl": "Vorm van constructie en controle: Mechanisch gecontroleerd op deze pagina: de pagina berekent de identificatie van het ontvangstbewijs en beide ketenhashes opnieuw uit de getoonde canonieke records, en vouwt de keten. Dezelfde cijfers zijn met elk SHA-256-hulpmiddel opnieuw te berekenen uit de records zoals afgedrukt.",
+   "ja": "構築と確認の形式: このページで機械的に確認済み: ページは表示された正規レコードからレシート識別子と両方のチェーンハッシュを再計算し、チェーンを畳みます。同じ数値は、印刷されたレコードから任意の SHA-256 ツールで再計算できます。"
+  },
+  {
+   "en": "Write transition T1: A changes REST to PRESENT. Write transition T2: B changes REST to PRESENT.",
+   "mr": "Transition T1 liha: A REST pasun PRESENT kade badalto. Transition T2 liha: B REST pasun PRESENT kade badalto.",
+   "es": "Escribe la transición T1: A cambia de REST a PRESENT. Escribe la transición T2: B cambia de REST a PRESENT.",
+   "fr": "Écris la transition T1 : A passe de REST à PRESENT. Écris la transition T2 : B passe de REST à PRESENT.",
+   "it": "Scrivi la transizione T1: A cambia da REST a PRESENT. Scrivi la transizione T2: B cambia da REST a PRESENT.",
+   "nl": "Schrijf overgang T1: A verandert van REST naar PRESENT. Schrijf overgang T2: B verandert van REST naar PRESENT.",
+   "ja": "遷移 T1 を書きます: A が REST から PRESENT へ変化します。遷移 T2 を書きます: B が REST から PRESENT へ変化します。"
+  },
+  {
+   "en": "Form the receipt record binding [T1, T2]. Its identifier is the first 16 hexadecimal characters of the SHA-256 of the record's canonical JSON (keys sorted, no spaces).",
+   "mr": "[T1, T2] bandhnara pavti record banva. Tyacha identifier mhanje record chya canonical JSON (keys kram lavlelya, jaaga nasalelya) chya SHA-256 che pahile 16 hexadecimal akshar.",
+   "es": "Forma el registro de recibo que une [T1, T2]. Su identificador son los primeros 16 caracteres hexadecimales del SHA-256 del JSON canónico del registro (claves ordenadas, sin espacios).",
+   "fr": "Forme l’enregistrement du reçu liant [T1, T2]. Son identifiant est constitué des 16 premiers caractères hexadécimaux du SHA-256 du JSON canonique de l’enregistrement (clés triées, sans espaces).",
+   "it": "Forma il record della ricevuta che lega [T1, T2]. Il suo identificatore sono i primi 16 caratteri esadecimali dello SHA-256 del JSON canonico del record (chiavi ordinate, senza spazi).",
+   "nl": "Vorm het ontvangstbewijsrecord dat [T1, T2] verbindt. De identificatie ervan zijn de eerste 16 hexadecimale tekens van de SHA-256 van de canonieke JSON van het record (sleutels gesorteerd, geen spaties).",
+   "ja": "[T1, T2] を結びつけるレシートレコードを作成します。その識別子は、レコードの正規 JSON（キーはソート済み、スペースなし）の SHA-256 の最初の16文字（ヘキサデシマル）です。"
+  },
+  {
+   "en": "Build entry 1 with prev GENESIS and transition T1; its hash is the SHA-256 of its canonical JSON. Build entry 2 with prev set to entry 1's hash and transition T2; hash it the same way.",
+   "mr": "Prev GENESIS ani transition T1 sah entry 1 banva; ticha hash mhanje tichya canonical JSON cha SHA-256. Prev mhanun entry 1 cha hash ani transition T2 sah entry 2 banva; tila tyach paddhatine hash kara.",
+   "es": "Construye la entrada 1 con prev GENESIS y la transición T1; su hash es el SHA-256 de su JSON canónico. Construye la entrada 2 con prev puesto al hash de la entrada 1 y la transición T2; hazle el hash de la misma manera.",
+   "fr": "Construis l’entrée 1 avec prev GENESIS et la transition T1 ; son hash est le SHA-256 de son JSON canonique. Construis l’entrée 2 avec prev défini au hash de l’entrée 1 et la transition T2 ; calcule son hash de la même manière.",
+   "it": "Costruisci la voce 1 con prev GENESIS e la transizione T1; il suo hash è lo SHA-256 del suo JSON canonico. Costruisci la voce 2 con prev impostato sull’hash della voce 1 e la transizione T2; calcola il suo hash allo stesso modo.",
+   "nl": "Bouw invoer 1 met prev GENESIS en overgang T1; de hash ervan is de SHA-256 van zijn canonieke JSON. Bouw invoer 2 met prev ingesteld op de hash van invoer 1 en overgang T2; hash hem op dezelfde manier.",
+   "ja": "prev GENESIS と遷移 T1 でエントリ1を構築します。そのハッシュはその正規 JSON の SHA-256 です。prev をエントリ1のハッシュに設定し、遷移 T2 でエントリ2を構築します。同じ方法でハッシュします。"
+  },
+  {
+   "en": "Fold: recompute both hashes, check each prev against the hash before it, apply the transitions in order. The fold must end at A PRESENT, B PRESENT, with no link broken.",
+   "mr": "Fold: donhi hash punha moja, pratyek prev tyachya aadhichya hash sobat tapasa, transition kramane lagu kara. Fold A PRESENT, B PRESENT var sampayla hava, ekhi link tutleli nasavi.",
+   "es": "Pliega: recalcula ambos hashes, comprueba cada prev contra el hash anterior, aplica las transiciones en orden. El pliegue debe terminar en A PRESENT, B PRESENT, sin ningún eslabón roto.",
+   "fr": "Plie : recalcule les deux hashs, vérifie chaque prev par rapport au hash qui le précède, applique les transitions dans l’ordre. Le pli doit se terminer à A PRESENT, B PRESENT, sans aucun maillon rompu.",
+   "it": "Piega: ricalcola entrambi gli hash, controlla ogni prev rispetto all’hash che lo precede, applica le transizioni in ordine. La piegatura deve terminare a A PRESENT, B PRESENT, senza alcun anello rotto.",
+   "nl": "Vouw: bereken beide hashes opnieuw, controleer elke prev tegen de hash ervoor, pas de overgangen in volgorde toe. De vouwing moet eindigen op A PRESENT, B PRESENT, zonder gebroken schakel.",
+   "ja": "畳み込み: 両方のハッシュを再計算し、各 prev をその前のハッシュと照合し、遷移を順番に適用します。畳み込みは A PRESENT、B PRESENT で終わらなければならず、リンクが切れていてはなりません。"
+  },
+  {
+   "en": "Receipt record: {\"binds\":[{\"from\":\"REST\",\"state\":\"A\",\"to\":\"PRESENT\"},{\"from\":\"REST\",\"state\":\"B\",\"to\":\"PRESENT\"}],\"kind\":\"RECEIPT\"}\nReceipt identifier: 665f872006d0ec17\nEntry 1: {\"prev\":\"GENESIS\",\"seq\":1,\"transition\":{\"from\":\"REST\",\"state\":\"A\",\"to\":\"PRESENT\"}}\nEntry 1 hash: 1c7c0fd5034a6af674b9c7a649d1afa7efbd8b95e7a87205e84329c3f17b873a\nEntry 2: {\"prev\":\"1c7c0fd5034a6af674b9c7a649d1afa7efbd8b95e7a87205e84329c3f17b873a\",\"seq\":2,\"transition\":{\"from\":\"REST\",\"state\":\"B\",\"to\":\"PRESENT\"}}\nEntry 2 hash: faec7771f942fcd4a57b316f52f5cb50adbd0df6b8459670b042471f7278555b\nFold result: A=PRESENT, B=PRESENT, links verified: 2 of 2",
+   "mr": "Pavti cha record: {\"binds\":[{\"from\":\"REST\",\"state\":\"A\",\"to\":\"PRESENT\"},{\"from\":\"REST\",\"state\":\"B\",\"to\":\"PRESENT\"}],\"kind\":\"RECEIPT\"}\nPavti identifier: 665f872006d0ec17\nEntry 1: {\"prev\":\"GENESIS\",\"seq\":1,\"transition\":{\"from\":\"REST\",\"state\":\"A\",\"to\":\"PRESENT\"}}\nEntry 1 cha hash: 1c7c0fd5034a6af674b9c7a649d1afa7efbd8b95e7a87205e84329c3f17b873a\nEntry 2: {\"prev\":\"1c7c0fd5034a6af674b9c7a649d1afa7efbd8b95e7a87205e84329c3f17b873a\",\"seq\":2,\"transition\":{\"from\":\"REST\",\"state\":\"B\",\"to\":\"PRESENT\"}}\nEntry 2 cha hash: faec7771f942fcd4a57b316f52f5cb50adbd0df6b8459670b042471f7278555b\nFold cha nikal: A=PRESENT, B=PRESENT, links verify zale: 2 paiki 2",
+   "es": "Registro del recibo: {\"binds\":[{\"from\":\"REST\",\"state\":\"A\",\"to\":\"PRESENT\"},{\"from\":\"REST\",\"state\":\"B\",\"to\":\"PRESENT\"}],\"kind\":\"RECEIPT\"}\nIdentificador del recibo: 665f872006d0ec17\nEntrada 1: {\"prev\":\"GENESIS\",\"seq\":1,\"transition\":{\"from\":\"REST\",\"state\":\"A\",\"to\":\"PRESENT\"}}\nHash de la entrada 1: 1c7c0fd5034a6af674b9c7a649d1afa7efbd8b95e7a87205e84329c3f17b873a\nEntrada 2: {\"prev\":\"1c7c0fd5034a6af674b9c7a649d1afa7efbd8b95e7a87205e84329c3f17b873a\",\"seq\":2,\"transition\":{\"from\":\"REST\",\"state\":\"B\",\"to\":\"PRESENT\"}}\nHash de la entrada 2: faec7771f942fcd4a57b316f52f5cb50adbd0df6b8459670b042471f7278555b\nResultado del plegado: A=PRESENT, B=PRESENT, enlaces verificados: 2 de 2",
+   "fr": "Enregistrement du reçu : {\"binds\":[{\"from\":\"REST\",\"state\":\"A\",\"to\":\"PRESENT\"},{\"from\":\"REST\",\"state\":\"B\",\"to\":\"PRESENT\"}],\"kind\":\"RECEIPT\"}\nIdentifiant du reçu : 665f872006d0ec17\nEntrée 1 : {\"prev\":\"GENESIS\",\"seq\":1,\"transition\":{\"from\":\"REST\",\"state\":\"A\",\"to\":\"PRESENT\"}}\nHash de l'entrée 1 : 1c7c0fd5034a6af674b9c7a649d1afa7efbd8b95e7a87205e84329c3f17b873a\nEntrée 2 : {\"prev\":\"1c7c0fd5034a6af674b9c7a649d1afa7efbd8b95e7a87205e84329c3f17b873a\",\"seq\":2,\"transition\":{\"from\":\"REST\",\"state\":\"B\",\"to\":\"PRESENT\"}}\nHash de l'entrée 2 : faec7771f942fcd4a57b316f52f5cb50adbd0df6b8459670b042471f7278555b\nRésultat du pliage : A=PRESENT, B=PRESENT, liens vérifiés : 2 sur 2",
+   "it": "Record della ricevuta: {\"binds\":[{\"from\":\"REST\",\"state\":\"A\",\"to\":\"PRESENT\"},{\"from\":\"REST\",\"state\":\"B\",\"to\":\"PRESENT\"}],\"kind\":\"RECEIPT\"}\nIdentificatore della ricevuta: 665f872006d0ec17\nVoce 1: {\"prev\":\"GENESIS\",\"seq\":1,\"transition\":{\"from\":\"REST\",\"state\":\"A\",\"to\":\"PRESENT\"}}\nHash della voce 1: 1c7c0fd5034a6af674b9c7a649d1afa7efbd8b95e7a87205e84329c3f17b873a\nVoce 2: {\"prev\":\"1c7c0fd5034a6af674b9c7a649d1afa7efbd8b95e7a87205e84329c3f17b873a\",\"seq\":2,\"transition\":{\"from\":\"REST\",\"state\":\"B\",\"to\":\"PRESENT\"}}\nHash della voce 2: faec7771f942fcd4a57b316f52f5cb50adbd0df6b8459670b042471f7278555b\nRisultato della ripiegatura: A=PRESENT, B=PRESENT, collegamenti verificati: 2 di 2",
+   "nl": "Record van het ontvangstbewijs: {\"binds\":[{\"from\":\"REST\",\"state\":\"A\",\"to\":\"PRESENT\"},{\"from\":\"REST\",\"state\":\"B\",\"to\":\"PRESENT\"}],\"kind\":\"RECEIPT\"}\nIdentificatie van het ontvangstbewijs: 665f872006d0ec17\nVermelding 1: {\"prev\":\"GENESIS\",\"seq\":1,\"transition\":{\"from\":\"REST\",\"state\":\"A\",\"to\":\"PRESENT\"}}\nHash van vermelding 1: 1c7c0fd5034a6af674b9c7a649d1afa7efbd8b95e7a87205e84329c3f17b873a\nVermelding 2: {\"prev\":\"1c7c0fd5034a6af674b9c7a649d1afa7efbd8b95e7a87205e84329c3f17b873a\",\"seq\":2,\"transition\":{\"from\":\"REST\",\"state\":\"B\",\"to\":\"PRESENT\"}}\nHash van vermelding 2: faec7771f942fcd4a57b316f52f5cb50adbd0df6b8459670b042471f7278555b\nResultaat van het vouwen: A=PRESENT, B=PRESENT, koppelingen geverifieerd: 2 van 2",
+   "ja": "レシートのレコード：{\"binds\":[{\"from\":\"REST\",\"state\":\"A\",\"to\":\"PRESENT\"},{\"from\":\"REST\",\"state\":\"B\",\"to\":\"PRESENT\"}],\"kind\":\"RECEIPT\"}\nレシートの識別子：665f872006d0ec17\nエントリ1：{\"prev\":\"GENESIS\",\"seq\":1,\"transition\":{\"from\":\"REST\",\"state\":\"A\",\"to\":\"PRESENT\"}}\nエントリ1のハッシュ：1c7c0fd5034a6af674b9c7a649d1afa7efbd8b95e7a87205e84329c3f17b873a\nエントリ2：{\"prev\":\"1c7c0fd5034a6af674b9c7a649d1afa7efbd8b95e7a87205e84329c3f17b873a\",\"seq\":2,\"transition\":{\"from\":\"REST\",\"state\":\"B\",\"to\":\"PRESENT\"}}\nエントリ2のハッシュ：faec7771f942fcd4a57b316f52f5cb50adbd0df6b8459670b042471f7278555b\n畳み込みの結果：A=PRESENT, B=PRESENT、リンク検証済み：2件中2件"
+  },
+  {
+   "en": "Run the check",
+   "mr": "Tapasani chalva",
+   "es": "Ejecuta la verificación",
+   "fr": "Lance la vérification",
+   "it": "Esegui la verifica",
+   "nl": "Voer de controle uit",
+   "ja": "確認を実行"
+  },
+  {
+   "en": "If the recompute ever disagrees with the exhibit, the exhibit is wrong and the recompute is the finding: report the mismatch with the lesson number.",
+   "mr": "Punha mojlele kadhi exhibit sobat julale nahi tar, exhibit chukiche aahe ani punha mojlele hech shodh aahe: Paath kramankasah visangati kalva.",
+   "es": "Si el recálculo alguna vez no coincide con la exhibición, la exhibición está mal y el recálculo es el hallazgo: informa la discrepancia con el número de la lección.",
+   "fr": "Si le recalcul ne correspond jamais à la pièce présentée, c’est la pièce qui est fausse et le recalcul qui est le constat : signale l’écart avec le numéro de la leçon.",
+   "it": "Se il ricalcolo non coincide mai con l’esibizione, l’esibizione è sbagliata e il ricalcolo è il risultato: segnala la discrepanza con il numero della lezione.",
+   "nl": "Als de herberekening ooit niet overeenkomt met het exhibit, is het exhibit fout en is de herberekening de bevinding: meld de afwijking met het lesnummer.",
+   "ja": "再計算が展示と一致しないことがあれば、展示が誤りであり、再計算が所見です。レッスン番号とともに不一致を報告してください。"
+  },
+  {
+   "en": "What this lesson proves",
+   "mr": "Ha Paath kay siddha karto",
+   "es": "Lo que esta lección demuestra",
+   "fr": "Ce que cette leçon prouve",
+   "it": "Che cosa dimostra questa lezione",
+   "nl": "Wat deze les bewijst",
+   "ja": "このレッスンが証明すること"
+  },
+  {
+   "en": "That one receipt can bind two named transitions, with an identifier derived from the bound content alone.",
+   "mr": "Ek pavti don nav dilelya transition bandhu shakte, identifier fakt bandhlelya content varunach derive karun.",
+   "es": "Que un recibo puede unir dos transiciones nombradas, con un identificador derivado solo del contenido unido.",
+   "fr": "Qu’un reçu peut lier deux transitions nommées, avec un identifiant dérivé du seul contenu lié.",
+   "it": "Che una ricevuta può legare due transizioni nominate, con un identificatore derivato dal solo contenuto legato.",
+   "nl": "Dat één ontvangstbewijs twee benoemde overgangen kan verbinden, met een identificatie die alleen uit de verbonden inhoud is afgeleid.",
+   "ja": "一つのレシートが、結びつけられた内容のみから導出された識別子で、名前のある二つの遷移を結びつけることができること。"
+  },
+  {
+   "en": "That a two-entry chain folds and verifies from its own records, consulting nothing outside itself: the chain standing alone, its receipt as self-observation.",
+   "mr": "Don-entry saakhli tichya swatachya record varun fold hote ani tapasli jate, swatachyabaher kahich vicharat nahi: saakhli ekati ubhi, tichi pavti swataha-che observation mhanun.",
+   "es": "Que una cadena de dos entradas se pliega y se verifica a partir de sus propios registros, sin consultar nada fuera de sí misma: la cadena en pie por sí sola, su recibo como autoobservación.",
+   "fr": "Qu’une chaîne de deux entrées se plie et se vérifie à partir de ses propres enregistrements, sans rien consulter en dehors d’elle-même : la chaîne se tenant seule, son reçu comme auto-observation.",
+   "it": "Che una catena di due voci si piega e si verifica dai suoi stessi record, senza consultare nulla al di fuori di sé: la catena in piedi da sola, la sua ricevuta come auto-osservazione.",
+   "nl": "Dat een keten van twee invoeren zich vouwt en verifieert uit zijn eigen records, zonder iets buiten zichzelf te raadplegen: de keten die op zichzelf staat, met het ontvangstbewijs ervan als zelfwaarneming.",
+   "ja": "二エントリのチェーンが、その外部の何も参照せずに、自身のレコードから畳み込まれ検証されること。単独で立つチェーン、そのレシートは自己観察として。"
+  },
+  {
+   "en": "What this lesson does not prove",
+   "mr": "Ha Paath kay siddha karat nahi",
+   "es": "Lo que esta lección no demuestra",
+   "fr": "Ce que cette leçon ne prouve pas",
+   "it": "Che cosa questa lezione non dimostra",
+   "nl": "Wat deze les niet bewijst",
+   "ja": "このレッスンが証明しないこと"
+  },
+  {
+   "en": "That the two transitions happened in any world outside this construction. The lesson's chain is a lesson chain; its standing is that its figures recompute.",
+   "mr": "Don transition ya construction chyabaherchya konatyahi jagaat ghadlya. Paath chi saakhli mhanje Paath chi saakhli; tiche sthan mhanje tiche aakde punha mojta yetat.",
+   "es": "Que las dos transiciones ocurrieron en algún mundo fuera de esta construcción. La cadena de la lección es una cadena de lección; su posición es que sus cifras se recalculan.",
+   "fr": "Que les deux transitions ont eu lieu dans un monde quelconque en dehors de cette construction. La chaîne de la leçon est une chaîne de leçon ; sa position est que ses chiffres se recalculent.",
+   "it": "Che le due transizioni siano avvenute in un mondo qualsiasi al di fuori di questa costruzione. La catena della lezione è una catena da lezione; la sua posizione è che le sue cifre si ricalcolano.",
+   "nl": "Dat de twee overgangen hebben plaatsgevonden in enige wereld buiten deze constructie. De keten van de les is een lesketen; haar positie is dat haar cijfers opnieuw te berekenen zijn.",
+   "ja": "二つの遷移がこの構築の外部のいかなる世界でも起こったこと。このレッスンのチェーンはレッスンのチェーンであり、その立場はその数値が再計算できることです。"
+  },
+  {
+   "en": "That self-observation is reflection. It is not; reflection requires a second perspective, constructed in Lesson 2.",
+   "mr": "Swataha-che observation mhanje reflection. Tase nahi; reflection la dusra drushtikon lagto, jo Paath 2 madhe bandhla jato.",
+   "es": "Que la autoobservación es reflexión. No lo es; la reflexión requiere una segunda perspectiva, construida en la Lección 2.",
+   "fr": "Que l’auto-observation est la réflexion. Ce n’est pas le cas ; la réflexion exige une seconde perspective, construite dans la Leçon 2.",
+   "it": "Che l’auto-osservazione sia riflessione. Non lo è; la riflessione richiede una seconda prospettiva, costruita nella Lezione 2.",
+   "nl": "Dat zelfwaarneming reflectie is. Dat is het niet; reflectie vereist een tweede perspectief, gebouwd in Les 2.",
+   "ja": "自己観察が内省であること。そうではありません。内省には第二の視点が必要であり、それはレッスン2で構築されます。"
+  },
+  {
+   "en": "Assessment",
+   "mr": "Mulyankan",
+   "es": "Evaluación",
+   "fr": "Évaluation",
+   "it": "Valutazione",
+   "nl": "Beoordeling",
+   "ja": "評価"
+  },
+  {
+   "en": "In your own words: a state is existence. What does that make REST, a value or an absence?",
+   "mr": "Tumchya swatachya shabdat: state mhanje existence. Yamule REST kay banate, ek mulya kinva ek anupasthiti?",
+   "es": "Con tus propias palabras: un estado es existencia. ¿Qué hace eso de REST, un valor o una ausencia?",
+   "fr": "Avec tes propres mots : un état est existence. Qu’est-ce que cela fait de REST, une valeur ou une absence ?",
+   "it": "Con parole tue: uno stato è esistenza. Che cosa rende questo REST, un valore o un’assenza?",
+   "nl": "In je eigen woorden: een toestand is bestaan. Wat maakt dat van REST, een waarde of een afwezigheid?",
+   "ja": "自分の言葉で: 状態とは存在です。それによって REST は何になりますか、値ですか、それとも不在ですか？"
+  },
+  {
+   "en": "Why does the derivation need two transitions before a receipt can exist? What would a receipt binding only one transition fail to relate?",
+   "mr": "Pavti astitvat yenyapurvi derivation la don transition ka lagtat? Fakt ekach transition bandhnari pavti kay jodayla apayashi tharel?",
+   "es": "¿Por qué la derivación necesita dos transiciones antes de que pueda existir un recibo? ¿Qué no lograría relacionar un recibo que uniera una sola transición?",
+   "fr": "Pourquoi la dérivation a-t-elle besoin de deux transitions avant qu’un reçu puisse exister ? Qu’est-ce qu’un reçu ne liant qu’une seule transition ne parviendrait pas à relier ?",
+   "it": "Perché la derivazione ha bisogno di due transizioni prima che una ricevuta possa esistere? Che cosa non riuscirebbe a mettere in relazione una ricevuta che legasse una sola transizione?",
+   "nl": "Waarom heeft de afleiding twee overgangen nodig voordat een ontvangstbewijs kan bestaan? Wat zou een ontvangstbewijs dat slechts één overgang verbindt, niet in verband brengen?",
+   "ja": "レシートが存在できる前に、導出にはなぜ二つの遷移が必要なのですか？ 一つの遷移だけを結びつけるレシートは、何を関係づけることに失敗しますか？"
+  },
+  {
+   "en": "Recompute the receipt identifier from the receipt record as printed. Does it match? Show the record you hashed.",
+   "mr": "Chhaplelya pavti record varun pavti identifier punha moja. To julato ka? Tumhi hash kelela record dakhav.",
+   "es": "Recalcula el identificador del recibo a partir del registro del recibo tal como está impreso. ¿Coincide? Muestra el registro al que le hiciste el hash.",
+   "fr": "Recalcule l’identifiant du reçu à partir de l’enregistrement du reçu tel qu’imprimé. Correspond-il ? Montre l’enregistrement que tu as haché.",
+   "it": "Ricalcola l’identificatore della ricevuta dal record della ricevuta così come è stampato. Coincide? Mostra il record di cui hai calcolato l’hash.",
+   "nl": "Bereken de identificatie van het ontvangstbewijs opnieuw uit het ontvangstbewijsrecord zoals afgedrukt. Komt het overeen? Laat het record zien dat je hebt gehasht.",
+   "ja": "印刷されたレシートレコードからレシート識別子を再計算してください。一致しますか？ ハッシュしたレコードを示してください。"
+  },
+  {
+   "en": "The fold consults nothing outside the chain. Name one thing a lone chain therefore cannot do, which the next lesson must construct.",
+   "mr": "Fold saakhli chyabaher kahich vicharat nahi. Ekati saakhli tyamule je karu shakat nahi ashi ek gosht sanga, ji pudhchya Paath la bandhavi lagel.",
+   "es": "El pliegue no consulta nada fuera de la cadena. Nombra una cosa que una cadena sola, por tanto, no puede hacer, y que la siguiente lección debe construir.",
+   "fr": "Le pli ne consulte rien en dehors de la chaîne. Nomme une chose qu’une chaîne seule ne peut donc pas faire, et que la leçon suivante doit construire.",
+   "it": "La piegatura non consulta nulla al di fuori della catena. Nomina una cosa che una catena da sola quindi non può fare, e che la lezione successiva deve costruire.",
+   "nl": "De vouwing raadpleegt niets buiten de keten. Noem één ding dat een keten alleen daarom niet kan doen, en dat de volgende les moet bouwen.",
+   "ja": "畳み込みはチェーンの外部の何も参照しません。したがって単独のチェーンにはできないことを一つ挙げてください。それは次のレッスンが構築しなければなりません。"
+  },
+  {
+   "en": "What does this lesson not prove about the world outside its own construction?",
+   "mr": "Ha Paath tichya swatachya construction chyabaherchya jagabaddal kay siddha karat nahi?",
+   "es": "¿Qué no demuestra esta lección sobre el mundo fuera de su propia construcción?",
+   "fr": "Que ne prouve pas cette leçon sur le monde en dehors de sa propre construction ?",
+   "it": "Che cosa non dimostra questa lezione sul mondo al di fuori della sua stessa costruzione?",
+   "nl": "Wat bewijst deze les niet over de wereld buiten haar eigen constructie?",
+   "ja": "このレッスンは、その構築の外部の世界について何を証明しませんか？"
+  },
+  {
+   "en": "Standing of this lesson: this is a performed lesson construction. Its hashes, counts, and figures are the lesson's own and are recomputable from the construction as stated; they are not a production chain and carry no production standing.",
+   "mr": "Ya Paath che sthan: hi ek keleli Paath construction aahe. Tiche hash, mojmap, ani aakde Paath che swatacha aahet ani sangitlelya construction varun punha mojta yetat; ti production saakhli nahi ani tila production sthan nahi.",
+   "es": "Posición de esta lección: esta es una construcción de lección realizada. Sus hashes, recuentos y cifras son propios de la lección y son recalculables a partir de la construcción tal como se enuncia; no son una cadena de producción y no tienen posición de producción.",
+   "fr": "Position de cette leçon : il s’agit d’une construction de leçon réalisée. Ses hashs, ses comptes et ses chiffres sont ceux de la leçon et sont recalculables à partir de la construction telle qu’énoncée ; ce n’est pas une chaîne de production et elle n’a aucune position de production.",
+   "it": "Posizione di questa lezione: questa è una costruzione di lezione eseguita. I suoi hash, conteggi e cifre sono propri della lezione e sono ricalcolabili dalla costruzione così come enunciata; non sono una catena di produzione e non hanno alcuna posizione di produzione.",
+   "nl": "Positie van deze les: dit is een uitgevoerde lesconstructie. De hashes, aantallen en cijfers ervan zijn van de les zelf en zijn opnieuw te berekenen uit de constructie zoals vermeld; het is geen productieketen en heeft geen productiestatus.",
+   "ja": "このレッスンの立場: これは実行されたレッスン構築です。そのハッシュ、数、数値はレッスン自体のものであり、述べられた構築から再計算可能です。本番チェーンではなく、本番としての立場はありません。"
+  }
+ ]
+}
