@@ -1,0 +1,112 @@
+{
+  "schema": "stegverse.segment-mechanism.discharge/v1",
+  "source": {
+    "branch": "ledger-records-2026-12-18",
+    "commit": "598333fad36f60a2f6b999d3728ec98b1195bc9f"
+  },
+  "checks": [
+    {
+      "check": 1,
+      "status": "MATCH",
+      "entries": 300,
+      "terminal_hash": "d46415ba95db15ab025234e168440e9abc321c6679c1729ea6536c10d5009135",
+      "artifact": "anchor-1-300.segment.json"
+    },
+    {
+      "check": 2,
+      "status": "MATCH",
+      "segments": [
+        {
+          "from": 87,
+          "to": 96,
+          "entries": 10,
+          "artifact": "anchor-87-96.segment.json"
+        },
+        {
+          "from": 258,
+          "to": 291,
+          "entries": 34,
+          "artifact": "anchor-258-291.segment.json"
+        }
+      ],
+      "verification_mode": "standalone segment files; source record not opened by verify"
+    },
+    {
+      "check": 3,
+      "status": "MATCH",
+      "entries": 9,
+      "terminal_hash": "b1091b1fe46e545a99c19780a18bb22d24428bccf97810428232f83ce74e1892",
+      "artifact": "dcac-1-9.segment.json"
+    },
+    {
+      "check": 4,
+      "status": "BLOCKED",
+      "expected_entries": 1410,
+      "expected_terminal_hash": "fe410ec96199561b47052ce4bb036883953213bae24d18538087d9ac5c0f614e",
+      "source": "https://8374.stegverse.org/chain/router/export.ndjson",
+      "reason": "The environment cannot resolve 8374.stegverse.org (DNS returned no address); router interior segments were unavailable, so no MATCH is claimed."
+    },
+    {
+      "check": 5,
+      "status": "NON_MATCH",
+      "tampered_entry": 88,
+      "first_divergent_entry": 88,
+      "reason": "entry hash does not recompute"
+    },
+    {
+      "check": 6,
+      "status": "INCOMPLETE",
+      "anchor_resolution": "anchor-seq-prev-payload-sha256",
+      "endpoint_resolution": "receipt-prev-content-sha256",
+      "router_resolution_selected_from_points_entry": "receipt-prev-content-sha256",
+      "reason": "The router leading point has the receipt-family entry shape, but the missing router interior prevented full router replay."
+    }
+  ],
+  "additional_replays": [
+    {
+      "record": "8374-endpoint",
+      "status": "MATCH",
+      "source_rows": 1586,
+      "entries_on_terminal_ancestry": 1584,
+      "terminal_hash": "25005b2975dc53eb23a0ae6d4ddf8c9e2ab3509ac100fd42c6c15afa7e992560",
+      "note": "The source includes two non-terminal fork entries; extraction follows prev links to the selected terminal."
+    },
+    {
+      "record": "4lph4",
+      "status": "MATCH",
+      "entries": 70,
+      "terminal_hash": "ed5837a7ea752089e8af9744149d4fa94be0a2f1998e6a46b685106e57535c75"
+    },
+    {
+      "record": "skap-signing",
+      "status": "MATCH",
+      "entries": 138,
+      "terminal_hash": "4805496a652e4be953ee31c1f806830670615ef4e7116e5f688f9c1590559aa4"
+    },
+    {
+      "record": "chamber",
+      "status": "MATCH",
+      "entries": 1271,
+      "terminal_hash": "d7fd824b2500464e9e643f6409944e248f056d032f8eb9490fe0d488edb37e2e"
+    },
+    {
+      "record": "stegverse-mail",
+      "status": "MATCH",
+      "entries": 46,
+      "terminal_hash": "3962674ed24ca9498217d10a19248d1600e055e9027e505406edfd0f42ced879"
+    },
+    {
+      "record": "genesis-rails",
+      "status": "MATCH",
+      "names": [
+        "solana",
+        "ethereum",
+        "polygon",
+        "arbitrum",
+        "bnb"
+      ]
+    }
+  ],
+  "tool": "python3 segment-mechanism/segment_mechanism.py",
+  "tests": "python3 -m unittest segment-mechanism/test_segment_mechanism.py"
+}

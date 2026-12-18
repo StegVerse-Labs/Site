@@ -1,0 +1,313 @@
+{
+  "schema": "stegverse.segment-mechanism/v1",
+  "leading_edge": {
+    "entry": {
+      "seq": 87,
+      "prev": "448b55ff21b78ad59cb64ae8cbc84ea878be8b865ec77c71661351ed5d948484",
+      "hash": "459199652755a5aff8733181026f2d2cc0863e83f2b833a1e570c74fbae36cd3",
+      "payload": {
+        "digest": "fafbc48d25d5191f405bd645cbe2ddba49aab43c507ff4ee5334e8f3da01e1a6",
+        "label": "Keyed-segment demonstration: one anchored receipt generating three segments, each keyed with its own ephemeral key; key lifetimes derived from generation cost against reconstruction cost at the chain ",
+        "issued_at": "2026-12-17T07:23:55Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "ABSENT_NO_REFERENT",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_FORK",
+        "fork": {
+          "segment_count": 3,
+          "segments": [
+            {
+              "segment_id": "demo:keyed-segments-001/seg-a",
+              "purpose": "first segment of the act"
+            },
+            {
+              "segment_id": "demo:keyed-segments-001/seg-b",
+              "purpose": "second segment of the act"
+            },
+            {
+              "segment_id": "demo:keyed-segments-001/seg-c",
+              "purpose": "third segment of the act"
+            }
+          ]
+        }
+      }
+    },
+    "hash": "459199652755a5aff8733181026f2d2cc0863e83f2b833a1e570c74fbae36cd3",
+    "resolution": {
+      "fold": "anchor-seq-prev-payload-sha256",
+      "index_field": "seq",
+      "prev_field": "prev",
+      "algorithm": "SHA-256",
+      "canonical_json": "sorted keys; compact separators; ASCII-escaped UTF-8",
+      "formula": "SHA-256(canonical_json({seq, prev, payload}))"
+    }
+  },
+  "interior": [
+    {
+      "seq": 88,
+      "prev": "459199652755a5aff8733181026f2d2cc0863e83f2b833a1e570c74fbae36cd3",
+      "hash": "43f9f4d26218be442c2321f43fd2a33a5ddcbdfc677b5ffbf006294aa82ce712",
+      "payload": {
+        "digest": "e50a2084f64b269eef9e21a6cdf8671a11e5cf09725b40be2b0996b2556bb994",
+        "label": "first segment of the act; key_id 835affd898014bdb; L_key 0.000064s upper limit",
+        "issued_at": "2026-12-17T07:23:55Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "459199652755a5aff8733181026f2d2cc0863e83f2b833a1e570c74fbae36cd3",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_CLOSE",
+        "segment": {
+          "segment_id": "demo:keyed-segments-001/seg-a",
+          "span_first": 1,
+          "span_last": 2,
+          "span_count": 2,
+          "prev_close": "GENESIS_SEGMENT",
+          "purpose": "first segment of the act; key_id 835affd898014bdb; L_key 0.000064s upper limit",
+          "generation_ref": "459199652755a5aff8733181026f2d2cc0863e83f2b833a1e570c74fbae36cd3"
+        }
+      }
+    },
+    {
+      "seq": 89,
+      "prev": "43f9f4d26218be442c2321f43fd2a33a5ddcbdfc677b5ffbf006294aa82ce712",
+      "hash": "8aa25b46304262281898fcabbbde29a94c2e2c241fbf801525d4350fb7f1a6dd",
+      "payload": {
+        "digest": "6f7bd869d35bae220fcb0ce889b1f023f25adc8399ca548c633db452c27f5527",
+        "label": "second segment of the act; key_id 6999f924ce0aaa95; L_key 0.000096s upper limit",
+        "issued_at": "2026-12-17T07:23:55Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "459199652755a5aff8733181026f2d2cc0863e83f2b833a1e570c74fbae36cd3",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_CLOSE",
+        "segment": {
+          "segment_id": "demo:keyed-segments-001/seg-b",
+          "span_first": 1,
+          "span_last": 3,
+          "span_count": 3,
+          "prev_close": "GENESIS_SEGMENT",
+          "purpose": "second segment of the act; key_id 6999f924ce0aaa95; L_key 0.000096s upper limit",
+          "generation_ref": "459199652755a5aff8733181026f2d2cc0863e83f2b833a1e570c74fbae36cd3"
+        }
+      }
+    },
+    {
+      "seq": 90,
+      "prev": "8aa25b46304262281898fcabbbde29a94c2e2c241fbf801525d4350fb7f1a6dd",
+      "hash": "131788cb77d7281a9d591210d2b55898ac46ce3465486dfaddfed2ec334f6fdf",
+      "payload": {
+        "digest": "1d42c79a5628489060f9aa51a3266d2af99181c9e88fb2614d7686c15e2ce79c",
+        "label": "third segment of the act; key_id 43ab435a0b2a15b0; L_key 0.000161s upper limit",
+        "issued_at": "2026-12-17T07:23:55Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "459199652755a5aff8733181026f2d2cc0863e83f2b833a1e570c74fbae36cd3",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_CLOSE",
+        "segment": {
+          "segment_id": "demo:keyed-segments-001/seg-c",
+          "span_first": 1,
+          "span_last": 5,
+          "span_count": 5,
+          "prev_close": "GENESIS_SEGMENT",
+          "purpose": "third segment of the act; key_id 43ab435a0b2a15b0; L_key 0.000161s upper limit",
+          "generation_ref": "459199652755a5aff8733181026f2d2cc0863e83f2b833a1e570c74fbae36cd3"
+        }
+      }
+    },
+    {
+      "seq": 91,
+      "prev": "131788cb77d7281a9d591210d2b55898ac46ce3465486dfaddfed2ec334f6fdf",
+      "hash": "3d67e111761fc95652ba5929dd8a75e5176d69fc2b5f5002c9f65ff0ea26513c",
+      "payload": {
+        "digest": "ddfb9884c324a919467f819b49f504eb3c4ac8570d23c3fe1e2b56912a29d6da",
+        "label": "Keyed-segment demonstration: one anchored receipt generating three segments, each keyed with its own ephemeral key; key lifetimes derived from generation cost against reconstruction cost at the chain ",
+        "issued_at": "2026-12-17T07:23:55Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "ABSENT_NO_REFERENT",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_REJOIN",
+        "rejoin": {
+          "fork_ref": "459199652755a5aff8733181026f2d2cc0863e83f2b833a1e570c74fbae36cd3",
+          "closes": [
+            "43f9f4d26218be442c2321f43fd2a33a5ddcbdfc677b5ffbf006294aa82ce712",
+            "8aa25b46304262281898fcabbbde29a94c2e2c241fbf801525d4350fb7f1a6dd",
+            "131788cb77d7281a9d591210d2b55898ac46ce3465486dfaddfed2ec334f6fdf"
+          ]
+        }
+      }
+    },
+    {
+      "seq": 92,
+      "prev": "3d67e111761fc95652ba5929dd8a75e5176d69fc2b5f5002c9f65ff0ea26513c",
+      "hash": "f191f9ca99214e9a5aca95c5fc84a552cd5f579dbf961053a01e5065db60e1ab",
+      "payload": {
+        "digest": "6b92ec3b3fe249063afbf7a1b0fa9671c6130e30c56e5f5687cc583e259c1608",
+        "label": "Keyed-segment demonstration run 002: the run 001 act at SHA-512 segment resolution - one anchored receipt generating three segments, each keyed with its own ephemeral key; key lifetimes derived from g",
+        "issued_at": "2026-12-17T07:32:59Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "ABSENT_NO_REFERENT",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_FORK",
+        "fork": {
+          "segment_count": 3,
+          "segments": [
+            {
+              "segment_id": "demo:keyed-segments-002/seg-a",
+              "purpose": "first segment of the act"
+            },
+            {
+              "segment_id": "demo:keyed-segments-002/seg-b",
+              "purpose": "second segment of the act"
+            },
+            {
+              "segment_id": "demo:keyed-segments-002/seg-c",
+              "purpose": "third segment of the act"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "seq": 93,
+      "prev": "f191f9ca99214e9a5aca95c5fc84a552cd5f579dbf961053a01e5065db60e1ab",
+      "hash": "ca3afd895ab6748f63179dfffccbc769bf2c18acfcc46f07a50761df4816417f",
+      "payload": {
+        "digest": "84a8f9f71b5cefea5a0566cff2e7dfaab27888a6f212f6d049cc6cf58ce48596",
+        "label": "first segment of the act; resolution SHA-512; key_id a38dde418d282950; L_key 0.000069s upper limit",
+        "issued_at": "2026-12-17T07:32:59Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "f191f9ca99214e9a5aca95c5fc84a552cd5f579dbf961053a01e5065db60e1ab",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_CLOSE",
+        "segment": {
+          "segment_id": "demo:keyed-segments-002/seg-a",
+          "span_first": 1,
+          "span_last": 2,
+          "span_count": 2,
+          "prev_close": "GENESIS_SEGMENT",
+          "purpose": "first segment of the act; resolution SHA-512; key_id a38dde418d282950; L_key 0.000069s upper limit",
+          "generation_ref": "f191f9ca99214e9a5aca95c5fc84a552cd5f579dbf961053a01e5065db60e1ab"
+        }
+      }
+    },
+    {
+      "seq": 94,
+      "prev": "ca3afd895ab6748f63179dfffccbc769bf2c18acfcc46f07a50761df4816417f",
+      "hash": "2387274ee27668f9b41ffefa111a8e6879b215e4b7682197028dd878aac7a534",
+      "payload": {
+        "digest": "1bdbded56672cedf8bd378acc74cad8b6354b2f248f7a08d8e3fcc013f8edfab",
+        "label": "second segment of the act; resolution SHA-512; key_id 24b433e2a769d7e0; L_key 0.000098s upper limit",
+        "issued_at": "2026-12-17T07:32:59Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "f191f9ca99214e9a5aca95c5fc84a552cd5f579dbf961053a01e5065db60e1ab",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_CLOSE",
+        "segment": {
+          "segment_id": "demo:keyed-segments-002/seg-b",
+          "span_first": 1,
+          "span_last": 3,
+          "span_count": 3,
+          "prev_close": "GENESIS_SEGMENT",
+          "purpose": "second segment of the act; resolution SHA-512; key_id 24b433e2a769d7e0; L_key 0.000098s upper limit",
+          "generation_ref": "f191f9ca99214e9a5aca95c5fc84a552cd5f579dbf961053a01e5065db60e1ab"
+        }
+      }
+    },
+    {
+      "seq": 95,
+      "prev": "2387274ee27668f9b41ffefa111a8e6879b215e4b7682197028dd878aac7a534",
+      "hash": "92bf5179b01df18d5bc1d0a9fcfdb9571783de1fbbb2369bbb5bf56dc65c52cd",
+      "payload": {
+        "digest": "8f21834b26d7ef188e2c46e77ef2b19ed32e7470613d61765e5d18277a0ca2d3",
+        "label": "third segment of the act; resolution SHA-512; key_id b2f026b6a1b5410a; L_key 0.000154s upper limit",
+        "issued_at": "2026-12-17T07:32:59Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "f191f9ca99214e9a5aca95c5fc84a552cd5f579dbf961053a01e5065db60e1ab",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_CLOSE",
+        "segment": {
+          "segment_id": "demo:keyed-segments-002/seg-c",
+          "span_first": 1,
+          "span_last": 5,
+          "span_count": 5,
+          "prev_close": "GENESIS_SEGMENT",
+          "purpose": "third segment of the act; resolution SHA-512; key_id b2f026b6a1b5410a; L_key 0.000154s upper limit",
+          "generation_ref": "f191f9ca99214e9a5aca95c5fc84a552cd5f579dbf961053a01e5065db60e1ab"
+        }
+      }
+    }
+  ],
+  "terminal": {
+    "entry": {
+      "seq": 96,
+      "prev": "92bf5179b01df18d5bc1d0a9fcfdb9571783de1fbbb2369bbb5bf56dc65c52cd",
+      "hash": "8c1557d4a73756bed09029f333b2fca41c81a80c2bd023c201995aa4bf102408",
+      "payload": {
+        "digest": "ca2de8d56837449a8f6b1a277503766ba6275392730b249920444bd53f191324",
+        "label": "Keyed-segment demonstration run 002: the run 001 act at SHA-512 segment resolution - one anchored receipt generating three segments, each keyed with its own ephemeral key; key lifetimes derived from g",
+        "issued_at": "2026-12-17T07:32:59Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "ABSENT_NO_REFERENT",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_REJOIN",
+        "rejoin": {
+          "fork_ref": "f191f9ca99214e9a5aca95c5fc84a552cd5f579dbf961053a01e5065db60e1ab",
+          "closes": [
+            "ca3afd895ab6748f63179dfffccbc769bf2c18acfcc46f07a50761df4816417f",
+            "2387274ee27668f9b41ffefa111a8e6879b215e4b7682197028dd878aac7a534",
+            "92bf5179b01df18d5bc1d0a9fcfdb9571783de1fbbb2369bbb5bf56dc65c52cd"
+          ]
+        }
+      }
+    },
+    "hash": "8c1557d4a73756bed09029f333b2fca41c81a80c2bd023c201995aa4bf102408"
+  }
+}
