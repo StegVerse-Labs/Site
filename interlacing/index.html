@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Interlacing — StegVerse</title>
+  <link rel="stylesheet" href="../sv-shared.css">
+  <style>
+    main { max-width: 1200px; margin: auto; padding: 28px 16px 64px; }
+    p, li { line-height: 1.55; }
+    code { overflow-wrap: anywhere; }
+    .table-wrap { overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { text-align: left; vertical-align: top; border: 1px solid #536174; padding: 8px; }
+    td code { display: block; min-width: 14em; }
+  </style>
+</head>
+<body>
+  <nav class="sv-nav"><a class="sv-nav-brand" href="../index.html">StegVerse</a><a href="../index.html">Home</a></nav>
+  <main>
+    <h1>Interlacing</h1>
+    <p>This demonstrates <strong>pinning-grade interlacing</strong>: two anchor records pin the same rail or ledger digest. It does not claim dual-receipt grade, which requires a node standing between the sides.</p>
+    <p>The anchor chain stands under <code>ANCHOR__WRITER__RULE__01</code>; DCAC stands under <code>DCAC__RULE__01</code>.</p>
+    <p>These are live public-value comparisons and service-reported replay verdicts, not an independent replay, proof of historical prefix continuity, governed validity, or payment activity. Five of the seven rails were genesis-only at the weld; the eighth item is a router ledger.</p>
+    <p>Sources: <a href="https://ac.stegverse.org/anchor/chain">anchor chain</a>, <a href="https://dcac.stegverse.org/dcac/chain">DCAC chain</a>, <a href="https://dcac.stegverse.org/dcac/replay">DCAC replay</a>, <a href="https://8374.stegverse.org/chain/manifest.json">8374 manifest</a>. <a href="check.py">Independent check</a></p>
+    <p id="status" role="status">Loading live records…</p>
+    <section aria-labelledby="heads-title">
+      <h2 id="heads-title">Current heads and replay</h2>
+      <ul id="heads"></ul>
+      <p id="cross-reference"></p>
+    </section>
+    <section aria-labelledby="welds-title">
+      <h2 id="welds-title">Welds</h2>
+      <p>The 8374 pin is the historical weld-time terminal, not necessarily the current tip. A different tip and higher counts indicate tip advance, not a failed weld; the historical prefix is not verified by this page.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Rail / ledger</th><th>Anchor seq / entry hash</th><th>DCAC seq / entry hash</th><th>Pinned digest(s)</th><th>State</th></tr></thead>
+          <tbody id="welds"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <script src="interlacing.js"></script>
+</body>
+</html>
