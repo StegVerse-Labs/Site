@@ -10,7 +10,18 @@
         "seq": 11
       }
     },
-    "creation_digest": "6c1fe3bd541f2081190b8e9d04d7fbceb51de4a1edee45f9695d6dbebdbb16bf"
+    "creation_digest": "6c1fe3bd541f2081190b8e9d04d7fbceb51de4a1edee45f9695d6dbebdbb16bf",
+    "endpoint": {
+      "anchor_chain": {
+        "hash": "74eb7685b8ed23b07464f5f67f72d78e7f1a3d386b9538764e8c91c47791077f",
+        "seq": 303
+      },
+      "dcac": {
+        "hash": "6aefef439d86b79b584f755cadcd804a30af97bf75c73ac37cb29458b47b2684",
+        "seq": 13
+      }
+    },
+    "generation": 2
   },
   "door_address": "0x9a1f4dd058d09c83290d85602108cda9f57f6dd1",
   "genesis": {
