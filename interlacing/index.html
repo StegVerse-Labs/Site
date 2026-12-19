@@ -22,8 +22,12 @@
     <p>This demonstrates <strong>pinning-grade interlacing</strong>: two anchor records pin the same rail or ledger digest. It does not claim dual-receipt grade, which requires a node standing between the sides.</p>
     <p>The anchor chain stands under <code>ANCHOR__WRITER__RULE__01</code>; DCAC stands under <code>DCAC__RULE__01</code>.</p>
     <p>These are live public-value comparisons and service-reported replay verdicts, not an independent replay, proof of historical prefix continuity, governed validity, or payment activity. Five of the seven rails were genesis-only at the weld; the eighth item is a router ledger.</p>
-    <p>Sources: <a href="https://ac.stegverse.org/anchor/chain">anchor chain</a>, <a href="https://dcac.stegverse.org/dcac/chain">DCAC chain</a>, <a href="https://dcac.stegverse.org/dcac/replay">DCAC replay</a>, <a href="https://8374.stegverse.org/chain/manifest.json">8374 manifest</a>. <a href="check.py">Independent check</a></p>
-    <p id="status" role="status">Loading live records…</p>
+    <p>This page does not fetch the chains directly. Its read rides the StegNode, under the standing read rule: a public surface's read requires a healthy node connection, and a fresh read either resumes from a known nodeID's last read (a delta) or, for a new nodeID, reads in full from genesis. The node states its health on the record; if it does not stand healthy, the read is not mediated and this page serves nothing stale. The records the node reads upstream: <a href="https://ac.stegverse.org/anchor/chain">anchor chain</a>, <a href="https://dcac.stegverse.org/dcac/chain">DCAC chain</a>, <a href="https://dcac.stegverse.org/dcac/replay">DCAC replay</a>, <a href="https://8374.stegverse.org/chain/manifest.json">8374 manifest</a>. <a href="check.py">Independent check</a></p>
+    <p id="status" role="status">Loading live records through the node…</p>
+    <section aria-labelledby="node-read-title">
+      <h2 id="node-read-title">Node read</h2>
+      <ul id="node-read"></ul>
+    </section>
     <section aria-labelledby="heads-title">
       <h2 id="heads-title">Current heads and replay</h2>
       <ul id="heads"></ul>
@@ -31,7 +35,7 @@
     </section>
     <section aria-labelledby="welds-title">
       <h2 id="welds-title">Welds</h2>
-      <p>The 8374 pin is the historical weld-time terminal, not necessarily the current tip. A different tip and higher counts indicate tip advance, not a failed weld; the historical prefix is not verified by this page.</p>
+      <p>The 8374 pin is the historical weld-time terminal, not necessarily the current tip. A different tip and higher counts indicate tip advance, not a failed weld; the historical prefix is not verified by this page. A weld can also be retired: a retirement is a recorded act, never a deletion, and a later entry that records a retirement of a weld changes that row's state to RETIRED, attributed to the retiring entry.</p>
       <div class="table-wrap">
         <table>
           <thead><tr><th>Rail / ledger</th><th>Anchor seq / entry hash</th><th>DCAC seq / entry hash</th><th>Pinned digest(s)</th><th>State</th></tr></thead>
