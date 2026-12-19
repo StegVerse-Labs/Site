@@ -58,10 +58,14 @@ def references(payload, weld):
     return bool(walk(payload))
 
 
-def find_retirement(later_entries, welds, chain):
+def find_retirement(later_entries, weld, chain):
+    # A retirement reference is read against the weld entry on
+    # the retiring entry's own chain: the pinned digest is shared
+    # by both sides, but a sequence number names an entry of one
+    # chain only.
     for entry in later_entries:
         payload = entry.get("payload")
-        if retirement_marker(payload) and any(references(payload, weld) for weld in welds):
+        if retirement_marker(payload) and references(payload, weld):
             return {"chain": chain, "seq": entry["seq"], "hash": entry["hash"]}
     return None
 
@@ -94,8 +98,8 @@ def weld_rows(a, d, rail):
                 state = "UNVERIFIED"
         welds = [{"digest": ad, "hash": ae[0]["hash"], "seq": ae[0]["seq"]},
                  {"digest": dd, "hash": de[0]["hash"], "seq": de[0]["seq"]}]
-        retired = (find_retirement([e for e in a if e.get("seq", -1) > 300], welds, "anchor")
-                   or find_retirement([e for e in d if e.get("seq", -1) > 9], welds, "dcac"))
+        retired = (find_retirement([e for e in a if e.get("seq", -1) > 300], welds[0], "anchor")
+                   or find_retirement([e for e in d if e.get("seq", -1) > 9], welds[1], "dcac"))
         row["state"] = state
         if retired:
             row.update(state="RETIRED", base_state=state, retired_by=retired)

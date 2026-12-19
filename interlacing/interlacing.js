@@ -96,18 +96,14 @@ function analyse(ac, dcac, replay, rail) {
       else if (rail.pairs > 658 && rail.entries > 1586) state = "HISTORICAL_PIN_TIP_ADVANCED";
       else state = "UNVERIFIED";
     }
-    const welds = [
-      {digest: ad, hash: ae[0].hash, seq: ae[0].seq},
-      {digest: dd, hash: de[0].hash, seq: de[0].seq}
-    ];
-    let retiredBy = null;
-    for (const [later, chain] of [[a.filter(e => e.seq > 300), "anchor"], [d.filter(e => e.seq > 9), "dcac"]]) {
-      for (const entry of later) {
-        retiredBy = welds.map(weld => findRetirement([entry], weld, chain)).find(Boolean);
-        if (retiredBy) break;
-      }
-      if (retiredBy) break;
-    }
+    // A retirement reference is read against the weld entry on
+    // the retiring entry's own chain: the pinned digest is shared
+    // by both sides, but a sequence number names an entry of one
+    // chain only, so an anchor entry is read against the anchor
+    // weld and a DCAC entry against the DCAC weld.
+    const retiredBy =
+      findRetirement(a.filter(e => e.seq > 300), {digest: ad, hash: ae[0].hash, seq: ae[0].seq}, "anchor") ||
+      findRetirement(d.filter(e => e.seq > 9), {digest: dd, hash: de[0].hash, seq: de[0].seq}, "dcac");
     if (retiredBy) {
       return {name, ac: ae[0], dcac: de[0], state: "RETIRED", base_state: state,
         retired_by: retiredBy};
