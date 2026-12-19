@@ -2,9 +2,9 @@
   "schema_version": "2.0.0",
   "season": 2026,
   "phase": "CFP_RANKINGS",
-  "last_updated": "2026-12-19T20:40:11Z",
+  "last_updated": "2026-12-19T20:55:21Z",
   "freshness": {
-    "generated_at": "2026-12-19T20:40:11Z",
+    "generated_at": "2026-12-19T20:55:21Z",
     "current_season_only": true,
     "historical_rankings_carried_forward": false,
     "rankings_state": "PUBLISHED_CURRENT_SEASON",
@@ -136,9 +136,9 @@
       "coaches_rank": 8,
       "sv_rank": 5,
       "conference_record": "7-2",
-      "next_opponent": "Boise State",
-      "next_date": "2026-12-19T20:30Z",
-      "next_home": true
+      "next_opponent": null,
+      "next_date": null,
+      "next_home": null
     },
     {
       "seed": 6,
@@ -788,7 +788,7 @@
       "away_score": 25,
       "home_record": "",
       "away_record": "",
-      "status": "4TH 01:04",
+      "status": "FINAL",
       "kickoff": "2026-12-19T17:00:00Z",
       "conference": "sec",
       "note": "Iowa Tennessee"
@@ -797,11 +797,11 @@
       "id": "6677588",
       "home": "Texas",
       "away": "Boise St.",
-      "home_score": null,
-      "away_score": null,
+      "home_score": 0,
+      "away_score": 0,
       "home_record": "",
       "away_record": "",
-      "status": "3:30 PM ET",
+      "status": "1ST 08:51",
       "kickoff": "2026-12-19T20:30:00Z",
       "conference": "sec",
       "note": "Boise St. Texas"
@@ -1169,6 +1169,19 @@
       "kickoff": "2027-01-01T00:30:00Z",
       "conference": "sec",
       "note": "Baylor Missouri"
+    },
+    {
+      "id": "6677598",
+      "home": "Notre Dame",
+      "away": "Iowa",
+      "home_score": null,
+      "away_score": null,
+      "home_record": "",
+      "away_record": "",
+      "status": "12:00 PM ET",
+      "kickoff": "2027-01-01T17:00:00Z",
+      "conference": "fbs-independent",
+      "note": "Iowa Notre Dame"
     },
     {
       "id": "6677597",
