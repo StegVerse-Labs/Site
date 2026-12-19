@@ -1,4 +1,18 @@
 {
+  "banner": {
+    "creation_anchors": {
+      "anchor_chain": {
+        "hash": "fc0dc9613a956275b7c235dab18b3e59bf1dc8926bf80efaf5356f242fead7a3",
+        "seq": 301
+      },
+      "dcac": {
+        "hash": "4d8c9269d8b0507beb2837a6cf884051dbf190008a2673b1814ebdce4cf7e746",
+        "seq": 11
+      }
+    },
+    "creation_digest": "6c1fe3bd541f2081190b8e9d04d7fbceb51de4a1edee45f9695d6dbebdbb16bf",
+    "note": "This KV banners the anchor chain and the DCAC (BANNER__01); the banner's endpoints advance by state transition diff."
+  },
   "derived_from": "the chain copy carried beside this projection; re-derive at read time, never edit in place",
   "installation_anchor": {
     "dcac_entry_hash": "3ab13005dbf3347896c66b09980f6c0c5d9c4c9dc172c1eaab4f5df989268e3e",
@@ -13,9 +27,9 @@
       "seq": 1
     },
     "most_recent_endpoint": {
-      "entries": 10,
-      "seq": 10,
-      "terminal_hash": "3ab13005dbf3347896c66b09980f6c0c5d9c4c9dc172c1eaab4f5df989268e3e"
+      "entries": 11,
+      "seq": 11,
+      "terminal_hash": "4d8c9269d8b0507beb2837a6cf884051dbf190008a2673b1814ebdce4cf7e746"
     }
   },
   "validation": "python3 verify.py  (recomputes the fold from genesis; MATCH and terminal equal to most_recent_endpoint validates this copy)"

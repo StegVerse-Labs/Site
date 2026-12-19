@@ -1,0 +1,57 @@
+{
+  "banner": "BANNER__01",
+  "creation": {
+    "carrier": {
+      "door_address": "0x9a1f4dd058d09c83290d85602108cda9f57f6dd1",
+      "kv_id": "dcac"
+    },
+    "chains": {
+      "anchor_chain": {
+        "genesis": {
+          "hash": "7b10524fff9fd51da8e2b99e9d2a79bc58d33b0d402cb3264cf20fdab21e77e5",
+          "seq": 1
+        },
+        "head_at_creation": {
+          "hash": "d46415ba95db15ab025234e168440e9abc321c6679c1729ea6536c10d5009135",
+          "seq": 300
+        }
+      },
+      "dcac": {
+        "genesis": {
+          "hash": "9726ae396a648973e32fae0292b56c124ee160144c2409f620330ec4fcebf46a",
+          "seq": 1
+        },
+        "head_at_creation": {
+          "hash": "3ab13005dbf3347896c66b09980f6c0c5d9c4c9dc172c1eaab4f5df989268e3e",
+          "seq": 10
+        }
+      }
+    },
+    "dated": "2026-12-18",
+    "form": "BANNER__01: a KV banners a chain by keeping its genesis point, the anchor points of its creation anchored to both chains, and the most recent endpoint maintained by state transition diff. The chains live so long as one KV projection carrying the banner is accessible.",
+    "update_rule": "The endpoint advances by state transition diff only: each refresh records the segment between the banner's standing point and the chain's current head (from/to seq and hash, with the new entry hashes), verified by recomputing the fold over that segment. The banner is never edited in place; a refresh issues a new banner generation superseding the last."
+  },
+  "creation_anchors": {
+    "anchor_chain": {
+      "hash": "fc0dc9613a956275b7c235dab18b3e59bf1dc8926bf80efaf5356f242fead7a3",
+      "seq": 301
+    },
+    "dcac": {
+      "hash": "4d8c9269d8b0507beb2837a6cf884051dbf190008a2673b1814ebdce4cf7e746",
+      "seq": 11
+    }
+  },
+  "creation_digest": "6c1fe3bd541f2081190b8e9d04d7fbceb51de4a1edee45f9695d6dbebdbb16bf",
+  "diff_log": [],
+  "endpoint": {
+    "anchor_chain": {
+      "hash": "fc0dc9613a956275b7c235dab18b3e59bf1dc8926bf80efaf5356f242fead7a3",
+      "seq": 301
+    },
+    "dcac": {
+      "hash": "4d8c9269d8b0507beb2837a6cf884051dbf190008a2673b1814ebdce4cf7e746",
+      "seq": 11
+    }
+  },
+  "generation": 1
+}

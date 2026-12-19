@@ -1,4 +1,17 @@
 {
+  "banner": {
+    "creation_anchors": {
+      "anchor_chain": {
+        "hash": "fc0dc9613a956275b7c235dab18b3e59bf1dc8926bf80efaf5356f242fead7a3",
+        "seq": 301
+      },
+      "dcac": {
+        "hash": "4d8c9269d8b0507beb2837a6cf884051dbf190008a2673b1814ebdce4cf7e746",
+        "seq": 11
+      }
+    },
+    "creation_digest": "6c1fe3bd541f2081190b8e9d04d7fbceb51de4a1edee45f9695d6dbebdbb16bf"
+  },
   "door_address": "0x9a1f4dd058d09c83290d85602108cda9f57f6dd1",
   "genesis": {
     "hash": "9726ae396a648973e32fae0292b56c124ee160144c2409f620330ec4fcebf46a",

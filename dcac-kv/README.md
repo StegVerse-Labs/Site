@@ -24,3 +24,16 @@ agree across platforms.
 
 No private key material is carried in this package. The DCAC's
 door key stands in the DCAC's own custody only.
+
+## The banner (BANNER__01)
+
+This KV banners the anchor chain and the DCAC. The banner
+(BANNER.json) keeps, for each chain, the genesis point, the
+creation anchor point — the banner's creation digest anchored
+into that chain at the entries named in the banner — and the
+most recent endpoint, which advances by state transition diff
+only (banner.py: refresh records the fold-verified segment
+between the standing point and the current head and issues a
+new banner generation; verify_banner.py checks a banner
+against the chains). The chains live so long as one KV
+projection carrying the banner is accessible.
