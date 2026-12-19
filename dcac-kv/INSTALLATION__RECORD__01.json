@@ -1,0 +1,26 @@
+{
+  "chain": "Digital Currency Anchor Chain (DCAC), governed by DCAC__RULE__01",
+  "custody_bounds": "Platform tenancy tonight is the ecosystem's (the StegVerse-Labs org; the stegverse@gmail.com Drive); the KV identity, its door key, and the record are the DCAC's own. No private key material is carried in either copy; the door key stands in the DCAC's local custody only.",
+  "dated": "2026-12-18",
+  "door_address": "0x9a1f4dd058d09c83290d85602108cda9f57f6dd1",
+  "form": "Independent storage spaces on a minimum of two platforms; the DCAC owns the account and installs a KV on each; each KV's projection supplies the genesis announcement and the most recent endpoint; the whole is recomputable and validatable at any time.",
+  "genesis_announcement": {
+    "hash": "9726ae396a648973e32fae0292b56c124ee160144c2409f620330ec4fcebf46a",
+    "seq": 1
+  },
+  "kv_id": "dcac",
+  "owner_identity": "The DCAC itself, by its door key",
+  "platforms": [
+    {
+      "platform": "github",
+      "storage": "StegVerse-Labs/Site, branch dcac-kv-two-platform, path dcac-kv/ (loose files, publicly fetchable)"
+    },
+    {
+      "platform": "google-drive",
+      "storage": "Ecosystem KV coordination folder, folder DCAC__KV__TWO_PLATFORM__GEN_01 (archive DCAC__KV__GEN_01.zip + loose PROJECTION.json, anyone-with-link)"
+    }
+  ],
+  "projection_rule": "Each platform copy carries a PROJECTION.json supplying exactly two points: the genesis announcement and the most recent endpoint (terminal hash and entry count at derivation). The projection is re-derived whenever the head moves; it is never edited in place.",
+  "record": "DCAC Two-Platform KV Installation",
+  "validation_rule": "Fetch either copy. Recompute the chain fold from the genesis entry to the terminal: verdict MATCH and terminal equal to the projection's endpoint validates the copy. The two copies validate each other when both points agree across platforms. No copy is believed on its own word."
+}

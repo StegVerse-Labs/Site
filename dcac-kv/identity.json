@@ -1,0 +1,16 @@
+{
+  "door_address": "0x9a1f4dd058d09c83290d85602108cda9f57f6dd1",
+  "genesis": {
+    "hash": "9726ae396a648973e32fae0292b56c124ee160144c2409f620330ec4fcebf46a",
+    "seq": 1
+  },
+  "governing_rule": "DCAC__RULE__01",
+  "installation_anchor": {
+    "dcac_entry_hash": "3ab13005dbf3347896c66b09980f6c0c5d9c4c9dc172c1eaab4f5df989268e3e",
+    "dcac_entry_seq": 10,
+    "record_sha256": "6ea8aba6347efebce485b58d2d0e4e829c1f9ed353ad82e9cd770167116e7c15"
+  },
+  "kind": "anchor-chain KV: the Digital Currency Anchor Chain holding its own record",
+  "kv_id": "dcac",
+  "owner": "the DCAC itself"
+}

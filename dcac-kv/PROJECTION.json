@@ -1,0 +1,22 @@
+{
+  "derived_from": "the chain copy carried beside this projection; re-derive at read time, never edit in place",
+  "installation_anchor": {
+    "dcac_entry_hash": "3ab13005dbf3347896c66b09980f6c0c5d9c4c9dc172c1eaab4f5df989268e3e",
+    "dcac_entry_seq": 10,
+    "record_sha256": "6ea8aba6347efebce485b58d2d0e4e829c1f9ed353ad82e9cd770167116e7c15"
+  },
+  "other_copy": "the same package stands on the other platform named in INSTALLATION__RECORD__01.json; both points must agree across platforms",
+  "projection_of": "dcac",
+  "supplies": {
+    "genesis_announcement": {
+      "hash": "9726ae396a648973e32fae0292b56c124ee160144c2409f620330ec4fcebf46a",
+      "seq": 1
+    },
+    "most_recent_endpoint": {
+      "entries": 10,
+      "seq": 10,
+      "terminal_hash": "3ab13005dbf3347896c66b09980f6c0c5d9c4c9dc172c1eaab4f5df989268e3e"
+    }
+  },
+  "validation": "python3 verify.py  (recomputes the fold from genesis; MATCH and terminal equal to most_recent_endpoint validates this copy)"
+}
