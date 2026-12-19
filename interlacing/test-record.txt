@@ -1,0 +1,49 @@
+INTERLACING DEMONSTRATION — TEST RECORD
+Run by the coordinator seat, 2026-12-19 ~09:32 CST, from public surfaces only
+(no local chain files, no credentials). Companion script: check.py in this
+directory, which performs the same assertions reading only the public URLs.
+
+RESULT: ALL CHECKS PASS
+
+Heads as read at run time:
+- Anchor chain (https://ac.stegverse.org/anchor/chain): 303 entries,
+  service-reported replay MATCH, terminal
+  74eb7685b8ed23b07464f5f67f72d78e7f1a3d386b9538764e8c91c47791077f
+- DCAC (https://dcac.stegverse.org/dcac/chain, /dcac/replay): 13 entries,
+  service-reported replay MATCH, terminal
+  6aefef439d86b79b584f755cadcd804a30af97bf75c73ac37cb29458b47b2684
+- 8374 rail (https://8374.stegverse.org/chain/manifest.json): 659 pairs,
+  1588 entries, current terminal
+  8bc20aa6f16faa84d9ab94e452a7cca9cbe2abd8c1e2394fb3f54fabb11bfdc1
+
+Weld table (anchor seq / entry hash — DCAC seq / entry hash — pinned digest):
+- 8374:              AC 293 e4006b3e6a70 — DCAC 2 40f1b3ae3e84 — 25005b2975dc53eb — HISTORICAL_PIN_TIP_ADVANCED (rail tip has advanced past the weld-time terminal: 659 pairs now vs 658 at the weld; tip drift is not a failed weld)
+- 4LPH4:             AC 294 b5a33497b831 — DCAC 3 34c478b562f6 — ed5837a7ea752089 — PINNING_MATCH
+- 8374 router ledger: AC 295 115853724342 — DCAC 4 233ee860820d — fe410ec96199561b — PINNING_MATCH
+- Solana:            AC 296 edb92a659207 — DCAC 5 d40c9150e6d3 — da4d1d76dd2bd9eb — PINNING_MATCH
+- Ethereum:          AC 297 2a1de2be0211 — DCAC 6 8960fd442036 — c2fb55f181bb3bef — PINNING_MATCH
+- Polygon:           AC 298 bd8f8d267846 — DCAC 7 476336fa9ecb — db4f5773ba4f9ca7 — PINNING_MATCH
+- Arbitrum:          AC 299 aef13d07be2d — DCAC 8 e6100709f683 — e458260cdebd568a — PINNING_MATCH
+- BNB Chain:         AC 300 d46415ba95db — DCAC 9 b1091b1fe46e — bbe7cfdaa01ec9b9 — PINNING_MATCH
+
+All eight weld digest pairs agree across the two anchor records.
+Cross-reference check: neither chain's head hash appears in the other's
+record (structural fields; labels excluded); shared entry hashes: 0.
+The page's own logic (interlacing.js analyse()) was executed against the
+same live records and produced exactly this table.
+
+Transport note, stated plainly: check.py itself, run three times from this
+bench, returned UNVERIFIED each time — the bench's egress proxy closes or
+403s Python-urllib transfers of the two large chain payloads (the small
+payloads fetch fine; curl transfers of the same URLs complete). That is a
+limit of this bench's proxy, not of the script or the records; the
+assertions above were executed over complete curl-fetched copies of the
+same public URLs. On an ordinary reader connection the script's fetches
+are plain HTTPS GETs of public URLs.
+
+Browser note: the source services do not currently emit
+Access-Control-Allow-Origin, so a browser at this page's origin cannot yet
+read the live records cross-origin; the page reports UNVERIFIED in that
+case, on its face. The cure is one response header on the three source
+services (StegVerse fleet side, outside this repository); no page change
+is needed when it lands.
