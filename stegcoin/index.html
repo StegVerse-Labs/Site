@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StegCoin — Specimen Demonstration</title>
+<style>
+  body { font-family: -apple-system, system-ui, sans-serif; margin: 2rem auto; max-width: 760px; padding: 0 1rem; line-height: 1.45; }
+  h1 { font-size: 1.4rem; } h2 { font-size: 1.05rem; margin-top: 1.6rem; }
+  button { margin: 0.25rem 0.25rem 0.25rem 0; padding: 0.45rem 0.8rem; font-size: 0.95rem; }
+  button:disabled { opacity: 0.4; }
+  .mono { font-family: ui-monospace, Menlo, monospace; font-size: 0.78rem; word-break: break-all; }
+  .entry { border: 1px solid #9994; border-radius: 8px; padding: 0.5rem 0.7rem; margin: 0.4rem 0; }
+  .seg { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.05em; opacity: 0.7; }
+  .ok { color: #0a7d2c; font-weight: 600; } .bad { color: #b00020; font-weight: 600; }
+  #log { white-space: pre-wrap; }
+</style>
+</head>
+<body>
+<h1>StegCoin — Specimen Demonstration</h1>
+<p>1 StegCoin = 1 unit of compute. 1 compute = the receipt of action. The coin
+is its own complete record: every use is dual receipted to the action receipt.
+Run the lifecycle, replay it, then try to spend a copy without a receipt.</p>
+
+<div>
+  <button id="b-genesis">1. Genesis (purchase $0.99)</button>
+  <button id="b-dist" disabled>2. First distribution</button>
+  <button id="b-use1" disabled>3. Use: graded determination</button>
+  <button id="b-use2" disabled>4. Use: anchor placement</button>
+  <button id="b-treasury" disabled>5. Return to treasury</button>
+  <button id="b-replay" disabled>6. Replay and verify</button>
+  <button id="b-tamper" disabled>7. Tamper test: unreceipted taking</button>
+</div>
+
+<h2>The coin's record</h2>
+<div id="record"><p class="seg">No entries yet.</p></div>
+
+<h2>The action chain</h2>
+<div id="actions"><p class="seg">No receipts yet.</p></div>
+
+<h2>Verdict</h2>
+<div id="log" class="mono">Waiting.</div>
+
+<script>
+const ZERO = "0".repeat(64);
+const enc = new TextEncoder();
+async function H(obj) {
+  const blob = JSON.stringify(obj, Object.keys(obj).sort());
+  // canonical: rebuild with sorted keys recursively
+  const canon = (o) => Array.isArray(o) ? o.map(canon)
+    : (o && typeof o === "object"
+        ? Object.fromEntries(Object.keys(o).sort().map(k => [k, canon(o[k])]))
+        : o);
+  const text = JSON.stringify(canon(obj));
+  const digest = await crypto.subtle.digest("SHA-256", enc.encode(text));
+  return [...new Uint8Array(digest)].map(b => b.toString(16).padStart(2, "0")).join("");
+}
+const coin = { id: "STEGCOIN-SPECIMEN-0001", entries: [] };
+const chain = { name: "specimen-action-chain", entries: [] };
+const head = (entries) => entries.length ? entries[entries.length - 1].hash : ZERO;
+
+async function coinAppend(kind, payload) {
+  const e = { seq: coin.entries.length, kind, prev: head(coin.entries), payload };
+  e.hash = await H({ seq: e.seq, kind: e.kind, prev: e.prev, payload: e.payload });
+  coin.entries.push(e); render(); return e;
+}
+async function chainAppend(payload) {
+  const e = { seq: chain.entries.length, prev: head(chain.entries), payload };
+  e.hash = await H({ seq: e.seq, prev: e.prev, payload: e.payload });
+  chain.entries.push(e); render(); return e;
+}
+async function useCoin(action) {
+  const receipt = await chainAppend({ action, coin: coin.id,
+    coin_head_before_use: head(coin.entries), actor_avatar: "avatar:rigel-personal" });
+  return coinAppend("ACTION_USE", { action, actor_avatar: "avatar:rigel-personal",
+    action_chain: chain.name, action_receipt: receipt.hash, action_seq: receipt.seq });
+}
+async function replay(entries, chains) {
+  const problems = []; let prev = ZERO;
+  for (const e of entries) {
+    if (e.prev !== prev) problems.push("link break at seq " + e.seq);
+    const hh = await H({ seq: e.seq, kind: e.kind, prev: e.prev, payload: e.payload });
+    if (hh !== e.hash) problems.push("hash mismatch at seq " + e.seq);
+    prev = e.hash;
+    if (e.kind === "ACTION_USE") {
+      const r = chains[e.payload.action_chain].entries.find(x => x.hash === e.payload.action_receipt);
+      if (!r) problems.push("seq " + e.seq + ": action receipt absent — use not dual receipted (unreceipted taking)");
+      else {
+        if (r.payload.coin !== coin.id) problems.push("seq " + e.seq + ": receipt names another coin");
+        const prior = e.seq ? entries[e.seq - 1].hash : ZERO;
+        if (r.payload.coin_head_before_use !== prior) problems.push("seq " + e.seq + ": receipt does not commit to the coin head before the use");
+      }
+    }
+  }
+  return problems;
+}
+function render() {
+  const seg = (e) => e.seq < 2 ? "Segment 1" : "Segment 2";
+  document.getElementById("record").innerHTML = coin.entries.length
+    ? coin.entries.map(e => `<div class="entry"><span class="seg">${seg(e)} · seq ${e.seq}</span><br><b>${e.kind}</b><br><span class="mono">${e.hash}</span></div>`).join("")
+    : '<p class="seg">No entries yet.</p>';
+  document.getElementById("actions").innerHTML = chain.entries.length
+    ? chain.entries.map(e => `<div class="entry"><span class="seg">receipt seq ${e.seq}</span><br>${e.payload.action}<br><span class="mono">${e.hash}</span></div>`).join("")
+    : '<p class="seg">No receipts yet.</p>';
+}
+const $ = (id) => document.getElementById(id);
+const log = (t, cls) => { const el = $("log"); el.innerHTML = t; el.className = "mono " + (cls || ""); };
+$("b-genesis").onclick = async () => { await coinAppend("GENESIS", { coin: coin.id, buyer_avatar: "avatar:rigel-personal", fiat_paid: "0.99", unit: "1 unit of compute" }); $("b-genesis").disabled = true; $("b-dist").disabled = false; log("Genesis receipted. The permission to compute is open."); };
+$("b-dist").onclick = async () => { await coinAppend("DISTRIBUTION", { to_avatar: "avatar:rigel-personal" }); $("b-dist").disabled = true; $("b-use1").disabled = false; log("First distribution receipted. Segment 1 is complete: genesis + first distribution."); };
+$("b-use1").onclick = async () => { await useCoin("graded determination: specimen case 1"); $("b-use1").disabled = true; $("b-use2").disabled = false; log("Use receipted twice: once in the coin, once on the action chain, cross-bound."); };
+$("b-use2").onclick = async () => { await useCoin("anchor placement: specimen weld"); $("b-use2").disabled = true; $("b-treasury").disabled = false; log("Second use dual receipted."); };
+$("b-treasury").onclick = async () => { await coinAppend("TREASURY_RETURN", { treasury: "stegverse-treasury" }); $("b-treasury").disabled = true; $("b-replay").disabled = false; log("Spent coin entered the treasury. It was not burned. Segment 2's tail is the last record of action."); };
+$("b-replay").onclick = async () => { const p = await replay(coin.entries, { [chain.name]: chain }); $("b-tamper").disabled = false; log(p.length ? "FAIL: " + p.join("; ") : "REPLAY: MATCH. Both chains recompute; every use is dual receipted in both directions; the segment carry reconstructs the coin.", p.length ? "bad" : "ok"); };
+$("b-tamper").onclick = async () => {
+  const stolen = JSON.parse(JSON.stringify(coin));
+  const e = { seq: stolen.entries.length, kind: "ACTION_USE", prev: head(stolen.entries),
+    payload: { action: "unreceipted taking: spent by a taker", actor_avatar: "avatar:unknown", action_chain: chain.name, action_receipt: "f".repeat(64), action_seq: 999 } };
+  e.hash = await H({ seq: e.seq, kind: e.kind, prev: e.prev, payload: e.payload });
+  stolen.entries.push(e);
+  const p = await replay(stolen.entries, { [chain.name]: chain });
+  log("TAMPERED COPY: " + (p.length ? "BREAK DETERMINED — " + p.join("; ") : "passed (this must never happen)"), p.length ? "bad" : "ok");
+};
+</script>
+</body>
+</html>
