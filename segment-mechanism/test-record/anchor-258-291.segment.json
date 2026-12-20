@@ -1,0 +1,1503 @@
+{
+  "schema": "stegverse.segment-mechanism/v1",
+  "leading_edge": {
+    "entry": {
+      "seq": 258,
+      "prev": "49d8be412ce5b97da7beb098bf91db9b6909b8be2c3613554a7dcdb7571de03c",
+      "hash": "d42a02c5ea6f7bbfe5f5d49c2e2c2e5945aea10a524b1d128473d42be370edcd",
+      "payload": {
+        "digest": "b7a61c94f50fcf196f97390331163bcd2ec21515c17e93a40314a39d57381fb1",
+        "label": "W13-C-CHILD",
+        "issued_at": "2026-12-17T16:39:53Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "ABSENT_NO_REFERENT",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_FORK",
+        "fork": {
+          "form": "governed",
+          "segment_count": 6,
+          "segments": [
+            {
+              "segment_id": "w13c-not_allow",
+              "disposition": "NOT_ALLOW",
+              "declared_span": 1,
+              "depth": 2,
+              "key_id": "108d938e1c79a131",
+              "commitment": "d3e5b8417d380a065f9ec153efe06ad9353527d5d9678ef32c19ca457fcc1d54"
+            },
+            {
+              "segment_id": "w13c-allow",
+              "disposition": "ALLOW",
+              "declared_span": 2,
+              "depth": 3,
+              "key_id": "19b277f53934bad0",
+              "commitment": "1da3e97afa05f9a24e2ac9c553750c409683aac5e66ead856626d238f8599e53"
+            },
+            {
+              "segment_id": "w13c-not_deny",
+              "disposition": "NOT_DENY",
+              "declared_span": 1,
+              "depth": 2,
+              "key_id": "ff9a4ddc80fa85d1",
+              "commitment": "34f3531d9cfc01f1e291491f91ba615ab404251350c4bafdf7f2c3220c431f66"
+            },
+            {
+              "segment_id": "w13c-deny",
+              "disposition": "DENY",
+              "declared_span": 2,
+              "depth": 3,
+              "key_id": "0e0bb9b62e8ebb21",
+              "commitment": "c0cc6ca704d0d951a8fb4fb96f0edd6caeb8d83f1b117ef36a81e2bf0caf2077"
+            },
+            {
+              "segment_id": "w13c-nonce",
+              "disposition": "NONCE",
+              "declared_span": 3,
+              "depth": 4,
+              "key_id": "7d146c272acb4680",
+              "commitment": "383c33fd098e1f50b04fe51ad9b15bf8cff6b3c2918eb13483f70dfb45da17f3"
+            },
+            {
+              "segment_id": "w13c-fail_closed",
+              "disposition": "FAIL_CLOSED",
+              "declared_span": 2,
+              "depth": 3,
+              "key_id": "7dafdd91c151027a",
+              "commitment": "b7ad2c9ba6c0fe76073f94dd7ad1f3935ce36be05506fbb5e1d06e33793805d5"
+            }
+          ],
+          "carrier": "w13c-nonce",
+          "solving": "joint",
+          "issuance": "issuer_generated",
+          "sole_instance": true,
+          "governor": "w13c-fail_closed",
+          "budget": 14,
+          "budget_rule": "sum of the five non-governor depths (declared_span + 1), derived from the manifest at generation",
+          "manifest_digest": "b7a61c94f50fcf196f97390331163bcd2ec21515c17e93a40314a39d57381fb1",
+          "package": {
+            "segment_id": "w13c-nonce",
+            "digest": "18f11af37347d7766a79dc19d2f17341aef7050ca29ed52782f44a9951aec8f8"
+          }
+        }
+      }
+    },
+    "hash": "d42a02c5ea6f7bbfe5f5d49c2e2c2e5945aea10a524b1d128473d42be370edcd",
+    "resolution": {
+      "fold": "anchor-seq-prev-payload-sha256",
+      "index_field": "seq",
+      "prev_field": "prev",
+      "algorithm": "SHA-256",
+      "canonical_json": "sorted keys; compact separators; ASCII-escaped UTF-8",
+      "formula": "SHA-256(canonical_json({seq, prev, payload}))"
+    }
+  },
+  "interior": [
+    {
+      "seq": 259,
+      "prev": "d42a02c5ea6f7bbfe5f5d49c2e2c2e5945aea10a524b1d128473d42be370edcd",
+      "hash": "90720cc4d7702c814a603128b3aa71f5a88881a7238b4b705677cf22eced34b9",
+      "payload": {
+        "digest": "dcd725bd46a50c83569178a4bfc2a038a38f9cf07ce81bc0ddabf880cf25a9b1",
+        "label": "w13 composition demo w13c-not_allow",
+        "issued_at": "2026-12-17T16:39:53Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "d42a02c5ea6f7bbfe5f5d49c2e2c2e5945aea10a524b1d128473d42be370edcd",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_CLOSE",
+        "segment": {
+          "segment_id": "w13c-not_allow",
+          "span_first": 1,
+          "span_last": 1,
+          "span_count": 1,
+          "prev_close": "GENESIS_SEGMENT",
+          "purpose": "w13 composition demo w13c-not_allow",
+          "generation_ref": "d42a02c5ea6f7bbfe5f5d49c2e2c2e5945aea10a524b1d128473d42be370edcd"
+        }
+      }
+    },
+    {
+      "seq": 260,
+      "prev": "90720cc4d7702c814a603128b3aa71f5a88881a7238b4b705677cf22eced34b9",
+      "hash": "540058a74774cff7828182fa5a4041ab4e928e9c7b39382e11fc41689c83b862",
+      "payload": {
+        "digest": "660e9815eb35379534978f6d54c1a7ebfcc8be7041d116ee28a6804ddd822640",
+        "label": "w13 composition demo w13c-allow",
+        "issued_at": "2026-12-17T16:39:53Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "d42a02c5ea6f7bbfe5f5d49c2e2c2e5945aea10a524b1d128473d42be370edcd",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_CLOSE",
+        "segment": {
+          "segment_id": "w13c-allow",
+          "span_first": 1,
+          "span_last": 2,
+          "span_count": 2,
+          "prev_close": "GENESIS_SEGMENT",
+          "purpose": "w13 composition demo w13c-allow",
+          "generation_ref": "d42a02c5ea6f7bbfe5f5d49c2e2c2e5945aea10a524b1d128473d42be370edcd"
+        }
+      }
+    },
+    {
+      "seq": 261,
+      "prev": "540058a74774cff7828182fa5a4041ab4e928e9c7b39382e11fc41689c83b862",
+      "hash": "eb3e20da4d5b647012cedb787f45a52934efc05183a4052fc1935f9caa217604",
+      "payload": {
+        "digest": "be4694543b136bc6252cb0ba3cfb75993c9e6223096ff8802edbe599408d2dec",
+        "label": "w13 composition demo w13c-not_deny",
+        "issued_at": "2026-12-17T16:39:53Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "d42a02c5ea6f7bbfe5f5d49c2e2c2e5945aea10a524b1d128473d42be370edcd",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_CLOSE",
+        "segment": {
+          "segment_id": "w13c-not_deny",
+          "span_first": 1,
+          "span_last": 1,
+          "span_count": 1,
+          "prev_close": "GENESIS_SEGMENT",
+          "purpose": "w13 composition demo w13c-not_deny",
+          "generation_ref": "d42a02c5ea6f7bbfe5f5d49c2e2c2e5945aea10a524b1d128473d42be370edcd"
+        }
+      }
+    },
+    {
+      "seq": 262,
+      "prev": "eb3e20da4d5b647012cedb787f45a52934efc05183a4052fc1935f9caa217604",
+      "hash": "d3676cb535b8024f49a331e2aa654994a181ee2fc7f13ac758f65164954bc51f",
+      "payload": {
+        "digest": "6de979f2c07aaf3a2f6a32e2cfd3044ef652c52ee5aa4e1e85bf1184f7f9a8a8",
+        "label": "w13 composition demo w13c-deny",
+        "issued_at": "2026-12-17T16:39:53Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "d42a02c5ea6f7bbfe5f5d49c2e2c2e5945aea10a524b1d128473d42be370edcd",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_CLOSE",
+        "segment": {
+          "segment_id": "w13c-deny",
+          "span_first": 1,
+          "span_last": 2,
+          "span_count": 2,
+          "prev_close": "GENESIS_SEGMENT",
+          "purpose": "w13 composition demo w13c-deny",
+          "generation_ref": "d42a02c5ea6f7bbfe5f5d49c2e2c2e5945aea10a524b1d128473d42be370edcd"
+        }
+      }
+    },
+    {
+      "seq": 263,
+      "prev": "d3676cb535b8024f49a331e2aa654994a181ee2fc7f13ac758f65164954bc51f",
+      "hash": "1d97c0847e8ebaeeca4b9ef1d81e11993d11e4b4bb17885acd9d4f1e24edf6ac",
+      "payload": {
+        "digest": "65cad5253766d635f1f8827e63a2731801b38f2633690bd4f0de20d7e4b0a23a",
+        "label": "w13 composition demo w13c-nonce",
+        "issued_at": "2026-12-17T16:39:53Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "d42a02c5ea6f7bbfe5f5d49c2e2c2e5945aea10a524b1d128473d42be370edcd",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_CLOSE",
+        "segment": {
+          "segment_id": "w13c-nonce",
+          "span_first": 1,
+          "span_last": 3,
+          "span_count": 3,
+          "prev_close": "GENESIS_SEGMENT",
+          "purpose": "w13 composition demo w13c-nonce",
+          "generation_ref": "d42a02c5ea6f7bbfe5f5d49c2e2c2e5945aea10a524b1d128473d42be370edcd"
+        }
+      }
+    },
+    {
+      "seq": 264,
+      "prev": "1d97c0847e8ebaeeca4b9ef1d81e11993d11e4b4bb17885acd9d4f1e24edf6ac",
+      "hash": "8b1ec1fdf079ce07b39476d10cd558b9d3afb34b631210e6641e7924b85714e8",
+      "payload": {
+        "digest": "8edbbca3b2c35464af130921e2fe8a77ce907915da3bc314a90c4dc4a11c7228",
+        "label": "w13 composition demo w13c-fail_closed",
+        "issued_at": "2026-12-17T16:39:53Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "d42a02c5ea6f7bbfe5f5d49c2e2c2e5945aea10a524b1d128473d42be370edcd",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_CLOSE",
+        "segment": {
+          "segment_id": "w13c-fail_closed",
+          "span_first": 1,
+          "span_last": 2,
+          "span_count": 2,
+          "prev_close": "GENESIS_SEGMENT",
+          "purpose": "w13 composition demo w13c-fail_closed",
+          "generation_ref": "d42a02c5ea6f7bbfe5f5d49c2e2c2e5945aea10a524b1d128473d42be370edcd"
+        }
+      }
+    },
+    {
+      "seq": 265,
+      "prev": "8b1ec1fdf079ce07b39476d10cd558b9d3afb34b631210e6641e7924b85714e8",
+      "hash": "a7709398a7aeaf5597ea3ed4209e239b3a208581d53be80195146f7bdca7a3f8",
+      "payload": {
+        "digest": "1b1975f4aecf139410548541694bde4578653f2cb79889991c4fb7e830e4f39a",
+        "label": "W13-C-TERMINAL",
+        "issued_at": "2026-12-17T16:39:53Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "ABSENT_NO_REFERENT",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_REJOIN",
+        "rejoin": {
+          "fork_ref": "d42a02c5ea6f7bbfe5f5d49c2e2c2e5945aea10a524b1d128473d42be370edcd",
+          "closes": [
+            "90720cc4d7702c814a603128b3aa71f5a88881a7238b4b705677cf22eced34b9",
+            "540058a74774cff7828182fa5a4041ab4e928e9c7b39382e11fc41689c83b862",
+            "eb3e20da4d5b647012cedb787f45a52934efc05183a4052fc1935f9caa217604",
+            "d3676cb535b8024f49a331e2aa654994a181ee2fc7f13ac758f65164954bc51f",
+            "1d97c0847e8ebaeeca4b9ef1d81e11993d11e4b4bb17885acd9d4f1e24edf6ac",
+            "8b1ec1fdf079ce07b39476d10cd558b9d3afb34b631210e6641e7924b85714e8"
+          ],
+          "form": "governed",
+          "disposition": "NONCE",
+          "governor": "w13c-fail_closed",
+          "budget": 14,
+          "spend": {
+            "w13c-not_allow": {
+              "required": 2,
+              "spent": 2,
+              "state": "solved"
+            },
+            "w13c-allow": {
+              "required": 3,
+              "spent": 3,
+              "state": "solved"
+            },
+            "w13c-not_deny": {
+              "required": 2,
+              "spent": 2,
+              "state": "solved"
+            },
+            "w13c-deny": {
+              "required": 3,
+              "spent": 3,
+              "state": "solved"
+            },
+            "w13c-nonce": {
+              "required": 4,
+              "spent": 4,
+              "state": "solved"
+            },
+            "w13c-fail_closed": {
+              "required": 3,
+              "spent": 3,
+              "state": "solved",
+              "metered": false
+            }
+          },
+          "dispositions": [
+            {
+              "segment_id": "w13c-not_allow",
+              "disposition": "NOT_ALLOW",
+              "value": "fc0d9c52ac6957d0eeb7cd0f8485a39ab41166e95140be0d97254f79ef83f02e06142267ba670951995088ce1b2b3591595109f6e923224b27cfae7b2b141f75"
+            },
+            {
+              "segment_id": "w13c-allow",
+              "disposition": "ALLOW",
+              "value": "0d093e3632566a858ae7c6b91477face512e7a75f449e870cd8e88d7ad3d7d144062589266ca5f285f07c750522482a45aa3aa79c823cccc0a085303b3e70b61"
+            },
+            {
+              "segment_id": "w13c-not_deny",
+              "disposition": "NOT_DENY",
+              "value": "a224c5f28bfe4950b52dcac8bed2b59c1f31b73ae25fe1014b77f2a3a8f671290943f633c4031914d64fb8fc19fafc3a65f5e34ec61fed30cf1debc1c972c074"
+            },
+            {
+              "segment_id": "w13c-deny",
+              "disposition": "DENY",
+              "value": "2b876ccfd4caaf094f526f45f8f9e9e1b9f8c983651b1efb2ca90376aea9b0b83fc65a43b8d3a1fd347158c3cd25e1dd4c29bf441a196ce2a1648593dd448260"
+            },
+            {
+              "segment_id": "w13c-nonce",
+              "disposition": "NONCE",
+              "value": "f66afc5d28a4582bb795f4241a4ad5b713e11ca09bf1555509f8cea2b56cb1da9a0f1b48c0b0de2191cf8284b236c88d6b1df547b02d71a4aa85b179f4e23112"
+            },
+            {
+              "segment_id": "w13c-fail_closed",
+              "disposition": "FAIL_CLOSED",
+              "value": "bba306310fb77d2e4fa9c9506b946f4d0f39b2537cba8ad4605f0cfc7d77f1bc92e91a78ed99d004f0762e055dc273c4f362037fa3a595993261ce42cec0fe6c"
+            }
+          ],
+          "dissipation": {
+            "event": "simultaneous_solving",
+            "key_ids": [
+              "108d938e1c79a131",
+              "19b277f53934bad0",
+              "ff9a4ddc80fa85d1",
+              "0e0bb9b62e8ebb21",
+              "7d146c272acb4680",
+              "7dafdd91c151027a"
+            ],
+            "dissipated": true
+          },
+          "package": {
+            "segment_id": "w13c-nonce",
+            "digest": "18f11af37347d7766a79dc19d2f17341aef7050ca29ed52782f44a9951aec8f8",
+            "recovered": true
+          }
+        }
+      }
+    },
+    {
+      "seq": 266,
+      "prev": "a7709398a7aeaf5597ea3ed4209e239b3a208581d53be80195146f7bdca7a3f8",
+      "hash": "4ac3def65dee96a33a866872181f618c64443f18a6438c93175a986da767f8ca",
+      "payload": {
+        "digest": "a42d96ce20c2168725486b4778f1c0eec5cc540e790b4e45e868b7f3d6488b6f",
+        "label": "W13-P-PARENT",
+        "issued_at": "2026-12-17T16:39:53Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "ABSENT_NO_REFERENT",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_FORK",
+        "fork": {
+          "form": "governed",
+          "segment_count": 6,
+          "segments": [
+            {
+              "segment_id": "w13p-not_allow",
+              "disposition": "NOT_ALLOW",
+              "declared_span": 1,
+              "depth": 2,
+              "key_id": "8ac56143e38c73fb",
+              "commitment": "a48bce642f7f5b7ad081e2c09d5897babefd7918df872a9a79c9178f48fc1f71"
+            },
+            {
+              "segment_id": "w13p-allow",
+              "disposition": "ALLOW",
+              "declared_span": 2,
+              "depth": 3,
+              "key_id": "65ed53e8f61effe3",
+              "commitment": "94d3b62a1566f2aa71bde74bd5b219a828f209e1993733e6d661f3852e38ecfa"
+            },
+            {
+              "segment_id": "w13p-not_deny",
+              "disposition": "NOT_DENY",
+              "declared_span": 3,
+              "depth": 4,
+              "key_id": "39b59e73628fcb54",
+              "commitment": "2c49e5a0abbb98a6c1fee685effa59e5f6e7b3e7bef979e5a6860a97125c5374"
+            },
+            {
+              "segment_id": "w13p-deny",
+              "disposition": "DENY",
+              "declared_span": 1,
+              "depth": 2,
+              "key_id": "320268028899883e",
+              "commitment": "cd130105618d9249894485f588f8e114ad9f0dec46bf7c25c9e597139de44682"
+            },
+            {
+              "segment_id": "w13p-nonce",
+              "disposition": "NONCE",
+              "declared_span": 16,
+              "depth": 17,
+              "key_id": "b7a61c94f50fcf19",
+              "commitment": "b7a61c94f50fcf196f97390331163bcd2ec21515c17e93a40314a39d57381fb1",
+              "nested": true,
+              "child_manifest_digest": "b7a61c94f50fcf196f97390331163bcd2ec21515c17e93a40314a39d57381fb1",
+              "compose": true
+            },
+            {
+              "segment_id": "w13p-fail_closed",
+              "disposition": "FAIL_CLOSED",
+              "declared_span": 2,
+              "depth": 3,
+              "key_id": "425cbecf552a0e95",
+              "commitment": "b9f2efe5910367468f2727b9673aeaac8e1871f4927b78935ca5bfe0b8429d99"
+            }
+          ],
+          "carrier": "w13p-allow",
+          "solving": "joint",
+          "issuance": "issuer_generated",
+          "sole_instance": true,
+          "governor": "w13p-fail_closed",
+          "budget": 28,
+          "budget_rule": "sum of the five non-governor depths (declared_span + 1), derived from the manifest at generation",
+          "manifest_digest": "a42d96ce20c2168725486b4778f1c0eec5cc540e790b4e45e868b7f3d6488b6f",
+          "package": {
+            "segment_id": "w13p-allow",
+            "digest": "8bf1b4893f045f5e3bcb288d5cafc0d76b94eaa9ee7d757488fb3eb8a5bfd13b"
+          }
+        }
+      }
+    },
+    {
+      "seq": 267,
+      "prev": "4ac3def65dee96a33a866872181f618c64443f18a6438c93175a986da767f8ca",
+      "hash": "dff487d3b8e3efe3977308f946ba80fb4c1f46b2a27172ff42f7ccbe4a4a3b04",
+      "payload": {
+        "digest": "69af2bd71354ebb463e692c926388cc0d105effef9106e5bd074ba5887fcfbb3",
+        "label": "w13 composition demo w13p-not_allow",
+        "issued_at": "2026-12-17T16:39:53Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "4ac3def65dee96a33a866872181f618c64443f18a6438c93175a986da767f8ca",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_CLOSE",
+        "segment": {
+          "segment_id": "w13p-not_allow",
+          "span_first": 1,
+          "span_last": 1,
+          "span_count": 1,
+          "prev_close": "GENESIS_SEGMENT",
+          "purpose": "w13 composition demo w13p-not_allow",
+          "generation_ref": "4ac3def65dee96a33a866872181f618c64443f18a6438c93175a986da767f8ca"
+        }
+      }
+    },
+    {
+      "seq": 268,
+      "prev": "dff487d3b8e3efe3977308f946ba80fb4c1f46b2a27172ff42f7ccbe4a4a3b04",
+      "hash": "da887fef7066042d7f0cda5208cd30fcdce70d698c2e0e67d00cadb5e9df8fd3",
+      "payload": {
+        "digest": "38a88fffc8acb32395dd069f180570ab5ed0201e37c661d3bd473262a2cdaf45",
+        "label": "w13 composition demo w13p-allow",
+        "issued_at": "2026-12-17T16:39:53Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "4ac3def65dee96a33a866872181f618c64443f18a6438c93175a986da767f8ca",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_CLOSE",
+        "segment": {
+          "segment_id": "w13p-allow",
+          "span_first": 1,
+          "span_last": 2,
+          "span_count": 2,
+          "prev_close": "GENESIS_SEGMENT",
+          "purpose": "w13 composition demo w13p-allow",
+          "generation_ref": "4ac3def65dee96a33a866872181f618c64443f18a6438c93175a986da767f8ca"
+        }
+      }
+    },
+    {
+      "seq": 269,
+      "prev": "da887fef7066042d7f0cda5208cd30fcdce70d698c2e0e67d00cadb5e9df8fd3",
+      "hash": "f576ebcd50590763f091e6439804e33df7a8d07de8c9085ac7aaa13b3a24cd71",
+      "payload": {
+        "digest": "e572d23bb602a13ceaa00874a0c1082ab3b020f1f7c963fe77a7624acd42b8c6",
+        "label": "w13 composition demo w13p-not_deny",
+        "issued_at": "2026-12-17T16:39:53Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "4ac3def65dee96a33a866872181f618c64443f18a6438c93175a986da767f8ca",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_CLOSE",
+        "segment": {
+          "segment_id": "w13p-not_deny",
+          "span_first": 1,
+          "span_last": 3,
+          "span_count": 3,
+          "prev_close": "GENESIS_SEGMENT",
+          "purpose": "w13 composition demo w13p-not_deny",
+          "generation_ref": "4ac3def65dee96a33a866872181f618c64443f18a6438c93175a986da767f8ca"
+        }
+      }
+    },
+    {
+      "seq": 270,
+      "prev": "f576ebcd50590763f091e6439804e33df7a8d07de8c9085ac7aaa13b3a24cd71",
+      "hash": "fc8da71e6b3b9d5bbbfb51aa6f64664638bcf9ab80c769ff255d56abd3804048",
+      "payload": {
+        "digest": "74350df4c6813e9b8653bf76cb040838b7c194aa6d7a905ddc1c642b500216b5",
+        "label": "w13 composition demo w13p-deny",
+        "issued_at": "2026-12-17T16:39:53Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "4ac3def65dee96a33a866872181f618c64443f18a6438c93175a986da767f8ca",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_CLOSE",
+        "segment": {
+          "segment_id": "w13p-deny",
+          "span_first": 1,
+          "span_last": 1,
+          "span_count": 1,
+          "prev_close": "GENESIS_SEGMENT",
+          "purpose": "w13 composition demo w13p-deny",
+          "generation_ref": "4ac3def65dee96a33a866872181f618c64443f18a6438c93175a986da767f8ca"
+        }
+      }
+    },
+    {
+      "seq": 271,
+      "prev": "fc8da71e6b3b9d5bbbfb51aa6f64664638bcf9ab80c769ff255d56abd3804048",
+      "hash": "2f95895e90d381542e6cddf683efbca1912a71d965bac747585c10b8de5ab28f",
+      "payload": {
+        "digest": "e381975175903695416b2960b86b7bd199d60190fb51ecc1a8a682d5cc7c6dfc",
+        "label": "w13 composition demo w13p-nonce",
+        "issued_at": "2026-12-17T16:39:54Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "4ac3def65dee96a33a866872181f618c64443f18a6438c93175a986da767f8ca",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_CLOSE",
+        "segment": {
+          "segment_id": "w13p-nonce",
+          "span_first": 1,
+          "span_last": 16,
+          "span_count": 16,
+          "prev_close": "GENESIS_SEGMENT",
+          "purpose": "w13 composition demo w13p-nonce",
+          "generation_ref": "4ac3def65dee96a33a866872181f618c64443f18a6438c93175a986da767f8ca"
+        }
+      }
+    },
+    {
+      "seq": 272,
+      "prev": "2f95895e90d381542e6cddf683efbca1912a71d965bac747585c10b8de5ab28f",
+      "hash": "c6187e05e915a756da6ca1f4f74d6a1b98723701f90879501f91d9c7186da966",
+      "payload": {
+        "digest": "c88968e1b6506f0be63601d11f9ac746e535adb01ec23690aa8b0763d9659457",
+        "label": "w13 composition demo w13p-fail_closed",
+        "issued_at": "2026-12-17T16:39:54Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "4ac3def65dee96a33a866872181f618c64443f18a6438c93175a986da767f8ca",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_CLOSE",
+        "segment": {
+          "segment_id": "w13p-fail_closed",
+          "span_first": 1,
+          "span_last": 2,
+          "span_count": 2,
+          "prev_close": "GENESIS_SEGMENT",
+          "purpose": "w13 composition demo w13p-fail_closed",
+          "generation_ref": "4ac3def65dee96a33a866872181f618c64443f18a6438c93175a986da767f8ca"
+        }
+      }
+    },
+    {
+      "seq": 273,
+      "prev": "c6187e05e915a756da6ca1f4f74d6a1b98723701f90879501f91d9c7186da966",
+      "hash": "9909fb7307ca2ac1e6de5e233c4e836ea77238afec4229d845a8579fd52883c4",
+      "payload": {
+        "digest": "17b1ec435398b608dfe4bdf22d858ca3d5ccc3266c2005270ae6c4698d88fd10",
+        "label": "W13-P-TERMINAL",
+        "issued_at": "2026-12-17T16:39:54Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "ABSENT_NO_REFERENT",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_REJOIN",
+        "rejoin": {
+          "fork_ref": "4ac3def65dee96a33a866872181f618c64443f18a6438c93175a986da767f8ca",
+          "closes": [
+            "dff487d3b8e3efe3977308f946ba80fb4c1f46b2a27172ff42f7ccbe4a4a3b04",
+            "da887fef7066042d7f0cda5208cd30fcdce70d698c2e0e67d00cadb5e9df8fd3",
+            "f576ebcd50590763f091e6439804e33df7a8d07de8c9085ac7aaa13b3a24cd71",
+            "fc8da71e6b3b9d5bbbfb51aa6f64664638bcf9ab80c769ff255d56abd3804048",
+            "2f95895e90d381542e6cddf683efbca1912a71d965bac747585c10b8de5ab28f",
+            "c6187e05e915a756da6ca1f4f74d6a1b98723701f90879501f91d9c7186da966"
+          ],
+          "form": "governed",
+          "disposition": "ALLOW",
+          "governor": "w13p-fail_closed",
+          "budget": 28,
+          "spend": {
+            "w13p-not_allow": {
+              "required": 2,
+              "spent": 2,
+              "state": "solved"
+            },
+            "w13p-allow": {
+              "required": 3,
+              "spent": 3,
+              "state": "solved"
+            },
+            "w13p-not_deny": {
+              "required": 4,
+              "spent": 4,
+              "state": "solved"
+            },
+            "w13p-deny": {
+              "required": 2,
+              "spent": 2,
+              "state": "solved"
+            },
+            "w13p-nonce": {
+              "required": 17,
+              "spent": 17,
+              "state": "solved",
+              "child_terminal": "a7709398a7aeaf5597ea3ed4209e239b3a208581d53be80195146f7bdca7a3f8"
+            },
+            "w13p-fail_closed": {
+              "required": 3,
+              "spent": 3,
+              "state": "solved",
+              "metered": false
+            }
+          },
+          "dispositions": [
+            {
+              "segment_id": "w13p-not_allow",
+              "disposition": "NOT_ALLOW",
+              "value": "d67468948d2e031caeb45537b702c28993bfa8028e614e84b9fb254fdb6b6b25d4516ddd1c6b58b616674b42fe13b7e11811ae8c8cfded7e0b308d15d172f2c7"
+            },
+            {
+              "segment_id": "w13p-allow",
+              "disposition": "ALLOW",
+              "value": "843b439d87a8116aea72d375ffdc74356c5921d989a05afb9a2f77dabd9364c63128fa822ee1e354aff81aba0c7cd31a7aab79bad10ba287a931afbf6f66dc8c"
+            },
+            {
+              "segment_id": "w13p-not_deny",
+              "disposition": "NOT_DENY",
+              "value": "b173083a4137b10df46a6e19a657ca3457ffa46ea8919f6424913b13d9869b9ebab1499809e7632862ddcd24f88d1537ecc72f2561f361d48103dd373969727a"
+            },
+            {
+              "segment_id": "w13p-deny",
+              "disposition": "DENY",
+              "value": "cc14fba591e90e2a77f73b7a94c129ee1a48d622072f90ac2d771e1401fbcd6035aeea034c0e7e2f219f2da0d03ba8e8f769cec06eab900c4e2fbdaa7509a05c"
+            },
+            {
+              "segment_id": "w13p-nonce",
+              "disposition": "NONCE",
+              "value": "1b1975f4aecf139410548541694bde4578653f2cb79889991c4fb7e830e4f39a"
+            },
+            {
+              "segment_id": "w13p-fail_closed",
+              "disposition": "FAIL_CLOSED",
+              "value": "3ca455e06053d4d13186dba105275564a9aa23044943727b829bd6f8f9a5ccf53e46d00a24a198a67b80c1a9d70580265d82f10592a32d42dfd0178c3959b109"
+            }
+          ],
+          "dissipation": {
+            "event": "simultaneous_solving",
+            "key_ids": [
+              "8ac56143e38c73fb",
+              "65ed53e8f61effe3",
+              "39b59e73628fcb54",
+              "320268028899883e",
+              "b7a61c94f50fcf19",
+              "425cbecf552a0e95"
+            ],
+            "dissipated": true
+          },
+          "package": {
+            "segment_id": "w13p-allow",
+            "digest": "8bf1b4893f045f5e3bcb288d5cafc0d76b94eaa9ee7d757488fb3eb8a5bfd13b",
+            "recovered": true
+          }
+        }
+      }
+    },
+    {
+      "seq": 274,
+      "prev": "9909fb7307ca2ac1e6de5e233c4e836ea77238afec4229d845a8579fd52883c4",
+      "hash": "3e076af72d835c75e074f104322ff87a180ddd88e56a800be40095278d79fe71",
+      "payload": {
+        "digest": "b923d972a6df6a1424287f345f3e144796d4ae09401d616ec7c6898b4185dcc1",
+        "label": "W13-P-COMPOSITION",
+        "issued_at": "2026-12-17T16:39:54Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "ABSENT_NO_REFERENT",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "PACKAGE_COMPOSITION",
+        "composition": {
+          "fork_ref": "4ac3def65dee96a33a866872181f618c64443f18a6438c93175a986da767f8ca",
+          "terminal_ref": "9909fb7307ca2ac1e6de5e233c4e836ea77238afec4229d845a8579fd52883c4",
+          "own_package_digest": "8bf1b4893f045f5e3bcb288d5cafc0d76b94eaa9ee7d757488fb3eb8a5bfd13b",
+          "contributions": [
+            {
+              "segment_id": "w13p-nonce",
+              "child_fork_ref": "d42a02c5ea6f7bbfe5f5d49c2e2c2e5945aea10a524b1d128473d42be370edcd",
+              "child_terminal": "a7709398a7aeaf5597ea3ed4209e239b3a208581d53be80195146f7bdca7a3f8",
+              "package_digest": "18f11af37347d7766a79dc19d2f17341aef7050ca29ed52782f44a9951aec8f8",
+              "effective_digest": "18f11af37347d7766a79dc19d2f17341aef7050ca29ed52782f44a9951aec8f8",
+              "composition_ref": null
+            }
+          ],
+          "composed_package_digest": "b39aa3c153b391ca34e76d65b84f1b5afd70bece0fbd77ce18199cbd2c558e0f"
+        }
+      }
+    },
+    {
+      "seq": 275,
+      "prev": "3e076af72d835c75e074f104322ff87a180ddd88e56a800be40095278d79fe71",
+      "hash": "e4ca7dc1d1c152a1a1985b11735404e8073e72152926b31284f9b84faedc840d",
+      "payload": {
+        "digest": "f0fe6b1f01f5125ff8fc91d868e6b15e6662e71e34e766fa96620fd33ab445d9",
+        "label": "W13-F-CHILD",
+        "issued_at": "2026-12-17T16:39:54Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "ABSENT_NO_REFERENT",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_FORK",
+        "fork": {
+          "form": "governed",
+          "segment_count": 6,
+          "segments": [
+            {
+              "segment_id": "w13f-not_allow",
+              "disposition": "NOT_ALLOW",
+              "declared_span": 2,
+              "depth": 3,
+              "key_id": "109dff7a60e79930",
+              "commitment": "e4d8030ceb7159e12d60eb3b68ee8428130d69d27da65e2375fb58e3b640224e"
+            },
+            {
+              "segment_id": "w13f-allow",
+              "disposition": "ALLOW",
+              "declared_span": 1,
+              "depth": 2,
+              "key_id": "b84f0cf943adb3c9",
+              "commitment": "62de276abd86f148060cafb5cdaeb1036f25c9f7b2c1dc5085d77387da43b88a"
+            },
+            {
+              "segment_id": "w13f-not_deny",
+              "disposition": "NOT_DENY",
+              "declared_span": 2,
+              "depth": 3,
+              "key_id": "00b19c5c684a6d03",
+              "commitment": "fd03d59a6154a6d37d9df9cedbbcc7bcb33e8f09f85d7aebb0f884c03bf04f5c"
+            },
+            {
+              "segment_id": "w13f-deny",
+              "disposition": "DENY",
+              "declared_span": 16,
+              "depth": 17,
+              "key_id": "68f73640980ad802",
+              "commitment": "be7e9790e2fb803112cac5a75e9c91ad2b19645bddc2bcd37fc0f3ecfbc53e09"
+            },
+            {
+              "segment_id": "w13f-nonce",
+              "disposition": "NONCE",
+              "declared_span": 1,
+              "depth": 2,
+              "key_id": "38dce6ab14a68059",
+              "commitment": "8d58d7f29b80e7d27a38add8ee2f3fb11706a965757d7d60936feb865f530a35"
+            },
+            {
+              "segment_id": "w13f-fail_closed",
+              "disposition": "FAIL_CLOSED",
+              "declared_span": 3,
+              "depth": 4,
+              "key_id": "c7812c19c621ea0a",
+              "commitment": "c9b327f9795be2ee050a164e1e5974c832ad35e25523837d00a60c5565ec8b61"
+            }
+          ],
+          "carrier": "w13f-nonce",
+          "solving": "joint",
+          "issuance": "issuer_generated",
+          "sole_instance": true,
+          "governor": "w13f-fail_closed",
+          "budget": 27,
+          "budget_rule": "sum of the five non-governor depths (declared_span + 1), derived from the manifest at generation",
+          "manifest_digest": "f0fe6b1f01f5125ff8fc91d868e6b15e6662e71e34e766fa96620fd33ab445d9",
+          "package": {
+            "segment_id": "w13f-nonce",
+            "digest": "0c39919d4e46fb23e84564e333a117cec9a1e6bb13d8d6c9f0b8cce55b45aa4c"
+          }
+        }
+      }
+    },
+    {
+      "seq": 276,
+      "prev": "e4ca7dc1d1c152a1a1985b11735404e8073e72152926b31284f9b84faedc840d",
+      "hash": "7697d372ce4dd988ec18f1d3f7aa6725041296900b9948d090b3bdc7fc281406",
+      "payload": {
+        "digest": "999e07ba257a5253c10bccd18a57b81ab1770fb319d54a9ce36025d057076217",
+        "label": "w13 composition demo w13f-not_allow",
+        "issued_at": "2026-12-17T16:39:54Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "e4ca7dc1d1c152a1a1985b11735404e8073e72152926b31284f9b84faedc840d",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_CLOSE",
+        "segment": {
+          "segment_id": "w13f-not_allow",
+          "span_first": 1,
+          "span_last": 2,
+          "span_count": 2,
+          "prev_close": "GENESIS_SEGMENT",
+          "purpose": "w13 composition demo w13f-not_allow",
+          "generation_ref": "e4ca7dc1d1c152a1a1985b11735404e8073e72152926b31284f9b84faedc840d"
+        }
+      }
+    },
+    {
+      "seq": 277,
+      "prev": "7697d372ce4dd988ec18f1d3f7aa6725041296900b9948d090b3bdc7fc281406",
+      "hash": "af22563514642b7cf5a303452793105365f13b60d43fd5020d5e5530ebbec00e",
+      "payload": {
+        "digest": "ea1ac95fdc03df06b0a3adcc077d006da68318e15282277aa3807c8bdc70e659",
+        "label": "w13 composition demo w13f-allow",
+        "issued_at": "2026-12-17T16:39:54Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "e4ca7dc1d1c152a1a1985b11735404e8073e72152926b31284f9b84faedc840d",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_CLOSE",
+        "segment": {
+          "segment_id": "w13f-allow",
+          "span_first": 1,
+          "span_last": 1,
+          "span_count": 1,
+          "prev_close": "GENESIS_SEGMENT",
+          "purpose": "w13 composition demo w13f-allow",
+          "generation_ref": "e4ca7dc1d1c152a1a1985b11735404e8073e72152926b31284f9b84faedc840d"
+        }
+      }
+    },
+    {
+      "seq": 278,
+      "prev": "af22563514642b7cf5a303452793105365f13b60d43fd5020d5e5530ebbec00e",
+      "hash": "cb313ac1c75024eb480f691ec14b143cc000d2cda06f2bfa9a9312e65bb3661e",
+      "payload": {
+        "digest": "8ca2b98109eccc53cacedfed3bdb7e6c38f00f151ba10a165fdb8671f94d35c7",
+        "label": "w13 composition demo w13f-not_deny",
+        "issued_at": "2026-12-17T16:39:54Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "e4ca7dc1d1c152a1a1985b11735404e8073e72152926b31284f9b84faedc840d",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_CLOSE",
+        "segment": {
+          "segment_id": "w13f-not_deny",
+          "span_first": 1,
+          "span_last": 9,
+          "span_count": 9,
+          "prev_close": "GENESIS_SEGMENT",
+          "purpose": "w13 composition demo w13f-not_deny",
+          "generation_ref": "e4ca7dc1d1c152a1a1985b11735404e8073e72152926b31284f9b84faedc840d"
+        }
+      }
+    },
+    {
+      "seq": 279,
+      "prev": "cb313ac1c75024eb480f691ec14b143cc000d2cda06f2bfa9a9312e65bb3661e",
+      "hash": "65dcd0c214b544e95492f220d89ceae983816d0777726a9df014387c5bdb1023",
+      "payload": {
+        "digest": "0fb33e459e5e741c9f32da37a42b66c3e9823dfa18bc8c8f6686626515df78af",
+        "label": "w13 composition demo w13f-deny",
+        "issued_at": "2026-12-17T16:39:54Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "e4ca7dc1d1c152a1a1985b11735404e8073e72152926b31284f9b84faedc840d",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_CLOSE",
+        "segment": {
+          "segment_id": "w13f-deny",
+          "span_first": 1,
+          "span_last": 16,
+          "span_count": 16,
+          "prev_close": "GENESIS_SEGMENT",
+          "purpose": "w13 composition demo w13f-deny",
+          "generation_ref": "e4ca7dc1d1c152a1a1985b11735404e8073e72152926b31284f9b84faedc840d"
+        }
+      }
+    },
+    {
+      "seq": 280,
+      "prev": "65dcd0c214b544e95492f220d89ceae983816d0777726a9df014387c5bdb1023",
+      "hash": "2d69809be041094eb6b0296aac08d3d602b7228ec4a5a864fa7deb7119de1df9",
+      "payload": {
+        "digest": "f82ca123dfc77b1373f0dfe8d3a1ca9006ed7d68f83eb6cc4151953d8dceea7d",
+        "label": "w13 composition demo w13f-nonce",
+        "issued_at": "2026-12-17T16:39:54Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "e4ca7dc1d1c152a1a1985b11735404e8073e72152926b31284f9b84faedc840d",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_CLOSE",
+        "segment": {
+          "segment_id": "w13f-nonce",
+          "span_first": 1,
+          "span_last": 1,
+          "span_count": 1,
+          "prev_close": "GENESIS_SEGMENT",
+          "purpose": "w13 composition demo w13f-nonce",
+          "generation_ref": "e4ca7dc1d1c152a1a1985b11735404e8073e72152926b31284f9b84faedc840d"
+        }
+      }
+    },
+    {
+      "seq": 281,
+      "prev": "2d69809be041094eb6b0296aac08d3d602b7228ec4a5a864fa7deb7119de1df9",
+      "hash": "d81934db1ffcfec31ea3a24264d531b809c207147721105afbaa99840ecd25cf",
+      "payload": {
+        "digest": "31e5329db0904e4a319dd18721fd4894a06ecfd6ce8f976d2716998494b49930",
+        "label": "w13 composition demo w13f-fail_closed",
+        "issued_at": "2026-12-17T16:39:54Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "e4ca7dc1d1c152a1a1985b11735404e8073e72152926b31284f9b84faedc840d",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_CLOSE",
+        "segment": {
+          "segment_id": "w13f-fail_closed",
+          "span_first": 1,
+          "span_last": 3,
+          "span_count": 3,
+          "prev_close": "GENESIS_SEGMENT",
+          "purpose": "w13 composition demo w13f-fail_closed",
+          "generation_ref": "e4ca7dc1d1c152a1a1985b11735404e8073e72152926b31284f9b84faedc840d"
+        }
+      }
+    },
+    {
+      "seq": 282,
+      "prev": "d81934db1ffcfec31ea3a24264d531b809c207147721105afbaa99840ecd25cf",
+      "hash": "4651afdf6bfe055713d4266bfe34883f15cabd86e70a84893587798e41f500b9",
+      "payload": {
+        "digest": "aa196999289df22be25f8d283633b47928cff981f26bd40a2b22741c6f4c2a30",
+        "label": "W13-F-TERMINAL",
+        "issued_at": "2026-12-17T16:39:54Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "ABSENT_NO_REFERENT",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_REJOIN",
+        "rejoin": {
+          "fork_ref": "e4ca7dc1d1c152a1a1985b11735404e8073e72152926b31284f9b84faedc840d",
+          "closes": [
+            "7697d372ce4dd988ec18f1d3f7aa6725041296900b9948d090b3bdc7fc281406",
+            "af22563514642b7cf5a303452793105365f13b60d43fd5020d5e5530ebbec00e",
+            "cb313ac1c75024eb480f691ec14b143cc000d2cda06f2bfa9a9312e65bb3661e",
+            "65dcd0c214b544e95492f220d89ceae983816d0777726a9df014387c5bdb1023",
+            "2d69809be041094eb6b0296aac08d3d602b7228ec4a5a864fa7deb7119de1df9",
+            "d81934db1ffcfec31ea3a24264d531b809c207147721105afbaa99840ecd25cf"
+          ],
+          "form": "governed",
+          "disposition": "FAIL_CLOSED",
+          "governor": "w13f-fail_closed",
+          "budget": 27,
+          "required_total": 34,
+          "spend": {
+            "w13f-not_allow": {
+              "required": 3,
+              "spent": 3,
+              "state": "solved"
+            },
+            "w13f-allow": {
+              "required": 2,
+              "spent": 2,
+              "state": "solved"
+            },
+            "w13f-not_deny": {
+              "required": 10,
+              "spent": 10,
+              "state": "solved"
+            },
+            "w13f-deny": {
+              "required": 17,
+              "spent": 12,
+              "state": "incomplete_at_exhaustion"
+            },
+            "w13f-nonce": {
+              "required": 2,
+              "spent": 0,
+              "state": "not_reached"
+            }
+          },
+          "unsolved_segment": "w13f-deny",
+          "dissipation": {
+            "event": "simultaneous_solving",
+            "key_ids": [
+              "109dff7a60e79930",
+              "b84f0cf943adb3c9",
+              "00b19c5c684a6d03",
+              "68f73640980ad802",
+              "38dce6ab14a68059",
+              "c7812c19c621ea0a"
+            ],
+            "dissipated": true
+          },
+          "package": {
+            "segment_id": "w13f-nonce",
+            "recovered": false
+          }
+        }
+      }
+    },
+    {
+      "seq": 283,
+      "prev": "4651afdf6bfe055713d4266bfe34883f15cabd86e70a84893587798e41f500b9",
+      "hash": "03053bfd86a8c79b162a6dea0c3dc82761e9a8d6b54c8a3622b794ea73856058",
+      "payload": {
+        "digest": "1c83b53bd073df5719f365b02b94ad8efc52f96b725b68a23cf56b156a1cbfd9",
+        "label": "W13-PF-PARENT",
+        "issued_at": "2026-12-17T16:39:54Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "ABSENT_NO_REFERENT",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_FORK",
+        "fork": {
+          "form": "governed",
+          "segment_count": 6,
+          "segments": [
+            {
+              "segment_id": "w13pf-not_allow",
+              "disposition": "NOT_ALLOW",
+              "declared_span": 1,
+              "depth": 2,
+              "key_id": "dce0ce7efe49c9c1",
+              "commitment": "9217b7e8f85a12cdc866b8370761859bc233e5e76e2330ce84a9e3e6bd4ccb31"
+            },
+            {
+              "segment_id": "w13pf-allow",
+              "disposition": "ALLOW",
+              "declared_span": 2,
+              "depth": 3,
+              "key_id": "dae63bdf56c62a79",
+              "commitment": "47b912dc626e55e176da56044da4678823154ff9cb0176f04cb8d88ada825e84"
+            },
+            {
+              "segment_id": "w13pf-not_deny",
+              "disposition": "NOT_DENY",
+              "declared_span": 3,
+              "depth": 4,
+              "key_id": "17b66b28b6c43bd2",
+              "commitment": "746418ae648311494d90695fbb0f55c1a5b40fe8686b746ddb7e66911ad55336"
+            },
+            {
+              "segment_id": "w13pf-deny",
+              "disposition": "DENY",
+              "declared_span": 1,
+              "depth": 2,
+              "key_id": "453ab3ded64bd671",
+              "commitment": "ce39b88352b275dd985c0063498b684e4c21c2adc29a9c0bfb6a2880970bea97"
+            },
+            {
+              "segment_id": "w13pf-nonce",
+              "disposition": "NONCE",
+              "declared_span": 30,
+              "depth": 31,
+              "key_id": "f0fe6b1f01f5125f",
+              "commitment": "f0fe6b1f01f5125ff8fc91d868e6b15e6662e71e34e766fa96620fd33ab445d9",
+              "nested": true,
+              "child_manifest_digest": "f0fe6b1f01f5125ff8fc91d868e6b15e6662e71e34e766fa96620fd33ab445d9",
+              "compose": true
+            },
+            {
+              "segment_id": "w13pf-fail_closed",
+              "disposition": "FAIL_CLOSED",
+              "declared_span": 2,
+              "depth": 3,
+              "key_id": "b6377637ba0eb913",
+              "commitment": "d2ee96cdaf82556d639a05ffe35c617abbc76ba6c3f731a20fded0da280d20df"
+            }
+          ],
+          "carrier": "w13pf-allow",
+          "solving": "joint",
+          "issuance": "issuer_generated",
+          "sole_instance": true,
+          "governor": "w13pf-fail_closed",
+          "budget": 42,
+          "budget_rule": "sum of the five non-governor depths (declared_span + 1), derived from the manifest at generation",
+          "manifest_digest": "1c83b53bd073df5719f365b02b94ad8efc52f96b725b68a23cf56b156a1cbfd9",
+          "package": {
+            "segment_id": "w13pf-allow",
+            "digest": "a7e643dd4bf178abb51a8b8d1cd7c5a7292184588b753ac73533d954b17ef581"
+          }
+        }
+      }
+    },
+    {
+      "seq": 284,
+      "prev": "03053bfd86a8c79b162a6dea0c3dc82761e9a8d6b54c8a3622b794ea73856058",
+      "hash": "983040da97bcda1d23358d999bb895e6ebab637224234655c7425194a7cf3411",
+      "payload": {
+        "digest": "16dbec49d9eede4c74fd017223318d5ae73e76dc088991a048817e842e84c175",
+        "label": "w13 composition demo w13pf-not_allow",
+        "issued_at": "2026-12-17T16:39:54Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "03053bfd86a8c79b162a6dea0c3dc82761e9a8d6b54c8a3622b794ea73856058",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_CLOSE",
+        "segment": {
+          "segment_id": "w13pf-not_allow",
+          "span_first": 1,
+          "span_last": 1,
+          "span_count": 1,
+          "prev_close": "GENESIS_SEGMENT",
+          "purpose": "w13 composition demo w13pf-not_allow",
+          "generation_ref": "03053bfd86a8c79b162a6dea0c3dc82761e9a8d6b54c8a3622b794ea73856058"
+        }
+      }
+    },
+    {
+      "seq": 285,
+      "prev": "983040da97bcda1d23358d999bb895e6ebab637224234655c7425194a7cf3411",
+      "hash": "f7a6566e86942b1e5987b8298aeae65ce31d8c30607e5546d3dbc0368b7156ff",
+      "payload": {
+        "digest": "81c86604c01104f732b55e833fc19eb4d4b9740b42e1b03c9bad7b121f28d96b",
+        "label": "w13 composition demo w13pf-allow",
+        "issued_at": "2026-12-17T16:39:54Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "03053bfd86a8c79b162a6dea0c3dc82761e9a8d6b54c8a3622b794ea73856058",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_CLOSE",
+        "segment": {
+          "segment_id": "w13pf-allow",
+          "span_first": 1,
+          "span_last": 2,
+          "span_count": 2,
+          "prev_close": "GENESIS_SEGMENT",
+          "purpose": "w13 composition demo w13pf-allow",
+          "generation_ref": "03053bfd86a8c79b162a6dea0c3dc82761e9a8d6b54c8a3622b794ea73856058"
+        }
+      }
+    },
+    {
+      "seq": 286,
+      "prev": "f7a6566e86942b1e5987b8298aeae65ce31d8c30607e5546d3dbc0368b7156ff",
+      "hash": "a266a8e0e41150ab4829b97e0958f69e9fb37bc4eb80ea2411cbb1d2a513cc01",
+      "payload": {
+        "digest": "d452e4be3f0c8bb38a512beb14887cdf52f71057708c6ccf90529efc236e9b97",
+        "label": "w13 composition demo w13pf-not_deny",
+        "issued_at": "2026-12-17T16:39:54Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "03053bfd86a8c79b162a6dea0c3dc82761e9a8d6b54c8a3622b794ea73856058",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_CLOSE",
+        "segment": {
+          "segment_id": "w13pf-not_deny",
+          "span_first": 1,
+          "span_last": 3,
+          "span_count": 3,
+          "prev_close": "GENESIS_SEGMENT",
+          "purpose": "w13 composition demo w13pf-not_deny",
+          "generation_ref": "03053bfd86a8c79b162a6dea0c3dc82761e9a8d6b54c8a3622b794ea73856058"
+        }
+      }
+    },
+    {
+      "seq": 287,
+      "prev": "a266a8e0e41150ab4829b97e0958f69e9fb37bc4eb80ea2411cbb1d2a513cc01",
+      "hash": "70988bdad6f3374acffe44a6506f24bd2b8578d3fcf09bf08b8d17f61db0c4f9",
+      "payload": {
+        "digest": "4813d34ece8e1affbffb12ef8d1e87cea40d9bf50707927c509a26f8002b9821",
+        "label": "w13 composition demo w13pf-deny",
+        "issued_at": "2026-12-17T16:39:54Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "03053bfd86a8c79b162a6dea0c3dc82761e9a8d6b54c8a3622b794ea73856058",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_CLOSE",
+        "segment": {
+          "segment_id": "w13pf-deny",
+          "span_first": 1,
+          "span_last": 1,
+          "span_count": 1,
+          "prev_close": "GENESIS_SEGMENT",
+          "purpose": "w13 composition demo w13pf-deny",
+          "generation_ref": "03053bfd86a8c79b162a6dea0c3dc82761e9a8d6b54c8a3622b794ea73856058"
+        }
+      }
+    },
+    {
+      "seq": 288,
+      "prev": "70988bdad6f3374acffe44a6506f24bd2b8578d3fcf09bf08b8d17f61db0c4f9",
+      "hash": "aeb996edc9b552e7d0ed9cc6ef7a8696a85676db88a38dadaf20990c9b879b04",
+      "payload": {
+        "digest": "9b67c9b0e3babfd3addf910ea9ea092f67d8332bcadc230bd0eec5d1007b1e8c",
+        "label": "w13 composition demo w13pf-nonce",
+        "issued_at": "2026-12-17T16:39:54Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "03053bfd86a8c79b162a6dea0c3dc82761e9a8d6b54c8a3622b794ea73856058",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_CLOSE",
+        "segment": {
+          "segment_id": "w13pf-nonce",
+          "span_first": 1,
+          "span_last": 26,
+          "span_count": 26,
+          "prev_close": "GENESIS_SEGMENT",
+          "purpose": "w13 composition demo w13pf-nonce",
+          "generation_ref": "03053bfd86a8c79b162a6dea0c3dc82761e9a8d6b54c8a3622b794ea73856058"
+        }
+      }
+    },
+    {
+      "seq": 289,
+      "prev": "aeb996edc9b552e7d0ed9cc6ef7a8696a85676db88a38dadaf20990c9b879b04",
+      "hash": "bbead023d96e2a5b3037dffcbf71cd58d4ef70fe26604f9dcf6fde4d1fbdb744",
+      "payload": {
+        "digest": "6850a4d3f40f54c2e74a4cc9c3b942c45ca7b154d9aaecc3f3d1092add34e64c",
+        "label": "w13 composition demo w13pf-fail_closed",
+        "issued_at": "2026-12-17T16:39:54Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "03053bfd86a8c79b162a6dea0c3dc82761e9a8d6b54c8a3622b794ea73856058",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_CLOSE",
+        "segment": {
+          "segment_id": "w13pf-fail_closed",
+          "span_first": 1,
+          "span_last": 2,
+          "span_count": 2,
+          "prev_close": "GENESIS_SEGMENT",
+          "purpose": "w13 composition demo w13pf-fail_closed",
+          "generation_ref": "03053bfd86a8c79b162a6dea0c3dc82761e9a8d6b54c8a3622b794ea73856058"
+        }
+      }
+    },
+    {
+      "seq": 290,
+      "prev": "bbead023d96e2a5b3037dffcbf71cd58d4ef70fe26604f9dcf6fde4d1fbdb744",
+      "hash": "a6c803923aa418b39b54090942ba2fb1448325a5c6a7a8cec8e5b87a22937cc7",
+      "payload": {
+        "digest": "f374e63c4f58125a1bb1440ce26cf2303e0682e455a12e5fc96baa674d38268c",
+        "label": "W13-PF-TERMINAL",
+        "issued_at": "2026-12-17T16:39:54Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "ABSENT_NO_REFERENT",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "SEGMENT_REJOIN",
+        "rejoin": {
+          "fork_ref": "03053bfd86a8c79b162a6dea0c3dc82761e9a8d6b54c8a3622b794ea73856058",
+          "closes": [
+            "983040da97bcda1d23358d999bb895e6ebab637224234655c7425194a7cf3411",
+            "f7a6566e86942b1e5987b8298aeae65ce31d8c30607e5546d3dbc0368b7156ff",
+            "a266a8e0e41150ab4829b97e0958f69e9fb37bc4eb80ea2411cbb1d2a513cc01",
+            "70988bdad6f3374acffe44a6506f24bd2b8578d3fcf09bf08b8d17f61db0c4f9",
+            "aeb996edc9b552e7d0ed9cc6ef7a8696a85676db88a38dadaf20990c9b879b04",
+            "bbead023d96e2a5b3037dffcbf71cd58d4ef70fe26604f9dcf6fde4d1fbdb744"
+          ],
+          "form": "governed",
+          "disposition": "DENY",
+          "governor": "w13pf-fail_closed",
+          "budget": 42,
+          "spend": {
+            "w13pf-not_allow": {
+              "required": 2,
+              "spent": 2,
+              "state": "solved"
+            },
+            "w13pf-allow": {
+              "required": 3,
+              "spent": 3,
+              "state": "solved"
+            },
+            "w13pf-not_deny": {
+              "required": 4,
+              "spent": 4,
+              "state": "solved"
+            },
+            "w13pf-deny": {
+              "required": 2,
+              "spent": 2,
+              "state": "solved"
+            },
+            "w13pf-nonce": {
+              "required": 27,
+              "spent": 27,
+              "state": "solved",
+              "child_terminal": "4651afdf6bfe055713d4266bfe34883f15cabd86e70a84893587798e41f500b9"
+            },
+            "w13pf-fail_closed": {
+              "required": 3,
+              "spent": 3,
+              "state": "solved",
+              "metered": false
+            }
+          },
+          "presented": [
+            "9217b7e8f85a12cdc866b8370761859bc233e5e76e2330ce84a9e3e6bd4ccb31",
+            "47b912dc626e55e176da56044da4678823154ff9cb0176f04cb8d88ada825e84",
+            "746418ae648311494d90695fbb0f55c1a5b40fe8686b746ddb7e66911ad55336",
+            "ce39b88352b275dd985c0063498b684e4c21c2adc29a9c0bfb6a2880970bea97",
+            "924969444b236393678b535207c2a1e6a89251906a0675cc33cd7d91cdb1ca84",
+            "d2ee96cdaf82556d639a05ffe35c617abbc76ba6c3f731a20fded0da280d20df"
+          ],
+          "mismatched_segments": [
+            "w13pf-nonce"
+          ],
+          "dissipation": {
+            "event": "simultaneous_solving",
+            "key_ids": [
+              "dce0ce7efe49c9c1",
+              "dae63bdf56c62a79",
+              "17b66b28b6c43bd2",
+              "453ab3ded64bd671",
+              "f0fe6b1f01f5125f",
+              "b6377637ba0eb913"
+            ],
+            "dissipated": true
+          },
+          "package": {
+            "segment_id": "w13pf-allow",
+            "recovered": false,
+            "digest_match": true
+          }
+        }
+      }
+    }
+  ],
+  "terminal": {
+    "entry": {
+      "seq": 291,
+      "prev": "a6c803923aa418b39b54090942ba2fb1448325a5c6a7a8cec8e5b87a22937cc7",
+      "hash": "f6b6bd376e5f7c0a947c9c05520d772d46779b3ddaa0693e7502d4b46b092a41",
+      "payload": {
+        "digest": "629c608ad616e5885b2bbda259dd872fd33e66f504843ae7f25a0960b21a1252",
+        "label": "W13-REFUSALS-ANCHOR",
+        "issued_at": "2026-12-17T16:39:54Z",
+        "payment": {
+          "ref": null,
+          "standing": "NONE"
+        },
+        "back_reference": "ABSENT_NO_REFERENT",
+        "governing_rule": "ABSENT_NAMED",
+        "governing_rule_note": "No dated rule artifact is named in this service's record as governing its entries. The service describes itself in its README and code comments; neither is a dated rule artifact (identifier + date) that this writer loads or names. The absence is named per CURE-2, not filled.",
+        "reopening_condition": "NOT_INDETERMINATE",
+        "kind": "REFUSALS_ANCHOR",
+        "refusals": {
+          "refusals_entries": 30,
+          "refusals_head": "0f69cfaac964e8e76867cd10a888ceb4c636a9e6068ee710cff6e3032360005f"
+        }
+      }
+    },
+    "hash": "f6b6bd376e5f7c0a947c9c05520d772d46779b3ddaa0693e7502d4b46b092a41"
+  }
+}
