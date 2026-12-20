@@ -2,13 +2,15 @@
   "schema_version": "2.0.0",
   "season": 2026,
   "phase": "CFP_RANKINGS",
-  "last_updated": "2026-12-19T23:55:05Z",
+  "last_updated": "2026-12-20T00:31:06Z",
   "freshness": {
-    "generated_at": "2026-12-19T23:55:05Z",
+    "generated_at": "2026-12-20T00:31:06Z",
     "current_season_only": true,
     "historical_rankings_carried_forward": false,
     "rankings_state": "PUBLISHED_CURRENT_SEASON",
-    "source_errors": {},
+    "source_errors": {
+      "next_games": "ValueError: ESPN scoreboard payload carries no current week number"
+    },
     "supporting_source_observed": true
   },
   "sources": [
@@ -176,9 +178,9 @@
       "coaches_rank": 6,
       "sv_rank": 2,
       "conference_record": "9-0",
-      "next_opponent": "Texas Tech",
-      "next_date": "2026-12-20T00:30Z",
-      "next_home": true
+      "next_opponent": null,
+      "next_date": null,
+      "next_home": null
     },
     {
       "seed": 8,
@@ -236,9 +238,9 @@
       "coaches_rank": 9,
       "sv_rank": 13,
       "conference_record": "8-1",
-      "next_opponent": "Miami",
-      "next_date": "2026-12-20T00:30Z",
-      "next_home": false
+      "next_opponent": null,
+      "next_date": null,
+      "next_home": null
     },
     {
       "seed": 11,
@@ -797,11 +799,11 @@
       "id": "6677588",
       "home": "Texas",
       "away": "Boise St.",
-      "home_score": 41,
+      "home_score": 44,
       "away_score": 18,
       "home_record": "",
       "away_record": "",
-      "status": "4TH 09:15",
+      "status": "FINAL",
       "kickoff": "2026-12-19T20:30:00Z",
       "conference": "sec",
       "note": "Boise St. Texas"
@@ -1195,6 +1197,19 @@
       "kickoff": "2027-01-01T21:00:00Z",
       "conference": "sec",
       "note": "BYU Georgia"
+    },
+    {
+      "id": "6677596",
+      "home": "Wake Forest",
+      "away": "Texas",
+      "home_score": null,
+      "away_score": null,
+      "home_record": "",
+      "away_record": "",
+      "status": "8:00 PM ET",
+      "kickoff": "2027-01-02T01:00:00Z",
+      "conference": "acc",
+      "note": "Texas Wake Forest"
     },
     {
       "id": "6679740",
