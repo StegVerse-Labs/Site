@@ -1,0 +1,28 @@
+{
+ "published": "2026-12-21",
+ "rule": "Each entry hash is SHA-256 over the canonical JSON of {seq, prev, payload}: object keys sorted, compact separators (',' and ':'), non-ASCII escaped as \\uXXXX (Python json.dumps with sort_keys=True, separators=(',',':'), ensure_ascii=True). The first entry's prev is the string GENESIS; every later entry's prev is the previous entry's hash. A chain rechecks when every entry hash recomputes and every prev link holds.",
+ "chains": [
+  {
+   "name": "Anchor chain",
+   "parts": [
+    "ac-part-01.json",
+    "ac-part-02.json",
+    "ac-part-03.json",
+    "ac-part-04.json",
+    "ac-part-05.json",
+    "ac-part-06.json",
+    "ac-part-07.json"
+   ],
+   "entries": 307,
+   "head": "d5a67be9b38909963e4dd4ef4e008cd8a0e1580a158e212759936866b4c3825b"
+  },
+  {
+   "name": "DCAC",
+   "parts": [
+    "dcac-entries.json"
+   ],
+   "entries": 14,
+   "head": "f8141a846b69665bbf3925fa0e18415a07ab486ddb35a2f2a03d5e92566afd01"
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recheck the record — StegVerse</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 2rem auto; max-width: 44rem; padding: 0 1rem; line-height: 1.5; }
+  code, .hash { font-family: ui-monospace, monospace; font-size: 0.82em; word-break: break-all; }
+  .chain { border: 1px solid #8884; border-radius: 8px; padding: 1rem 1.25rem; margin: 1rem 0; }
+  .verdict { font-weight: 700; }
+  .match { color: #0a7a2f; } .fail { color: #b00020; } .wait { color: #666; }
+  footer { margin-top: 2.5rem; font-size: 0.9em; color: #555; }
+</style>
+</head>
+<body>
+<h1>Recheck the record</h1>
+<p>This page carries the full entry data of the two StegVerse anchor chains and the
+rule that derives them. The check runs <strong>in your browser</strong>: it recomputes
+every entry hash and every link from the data on this page, and compares the result
+to the heads stated below. It accepts no verdict from any server. If this page loads,
+the recheck does not depend on any StegVerse host being up.</p>
+
+<p><strong>The derivation rule.</strong> Each entry hash is SHA-256 over the canonical
+JSON of <code>{seq, prev, payload}</code>: object keys sorted, compact separators
+(<code>,</code> and <code>:</code>), non-ASCII escaped as <code>\uXXXX</code>
+(Python <code>json.dumps</code> with <code>sort_keys=True</code>,
+<code>separators=(',',':')</code>, <code>ensure_ascii=True</code>). The first entry's
+<code>prev</code> is the string <code>GENESIS</code>; every later entry's
+<code>prev</code> is the previous entry's hash. A chain rechecks when every entry
+hash recomputes and every link holds, ending at the stated head.</p>
+
+<div id="chains"></div>
+
+<p>The data files are the record, published whole:
+<a href="data/manifest.json">manifest</a>,
+<a href="data/dcac-entries.json">DCAC entries</a>, and the anchor chain in parts
+<a href="data/ac-part-01.json">1</a> <a href="data/ac-part-02.json">2</a>
+<a href="data/ac-part-03.json">3</a> <a href="data/ac-part-04.json">4</a>
+<a href="data/ac-part-05.json">5</a> <a href="data/ac-part-06.json">6</a>
+<a href="data/ac-part-07.json">7</a>. Anyone can recompute from them with any tool;
+this page is a convenience, not a gate. Published copy as of 2026-12-21: anchor
+chain sequence 307, DCAC sequence 14. New entries are appended on the live chains
+and this copy is republished; a recheck here grades the chains as published.</p>
+
+<footer>
+<p>Findings carried into this surface: the derivation rule unpublished beside the
+chain, and the earlier public check accepting served replay verdicts instead of
+recomputing — located by Jordan Ephraim (Komarapu Jordan Ephraim; QuantumShield,
+AgentCrypt), attributed on the anchor chain at sequence 305. The availability
+finding — a claim that cannot be rechecked at verification time is not a verified
+claim — is Gary Ko's, from his check of 2026-12-21 06:16 UTC.</p>
+</footer>
+
+<script src="recheck.js"></script>
+<script>
+async function sha256hex(text) {
+  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
+  return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
+}
+(async () => {
+  const host = document.getElementById('chains');
+  const manifest = await (await fetch('data/manifest.json')).json();
+  for (const chain of manifest.chains) {
+    const box = document.createElement('div');
+    box.className = 'chain';
+    box.innerHTML = '<h2>' + chain.name + '</h2>' +
+      '<p>Stated head: <span class="hash">' + chain.head + '</span></p>' +
+      '<p class="verdict wait">Recomputing…</p>';
+    host.appendChild(box);
+    const status = box.querySelector('.verdict');
+    try {
+      let entries = [];
+      for (const part of chain.parts) {
+        const rows = await (await fetch('data/' + part)).json();
+        entries = entries.concat(rows);
+      }
+      const r = await stegRecheck(entries, sha256hex);
+      if (r.bad.length === 0 && r.count === chain.entries && r.head === chain.head) {
+        status.textContent = 'MATCH — ' + r.count + ' of ' + chain.entries +
+          ' entries recomputed, every link holds, computed head equals the stated head.';
+        status.className = 'verdict match';
+      } else {
+        status.textContent = 'MISMATCH — recomputed ' + r.count + ' entries, ' +
+          r.bad.length + ' failures' +
+          (r.bad.length ? ' (first at seq ' + r.bad[0].seq + ': ' + r.bad[0].why + ')' : '') +
+          ', computed head ' + r.head;
+        status.className = 'verdict fail';
+      }
+    } catch (err) {
+      status.textContent = 'CHECK FAILED TO RUN — ' + err.message;
+      status.className = 'verdict fail';
+    }
+  }
+})();
+</script>
+</body>
+</html>
