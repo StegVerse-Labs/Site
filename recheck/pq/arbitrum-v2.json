@@ -1,0 +1,32 @@
+{
+ "anchored_date": "2026-12-23",
+ "chain": "arbitrum",
+ "keys": [
+  {
+   "key_id": "rails-arbitrum-payer",
+   "legacy": "0x5cdE7EC253c8C17E2Abc6fFc35267256271664AA",
+   "legacy_specimen": "RAILS-ARBITRUM-PAYER-02",
+   "sign_verify_roundtrip": true,
+   "skap_deposit_seq": 483,
+   "successor_pubkey_hex": "9d0eb1e19d1410082a2d0fd70bd2ad4a5b78bb1dd9c02d38d29413e4e53f165f",
+   "successor_pubkey_sha256": "e62ce8cc14825161c8c8b0bcff395355d14625471c47a2f9b9540a505a4bf778",
+   "successor_scheme": "SLH-DSA-SHA2-128s (FIPS 205)",
+   "successor_skap_specimen": "PQ-SUCCESSOR-RAILS-ARBITRUM-PAYER-02"
+  },
+  {
+   "key_id": "rails-arbitrum-receptor",
+   "legacy": "0xdCd7AA6a50313659f98F6724D691D12eA443D937",
+   "legacy_specimen": "RAILS-ARBITRUM-RECEPTOR-02",
+   "sign_verify_roundtrip": true,
+   "skap_deposit_seq": 491,
+   "successor_pubkey_hex": "eac490acee744076628da88de763d7807eee654e9e1d781b063b2dab4091bfd1",
+   "successor_pubkey_sha256": "66f94c1424cc2749ca1e11b5bad562662f37fa278c42a09d777beeb5d98e675d",
+   "successor_scheme": "SLH-DSA-SHA2-128s (FIPS 205)",
+   "successor_skap_specimen": "PQ-SUCCESSOR-RAILS-ARBITRUM-RECEPTOR-02"
+  }
+ ],
+ "rule": "Each successor public-key hash in this manifest is anchored while the legacy key is sound. On a legacy-key break, the migration presenting the successor key whose public hash matches this commitment is the true migration; a competing migration with no pre-committed successor is a forgery.",
+ "schema": "stegverse.pq-successor-commitments/v1",
+ "segment_head": "0ce815c71fdc48ce2f0e9ac804292c0db87a37276edaf46c28acd3ee22164bb1",
+ "segment_id": "rail-arbitrum"
+}

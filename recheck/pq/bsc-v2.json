@@ -1,0 +1,32 @@
+{
+ "anchored_date": "2026-12-23",
+ "chain": "bsc",
+ "keys": [
+  {
+   "key_id": "rails-bsc-payer",
+   "legacy": "0x63Ea62474999DF86f24b6c1Fa5C479cc86AabA61",
+   "legacy_specimen": "RAILS-BSC-PAYER-02",
+   "sign_verify_roundtrip": true,
+   "skap_deposit_seq": 509,
+   "successor_pubkey_hex": "877bfaf1ab1b2fa7ec6944564514c928ce2acfb48f90599c6f3c3f72a76c03fa",
+   "successor_pubkey_sha256": "457b4000556b8526539e9a31669e961c6bb3935c826e216ba27bb7775dd0d1f6",
+   "successor_scheme": "SLH-DSA-SHA2-128s (FIPS 205)",
+   "successor_skap_specimen": "PQ-SUCCESSOR-RAILS-BSC-PAYER-02"
+  },
+  {
+   "key_id": "rails-bsc-receptor",
+   "legacy": "0xFD87A70245702d0B348e97cAd8771416b7A5b150",
+   "legacy_specimen": "RAILS-BSC-RECEPTOR-02",
+   "sign_verify_roundtrip": true,
+   "skap_deposit_seq": 517,
+   "successor_pubkey_hex": "e9e1a2853777c4a9cc3c9a8a0b447d2e31669c7199748564e642e7560caa1628",
+   "successor_pubkey_sha256": "6818c78ff5d6cb9935bedd38f5a594175c90e907e13785b12760f15a6a39cc6f",
+   "successor_scheme": "SLH-DSA-SHA2-128s (FIPS 205)",
+   "successor_skap_specimen": "PQ-SUCCESSOR-RAILS-BSC-RECEPTOR-02"
+  }
+ ],
+ "rule": "Each successor public-key hash in this manifest is anchored while the legacy key is sound. On a legacy-key break, the migration presenting the successor key whose public hash matches this commitment is the true migration; a competing migration with no pre-committed successor is a forgery.",
+ "schema": "stegverse.pq-successor-commitments/v1",
+ "segment_head": "94a73067cb31ac0d5b35411cc6fb9a46ca8b05f973440b72b36452d557c6ac48",
+ "segment_id": "rail-bsc"
+}

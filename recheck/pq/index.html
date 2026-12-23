@@ -37,5 +37,31 @@ vault; only public keys and digests stand here.</p>
 <p>Manifest <a href="4lph4.json">4lph4.json</a> · SHA-256 <code>33f5d1fd951f330333f4000b856898202be5ea31f51ce1081a7cc5574931f4f4</code> · anchored at anchor chain sequence 322 (purpose) with DCAC twin at sequence 28 (digest).</p>
 <table><tr><th>Key</th><th>Legacy</th><th>Successor scheme</th><th>Successor public key SHA-256</th></tr><tr><td>4lph4-tron-payer</td><td><code>TUBXyi6HNrDYJmoM3r9hNmc8mDTWwpfzhU</code></td><td>SLH-DSA-SHA2-128s (FIPS 205)</td><td><code>7fef98274c1dfa45f8ef7b84fe953f0c88c6858342a7bd41144cf17e813c7888</code></td></tr><tr><td>4lph4-tron-receptor</td><td><code>TAfcR4NLCgBFWUC4AjY4kEZShWJWRrmPWv</code></td><td>SLH-DSA-SHA2-128s (FIPS 205)</td><td><code>6f172cbe7049e9ea3ef91b3406661475c75e4049c8ea796c4a9b00428ca8fff6</code></td></tr></table>
 
+
+<h1>Per-rail designated keys - successor commitments v2</h1>
+<p>Assessment round 1 found one EVM keypair serving all four EVM rails. On 2026-12-23 each EVM rail
+received its own payer and receptor keys, designated on its own chain, with SLH-DSA successors
+committed in these v2 manifests. The v1 manifests above cover the superseded shared keys, whose
+record stands.</p>
+<h2>ethereum rail - designated keys (v2)</h2>
+<p>Manifest <a href="ethereum-v2.json">ethereum-v2.json</a> · SHA-256 <code>3c24b6607894bc5a97e5c220f58bb7a97fee0459a55797ea0308983f99a60814</code> · closed on both chains in the unified
+twin schema at anchor 324 / DCAC 30 (the close's digest is the rail head on both chains and the manifest
+hash rides as the segment face's manifest_sha256 field on both, plus the manifest binding at anchor 325).</p>
+<table><tr><th>Key</th><th>Legacy</th><th>Successor scheme</th><th>Successor public key SHA-256</th></tr><tr><td>rails-ethereum-payer</td><td><code>0x197f22C02aA85661b417Fc38d7fA2388B950ea6e</code></td><td>SLH-DSA-SHA2-128s (FIPS 205)</td><td><code>c049e219deb40805c8737327fce843926c99e40bcbd4c4e7f3cd3ee6240289d6</code></td></tr><tr><td>rails-ethereum-receptor</td><td><code>0xc6dFf860ff95dF2f3aE7cE86BE6016d9fD76E370</code></td><td>SLH-DSA-SHA2-128s (FIPS 205)</td><td><code>771990e8b453ac09c5128a0b1f8f31b854514c4b666e407a32a743d6ddbf9d57</code></td></tr></table>
+<h2>polygon rail - designated keys (v2)</h2>
+<p>Manifest <a href="polygon-v2.json">polygon-v2.json</a> · SHA-256 <code>2c6575c9f52de9322ad5e540a8387b8f26f38deb561548619ff5a58459167977</code> · closed on both chains in the unified
+twin schema at anchor 326 / DCAC 31 (the close's digest is the rail head on both chains and the manifest
+hash rides as the segment face's manifest_sha256 field on both).</p>
+<table><tr><th>Key</th><th>Legacy</th><th>Successor scheme</th><th>Successor public key SHA-256</th></tr><tr><td>rails-polygon-payer</td><td><code>0xb419D53E843c722B4aa389469a0fEdF35B2Df0A3</code></td><td>SLH-DSA-SHA2-128s (FIPS 205)</td><td><code>de256838f45e6a734e47f21107883bcf243351a985d33144f32d1aaad8083b8b</code></td></tr><tr><td>rails-polygon-receptor</td><td><code>0xA6DccD43028eAEbdd2681bf6e88EBA8Dcea76c61</code></td><td>SLH-DSA-SHA2-128s (FIPS 205)</td><td><code>2769e64a6a26f1a2a004b40fac5e44c1ddeb62ff2888e9ec492912d7f39ce6bb</code></td></tr></table>
+<h2>arbitrum rail - designated keys (v2)</h2>
+<p>Manifest <a href="arbitrum-v2.json">arbitrum-v2.json</a> · SHA-256 <code>3ab7d36cb94e15a1a9539b3307773b25c497cfb20a04815d9b8d811d2a516782</code> · closed on both chains in the unified
+twin schema at anchor 327 / DCAC 32 (the close's digest is the rail head on both chains and the manifest
+hash rides as the segment face's manifest_sha256 field on both).</p>
+<table><tr><th>Key</th><th>Legacy</th><th>Successor scheme</th><th>Successor public key SHA-256</th></tr><tr><td>rails-arbitrum-payer</td><td><code>0x5cdE7EC253c8C17E2Abc6fFc35267256271664AA</code></td><td>SLH-DSA-SHA2-128s (FIPS 205)</td><td><code>e62ce8cc14825161c8c8b0bcff395355d14625471c47a2f9b9540a505a4bf778</code></td></tr><tr><td>rails-arbitrum-receptor</td><td><code>0xdCd7AA6a50313659f98F6724D691D12eA443D937</code></td><td>SLH-DSA-SHA2-128s (FIPS 205)</td><td><code>66f94c1424cc2749ca1e11b5bad562662f37fa278c42a09d777beeb5d98e675d</code></td></tr></table>
+<h2>bsc rail - designated keys (v2)</h2>
+<p>Manifest <a href="bsc-v2.json">bsc-v2.json</a> · SHA-256 <code>402023fe71c5458d5b2c56e2c3461de6e1972df68603e76db2df0dc1bbe86f9d</code> · closed on both chains in the unified
+twin schema at anchor 328 / DCAC 33 (the close's digest is the rail head on both chains and the manifest
+hash rides as the segment face's manifest_sha256 field on both).</p>
+<table><tr><th>Key</th><th>Legacy</th><th>Successor scheme</th><th>Successor public key SHA-256</th></tr><tr><td>rails-bsc-payer</td><td><code>0x63Ea62474999DF86f24b6c1Fa5C479cc86AabA61</code></td><td>SLH-DSA-SHA2-128s (FIPS 205)</td><td><code>457b4000556b8526539e9a31669e961c6bb3935c826e216ba27bb7775dd0d1f6</code></td></tr><tr><td>rails-bsc-receptor</td><td><code>0xFD87A70245702d0B348e97cAd8771416b7A5b150</code></td><td>SLH-DSA-SHA2-128s (FIPS 205)</td><td><code>6818c78ff5d6cb9935bedd38f5a594175c90e907e13785b12760f15a6a39cc6f</code></td></tr></table>
 <p>Back to the <a href="../">recheck page</a>.</p>
 </body></html>

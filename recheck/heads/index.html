@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Signed head attestation - StegVerse</title></head><body>
+<h1>Signed head attestation</h1>
+<p>The anchor chains are hash-only by construction: no signing key exists for
+either chain, and an entry's authority is its position in the recomputed
+chain. What stands here is a companion record - a statement of the two heads
+at a moment, signed by a named key whose successor is pre-committed, so a
+reader who wants a key-bound statement has one to check.</p>
+<p>Attested at 2026-12-23T23:41:42Z: anchor chain at 328 entries,
+head <code>063edb23928f029c6bda0e70e85d5972589ebdf0de7b378f2f89bc75de7a4f55</code>; DCAC at 33 entries,
+head <code>725aa59d2191409231ada5a7c0ac949c96b6dedc30ba333e59360c8bfcd7be3a</code>.</p>
+<p>Key: HEAD-ATTESTATION-01, Ed25519, public key <code>ABDKYPo2susUuMfLPM5AqESyFmKvDRoUgDtJZu3jz1JS</code>,
+sealed in the SKAP Vault at deposit 525. Its post-quantum successor
+(SLH-DSA-SHA2-128s) public-key SHA-256 is <code>7c7c9733f516b760784fe208838a17eaafd1dacd0549c3b7af17389000a0e818</code>, sealed at
+deposit 530: on a break of the attestation key, the migration presenting
+the matching successor is the true one.</p>
+<p>The attestation file is <a href="attestation.json">attestation.json</a>; its SHA-256
+(5abd19d0586cc84cb042bae858af7e702a968fa61b4e93ef789af8cfbc8535bf) is anchored on the anchor
+chain at sequence 329. On witnesses: no external timestamping service is adopted. The
+witnesses are this repository's own history, which timestamps the publication, and the
+anchor entry itself. That is stated plainly because it is the bound of what the
+attestation proves: the heads as signed, at the publication the record shows.</p>
+<p>Back to the <a href="../">recheck page</a>.</p>
+</body></html>

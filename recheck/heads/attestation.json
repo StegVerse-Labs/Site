@@ -1,0 +1,31 @@
+{
+ "signature": "5QUgmQ51HtQWJXZ366TcZUrZrCxw42VRUo9R9Cmw7AbrkU7Y2AUEgk2oHsCcwFdnaxpjJskTzTURmbH7X9LPjDGc",
+ "statement": {
+  "attestation_key": {
+   "public_key": "ABDKYPo2susUuMfLPM5AqESyFmKvDRoUgDtJZu3jz1JS",
+   "scheme": "Ed25519",
+   "skap_deposit_seq": 525,
+   "specimen": "HEAD-ATTESTATION-01"
+  },
+  "heads": {
+   "anchor_chain": {
+    "entries": 328,
+    "head": "063edb23928f029c6bda0e70e85d5972589ebdf0de7b378f2f89bc75de7a4f55"
+   },
+   "dcac": {
+    "entries": 33,
+    "head": "725aa59d2191409231ada5a7c0ac949c96b6dedc30ba333e59360c8bfcd7be3a"
+   }
+  },
+  "issued_at": "2026-12-23T23:41:42Z",
+  "note": "Heads as read from the chain files at signing time, before this attestation's own anchor entry. The chains themselves are hash-only; this signed statement is a companion record, not a link in either chain.",
+  "schema": "stegverse.head-attestation/v1",
+  "successor": {
+   "pubkey_sha256": "7c7c9733f516b760784fe208838a17eaafd1dacd0549c3b7af17389000a0e818",
+   "scheme": "SLH-DSA-SHA2-128s (FIPS 205)",
+   "skap_deposit_seq": 530,
+   "specimen": "PQ-SUCCESSOR-HEAD-ATTESTATION-01"
+  }
+ },
+ "verify": "Ed25519 over the canonical JSON of 'statement' (sorted keys, separators (',',':'), UTF-8)"
+}
