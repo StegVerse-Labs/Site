@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Post-quantum successor commitments - StegVerse</title></head><body>
+<h1>Post-quantum successor commitments</h1>
+<p>On 2026-12-23, an SLH-DSA-SHA2-128s successor key was generated for each
+value key of the seven rails and sealed in the SKAP Vault. What is anchored on
+the public chains is the SHA-256 of each manifest below: in the anchor chain's
+segment close (sequences 316-322, the manifest hash carried in the close's
+purpose) and in the DCAC twin (sequences 22-28, the manifest hash as the
+entry's digest). The manifests themselves are published here so the
+commitment can be verified, not merely cited: hash any file and compare it
+against both chains.</p>
+<p>The rule the commitment carries: the successor hash is anchored while the
+legacy key is sound. On a legacy break, the migration presenting the matching
+successor is the true one; a competing migration with no pre-committed
+successor is a forgery. The successor key material itself never leaves the
+vault; only public keys and digests stand here.</p>
+<h2>8374 endpoint (Base rail + pot)</h2>
+<p>Manifest <a href="8374.json">8374.json</a> · SHA-256 <code>e37f676bd7f079e9137e41b93aade90a588bad620ed8adf88b4c4c1902da9a60</code> · anchored at anchor chain sequence 316 (purpose) with DCAC twin at sequence 22 (digest).</p>
+<table><tr><th>Key</th><th>Legacy</th><th>Successor scheme</th><th>Successor public key SHA-256</th></tr><tr><td>8374-relayer</td><td><code>0xB4a019cfd17DE2E6B00Aa2DAB159e24d9235Fb17</code></td><td>SLH-DSA-SHA2-128s (FIPS 205)</td><td><code>efadcd96b4e1dde28736c60c07bdf20b4208e871f16349cd1dd29e2ff46a007c</code></td></tr><tr><td>8374-pot-signing-key</td><td><code>0x7721aB66161e60fCcA59CCe2A86817cbdd9b16Be</code></td><td>SLH-DSA-SHA2-128s (FIPS 205)</td><td><code>61133fdbb6a377907fdd918f35653fc127f045389205f02d6abc4fe2baadcad3</code></td></tr></table>
+<h2>Ethereum rail</h2>
+<p>Manifest <a href="ethereum.json">ethereum.json</a> · SHA-256 <code>8a29a5fcd71da0ec0a2114f0464211f54c7e159179de55d286d0b8d0b510ec39</code> · anchored at anchor chain sequence 317 (purpose) with DCAC twin at sequence 23 (digest).</p>
+<table><tr><th>Key</th><th>Legacy</th><th>Successor scheme</th><th>Successor public key SHA-256</th></tr><tr><td>rails-evm-payer</td><td><code>0x4144fc302F3675723Dae798352BBb703213254d0</code></td><td>SLH-DSA-SHA2-128s (FIPS 205)</td><td><code>39fef31833bf72bd2281bf8af94e686b9a3f9c9b2bd196499b0927c4e64dccf6</code></td></tr><tr><td>rails-evm-receptor</td><td><code>0x10a99eB7C609bCf037451BEDAA37572f434EDa3c</code></td><td>SLH-DSA-SHA2-128s (FIPS 205)</td><td><code>653b156859b91e12329cb4e4ec56a0aabc19d48be3195472caf3c957b86cfdcd</code></td></tr></table>
+<h2>Polygon rail</h2>
+<p>Manifest <a href="polygon.json">polygon.json</a> · SHA-256 <code>0ed4d547519f215699d2295284322e8eb2a996f24f22e3f539e5ba36a4504fc0</code> · anchored at anchor chain sequence 318 (purpose) with DCAC twin at sequence 24 (digest).</p>
+<table><tr><th>Key</th><th>Legacy</th><th>Successor scheme</th><th>Successor public key SHA-256</th></tr><tr><td>rails-evm-payer</td><td><code>0x4144fc302F3675723Dae798352BBb703213254d0</code></td><td>SLH-DSA-SHA2-128s (FIPS 205)</td><td><code>39fef31833bf72bd2281bf8af94e686b9a3f9c9b2bd196499b0927c4e64dccf6</code></td></tr><tr><td>rails-evm-receptor</td><td><code>0x10a99eB7C609bCf037451BEDAA37572f434EDa3c</code></td><td>SLH-DSA-SHA2-128s (FIPS 205)</td><td><code>653b156859b91e12329cb4e4ec56a0aabc19d48be3195472caf3c957b86cfdcd</code></td></tr></table>
+<h2>Arbitrum rail</h2>
+<p>Manifest <a href="arbitrum.json">arbitrum.json</a> · SHA-256 <code>f56b5e3e328de02809e442bcc041052e04f6f6c80835d0fc7cd57abfe8b4c86e</code> · anchored at anchor chain sequence 319 (purpose) with DCAC twin at sequence 25 (digest).</p>
+<table><tr><th>Key</th><th>Legacy</th><th>Successor scheme</th><th>Successor public key SHA-256</th></tr><tr><td>rails-evm-payer</td><td><code>0x4144fc302F3675723Dae798352BBb703213254d0</code></td><td>SLH-DSA-SHA2-128s (FIPS 205)</td><td><code>39fef31833bf72bd2281bf8af94e686b9a3f9c9b2bd196499b0927c4e64dccf6</code></td></tr><tr><td>rails-evm-receptor</td><td><code>0x10a99eB7C609bCf037451BEDAA37572f434EDa3c</code></td><td>SLH-DSA-SHA2-128s (FIPS 205)</td><td><code>653b156859b91e12329cb4e4ec56a0aabc19d48be3195472caf3c957b86cfdcd</code></td></tr></table>
+<h2>BNB Chain rail</h2>
+<p>Manifest <a href="bsc.json">bsc.json</a> · SHA-256 <code>be34cf6aaa82813c40905938ce9f2778977bc3011e4fc13ff34d0586eef7362c</code> · anchored at anchor chain sequence 320 (purpose) with DCAC twin at sequence 26 (digest).</p>
+<table><tr><th>Key</th><th>Legacy</th><th>Successor scheme</th><th>Successor public key SHA-256</th></tr><tr><td>rails-evm-payer</td><td><code>0x4144fc302F3675723Dae798352BBb703213254d0</code></td><td>SLH-DSA-SHA2-128s (FIPS 205)</td><td><code>39fef31833bf72bd2281bf8af94e686b9a3f9c9b2bd196499b0927c4e64dccf6</code></td></tr><tr><td>rails-evm-receptor</td><td><code>0x10a99eB7C609bCf037451BEDAA37572f434EDa3c</code></td><td>SLH-DSA-SHA2-128s (FIPS 205)</td><td><code>653b156859b91e12329cb4e4ec56a0aabc19d48be3195472caf3c957b86cfdcd</code></td></tr></table>
+<h2>Solana rail</h2>
+<p>Manifest <a href="solana.json">solana.json</a> · SHA-256 <code>4a70ff3d3c88978f456f75ae1d87a800095ec5bebe5384925ae4596a638fa0e3</code> · anchored at anchor chain sequence 321 (purpose) with DCAC twin at sequence 27 (digest).</p>
+<table><tr><th>Key</th><th>Legacy</th><th>Successor scheme</th><th>Successor public key SHA-256</th></tr><tr><td>rails-sol-payer</td><td><code>GrMQoqKxzDZV4pAc7NAkT3NrqAV5UkE2Aput635KrKgV</code></td><td>SLH-DSA-SHA2-128s (FIPS 205)</td><td><code>2fb4fc285bc42999da175cdd6d2aa8c8016fbbd1deb837229614f5b4aa5434e9</code></td></tr><tr><td>rails-sol-receptor</td><td><code>GhLEDas2f8naDnZ89rfnVxGNkVRMP2C7k2TBiuJPzbvc</code></td><td>SLH-DSA-SHA2-128s (FIPS 205)</td><td><code>a7f562a55d45477d033b6a668892af49674256c74917978016a2da82c1ccdccf</code></td></tr></table>
+<h2>4LPH4 (Tron rail)</h2>
+<p>Manifest <a href="4lph4.json">4lph4.json</a> · SHA-256 <code>33f5d1fd951f330333f4000b856898202be5ea31f51ce1081a7cc5574931f4f4</code> · anchored at anchor chain sequence 322 (purpose) with DCAC twin at sequence 28 (digest).</p>
+<table><tr><th>Key</th><th>Legacy</th><th>Successor scheme</th><th>Successor public key SHA-256</th></tr><tr><td>4lph4-tron-payer</td><td><code>TUBXyi6HNrDYJmoM3r9hNmc8mDTWwpfzhU</code></td><td>SLH-DSA-SHA2-128s (FIPS 205)</td><td><code>7fef98274c1dfa45f8ef7b84fe953f0c88c6858342a7bd41144cf17e813c7888</code></td></tr><tr><td>4lph4-tron-receptor</td><td><code>TAfcR4NLCgBFWUC4AjY4kEZShWJWRrmPWv</code></td><td>SLH-DSA-SHA2-128s (FIPS 205)</td><td><code>6f172cbe7049e9ea3ef91b3406661475c75e4049c8ea796c4a9b00428ca8fff6</code></td></tr></table>
+
+<p>Back to the <a href="../">recheck page</a>.</p>
+</body></html>
