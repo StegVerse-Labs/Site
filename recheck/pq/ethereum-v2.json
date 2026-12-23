@@ -1,0 +1,32 @@
+{
+ "anchored_date": "2026-12-23",
+ "chain": "ethereum",
+ "keys": [
+  {
+   "key_id": "rails-ethereum-payer",
+   "legacy": "0x197f22C02aA85661b417Fc38d7fA2388B950ea6e",
+   "legacy_specimen": "RAILS-ETHEREUM-PAYER-02",
+   "sign_verify_roundtrip": true,
+   "skap_deposit_seq": 398,
+   "successor_pubkey_hex": "ebda24334a5fea4dad1052ba34a2fd9cb25a57beb4835fa313ae2f2646ba427a",
+   "successor_pubkey_sha256": "c049e219deb40805c8737327fce843926c99e40bcbd4c4e7f3cd3ee6240289d6",
+   "successor_scheme": "SLH-DSA-SHA2-128s (FIPS 205)",
+   "successor_skap_specimen": "PQ-SUCCESSOR-RAILS-ETHEREUM-PAYER-02"
+  },
+  {
+   "key_id": "rails-ethereum-receptor",
+   "legacy": "0xc6dFf860ff95dF2f3aE7cE86BE6016d9fD76E370",
+   "legacy_specimen": "RAILS-ETHEREUM-RECEPTOR-02",
+   "sign_verify_roundtrip": true,
+   "skap_deposit_seq": 415,
+   "successor_pubkey_hex": "227ac4b0d959ddae0d5f7287ac56afca89a4ac0742bf3efad72e163736b60e09",
+   "successor_pubkey_sha256": "771990e8b453ac09c5128a0b1f8f31b854514c4b666e407a32a743d6ddbf9d57",
+   "successor_scheme": "SLH-DSA-SHA2-128s (FIPS 205)",
+   "successor_skap_specimen": "PQ-SUCCESSOR-RAILS-ETHEREUM-RECEPTOR-02"
+  }
+ ],
+ "rule": "Each successor public-key hash in this manifest is anchored while the legacy key is sound. On a legacy-key break, the migration presenting the successor key whose public hash matches this commitment is the true migration; a competing migration with no pre-committed successor is a forgery.",
+ "schema": "stegverse.pq-successor-commitments/v1",
+ "segment_head": "2f9b1e7aff64a28e4805fcc67f24d20ea62a6f531d1f49e9ebd2d7305beb7176",
+ "segment_id": "rail-ethereum"
+}

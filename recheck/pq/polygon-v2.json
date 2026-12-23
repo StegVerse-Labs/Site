@@ -1,0 +1,32 @@
+{
+ "anchored_date": "2026-12-23",
+ "chain": "polygon",
+ "keys": [
+  {
+   "key_id": "rails-polygon-payer",
+   "legacy": "0xb419D53E843c722B4aa389469a0fEdF35B2Df0A3",
+   "legacy_specimen": "RAILS-POLYGON-PAYER-02",
+   "sign_verify_roundtrip": true,
+   "skap_deposit_seq": 457,
+   "successor_pubkey_hex": "ef00fb7612c293e073a9a657cbd9ed973fbfd227f8f0537e584eb4f1b1afe167",
+   "successor_pubkey_sha256": "de256838f45e6a734e47f21107883bcf243351a985d33144f32d1aaad8083b8b",
+   "successor_scheme": "SLH-DSA-SHA2-128s (FIPS 205)",
+   "successor_skap_specimen": "PQ-SUCCESSOR-RAILS-POLYGON-PAYER-02"
+  },
+  {
+   "key_id": "rails-polygon-receptor",
+   "legacy": "0xA6DccD43028eAEbdd2681bf6e88EBA8Dcea76c61",
+   "legacy_specimen": "RAILS-POLYGON-RECEPTOR-02",
+   "sign_verify_roundtrip": true,
+   "skap_deposit_seq": 465,
+   "successor_pubkey_hex": "28f23b5c45785197ce2b765022145b7413a75948f50d09121d1074723155c56a",
+   "successor_pubkey_sha256": "2769e64a6a26f1a2a004b40fac5e44c1ddeb62ff2888e9ec492912d7f39ce6bb",
+   "successor_scheme": "SLH-DSA-SHA2-128s (FIPS 205)",
+   "successor_skap_specimen": "PQ-SUCCESSOR-RAILS-POLYGON-RECEPTOR-02"
+  }
+ ],
+ "rule": "Each successor public-key hash in this manifest is anchored while the legacy key is sound. On a legacy-key break, the migration presenting the successor key whose public hash matches this commitment is the true migration; a competing migration with no pre-committed successor is a forgery.",
+ "schema": "stegverse.pq-successor-commitments/v1",
+ "segment_head": "91cdec6a26f1d5704f4d2b0be95583221afcc61a1496dee70375bf5005a0a90d",
+ "segment_id": "rail-polygon"
+}
