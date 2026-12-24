@@ -208,8 +208,8 @@ def main():
                          ("bsc", "rail-bsc"),
                          ("solana", "rail-solana"),
                          ("4lph4", "4lph4-tron")]:
-        r = next(x for x in reports
-                 if x["chain"] in (f"rail {name}", "4lph4 (tron rail)"))
+        want = "4lph4 (tron rail)" if name == "4lph4" else f"rail {name}"
+        r = next(x for x in reports if x["chain"] == want)
         cross[name] = {"computed_head": r["head"],
                        "latest_weld_on_anchor_chain":
                            welds.get(seg_id)}
