@@ -1,0 +1,870 @@
+{
+  "schema": "stegverse.public-surface-reaudit/v1",
+  "kind": "re-audit after the 2026-12-23 cure round",
+  "observed_at_utc": "2026-12-24T05:23:09Z",
+  "observer": "Independent recompute. Nothing in the task prompt was treated as evidence. Server fields named verdict or replay were recorded and ignored.",
+  "sources_fetched": {
+    "recheck": "https://stegverse.org/recheck/",
+    "recheck_published": "2026-12-23 copy, manifest heads, parts ac-part-01..08 and dcac-entries.json",
+    "anchor_live": "https://ac.stegverse.org/anchor/chain",
+    "dcac_live": "https://dcac.stegverse.org/dcac/chain",
+    "base_8374": "https://8374.stegverse.org/chain/export.ndjson",
+    "router_8374": "https://8374.stegverse.org/chain/router/export.ndjson",
+    "tron_4lph4": "https://4lph4.stegverse.org/chain4.json",
+    "rails": [
+      "https://ethereum.stegverse.org/chain",
+      "https://polygon.stegverse.org/chain",
+      "https://arbitrum.stegverse.org/chain",
+      "https://bnb.stegverse.org/chain",
+      "https://solana.stegverse.org/chain"
+    ],
+    "status_self_reports": "*/status.json on the seven rail hosts; kind=component-self-report",
+    "pq": "https://stegverse.org/recheck/pq/",
+    "heads": "https://stegverse.org/recheck/heads/attestation.json",
+    "specimens_manifest": "https://stegverse.org/recheck/specimens/wave3-manifest.json",
+    "dcac_rule": "https://stegverse.org/recheck/rules/DCAC__RULE__01.md",
+    "sdk": "https://github.com/StegVerse-org/StegVerse-SDK at 6a2a0649a5cf915e27e57a8cbfa0acf304018148, demo-library/, PR 639, Actions runs 51495548896 and 51497130151"
+  },
+  "criteria": [
+    {
+      "id": "C1",
+      "name": "Entry recompute",
+      "rule": "Recompute every entry hash from the chain's own published derivation and the entry body. A served verdict is not a pass."
+    },
+    {
+      "id": "C2",
+      "name": "Link and sequence",
+      "rule": "First prev is the published genesis token (GENESIS, or 64 zero bytes on 4LPH4). Every later prev equals the previous entry hash. Sequence numbers are contiguous from the chain's origin."
+    },
+    {
+      "id": "C3",
+      "name": "Stated head",
+      "rule": "Computed head equals the head stated beside the export (recheck manifest, and the export's own terminal hash field when the export carries one). Live export and the recheck snapshot are compared entry-by-entry."
+    },
+    {
+      "id": "C4",
+      "name": "Weld recompute",
+      "rule": "A weld recomputes only when its digest equals a hash produced by walking a public entry export (the head, or a prefix head, with the pair and entry counts the label states). A status.json terminal that merely repeats the digest does not recompute the weld."
+    },
+    {
+      "id": "C5",
+      "name": "Segment close",
+      "rule": "The close entry hash recomputes under C1. span_count equals span_last - span_first + 1. Where a later close names prev_close, that value equals the prior close's entry hash for the same segment. A manifest_sha256 or a manifest hash inside the purpose equals the SHA-256 of the published manifest bytes."
+    },
+    {
+      "id": "C6",
+      "name": "Twin",
+      "rule": "Where the record says two closes are the same segment block, the segment objects are compared byte for byte. Where it says the twin carries the manifest hash as the digest and the anchor close carries it in the purpose, that asymmetry is checked, not treated as a defect."
+    },
+    {
+      "id": "C7",
+      "name": "What a weld proves",
+      "rule": "A recomputed weld proves that the named export, at that prefix or head, had that hash, and that both anchors that carry the same digest pinned the same hash. It does not prove the anchors touch each other, that a payment was settled on an L1, that a key controls an address, or that a post-quantum signature was produced."
+    },
+    {
+      "id": "C8",
+      "name": "Post-quantum",
+      "rule": "A successor commitment recomputes when the published manifest's SHA-256 equals the anchor purpose and the DCAC digest, and each successor_pubkey_sha256 equals SHA-256 of the published 32-byte key. A boolean named sign_verify_roundtrip is not a signature. Absence of a signature, of the preimage, or of an on-chain check is a gap."
+    },
+    {
+      "id": "C9",
+      "name": "Specimens",
+      "rule": "Chain-native specimens are graded from the public SDK tree and the public Actions jobs, plus the manifest hash anchored at AC 330 and DCAC 34. A research-grade local test is not a public-chain deployment."
+    },
+    {
+      "id": "C10",
+      "name": "Re-grade rule",
+      "rule": "A prior finding is cured only if this recompute now succeeds. It is partial if the cure holds on part of the surface and a named residue remains. It is standing if the public record still fails the same criterion. Findings are only those the public cure record names, or new gaps this recompute hit. No unpublished prior memo was available and none was invented."
+    }
+  ],
+  "derivation_rules_used": {
+    "anchor_and_dcac": "SHA-256 of canonical JSON of {seq, prev, payload}: sort_keys, separators (',',':'), ensure_ascii=True. First prev is GENESIS.",
+    "8374_endpoint_and_router": "SHA-256 of UTF-8 predecessor hash concatenated with canonical JSON of content, ensure_ascii=True. Main line is the prev-walk from the last entry back to GENESIS. Rows not on that walk are the branch.",
+    "4lph4": "Zero-based sequence. Initial prev is 64 zero hex bytes. SHA-256 of canonical JSON of the entry without its hash field, ensure_ascii=False.",
+    "welded_rails": "SHA-256 of canonical JSON of {seq, prev, content}, ensure_ascii=False. First prev is GENESIS.",
+    "attestation": "Ed25519 over canonical JSON of statement, sort_keys, separators (',',':'), UTF-8. Public key and signature base58."
+  },
+  "assessment": {
+    "summary": "Both anchor chains recompute in full, and the live exports are the same chains as the recheck snapshot. All seven rail exports recompute under their published rules. The welds of those exports recompute where they pin an entry hash that is still in the export. Five genesis welds pin a different one-entry harness whose entries are not published. Post-quantum posture is a set of opened SHA-256 commitments to 32-byte successor public keys, not SLH-DSA signatures on the chains. Chain-native specimens exist as merged source with green validate jobs and are not deployed.",
+    "grades": {
+      "anchor_chain_entries": "PASS",
+      "dcac_entries": "PASS",
+      "live_equals_published_snapshot": "PASS",
+      "8374_endpoint": "PASS_WITH_DISCLOSED_FORK",
+      "8374_router": "PASS",
+      "4lph4": "PASS",
+      "ethereum_rail": "PASS",
+      "polygon_rail": "PASS",
+      "arbitrum_rail": "PASS",
+      "bnb_rail": "PASS",
+      "solana_rail": "PASS",
+      "welds_of_exported_chains": "PASS",
+      "welds_of_rail_harness_genesis": "FAIL_NOT_RECOMPUTABLE",
+      "segment_close_hashes_and_span_arithmetic": "PASS",
+      "wave2_twin_segment_blocks": "PASS_EXCEPT_ETHEREUM_AC_324",
+      "pq_manifest_commitments_316_to_322_and_dcac_22_to_28": "PASS",
+      "pq_signatures": "NOT_PRESENT",
+      "specimens_source_and_validate_jobs": "PASS",
+      "specimens_public_deployment": "NOT_DEPLOYED_NAMED",
+      "anchor_writer_rule_pin": "NOT_OPENABLE"
+    }
+  },
+  "chain_results": {
+    "anchor_published_and_live": {
+      "entries": 330,
+      "seq": [
+        1,
+        330
+      ],
+      "contiguous": true,
+      "bad_entries": 0,
+      "head": "21398c54f0c9526fa9f58ed98f9ce69a10330fbfd1df252b6d87deb3901e6382",
+      "manifest_head_equal": true,
+      "live_terminal_anchor_equal": true,
+      "per_seq_hash_mismatch_vs_live": 0,
+      "server_replay_ignored": "MATCH"
+    },
+    "dcac_published_and_live": {
+      "entries": 34,
+      "seq": [
+        1,
+        34
+      ],
+      "contiguous": true,
+      "bad_entries": 0,
+      "head": "e2b6b83e0fe702ff824668c6b3fd7bf08f141cb677568e073dc64feea7e65745",
+      "manifest_head_equal": true,
+      "live_terminal_anchor_equal": true,
+      "per_seq_hash_mismatch_vs_live": 0,
+      "genesis_digest_equals_sha256_of_published_DCAC__RULE__01": true,
+      "rule_sha256": "b20fba517f16ef9c25b681acae830997d0d6c8e53c33fbfdd779ad30e92c521d",
+      "every_entry_names_DCAC__RULE__01_and_carries_back_reference_reopening_condition_digest": true,
+      "server_replay_ignored": "MATCH"
+    },
+    "base_8374": {
+      "export_rows": 1638,
+      "hash_failures": 0,
+      "duplicate_hashes": 0,
+      "main_line_entries": 1636,
+      "main_line_starts_at": "GENESIS",
+      "branch_entries": [
+        {
+          "i": 445,
+          "hash": "622be203a8cd58f918704af4168431bcd5fe9b21e88b300503f6205f6b52a54a",
+          "pair_id": "PAIR-000123"
+        },
+        {
+          "i": 446,
+          "hash": "40ba6b4344a6570c0432a2f11ebc50506370d662abdff22e304abd1a676221f0",
+          "pair_id": "PAIR-000123"
+        }
+      ],
+      "pairs_on_main_line": 684,
+      "head": "b8ed1c0caa36f8e329ed507cdef771cf16a109739da5a5b9d3bd3a9313df741e",
+      "head_kind": "SETTLEMENT_FAILURE_PARENT_ANCHOR",
+      "head_pair": "PAIR-000684"
+    },
+    "router_8374": {
+      "entries": 1410,
+      "hash_failures": 0,
+      "branch_entries": 0,
+      "starts_at": "GENESIS",
+      "pairs": 705,
+      "head": "fe410ec96199561b47052ce4bb036883953213bae24d18538087d9ac5c0f614e",
+      "head_kind": "SETTLEMENT_FAILURE_PARENT_ANCHOR",
+      "head_pair": "PAIR-000705",
+      "note": "The welded head is the current head. The router has not grown past the weld."
+    },
+    "tron_4lph4": {
+      "entries": 73,
+      "hash_failures": 0,
+      "pairs": 23,
+      "head": "e9158da488320a3ca85b36d399f66ce5b7ff2f5c93248fea8b93276840098f4d",
+      "stated_terminal_equal": true,
+      "governing_rule_on_entries": "ABSENT_NAMED. The writer says its rule id chain4-rules/1 has no date and is not a dated rule artifact."
+    },
+    "ethereum": {
+      "entries": 5,
+      "hash_failures": 0,
+      "head": "2f9b1e7aff64a28e4805fcc67f24d20ea62a6f531d1f49e9ebd2d7305beb7176",
+      "kinds": [
+        "GENESIS",
+        "FUNDING",
+        "CROSSING",
+        "SETTLEMENT",
+        "KEY_DESIGNATION"
+      ]
+    },
+    "polygon": {
+      "entries": 5,
+      "hash_failures": 0,
+      "head": "91cdec6a26f1d5704f4d2b0be95583221afcc61a1496dee70375bf5005a0a90d",
+      "kinds": [
+        "GENESIS",
+        "FUNDING",
+        "CROSSING",
+        "SETTLEMENT",
+        "KEY_DESIGNATION"
+      ]
+    },
+    "arbitrum": {
+      "entries": 5,
+      "hash_failures": 0,
+      "head": "0ce815c71fdc48ce2f0e9ac804292c0db87a37276edaf46c28acd3ee22164bb1",
+      "kinds": [
+        "GENESIS",
+        "FUNDING",
+        "CROSSING",
+        "SETTLEMENT",
+        "KEY_DESIGNATION"
+      ]
+    },
+    "bsc": {
+      "entries": 5,
+      "hash_failures": 0,
+      "head": "94a73067cb31ac0d5b35411cc6fb9a46ca8b05f973440b72b36452d557c6ac48",
+      "kinds": [
+        "GENESIS",
+        "FUNDING",
+        "CROSSING",
+        "SETTLEMENT",
+        "KEY_DESIGNATION"
+      ],
+      "asset": "USDC 0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d decimals 18"
+    },
+    "solana": {
+      "entries": 4,
+      "hash_failures": 0,
+      "head": "b9cbc18e5ae492c74473445ad061f14361462941f4e2ff44e70206e0b2537e21",
+      "kinds": [
+        "GENESIS",
+        "FUNDING",
+        "CROSSING",
+        "SETTLEMENT"
+      ],
+      "no_key_designation_entry": true
+    }
+  },
+  "fork_join_on_anchor": {
+    "forks": 25,
+    "rejoins": 22,
+    "rejoin_closes_list_equals_close_entry_hashes": true,
+    "unknown_fork_references": 0,
+    "open_forks": [
+      {
+        "seq": 174,
+        "label": "W12-P-PARENT"
+      },
+      {
+        "seq": 175,
+        "label": "W12-C-CHILD",
+        "closes_present": 4,
+        "declared": 6
+      },
+      {
+        "seq": 212,
+        "label": "W12-P0-UNTERMINATED-CHILD"
+      }
+    ],
+    "span_arithmetic_failures": 0,
+    "note": "Open forks are in the record, one of them named unterminated. They are not hash failures. declared_span is not equal to span_count on several governed demos; no published rule was found that requires those two numbers to be equal, so that difference is not graded as a recompute failure."
+  },
+  "welds": [
+    {
+      "id": "8374-ac293-dcac2",
+      "digest": "25005b2975dc53eb23a0ae6d4ddf8c9e2ab3509ac100fd42c6c15afa7e992560",
+      "recomputes": true,
+      "where": "8374 main line, export i=1586, kind SETTLEMENT_PARENT_ANCHOR, pair PAIR-000658, pairs_on_ancestors=658, ancestor_entries=1584",
+      "label_says": "658 pairs, 1586 entries",
+      "count_note": "1586 is the entry's i index. The ancestor walk has 1584 entries. The two branch rows (i 445 and 446) sit in the export and are not ancestors. Pair count 658 matches."
+    },
+    {
+      "id": "8374-ac314-dcac20",
+      "digest": "b56f2ac11980908c1497bd9e960caa539f93619264c85bf37c7bcc52df1a3b28",
+      "recomputes": true,
+      "where": "8374 main line i=1634, PAIR-000682, 682 pairs, 1632 ancestor entries"
+    },
+    {
+      "id": "8374-ac316-current-head",
+      "digest": "b8ed1c0caa36f8e329ed507cdef771cf16a109739da5a5b9d3bd3a9313df741e",
+      "recomputes": true,
+      "where": "current 8374 head, 684 pairs, span_count 684 on AC 316",
+      "dcac_gap": "DCAC has no digest equal to this 684-pair head. DCAC's latest 8374 pin is still seq 20 at 682 pairs. DCAC 22 pins the PQ manifest, not the rail head."
+    },
+    {
+      "id": "router-ac295-dcac4",
+      "digest": "fe410ec96199561b47052ce4bb036883953213bae24d18538087d9ac5c0f614e",
+      "recomputes": true,
+      "where": "current router head, 705 pairs, 1410 entries, 0 branch. Label counts match exactly."
+    },
+    {
+      "id": "4lph4-ac294-dcac3",
+      "digest": "ed5837a7ea752089e8af9744149d4fa94be0a2f1998e6a46b685106e57535c75",
+      "recomputes": true,
+      "where": "4LPH4 seq 69, 70 entries, 22 pairs, kind PAIR_B. Label counts match."
+    },
+    {
+      "id": "4lph4-ac315-ac322-dcac21",
+      "digest": "e9158da488320a3ca85b36d399f66ce5b7ff2f5c93248fea8b93276840098f4d",
+      "recomputes": true,
+      "where": "current 4LPH4 head, seq 72, 73 entries, 23 pairs, SETTLEMENT of 4LPH4-CROSSING-0008"
+    },
+    {
+      "id": "solana-genesis-ac296-dcac5",
+      "digest": "da4d1d76dd2bd9eb81b2d50c47a93a4de2490bafc574aec0f0763297699031ac",
+      "recomputes": false,
+      "why": "Not an entry hash in https://solana.stegverse.org/chain. It equals status.json service_chain.terminal_anchor, a one-entry harness the status file describes and does not export. Probed harness and service export paths returned 404."
+    },
+    {
+      "id": "ethereum-genesis-ac297-dcac6",
+      "digest": "c2fb55f181bb3bef49ae6d71d5f3661e7476ed3178f7c6dab11769a45b6cda59",
+      "recomputes": false,
+      "why": "Same pattern. Equals ethereum status service_chain.terminal_anchor. Not in /chain. Current /chain seq 1 is 1ac1f3ddcf4afb7cce44f53c9e2f6ef710d2fa25b2343eaad03de0d97f4464c4."
+    },
+    {
+      "id": "polygon-genesis-ac298-dcac7",
+      "digest": "db4f5773ba4f9ca74ebcaf3c90eda317f8973d775905d0c8bd6fdb43053e3b31",
+      "recomputes": false,
+      "why": "Equals polygon status service_chain.terminal_anchor. Not in /chain."
+    },
+    {
+      "id": "arbitrum-genesis-ac299-dcac8",
+      "digest": "e458260cdebd568aae17ef05de98c2ad045bd1717e34001730c1b81ca42f236f",
+      "recomputes": false,
+      "why": "Equals arbitrum status service_chain.terminal_anchor. Not in /chain."
+    },
+    {
+      "id": "bnb-genesis-ac300-dcac9",
+      "digest": "bbe7cfdaa01ec9b989164e9f79dd50620388c2d38256fedc59d3b0f979fde54f",
+      "recomputes": false,
+      "why": "Equals bnb status service_chain.terminal_anchor. That self-report still says asset USDT 0x55d398326f99059fF775485246999027B3197955. The welded /chain is USDC. The harness entries are not published."
+    },
+    {
+      "id": "solana-crossing-ac309-ac321-dcac15",
+      "digest": "b9cbc18e5ae492c74473445ad061f14361462941f4e2ff44e70206e0b2537e21",
+      "recomputes": true,
+      "where": "solana /chain seq 4 and current head. 4 entries. No seq 5."
+    },
+    {
+      "id": "ethereum-crossing-ac310-ac317-dcac16",
+      "digest": "63c97964baa72aaf2bf96b75161bf42af43b66c7534b6147eb45f556400dec55",
+      "recomputes": true,
+      "where": "ethereum /chain seq 4. Current head is seq 5."
+    },
+    {
+      "id": "polygon-crossing-ac311-ac318-dcac17",
+      "digest": "aa6c7c54493e07295a2e4ddfcfed5f04daf62097b4ccf5a5dcee884544c56d81",
+      "recomputes": true,
+      "where": "polygon /chain seq 4"
+    },
+    {
+      "id": "arbitrum-crossing-ac312-ac319-dcac18",
+      "digest": "0f348cd821b8d809e9ff677783381c0027ce410aab6e3f4058f4f7d1c18ed3e8",
+      "recomputes": true,
+      "where": "arbitrum /chain seq 4"
+    },
+    {
+      "id": "bnb-crossing-ac313-ac320-dcac19",
+      "digest": "f66f00cf5b42959706a4b012a975d5ae098e61a51ee069d2cfc48dfaaa8cba73",
+      "recomputes": true,
+      "where": "bsc /chain seq 4"
+    },
+    {
+      "id": "wave2-ethereum-ac324-dcac30",
+      "digest": "2f9b1e7aff64a28e4805fcc67f24d20ea62a6f531d1f49e9ebd2d7305beb7176",
+      "recomputes": true,
+      "where": "ethereum /chain seq 5 KEY_DESIGNATION head",
+      "segment_blocks_equal": false
+    },
+    {
+      "id": "wave2-polygon-ac326-dcac31",
+      "digest": "91cdec6a26f1d5704f4d2b0be95583221afcc61a1496dee70375bf5005a0a90d",
+      "recomputes": true,
+      "segment_blocks_equal": true,
+      "manifest_sha256_equals_polygon-v2.json": true
+    },
+    {
+      "id": "wave2-arbitrum-ac327-dcac32",
+      "digest": "0ce815c71fdc48ce2f0e9ac804292c0db87a37276edaf46c28acd3ee22164bb1",
+      "recomputes": true,
+      "segment_blocks_equal": true,
+      "manifest_sha256_equals_arbitrum-v2.json": true
+    },
+    {
+      "id": "wave2-bsc-ac328-dcac33",
+      "digest": "94a73067cb31ac0d5b35411cc6fb9a46ca8b05f973440b72b36452d557c6ac48",
+      "recomputes": true,
+      "segment_blocks_equal": true,
+      "manifest_sha256_equals_bsc-v2.json": true
+    },
+    {
+      "id": "wave3-specimens-ac330-dcac34",
+      "digest": "8c16eda906222606c13edd196ae605b113cad78ae4fbbdf6aa57813879696f94",
+      "recomputes": true,
+      "where": "SHA-256 of the published wave3-manifest.json bytes. Segment blocks on AC 330 and DCAC 34 are equal. span 1..3."
+    }
+  ],
+  "what_welds_prove": [
+    "A recomputed weld proves the pinned digest is the hash of a specific public export entry, and that every ancestor link up to that entry recomputes.",
+    "The same digest on the anchor chain and on DCAC proves both anchors pinned that hash. It does not weld the anchors to each other. Their prev links never cross. That matches DCAC__RULE__01 R4 as far as these exports show.",
+    "A weld does not prove an L1 payment by itself. The rail entry may cite a transaction. The citation was spot-checked for the single governed crossing on each of the five settlement rails; see l1_spot_checks. Historical 4LPH4 settlements other than CROSSING-0008, 8374 pairs, router pairs, and funding legs were not checked on L1.",
+    "A weld does not prove key custody, vault sealing, or a post-quantum signature."
+  ],
+  "what_welds_do_not_prove": [
+    "The five genesis welds (AC 296-300, DCAC 5-9) do not prove a one-entry rail chain, because that chain's entries are not in the public export.",
+    "They do not prove the two anchors are consistent with each other beyond the shared digest. DCAC's 8374 pin is 682 pairs; the anchor chain's later pin and the live head are 684.",
+    "They do not prove the v2 designated EVM keys have ever settled a payment. The L1 crossings that were checked were paid by the shared key 0x4144fc302F3675723Dae798352BBb703213254d0.",
+    "They do not prove BNB status.json is a single asset. The harness self-report still says USDT; the anchored chain and the checked L1 transfer are USDC."
+  ],
+  "l1_spot_checks": {
+    "scope": "One settled crossing per rail that cites an L1 transaction in the recomputed rail export. Not a full rail audit. Public RPC or Solana/Tron HTTP APIs, read on 2026-12-24.",
+    "results": [
+      {
+        "rail": "ethereum",
+        "tx": "0xc88d4d5a4caa3045dee8e288063c070d2a88ae1f1a504fb0463552e471d8bf3c",
+        "block": 26694982,
+        "status": "0x1",
+        "transfer": "USDC 500 base units from 0x4144fc30... to 0x10a99eb7... on 0xA0b86991...",
+        "matches_rail_entry": true
+      },
+      {
+        "rail": "polygon",
+        "tx": "0xb081882297c6825848d08164468f6ddf005c0dd9525fd4a09b81bad17c2f48aa",
+        "block": 99564230,
+        "status": "0x1",
+        "transfer": "USDC 500 from the shared payer to the shared receptor",
+        "matches_rail_entry": true
+      },
+      {
+        "rail": "arbitrum",
+        "tx": "0xa7ffee1115feeac611497dcc980a5590bccd1d5ee5723d72026838e57bff0241",
+        "block": 536057853,
+        "status": "0x1",
+        "transfer": "USDC 500 from the shared payer to the shared receptor",
+        "matches_rail_entry": true
+      },
+      {
+        "rail": "bnb",
+        "tx": "0x766f0506dc163987f55ba2ee603f8b11635eeab2d4a109062c1184da4766cdb0",
+        "block": 141075471,
+        "status": "0x1",
+        "transfer": "USDC 0x8AC76a51 amount 500000000000000 base units (500 micro-USDC at 18 decimals) from the shared payer to the shared receptor",
+        "matches_rail_entry": true,
+        "note": "This confirms the correction that the anchored settlement is USDC, not USDT."
+      },
+      {
+        "rail": "solana",
+        "signature": "3qavdH1fHKYtGNeSHXvSEqzTfc2Dqr8FtvVUesRQ2dUGpwXuWVkqDahMTe5CrPhWMbXFZgWkoF4YSkR5CdY83o5A",
+        "slot": 485105198,
+        "err": null,
+        "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "payer_delta": -500,
+        "receptor_post_amount": 500,
+        "matches_rail_entry": true
+      },
+      {
+        "rail": "tron",
+        "txid": "e495176368b5ec08c57f87bce8e39096af479043c253593edc21928f3f8b03f5",
+        "block": 89124823,
+        "receipt_result": "SUCCESS",
+        "transfer": "USDT TR7NHqje... amount 500 from TUBXyi6HNrDYJmoM3r9hNmc8mDTWwpfzhU to TAfcR4NLCgBFWUC4AjY4kEZShWJWRrmPWv",
+        "matches_rail_entry": true
+      }
+    ],
+    "not_checked": [
+      "8374 pair settlements on Base",
+      "router receipts",
+      "funding and relay legs",
+      "4LPH4 settlements other than CROSSING-0008",
+      "that the v2 designated keys control their stated addresses"
+    ]
+  },
+  "pq_commitments": {
+    "v1_anchor_316_to_322_dcac_22_to_28": [
+      {
+        "rail": "8374",
+        "ac": 316,
+        "dcac": 22,
+        "manifest_sha256": "e37f676bd7f079e9137e41b93aade90a588bad620ed8adf88b4c4c1902da9a60",
+        "file_matches": true,
+        "ac_digest_is_rail_head_not_manifest": true,
+        "dcac_digest_is_manifest": true,
+        "purpose_contains_manifest_hash": true,
+        "pubkey_hashes_open": true
+      },
+      {
+        "rail": "ethereum",
+        "ac": 317,
+        "dcac": 23,
+        "manifest_sha256": "8a29a5fcd71da0ec0a2114f0464211f54c7e159179de55d286d0b8d0b510ec39",
+        "file_matches": true,
+        "ac_digest_is_rail_seq4": true,
+        "dcac_digest_is_manifest": true,
+        "pubkey_hashes_open": true
+      },
+      {
+        "rail": "polygon",
+        "ac": 318,
+        "dcac": 24,
+        "manifest_sha256": "0ed4d547519f215699d2295284322e8eb2a996f24f22e3f539e5ba36a4504fc0",
+        "file_matches": true,
+        "pubkey_hashes_open": true
+      },
+      {
+        "rail": "arbitrum",
+        "ac": 319,
+        "dcac": 25,
+        "manifest_sha256": "f56b5e3e328de02809e442bcc041052e04f6f6c80835d0fc7cd57abfe8b4c86e",
+        "file_matches": true,
+        "pubkey_hashes_open": true
+      },
+      {
+        "rail": "bsc",
+        "ac": 320,
+        "dcac": 26,
+        "manifest_sha256": "be34cf6aaa82813c40905938ce9f2778977bc3011e4fc13ff34d0586eef7362c",
+        "file_matches": true,
+        "pubkey_hashes_open": true
+      },
+      {
+        "rail": "solana",
+        "ac": 321,
+        "dcac": 27,
+        "manifest_sha256": "4a70ff3d3c88978f456f75ae1d87a800095ec5bebe5384925ae4596a638fa0e3",
+        "file_matches": true,
+        "pubkey_hashes_open": true
+      },
+      {
+        "rail": "4lph4",
+        "ac": 322,
+        "dcac": 28,
+        "manifest_sha256": "33f5d1fd951f330333f4000b856898202be5ea31f51ce1081a7cc5574931f4f4",
+        "file_matches": true,
+        "pubkey_hashes_open": true
+      }
+    ],
+    "v1_evm_successor_keys_are_identical_across_four_rails": true,
+    "v1_pubkey_note": "Each successor_pubkey_hex is 32 bytes, the public-key size of SLH-DSA-SHA2-128s (FIPS 205, n=16, pk=2n). Size plus a matching hash does not prove the bytes are an SLH-DSA key and does not prove a signature.",
+    "v2_designated_evm_keys": {
+      "ethereum": {
+        "manifest": "3c24b6607894bc5a97e5c220f58bb7a97fee0459a55797ea0308983f99a60814",
+        "on_dcac_30_segment": true,
+        "on_ac_324_segment": false,
+        "on_ac_325_digest": true,
+        "legacy_matches_KEY_DESIGNATION": true
+      },
+      "polygon": {
+        "manifest": "2c6575c9f52de9322ad5e540a8387b8f26f38deb561548619ff5a58459167977",
+        "on_both_segment_faces": true,
+        "legacy_matches_KEY_DESIGNATION": true
+      },
+      "arbitrum": {
+        "manifest": "3ab7d36cb94e15a1a9539b3307773b25c497cfb20a04815d9b8d811d2a516782",
+        "on_both_segment_faces": true,
+        "legacy_matches_KEY_DESIGNATION": true
+      },
+      "bsc": {
+        "manifest": "402023fe71c5458d5b2c56e2c3461de6e1972df68603e76db2df0dc1bbe86f9d",
+        "on_both_segment_faces": true,
+        "legacy_matches_KEY_DESIGNATION": true
+      }
+    },
+    "no_v2_manifest_for_solana_or_4lph4": "HTTP 404 at solana-v2.json and 4lph4-v2.json. Those rails already had distinct legacy keys in v1. No second successor generation is published.",
+    "signatures_exhibited": false,
+    "sign_verify_roundtrip_booleans_inside_v2_and_8374_manifests": "Present and not checked. They are claims inside the committed file."
+  },
+  "head_attestation": {
+    "file_sha256": "5abd19d0586cc84cb042bae858af7e702a968fa61b4e93ef789af8cfbc8535bf",
+    "equals_ac_329_digest": true,
+    "ed25519_verify": "PASS",
+    "public_key": "ABDKYPo2susUuMfLPM5AqESyFmKvDRoUgDtJZu3jz1JS",
+    "signed_heads": {
+      "anchor_entries": 328,
+      "anchor_head": "063edb23928f029c6bda0e70e85d5972589ebdf0de7b378f2f89bc75de7a4f55",
+      "dcac_entries": 33,
+      "dcac_head": "725aa59d2191409231ada5a7c0ac949c96b6dedc30ba333e59360c8bfcd7be3a"
+    },
+    "signed_heads_equal_recomputed_entry_hashes": true,
+    "does_not_cover": "AC 329, AC 330, DCAC 34, or any later append.",
+    "successor_pubkey_sha256": "7c7c9733f516b760784fe208838a17eaafd1dacd0549c3b7af17389000a0e818",
+    "successor_preimage_published": false,
+    "scheme_of_the_signature_that_verified": "Ed25519, not SLH-DSA"
+  },
+  "specimens": {
+    "repo": "StegVerse-org/StegVerse-SDK",
+    "pr": 639,
+    "merged": true,
+    "merge_commit": "6a2a0649a5cf915e27e57a8cbfa0acf304018148",
+    "branch_head_named_in_manifest": "f75b613cb682f1ae4125a36d2630b0fcf96c9650",
+    "tree_contains": [
+      "demo-library/evm-anchor-specimen",
+      "demo-library/sol-anchor-specimen",
+      "demo-library/tron-anchor-specimen"
+    ],
+    "evm_and_tron_source_byte_identical": true,
+    "source_sha256": "13ac0781054616b03a878ddd09a3c6089918d481bd0f017382bff18c31e58ff2",
+    "equals_manifest_evm_tron_byte_identical_sha256": true,
+    "note_on_that_hash": "The hash opens as the source files EvmHeadSpecimen.sol, which are byte-identical. It was not recomputed as compiler bytecode. No bytecode artifact is in the tree.",
+    "contract_behavior_read_from_source": "advance requires the authority and a sequential head. rotateAuthority changes the authority. migrateBySuccessor accepts a public key whose SHA-256 matches successorCommitment and does not verify an SLH-DSA signature. The source comment says that signature is checked off-chain.",
+    "successor_pubkey_in_wave3_manifest_sha256_opens": true,
+    "commitment": "88b61e45ed9d2be98a2e44a6d09f64b2ddd03899f6798335a63f36411e432e61",
+    "actions_run_51495548896": {
+      "conclusion": "failure",
+      "event": "pull_request",
+      "head_sha": "f75b613cb682f1ae4125a36d2630b0fcf96c9650",
+      "sol-anchor-specimen.validate": "success",
+      "evm-anchor-specimen.validate": "success",
+      "tron-anchor-specimen.validate": "success",
+      "other_failures": [
+        "ratchet",
+        "communication-edge-demo-validation.validate-python3.9",
+        "iw-matrix-falsifier-validation.validate-python3.9"
+      ]
+    },
+    "actions_run_on_merge_commit_51497130151": {
+      "conclusion": "failure",
+      "event": "push",
+      "same_three_validate_jobs": "success",
+      "same_three_unrelated_failures": true
+    },
+    "solana_program_build_sha256_in_manifest": "316495fec9b8d35f04db02b29dd7539aca9b420dd2f56068a4abc3c71ee4be5b",
+    "solana_program_artifact_in_repo": false,
+    "public_testnet_deployment": "none. The manifest says so and names the faucet blocks. No specimen address was found to check.",
+    "wave3_manifest_anchored": "AC 330 and DCAC 34 digests equal the file hash"
+  },
+  "regrades": [
+    {
+      "id": "R1",
+      "prior": "Derivation rule unpublished beside the chain (recheck footer; attribution at AC 305).",
+      "grade": "CURED_ON_THE_RECHECK_SURFACE",
+      "residue": "ANCHOR__WRITER__RULE__01 bytes are not at /recheck/rules/ and were not found on the anchor host. Digest 626b4959a9f953dbe728a7c1c0ac73f8a42f3e9d5f4b18c8505e77c8144070a9 cannot be opened. DCAC__RULE__01 does open and matches the DCAC genesis digest."
+    },
+    {
+      "id": "R2",
+      "prior": "Public check accepted served replay verdicts.",
+      "grade": "CURED",
+      "evidence": "The recheck page recomputes in the browser. This audit recomputed every graded chain. Server MATCH fields were not used. They happened to agree."
+    },
+    {
+      "id": "R3",
+      "prior": "A claim that cannot be rechecked at verification time is not a verified claim (Gary Ko, named in the recheck footer).",
+      "grade": "PARTIAL",
+      "cured": "Full entry exports for both anchors and the seven rails were fetchable and recomputed.",
+      "standing": "Harness chains, the anchor writer rule, SKAP deposits, SLH-DSA signatures, and the Solana program binary were not available to recompute."
+    },
+    {
+      "id": "R4",
+      "prior": "F13: one EVM keypair served all four EVM rails.",
+      "grade": "PARTIAL",
+      "cured": "v2 manifests name distinct payer and receptor addresses per rail. Those addresses match the KEY_DESIGNATION entry on each rail chain. Manifest hashes match the chain fields, except the ethereum segment face.",
+      "standing": "v1 successor public keys are still the same two keys on all four rails, which is the historical record and is correctly not rewritten. The crossings that settle on L1 still use the shared key. No crossing under a designated v2 key is in the exports. AC 324's segment object still has no manifest_sha256."
+    },
+    {
+      "id": "R5",
+      "prior": "BNB rail mislabeled as USDT on bnbchain.stegverse.org (AC 323, DCAC 29).",
+      "grade": "PARTIAL",
+      "cured": "bnb.stegverse.org answers. The /chain genesis asset is USDC 0x8AC76a51. The spot-checked settlement transfers that USDC. The correction entries exist and their hashes recompute. Historical labels were not rewritten, which is what an append-only chain should do.",
+      "standing": "status.json component text is still '0R10N15 BNB Chain rail (USDT)' and service_chain.asset is still USDT at 0x55d398... The harness and the anchored chain are different objects presented on one status document."
+    },
+    {
+      "id": "R6",
+      "prior": "SLH-DSA not recomputed (bound named at AC 306).",
+      "grade": "PARTIAL",
+      "cured": "Successor public keys are published and each SHA-256 opens. Manifest file hashes match AC purpose strings and DCAC digests for sequences 316-322 and 22-28.",
+      "standing": "No SLH-DSA signature bytes are published. No signature was verified. The chains are still SHA-256 hash chains with no PQ signature on entries."
+    },
+    {
+      "id": "R7",
+      "prior": "Chain-native specimens lacked authority rotation and a pre-committed PQ successor.",
+      "grade": "PARTIAL",
+      "cured": "Source at the merged commit has rotateAuthority and migrateBySuccessor. EVM and Tron sources are byte-identical and hash to the anchored value. The three validate jobs succeeded on the cited run and on the merge commit. The successor public key in the wave-3 manifest opens to 88b61e45...",
+      "standing": "Not deployed to a public testnet, as the manifest says. migrateBySuccessor does not check an SLH-DSA signature. The cited Actions run's conclusion is failure because other jobs failed. The Solana .so hash is not backed by a published binary."
+    },
+    {
+      "id": "R8",
+      "prior": "Writer truncation of the ethereum wave-2 close (named by AC 325).",
+      "grade": "PARTIAL",
+      "cured": "AC 325 digest equals ethereum-v2.json. Later closes 326, 327, 328, and 330 carry manifest_sha256 and match their DCAC twins, including purpose text. The 200-character cut is not present on those later entries (AC 330 purpose is 371 characters).",
+      "standing": "AC 324 purpose is 200 characters and ends at 'manifest_sha25'. Its segment object has no manifest_sha256. DCAC 30 has the field and the full purpose. The PQ page says the manifest hash rides as segment.manifest_sha256 on both. That sentence is false for AC 324."
+    }
+  ],
+  "findings": [
+    {
+      "id": "F-ENTRIES",
+      "grade": "PASS",
+      "text": "Anchor chain 330/330 and DCAC 34/34 entry hashes and prev links recompute. Live exports match the recheck snapshot at every sequence. Heads equal the manifest."
+    },
+    {
+      "id": "F-RAILS",
+      "grade": "PASS",
+      "text": "8374 endpoint, 8374 router, 4LPH4, Ethereum, Polygon, Arbitrum, BNB, and Solana entry hashes recompute under the published per-chain rules. 8374 has two off-line rows, both PAIR-000123, i=445 and i=446; their hashes recompute and they are not on the main line."
+    },
+    {
+      "id": "F-WELDS-EXPORTS",
+      "grade": "PASS",
+      "text": "Welds that name the 8374 export, the router export, the 4LPH4 export, and the five /chain exports match recomputed prefix heads or current heads, with the pair-count readings stated in the welds section."
+    },
+    {
+      "id": "F-WELDS-HARNESS",
+      "grade": "STANDING",
+      "text": "AC 296-300 and DCAC 5-9 do not recompute from any published entry list. They match status.json service_chain.terminal_anchor values. Those harness chains were not found at the export paths that were probed."
+    },
+    {
+      "id": "F-DCAC-8374-FRESHNESS",
+      "grade": "STANDING",
+      "text": "Live 8374 head is 684 pairs, pinned on the anchor chain at seq 316. DCAC's rail pin is seq 20 at 682 pairs. Both hashes recompute. The anchors do not carry the same current 8374 head."
+    },
+    {
+      "id": "F-AC324-TRUNCATION",
+      "grade": "STANDING_ON_THE_SEGMENT_FACE",
+      "text": "AC 324 and DCAC 30 share the rail-head digest and the same prev_close (the entry hash of AC 317). They do not share a segment object. The cure is a later binding entry, not a repaired face."
+    },
+    {
+      "id": "F-LABEL-CAP-HISTORY",
+      "grade": "STANDING_AS_HISTORY",
+      "text": "Many anchor labels, including welds 293-315, are cut at 200 characters. The digests are intact, so the pins still recompute. The prose does not. DCAC often carries a longer label for the same pin."
+    },
+    {
+      "id": "F-ANCHOR-RULE",
+      "grade": "STANDING",
+      "text": "From AC 292 forward the anchor names ANCHOR__WRITER__RULE__01 and says the writer checks its SHA-256. The artifact is not on the public recheck rules path. The pin does not open. Before seq 292, governing_rule is ABSENT_NAMED or absent (32 entries have no governing_rule field). That absence is named, not filled."
+    },
+    {
+      "id": "F-4LPH4-RULE",
+      "grade": "STANDING",
+      "text": "4LPH4 entries recompute and still say their governing rule is absent. The note names chain4-rules/1 as an identifier with no date."
+    },
+    {
+      "id": "F-BNB-STATUS",
+      "grade": "STANDING",
+      "text": "Anchored BNB record and the checked L1 transfer are USDC. The live status component title and harness self-report still say USDT."
+    },
+    {
+      "id": "F-PQ-OPENED-NOT-SIGNED",
+      "grade": "PARTIAL",
+      "text": "SLH-DSA successor commitments at AC 316-322 and DCAC 22-28 recompute as file hashes, and the published 32-byte keys open. No SLH-DSA signature was available to verify."
+    },
+    {
+      "id": "F-F13-KEYS-NOT-THE-SETTLED-KEYS",
+      "grade": "PARTIAL",
+      "text": "Designated keys are on the rail ledgers. The settled crossings that were checked used the superseded shared EVM key."
+    },
+    {
+      "id": "F-ATTESTATION",
+      "grade": "PASS_WITH_BOUND",
+      "text": "Ed25519 attestation verifies and the signed heads are the recomputed heads at AC 328 and DCAC 33. It does not cover the current heads. Its SLH-DSA successor hash has no published preimage."
+    },
+    {
+      "id": "F-SPECIMENS",
+      "grade": "PARTIAL",
+      "text": "Source, source hash, merge commit, and three green validate jobs check out. Deployment does not. The workflow conclusion cited as the discharge run is failure. The Solana build hash is not opened by a public binary."
+    },
+    {
+      "id": "F-VERIFIER-DOES-NOT-ASSERT-WELDS",
+      "grade": "STANDING",
+      "text": "Published verify_all.py recomputes chains and then prints weld digests beside computed heads. It does not compare them, and its exit status ignores that comparison. A green run of that program is not a weld proof."
+    },
+    {
+      "id": "F-OPEN-FORKS",
+      "grade": "NAMED_NOT_A_HASH_FAILURE",
+      "text": "Anchor forks 174, 175, and 212 have no rejoin. 212 is labeled unterminated. The 22 rejoins that exist cite the close hashes that recompute."
+    }
+  ],
+  "current_quantum_readiness": {
+    "grade": "HASH_CHAIN_SOUND_AUTHORITY_CLASSICAL",
+    "hash_chains": "SHA-256 linked entries. Shor's algorithm does not break SHA-256. Quantum search reduces preimage work. That is not a break of these chains at their current size, and it is not a post-quantum signature.",
+    "what_is_live_today": "Settlement authority on the rails that were checked is ECDSA (Ethereum, Polygon, Arbitrum, BNB) or Ed25519 (Solana). Tron settlement is a classical transaction. The head attestation that verifies is Ed25519. All of those fall to a cryptographically relevant quantum computer.",
+    "what_is_precommitted": "SLH-DSA-SHA2-128s successor public keys, as SHA-256 commitments, for the seven rail value keys, for the four designated EVM key pairs, for the specimen authority, and as an unopened hash for the attestation key.",
+    "what_is_not_live": "No chain entry is signed by SLH-DSA. No specimen on a public network checks a PQ signature. No designated EVM key has a settled crossing in the export. Hybrid signatures are not in use.",
+    "readiness_sentence": "The records can be recomputed without trusting a signature. The authority that would have to migrate after a quantum break is committed only as hashes, and the migration proof is not yet a public signature."
+  },
+  "post_quantum_assessment": {
+    "sequences_316_to_322": "PASS as commitments. Each manifest file hashes to the value in the anchor close purpose and to the DCAC twin digest.",
+    "dcac_22_to_28": "PASS as the digest side of those same commitments. They are not copies of the anchor segment objects. The anchor digest in that range is the rail head or, for 8374, the endpoint head.",
+    "v2_evm": "PASS as opened commitments for polygon, arbitrum, and bsc on both chains. Ethereum passes only if AC 325 is read together with DCAC 30. AC 324 alone does not carry the manifest hash as a field.",
+    "specimens": "The 32-byte successor key is published and its SHA-256 matches the commitment anchored at AC 330 / DCAC 34. The contract does not verify SLH-DSA.",
+    "cannot_claim": "Cannot claim SLH-DSA signatures verify. Cannot claim successor keys have been exercised. Cannot claim the attestation successor hash opens. Cannot claim quantum-safe settlement."
+  },
+  "post_quantum_readiness_proposals": [
+    "Publish one SLH-DSA-SHA2-128s signature over a fixed statement (the current anchor head and the DCAC head) under each successor public key that is already published, and publish the signature bytes next to the manifest.",
+    "Publish the attestation successor public key the same way the rail keys are published, so 7c7c9733... opens.",
+    "Change migrateBySuccessor, or a sibling checker, so a relying party can submit the SLH-DSA signature and not only the public-key preimage. Until that exists, say in the anchor label that the chain does not check the signature.",
+    "Settle one new crossing on each EVM rail from the designated v2 payer to the designated v2 receptor, and weld that head. The shared-key crossings can stay as history.",
+    "Keep SHA-256 as the chain hash. Do not pretend the hash chain is a PQ signature scheme. Add PQ signatures beside it.",
+    "Prefer a hybrid on the head attestation: Ed25519 as now, plus SLH-DSA over the same canonical statement, both published.",
+    "Put the Solana program binary and the two build hashes in the public tree so 316495fe... can be recomputed or at least opened.",
+    "Deploy the three specimens to the testnets the manifest already names, or keep the 'not deployed' sentence and do not describe the local validate jobs as a chain-native anchor in production."
+  ],
+  "proposed_cures": [
+    {
+      "id": "P1",
+      "gap": "F-WELDS-HARNESS",
+      "cure": "Publish the five one-entry harness exports under the same derivation rule as the other endpoint chains, or append a correction that says those digests are status self-reports and not recomputed entry hashes."
+    },
+    {
+      "id": "P2",
+      "gap": "F-ANCHOR-RULE",
+      "cure": "Publish ANCHOR__WRITER__RULE__01 beside DCAC__RULE__01 and check that its SHA-256 is 626b4959a9f953dbe728a7c1c0ac73f8a42f3e9d5f4b18c8505e77c8144070a9. If it is not that hash, the pin is wrong and a new entry must say so."
+    },
+    {
+      "id": "P3",
+      "gap": "F-4LPH4-RULE",
+      "cure": "Date the 4LPH4 rule, publish it, and adopt it in a new entry the way DCAC adopted DCAC__RULE__01. Do not rewrite the entries that correctly say the rule was absent."
+    },
+    {
+      "id": "P4",
+      "gap": "F-DCAC-8374-FRESHNESS",
+      "cure": "Append a DCAC pin of the 684-pair head b8ed1c0caa36f8e329ed507cdef771cf16a109739da5a5b9d3bd3a9313df741e, or state on DCAC that 682 is the DCAC grade on purpose."
+    },
+    {
+      "id": "P5",
+      "gap": "F-AC324-TRUNCATION",
+      "cure": "Append one more ethereum close whose segment object is the DCAC 30 segment object, including manifest_sha256. Do not edit AC 324. Correct the PQ page sentence that says the field is on both faces."
+    },
+    {
+      "id": "P6",
+      "gap": "F-BNB-STATUS",
+      "cure": "Split the status document: harness chain labeled with its real asset, anchored chain labeled USDC. Remove USDT from the component title or point it only at the harness."
+    },
+    {
+      "id": "P7",
+      "gap": "F-VERIFIER-DOES-NOT-ASSERT-WELDS",
+      "cure": "In verify_all.py, fail the process unless each welded digest equals the recomputed head or a recorded prefix hash, and print the prefix counts."
+    },
+    {
+      "id": "P8",
+      "gap": "F-SPECIMENS",
+      "cure": "Cite the three job names, not the workflow conclusion, until the workflow is green. Publish the .so. Leave the not-deployed bound in the label until a testnet address exists."
+    },
+    {
+      "id": "P9",
+      "gap": "F-ATTESTATION and F-PQ-OPENED-NOT-SIGNED",
+      "cure": "See post_quantum_readiness_proposals. The minimum public cure is signature bytes plus the missing attestation preimage."
+    },
+    {
+      "id": "P10",
+      "gap": "F-F13-KEYS-NOT-THE-SETTLED-KEYS",
+      "cure": "One settled crossing per rail under the designated keys, then a weld of that new head. Ledger designation alone should stay labeled as designation."
+    }
+  ],
+  "gaps_named": [
+    "Harness entry lists for the five rail genesis welds are not public.",
+    "ANCHOR__WRITER__RULE__01 bytes are not public.",
+    "4LPH4 has no dated public rule artifact.",
+    "DCAC does not pin the current 8374 head.",
+    "AC 324 segment face is truncated and is not the DCAC 30 segment object.",
+    "Historical anchor labels cut at 200 characters.",
+    "BNB status.json still says USDT for a surface whose anchored chain is USDC.",
+    "No SLH-DSA signature is public.",
+    "Attestation successor preimage is not public.",
+    "v2 EVM keys have no settled crossing in the exports.",
+    "Specimens are not on a public testnet.",
+    "Solana program build hash has no public binary.",
+    "Cited Actions run conclusions are failure even though the three specimen jobs succeeded.",
+    "verify_all.py does not assert weld equality.",
+    "L1 spot checks cover one crossing per settlement rail and no 8374 or router pair.",
+    "Funding legs were not recomputed.",
+    "SKAP vault deposits named in the manifests were not retrieved.",
+    "Open anchor forks 174, 175, and 212 have no rejoin."
+  ]
+}
