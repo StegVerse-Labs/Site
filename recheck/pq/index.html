@@ -17,6 +17,17 @@ verified before recording, in the
 <a href="proof-of-possession.json">proof-of-possession package</a>
 (SHA-256 <code>2fa676c61f03e7cc3226b3389668325aa4dd439dea02657ab049784f7f774121</code>,
 its hash anchored at anchor chain 338 with DCAC twin 42).</p>
+<p><strong>Migration rule 03 (2026-12-24) supersedes rule 02 for the
+chain-native specimens.</strong> Assessment round 3 established that the
+version 3 specimen staging could be overwritten by anyone and its reveal
+front-run. Under <a href="PQ__MIGRATION__RULE__03.md">PQ migration rule 03</a>
+(anchored at anchor chain 348 with DCAC twin 51), a specimen migration is
+staged as the one candidate, bound to the successor's SLH-DSA signature
+over the rule's designation statement, and the winner is the reveal that
+matches the staged commitment on every binding after a minimum commit
+age; a verbatim copy executes the staged migration and cannot redirect
+it. Rule 02 stands for the rail successor designations it already
+covers.</p>
 <p>On 2026-12-23, an SLH-DSA-SHA2-128s successor key was generated for each
 value key of the seven rails and sealed in the SKAP Vault. What is anchored on
 the public chains is the SHA-256 of each manifest below: in the anchor chain's
@@ -25,11 +36,15 @@ purpose) and in the DCAC twin (sequences 22-28, the manifest hash as the
 entry's digest). The manifests themselves are published here so the
 commitment can be verified, not merely cited: hash any file and compare it
 against both chains.</p>
-<p>The rule the commitment carries: the successor hash is anchored while the
-legacy key is sound. On a legacy break, the migration presenting the matching
-successor is the true one; a competing migration with no pre-committed
-successor is a forgery. The successor key material itself never leaves the
-vault; only public keys and digests stand here.</p>
+<p>The rule the v1 commitment originally carried, as filed: the successor
+hash is anchored while the legacy key is sound; on a legacy break, the
+migration presenting the matching successor is the true one; a competing
+migration with no pre-committed successor is a forgery. That rule text is
+superseded by rule 02 above - presenting the successor proves nothing;
+a valid SLH-DSA signature from the committed successor over the
+designation statement is what makes a migration true. The successor key
+material itself never leaves the vault; only public keys and digests
+stand here.</p>
 <h2>8374 endpoint (Base rail + pot)</h2>
 <p>Manifest <a href="8374.json">8374.json</a> · SHA-256 <code>e37f676bd7f079e9137e41b93aade90a588bad620ed8adf88b4c4c1902da9a60</code> · anchored at anchor chain sequence 316 (purpose) with DCAC twin at sequence 22 (digest).</p>
 <table><tr><th>Key</th><th>Legacy</th><th>Successor scheme</th><th>Successor public key SHA-256</th></tr><tr><td>8374-relayer</td><td><code>0xB4a019cfd17DE2E6B00Aa2DAB159e24d9235Fb17</code></td><td>SLH-DSA-SHA2-128s (FIPS 205)</td><td><code>efadcd96b4e1dde28736c60c07bdf20b4208e871f16349cd1dd29e2ff46a007c</code></td></tr><tr><td>8374-pot-signing-key</td><td><code>0x7721aB66161e60fCcA59CCe2A86817cbdd9b16Be</code></td><td>SLH-DSA-SHA2-128s (FIPS 205)</td><td><code>61133fdbb6a377907fdd918f35653fc127f045389205f02d6abc4fe2baadcad3</code></td></tr></table>
