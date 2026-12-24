@@ -2,9 +2,9 @@
   "schema_version": "2.0.0",
   "season": 2026,
   "phase": "CFP_RANKINGS",
-  "last_updated": "2026-12-24T04:15:50Z",
+  "last_updated": "2026-12-24T04:27:53Z",
   "freshness": {
-    "generated_at": "2026-12-24T04:15:50Z",
+    "generated_at": "2026-12-24T04:27:53Z",
     "current_season_only": true,
     "historical_rankings_carried_forward": false,
     "rankings_state": "PUBLISHED_CURRENT_SEASON",
@@ -931,7 +931,7 @@
       "away_score": 10,
       "home_record": "",
       "away_record": "",
-      "status": "3RD 08:55",
+      "status": "3RD 03:20",
       "kickoff": "2026-12-24T02:00:00Z",
       "conference": "mountain-west",
       "note": "Liberty New Mexico"
