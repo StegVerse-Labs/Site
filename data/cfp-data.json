@@ -2,9 +2,9 @@
   "schema_version": "2.0.0",
   "season": 2026,
   "phase": "CFP_RANKINGS",
-  "last_updated": "2026-12-24T02:55:03Z",
+  "last_updated": "2026-12-24T03:15:36Z",
   "freshness": {
-    "generated_at": "2026-12-24T02:55:03Z",
+    "generated_at": "2026-12-24T03:15:36Z",
     "current_season_only": true,
     "historical_rankings_carried_forward": false,
     "rankings_state": "PUBLISHED_CURRENT_SEASON",
@@ -915,10 +915,10 @@
       "home": "Oregon St.",
       "away": "Stanford",
       "home_score": 21,
-      "away_score": 30,
+      "away_score": 33,
       "home_record": "",
       "away_record": "",
-      "status": "3RD 09:53",
+      "status": "3RD 00:00",
       "kickoff": "2026-12-24T00:30:00Z",
       "conference": "pac-12",
       "note": "Stanford Oregon St."
@@ -931,7 +931,7 @@
       "away_score": 3,
       "home_record": "",
       "away_record": "",
-      "status": "2ND 11:20",
+      "status": "2ND 04:01",
       "kickoff": "2026-12-24T02:00:00Z",
       "conference": "mountain-west",
       "note": "Liberty New Mexico"
