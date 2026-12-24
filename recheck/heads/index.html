@@ -16,8 +16,9 @@ sealed in the SKAP Vault at deposit 525. Its post-quantum successor
 deposit 530: on a break of the attestation key, a migration is true only
 with a valid SLH-DSA signature from that successor over the migration
 statement (PQ migration rule 02); presenting the public key proves
-nothing. Only the successor's hash is published here - its public key
-never has been.</p>
+nothing. The successor's public key itself stands published in the
+proof-of-possession package on the PQ page, where its signature over the
+possession statement can be checked.</p>
 <p>The attestation 2 file is <a href="attestation-v2.json">attestation-v2.json</a>; its SHA-256
 (fae2d3bc04042aa598f259168826fd0f2304764c4f57b2b577156bf8a5408356) is anchored on the anchor
 chain at sequence 346 and on DCAC at sequence 50 - the v1 attestation

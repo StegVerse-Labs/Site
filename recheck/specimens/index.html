@@ -1,6 +1,45 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Chain-native anchor specimens - StegVerse</title></head><body>
+<h1>Chain-native anchor specimens, version 4</h1>
+<p>Version 4 (2026-12-24) cures the convergent high finding of assessment
+round 3: version 3 staged its migration by a commitment anyone could
+overwrite, with no minimum age, and completed it by revealing the one-time
+secret in public transaction data, so an observer could overwrite the
+staged commitment or commit to their own authority and reveal the same
+secret first. Version 4 migrates under
+<a href="../pq/PQ__MIGRATION__RULE__03.md">PQ migration rule 03</a>
+(anchored on the anchor chain at sequence 348 and on DCAC at sequence 51):
+one candidate migration can be staged at a time and it cannot be
+overwritten; the staged commitment binds the secret, the new authority,
+both next commitments, and the SHA-256 of the successor's SLH-DSA
+signature over the rule's designation statement; a reveal counts only
+after a minimum commit age and must match the staged commitment on every
+binding; a verbatim copy of a valid reveal executes the staged migration
+to the staged authority and cannot redirect it. The Solana specimen's
+initialize now admits only its designated initializer, and advance()
+derives the new head from the record bytes presented on every specimen.
+Only hashes are published: the successor commitment
+(<code>31aefcd33e0b874a334e262e95ea14c2bf2c34635aedc3a5f5b5e9b4b473a9ab</code>)
+and the migration key hash
+(<code>161b0942e9f5d749e079a4aceb70690a98d8dccc83d195f142bcab0a7c82fccc</code>)
+stand as sealed in cure round 2; the successor public key is revealed
+only inside a migration.</p>
+<p>The build is StegVerse-SDK pull request 642, merged at
+<code>19ab53cd4a74226dbf2c80a4732ac6944aff4a9b</code>. Its discharge run
+(51680941216) concluded failure overall - carried by the ratchet group and
+two Python-3.9 provisioning groups that fail on main as well - with all
+three specimen validate groups green. The four runs before it failed on
+this build's own carriage defects, each cured and recorded in the version
+4 manifest: a Solidity immutables defect in the EVM validate check, and
+two Solana test-helper defects. The version 4 manifest is
+<a href="v4-manifest.json">v4-manifest.json</a>; its SHA-256
+(c9e08331f2c54142d965e77899be0530c6e2176a2caf14afcce33b11a12a9518)
+is the segment head of the twin segment close on the anchor chain at
+sequence 349 and on DCAC at sequence 52. The round-3 bar on deployment
+before this finding closed is satisfied by this discharge; deployment
+itself remains blocked at the funding faucets the manifest names, and
+the specimens remain research grade, deployed nowhere.</p>
 <h1>Chain-native anchor specimens, version 3</h1>
 <p>Version 3 (2026-12-24) cures the critical finding of assessment round 2:
 the version 2 migration gate accepted presentation of the successor public
