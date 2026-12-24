@@ -2,6 +2,21 @@
 <html lang="en"><head><meta charset="utf-8">
 <title>Post-quantum successor commitments - StegVerse</title></head><body>
 <h1>Post-quantum successor commitments</h1>
+<p><strong>Migration rule 02 (2026-12-24) supersedes the migration rule
+stated for the v1 manifests below.</strong> Assessment round 2 established
+that a migration gate accepting presentation of the successor public key
+proves nothing once the key is public - and the v1/v2 specimen keys were
+published. Under <a href="PQ__MIGRATION__RULE__02.md">PQ migration rule 02</a>
+(anchored at anchor chain 337 with DCAC twin 41), a migration is true only
+when its designation statement carries a valid SLH-DSA signature from the
+committed successor over that statement; presenting the public key proves
+nothing. The v1 and v2 manifests stand as filed; their rule text is
+superseded by rule 02. Possession is no longer asserted: all 18 committed
+successors signed a canonical statement on 2026-12-24, every signature
+verified before recording, in the
+<a href="proof-of-possession.json">proof-of-possession package</a>
+(SHA-256 <code>2fa676c61f03e7cc3226b3389668325aa4dd439dea02657ab049784f7f774121</code>,
+its hash anchored at anchor chain 338 with DCAC twin 42).</p>
 <p>On 2026-12-23, an SLH-DSA-SHA2-128s successor key was generated for each
 value key of the seven rails and sealed in the SKAP Vault. What is anchored on
 the public chains is the SHA-256 of each manifest below: in the anchor chain's

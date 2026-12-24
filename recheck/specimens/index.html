@@ -1,6 +1,39 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<title>Chain-native anchor specimens v2 - StegVerse</title></head><body>
+<title>Chain-native anchor specimens - StegVerse</title></head><body>
+<h1>Chain-native anchor specimens, version 3</h1>
+<p>Version 3 (2026-12-24) cures the critical finding of assessment round 2:
+the version 2 migration gate accepted presentation of the successor public
+key alone - a key that stands published in the wave 3 manifest below - with
+no signature checked, the new authority unbound, and the commitment not
+consumed. That gate was void, and PQ-SUCCESSOR-SPECIMENS-AUTHORITY-01 is
+burned for preimage gating. Under PQ migration rule 02, version 3 migrates
+by commit-reveal: a commitment binding the one-time migration secret, the
+new authority, and both successor commitments is staged first, and the
+reveal must recompute it exactly and match the sealed secret's hash; both
+commitments rotate on use, so a revealed secret can never migrate twice.
+Only hashes are published for version 3: the successor commitment
+(<code>31aefcd33e0b874a334e262e95ea14c2bf2c34635aedc3a5f5b5e9b4b473a9ab</code>)
+and the migration key hash
+(<code>161b0942e9f5d749e079a4aceb70690a98d8dccc83d195f142bcab0a7c82fccc</code>);
+the successor public key is not published. The Solana program binds a
+fixed program id (<code>AFWXNyDxUVeNjBeCg4JvtoyketFR5Z4wAEWFeFstHDuN</code>)
+in its source, so its build is reproducible by an outside reader.</p>
+<p>The build is StegVerse-SDK pull request 641, merged at
+<code>fbc3e86317c2d27cd05759e8d254a4550dbd69b0</code>. Its discharge run
+(51580215060) concluded failure overall - carried by the ratchet group and
+two Python-3.9 provisioning groups that fail on main as well - with all
+three specimen validate groups green: evm-anchor-specimen.validate,
+tron-anchor-specimen.validate, sol-anchor-specimen.validate. The run
+before it (51572129535) failed the EVM group because the group's own
+validate script still encoded the version 2 constructor; the script was
+cured and rehearsed end to end before the second run. The version 3
+manifest is <a href="v3-manifest.json">v3-manifest.json</a>; its SHA-256
+(33dac7d3735ec19fe5aba3be299a3229d69aebe7ee22715f18ea416b4138f3d5)
+is the segment head of the twin segment close on the anchor chain at
+sequence 343 and on DCAC at sequence 47. The bound of version 2 still
+holds for version 3: research grade, not deployed to any public testnet,
+the deployment legs blocked at the funding faucets the manifest names.</p>
 <h1>Chain-native anchor specimens, version 2</h1>
 <p>Three research-grade specimens - Solana, EVM, and Tron - each hold a
 chain head on their own chain and advance it under an authority key. Version 2
@@ -9,10 +42,11 @@ and a post-quantum successor is committed in advance. Each specimen carries
 the SHA-256 of its SLH-DSA-SHA2-128s successor public key
 (<code>88b61e45ed9d2be98a2e44a6d09f64b2ddd03899f6798335a63f36411e432e61</code>);
 the successor itself is sealed in the SKAP Vault
-(PQ-SUCCESSOR-SPECIMENS-AUTHORITY-01, deposit 535). A migration that presents
-the matching successor preimage is the true one; the full signature over a
-migration statement is verified by the verifying party, and a rehearsal
-statement was signed and verified in the build.</p>
+(PQ-SUCCESSOR-SPECIMENS-AUTHORITY-01, deposit 535). The migration rule as
+printed for version 2 - that a migration presenting the matching successor
+preimage is the true one - is superseded by PQ migration rule 02 and is
+void as stated: the public key stands published in the manifest below, so
+its presentation proves nothing. Version 3 above replaces the gate.</p>
 <p>The build is StegVerse-SDK pull request 639, merged at
 <code>6a2a0649a5cf915e27e57a8cbfa0acf304018148</code>. Its discharge run
 (51495548896) ran each specimen's validate group green: the EVM contract

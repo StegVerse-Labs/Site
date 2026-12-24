@@ -1,8 +1,8 @@
 {
  "chains": [
   {
-   "entries": 330,
-   "head": "21398c54f0c9526fa9f58ed98f9ce69a10330fbfd1df252b6d87deb3901e6382",
+   "entries": 346,
+   "head": "2e1a76eed322426db8f09b9fbb6345d95e92fb4cbeec2cea8126e32c0e10ec0a",
    "name": "Anchor chain",
    "parts": [
     "ac-part-01.json",
@@ -16,14 +16,14 @@
    ]
   },
   {
-   "entries": 34,
-   "head": "e2b6b83e0fe702ff824668c6b3fd7bf08f141cb677568e073dc64feea7e65745",
+   "entries": 50,
+   "head": "e97f4c617ebcc2324aaf8236c3a18c0be95527a2111ec32bce653dd18166cfb6",
    "name": "DCAC",
    "parts": [
     "dcac-entries.json"
    ]
   }
  ],
- "published": "2026-12-23",
+ "published": "2026-12-24",
  "rule": "Each entry hash is SHA-256 over the canonical JSON of {seq, prev, payload}: object keys sorted, compact separators (',' and ':'), non-ASCII escaped as \\uXXXX (Python json.dumps with sort_keys=True, separators=(',',':'), ensure_ascii=True). The first entry's prev is the string GENESIS; every later entry's prev is the previous entry's hash. A chain rechecks when every entry hash recomputes and every prev link holds."
 }

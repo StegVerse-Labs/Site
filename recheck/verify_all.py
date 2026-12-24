@@ -55,20 +55,22 @@ RAILS = ["ethereum", "polygon", "arbitrum", "bsc", "solana"]
 def fetch(url):
     # Whole-response reads, retried: some transports truncate long
     # responses, and a truncated export must never be graded as a
-    # chain fault.
+    # chain fault. The Python urllib transport through this host's
+    # egress proxy truncates large exports SILENTLY (no exception,
+    # the body just ends early - seen on the 114 MB router export
+    # and the base ndjson export), so the fetch rides curl, the
+    # transport the record's standing rule names for public-face
+    # reads. --fail makes HTTP errors raise instead of returning
+    # an error page as if it were the export.
+    import subprocess
     last = None
     for _ in range(4):
         try:
-            req = urllib.request.Request(
-                url, headers={"User-Agent": "verify"})
-            with urllib.request.urlopen(req, timeout=120) as r:
-                chunks = []
-                while True:
-                    chunk = r.read(1 << 20)
-                    if not chunk:
-                        break
-                    chunks.append(chunk)
-                return b"".join(chunks)
+            out = subprocess.run(
+                ["curl", "-fsSL", "--max-time", "280",
+                 "-A", "verify", url],
+                capture_output=True, check=True)
+            return out.stdout
         except Exception as e:
             last = e
     raise last
@@ -195,27 +197,93 @@ def main():
         data = load(f"{rail}.json",
                     f"https://{host}.stegverse.org/chain")
         reports.append(verify_rail(data["entries"], f"rail {rail}"))
-    # Cross-checks: computed heads against the anchor chains' welds.
+    # Cross-checks: computed heads against the anchor chains'
+    # welds and closes. ENFORCED since cure round 2 (R2-09: in
+    # v1 these printed but never moved the exit code). A weld
+    # pins a moment: the enforced property is ancestry — the
+    # latest welded digest for a segment must be the computed
+    # head itself or an entry hash inside the computed chain.
+    # A weld digest found nowhere in the chain means the chains
+    # diverged, and the run fails.
+    hashes = {"8374 endpoint (base)":
+              [e["hash"] for e in base_entries],
+              "4lph4 (tron rail)":
+              [e["hash"] for e in tron_entries]}
+    for rail in RAILS:
+        host = "bnb" if rail == "bsc" else rail
+        data = load(f"{rail}.json",
+                    f"https://{host}.stegverse.org/chain")
+        hashes[f"rail {rail}"] = [e["hash"] for e in data["entries"]]
     welds = {}
     for e in ac:
         seg = e["payload"].get("segment") or {}
         if seg.get("segment_id"):
             welds[seg["segment_id"]] = e["payload"]["digest"]
     cross = {}
-    for name, seg_id in [("ethereum", "rail-ethereum"),
-                         ("polygon", "rail-polygon"),
-                         ("arbitrum", "rail-arbitrum"),
-                         ("bsc", "rail-bsc"),
-                         ("solana", "rail-solana"),
-                         ("4lph4", "4lph4-tron")]:
-        want = "4lph4 (tron rail)" if name == "4lph4" else f"rail {name}"
+    cross_ok = True
+    for name, seg_id, want in [
+            ("ethereum", "rail-ethereum", "rail ethereum"),
+            ("polygon", "rail-polygon", "rail polygon"),
+            ("arbitrum", "rail-arbitrum", "rail arbitrum"),
+            ("bsc", "rail-bsc", "rail bsc"),
+            ("solana", "solana-rail-segment", "rail solana"),
+            ("4lph4", "tron-4lph4-segment", "4lph4 (tron rail)"),
+            ("base", "base-8374-segment", "8374 endpoint (base)")]:
         r = next(x for x in reports if x["chain"] == want)
+        w = welds.get(seg_id)
+        if w is None:
+            status = "NO_WELD_ON_RECORD"
+            cross_ok = False
+        elif w == r["head"]:
+            status = "AT_HEAD"
+        elif w in hashes[want]:
+            status = "ANCESTOR"
+        else:
+            status = "NOT_IN_CHAIN"
+            cross_ok = False
         cross[name] = {"computed_head": r["head"],
-                       "latest_weld_on_anchor_chain":
-                           welds.get(seg_id)}
-    out = {"reports": reports, "weld_cross_checks": cross}
+                       "latest_weld_on_anchor_chain": w,
+                       "weld_status": status}
+    # Twin consistency: for every segment closed on both chains,
+    # the shared fields of the latest closes must agree (the
+    # chain-local prev_close is exempt by schema v2.1).
+    def latest_closes(entries):
+        out = {}
+        for e in entries:
+            seg = e["payload"].get("segment") or {}
+            if seg.get("segment_id"):
+                out[seg["segment_id"]] = (
+                    e["payload"]["digest"], seg.get("span_first"),
+                    seg.get("span_last"),
+                    seg.get("manifest_sha256"))
+        return out
+    ac_c, dc_c = latest_closes(ac), latest_closes(dcac)
+    twin_bad = {s: (ac_c[s], dc_c[s]) for s in ac_c
+                if s in dc_c and ac_c[s] != dc_c[s]}
+    # Live-vs-recheck: the AC/DCAC copies this page republishes
+    # must carry the same heads as the live exports (skipped in
+    # --from-files mode, and reported as skipped).
+    live_check = "SKIPPED_FROM_FILES"
+    if not src:
+        live_ac = load("live-ac.json",
+                       "https://ac.stegverse.org/anchor/chain")
+        live_dc = load("live-dcac.json",
+                       "https://dcac.stegverse.org/dcac/chain")
+        la = live_ac["entries"] if isinstance(live_ac, dict) \
+            else live_ac
+        ld = live_dc["entries"] if isinstance(live_dc, dict) \
+            else live_dc
+        live_check = (
+            "MATCH" if la[-1]["hash"] == ac[-1]["hash"]
+            and ld[-1]["hash"] == dcac[-1]["hash"]
+            else "STALE")
+    out = {"reports": reports, "weld_cross_checks": cross,
+           "twin_close_mismatches": twin_bad,
+           "live_vs_recheck": live_check}
     print(json.dumps(out, indent=1, sort_keys=True))
     ok = all(r["verdict"].startswith("MATCH") for r in reports)
+    ok = ok and cross_ok and not twin_bad \
+        and live_check in ("MATCH", "SKIPPED_FROM_FILES")
     sys.exit(0 if ok else 1)
 
 

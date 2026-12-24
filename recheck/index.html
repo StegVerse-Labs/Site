@@ -39,20 +39,28 @@ hash recomputes and every link holds, ending at the stated head.</p>
 <a href="data/ac-part-03.json">3</a> <a href="data/ac-part-04.json">4</a>
 <a href="data/ac-part-05.json">5</a> <a href="data/ac-part-06.json">6</a>
 <a href="data/ac-part-07.json">7</a> <a href="data/ac-part-08.json">8</a>. Anyone can recompute from them with any tool;
-this page is a convenience, not a gate. Published copy as of 2026-12-23: anchor
-chain sequence 330, DCAC sequence 34. New entries are appended on the live chains
+this page is a convenience, not a gate. Published copy as of 2026-12-24: anchor
+chain sequence 346, DCAC sequence 50. New entries are appended on the live chains
 and this copy is republished; a recheck here grades the chains as published.</p>
 
 <p>One verifier for every chain: <a href="verify_all.py">verify_all.py</a>
-recomputes both anchor chains, the 8374 endpoint (accounting its disclosed
-fork explicitly), the router, the Tron rail and the five welded rail chains
-from their public exports, with no default pins.</p>
+recomputes both anchor chains, the 8374 endpoint (whose verdict form is
+MATCH_WITH_DISCLOSED_FORK: the main line replays clean and the disclosed
+branch at entries 445-446, both PAIR-000123, stands as filed), the router,
+the Tron rail and the five welded rail chains from their public exports,
+with no default pins. The verifier's exit code also enforces the weld
+ancestry of every closed segment, the twin-close consistency of the two
+anchor chains, and the freshness of this published copy against the live
+chains.</p>
 
 <p>Companion records: the <a href="pq/">post-quantum successor commitments</a>
 (the seven rail manifests anchored at anchor chain 316-322 with DCAC twins
-22-28, published so the commitments can be verified against the chains), and
-the <a href="heads/">signed head attestation</a>, the <a href="specimens/">chain-native anchor specimens v2</a>, and the <a href="rules/DCAC__RULE__01.md">DCAC rule artifact</a> whose SHA-256
-(b20fba51...) the DCAC writer verifies against its pin before it will issue.</p>
+22-28, published so the commitments can be verified against the chains;
+PQ migration rule 02 and the proof-of-possession package stand on the same
+page), the <a href="heads/">signed head attestation</a>, the <a href="specimens/">chain-native anchor specimens</a>, the <a href="rules/DCAC__RULE__01.md">DCAC rule artifact</a> whose SHA-256
+(b20fba51...) the DCAC writer verifies against its pin before it will issue,
+and the <a href="rules/RULE__ARTIFACT__ANCHOR__WRITER__01.md">anchor writer rule artifact</a> whose SHA-256 (626b4959...)
+anchor chain sequence 292 binds.</p>
 
 <footer>
 <p>Findings carried into this surface: the derivation rule unpublished beside the
