@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Chain-native anchor specimens v2 - StegVerse</title></head><body>
+<h1>Chain-native anchor specimens, version 2</h1>
+<p>Three research-grade specimens - Solana, EVM, and Tron - each hold a
+chain head on their own chain and advance it under an authority key. Version 2
+adds what the first assessment round named missing: the authority can rotate,
+and a post-quantum successor is committed in advance. Each specimen carries
+the SHA-256 of its SLH-DSA-SHA2-128s successor public key
+(<code>88b61e45ed9d2be98a2e44a6d09f64b2ddd03899f6798335a63f36411e432e61</code>);
+the successor itself is sealed in the SKAP Vault
+(PQ-SUCCESSOR-SPECIMENS-AUTHORITY-01, deposit 535). A migration that presents
+the matching successor preimage is the true one; the full signature over a
+migration statement is verified by the verifying party, and a rehearsal
+statement was signed and verified in the build.</p>
+<p>The build is StegVerse-SDK pull request 639, merged at
+<code>6a2a0649a5cf915e27e57a8cbfa0acf304018148</code>. Its discharge run
+(51495548896) ran each specimen's validate group green: the EVM contract
+suite, the Tron suite, and the Solana group - two clean builds with matching
+hashes, a local validator deploy, and the program's tests. The EVM and Tron
+contracts are byte-identical (SHA-256
+<code>13ac0781054616b03a878ddd09a3c6089918d481bd0f017382bff18c31e58ff2</code>).</p>
+<p>The wave 3 manifest is <a href="wave3-manifest.json">wave3-manifest.json</a>;
+its SHA-256 (8c16eda906222606c13edd196ae605b113cad78ae4fbbdf6aa57813879696f94)
+is the segment head of the twin segment close that stands on the anchor chain
+at sequence 330 and on DCAC at sequence 34, with the identical segment block
+on both chains.</p>
+<p>Bound, stated plainly: the specimens are research grade and are not
+deployed to any public testnet. The deployment legs stand blocked at their
+funding faucets - the Sepolia PoW faucet requires a captcha this build's
+session cannot complete, the Tron Nile faucet is Turnstile-gated, and Solana
+devnet airdrops were rate-limited from the build's egress address. The
+manifest names each predicate. Nothing here is a mainnet act.</p>
+<p>Back to the <a href="../">recheck page</a>.</p>
+</body></html>

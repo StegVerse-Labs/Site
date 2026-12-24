@@ -1,0 +1,41 @@
+{
+ "schema": "stegverse.specimen-wave3-manifest/v1",
+ "segment": "specimens-chain-native",
+ "version": 2,
+ "date": "2026-12-23",
+ "contracts": {
+  "evm_tron_byte_identical_sha256": "13ac0781054616b03a878ddd09a3c6089918d481bd0f017382bff18c31e58ff2",
+  "sol_program_local_reproducible_build_sha256": "316495fec9b8d35f04db02b29dd7539aca9b420dd2f56068a4abc3c71ee4be5b",
+  "sol_program_build_provenance": "local two-clean-build check; CI validate asserts its own two builds match"
+ },
+ "successor": {
+  "specimen": "PQ-SUCCESSOR-SPECIMENS-AUTHORITY-01",
+  "deposit_seq": 535,
+  "pubkey_hex": "888c2c2b9dc1857299a4958183385807901f1ba6c4882cd33068a4c585b5977a",
+  "commitment_sha256": "88b61e45ed9d2be98a2e44a6d09f64b2ddd03899f6798335a63f36411e432e61"
+ },
+ "deployer": {
+  "specimen": "SPECIMENS-DEPLOYER-01",
+  "evm_address": "0xA01C5aE47f15eb3C5a006BFEDE7b0B72c150710D"
+ },
+ "carriage": {
+  "repo": "StegVerse-org/StegVerse-SDK",
+  "pull_request": 639,
+  "branch_head": "f75b613cb682f1ae4125a36d2630b0fcf96c9650",
+  "merge_commit": "6a2a0649a5cf915e27e57a8cbfa0acf304018148",
+  "discharge_run": 51495548896,
+  "discharge_groups": ["sol-anchor-specimen.validate success", "evm-anchor-specimen.validate success", "tron-anchor-specimen.validate success"]
+ },
+ "rehearsals": {
+  "evm_foundry_local": "9/9 pass",
+  "tron_tronbox_local": "8/8 pass",
+  "sol_ci": "two clean builds match, local validator deploy, program show, JS tests pass (run 51495548896)"
+ },
+ "gap_spec_3_root_cause": "solana program show resolves a default signer from the CLI config even for a read; the per-run wallet was passed by --keypair to airdrop/deploy but never registered as the config default, and no default keypair exists on the CI runner ('No default signer found'). Deploy was succeeding. Cure: solana config set --keypair <per-run wallet> before the airdrop. An earlier anchor 1.1.2 IDL-builder defect (literal '+{toolchain}' passed to cargo when RUSTUP_TOOLCHAIN is set) was cured in the same script.",
+ "testnet_deployments": {
+  "status": "not deployed; blocked at funding faucets, named remainders",
+  "evm_sepolia": "pk910 PoW faucet requires a captcha at session start (INVALID_CAPTCHA); Coinbase CDP faucet API 401 (key required); other reachable faucets account-gated",
+  "tron_nile": "nileex faucet is Cloudflare Turnstile-gated",
+  "solana_devnet": "requestAirdrop rate-limited from the shared egress IP (9 attempts refused); alternates exhausted; built .so and keypairs stand ready in ~/workspace/wave3-sol-devnet/"
+ }
+}
