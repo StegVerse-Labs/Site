@@ -53,9 +53,25 @@ RAILS = ["ethereum", "polygon", "arbitrum", "bsc", "solana"]
 
 
 def fetch(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "verify"})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return r.read()
+    # Whole-response reads, retried: some transports truncate long
+    # responses, and a truncated export must never be graded as a
+    # chain fault.
+    last = None
+    for _ in range(4):
+        try:
+            req = urllib.request.Request(
+                url, headers={"User-Agent": "verify"})
+            with urllib.request.urlopen(req, timeout=120) as r:
+                chunks = []
+                while True:
+                    chunk = r.read(1 << 20)
+                    if not chunk:
+                        break
+                    chunks.append(chunk)
+                return b"".join(chunks)
+        except Exception as e:
+            last = e
+    raise last
 
 
 def canon(obj, ascii_only):
