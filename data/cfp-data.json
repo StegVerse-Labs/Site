@@ -2,9 +2,9 @@
   "schema_version": "2.0.0",
   "season": 2026,
   "phase": "CFP_RANKINGS",
-  "last_updated": "2026-12-24T00:48:13Z",
+  "last_updated": "2026-12-24T00:56:18Z",
   "freshness": {
-    "generated_at": "2026-12-24T00:48:13Z",
+    "generated_at": "2026-12-24T00:56:18Z",
     "current_season_only": true,
     "historical_rankings_carried_forward": false,
     "rankings_state": "PUBLISHED_CURRENT_SEASON",
@@ -905,7 +905,7 @@
       "away_score": 0,
       "home_record": "",
       "away_record": "",
-      "status": "3RD 01:53",
+      "status": "4TH 13:26",
       "kickoff": "2026-12-23T22:30:00Z",
       "conference": "mountain-west",
       "note": "UTSA Air Force"
@@ -918,7 +918,7 @@
       "away_score": 7,
       "home_record": "",
       "away_record": "",
-      "status": "1ST 13:02",
+      "status": "1ST 10:26",
       "kickoff": "2026-12-24T00:30:00Z",
       "conference": "pac-12",
       "note": "Stanford Oregon St."
