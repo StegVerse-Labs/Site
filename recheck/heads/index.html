@@ -7,19 +7,26 @@ either chain, and an entry's authority is its position in the recomputed
 chain. What stands here is a companion record - a statement of the two heads
 at a moment, signed by a named key whose successor is pre-committed, so a
 reader who wants a key-bound statement has one to check.</p>
-<p>Attested at 2026-12-23T23:41:42Z: anchor chain at 328 entries,
-head <code>063edb23928f029c6bda0e70e85d5972589ebdf0de7b378f2f89bc75de7a4f55</code>; DCAC at 33 entries,
-head <code>725aa59d2191409231ada5a7c0ac949c96b6dedc30ba333e59360c8bfcd7be3a</code>.</p>
+<p>Attestation 2, signed 2026-12-24: anchor chain at 345 entries,
+head <code>77dc67c7856d766faa51ac2cd8cd7a526d6eb224e18a4cbf92fa9ee9a52b68c2</code>; DCAC at 49 entries,
+head <code>62f7fee8e4007f19d1dab9bc22fdcef0b475466b856ffdb7e48380fcad60366f</code>.</p>
 <p>Key: HEAD-ATTESTATION-01, Ed25519, public key <code>ABDKYPo2susUuMfLPM5AqESyFmKvDRoUgDtJZu3jz1JS</code>,
 sealed in the SKAP Vault at deposit 525. Its post-quantum successor
 (SLH-DSA-SHA2-128s) public-key SHA-256 is <code>7c7c9733f516b760784fe208838a17eaafd1dacd0549c3b7af17389000a0e818</code>, sealed at
-deposit 530: on a break of the attestation key, the migration presenting
-the matching successor is the true one.</p>
-<p>The attestation file is <a href="attestation.json">attestation.json</a>; its SHA-256
-(5abd19d0586cc84cb042bae858af7e702a968fa61b4e93ef789af8cfbc8535bf) is anchored on the anchor
-chain at sequence 329. On witnesses: no external timestamping service is adopted. The
+deposit 530: on a break of the attestation key, a migration is true only
+with a valid SLH-DSA signature from that successor over the migration
+statement (PQ migration rule 02); presenting the public key proves
+nothing. Only the successor's hash is published here - its public key
+never has been.</p>
+<p>The attestation 2 file is <a href="attestation-v2.json">attestation-v2.json</a>; its SHA-256
+(fae2d3bc04042aa598f259168826fd0f2304764c4f57b2b577156bf8a5408356) is anchored on the anchor
+chain at sequence 346 and on DCAC at sequence 50 - the v1 attestation
+carried no DCAC twin; this one does. Attestation 1 stands as filed:
+<a href="attestation.json">attestation.json</a>, SHA-256
+5abd19d0586cc84cb042bae858af7e702a968fa61b4e93ef789af8cfbc8535bf, anchored at anchor
+chain sequence 329, attesting the chains at 328 and 33 entries. On witnesses: no external timestamping service is adopted. The
 witnesses are this repository's own history, which timestamps the publication, and the
-anchor entry itself. That is stated plainly because it is the bound of what the
+anchor entries themselves. That is stated plainly because it is the bound of what the
 attestation proves: the heads as signed, at the publication the record shows.</p>
 <p>Back to the <a href="../">recheck page</a>.</p>
 </body></html>

@@ -1,0 +1,38 @@
+{
+ "signature": "2gvboqFaKYZh27f6sY7p8bTVZmUxLFhQqqrYkkMVJNZZP7bAuTrHN4H5NQxSe8YouE11nDuGAsdhEUuA5JdAz79o",
+ "statement": {
+  "attestation": 2,
+  "attestation_key": {
+   "public_key": "ABDKYPo2susUuMfLPM5AqESyFmKvDRoUgDtJZu3jz1JS",
+   "scheme": "Ed25519",
+   "skap_deposit_seq": 525,
+   "specimen": "HEAD-ATTESTATION-01"
+  },
+  "heads": {
+   "anchor_chain": {
+    "entries": 345,
+    "head": "77dc67c7856d766faa51ac2cd8cd7a526d6eb224e18a4cbf92fa9ee9a52b68c2"
+   },
+   "dcac": {
+    "entries": 49,
+    "head": "62f7fee8e4007f19d1dab9bc22fdcef0b475466b856ffdb7e48380fcad60366f"
+   }
+  },
+  "issued_at": "2026-12-24T12:06:03Z",
+  "note": "Heads as read from the chain files at signing time, before this attestation's own anchor entries. The chains themselves are hash-only; this signed statement is a companion record, not a link in either chain. Anchored on both chains (cure round 2, R2-18: the v1 attestation had no DCAC twin).",
+  "previous": {
+   "anchor_chain_seq": 329,
+   "attestation": 1,
+   "dcac_twin": null,
+   "file_sha256": "5abd19d0586cc84cb042bae858af7e702a968fa61b4e93ef789af8cfbc8535bf"
+  },
+  "schema": "stegverse.head-attestation/v1",
+  "successor": {
+   "pubkey_sha256": "7c7c9733f516b760784fe208838a17eafd1dacd0549c3b7af17389000a0e818",
+   "scheme": "SLH-DSA-SHA2-128s (FIPS 205)",
+   "skap_deposit_seq": 530,
+   "specimen": "PQ-SUCCESSOR-HEAD-ATTESTATION-01"
+  }
+ },
+ "verify": "Ed25519 over the canonical JSON of 'statement' (sorted keys, separators (',',':'), UTF-8)"
+}
