@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "receipt_id": "site-va-document-evidence-validation-001",
-  "observed_at": "2026-12-25T00:49:52+00:00",
+  "observed_at": "2026-12-25T01:42:24+00:00",
   "state": "VERIFIED",
   "task_location": "StegVerse-Labs/Site#116",
   "fixture": "data/va-claim-assistant/fixtures/document-evidence-session.json",
@@ -15,5 +15,5 @@
   "public_upload_enabled": false,
   "authority_effect": false,
   "activation_effect": false,
-  "receipt_sha256": "14af381ecdde0bf83c5806e04cdd13e51b276d3c13ac5404ec2a56c508ee97d1"
+  "receipt_sha256": "d13db112ee6cea8541a21eefa5274e3ff39c5a703d0b7f58c676f4867ecad8c7"
 }
