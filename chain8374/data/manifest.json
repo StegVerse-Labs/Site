@@ -1,0 +1,75 @@
+{
+ "document": "8374 receipt-chain export manifest",
+ "chain": "8374 endpoint receipt chain (production)",
+ "rules": "receipt-chain-rules/1",
+ "format": "NDJSON: one JSON object per line, the stored segment lines verbatim, in chain order",
+ "hash_rule": "entry.hash = SHA-256(entry.prev as UTF-8 || canonical(entry.content)); canonical = JSON with sorted keys and separators (\",\", \":\"), serialized with ensure_ascii=true (non-ASCII characters escaped as \\uXXXX) before hashing; the first entry's prev is \"GENESIS\"",
+ "pair_rule": "a receipt pair is two consecutive entries sharing content.pair_id (index_in_pair 0 then 1); the second member's content.pair_anchor equals the first member's entry hash",
+ "segments": [
+  "segment-0001.jsonl",
+  "segment-0002.jsonl",
+  "segment-0003.jsonl",
+  "segment-0004.jsonl"
+ ],
+ "segment_details": [
+  {
+   "name": "segment-0001.jsonl",
+   "entries": 500,
+   "bytes": 1012752,
+   "sha256": "f349cbe372f7cd7be01b3597702fdf1bc2f82509d1b71a98c55931ee840af514",
+   "torn_tail_bytes": 0
+  },
+  {
+   "name": "segment-0002.jsonl",
+   "entries": 500,
+   "bytes": 1246503,
+   "sha256": "b599c5dab688055c536f4067f973480c8e5b7fa475f78ca431532002d83e556b",
+   "torn_tail_bytes": 0
+  },
+  {
+   "name": "segment-0003.jsonl",
+   "entries": 500,
+   "bytes": 985936,
+   "sha256": "09d27c440a23ab48043a045ed38437cb55de5b82dab4da37523501d6c3894004",
+   "torn_tail_bytes": 0
+  },
+  {
+   "name": "segment-0004.jsonl",
+   "entries": 204,
+   "bytes": 426981,
+   "sha256": "e94d1b77f2474ac458d9796850a4cbf1219d6ddd0460eede4d0eeeb7b21689b6",
+   "torn_tail_bytes": 0
+  }
+ ],
+ "export_bytes": 3672172,
+ "generated_at": "2026-12-25T07:23:42.919511+00:00",
+ "entries": 1704,
+ "pairs": 717,
+ "terminal_anchor": "b608a0d7a68a2f4078412bb3d6056fa178adc8c2612e5ef129aedecc4473564c",
+ "torn_tail_bytes": 0,
+ "export_url": "https://8374.stegverse.org/chain/export.ndjson",
+ "paging": {
+  "parameters": "offset, limit (entry counts) on export_url",
+  "page_entries_recommended": 32,
+  "note": "the complete export is the concatenation of the windows in offset order; paging is a transport fetch strategy for legs that truncate large single responses -- the recompute over the assembled stream is the verification"
+ },
+ "manifest_url": "https://8374.stegverse.org/chain/manifest.json",
+ "verifier": {
+  "name": "verify_chain.py",
+  "url": "https://8374.stegverse.org/chain/verifier.py",
+  "sha256": "55a690eb0db262be86d68b278f180b9357de1ad28ac7b496d6915e3c17e651c7",
+  "usage": "python3 verify_chain.py https://8374.stegverse.org/chain",
+  "requires": "Python 3, standard library only"
+ },
+ "portable_verifier": {
+  "name": "verify_all_chains.py",
+  "url": "https://8374.stegverse.org/chain/verify_all_chains.py",
+  "sha256": "157403b25af78372b6823dc4c75b5ca0b31d546f4afcbb9d3c0251f9d0602b4f",
+  "usage": "python3 verify_all_chains.py",
+  "what": "verifies ALL FOUR published chains (endpoint, router, SKAP, 4LPH4) against pinned terminal anchors; the pins are stated in the script and overridable --pin chain=hex, so standing is checked against the record's anchors, not this server's word",
+  "requires": "Python 3, standard library only"
+ },
+ "origin": "https://8374.stegverse.org",
+ "served": "live read of the production receipts at request time (read-only); the export can never drift from the chain it exports",
+ "patent_pending": "U.S. Provisional Patent Application No. 64/198,910, filed November 14, 2026 \u2014 patent pending."
+}
