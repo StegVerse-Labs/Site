@@ -35,17 +35,17 @@
   },
   {
    "name": "segment-0004.jsonl",
-   "entries": 204,
-   "bytes": 426981,
-   "sha256": "e94d1b77f2474ac458d9796850a4cbf1219d6ddd0460eede4d0eeeb7b21689b6",
+   "entries": 206,
+   "bytes": 431487,
+   "sha256": "5a502bdfb7f5c60df86e86c6a9c2a9e1d3ee420c6cc4ec809609360e1da268f7",
    "torn_tail_bytes": 0
   }
  ],
- "export_bytes": 3672172,
- "generated_at": "2026-12-25T07:23:42.919511+00:00",
- "entries": 1704,
- "pairs": 717,
- "terminal_anchor": "b608a0d7a68a2f4078412bb3d6056fa178adc8c2612e5ef129aedecc4473564c",
+ "export_bytes": 3676678,
+ "generated_at": "2026-12-25T07:40:50.615565+00:00",
+ "entries": 1706,
+ "pairs": 718,
+ "terminal_anchor": "02742c48ee25962aaef7b98c1cd577454580cb62537d9e1cf48c57618c241203",
  "torn_tail_bytes": 0,
  "export_url": "https://8374.stegverse.org/chain/export.ndjson",
  "paging": {
