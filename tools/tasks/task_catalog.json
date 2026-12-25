@@ -8870,6 +8870,29 @@
     "timeout_minutes": 5,
     "python_version": "3.11"
    }
+  },
+  {
+   "id": "skap-custody-establishment.validate",
+   "catalog_addition": "SKAP custody establishment: the published SKAP custody-chain state (skap/custody/data/) must descend from the custody projection (skap/custody/projection/, entering the repository from the host tree's verified fold, cross-checked against the Ecosystem KV custody projection SKAP__CUSTODY__PROJECTION__01). Any state change of the published custody chain data is a transition; this group is the workflow act that establishes the new state from the projection. Born in catalog form at DOOR__CONVERSION__08 build step 4, 2026-12-25; no folded source workflow.",
+   "events": [
+    "pull_request",
+    "push"
+   ],
+   "env": {},
+   "steps": [
+    {
+     "name": "Establish SKAP custody state from the custody projection",
+     "run_file": "tools/tasks/steps/skap-custody-establishment.validate/01-establish-from-projection.sh",
+     "run_sha256": "b57bd94ced118a9f929dffd27a6010f3c704116ea0fb86763eb6552f89ce6741"
+    }
+   ],
+   "artifacts": [],
+   "runner": {
+    "fetch_depth": "1",
+    "persist_credentials": "false",
+    "timeout_minutes": 5,
+    "python_version": "3.11"
+   }
   }
  ],
  "python_support": {
