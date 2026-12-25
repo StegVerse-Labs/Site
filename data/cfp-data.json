@@ -2,13 +2,15 @@
   "schema_version": "2.0.0",
   "season": 2026,
   "phase": "CFP_RANKINGS",
-  "last_updated": "2026-12-24T23:55:20Z",
+  "last_updated": "2026-12-25T00:31:40Z",
   "freshness": {
-    "generated_at": "2026-12-24T23:55:20Z",
+    "generated_at": "2026-12-25T00:31:40Z",
     "current_season_only": true,
     "historical_rankings_carried_forward": false,
     "rankings_state": "PUBLISHED_CURRENT_SEASON",
-    "source_errors": {},
+    "source_errors": {
+      "next_games": "ValueError: ESPN scoreboard payload carries no current week number"
+    },
     "supporting_source_observed": true
   },
   "sources": [
@@ -953,11 +955,11 @@
       "id": "6679728",
       "home": "UNLV",
       "away": "San Diego St.",
-      "home_score": null,
-      "away_score": null,
+      "home_score": 7,
+      "away_score": 7,
       "home_record": "",
       "away_record": "",
-      "status": "7:00 PM ET",
+      "status": "1ST 06:37",
       "kickoff": "2026-12-25T00:00:00Z",
       "conference": "mountain-west",
       "note": "San Diego St. UNLV"
