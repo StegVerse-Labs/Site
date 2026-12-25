@@ -29,5 +29,21 @@ chain sequence 329, attesting the chains at 328 and 33 entries. On witnesses: no
 witnesses are this repository's own history, which timestamps the publication, and the
 anchor entries themselves. That is stated plainly because it is the bound of what the
 attestation proves: the heads as signed, at the publication the record shows.</p>
+<p>Attestation 3, signed 2026-12-24: anchor chain at 349 entries,
+head <code>7eabfebef6d9998102156ca5dd6ffff1f9152052e986c035d66b1c1a7fac9603</code>; DCAC at 52 entries,
+head <code>4e27f232abd4d8db60f76da66bdc1291701d435fb368aad024affd4cb4f75089</code>.</p>
+<p>Why a third attestation stands: attestation 2's signature is valid, but the
+successor public-key SHA-256 inside its signed statement is 63 hex characters -
+one character dropped where its driver split a hand-typed string across two
+lines - and no key can ever match the value it signed. Attestation 2 stands as
+filed. In attestation 3 the successor hash is read from the attestation 1
+statement and the proof-of-possession package and cross-checked against the
+SHA-256 of the published successor public key bytes; all three agree on the
+value in the key paragraph above, and every hash field in the statement was
+checked as 64-char lowercase hex before signing. The chain writers now refuse
+a malformed manifest hash in a segment close under the same rule.</p>
+<p>The attestation 3 file is <a href="attestation-v3.json">attestation-v3.json</a>; its SHA-256
+(94e36588f6ccddae1c698074b23effcfd03d232cee7a9c64f0f9b1cc2cc2d4a5) is anchored on the anchor
+chain at sequence 350 and on DCAC at sequence 53.</p>
 <p>Back to the <a href="../">recheck page</a>.</p>
 </body></html>

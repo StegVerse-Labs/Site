@@ -1,0 +1,38 @@
+{
+ "signature": "2sVsicmjZKaQZkT1bvoZqSWse1eCEhWoHfsztepkW5g7oQrzGr26hu3iRp9i64LEUbz11L65J1HPU1wbM5iAESwE",
+ "statement": {
+  "attestation": 3,
+  "attestation_key": {
+   "public_key": "ABDKYPo2susUuMfLPM5AqESyFmKvDRoUgDtJZu3jz1JS",
+   "scheme": "Ed25519",
+   "skap_deposit_seq": 525,
+   "specimen": "HEAD-ATTESTATION-01"
+  },
+  "heads": {
+   "anchor_chain": {
+    "entries": 349,
+    "head": "7eabfebef6d9998102156ca5dd6ffff1f9152052e986c035d66b1c1a7fac9603"
+   },
+   "dcac": {
+    "entries": 52,
+    "head": "4e27f232abd4d8db60f76da66bdc1291701d435fb368aad024affd4cb4f75089"
+   }
+  },
+  "issued_at": "2026-12-25T00:41:40Z",
+  "note": "Heads as read from the chain files at signing time, before this attestation's own anchor entries. The chains themselves are hash-only; this signed statement is a companion record, not a link in either chain. CURE (cure round 3, R3-03): the v2 statement's successor pubkey_sha256 was 63 hex chars - one character dropped where the v2 driver split a hand-typed literal - and no key can match the value v2 signed. The v2 statement stands as filed. Here the hash is read from the v1 attestation statement and the proof-of-possession package and cross-checked against the SHA-256 of the published successor public key bytes; all three agree, and every hash field in this statement was asserted 64-char lowercase hex before signing (R3-08).",
+  "previous": {
+   "anchor_chain_seq": 346,
+   "attestation": 2,
+   "dcac_twin": 50,
+   "file_sha256": "fae2d3bc04042aa598f259168826fd0f2304764c4f57b2b577156bf8a5408356"
+  },
+  "schema": "stegverse.head-attestation/v1",
+  "successor": {
+   "pubkey_sha256": "7c7c9733f516b760784fe208838a17eaafd1dacd0549c3b7af17389000a0e818",
+   "scheme": "SLH-DSA-SHA2-128s (FIPS 205)",
+   "skap_deposit_seq": 530,
+   "specimen": "PQ-SUCCESSOR-HEAD-ATTESTATION-01"
+  }
+ },
+ "verify": "Ed25519 over the canonical JSON of 'statement' (sorted keys, separators (',',':'), UTF-8)"
+}
