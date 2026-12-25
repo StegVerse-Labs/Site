@@ -1,0 +1,30 @@
+{
+ "document": "SKAP signing receipt-chain export manifest",
+ "chain": "SKAP signing receipt chain (production)",
+ "rules": "receipt-chain-rules/1",
+ "format": "NDJSON: one JSON object per line, the stored segment lines verbatim, in chain order",
+ "hash_rule": "entry.hash = SHA-256(entry.prev as UTF-8 || canonical(entry.content)); canonical = JSON with sorted keys and separators (\",\", \":\"), serialized with ensure_ascii=true (non-ASCII characters escaped as \\uXXXX) before hashing; the first entry's prev is \"GENESIS\"",
+ "pair_rule": "a receipt pair is two consecutive entries sharing content.pair_id (index_in_pair 0 then 1); the second member's content.pair_anchor equals the first member's entry hash",
+ "segments": [
+  "segment-0001.jsonl"
+ ],
+ "segment_details": [
+  {
+   "name": "segment-0001.jsonl",
+   "entries": 140,
+   "bytes": 115617,
+   "sha256": "496516c6d71741002ccbf71b87e6a4be374ebf2a08124fba50fbf4aaa0ee5b24",
+   "torn_tail_bytes": 0
+  }
+ ],
+ "export_bytes": 115617,
+ "generated_at": "2026-12-25T15:06:26.963403+00:00",
+ "entries": 140,
+ "pairs": 70,
+ "terminal_anchor": "8754a36ebbc3ccd8781b04532408cccaf0c73595c4c1346e357dd4834c1cc88c",
+ "torn_tail_bytes": 0,
+ "export_url": "https://stegverse.org/skap/data/export.ndjson",
+ "origin": "https://stegverse.org",
+ "served": "the SKAP establishment loop's published export: the custody projection extended by the establishment receipts in skap/projection/ESTABLISHMENT__LOG.jsonl",
+ "patent_pending": "U.S. Provisional Patent Application No. 64/198,910, filed November 14, 2026 \u2014 patent pending."
+}
