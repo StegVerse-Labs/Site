@@ -1,8 +1,8 @@
 {
  "chains": [
   {
-   "entries": 357,
-   "head": "6264bbd2124ab667a6e7b7d641d79917e3e5584d98fbf2c8f44894f5c43acf6f",
+   "entries": 358,
+   "head": "141b561cb6172db9b10676254f07d3d8ddfb8ca399f2fec1ab7d84b0b2f7e6e1",
    "name": "Anchor chain",
    "parts": [
     "ac-part-01.json",
@@ -16,8 +16,8 @@
    ]
   },
   {
-   "entries": 60,
-   "head": "f68933243619dbe78171bfa6c375a45ffcfd53cb72f64ddf065130c88bbb8378",
+   "entries": 61,
+   "head": "e985486fd13113f99431dc58f8914530f4a9cb30f09f1338fc72209c7382207c",
    "name": "DCAC",
    "parts": [
     "dcac-entries.json"
