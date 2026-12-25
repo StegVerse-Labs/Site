@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-import argparse, hashlib, json
+import argparse, hashlib, json, time
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.error import HTTPError
 from urllib.request import urlopen
 ROOT=Path(__file__).resolve().parents[1]; CONFIG=ROOT/'data'/'heartbeat-response-node.json'; RECEIPTS=ROOT/'data'/'heartbeat-response-receipts'; AUTH_KEYS=('execution','activation','publication','custody','release')
 def canonical_sha256(v): return hashlib.sha256(json.dumps(v,sort_keys=True,separators=(',',':')).encode()).hexdigest()
@@ -28,8 +29,16 @@ def validate_local(c):
    if x.get('node_org')!=c['organization'] and not x.get('central_import',False): continue
    if x.get('stage') not in {'RECEIVED','RESPONDED','RECOVERED','REPEAT','BLOCKED','FAILED','REVIEW_REQUIRED'}: raise ValueError(f'invalid receipt stage in {p}')
    if not authority_is_false(x.get('authority',{})): raise ValueError(f'receipt attempts to grant authority in {p}')
+def fetch_outbox(url,attempts=4):
+ # Retry only what can pass by itself: 408, 429, 5xx, timeouts and dropped connections. Other errors fail at once.
+ for n in range(1,attempts+1):
+  try:
+   with urlopen(url,timeout=20) as response: return json.load(response)
+  except OSError as e:
+   if n==attempts or (isinstance(e,HTTPError) and e.code not in (408,429) and e.code<500): raise
+   time.sleep(2*n)
 def apply(c):
- with urlopen(c['outbox_url'],timeout=20) as response: batch=json.load(response)
+ batch=fetch_outbox(c['outbox_url'])
  m=select_message(batch,c['organization']); RECEIPTS.mkdir(parents=True,exist_ok=True); prefix=m['exchange_id'].replace('/','-'); rp=RECEIPTS/(prefix+'.received.json'); sp=RECEIPTS/(prefix+'.responded.json')
  if rp.exists() and sp.exists(): print(f"HB_NODE_CURRENT:{c['organization']}:{m['exchange_id']}"); return
  t=datetime.now(timezone.utc).isoformat().replace('+00:00','Z'); r,s=make_receipts(m,c,t); rp.write_text(json.dumps(r,indent=2,sort_keys=True)+'\n'); sp.write_text(json.dumps(s,indent=2,sort_keys=True)+'\n'); print(f"HB_NODE_RESPONDED:{c['organization']}:{m['exchange_id']}")
