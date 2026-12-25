@@ -35,41 +35,20 @@
   },
   {
    "name": "segment-0004.jsonl",
-   "entries": 212,
-   "bytes": 446337,
-   "sha256": "f4bb3121dfa583d1f4fcb85454d1ecce7d770cdea27113e3d5d9384453396764",
+   "entries": 224,
+   "bytes": 465827,
+   "sha256": "a270642d351651e755814f561479991fe8dff4690e5043971d33a7085c3e65c1",
    "torn_tail_bytes": 0
   }
  ],
- "export_bytes": 3691528,
- "generated_at": "2026-12-25T08:58:11.031123+00:00",
- "entries": 1712,
- "pairs": 721,
- "terminal_anchor": "6896c6b1c3880372c277103360a2430fb699b78d331e531c620465f39f1b5663",
+ "export_bytes": 3711018,
+ "generated_at": "2026-12-25T09:56:38.962924+00:00",
+ "entries": 1724,
+ "pairs": 727,
+ "terminal_anchor": "5bb6adcacd303f768fbc522851dae665d7cb06d6d387d122694215df1f2131a2",
  "torn_tail_bytes": 0,
  "export_url": "https://8374.stegverse.org/chain/export.ndjson",
- "paging": {
-  "parameters": "offset, limit (entry counts) on export_url",
-  "page_entries_recommended": 32,
-  "note": "the complete export is the concatenation of the windows in offset order; paging is a transport fetch strategy for legs that truncate large single responses -- the recompute over the assembled stream is the verification"
- },
- "manifest_url": "https://8374.stegverse.org/chain/manifest.json",
- "verifier": {
-  "name": "verify_chain.py",
-  "url": "https://8374.stegverse.org/chain/verifier.py",
-  "sha256": "55a690eb0db262be86d68b278f180b9357de1ad28ac7b496d6915e3c17e651c7",
-  "usage": "python3 verify_chain.py https://8374.stegverse.org/chain",
-  "requires": "Python 3, standard library only"
- },
- "portable_verifier": {
-  "name": "verify_all_chains.py",
-  "url": "https://8374.stegverse.org/chain/verify_all_chains.py",
-  "sha256": "157403b25af78372b6823dc4c75b5ca0b31d546f4afcbb9d3c0251f9d0602b4f",
-  "usage": "python3 verify_all_chains.py",
-  "what": "verifies ALL FOUR published chains (endpoint, router, SKAP, 4LPH4) against pinned terminal anchors; the pins are stated in the script and overridable --pin chain=hex, so standing is checked against the record's anchors, not this server's word",
-  "requires": "Python 3, standard library only"
- },
- "origin": "https://8374.stegverse.org",
- "served": "live read of the production receipts at request time (read-only); the export can never drift from the chain it exports",
+ "origin": "https://stegverse.org",
+ "served": "the chain8374 establishment loop's published export: the custody projection extended by the establishment receipts in chain8374/projection/ESTABLISHMENT__LOG.jsonl",
  "patent_pending": "U.S. Provisional Patent Application No. 64/198,910, filed November 14, 2026 \u2014 patent pending."
 }
