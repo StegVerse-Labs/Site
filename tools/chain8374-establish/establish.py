@@ -44,6 +44,16 @@ accounting, is verified by the chain's own verifier
 (chain8374/data/verifier.py, hash-pinned in the manifest); this
 tool's anomaly census is the extension discipline only and claims
 nothing beyond it.
+
+Sublane chains (DOOR__CONVERSION__05): the endpoint's manifold
+sublane chains publish beside the parent — chain8374/sublanes/
+<NAME>/export.ndjson with its own manifest in the parent's form —
+and hold their custody projections under chain8374/projection/
+sublanes/<NAME>/. The same check runs per chain; a sublane with
+no projection file yet stands at the empty projection, and its
+first publication establishes from genesis. Establishment
+receipts for every chain append to the one ESTABLISHMENT__LOG,
+each naming its chain.
 """
 import hashlib
 import json
@@ -97,8 +107,8 @@ def analyze(lines):
             "anomalies": sorted(anomalies)}, None
 
 
-def manifest_agrees(lines):
-    man = json.load(open(MANIFEST))
+def manifest_agrees(lines, manifest_path=None):
+    man = json.load(open(manifest_path or MANIFEST))
     state, err = analyze(lines)
     if err:
         return False, err
@@ -128,28 +138,35 @@ def load_lines(path):
     return [l for l in open(path).read().splitlines() if l.strip()]
 
 
-def check():
-    proj_lines = load_lines(PROJ)
-    data_lines = load_lines(DATA)
+def check_chain(label, proj_path, data_path, manifest_path=None):
+    """One chain's establishment check: the published state must
+    descend from that chain's custody projection, under the same
+    discipline as the parent chain. A chain with no projection
+    file yet stands at the empty projection (0 entries, GENESIS):
+    its first publication establishes from genesis."""
+    proj_lines = load_lines(proj_path) if os.path.exists(proj_path) \
+        else []
+    data_lines = load_lines(data_path)
     proj, err = analyze(proj_lines)
     if err:
-        print("PROJECTION FAIL:", err)
-        return 1, None
+        print(f"[{label}] PROJECTION FAIL:", err)
+        return 1, None, None, None
     data, err = analyze(data_lines)
     if err:
-        print("PUBLISHED FAIL:", err)
-        return 1, None
-    ok, why = manifest_agrees(data_lines)
+        print(f"[{label}] PUBLISHED FAIL:", err)
+        return 1, None, None, None
+    ok, why = manifest_agrees(data_lines, manifest_path)
     if not ok:
-        print("MANIFEST FAIL:", why)
-        return 1, None
-    print(f"projection: {proj['entries']} entries, {proj['pairs']} pairs, "
-          f"head {proj['head']}")
-    print(f"published:  {data['entries']} entries, {data['pairs']} pairs, "
-          f"head {data['head']}")
+        print(f"[{label}] MANIFEST FAIL:", why)
+        return 1, None, None, None
+    print(f"[{label}] projection: {proj['entries']} entries, "
+          f"{proj['pairs']} pairs, head {proj['head']}")
+    print(f"[{label}] published:  {data['entries']} entries, "
+          f"{data['pairs']} pairs, head {data['head']}")
     if data_lines == proj_lines:
-        print("AT_HEAD: published state equals the custody projection")
-        return 0, "AT_HEAD"
+        print(f"[{label}] AT_HEAD: published state equals the "
+              "custody projection")
+        return 0, "AT_HEAD", proj, data
     if len(data_lines) > len(proj_lines) \
             and data_lines[:len(proj_lines)] == proj_lines:
         span = [a for a in data["anomalies"]
@@ -161,41 +178,107 @@ def check():
         first_ext = json.loads(data_lines[len(proj_lines)])
         if span == proj_pos and not beyond and data_pair == proj_pair \
                 and first_ext["prev"] == proj["head"]:
-            print("EXTENDS: published state strictly extends the "
-                  "projection, no new structural anomaly")
-            return 0, "EXTENDS"
-    print("DIVERGED: published state does not descend from the projection")
-    return 1, None
+            print(f"[{label}] EXTENDS: published state strictly "
+                  "extends the projection, no new structural anomaly")
+            return 0, "EXTENDS", proj, data
+    print(f"[{label}] DIVERGED: published state does not descend "
+          "from the projection")
+    return 1, None, None, None
+
+
+def sublane_chains():
+    """The sublane chains standing in the published tree:
+    chain8374/sublanes/<NAME>/ beside the parent's chain8374/data/,
+    each with its projection under
+    chain8374/projection/sublanes/<NAME>/."""
+    base = os.path.join(ROOT, "chain8374", "sublanes")
+    out = []
+    if os.path.isdir(base):
+        for name in sorted(os.listdir(base)):
+            d = os.path.join(base, name)
+            if os.path.isdir(d) \
+                    and os.path.exists(os.path.join(d, "export.ndjson")):
+                out.append((name,
+                            os.path.join(ROOT, "chain8374", "projection",
+                                         "sublanes", name, "export.ndjson"),
+                            os.path.join(d, "export.ndjson"),
+                            os.path.join(d, "manifest.json")))
+    return out
+
+
+def check():
+    code, verdict, _p, _d = check_chain("parent", PROJ, DATA, MANIFEST)
+    if code != 0:
+        return 1, None
+    worst = verdict
+    for name, proj_path, data_path, man_path in sublane_chains():
+        c, v, _p, _d = check_chain(name, proj_path, data_path,
+                                   man_path)
+        if c != 0:
+            return 1, None
+        if v == "EXTENDS":
+            worst = "EXTENDS"
+    return 0, worst
+
+
+def _next_seq():
+    if os.path.exists(LOG):
+        return len([l for l in open(LOG).read().splitlines()
+                    if l.strip()]) + 1
+    return 1
+
+
+def _append_receipt(chain, verdict, proj, data):
+    receipt = {"seq": _next_seq(),
+               "at": datetime.now(timezone.utc).strftime(
+                   "%Y-%m-%dT%H:%M:%SZ"),
+               "kind": "ESTABLISHMENT", "verdict": verdict,
+               "chain": chain,
+               "projection_entries_before": proj["entries"],
+               "projection_head_before": proj["head"],
+               "published_entries": data["entries"],
+               "published_head": data["head"]}
+    with open(LOG, "a") as f:
+        f.write(json.dumps(receipt, sort_keys=True) + "\n")
+    return receipt["seq"]
 
 
 def main():
     if "--write" in sys.argv:
-        code, verdict = check()
+        code, _worst = check()
         if code != 0:
             print("WRITE REFUSED: check does not pass")
             return 1
+        _c, verdict, _p, _d = check_chain("parent", PROJ, DATA,
+                                          MANIFEST)
         proj_lines = load_lines(PROJ)
         data_lines = load_lines(DATA)
         proj, _ = analyze(proj_lines)
         data, _ = analyze(data_lines)
-        seq = 1
-        if os.path.exists(LOG):
-            seq = len([l for l in open(LOG).read().splitlines()
-                       if l.strip()]) + 1
-        receipt = {"seq": seq,
-                   "at": datetime.now(timezone.utc).strftime(
-                       "%Y-%m-%dT%H:%M:%SZ"),
-                   "kind": "ESTABLISHMENT", "verdict": verdict,
-                   "projection_entries_before": proj["entries"],
-                   "projection_head_before": proj["head"],
-                   "published_entries": data["entries"],
-                   "published_head": data["head"]}
-        with open(PROJ, "w") as f:
-            f.write("\n".join(data_lines) + "\n")
-        with open(LOG, "a") as f:
-            f.write(json.dumps(receipt, sort_keys=True) + "\n")
-        print(f"ESTABLISHED: projection advanced, receipt seq {seq} "
-              f"appended to ESTABLISHMENT__LOG.jsonl")
+        if verdict == "EXTENDS":
+            seq = _append_receipt("parent", verdict, proj, data)
+            with open(PROJ, "w") as f:
+                f.write("\n".join(data_lines) + "\n")
+            print(f"ESTABLISHED [parent]: projection advanced, "
+                  f"receipt seq {seq} appended to "
+                  "ESTABLISHMENT__LOG.jsonl")
+        else:
+            print("[parent] AT_HEAD: projection stands")
+        for name, proj_path, data_path, _m in sublane_chains():
+            c, v, p2, d2 = check_chain(name, proj_path, data_path, _m)
+            if c != 0:
+                print(f"WRITE REFUSED [{name}]: check does not pass")
+                return 1
+            if v != "EXTENDS":
+                print(f"[{name}] AT_HEAD: projection stands")
+                continue
+            os.makedirs(os.path.dirname(proj_path), exist_ok=True)
+            seq = _append_receipt(name, v, p2, d2)
+            with open(proj_path, "w") as f:
+                f.write("\n".join(load_lines(data_path)) + "\n")
+            print(f"ESTABLISHED [{name}]: projection advanced, "
+                  f"receipt seq {seq} appended to "
+                  "ESTABLISHMENT__LOG.jsonl")
         return 0
     code, _ = check()
     return code
