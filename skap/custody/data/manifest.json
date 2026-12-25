@@ -1,0 +1,44 @@
+{
+ "document": "SKAP custody receipt-chain export manifest",
+ "chain": "SKAP custody receipt chain (production tree)",
+ "rules": "skap-custody-chain-rules/1",
+ "format": "NDJSON: one JSON object per line, the receipt objects verbatim, in chain order (seq 1..N)",
+ "hash_rule": "receipt.hash = SHA-256(canonical(body)); body = the receipt without its hash field; canonical = JSON with sorted keys and separators (\",\", \":\"), serialized with ensure_ascii=true (non-ASCII escaped as \\uXXXX) and UTF-8 encoded; receipt.prev is the previous receipt's hash; the first receipt's prev is 64 zero hex digits",
+ "segments": [
+  "segment-0001.jsonl",
+  "segment-0002.jsonl"
+ ],
+ "segment_details": [
+  {
+   "name": "segment-0001.jsonl",
+   "entries": 500,
+   "bytes": 247873,
+   "sha256": "b94fc7b6242829b09a728727a40a0a92a8a5038d21690a34898e21b7ceb38a2d",
+   "torn_tail_bytes": 0
+  },
+  {
+   "name": "segment-0002.jsonl",
+   "entries": 250,
+   "bytes": 125232,
+   "sha256": "08eb02fb07b4ecefb8e54207eda3ece38485ae791821fa905014d5942851ab69",
+   "torn_tail_bytes": 0
+  }
+ ],
+ "export_bytes": 373105,
+ "generated_at": "2026-12-25T23:20:52.125347+00:00",
+ "receipts": 750,
+ "census": {
+  "DEPOSIT": 47,
+  "GRANT": 221,
+  "USAGE": 216,
+  "RETRIEVAL": 216,
+  "RETRIEVAL_DENIED": 48,
+  "REVOCATION": 2
+ },
+ "terminal_anchor": "93c951b417b1aa01afb5fa2178cfae3a3b13389cf7c440d5d7707162d8a6edb8",
+ "torn_tail_bytes": 0,
+ "export_url": "https://stegverse.org/skap/custody/data/export.ndjson",
+ "origin": "https://stegverse.org",
+ "served": "the SKAP custody establishment loop's published export: the custody projection extended by the establishment receipts in skap/custody/projection/ESTABLISHMENT__LOG.jsonl",
+ "patent_pending": "U.S. Provisional Patent Application No. 64/198,910, filed November 14, 2026 \u2014 patent pending."
+}
