@@ -8801,6 +8801,29 @@
      ]
     }
    }
+  },
+  {
+   "id": "recheck-establishment.validate",
+   "catalog_addition": "Recheck establishment: the published recheck state (recheck/data/) must descend from the custody projection (recheck/projection/, byte-identical to the Ecosystem KV custody projection CHAIN__AC__PROJECTION__01 / CHAIN__DCAC__PROJECTION__01). Any state change of the published pages is a transition; this group is the workflow act that establishes the new state from the projection. Born in catalog form at FOLD__ISSUANCE__SPECIMEN__01, 2026-12-24; no folded source workflow.",
+   "events": [
+    "pull_request",
+    "push"
+   ],
+   "env": {},
+   "steps": [
+    {
+     "name": "Establish recheck state from the custody projection",
+     "run_file": "tools/tasks/steps/recheck-establishment.validate/01-establish-from-projection.sh",
+     "run_sha256": "e29ae71235e7385cee7c1367c79ae604011b2470df91c69a68ee87637c38d06c"
+    }
+   ],
+   "artifacts": [],
+   "runner": {
+    "fetch_depth": "1",
+    "persist_credentials": "false",
+    "timeout_minutes": 5,
+    "python_version": "3.11"
+   }
   }
  ],
  "python_support": {
