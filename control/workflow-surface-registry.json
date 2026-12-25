@@ -915,7 +915,7 @@
         "contents": "write"
       },
       "reason": "KEEP_PENDING_LATER_BATCH: byte-unchanged. This surface has not yet been dispositioned and is handled in a later G17 validator batch PR for this repository; until then it runs exactly as on main.",
-      "verbatim_sha256": "9144b95bc684cbdba159805ac15e745dc0d8f1ab6e6ff61a73cae66e84208c9e",
+      "verbatim_sha256": "1d73a751e518e93d5507e7693834de24b387e0fbdd308ac03659fd1bc9c90138",
       "exception": {
         "lifecycle": "pending later G17 batch",
         "justification": "KEEP_PENDING_LATER_BATCH: byte-unchanged. This surface has not yet been dispositioned and is handled in a later G17 validator batch PR for this repository; until then it runs exactly as on main.",

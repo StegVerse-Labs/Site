@@ -19,13 +19,13 @@ class HeartbeatResponseNodeTests(unittest.TestCase):
         self.assertEqual((r["stage"],s["stage"]),("RECEIVED","RESPONDED")); self.assertTrue(authority_is_false(r["authority"])); self.assertFalse(s["classification"]["action_admitted"])
     def test_missing_fails_closed(self):
         with self.assertRaises(ValueError): select_message({"messages":[]},"StegVerse-Labs")
-    def fetch(self,*results):
-        with mock.patch.object(node,"urlopen",side_effect=list(results)) as u, mock.patch.object(node.time,"sleep"):
-            try: return node.fetch_outbox("https://fixture.invalid"),u.call_count
-            except OSError as e: return e,u.call_count
-    def test_fetch_retries_passing_errors_only(self):
-        http=lambda code: HTTPError("u",code,"x",{},io.BytesIO())
-        self.assertEqual(self.fetch(http(503),URLError("reset"),TimeoutError(),io.BytesIO(b'{"messages":[]}')),({"messages":[]},4))
-        error,calls=self.fetch(http(404)); self.assertEqual((error.code,calls),(404,1))
-        error,calls=self.fetch(*[http(503)]*4); self.assertEqual((error.code,calls),(503,4))
+    def fetch(self,error,url=None):
+        with mock.patch.object(node,"urlopen",side_effect=error): return node.fetch_outbox(url or node.load_json(node.CONFIG)["outbox_url"])
+    def test_passing_network_error_reads_the_checked_out_outbox(self):
+        for error in (HTTPError("u",503,"x",{},io.BytesIO()),URLError("reset"),TimeoutError()):
+            with self.subTest(str(error)): self.assertEqual(select_message(self.fetch(error),"StegVerse-Labs")["stage"],"SENT")
+    def test_other_errors_still_fail(self):
+        with self.assertRaises(HTTPError): self.fetch(HTTPError("u",404,"x",{},io.BytesIO()))
+        for url in ("https://raw.githubusercontent.com/StegVerse-Labs/Other/main/README.md",node.OWN_MAIN+"missing.json",node.OWN_MAIN+"../outside.json"):
+            with self.subTest(url), self.assertRaises(URLError): self.fetch(URLError("reset"),url)
 if __name__=="__main__": unittest.main()

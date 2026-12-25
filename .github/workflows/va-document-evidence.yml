@@ -80,13 +80,8 @@ jobs:
           git config user.email 'va-document-evidence[bot]@users.noreply.github.com'
           git add data/va-claim-assistant/document-evidence-validation-receipt.json
           git commit -m 'receipt: validate VA document evidence layer [skip ci]'
-          for attempt in 1 2 3 4; do
-            # Many jobs push to main, so a lost push is retried. A real conflict still fails.
-            git pull --rebase origin "${GITHUB_REF_NAME}"
-            if git push origin "HEAD:${GITHUB_REF_NAME}"; then break; fi
-            if [ "$attempt" -eq 4 ]; then exit 1; fi
-            sleep $((attempt * 2))
-          done
+          git pull --rebase
+          git push
       - name: Upload document evidence
         uses: actions/upload-artifact@v4
         with:
