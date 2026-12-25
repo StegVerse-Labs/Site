@@ -1,0 +1,30 @@
+{
+ "document": "8374 receipt-chain export manifest",
+ "chain": "8374 endpoint receipt chain \u2014 sublane B7",
+ "rules": "receipt-chain-rules/1",
+ "format": "NDJSON: one JSON object per line, the stored segment lines verbatim, in chain order",
+ "hash_rule": "entry.hash = SHA-256(entry.prev as UTF-8 || canonical(entry.content)); canonical = JSON with sorted keys and separators (\",\", \":\"), serialized with ensure_ascii=true (non-ASCII characters escaped as \\uXXXX) before hashing; the first entry's prev is \"GENESIS\"",
+ "pair_rule": "a receipt pair is two consecutive entries sharing content.pair_id (index_in_pair 0 then 1); the second member's content.pair_anchor equals the first member's entry hash",
+ "segments": [
+  "segment-0001.jsonl"
+ ],
+ "segment_details": [
+  {
+   "name": "segment-0001.jsonl",
+   "entries": 16,
+   "bytes": 9982,
+   "sha256": "85c7aeeb6d43329988338ce7fb74c01bee3e1fff4cfb1e3bf3461ae4f9b5c366",
+   "torn_tail_bytes": 0
+  }
+ ],
+ "export_bytes": 9982,
+ "generated_at": "2026-12-25T14:36:03.907811+00:00",
+ "entries": 16,
+ "pairs": 8,
+ "terminal_anchor": "c5130769e432e33be8549eefee2a4e452c4712b5f9c57f9a1ce43817dd60224e",
+ "torn_tail_bytes": 0,
+ "export_url": "https://stegverse.org/chain8374/sublanes/B7/export.ndjson",
+ "origin": "https://stegverse.org",
+ "served": "the chain8374 establishment loop's published export: the custody projection extended by the establishment receipts in chain8374/projection/ESTABLISHMENT__LOG.jsonl",
+ "patent_pending": "U.S. Provisional Patent Application No. 64/198,910, filed November 14, 2026 \u2014 patent pending."
+}
