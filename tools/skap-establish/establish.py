@@ -48,6 +48,13 @@ establishment loop), 2026-12-25, in the chain8374 establishment
 form. Establishment only: this loop publishes and establishes the
 signing chain's record; the signing writer's mirror demotion is a
 separate, later act of the same leg.
+
+Claim carriage (cured 2026-12-25, DOOR__CONVERSION__08 step 7):
+--write requires --claim-branch and --claim-pair. The batch's
+registered work claim (data/session-work-claims.d/, the Site
+repository's pre-work claim gate) is created by work_claim.py in
+the same act, before the PR opens; a write without it is
+refused. Check mode is unchanged.
 """
 import hashlib
 import json
@@ -206,8 +213,34 @@ def _append_receipt(verdict, proj, data):
     return receipt["seq"]
 
 
+def _flag(flag):
+    argv = sys.argv
+    return argv[argv.index(flag) + 1] if flag in argv else None
+
+
+def _ensure_work_claim():
+    """The establishment batch's registered work claim, created
+    by work_claim.py in the same act as the write. Returns False
+    (failing the write closed) if it cannot be ensured."""
+    import work_claim
+    try:
+        status, cid = work_claim.ensure_establishment_claim(
+            ROOT, sys.argv)
+    except AssertionError as exc:
+        print("WRITE REFUSED: work claim not ensured:", exc)
+        return False
+    print(f"[skap-signing] work claim {cid}: {status}")
+    return True
+
+
 def main():
     if "--write" in sys.argv:
+        if not _flag("--claim-branch") or not _flag("--claim-pair"):
+            print("WRITE REFUSED: --claim-branch and "
+                  "--claim-pair are required — an establishment "
+                  "act may not ship without its registered work "
+                  "claim (work_claim.py)")
+            return 1
         code, verdict, proj, data = check_chain(
             "skap-signing", PROJ, DATA, MANIFEST)
         if code != 0:
@@ -223,7 +256,7 @@ def main():
                   "ESTABLISHMENT__LOG.jsonl")
         else:
             print("[skap-signing] AT_HEAD: projection stands")
-        return 0
+        return 0 if _ensure_work_claim() else 1
     code, _ = check()
     return code
 
