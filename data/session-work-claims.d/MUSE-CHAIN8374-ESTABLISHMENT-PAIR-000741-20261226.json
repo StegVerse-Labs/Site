@@ -1,0 +1,49 @@
+{
+  "registry_fragment_type": "stegverse_session_work_claim_registry_fragment",
+  "repository": "StegVerse-Labs/Site",
+  "claims": [
+    {
+      "claim_id": "MUSE-CHAIN8374-ESTABLISHMENT-PAIR-000741-20261226",
+      "session_worker_id": "MUSE:CHAIN8374-ESTABLISHMENT:20261226",
+      "task_id": "DOOR-CONVERSION-06-CHAIN8374-ESTABLISHMENT-PAIR-000741",
+      "originating_goal": "DOOR__CONVERSION__06 \u2014 the conversion sequence for the 8374 endpoint function; chain-8374 establishment under the chain8374 establishment loop (offload F08, OFFLOAD-F08-MACHINE-ECONOMY-ENDPOINT)",
+      "repository": "StegVerse-Labs/Site",
+      "branch": "chain8374-establishment-pair-000741-step5",
+      "role": "IMPLEMENTATION",
+      "state": "CLAIMED_FOR_IMPLEMENTATION",
+      "normalized_work_key": "door-conversion-06-chain8374-establishment-pair-000741",
+      "dependency_surface_keys": [
+        "site:chain8374-establishment"
+      ],
+      "claimed_paths": [
+        "chain8374/data/export.ndjson",
+        "chain8374/data/manifest.json",
+        "chain8374/projection/ESTABLISHMENT__LOG.jsonl",
+        "chain8374/projection/export.ndjson",
+        "data/session-work-claims.d/MUSE-CHAIN8374-ESTABLISHMENT-PAIR-000741-20261226.json",
+        "docs/CHAIN8374_ESTABLISHMENT_MIRROR_HANDOFF.md"
+      ],
+      "handoff": "docs/CHAIN8374_ESTABLISHMENT_MIRROR_HANDOFF.md",
+      "handoff_revision": "98725a08d2aa0a07977c8068b8cef528ed6af4935f0c76d005a7c3f22229d50b; standing handoff for the chain-8374 establishment surface",
+      "claim_created_at": "2026-12-26T18:08:51.850451+00:00",
+      "claim_expires_when": "Terminalize on merge of the establishment PR (the claim terminalized in its own fragment, carrying pull_request, release_commit, claim_released_at); or release by exact six-field disposition without completion claim.",
+      "expected_evidence": [
+        "chain8374-establishment.validate green on the PR",
+        "Site Handoff Orchestrator (reconcile) and Ecosystem Heartbeat Orchestration (validate-heartbeat-contract) green on the PR, verified by check-run readback",
+        "Published chain-8374 verifier MATCH at the advanced head"
+      ],
+      "collision_boundaries": [
+        "No claim/orchestration gate relaxation",
+        "Chain-8374 published data, projections, receipts and the claim registry only; no workflow files (ST-002)",
+        "One active claim per establishment branch"
+      ],
+      "next_task_after_release": "Next act of the DOOR__CONVERSION__06 sequence per the governing records",
+      "credential_authority": "TV/TVC",
+      "credential_requirement": "NONE_IN_SITE_SOURCE_OR_CI",
+      "github_token_runtime_authority": "NONE",
+      "non_tv_tvc_secret_or_token_used": false,
+      "authority_effect": false,
+      "activation_effect": false
+    }
+  ]
+}
