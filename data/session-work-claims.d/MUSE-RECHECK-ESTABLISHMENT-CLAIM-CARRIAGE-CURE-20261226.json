@@ -10,7 +10,7 @@
       "repository": "StegVerse-Labs/Site",
       "branch": "recheck-establishment-claim-carriage-cure",
       "role": "IMPLEMENTATION",
-      "state": "CLAIMED_FOR_IMPLEMENTATION",
+      "state": "RELEASED_COMPLETE",
       "normalized_work_key": "recheck-establishment-claim-carriage-cure",
       "dependency_surface_keys": [
         "site:recheck-establishment-tools"
@@ -41,7 +41,11 @@
       "github_token_runtime_authority": "NONE",
       "non_tv_tvc_secret_or_token_used": false,
       "authority_effect": false,
-      "activation_effect": false
+      "activation_effect": false,
+      "pull_request": 1803,
+      "release_commit": "0065ad5249f6f1f2c019d75407e24da13550f830",
+      "claim_released_at": "2026-12-26T06:07:51.649506+00:00",
+      "archive_eligible": true
     }
   ]
 }
