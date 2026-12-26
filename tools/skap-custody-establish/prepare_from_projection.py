@@ -23,7 +23,13 @@ terminal anchor, export bytes, per-segment size/SHA-256 over
 establishment act itself is establish.py (check, then --write),
 exactly as for every prior republication.
 
+Claim carriage (cured 2026-12-25, DOOR__CONVERSION__08 step 7):
+with --claim-branch and --claim-pair, the batch's registered
+work claim is created by work_claim.py in this same act, before
+the PR opens — see that module.
+
 Usage: prepare_from_projection.py <projection.json>
+    [--claim-branch B --claim-pair PAIR-000NNN]
 """
 import hashlib
 import json
@@ -124,6 +130,11 @@ def main():
         f.write("\n")
     print(f"prepared: {len(lines)} -> {len(all_lines)} receipts, "
           f"head {prev}")
+    if "--claim-branch" in sys.argv:
+        import work_claim
+        status, cid = work_claim.ensure_establishment_claim(
+            ROOT, sys.argv)
+        print(f"work claim {cid}: {status}")
 
 
 if __name__ == "__main__":
