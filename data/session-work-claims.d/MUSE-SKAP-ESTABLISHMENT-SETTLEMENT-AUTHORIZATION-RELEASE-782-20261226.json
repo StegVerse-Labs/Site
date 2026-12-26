@@ -10,7 +10,7 @@
       "repository": "StegVerse-Labs/Site",
       "branch": "skap-custody-settlement-authorization-release-782",
       "role": "IMPLEMENTATION",
-      "state": "CLAIMED_FOR_IMPLEMENTATION",
+      "state": "RELEASED_COMPLETE",
       "normalized_work_key": "door-conversion-08-skap-establishment-settlement-authorization-release-782",
       "dependency_surface_keys": [
         "site:skap-signing-establishment",
@@ -48,7 +48,11 @@
       "github_token_runtime_authority": "NONE",
       "non_tv_tvc_secret_or_token_used": false,
       "authority_effect": false,
-      "activation_effect": false
+      "activation_effect": false,
+      "pull_request": 1815,
+      "release_commit": "7a7e620c621b3c20331bd1424ae3a67a9bddfe44",
+      "claim_released_at": "2026-12-26T17:59:09.086520+00:00",
+      "archive_eligible": true
     }
   ]
 }
