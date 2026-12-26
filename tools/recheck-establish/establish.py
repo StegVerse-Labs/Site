@@ -31,6 +31,14 @@ Derivation is each writer's own: entry hash is SHA-256 over the
 canonical JSON of {seq, prev, payload} (keys sorted, separators
 (',',':')), per ANCHOR__WRITER__RULE__01 and DCAC__RULE__01.
 Stdlib only. No daemon, no workspace state, no network.
+
+Claim carriage (cured 2026-12-26, DOOR__CONVERSION__08
+Amendment 08): --write requires --claim-branch and
+--claim-head. The batch's registered work claim
+(data/session-work-claims.d/, the Site repository's pre-work
+claim gate) is created by work_claim.py in the same act,
+before the PR opens; a write without it is refused. Check
+mode is unchanged.
 """
 import hashlib, json, sys, time
 from pathlib import Path
@@ -93,8 +101,34 @@ def compare(proj, pub):
     return 'DIVERGED'
 
 
+def _flag(flag):
+    argv = sys.argv
+    return argv[argv.index(flag) + 1] if flag in argv else None
+
+
+def _ensure_work_claim():
+    """The establishment batch's registered work claim, created
+    by work_claim.py in the same act as the write. Returns False
+    (failing the write closed) if it cannot be ensured."""
+    import work_claim
+    try:
+        status, cid = work_claim.ensure_establishment_claim(
+            str(ROOT), sys.argv)
+    except AssertionError as exc:
+        print("WRITE REFUSED: work claim not ensured:", exc)
+        return False
+    print(f"[recheck] work claim {cid}: {status}")
+    return True
+
+
 def main():
     write = '--write' in sys.argv
+    if write and (not _flag('--claim-branch')
+                  or not _flag('--claim-head')):
+        print("WRITE REFUSED: --claim-branch and --claim-head "
+              "are required — an establishment act may not ship "
+              "without its registered work claim (work_claim.py)")
+        return 1
     published = load_published()
     states = {}
     ok = True
@@ -134,6 +168,7 @@ def main():
             f.write(json.dumps(receipt, sort_keys=True) + '\n')
         print(f"ESTABLISHED: projection advanced, receipt seq {seq} "
               f"appended to ESTABLISHMENT__LOG.jsonl")
+        return 0 if _ensure_work_claim() else 1
     else:
         print("ESTABLISHMENT HOLDS: published state descends from the "
               "custody projection")
