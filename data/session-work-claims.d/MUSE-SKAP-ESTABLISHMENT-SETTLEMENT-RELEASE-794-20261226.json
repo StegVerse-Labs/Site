@@ -1,0 +1,54 @@
+{
+  "registry_fragment_type": "stegverse_session_work_claim_registry_fragment",
+  "repository": "StegVerse-Labs/Site",
+  "claims": [
+    {
+      "claim_id": "MUSE-SKAP-ESTABLISHMENT-SETTLEMENT-RELEASE-794-20261226",
+      "session_worker_id": "MUSE:SKAP-ESTABLISHMENT:20261226",
+      "task_id": "DOOR-CONVERSION-08-SKAP-ESTABLISHMENT-SETTLEMENT-RELEASE-794",
+      "originating_goal": "DOOR__CONVERSION__08 \u2014 the SKAP signing leg of DOOR__CONVERSION__06; offload F08 (OFFLOAD-F08-MACHINE-ECONOMY-ENDPOINT)",
+      "repository": "StegVerse-Labs/Site",
+      "branch": "skap-custody-establishment-settlement-release-794-specimen2",
+      "role": "IMPLEMENTATION",
+      "state": "CLAIMED_FOR_IMPLEMENTATION",
+      "normalized_work_key": "door-conversion-08-skap-establishment-settlement-release-794",
+      "dependency_surface_keys": [
+        "site:skap-signing-establishment",
+        "site:skap-custody-establishment"
+      ],
+      "claimed_paths": [
+        "data/session-work-claims.d/MUSE-SKAP-ESTABLISHMENT-SETTLEMENT-RELEASE-794-20261226.json",
+        "docs/SKAP_SIGNING_ESTABLISHMENT_MIRROR_HANDOFF.md",
+        "skap/custody/data/export.ndjson",
+        "skap/custody/data/manifest.json",
+        "skap/custody/projection/ESTABLISHMENT__LOG.jsonl",
+        "skap/custody/projection/export.ndjson",
+        "skap/data/export.ndjson",
+        "skap/data/manifest.json",
+        "skap/projection/ESTABLISHMENT__LOG.jsonl",
+        "skap/projection/export.ndjson"
+      ],
+      "handoff": "docs/SKAP_SIGNING_ESTABLISHMENT_MIRROR_HANDOFF.md",
+      "handoff_revision": "21c97d6e00109e07f3ecca58f7c9c2abf37d11a56a5166bdb12c9a931534ec68; standing handoff for the SKAP establishment surface",
+      "claim_created_at": "2026-12-26T22:42:22.520689+00:00",
+      "claim_expires_when": "Terminalize on merge of the establishment PR (the claim terminalized in its own fragment, carrying pull_request, release_commit, claim_released_at); or release by exact six-field disposition without completion claim.",
+      "expected_evidence": [
+        "skap-establishment.validate and skap-custody-establishment.validate green on the PR",
+        "Site Handoff Orchestrator (reconcile) and Ecosystem Heartbeat Orchestration (validate-heartbeat-contract) green on the PR, verified by check-run readback",
+        "Published chain verifiers MATCH at the advanced heads"
+      ],
+      "collision_boundaries": [
+        "No claim/orchestration gate relaxation",
+        "Establishment data, projections, receipts and the claim registry only; no workflow files (ST-002)",
+        "One active claim per establishment branch"
+      ],
+      "next_task_after_release": "Next act of the DOOR__CONVERSION__06 sequence per the governing record DOOR__CONVERSION__08",
+      "credential_authority": "TV/TVC",
+      "credential_requirement": "NONE_IN_SITE_SOURCE_OR_CI",
+      "github_token_runtime_authority": "NONE",
+      "non_tv_tvc_secret_or_token_used": false,
+      "authority_effect": false,
+      "activation_effect": false
+    }
+  ]
+}
