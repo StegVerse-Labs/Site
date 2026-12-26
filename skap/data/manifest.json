@@ -11,17 +11,17 @@
  "segment_details": [
   {
    "name": "segment-0001.jsonl",
-   "entries": 152,
-   "bytes": 126237,
-   "sha256": "68684c7409e8953fabbe38bf5aed2b5a41631bcf9229ddaeedad5599cf96924d",
+   "entries": 154,
+   "bytes": 127922,
+   "sha256": "41acc80529a85d6c4a32f745790bd5f9a573150d234cdbbe2e136df536d7f485",
    "torn_tail_bytes": 0
   }
  ],
- "export_bytes": 126237,
- "generated_at": "2026-12-26T03:10:22.926491+00:00",
- "entries": 152,
- "pairs": 76,
- "terminal_anchor": "20daf7ea086c6d36de1c54cac8756cfa8ef09f8948a5e395125f55db24529b96",
+ "export_bytes": 127922,
+ "generated_at": "2026-12-26T03:15:53.137194+00:00",
+ "entries": 154,
+ "pairs": 77,
+ "terminal_anchor": "a36d2cf6f22750d4ca41696f435589d487f0bde29a99684b8cfcd204bc6080a0",
  "torn_tail_bytes": 0,
  "export_url": "https://stegverse.org/skap/data/export.ndjson",
  "origin": "https://stegverse.org",
