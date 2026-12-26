@@ -10,7 +10,7 @@
       "repository": "StegVerse-Labs/Site",
       "branch": "skap-establishment-claim-carriage-cure",
       "role": "IMPLEMENTATION",
-      "state": "CLAIMED_FOR_IMPLEMENTATION",
+      "state": "RELEASED_COMPLETE",
       "normalized_work_key": "skap-establishment-claim-carriage-cure",
       "dependency_surface_keys": [
         "site:skap-establishment-tools"
@@ -45,7 +45,11 @@
       "github_token_runtime_authority": "NONE",
       "non_tv_tvc_secret_or_token_used": false,
       "authority_effect": false,
-      "activation_effect": false
+      "activation_effect": false,
+      "pull_request": 1800,
+      "release_commit": "a4b905268f6db41e666344464d8e70f81c864774",
+      "claim_released_at": "2026-12-26T05:11:57.693334+00:00",
+      "archive_eligible": true
     }
   ]
 }
