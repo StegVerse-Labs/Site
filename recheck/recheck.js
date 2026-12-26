@@ -21,7 +21,7 @@ function stegCanon(v) {
   if (v === null) return 'null';
   if (typeof v === 'boolean') return v ? 'true' : 'false';
   if (typeof v === 'number') {
-    if (!Number.isInteger(v)) throw new Error('non-integer number in record: ' + v);
+    if (!Number.isSafeInteger(v)) throw new Error('non-integer number in record: ' + v);
     return String(v);
   }
   if (typeof v === 'string') return '"' + stegEsc(v) + '"';
@@ -33,14 +33,34 @@ function stegCanon(v) {
 // prev link against the previous entry's hash, first prev must be GENESIS.
 // sha256hex: async (string) -> hex digest. Returns {count, head, bad[]}.
 async function stegRecheck(entries, sha256hex) {
+  if (!Array.isArray(entries) || !entries.length) throw new Error('No entries');
   const bad = [];
   let prev = 'GENESIS';
-  for (const e of entries) {
+  for (const [index, e] of entries.entries()) {
+    if (e.seq !== index + 1) bad.push({ seq: e.seq, why: "unexpected sequence" });
     if (e.prev !== prev) bad.push({ seq: e.seq, why: 'prev link break' });
     const h = await sha256hex(stegCanon({ seq: e.seq, prev: e.prev, payload: e.payload }));
     if (h !== e.hash) bad.push({ seq: e.seq, why: 'hash mismatch' });
-    prev = e.hash;
+    prev = h;
   }
   return { count: entries.length, head: prev, bad };
 }
-if (typeof module !== 'undefined') module.exports = { stegCanon, stegRecheck };
+function checkInventory(manifest) {
+  const chains = manifest.chains;
+  if (!Array.isArray(chains) || chains.length !== 2 ||
+      chains[0].name !== 'Anchor chain' || chains[1].name !== 'DCAC') {
+    throw new Error('Expected the anchor chain and DCAC');
+  }
+  for (const [i, c] of chains.entries()) {
+    const names = c.parts;
+    if (!Number.isSafeInteger(c.entries) || c.entries < 1 ||
+        typeof c.head !== 'string' || !/^[0-9a-f]{64}$/.test(c.head) ||
+        !Array.isArray(names) || !names.length ||
+        (i === 1 && (names.length !== 1 || names[0] !== 'dcac-entries.json')) ||
+        (i === 0 && names.some((n,k) => n !== 'ac-part-' + String(k+1).padStart(2,'0') + '.json'))) {
+      throw new Error('Invalid chain manifest for ' + c.name);
+    }
+  }
+  return chains;
+}
+if (typeof module !== 'undefined') module.exports = { stegCanon, stegRecheck, checkInventory };
