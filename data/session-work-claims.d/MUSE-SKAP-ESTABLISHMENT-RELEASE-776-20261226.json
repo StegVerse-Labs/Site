@@ -10,7 +10,7 @@
       "repository": "StegVerse-Labs/Site",
       "branch": "skap-custody-release-relayer-20261226",
       "role": "IMPLEMENTATION",
-      "state": "CLAIMED_FOR_IMPLEMENTATION",
+      "state": "RELEASED_COMPLETE",
       "normalized_work_key": "door-conversion-08-skap-establishment-release-776",
       "dependency_surface_keys": [
         "site:skap-signing-establishment",
@@ -48,7 +48,11 @@
       "github_token_runtime_authority": "NONE",
       "non_tv_tvc_secret_or_token_used": false,
       "authority_effect": false,
-      "activation_effect": false
+      "activation_effect": false,
+      "pull_request": 1811,
+      "release_commit": "37f0b8a3e5b2967dc73079ec500ff1cd8e90d41d",
+      "claim_released_at": "2026-12-26T12:13:05.402624+00:00",
+      "archive_eligible": true
     }
   ]
 }
