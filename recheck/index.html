@@ -6,6 +6,7 @@
 <title>Recheck the record — StegVerse</title>
 <style>
   body { font-family: system-ui, sans-serif; margin: 2rem auto; max-width: 44rem; padding: 0 1rem; line-height: 1.5; }
+  pre { white-space: pre-wrap; overflow-wrap: anywhere; }
   code, .hash { font-family: ui-monospace, monospace; font-size: 0.82em; word-break: break-all; }
   .chain { border: 1px solid #8884; border-radius: 8px; padding: 1rem 1.25rem; margin: 1rem 0; }
   .verdict { font-weight: 700; }
@@ -18,8 +19,7 @@
 <p>This page carries the full entry data of the two StegVerse anchor chains and the
 rule that derives them. The check runs <strong>in your browser</strong>: it recomputes
 every entry hash and every link from the data on this page, and compares the result
-to the heads stated below. It accepts no verdict from any server. If this page loads,
-the recheck does not depend on any StegVerse host being up.</p>
+to the heads stated below. It accepts no verdict from any server. The browser loads the published files below. The offline verifier can also replay a saved capture without network access.</p>
 
 <h2>Anchor a record</h2>
 <p>Anchor a 64-hex digest with a label in the Anchor Chain at the human door:
@@ -37,34 +37,43 @@ JSON of <code>{seq, prev, payload}</code>: object keys sorted, compact separator
 <code>prev</code> is the previous entry's hash. A chain rechecks when every entry
 hash recomputes and every link holds, ending at the stated head.</p>
 
-<div id="chains"></div>
+<div id="chains" aria-live="polite">Loading the published manifest…</div>
 
 <p>The data files are the record, published whole:
 <a href="data/manifest.json">manifest</a>,
-<a href="data/dcac-entries.json">DCAC entries</a>, and the anchor chain in parts
+<a href="data/dcac-entries.json">DCAC entries</a>, and the anchor chain in parts <span id="parts">
 <a href="data/ac-part-01.json">1</a> <a href="data/ac-part-02.json">2</a>
 <a href="data/ac-part-03.json">3</a> <a href="data/ac-part-04.json">4</a>
 <a href="data/ac-part-05.json">5</a> <a href="data/ac-part-06.json">6</a>
-<a href="data/ac-part-07.json">7</a> <a href="data/ac-part-08.json">8</a>. Anyone can recompute from them with any tool;
-this page is a convenience, not a gate. Published copy as of 2026-12-24: anchor
-chain sequence 363, DCAC sequence 63. New entries are appended on the live chains
-and this copy is republished; a recheck here grades the chains as published.</p>
+<a href="data/ac-part-07.json">7</a> <a href="data/ac-part-08.json">8</a>
+<a href="data/ac-part-09.json">9</a></span>. The browser checks the published snapshot.
+The live ledgers may have advanced.</p>
 
-<p>One verifier for every chain: <a href="verify_all.py">verify_all.py</a>
-recomputes both anchor chains, the 8374 endpoint (whose verdict form is
-MATCH_WITH_DISCLOSED_FORK: the main line replays clean and the disclosed
-branch at entries 445-446, both PAIR-000123, stands as filed), the router,
-the Tron rail and the five welded rail chains from their public exports,
-with no default pins. The verifier's exit code also enforces the weld
-ancestry of every closed segment, the twin-close consistency of the two
-anchor chains, and the freshness of this published copy against the live
-chains.</p>
+<h2>Verify the rails and signatures</h2>
+<p>Save <a href="verify_all.py" download>verify_all.py</a> and
+<a href="verify_heads.py" download>verify_heads.py</a> together. With Python 3.11 or
+newer and curl, capture a complete replay set in a new directory. Allow at least
+150 MB of disk space. Then replay it offline. Signature checks require OpenSSL
+3.5 or newer with SLH-DSA support.</p>
+<pre><code>python3 verify_all.py --save-files snapshot
+python3 verify_all.py --from-files snapshot
+python3 verify_heads.py --from-files snapshot --rail-designations</code></pre>
+<p>The ledger check compares the two anchors, seven payment rails and the 8374
+router. It checks the historical and latest segment pairs and reports rows added
+since each close. Base retains the disclosed branch at rows 445–446. Its qualified
+result is <code>MATCH_WITH_DISCLOSED_FORK</code>. File mode skips live freshness.
+A close establishes a commitment to the indicated prefix. Wallet control and
+independent reliance require separate evidence.</p>
+<p>The signature check covers <a href="heads/attestation-v3.json">attestation 3</a>
+at AC 349 and DCAC 52, all three historical Ed25519 signatures and 19 successor
+possession proofs. The rail option checks 16 incoming and outgoing SLH-DSA
+designation signatures on the four EVM rails. Attestation 2 has a malformed successor field and is superseded.
+<a href="history/verify_all-wave-c.py.txt">Historical verifier at AC 351 / DCAC 54</a>.</p>
 
 <p>Companion records: the <a href="pq/">post-quantum successor commitments</a>
 (the seven rail manifests anchored at anchor chain 316-322 with DCAC twins
 22-28, published so the commitments can be verified against the chains;
-PQ migration rule 02 and the proof-of-possession package stand on the same
-page), the <a href="heads/">signed head attestation</a>, the <a href="specimens/">chain-native anchor specimens</a>, the <a href="rules/DCAC__RULE__01.md">DCAC rule artifact</a> whose SHA-256
+the page includes rail rule 02, specimen rule 03 and the expanded proof package), the <a href="heads/">signed head attestation</a>, the <a href="specimens/">chain-native anchor specimens</a>, the <a href="rules/DCAC__RULE__01.md">DCAC rule artifact</a> whose SHA-256
 (b20fba51...) the DCAC writer verifies against its pin before it will issue,
 and the <a href="rules/RULE__ARTIFACT__ANCHOR__WRITER__01.md">anchor writer rule artifact</a> whose SHA-256 (626b4959...)
 anchor chain sequence 292 binds. Corrections to filed entries stand as
@@ -86,41 +95,60 @@ async function sha256hex(text) {
   const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
   return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
 }
-(async () => {
+async function readData(name) {
+  const response = await fetch('data/' + name, { cache: 'no-cache' });
+  if (!response.ok) throw new Error(name + ' returned HTTP ' + response.status);
+  return response.json();
+}
+async function verifyPublished() {
   const host = document.getElementById('chains');
-  const manifest = await (await fetch('data/manifest.json')).json();
-  for (const chain of manifest.chains) {
-    const box = document.createElement('div');
+  const chains = checkInventory(await readData('manifest.json'));
+  const links = document.getElementById('parts');
+  links.replaceChildren();
+  for (const [i, part] of chains[0].parts.entries()) {
+    const link = document.createElement('a');
+    link.href = 'data/' + part;
+    link.textContent = String(i + 1);
+    links.append(link, ' ');
+  }
+  host.replaceChildren();
+  for (const chain of chains) {
+    const box = document.createElement('section');
     box.className = 'chain';
-    box.innerHTML = '<h2>' + chain.name + '</h2>' +
-      '<p>Stated head: <span class="hash">' + chain.head + '</span></p>' +
-      '<p class="verdict wait">Recomputing…</p>';
+    const title = document.createElement('h2');
+    title.textContent = chain.name;
+    const hash = document.createElement('code');
+    hash.textContent = chain.head;
+    const status = document.createElement('p');
+    status.className = 'verdict wait';
+    status.textContent = 'Recomputing…';
+    box.append(title, 'Published head ', hash, status);
     host.appendChild(box);
-    const status = box.querySelector('.verdict');
     try {
-      let entries = [];
+      const entries = [];
       for (const part of chain.parts) {
-        const rows = await (await fetch('data/' + part)).json();
-        entries = entries.concat(rows);
+        const rows = await readData(part);
+        if (!Array.isArray(rows) || !rows.length) throw new Error('Empty part ' + part);
+        entries.push(...rows);
       }
       const r = await stegRecheck(entries, sha256hex);
-      if (r.bad.length === 0 && r.count === chain.entries && r.head === chain.head) {
-        status.textContent = 'MATCH — ' + r.count + ' of ' + chain.entries +
-          ' entries recomputed, every link holds, computed head equals the stated head.';
-        status.className = 'verdict match';
-      } else {
-        status.textContent = 'MISMATCH — recomputed ' + r.count + ' entries, ' +
-          r.bad.length + ' failures' +
-          (r.bad.length ? ' (first at seq ' + r.bad[0].seq + ': ' + r.bad[0].why + ')' : '') +
-          ', computed head ' + r.head;
-        status.className = 'verdict fail';
+      if (r.bad.length || r.count !== chain.entries || r.head !== chain.head) {
+        throw new Error(r.bad.length ? r.bad[0].why + ' at sequence ' + r.bad[0].seq :
+          'Entry count or head differs from the manifest');
       }
+      status.textContent = 'MATCH — verified all ' + r.count + ' entries, predecessors and the published head.';
+      status.className = 'verdict match';
     } catch (err) {
-      status.textContent = 'CHECK FAILED TO RUN — ' + err.message;
+      status.textContent = 'UNVERIFIED — ' + err.message;
       status.className = 'verdict fail';
     }
   }
-})();
+}
+verifyPublished().catch(err => {
+  const host = document.getElementById('chains');
+  host.textContent = 'UNVERIFIED — ' + err.message;
+  host.className = 'verdict fail';
+});
 </script>
 </body>
 </html>

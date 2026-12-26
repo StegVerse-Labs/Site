@@ -829,3 +829,41 @@ implementation claim is released through the separate registry-only follow-up;
 its Site-local projection is historical and does not establish native Goal/COSV
 admission. Final central settlement and native-binding disposition are recorded
 on `StegVerse-Labs/.github#3471` (paired #3472).
+
+## Public anchor replay
+
+The [recheck page](recheck/index.html) verifies the published AC and DCAC
+files in a browser. It lists every part from the manifest. The browser check
+covers the published snapshot only. For all seven rails, both anchors and the
+separate 8374 router, use Python 3.11+ with curl. Capture into a new directory.
+The signature check also needs OpenSSL 3.5+ with SLH-DSA support.
+
+```sh
+python3 recheck/verify_all.py --save-files snapshot
+python3 recheck/verify_all.py --from-files snapshot
+python3 recheck/verify_heads.py --from-files snapshot --rail-designations
+```
+
+The first command compares the published anchors with both live exports. The
+saved directory includes the rail data, endpoint manifests, historical files
+and a SHA-256 inventory. Preserve it intact for offline replay. The inventory
+detects accidental changes. Authenticate the inventory separately when
+exchanging captures. The signature tool checks the three Ed25519 statements,
+the 19 possession proofs and, with the rail option, both generations of
+SLH-DSA designation signatures for each of the four EVM rails. It makes no
+claim about production wallet enforcement or later unsigned entries.
+
+Use Node.js 18 or newer for the browser and demonstration tests.
+
+```sh
+node recheck/tests/check_browser.cjs
+node stegcoin/test-demo.cjs
+python3 recheck/tests/check_heads.py
+python3 recheck/tests/check_integrity.py snapshot
+python3 tools/recheck-establish/establish.py
+```
+
+The [wave C verifier](recheck/history/verify_all-wave-c.py.txt) remains
+available at its original byte digest for AC 351 and DCAC 54. This revision
+does not inherit that commitment. [StegCoin](stegcoin/README.md) distinguishes
+the local example from the historical DCAC 14 reference.

@@ -572,3 +572,28 @@ Site #1469 merged at `e3bbb10c1acac1857a412319ce67c5339846ad6f`. Its historical 
 ## Proposed EC9 claim amendment for Site #1656
 
 The original publication claim still owns the paper landing page on main. This proposal keeps its owner and records the completed #1633 scope separately. The proposed successor scope covers only the two HTML pages in #1656. The existing owner and the claim/registry lane must ratify the amendment before integration. The publishing owner must separately decide the six wording corrections on #1656. After ratification, bring main into the draft, check its exact head and record merge or closure before releasing its claim. The November 3 production readback is recorded on [#1633](https://github.com/StegVerse-Labs/Site/pull/1633#issuecomment-6621094250).
+
+## Public recheck integrity proposal, December 25, 2026 Central
+
+The proposed Site-local claim CODEX-SITE-RECHECK-INTEGRITY-20261225 covers
+branch `codex/recheck-integrity-20261225`. The related program
+QUANTUM-RESILIENCE-001 retains its canonical state. Independent approval of
+this scope and the exact source revision is outstanding. No ledger write,
+custody change, runtime admission, activation or deployment is asserted.
+
+The candidate adds a complete offline capture, checks historical twin
+positions and local predecessors, preserves the exact wave C verifier, and
+checks checkpoint signatures and both generations of EVM successor signatures.
+The browser exposes all nine AC parts at this cut and checks sequence numbers.
+The StegCoin demo reports the two differences from DCAC 14. The actual
+historical coin and five service-genesis hash inputs remain outstanding.
+The revised verifier has no new ledger commitment.
+
+See README.md under Public anchor replay for the commands. The initial cut
+held 363 AC and 63 DCAC entries. The latest Base and Tron closes are earlier
+prefixes. A verified prefix does not establish all later entries as closed.
+Preserve the same historical exceptions when publishing later snapshots.
+Reconcile the Site claim inventory against the active registry on each rebase,
+including any independent domain-claim terminalization. Preserve shared-file
+edits from other owners. Release this claim only after its stated exit
+conditions and record the served revision separately.

@@ -1,0 +1,116 @@
+{
+  "schema": "stegverse.stegcoin-demo-comparison/v1",
+  "scope": "Browser demonstration only. No coin issuance, payment, DCAC append or change to the original record.",
+  "source_page": "https://github.com/StegVerse-Labs/Site/blob/7804c8217ec0bf2ddbc8c0a705d0f54c43d67521/stegcoin/index.html",
+  "source_html_sha256": "d3553a115ed5eade082c1aacd6f11a6b3122edda1958f0bf2503ee293f502bec",
+  "dcac_export": "https://dcac.stegverse.org/dcac/chain",
+  "dcac14": {
+    "seq": 14,
+    "entry_hash": "f8141a846b69665bbf3925fa0e18415a07ab486ddb35a2f2a03d5e92566afd01",
+    "genesis": "3c039a15d4cfd08da811ee1df8a08fbcc8b708a50e2335d57190fbba9f493f51",
+    "head": "a54709096dc1133ff8fcb837b6b5431e725fd53a469528a0039c085646b6412f"
+  },
+  "original_record_sha256_prefix": "7ffa9f75",
+  "original_record_replay": null,
+  "original_record_status": "GAP",
+  "browser": {
+    "genesis": "221a13019b232fcee7aef8cf032e1a9bfa522bd4f968ac3727c133b810771708",
+    "head": "2dfdb6524e140bb903e399611db78392065ab6c1ed89b9cc3bee287d520acc58",
+    "actionHead": "591c40d3b0988df5760bc285c1b47e091e3b04213b6fef2d4bd44f023b98c7c8"
+  },
+  "equivalence": {
+    "genesis": false,
+    "head": false
+  },
+  "correction": "DCAC 14 identifies a specimen dated 2026-12-19. The linked page demonstrates the same lifecycle with different bytes. Its five browser records differ at genesis and at the terminal hash. This file records that distinction and does not reproduce the historical specimen.",
+  "browser_fixture": {
+    "coin": {
+      "id": "STEGCOIN-SPECIMEN-0001",
+      "entries": [
+        {
+          "seq": 0,
+          "kind": "GENESIS",
+          "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+          "payload": {
+            "coin": "STEGCOIN-SPECIMEN-0001",
+            "buyer_avatar": "avatar:rigel-personal",
+            "fiat_paid": "0.99",
+            "unit": "1 unit of compute"
+          },
+          "hash": "221a13019b232fcee7aef8cf032e1a9bfa522bd4f968ac3727c133b810771708"
+        },
+        {
+          "seq": 1,
+          "kind": "DISTRIBUTION",
+          "prev": "221a13019b232fcee7aef8cf032e1a9bfa522bd4f968ac3727c133b810771708",
+          "payload": {
+            "to_avatar": "avatar:rigel-personal"
+          },
+          "hash": "61a3ed858fbe4f59338e1445d727fbfdb9cb9b0e668da37388598eeee4639dea"
+        },
+        {
+          "seq": 2,
+          "kind": "ACTION_USE",
+          "prev": "61a3ed858fbe4f59338e1445d727fbfdb9cb9b0e668da37388598eeee4639dea",
+          "payload": {
+            "action": "graded determination: specimen case 1",
+            "actor_avatar": "avatar:rigel-personal",
+            "action_chain": "specimen-action-chain",
+            "action_receipt": "67d89d09ce2643ae8374235478d1cf119ec9ef2b610154620c53d139fd367727",
+            "action_seq": 0
+          },
+          "hash": "cf9146e082e82363edc338ea91e49902266f795c81976137a112701b87e145e4"
+        },
+        {
+          "seq": 3,
+          "kind": "ACTION_USE",
+          "prev": "cf9146e082e82363edc338ea91e49902266f795c81976137a112701b87e145e4",
+          "payload": {
+            "action": "anchor placement: specimen weld",
+            "actor_avatar": "avatar:rigel-personal",
+            "action_chain": "specimen-action-chain",
+            "action_receipt": "591c40d3b0988df5760bc285c1b47e091e3b04213b6fef2d4bd44f023b98c7c8",
+            "action_seq": 1
+          },
+          "hash": "80c65d4f5ba033390ceee35b685395909a072fbc930b10d9f63dc10d32bee505"
+        },
+        {
+          "seq": 4,
+          "kind": "TREASURY_RETURN",
+          "prev": "80c65d4f5ba033390ceee35b685395909a072fbc930b10d9f63dc10d32bee505",
+          "payload": {
+            "treasury": "stegverse-treasury"
+          },
+          "hash": "2dfdb6524e140bb903e399611db78392065ab6c1ed89b9cc3bee287d520acc58"
+        }
+      ]
+    },
+    "chain": {
+      "name": "specimen-action-chain",
+      "entries": [
+        {
+          "seq": 0,
+          "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+          "payload": {
+            "action": "graded determination: specimen case 1",
+            "coin": "STEGCOIN-SPECIMEN-0001",
+            "coin_head_before_use": "61a3ed858fbe4f59338e1445d727fbfdb9cb9b0e668da37388598eeee4639dea",
+            "actor_avatar": "avatar:rigel-personal"
+          },
+          "hash": "67d89d09ce2643ae8374235478d1cf119ec9ef2b610154620c53d139fd367727"
+        },
+        {
+          "seq": 1,
+          "prev": "67d89d09ce2643ae8374235478d1cf119ec9ef2b610154620c53d139fd367727",
+          "payload": {
+            "action": "anchor placement: specimen weld",
+            "coin": "STEGCOIN-SPECIMEN-0001",
+            "coin_head_before_use": "cf9146e082e82363edc338ea91e49902266f795c81976137a112701b87e145e4",
+            "actor_avatar": "avatar:rigel-personal"
+          },
+          "hash": "591c40d3b0988df5760bc285c1b47e091e3b04213b6fef2d4bd44f023b98c7c8"
+        }
+      ]
+    }
+  }
+}
