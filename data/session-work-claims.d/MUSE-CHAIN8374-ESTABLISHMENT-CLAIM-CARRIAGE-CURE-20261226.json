@@ -10,7 +10,7 @@
       "repository": "StegVerse-Labs/Site",
       "branch": "chain8374-establishment-claim-carriage-cure",
       "role": "IMPLEMENTATION",
-      "state": "CLAIMED_FOR_IMPLEMENTATION",
+      "state": "RELEASED_COMPLETE",
       "normalized_work_key": "chain8374-establishment-claim-carriage-cure",
       "dependency_surface_keys": [
         "site:chain8374-establishment-tools"
@@ -41,7 +41,11 @@
       "github_token_runtime_authority": "NONE",
       "non_tv_tvc_secret_or_token_used": false,
       "authority_effect": false,
-      "activation_effect": false
+      "activation_effect": false,
+      "pull_request": 1805,
+      "release_commit": "0ca3b24f09a39e5d6cc341b24b87cdbe9c609148",
+      "claim_released_at": "2026-12-26T10:27:54.375533+00:00",
+      "archive_eligible": true
     }
   ]
 }
