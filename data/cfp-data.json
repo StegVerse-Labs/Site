@@ -2,9 +2,9 @@
   "schema_version": "2.0.0",
   "season": 2026,
   "phase": "CFP_RANKINGS",
-  "last_updated": "2026-12-26T22:11:19Z",
+  "last_updated": "2026-12-26T22:25:11Z",
   "freshness": {
-    "generated_at": "2026-12-26T22:11:19Z",
+    "generated_at": "2026-12-26T22:25:11Z",
     "current_season_only": true,
     "historical_rankings_carried_forward": false,
     "rankings_state": "PUBLISHED_CURRENT_SEASON",
@@ -980,10 +980,10 @@
       "home": "Pittsburgh",
       "away": "James Madison",
       "home_score": 17,
-      "away_score": 28,
+      "away_score": 31,
       "home_record": "",
       "away_record": "",
-      "status": "4TH 13:51",
+      "status": "4TH 04:05",
       "kickoff": "2026-12-26T19:00:00Z",
       "conference": "acc",
       "note": "James Madison Pittsburgh"
@@ -996,7 +996,7 @@
       "away_score": 14,
       "home_record": "",
       "away_record": "",
-      "status": "2ND 19:58",
+      "status": "3RD 13:06",
       "kickoff": "2026-12-26T20:30:00Z",
       "conference": "acc",
       "note": "Illinois North Carolina"
