@@ -10,7 +10,7 @@
       "repository": "StegVerse-Labs/Site",
       "branch": "chain8374-establish-pair-000739",
       "role": "IMPLEMENTATION",
-      "state": "CLAIMED_FOR_IMPLEMENTATION",
+      "state": "RELEASED_COMPLETE",
       "normalized_work_key": "door-conversion-06-chain8374-establishment-pair-000739",
       "dependency_surface_keys": [
         "site:chain8374-establishment"
@@ -43,7 +43,11 @@
       "github_token_runtime_authority": "NONE",
       "non_tv_tvc_secret_or_token_used": false,
       "authority_effect": false,
-      "activation_effect": false
+      "activation_effect": false,
+      "pull_request": 1807,
+      "release_commit": "bc7b7205d2c17e7cc7fdd9e9af23f36c9f781904",
+      "claim_released_at": "2026-12-26T10:54:17.755854+00:00",
+      "archive_eligible": true
     }
   ]
 }
