@@ -1709,36 +1709,45 @@ async function closeSegment(env, request) {
 // origin files at act time, so the derivation's source is the served
 // corpus itself), and the derivation is receipted and becomes state
 // in SLSTATE:
-//   i18n:dict:<code>   the derived dictionary {strings, patterns: []}
+//   i18n:chunk:<code>:<source>:<i>  one chunk of the dictionary in
+//     derivation (write-once; <source> is the source hash's head)
+//   i18n:dict:<code>   the assembled dictionary {strings,
+//     patterns: []}, written once when derivation completes
 //   i18n:derive:<code> the derivation record: language, code, grade
 //     ("derived"), model, source_hash (SHA-256 over the canonical
 //     form of the English source key set), source_entries,
 //     entries_done, fallbacks, status, started, updated, completed,
-//     dict_hash (SHA-256 over the canonical form of the completed
+//     dict_hash (SHA-256 over the canonical form of the assembled
 //     dictionary).
-// Later selections read the cached dictionary; derivation runs again
-// only when the source key set has changed (the record's source_hash
-// no longer matches the keys the origin files now carry). Derivation
-// proceeds in steps (POST /i18n-derive-step) so no single act carries
-// the whole dictionary; progress is the fold of the held dictionary,
-// so repeated or concurrent steps cannot lose entries. The standing
-// names (StegVerse, StegLearn, StegApps, StegNode, StegOS, StegDNS,
-// SDK, KV) and any URL are placeholder-protected before translation
-// and restored after; an entry whose placeholders do not survive
-// translation falls back to its English source and is counted in the
-// record's fallbacks. A derived dictionary is labeled derived
-// everywhere it appears — the record, the /i18n-languages answer,
-// and the selector option the page builds from it. Nothing derived
-// presents as reviewed; promotion to a served language is a separate
-// governed act, not part of this surface. Derivation is a
-// house-absorbed act, free to the requester (the principal's
-// determination, 2026-12-27: a trust-building act — StegVerse
-// absorbs the cost and gains an audience that speaks the language).
-// No StegLearn chain entry is appended by a derivation; the record
-// lives in KV. No StegLex bound form exists for an unserved language
-// and none is claimed: proper-name protection is this specimen's
-// binding layer, and framework terms derive with everything else at
-// the derived grade.
+// The chunk keys are the derivation's state because KV reads are
+// eventually consistent: a single growing dictionary key read back
+// stale and rewritten would lose entries (observed in this
+// specimen's first live loop, where progress regressed 30 -> 15
+// between steps). Write-once chunks cannot lose entries; progress
+// is the fold of the chunk keys present, computed on every read, and
+// the assembled dictionary is verified against the record's
+// dict_hash before it is served as complete. Later selections read
+// the cached dictionary; derivation runs again only when the source
+// key set has changed (a new source hash opens a new chunk space;
+// the old epoch's chunks stand as its record). Derivation proceeds
+// in steps (POST /i18n-derive-step) so no single act carries the
+// whole dictionary. The standing names (StegVerse, StegLearn,
+// StegApps, StegNode, StegOS, StegDNS, SDK, KV) and any URL are
+// placeholder-protected before translation and restored after; an
+// entry whose placeholders do not survive translation falls back to
+// its English source and is counted in the record's fallbacks. A
+// derived dictionary is labeled derived everywhere it appears — the
+// record, the /i18n-languages answer, and the selector option the
+// page builds from it. Nothing derived presents as reviewed;
+// promotion to a served language is a separate governed act, not
+// part of this surface. Derivation is a house-absorbed act, free to
+// the requester (the principal's determination, 2026-12-27: a
+// trust-building act — StegVerse absorbs the cost and gains an
+// audience that speaks the language). No StegLearn chain entry is
+// appended by a derivation; the record lives in KV. No StegLex
+// bound form exists for an unserved language and none is claimed:
+// proper-name protection is this specimen's binding layer, and
+// framework terms derive with everything else at the derived grade.
 const AI_MODEL = "@cf/meta/m2m100-1.2b";
 const STANDING_LANGS = ["en", "mr", "es", "fr", "it", "nl", "ja", "ko"];
 const DERIVABLE_LANGS = {
@@ -1876,12 +1885,83 @@ function derivableGate(code) {
   return "ok";
 }
 
+function chunkCount(total) { return Math.ceil(total / DERIVE_CHUNK); }
+function chunkSize(total, idx) { return Math.min(DERIVE_CHUNK, total - idx * DERIVE_CHUNK); }
+function chunkPrefix(code, sourceHash) {
+  return "i18n:chunk:" + code + ":" + sourceHash.slice(0, 12) + ":";
+}
+
+async function presentChunks(env, code, sourceHash, total) {
+  const prefix = chunkPrefix(code, sourceHash);
+  const listed = await env.SLSTATE.list({ prefix });
+  const present = new Set();
+  const n = chunkCount(total);
+  for (const k of listed.keys) {
+    const idx = parseInt(k.name.slice(prefix.length), 10);
+    if (Number.isInteger(idx) && idx >= 0 && idx < n) present.add(idx);
+  }
+  return present;
+}
+
+function doneOf(present, total) {
+  let done = 0;
+  for (const idx of present) done += chunkSize(total, idx);
+  return done;
+}
+
+// The fold of the chunk keys: progress, and — when every chunk
+// stands — the assembled dictionary and its fallback count.
+async function foldChunks(env, code, src) {
+  const total = src.keys.length;
+  const n = chunkCount(total);
+  const present = await presentChunks(env, code, src.sourceHash, total);
+  const missing = [];
+  for (let i = 0; i < n; i++) if (!present.has(i)) missing.push(i);
+  const done = doneOf(present, total);
+  if (missing.length > 0) return { done, missing, dict: null, fallbacks: 0 };
+  const prefix = chunkPrefix(code, src.sourceHash);
+  const strings = {};
+  let fallbacks = 0;
+  for (let i = 0; i < n; i++) {
+    const part = await env.SLSTATE.get(prefix + i, "json");
+    if (!part || !part.entries) return { done, missing: [i], dict: null, fallbacks: 0 };
+    Object.assign(strings, part.entries);
+    fallbacks += part.fallbacks || 0;
+  }
+  if (Object.keys(strings).length !== total) return { done, missing, dict: null, fallbacks };
+  return { done: total, missing: [], dict: { strings, patterns: [] }, fallbacks };
+}
+
+function freshRecord(code, src) {
+  return { language: DERIVABLE_LANGS[code], code, grade: "derived", model: AI_MODEL,
+    source_hash: src.sourceHash, source_entries: src.keys.length, entries_done: 0,
+    fallbacks: 0, status: "deriving", started: utcTs(), updated: utcTs(),
+    completed: null, dict_hash: null };
+}
+
+async function completeFromFold(env, code, rec, fold) {
+  rec.status = "complete";
+  rec.entries_done = fold.done;
+  rec.fallbacks = fold.fallbacks;
+  rec.dict_hash = await sha256HexStr(pyCanonical(fold.dict));
+  if (!rec.completed) rec.completed = utcTs();
+  rec.updated = utcTs();
+  await env.SLSTATE.put("i18n:dict:" + code, JSON.stringify(fold.dict));
+  await env.SLSTATE.put("i18n:derive:" + code, JSON.stringify(rec));
+  return rec;
+}
+
 async function i18nLanguages(env) {
   const derived = [];
   const listed = await env.SLSTATE.list({ prefix: "i18n:derive:" });
   for (const k of listed.keys) {
     const rec = await env.SLSTATE.get(k.name, "json");
-    if (rec) derived.push(rec);
+    if (!rec) continue;
+    if (rec.status !== "complete" && rec.source_hash && rec.source_entries) {
+      const present = await presentChunks(env, rec.code, rec.source_hash, rec.source_entries);
+      rec.entries_done = doneOf(present, rec.source_entries);
+    }
+    derived.push(rec);
   }
   return jsonResponse({ standing: STANDING_LANGS, derivable: DERIVABLE_LANGS, derived });
 }
@@ -1894,17 +1974,26 @@ async function i18nDerived(env, url) {
   if (gate === "unsupported") return jsonResponse({ status: "unsupported", code });
   const src = await sourceDictionary();
   if (src === null) return jsonResponse({ error: "the source dictionary could not be read from the origin" }, 502);
-  const rec = await env.SLSTATE.get("i18n:derive:" + code, "json");
+  let rec = await env.SLSTATE.get("i18n:derive:" + code, "json");
   if (rec && rec.source_hash === src.sourceHash && rec.status === "complete") {
     const dict = await env.SLSTATE.get("i18n:dict:" + code, "json");
-    if (dict) return jsonResponse({ status: "complete", code, grade: "derived", record: rec, dict });
+    if (dict && (await sha256HexStr(pyCanonical(dict))) === rec.dict_hash) {
+      return jsonResponse({ status: "complete", code, grade: "derived", record: rec, dict });
+    }
   }
-  if (rec && rec.source_hash === src.sourceHash && rec.status === "deriving") {
-    return jsonResponse({ status: "deriving", code, grade: "derived", record: rec,
-      done: rec.entries_done, total: src.keys.length });
+  const fold = await foldChunks(env, code, src);
+  if (fold.dict) {
+    if (!rec || rec.source_hash !== src.sourceHash) rec = freshRecord(code, src);
+    rec = await completeFromFold(env, code, rec, fold);
+    return jsonResponse({ status: "complete", code, grade: "derived", record: rec, dict: fold.dict });
   }
-  return jsonResponse({ status: "underived", code, grade: "derived",
-    total: src.keys.length, source_hash: src.sourceHash });
+  if (!rec || rec.source_hash !== src.sourceHash) {
+    return jsonResponse({ status: "underived", code, grade: "derived",
+      total: src.keys.length, source_hash: src.sourceHash });
+  }
+  return jsonResponse({ status: "deriving", code, grade: "derived",
+    record: Object.assign({}, rec, { entries_done: fold.done }),
+    done: fold.done, total: src.keys.length });
 }
 
 async function i18nDeriveStep(env, url) {
@@ -1919,47 +2008,59 @@ async function i18nDeriveStep(env, url) {
   const src = await sourceDictionary();
   if (src === null) return jsonResponse({ error: "the source dictionary could not be read from the origin" }, 502);
   let rec = await env.SLSTATE.get("i18n:derive:" + code, "json");
-  let dict = await env.SLSTATE.get("i18n:dict:" + code, "json");
-  if (!rec || rec.source_hash !== src.sourceHash || !dict) {
-    rec = { language: DERIVABLE_LANGS[code], code, grade: "derived", model: AI_MODEL,
-      source_hash: src.sourceHash, source_entries: src.keys.length, entries_done: 0,
-      fallbacks: 0, status: "deriving", started: utcTs(), updated: utcTs(),
-      completed: null, dict_hash: null };
-    dict = { strings: {}, patterns: [] };
+  if (!rec || rec.source_hash !== src.sourceHash) {
+    rec = freshRecord(code, src);
+    await env.SLSTATE.put("i18n:derive:" + code, JSON.stringify(rec));
   }
   if (rec.status === "complete") {
+    const dict = await env.SLSTATE.get("i18n:dict:" + code, "json");
+    if (dict && (await sha256HexStr(pyCanonical(dict))) === rec.dict_hash) {
+      return jsonResponse({ status: "complete", code, grade: "derived",
+        done: rec.entries_done, total: src.keys.length, record: rec });
+    }
+    rec.status = "deriving";
+    rec.completed = null;
+    rec.dict_hash = null;
+  }
+  let fold = await foldChunks(env, code, src);
+  if (fold.dict) {
+    rec = await completeFromFold(env, code, rec, fold);
     return jsonResponse({ status: "complete", code, grade: "derived",
       done: rec.entries_done, total: src.keys.length, record: rec });
   }
-  const pending = src.keys.filter(k => !Object.hasOwn(dict.strings, k));
-  const chunk = pending.slice(0, DERIVE_CHUNK);
+  const idx = fold.missing[0];
+  const slice = src.keys.slice(idx * DERIVE_CHUNK, idx * DERIVE_CHUNK + chunkSize(src.keys.length, idx));
+  const entries = {};
+  let fb = 0;
   let firstError = null;
-  for (let idx = 0; idx < chunk.length; idx++) {
-    const key = chunk[idx];
+  for (let j = 0; j < slice.length; j++) {
+    const key = slice[j];
     let value = null;
     try { value = await deriveOne(env, key, code); }
     catch (e) {
-      if (idx === 0) { firstError = e; break; }
+      if (j === 0) { firstError = e; break; }
       value = null;
     }
-    if (value === null) { value = key; rec.fallbacks++; }
-    dict.strings[key] = value;
+    if (value === null) { value = key; fb++; }
+    entries[key] = value;
   }
   if (firstError !== null) {
     return jsonResponse({ error: "the derivation model did not answer: " +
       String((firstError && firstError.message) || firstError) }, 502);
   }
-  rec.entries_done = Object.keys(dict.strings).length;
-  rec.updated = utcTs();
-  if (rec.entries_done >= src.keys.length) {
-    rec.status = "complete";
-    rec.completed = utcTs();
-    rec.dict_hash = await sha256HexStr(pyCanonical(dict));
+  await env.SLSTATE.put(chunkPrefix(code, src.sourceHash) + idx,
+    JSON.stringify({ entries, fallbacks: fb }));
+  fold = await foldChunks(env, code, src);
+  if (fold.dict) {
+    rec = await completeFromFold(env, code, rec, fold);
+    return jsonResponse({ status: "complete", code, grade: "derived",
+      done: rec.entries_done, total: src.keys.length, record: rec });
   }
-  await env.SLSTATE.put("i18n:dict:" + code, JSON.stringify(dict));
+  rec.entries_done = fold.done;
+  rec.updated = utcTs();
   await env.SLSTATE.put("i18n:derive:" + code, JSON.stringify(rec));
-  return jsonResponse({ status: rec.status, code, grade: "derived",
-    done: rec.entries_done, total: src.keys.length, record: rec });
+  return jsonResponse({ status: "deriving", code, grade: "derived",
+    done: fold.done, total: src.keys.length, record: rec });
 }
 
 async function recomputeCheckHandler(env, request) {
