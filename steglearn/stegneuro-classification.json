@@ -1,0 +1,169 @@
+{
+ "page": "stegneuro-classification",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "Failure Classification — StegLearn",
+   "mr": "Apayash Vargikaran — StegLearn",
+   "es": "Clasificación de fallos — StegLearn",
+   "fr": "Classification des défaillances — StegLearn",
+   "it": "Classificazione dei guasti — StegLearn",
+   "nl": "Faalclassificatie — StegLearn",
+   "ja": "障害の分類 — StegLearn"
+  },
+  {
+   "en": "Failure Classification",
+   "mr": "Apayash Vargikaran",
+   "es": "Clasificación de fallos",
+   "fr": "Classification des défaillances",
+   "it": "Classificazione dei guasti",
+   "nl": "Faalclassificatie",
+   "ja": "障害の分類"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "Every non-standing observation is classified, and the classification is the protocol's center of gravity. PHYSICAL_PATH: the loss is on the path, the device, the WiFi, the cellular network, the host, the upstream endpoint. TOPOLOGY_ARTIFACT: the observation pattern manufactured it. UNDETERMINED: the record does not yet support either. The classes matter because the remedies are opposites: a physical loss is repaired on the path, an artifact is repaired in the watching, and treating one as the other spends the repair on the wrong thing.",
+   "mr": "Pratyek non-standing observation che vargikaran hote, ani te vargikaran protocol cha kendrabindu aahe. PHYSICAL_PATH: nuksan path var aahe, device var, WiFi var, cellular network var, host var, upstream endpoint var. TOPOLOGY_ARTIFACT: observation pattern ne te tayar kele. UNDETERMINED: record ajun donhi paiki kahich support karat nahi. He varg mahatvache aahet karan upay viruddha aahet: physical nuksan path var durust hote, artifact baghnyat durust hote, ani ekala dusre samajun upay kelyas durusti chukichya goshtivar kharch hote.",
+   "es": "Toda observación que no está en pie se clasifica, y la clasificación es el centro de gravedad del protocolo. PHYSICAL_PATH: la pérdida está en la ruta, el dispositivo, el WiFi, la red celular, el host, el endpoint ascendente. TOPOLOGY_ARTIFACT: el patrón de observación la fabricó. UNDETERMINED: el registro aún no respalda ninguna de las dos. Las clases importan porque los remedios son opuestos: una pérdida física se repara en la ruta, un artefacto se repara en la observación, y tratar uno como el otro gasta la reparación en la cosa equivocada.",
+   "fr": "Toute observation qui ne tient pas est classée, et la classification est le centre de gravité du protocole. PHYSICAL_PATH : la perte se situe sur le chemin, l'appareil, le WiFi, le réseau cellulaire, l'hôte, le point de terminaison en amont. TOPOLOGY_ARTIFACT : le motif d'observation l'a fabriquée. UNDETERMINED : le registre ne soutient encore ni l'une ni l'autre. Les classes importent parce que les remèdes sont opposés : une perte physique se répare sur le chemin, un artefact se répare dans l'observation, et traiter l'un comme l'autre dépense la réparation sur la mauvaise chose.",
+   "it": "Ogni osservazione non standing viene classificata, e la classificazione è il centro di gravità del protocollo. PHYSICAL_PATH: la perdita è sul percorso, sul dispositivo, sul WiFi, sulla rete cellulare, sull'host, sull'endpoint a monte. TOPOLOGY_ARTIFACT: il modello di osservazione l'ha fabbricata. UNDETERMINED: il registro non supporta ancora né l'una né l'altra. Le classi contano perché i rimedi sono opposti: una perdita fisica si ripara sul percorso, un artefatto si ripara nell'osservazione, e trattare l'uno come l'altro spende la riparazione sulla cosa sbagliata.",
+   "nl": "Elke niet-standing waarneming wordt geclassificeerd, en de classificatie is het zwaartepunt van het protocol. PHYSICAL_PATH: het verlies zit op het pad, het apparaat, de WiFi, het mobiele netwerk, de host, het upstream endpoint. TOPOLOGY_ARTIFACT: het waarnemingspatroon heeft het vervaardigd. UNDETERMINED: het record ondersteunt nog geen van beide. De klassen zijn belangrijk omdat de remedies tegengesteld zijn: een fysiek verlies wordt op het pad hersteld, een artefact wordt in het kijken hersteld, en het ene als het andere behandelen besteedt de reparatie aan het verkeerde.",
+   "ja": "スタンディングでないすべての観測は分類され、その分類がプロトコルの重心です。PHYSICAL_PATH：損失は経路、デバイス、WiFi、携帯電話ネットワーク、ホスト、上流のエンドポイントにあります。TOPOLOGY_ARTIFACT：観測パターンがそれを作り出しました。UNDETERMINED：記録はまだどちらも裏付けていません。クラスが重要なのは、対処法が正反対だからです。物理的な損失は経路で修復され、アーティファクトは観測の中で修復され、一方を他方として扱うと、修復を間違ったものに費やします。"
+  },
+  {
+   "en": "The artifact shapes are named: a polling_probe, a check on a wall clock catching a surface between moments; a residency_race, a demand-instantiated service reported down because it was not resident when the probe knocked; a surface_mismatch, work read on the wrong surface, invisible where it was read and standing where it lives. The classification rule is mechanical. An observation carrying a named artifact shape classifies as an artifact. A degraded or lost report that does not survive derivation, because a stronger class graded its segment STANDING, classifies as an artifact: the report was manufactured by the reporting pattern. A non-standing observation that survives derivation classifies as a physical path failure. Anything else stands UNDETERMINED until the record grows.",
+   "mr": "Artifact che aakar navane olakhle jatat: polling_probe, bhint ghadyalavaril ek tapas jo surface la kshananchya darmyan pakadto; residency_race, magni var tayar jhaleli service khali asalyache sangitle gele karan probe ne dar thothavla tevha ti resident navhti; surface_mismatch, chukichya surface var vachlele kaam, jithe vachle tithe adrushya ani jithe te rahte tithe standing. Vargikaran niyam yantrik aahe. Navacha artifact aakar asaleli observation artifact mhanun vargikrut hote. Degraded kinva lost report jo derivation madhe tikat nahi, karan ek majboot vargane tyacha segment STANDING mhanun graded kelela asato, to artifact mhanun vargikrut hoto: report reporting pattern ne tayar kelela hota. Derivation madhe tiknari non-standing observation physical path apayash mhanun vargikrut hote. Baki kahihi record vadheparyant UNDETERMINED rahate.",
+   "es": "Las formas de artefacto tienen nombre: un polling_probe, una comprobación en un reloj de pared que atrapa una superficie entre momentos; una residency_race, un servicio instanciado bajo demanda reportado como caído porque no era residente cuando la sonda llamó; un surface_mismatch, trabajo leído en la superficie equivocada, invisible donde se leyó y en pie donde vive. La regla de clasificación es mecánica. Una observación que lleva una forma de artefacto nombrada se clasifica como artefacto. Un informe degradado o perdido que no sobrevive a la derivación, porque una clase más fuerte calificó su segmento como STANDING, se clasifica como artefacto: el informe fue fabricado por el patrón de reporte. Una observación que no está en pie y sobrevive a la derivación se clasifica como un fallo de ruta física. Cualquier otra cosa permanece UNDETERMINED hasta que el registro crezca.",
+   "fr": "Les formes d'artefact sont nommées : un polling_probe, un contrôle sur une horloge murale qui surprend une surface entre deux instants ; une residency_race, un service instancié à la demande signalé comme tombé parce qu'il n'était pas résident quand la sonde a frappé ; un surface_mismatch, un travail lu sur la mauvaise surface, invisible là où il a été lu et debout là où il vit. La règle de classification est mécanique. Une observation portant une forme d'artefact nommée se classe comme artefact. Un rapport dégradé ou perdu qui ne survit pas à la dérivation, parce qu'une classe plus forte a noté son segment STANDING, se classe comme artefact : le rapport a été fabriqué par le motif de rapport. Une observation qui ne tient pas et qui survit à la dérivation se classe comme défaillance de chemin physique. Tout le reste reste UNDETERMINED jusqu'à ce que le registre grandisse.",
+   "it": "Le forme di artefatto hanno un nome: un polling_probe, un controllo su un orologio a muro che coglie una superficie tra un momento e l'altro; una residency_race, un servizio istanziato su richiesta segnalato come giù perché non era residente quando la sonda ha bussato; un surface_mismatch, lavoro letto sulla superficie sbagliata, invisibile dove è stato letto e standing dove vive. La regola di classificazione è meccanica. Un'osservazione che porta una forma di artefatto nominata si classifica come artefatto. Un rapporto degradato o perso che non sopravvive alla derivazione, perché una classe più forte ha valutato il suo segmento STANDING, si classifica come artefatto: il rapporto è stato fabbricato dal modello di segnalazione. Un'osservazione non standing che sopravvive alla derivazione si classifica come guasto del percorso fisico. Qualsiasi altra cosa resta UNDETERMINED finché il registro non cresce.",
+   "nl": "De artefactvormen zijn benoemd: een polling_probe, een controle op een wandklok die een oppervlak tussen momenten betrapt; een residency_race, een op aanvraag geïnstantieerde dienst die als down werd gemeld omdat hij niet resident was toen de probe aanklopte; een surface_mismatch, werk gelezen op het verkeerde oppervlak, onzichtbaar waar het werd gelezen en standing waar het leeft. De classificatieregel is mechanisch. Een waarneming met een benoemde artefactvorm classificeert als artefact. Een gedegradeerd of verloren rapport dat de afleiding niet overleeft, omdat een sterkere klasse zijn segment als STANDING beoordeelde, classificeert als artefact: het rapport werd door het rapportagepatroon vervaardigd. Een niet-standing waarneming die de afleiding overleeft, classificeert als een fysiek padfalen. Al het andere blijft UNDETERMINED totdat het record groeit.",
+   "ja": "アーティファクトの形状には名前があります。polling_probeは、壁時計によるチェックで、瞬間と瞬間の間に表面を捉えるものです。residency_raceは、需要に応じてインスタンス化されるサービスが、プローブが訪れたときに常駐していなかったため、ダウンしていると報告されるものです。surface_mismatchは、間違った表面で読み取られた作業で、読み取られた場所では見えず、それが存在する場所ではスタンディングです。分類規則は機械的です。名前のあるアーティファクト形状を持つ観測は、アーティファクトとして分類されます。より強いクラスがそのセグメントをSTANDINGと評価したため、導出を生き残らない劣化または喪失の報告は、アーティファクトとして分類されます。その報告は報告パターンによって作り出されたのです。導出を生き残るスタンディングでない観測は、物理的経路の障害として分類されます。それ以外はすべて、記録が増えるまでUNDETERMINEDのままです。"
+  },
+  {
+   "en": "The teaching specimen: a defective experiment",
+   "mr": "Shikavnyacha namuna: ek sadosh prayog",
+   "es": "El espécimen de enseñanza: un experimento defectuoso",
+   "fr": "Le spécimen pédagogique : une expérience défectueuse",
+   "it": "Il campione didattico: un esperimento difettoso",
+   "nl": "Het leervoorbeeld: een gebrekkig experiment",
+   "ja": "教材となる標本：欠陥のある実験"
+  },
+  {
+   "en": "The human EEG experiment of 2026-12-14 ran the dual receipt overlay over published human EEG: two independent translations of the same signal into alpha-band power, per scalp region, each receipting its side. Its first run graded every segment LOST, all five regions, both recordings. A naive record would have reported a dead signal across the whole scalp. The classification said otherwise: the two routes of the first run had computed different estimators, one a Hann-windowed transform left unnormalized, the other a rectangular direct summation, so the pair diverged systematically on every window, by construction. The loss was manufactured by the watching. Classification: TOPOLOGY_ARTIFACT, of the surface_mismatch shape, a route-definition mismatch.",
+   "mr": "2026-12-14 cha manavi EEG prayog prakashit manavi EEG var dual receipt overlay chalavla: ekach signal che alpha-band power madhe, pratyek scalp region nusar, don swatantra anuvad, pratyek aaplya bajuchi pavati det. Tyachya pahilya run ne pratyek segment LOST mhanun graded kele, sagle paach region, donhi recording. Ek sadhya record ne sampurn scalp var melala signal sangitla asta. Vargikaran dusrech sangte: pahilya run che don marg vegvegle estimator mojat hote, ek Hann-windowed transform jo unnormalized rahila, dusra rectangular direct summation, mhanun jodi pratyek window var paddhatshirpane vegli jhali, rachne nusarach. Nuksan baghnyane tayar kele hote. Vargikaran: TOPOLOGY_ARTIFACT, surface_mismatch aakaracha, marg-vyakhya mismatch.",
+   "es": "El experimento humano de EEG de 2026-12-14 ejecutó la superposición del doble recibo sobre EEG humano publicado: dos traducciones independientes de la misma señal a potencia de banda alfa, por región del cuero cabelludo, cada una recibiendo su lado. Su primera ejecución calificó cada segmento como LOST, las cinco regiones, ambas grabaciones. Un registro ingenuo habría reportado una señal muerta en todo el cuero cabelludo. La clasificación dijo otra cosa: las dos rutas de la primera ejecución habían calculado estimadores diferentes, uno una transformada con ventana de Hann dejada sin normalizar, el otro una suma directa rectangular, de modo que el par divergió sistemáticamente en cada ventana, por construcción. La pérdida fue fabricada por la observación. Clasificación: TOPOLOGY_ARTIFACT, de la forma surface_mismatch, una discrepancia de definición de ruta.",
+   "fr": "L'expérience humaine d'EEG de 2026-12-14 a fait fonctionner la superposition du double reçu sur de l'EEG humain publié : deux traductions indépendantes du même signal en puissance de bande alpha, par région du cuir chevelu, chacune recevant son côté. Sa première exécution a noté chaque segment LOST, les cinq régions, les deux enregistrements. Un registre naïf aurait signalé un signal mort sur tout le cuir chevelu. La classification a dit autre chose : les deux routes de la première exécution avaient calculé des estimateurs différents, l'un une transformée fenêtrée de Hann laissée non normalisée, l'autre une sommation directe rectangulaire, de sorte que la paire a divergé systématiquement sur chaque fenêtre, par construction. La perte a été fabriquée par l'observation. Classification : TOPOLOGY_ARTIFACT, de la forme surface_mismatch, un écart de définition de route.",
+   "it": "L'esperimento umano EEG del 2026-12-14 ha eseguito la sovrapposizione della doppia ricevuta su EEG umano pubblicato: due traduzioni indipendenti dello stesso segnale in potenza della banda alfa, per regione del cuoio capelluto, ciascuna che riceve il proprio lato. La sua prima esecuzione ha valutato ogni segmento LOST, tutte e cinque le regioni, entrambe le registrazioni. Un registro ingenuo avrebbe segnalato un segnale morto su tutto il cuoio capelluto. La classificazione ha detto altro: le due rotte della prima esecuzione avevano calcolato stimatori diversi, uno una trasformata con finestra di Hann lasciata non normalizzata, l'altro una sommatoria diretta rettangolare, così la coppia è divergita sistematicamente su ogni finestra, per costruzione. La perdita è stata fabbricata dall'osservazione. Classificazione: TOPOLOGY_ARTIFACT, della forma surface_mismatch, una discrepanza di definizione di rotta.",
+   "nl": "Het menselijke EEG-experiment van 2026-12-14 voerde de overlay van het dubbele ontvangstbewijs uit over gepubliceerde menselijke EEG: twee onafhankelijke vertalingen van hetzelfde signaal naar alfagolfvermogen, per hoofdhuidgebied, elk met een ontvangstbewijs voor zijn kant. De eerste run beoordeelde elk segment als LOST, alle vijf gebieden, beide opnames. Een naïef record zou een dood signaal over de hele hoofdhuid hebben gemeld. De classificatie zei iets anders: de twee routes van de eerste run hadden verschillende schatters berekend, de ene een Hann-windowed transformatie die ongenormaliseerd was gelaten, de andere een rechthoekige directe sommatie, zodat het paar systematisch uiteenliep op elk venster, door de constructie. Het verlies werd door het kijken vervaardigd. Classificatie: TOPOLOGY_ARTIFACT, van de surface_mismatch-vorm, een route-definitiemismatch.",
+   "ja": "2026-12-14の人間のEEG実験は、公開された人間のEEGに対して二重領収書のオーバーレイを実行しました。同じ信号を頭皮の領域ごとにアルファ帯域パワーへ変換する2つの独立した変換で、それぞれが自分の側を領収しました。その最初の実行は、すべてのセグメントをLOSTと評価し、5つの領域すべて、両方の記録がそうでした。素朴な記録なら、頭皮全体で信号が死んでいると報告したでしょう。分類は別のことを述べました。最初の実行の2つのルートは異なる推定量を計算していました。一方は正規化されないままのHann-windowed変換、他方は矩形の直接合計であり、そのためペアは構造上、すべてのウィンドウで系統的に乖離しました。損失は観測によって作り出されたのです。分類：TOPOLOGY_ARTIFACT、surface_mismatchの形状で、ルート定義の不一致です。"
+  },
+  {
+   "en": "The first run stands in the record unedited, receipts and all, classified as what it was. The cure was a second run under one feature definition computed by two genuinely independent paths, and its grades stand on fresh paths beside the defective ones: every region STANDING in the clean arms, divergence below one part in a million. The corpus keeps the artifact and the cure in the same replay, which is the point of the specimen: a protocol that cannot show its artifacts cannot show its integrity.",
+   "mr": "Pahila run record madhe tasach ubha aahe, edit na kelela, pavatyansah, to jasa hota tasa vargikrut. Upay mhanje dusra run, ekach feature vyakhye khali don kharokhar swatantra marganni mojala, ani tyache grade sadosh marganchya shejari tajya marganvar ubhe aahet: clean arm madhe pratyek region STANDING, divergence daha lakhapaiki ek bhagapeksha kami. Corpus artifact ani upay ekach replay madhe thevto, hech ya namunyache bindu aahe: jo protocol aaple artifact dakhavu shakat nahi to aapli akhandata dakhavu shakat nahi.",
+   "es": "La primera ejecución permanece en el registro sin editar, con recibos y todo, clasificada como lo que fue. La cura fue una segunda ejecución bajo una única definición de característica calculada por dos rutas genuinamente independientes, y sus calificaciones están en rutas frescas junto a las defectuosas: cada región STANDING en los brazos limpios, divergencia por debajo de una parte en un millón. El corpus mantiene el artefacto y la cura en la misma repetición, que es el punto del espécimen: un protocolo que no puede mostrar sus artefactos no puede mostrar su integridad.",
+   "fr": "La première exécution reste dans le registre sans modification, reçus et tout, classée comme ce qu'elle était. Le remède a été une seconde exécution sous une seule définition de caractéristique calculée par deux routes véritablement indépendantes, et ses notes se tiennent sur des chemins frais à côté des défectueux : chaque région STANDING dans les bras propres, divergence inférieure à une part sur un million. Le corpus garde l'artefact et le remède dans la même relecture, ce qui est le propos du spécimen : un protocole qui ne peut pas montrer ses artefacts ne peut pas montrer son intégrité.",
+   "it": "La prima esecuzione resta nel registro non modificata, ricevute e tutto, classificata per ciò che era. La cura è stata una seconda esecuzione sotto un'unica definizione di caratteristica calcolata da due percorsi genuinamente indipendenti, e le sue valutazioni stanno su percorsi freschi accanto a quelli difettosi: ogni regione STANDING nei bracci puliti, divergenza inferiore a una parte su un milione. Il corpus mantiene l'artefatto e la cura nella stessa riproduzione, che è il punto del campione: un protocollo che non può mostrare i suoi artefatti non può mostrare la sua integrità.",
+   "nl": "De eerste run blijft in het record staan, onbewerkt, met ontvangstbewijzen en al, geclassificeerd als wat hij was. De remedie was een tweede run onder één kenmerkdefinitie, berekend door twee werkelijk onafhankelijke paden, en zijn beoordelingen staan op verse paden naast de gebrekkige: elk gebied STANDING in de schone armen, divergentie onder één deel op een miljoen. Het corpus houdt het artefact en de remedie in dezelfde replay, wat het punt van het voorbeeld is: een protocol dat zijn artefacten niet kan tonen, kan zijn integriteit niet tonen.",
+   "ja": "最初の実行は、領収書もすべて含めて編集されずに記録に残り、それが何であったかとして分類されています。治療法は、1つの特徴定義のもとで、真に独立した2つの経路によって計算される2回目の実行であり、その評価は欠陥のある経路の隣に新しい経路で立っています。クリーンなアームではすべての領域がSTANDINGで、乖離は100万分の1未満です。コーパスはアーティファクトと治療法を同じリプレイの中に保持します。それがこの標本の要点です。自分のアーティファクトを示せないプロトコルは、自分の完全性を示すことができません。"
+  },
+  {
+   "en": "run 1 (defective): every region LOST, clean-arm divergence 0.80 to 0.92 on every segment; classified TOPOLOGY_ARTIFACT run 2 (the cure): every region STANDING, divergence below 0.000001; the control arm LOST at the central region only, a PHYSICAL_PATH loss injected on purpose",
+   "mr": "run 1 (defective): every region LOST, clean-arm divergence 0.80 to 0.92 on every segment; classified TOPOLOGY_ARTIFACT run 2 (the cure): every region STANDING, divergence below 0.000001; the control arm LOST at the central region only, a PHYSICAL_PATH loss injected on purpose",
+   "es": "run 1 (defective): every region LOST, clean-arm divergence 0.80 to 0.92 on every segment; classified TOPOLOGY_ARTIFACT run 2 (the cure): every region STANDING, divergence below 0.000001; the control arm LOST at the central region only, a PHYSICAL_PATH loss injected on purpose",
+   "fr": "run 1 (defective): every region LOST, clean-arm divergence 0.80 to 0.92 on every segment; classified TOPOLOGY_ARTIFACT run 2 (the cure): every region STANDING, divergence below 0.000001; the control arm LOST at the central region only, a PHYSICAL_PATH loss injected on purpose",
+   "it": "run 1 (defective): every region LOST, clean-arm divergence 0.80 to 0.92 on every segment; classified TOPOLOGY_ARTIFACT run 2 (the cure): every region STANDING, divergence below 0.000001; the control arm LOST at the central region only, a PHYSICAL_PATH loss injected on purpose",
+   "nl": "run 1 (defective): every region LOST, clean-arm divergence 0.80 to 0.92 on every segment; classified TOPOLOGY_ARTIFACT run 2 (the cure): every region STANDING, divergence below 0.000001; the control arm LOST at the central region only, a PHYSICAL_PATH loss injected on purpose",
+   "ja": "run 1 (defective): every region LOST, clean-arm divergence 0.80 to 0.92 on every segment; classified TOPOLOGY_ARTIFACT run 2 (the cure): every region STANDING, divergence below 0.000001; the control arm LOST at the central region only, a PHYSICAL_PATH loss injected on purpose"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "Take an alarm you have received from any monitoring you run, and classify it before you act on it. Was the thing itself down, on evidence that survives derivation? Or did the watching manufacture it: a probe at the wrong moment, a check against the wrong surface, two instruments measuring different quantities under one name? Write the classification and its shape beside the alarm. The exercise is the pause: classification is the step between an observation and a repair, and skipping it is how artifacts get repaired at the price of the path.",
+   "mr": "Tumhi chalavta tya konatyahi monitoring madhun midalela alarm ghya, ani tyavar kruti karnyapurvi tyache vargikaran kara. Ti gosht swatah khali hoti ka, derivation madhe tiknarya puravyavar? Ki baghnyane te tayar kele: chukichya kshani probe, chukichya surface viruddha tapas, ekach navakhali vegvegle praman mojnari don upkarane? Alarm shejari vargikaran ani tyacha aakar liha. Vyayam mhanje viram: vargikaran he observation ani durusti yanchya darmyanche paul aahe, ani te vagalane mhanje artifact path chya kimativar durust karne.",
+   "es": "Toma una alarma que hayas recibido de cualquier monitoreo que ejecutes, y clasifícala antes de actuar sobre ella. ¿Estaba la cosa en sí caída, con evidencia que sobrevive a la derivación? ¿O la observación la fabricó: una sonda en el momento equivocado, una comprobación contra la superficie equivocada, dos instrumentos midiendo cantidades diferentes bajo un mismo nombre? Escribe la clasificación y su forma junto a la alarma. El ejercicio es la pausa: la clasificación es el paso entre una observación y una reparación, y saltarlo es como los artefactos se reparan al precio de la ruta.",
+   "fr": "Prenez une alarme que vous avez reçue de n'importe quelle surveillance que vous exécutez, et classez-la avant d'agir dessus. La chose elle-même était-elle tombée, sur des preuves qui survivent à la dérivation ? Ou l'observation l'a-t-elle fabriquée : une sonde au mauvais moment, un contrôle contre la mauvaise surface, deux instruments mesurant des quantités différentes sous un même nom ? Écrivez la classification et sa forme à côté de l'alarme. L'exercice est la pause : la classification est l'étape entre une observation et une réparation, et la sauter est la façon dont les artefacts se réparent au prix du chemin.",
+   "it": "Prendi un allarme che hai ricevuto da qualsiasi monitoraggio che gestisci, e classificalo prima di agire su di esso. La cosa stessa era giù, su prove che sopravvivono alla derivazione? O l'osservazione l'ha fabbricata: una sonda nel momento sbagliato, un controllo contro la superficie sbagliata, due strumenti che misurano quantità diverse sotto un unico nome? Scrivi la classificazione e la sua forma accanto all'allarme. L'esercizio è la pausa: la classificazione è il passo tra un'osservazione e una riparazione, e saltarlo è il modo in cui gli artefatti vengono riparati al prezzo del percorso.",
+   "nl": "Neem een alarm dat je hebt ontvangen van welke monitoring je ook uitvoert, en classificeer het voordat je erop handelt. Was het ding zelf down, op bewijs dat de afleiding overleeft? Of heeft het kijken het vervaardigd: een probe op het verkeerde moment, een controle tegen het verkeerde oppervlak, twee instrumenten die verschillende hoeveelheden meten onder één naam? Schrijf de classificatie en haar vorm naast het alarm. De oefening is de pauze: classificatie is de stap tussen een waarneming en een reparatie, en haar overslaan is hoe artefacten worden hersteld tegen de prijs van het pad.",
+   "ja": "あなたが運用する監視から受け取ったアラームを取り、それに対して行動する前に分類してください。そのもの自体がダウンしていたのでしょうか、導出を生き残る証拠に基づいて？それとも観測がそれを作り出したのでしょうか。間違った瞬間のプローブ、間違った表面に対するチェック、1つの名前のもとで異なる量を測定する2つの機器です。アラームの横に分類とその形状を書いてください。この演習は一時停止です。分類は観測と修復の間のステップであり、それを省略することが、アーティファクトが経路の代償で修復される仕組みです。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "The pair at this integration is the classification and the derivation it stands on. A classification cites the derived state that decided it, so a reader can re-run the derivation and watch the class fall out. A classification that cannot be re-derived is an opinion, and the record does not carry it as one of the three classes; it carries it as UNDETERMINED until it can.",
+   "mr": "Ya integration var jodi mhanje vargikaran ani te jya derivation var ubhe aahe te. Vargikaran tyala tharavnarya derived state cha ullekh karte, mhanun vachak derivation punha chalavun varg kasa padto te pahushakto. Je vargikaran punha derive karata yet nahi te ek mat aahe, ani record te teen varganpaiki ek mhanun vahat nahi; te derive karata yeiparyant UNDETERMINED mhanun vahate.",
+   "es": "El par en esta integración es la clasificación y la derivación sobre la que se sostiene. Una clasificación cita el estado derivado que la decidió, de modo que un lector puede volver a ejecutar la derivación y ver caer la clase. Una clasificación que no puede volver a derivarse es una opinión, y el registro no la lleva como una de las tres clases; la lleva como UNDETERMINED hasta que pueda.",
+   "fr": "La paire à cette intégration est la classification et la dérivation sur laquelle elle repose. Une classification cite l'état dérivé qui l'a décidée, de sorte qu'un lecteur peut relancer la dérivation et voir la classe en tomber. Une classification qui ne peut pas être re-dérivée est une opinion, et le registre ne la porte pas comme l'une des trois classes ; il la porte comme UNDETERMINED jusqu'à ce qu'elle puisse l'être.",
+   "it": "La coppia in questa integrazione è la classificazione e la derivazione su cui poggia. Una classificazione cita lo stato derivato che l'ha decisa, così un lettore può rieseguire la derivazione e vedere la classe cadere fuori. Una classificazione che non può essere ri-derivata è un'opinione, e il registro non la porta come una delle tre classi; la porta come UNDETERMINED finché non può.",
+   "nl": "Het paar bij deze integratie is de classificatie en de afleiding waarop zij staat. Een classificatie citeert de afgeleide toestand die haar besliste, zodat een lezer de afleiding opnieuw kan uitvoeren en de klasse eruit kan zien vallen. Een classificatie die niet opnieuw kan worden afgeleid, is een mening, en het record draagt haar niet als een van de drie klassen; het draagt haar als UNDETERMINED totdat het kan.",
+   "ja": "この統合におけるペアは、分類と、それが立脚する導出です。分類は、それを決定した導出された状態を引用します。そのため、読者は導出を再実行し、クラスがどのように導き出されるかを見ることができます。再導出できない分類は意見であり、記録はそれを3つのクラスの1つとして保持しません。再導出できるようになるまで、UNDETERMINEDとして保持します。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: failures of the path and failures of the watching can be separated mechanically, from the record, with the manufactured failures kept on the record as specimens instead of being quietly deleted. What it does not prove: that every artifact will be caught. The taxonomy names the shapes the ecosystem has met; a new shape stands UNDETERMINED, honestly, until its pattern is recognized and named.",
+   "mr": "Te kay siddha karta: path che apayash ani baghnyache apayash yantrikpane vegle karata yetat, record madhun, tayar keleli apayashe shantpane delete karnyaivaji namune mhanun record var thevun. Te kay siddha karat nahi: pratyek artifact pakadla jail. Vargavari ecosystem ne bhetlelya aakaranchi nave dete; ek naveen aakar tyacha pattern olakhun nav deiparyant pramanikpane UNDETERMINED rahato.",
+   "es": "Lo que prueba: los fallos de la ruta y los fallos de la observación pueden separarse mecánicamente, desde el registro, con los fallos fabricados mantenidos en el registro como especímenes en lugar de ser eliminados en silencio. Lo que no prueba: que cada artefacto será atrapado. La taxonomía nombra las formas que el ecosistema ha encontrado; una forma nueva permanece UNDETERMINED, honestamente, hasta que su patrón sea reconocido y nombrado.",
+   "fr": "Ce qu'elle prouve : les défaillances du chemin et les défaillances de l'observation peuvent être séparées mécaniquement, à partir du registre, les défaillances fabriquées étant gardées dans le registre comme spécimens au lieu d'être discrètement supprimées. Ce qu'elle ne prouve pas : que chaque artefact sera attrapé. La taxonomie nomme les formes que l'écosystème a rencontrées ; une forme nouvelle reste UNDETERMINED, honnêtement, jusqu'à ce que son motif soit reconnu et nommé.",
+   "it": "Cosa prova: i guasti del percorso e i guasti dell'osservazione possono essere separati meccanicamente, dal registro, con i guasti fabbricati mantenuti nel registro come campioni invece di essere eliminati in silenzio. Cosa non prova: che ogni artefatto verrà catturato. La tassonomia nomina le forme che l'ecosistema ha incontrato; una forma nuova resta UNDETERMINED, onestamente, finché il suo modello non viene riconosciuto e nominato.",
+   "nl": "Wat het bewijst: falen van het pad en falen van het kijken kunnen mechanisch worden gescheiden, uit het record, met de vervaardigde falen in het record bewaard als voorbeelden in plaats van stilletjes verwijderd. Wat het niet bewijst: dat elk artefact zal worden gevangen. De taxonomie benoemt de vormen die het ecosysteem is tegengekomen; een nieuwe vorm blijft UNDETERMINED, eerlijk, totdat haar patroon wordt herkend en benoemd.",
+   "ja": "何を証明するか：経路の障害と観測の障害は、記録から機械的に分離でき、作り出された障害は静かに削除されるのではなく、標本として記録に保持されます。何を証明しないか：すべてのアーティファクトが捕捉されること。分類法は、生態系が出会った形状に名前を付けます。新しい形状は、そのパターンが認識され名前が付けられるまで、正直にUNDETERMINEDのままです。"
+  },
+  {
+   "en": "Back to StegNeuro",
+   "mr": "StegNeuro kade parat",
+   "es": "Volver a StegNeuro",
+   "fr": "Retour à StegNeuro",
+   "it": "Torna a StegNeuro",
+   "nl": "Terug naar StegNeuro",
+   "ja": "StegNeuroに戻る"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

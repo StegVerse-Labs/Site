@@ -1,0 +1,703 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Chain Builder — StegLearn Lesson 2</title>
+<link rel="alternate" type="application/json" href="/chain-builder.json">
+    <style>
+      :root {
+        --bg: #ffffff;
+        --ink: #141414;
+        --muted: #4d4d4d;
+        --line: #9a9a9a;
+        --panel: #f4f4f2;
+        --field: #ffffff;
+        --accent: #0b4f9e;
+        --accent-ink: #ffffff;
+        --ok: #14632c;
+        --fail: #a31515;
+        --warn: #7a4d00;
+        --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #131313;
+          --ink: #f0f0ee;
+          --muted: #b8b8b4;
+          --line: #5c5c58;
+          --panel: #1e1e1c;
+          --field: #1a1a18;
+          --accent: #6aa9e8;
+          --accent-ink: #0d1a29;
+          --ok: #7ed492;
+          --fail: #ff9a8a;
+          --warn: #f0c169;
+        }
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        font-size: 18px;
+        line-height: 1.5;
+        padding: 20px 16px max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      main { max-width: 720px; margin: 0 auto; }
+      h1 { font-size: 26px; line-height: 1.25; margin: 0 0 6px; font-weight: 700; }
+      h2 { font-size: 21px; margin: 34px 0 10px; font-weight: 700; }
+      p { margin: 0 0 12px; }
+      .device-note { color: var(--muted); font-size: 16px; margin-bottom: 16px; }
+      .recipe {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 12px 14px;
+        font-size: 16px;
+        margin-bottom: 24px;
+      }
+      label { display: block; font-weight: 600; margin-bottom: 6px; }
+      textarea, input[type="text"] {
+        width: 100%;
+        font: inherit;
+        font-size: 18px;
+        color: var(--ink);
+        background: var(--field);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 12px;
+        min-height: 48px;
+      }
+      textarea:focus, input:focus, button:focus-visible {
+        outline: 3px solid var(--accent);
+        outline-offset: 1px;
+      }
+      button {
+        font: inherit;
+        font-size: 17px;
+        min-height: 48px;
+        padding: 10px 18px;
+        border-radius: 8px;
+        border: 1px solid var(--line);
+        background: var(--panel);
+        color: var(--ink);
+        cursor: pointer;
+      }
+      button.primary {
+        background: var(--accent);
+        border-color: var(--accent);
+        color: var(--accent-ink);
+        font-weight: 700;
+        width: 100%;
+      }
+      button.small { min-height: 40px; padding: 6px 14px; font-size: 15px; }
+      .add-row { margin-bottom: 12px; }
+      .btn-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0; }
+      .btn-row button { flex: 1 1 200px; }
+      .empty-note { color: var(--muted); border: 1px dashed var(--line); border-radius: 8px; padding: 16px; text-align: center; }
+      ol.entries { list-style: none; margin: 0; padding: 0; }
+      li.entry {
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        padding: 14px;
+        margin-bottom: 14px;
+        background: var(--bg);
+      }
+      .entry-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 8px; }
+      .entry-num { font-weight: 700; font-size: 19px; }
+      .status { font-weight: 700; font-size: 15px; letter-spacing: 0.02em; }
+      .status.ok { color: var(--ok); }
+      .status.fails { color: var(--fail); }
+      .changed-note { color: var(--warn); font-weight: 600; font-size: 15px; margin: 6px 0 0; }
+      .hash-label { font-size: 14px; font-weight: 600; color: var(--muted); margin: 12px 0 4px; text-transform: none; }
+      .hash-line { display: flex; align-items: flex-start; gap: 8px; }
+      .hash {
+        font-family: var(--mono);
+        font-size: 14px;
+        line-height: 1.45;
+        word-break: break-all;
+        overflow-wrap: anywhere;
+        flex: 1 1 auto;
+        padding-top: 8px;
+      }
+      .hash-line button { flex: 0 0 auto; }
+      #verdict { margin-top: 20px; }
+      .verdict-box {
+        border: 2px solid var(--line);
+        border-radius: 10px;
+        padding: 16px;
+      }
+      .verdict-box.pass { border-color: var(--ok); }
+      .verdict-box.fail { border-color: var(--fail); }
+      .verdict-word { font-size: 28px; font-weight: 800; line-height: 1.2; margin: 0 0 8px; }
+      .verdict-box.pass .verdict-word { color: var(--ok); }
+      .verdict-box.fail .verdict-word { color: var(--fail); }
+      .compare { margin-top: 20px; border: 1px solid var(--line); border-radius: 10px; padding: 16px; background: var(--panel); }
+      .compare h3 { margin: 0 0 8px; font-size: 18px; }
+      .exercise { border-top: 2px solid var(--line); margin-top: 36px; padding-top: 8px; }
+      .exercise ol { padding-left: 24px; margin: 0 0 14px; }
+      .exercise li { margin-bottom: 8px; }
+      .exercise .q { font-weight: 600; margin-bottom: 4px; }
+      .copied { font-size: 14px; color: var(--ok); font-weight: 600; min-width: 52px; padding-top: 10px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>StegLearn — Lesson 2: The Chain</h1>
+      <p class="device-note">Everything is computed on this device. Nothing is uploaded.</p>
+      <p class="recipe">Each entry&rsquo;s hash is the SHA-256 of the previous hash, a new line, and the entry&rsquo;s text. The chain starts from a first link of 64 zeros.</p>
+
+      <section aria-label="Add an entry">
+        <label for="newText">New entry</label>
+        <div class="add-row">
+          <textarea id="newText" rows="2" placeholder="Type the text of the next entry"></textarea>
+        </div>
+        <button class="primary" id="addBtn" type="button">Add entry</button>
+        <div class="btn-row">
+          <button id="exampleBtn" type="button">Start with example entries</button>
+          <button id="clearBtn" type="button">Clear all</button>
+        </div>
+      </section>
+
+      <section aria-label="The chain">
+        <h2>The chain</h2>
+        <p class="empty-note" id="emptyNote">No entries yet. Add one above, or start with the examples.</p>
+        <ol class="entries" id="entries"></ol>
+      </section>
+
+      <section aria-label="Verify and rebuild">
+        <button class="primary" id="verifyBtn" type="button">Verify chain</button>
+        <div id="verdict" aria-live="polite"></div>
+        <div class="btn-row">
+          <button id="rebuildBtn" type="button">Rebuild hashes from the texts as they now stand</button>
+        </div>
+        <div id="compare" aria-live="polite"></div>
+      </section>
+
+<section class="slkv" aria-labelledby="slkv-h-2">
+  <h2 id="slkv-h-2">Your KV — Stage 2: The Chain</h2>
+  <p class="slkv-adds">This stage adds the chain itself, continued. Your KV's record is a hash chain in the construction you just built entry by entry; this stage's act is written into it, and every later component stands on its links.</p>
+  <p class="slkv-stands">It stands on Stage 1 — The Hash: your KV exists and holds its first content.</p>
+  <div data-slkv-stage="2"></div>
+</section>
+      <section class="exercise">
+        <h2>The exercise</h2>
+        <ol>
+          <li>Build a chain of at least five entries (or start with the examples). Verify it. Note the last hash: that is the chain&rsquo;s terminal hash.</li>
+          <li>Change exactly one character in Entry 2. Do not rebuild. Verify again.</li>
+          <li>Read where it breaks. That position is the lesson: the chain does not just say something changed, it says where.</li>
+        </ol>
+        <p class="q">Two questions to answer in your own words:</p>
+        <p>What does a verifying chain prove?</p>
+        <p>What does a verifying chain NOT prove?</p>
+      </section>
+    </main>
+
+    <script>
+      (function () {
+        "use strict";
+        var GENESIS = "0000000000000000000000000000000000000000000000000000000000000000";
+        var EXAMPLES = [
+          "The door was opened.",
+          "A box was placed on the table.",
+          "The box held three keys.",
+          "One key was taken out.",
+          "The door was closed."
+        ];
+
+        // entries: { text (current, editable), sealedText, prevHash, sealedHash, status }
+        var entries = [];
+
+        var newTextEl = document.getElementById("newText");
+        var listEl = document.getElementById("entries");
+        var emptyNote = document.getElementById("emptyNote");
+        var verdictEl = document.getElementById("verdict");
+        var compareEl = document.getElementById("compare");
+
+        function sha256Hex(str) {
+          var bytes = new TextEncoder().encode(str);
+          return crypto.subtle.digest("SHA-256", bytes).then(function (buf) {
+            var arr = new Uint8Array(buf);
+            var hex = "";
+            for (var i = 0; i < arr.length; i++) {
+              hex += ("0" + arr[i].toString(16)).slice(-2);
+            }
+            return hex;
+          });
+        }
+
+        function shortHash(h) {
+          if (h.length <= 20) return h;
+          return h.slice(0, 12) + "…" + h.slice(-8);
+        }
+
+        function copyText(text, btn) {
+          function done() {
+            var old = btn.textContent;
+            btn.textContent = "Copied";
+            setTimeout(function () { btn.textContent = old; }, 1500);
+          }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(done, function () { fallback(); });
+          } else {
+            fallback();
+          }
+          function fallback() {
+            var ta = document.createElement("textarea");
+            ta.value = text;
+            ta.style.position = "fixed";
+            ta.style.opacity = "0";
+            document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand("copy"); } catch (e) {}
+            document.body.removeChild(ta);
+            done();
+          }
+        }
+
+        function makeHashRow(label, fullValue, displayValue) {
+          var wrap = document.createElement("div");
+          var lab = document.createElement("p");
+          lab.className = "hash-label";
+          lab.textContent = label;
+          var line = document.createElement("div");
+          line.className = "hash-line";
+          var code = document.createElement("span");
+          code.className = "hash";
+          code.textContent = displayValue;
+          if (displayValue !== fullValue) code.title = fullValue;
+          var btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "small";
+          btn.textContent = "Copy";
+          btn.addEventListener("click", function () { copyText(fullValue, btn); });
+          line.appendChild(code);
+          line.appendChild(btn);
+          wrap.appendChild(lab);
+          wrap.appendChild(line);
+          return wrap;
+        }
+
+        function render() {
+          listEl.innerHTML = "";
+          emptyNote.style.display = entries.length ? "none" : "block";
+          entries.forEach(function (entry, idx) {
+            var li = document.createElement("li");
+            li.className = "entry";
+
+            var head = document.createElement("div");
+            head.className = "entry-head";
+            var num = document.createElement("span");
+            num.className = "entry-num";
+            num.textContent = "Entry " + (idx + 1);
+            head.appendChild(num);
+            if (entry.status) {
+              var st = document.createElement("span");
+              st.className = "status " + (entry.status === "OK" ? "ok" : "fails");
+              st.textContent = entry.status;
+              head.appendChild(st);
+            }
+            li.appendChild(head);
+
+            var ta = document.createElement("textarea");
+            ta.rows = 2;
+            ta.value = entry.text;
+            ta.setAttribute("aria-label", "Text of entry " + (idx + 1));
+            ta.addEventListener("input", function () {
+              entry.text = ta.value;
+              // A text edit makes any earlier verdict stale.
+              clearVerdict();
+              entries.forEach(function (e) { e.status = null; });
+              render();
+              // Restore focus and caret after re-render.
+              var tas = listEl.querySelectorAll("textarea");
+              var mine = tas[idx];
+              if (mine) {
+                mine.focus();
+                var pos = ta.selectionStart;
+                try { mine.setSelectionRange(pos, pos); } catch (e) {}
+              }
+            });
+            li.appendChild(ta);
+
+            if (entry.text !== entry.sealedText) {
+              var changed = document.createElement("p");
+              changed.className = "changed-note";
+              changed.textContent = "Text changed since sealing — the sealed hash below no longer matches this text.";
+              li.appendChild(changed);
+            }
+
+            li.appendChild(makeHashRow("Sealed against previous hash", entry.prevHash, shortHash(entry.prevHash)));
+            li.appendChild(makeHashRow("Sealed hash", entry.sealedHash, entry.sealedHash));
+
+            listEl.appendChild(li);
+          });
+        }
+
+        function clearVerdict() {
+          verdictEl.innerHTML = "";
+        }
+
+        function terminalHash() {
+          return entries.length ? entries[entries.length - 1].sealedHash : GENESIS;
+        }
+
+        function addEntry(text) {
+          var prev = terminalHash();
+          return sha256Hex(prev + "\n" + text).then(function (h) {
+            entries.push({ text: text, sealedText: text, prevHash: prev, sealedHash: h, status: null });
+          });
+        }
+
+        document.getElementById("addBtn").addEventListener("click", function () {
+          var text = newTextEl.value;
+          if (!text) {
+            newTextEl.focus();
+            return;
+          }
+          addEntry(text).then(function () {
+            newTextEl.value = "";
+            clearVerdict();
+            compareEl.innerHTML = "";
+            render();
+            newTextEl.focus();
+          });
+        });
+
+        document.getElementById("exampleBtn").addEventListener("click", function () {
+          entries = [];
+          clearVerdict();
+          compareEl.innerHTML = "";
+          var chain = Promise.resolve();
+          EXAMPLES.forEach(function (t) {
+            chain = chain.then(function () { return addEntry(t); });
+          });
+          chain.then(render);
+        });
+
+        document.getElementById("clearBtn").addEventListener("click", function () {
+          entries = [];
+          newTextEl.value = "";
+          clearVerdict();
+          compareEl.innerHTML = "";
+          render();
+        });
+
+        document.getElementById("verifyBtn").addEventListener("click", function () {
+          if (!entries.length) {
+            verdictEl.innerHTML = "";
+            var box = document.createElement("div");
+            box.className = "verdict-box";
+            var w = document.createElement("p");
+            w.className = "verdict-word";
+            w.textContent = "NOTHING TO VERIFY";
+            var d = document.createElement("p");
+            d.textContent = "Add at least one entry first.";
+            box.appendChild(w);
+            box.appendChild(d);
+            verdictEl.appendChild(box);
+            return;
+          }
+          var prev = GENESIS;
+          var firstFail = -1;
+          var chain = Promise.resolve();
+          var results = [];
+          entries.forEach(function (entry, idx) {
+            chain = chain.then(function () {
+              if (entry.prevHash !== prev) {
+                results[idx] = false;
+                if (firstFail < 0) firstFail = idx;
+                prev = entry.sealedHash;
+                return;
+              }
+              return sha256Hex(entry.prevHash + "\n" + entry.text).then(function (h) {
+                var ok = (h === entry.sealedHash);
+                results[idx] = ok;
+                if (!ok && firstFail < 0) firstFail = idx;
+                prev = entry.sealedHash;
+              });
+            });
+          });
+          chain.then(function () {
+            entries.forEach(function (entry, idx) {
+              entry.status = results[idx] ? "OK" : "FAILS";
+            });
+            render();
+            verdictEl.innerHTML = "";
+            var box = document.createElement("div");
+            var word = document.createElement("p");
+            word.className = "verdict-word";
+            if (firstFail < 0) {
+              box.className = "verdict-box pass";
+              word.textContent = "CHAIN VERIFIES";
+              box.appendChild(word);
+              box.appendChild(makeHashRow("Terminal hash (the last entry's sealed hash)", terminalHash(), terminalHash()));
+            } else {
+              box.className = "verdict-box fail";
+              word.textContent = "BREAKS AT ENTRY " + (firstFail + 1);
+              box.appendChild(word);
+              var d = document.createElement("p");
+              d.textContent = "Entry " + (firstFail + 1) + " is the first entry whose text no longer matches the hash it was sealed with. Every entry before it still checks out.";
+              box.appendChild(d);
+            }
+            verdictEl.appendChild(box);
+            verdictEl.scrollIntoView({ block: "nearest", behavior: "smooth" });
+          });
+        });
+
+        document.getElementById("rebuildBtn").addEventListener("click", function () {
+          if (!entries.length) return;
+          var oldTerminal = terminalHash();
+          var prev = GENESIS;
+          var chain = Promise.resolve();
+          entries.forEach(function (entry) {
+            chain = chain.then(function () {
+              var p = prev;
+              return sha256Hex(p + "\n" + entry.text).then(function (h) {
+                entry.prevHash = p;
+                entry.sealedHash = h;
+                entry.sealedText = entry.text;
+                entry.status = null;
+                prev = h;
+              });
+            });
+          });
+          chain.then(function () {
+            var newTerminal = terminalHash();
+            clearVerdict();
+            render();
+            compareEl.innerHTML = "";
+            var box = document.createElement("div");
+            box.className = "compare";
+            var h3 = document.createElement("h3");
+            h3.textContent = "Before and after the rebuild";
+            box.appendChild(h3);
+            box.appendChild(makeHashRow("Terminal hash before the rebuild", oldTerminal, oldTerminal));
+            box.appendChild(makeHashRow("Terminal hash after the rebuild", newTerminal, newTerminal));
+            var s = document.createElement("p");
+            s.textContent = "The chain verifies again, but it is a different chain. Compare the last hash before and after.";
+            box.appendChild(s);
+            compareEl.appendChild(box);
+          });
+        });
+
+        render();
+      })();
+    </script>
+    <script>
+      window.I18N_EXTRA = {
+        mr: {
+          strings: {
+            "Everything is computed on this device. Nothing is uploaded.": "Sagla ganana yach device var hote. Kahich upload hot nahi.",
+            "Each entry’s hash is the SHA-256 of the previous hash, a new line, and the entry’s text. The chain starts from a first link of 64 zeros.": "Pratyek entry cha hash mhanje aadhicha hash, ek navin ol, ani entry cha text yancha SHA-256. Saakhli 64 shunya asalelya pahilya hash pasun suru hote.",
+            "New entry": "Navin entry",
+            "Type the text of the next entry": "Pudhchya entry cha text type kara",
+            "Add entry": "Entry joda",
+            "Start with example entries": "Udaharan entry pasun suruvat kara",
+            "Clear all": "Sagla saaf kara",
+            "The chain": "Saakhli",
+            "No entries yet. Add one above, or start with the examples.": "Ajun ekhi entry nahi. Var ek entry joda, kinva udaharananpasun suruvat kara.",
+            "Verify chain": "Saakhli tapasa",
+            "Rebuild hashes from the texts as they now stand": "Text aata jase aahet tyavarun hash punha banva",
+            "The exercise": "Sarav",
+            "Build a chain of at least five entries (or start with the examples). Verify it. Note the last hash: that is the chain’s terminal hash.": "Kamit kami paach entry chi saakhli banva (kinva udaharananpasun suruvat kara). Ti tapasa. Shevatcha hash lihoon theva: toch saakhli cha terminal hash aahe.",
+            "Change exactly one character in Entry 2. Do not rebuild. Verify again.": "Entry 2 madhe fakt ek akshar badla. Punha banvu naka. Parat tapasa.",
+            "Read where it breaks. That position is the lesson: the chain does not just say something changed, it says where.": "Kuthe tutate te vacha. Tech sthan mhanje dhada: saakhli fakt kahitari badalla hech sangate asa nahi, ti kuthe badalla tehi sangate.",
+            "Two questions to answer in your own words:": "Don prashna, tumchya swatachya shabdat uttare dya:",
+            "What does a verifying chain prove?": "Tapasun yogya tharnari saakhli kay siddha karte?",
+            "What does a verifying chain NOT prove?": "Tapasun yogya tharnari saakhli kay siddha karat NAHI?",
+            "Text changed since sealing — the sealed hash below no longer matches this text.": "Seal kelyapasun text badalla aahe — khalcha seal kelela hash aata ya text sobat julat nahi.",
+            "Sealed against previous hash": "Aadhichya hash sobat seal kelela",
+            "Sealed hash": "Seal kelela hash",
+            "Add at least one entry first.": "Adhi kamit kami ek entry joda.",
+            "Terminal hash (the last entry's sealed hash)": "Terminal hash (shevatchya entry cha seal kelela hash)",
+            "Before and after the rebuild": "Punha banavnya aadhi ani nantar",
+            "Terminal hash before the rebuild": "Punha banavnya aadhicha terminal hash",
+            "Terminal hash after the rebuild": "Punha banavnya nantarcha terminal hash",
+            "The chain verifies again, but it is a different chain. Compare the last hash before and after.": "Saakhli parat tapasun yogya tharte, pan ti vegli saakhli aahe. Aadhicha ani nantarcha shevatcha hash tulana karun paha."
+          },
+          patterns: [
+            [/^Entry (\d+) is the first entry whose text no longer matches the hash it was sealed with\. Every entry before it still checks out\.$/, "Entry $1 hi pahili entry aahe jicha text tichya seal kelelya hash sobat aata julat nahi. Tichya aadhichya saglya entry ajun barobar tapastat."]
+          ]
+        },
+        es: {
+          strings: {
+            "Everything is computed on this device. Nothing is uploaded.": "Todo se calcula en este dispositivo. No se sube nada.",
+            "Each entry’s hash is the SHA-256 of the previous hash, a new line, and the entry’s text. The chain starts from a first link of 64 zeros.": "El hash de cada entrada es el SHA-256 del hash anterior, una línea nueva y el texto de la entrada. La cadena empieza con un primer eslabón de 64 ceros.",
+            "New entry": "Nueva entrada",
+            "Type the text of the next entry": "Escribe el texto de la siguiente entrada",
+            "Add entry": "Añadir entrada",
+            "Start with example entries": "Empezar con las entradas de ejemplo",
+            "Clear all": "Borrar todo",
+            "The chain": "La cadena",
+            "No entries yet. Add one above, or start with the examples.": "Todavía no hay entradas. Añade una arriba o empieza con los ejemplos.",
+            "Verify chain": "Verificar la cadena",
+            "Rebuild hashes from the texts as they now stand": "Reconstruir los hashes a partir de los textos tal como están ahora",
+            "The exercise": "El ejercicio",
+            "Build a chain of at least five entries (or start with the examples). Verify it. Note the last hash: that is the chain’s terminal hash.": "Construye una cadena de al menos cinco entradas (o empieza con los ejemplos). Verifícala. Apunta el último hash: ese es el hash terminal de la cadena.",
+            "Change exactly one character in Entry 2. Do not rebuild. Verify again.": "Cambia exactamente un carácter en la Entrada 2. No reconstruyas. Verifica otra vez.",
+            "Read where it breaks. That position is the lesson: the chain does not just say something changed, it says where.": "Fíjate en dónde se rompe. Esa posición es la lección: la cadena no solo dice que algo cambió, dice dónde.",
+            "Two questions to answer in your own words:": "Dos preguntas para responder con tus propias palabras:",
+            "What does a verifying chain prove?": "¿Qué demuestra una cadena que verifica?",
+            "What does a verifying chain NOT prove?": "¿Qué NO demuestra una cadena que verifica?",
+            "Text changed since sealing — the sealed hash below no longer matches this text.": "El texto cambió desde que se selló — el hash sellado de abajo ya no coincide con este texto.",
+            "Sealed against previous hash": "Sellado contra el hash anterior",
+            "Sealed hash": "Hash sellado",
+            "Add at least one entry first.": "Añade primero al menos una entrada.",
+            "Terminal hash (the last entry's sealed hash)": "Hash terminal (el hash sellado de la última entrada)",
+            "Before and after the rebuild": "Antes y después de la reconstrucción",
+            "Terminal hash before the rebuild": "Hash terminal antes de la reconstrucción",
+            "Terminal hash after the rebuild": "Hash terminal después de la reconstrucción",
+            "The chain verifies again, but it is a different chain. Compare the last hash before and after.": "La cadena verifica de nuevo, pero es una cadena diferente. Compara el último hash de antes y de después."
+          },
+          patterns: [
+            [/^Entry (\d+) is the first entry whose text no longer matches the hash it was sealed with\. Every entry before it still checks out\.$/, "La entrada $1 es la primera cuyo texto ya no coincide con el hash con el que se selló. Todas las entradas anteriores siguen verificando."]
+          ]
+        },
+        fr: {
+          strings: {
+            "Everything is computed on this device. Nothing is uploaded.": "Tout est calculé sur cet appareil. Rien n’est envoyé.",
+            "Each entry’s hash is the SHA-256 of the previous hash, a new line, and the entry’s text. The chain starts from a first link of 64 zeros.": "Le hash de chaque entrée est le SHA-256 du hash précédent, d’une nouvelle ligne et du texte de l’entrée. La chaîne commence par un premier maillon de 64 zéros.",
+            "New entry": "Nouvelle entrée",
+            "Type the text of the next entry": "Tape le texte de l’entrée suivante",
+            "Add entry": "Ajouter l’entrée",
+            "Start with example entries": "Commencer avec les entrées d’exemple",
+            "Clear all": "Tout effacer",
+            "The chain": "La chaîne",
+            "No entries yet. Add one above, or start with the examples.": "Aucune entrée pour le moment. Ajoutes-en une ci-dessus, ou commence avec les exemples.",
+            "Verify chain": "Vérifier la chaîne",
+            "Rebuild hashes from the texts as they now stand": "Reconstruire les hashs à partir des textes tels qu’ils sont maintenant",
+            "The exercise": "L’exercice",
+            "Build a chain of at least five entries (or start with the examples). Verify it. Note the last hash: that is the chain’s terminal hash.": "Construis une chaîne d’au moins cinq entrées (ou commence avec les exemples). Vérifie-la. Note le dernier hash : c’est le hash terminal de la chaîne.",
+            "Change exactly one character in Entry 2. Do not rebuild. Verify again.": "Change exactement un caractère dans l’Entrée 2. Ne reconstruis pas. Vérifie à nouveau.",
+            "Read where it breaks. That position is the lesson: the chain does not just say something changed, it says where.": "Regarde où elle se brise. Cette position est la leçon : la chaîne ne dit pas seulement que quelque chose a changé, elle dit où.",
+            "Two questions to answer in your own words:": "Deux questions auxquelles répondre avec tes propres mots :",
+            "What does a verifying chain prove?": "Que prouve une chaîne qui vérifie ?",
+            "What does a verifying chain NOT prove?": "Que ne prouve PAS une chaîne qui vérifie ?",
+            "Text changed since sealing — the sealed hash below no longer matches this text.": "Le texte a changé depuis le scellement — le hash scellé ci-dessous ne correspond plus à ce texte.",
+            "Sealed against previous hash": "Scellé contre le hash précédent",
+            "Sealed hash": "Hash scellé",
+            "Add at least one entry first.": "Ajoute d’abord au moins une entrée.",
+            "Terminal hash (the last entry's sealed hash)": "Hash terminal (le hash scellé de la dernière entrée)",
+            "Before and after the rebuild": "Avant et après la reconstruction",
+            "Terminal hash before the rebuild": "Hash terminal avant la reconstruction",
+            "Terminal hash after the rebuild": "Hash terminal après la reconstruction",
+            "The chain verifies again, but it is a different chain. Compare the last hash before and after.": "La chaîne vérifie à nouveau, mais c’est une chaîne différente. Compare le dernier hash avant et après."
+          },
+          patterns: [
+            [/^Entry (\d+) is the first entry whose text no longer matches the hash it was sealed with\. Every entry before it still checks out\.$/, "L’entrée $1 est la première dont le texte ne correspond plus au hash avec lequel elle a été scellée. Toutes les entrées avant elle vérifient encore."]
+          ]
+        },
+        it: {
+          strings: {
+            "Everything is computed on this device. Nothing is uploaded.": "Tutto viene calcolato su questo dispositivo. Non viene caricato niente.",
+            "Each entry’s hash is the SHA-256 of the previous hash, a new line, and the entry’s text. The chain starts from a first link of 64 zeros.": "L’hash di ogni voce è lo SHA-256 dell’hash precedente, di una nuova riga e del testo della voce. La catena parte da un primo anello di 64 zeri.",
+            "New entry": "Nuova voce",
+            "Type the text of the next entry": "Scrivi il testo della voce successiva",
+            "Add entry": "Aggiungi voce",
+            "Start with example entries": "Inizia con le voci di esempio",
+            "Clear all": "Cancella tutto",
+            "The chain": "La catena",
+            "No entries yet. Add one above, or start with the examples.": "Ancora nessuna voce. Aggiungine una sopra, oppure inizia con gli esempi.",
+            "Verify chain": "Verifica la catena",
+            "Rebuild hashes from the texts as they now stand": "Ricostruisci gli hash dai testi così come sono ora",
+            "The exercise": "L’esercizio",
+            "Build a chain of at least five entries (or start with the examples). Verify it. Note the last hash: that is the chain’s terminal hash.": "Costruisci una catena di almeno cinque voci (oppure inizia con gli esempi). Verificala. Segnati l’ultimo hash: è l’hash terminale della catena.",
+            "Change exactly one character in Entry 2. Do not rebuild. Verify again.": "Cambia esattamente un carattere nella Voce 2. Non ricostruire. Verifica di nuovo.",
+            "Read where it breaks. That position is the lesson: the chain does not just say something changed, it says where.": "Guarda dove si rompe. Quella posizione è la lezione: la catena non dice solo che qualcosa è cambiato, dice dove.",
+            "Two questions to answer in your own words:": "Due domande a cui rispondere con parole tue:",
+            "What does a verifying chain prove?": "Che cosa dimostra una catena che verifica?",
+            "What does a verifying chain NOT prove?": "Che cosa NON dimostra una catena che verifica?",
+            "Text changed since sealing — the sealed hash below no longer matches this text.": "Il testo è cambiato da quando è stato sigillato — l’hash sigillato qui sotto non corrisponde più a questo testo.",
+            "Sealed against previous hash": "Sigillato contro l’hash precedente",
+            "Sealed hash": "Hash sigillato",
+            "Add at least one entry first.": "Aggiungi prima almeno una voce.",
+            "Terminal hash (the last entry's sealed hash)": "Hash terminale (l’hash sigillato dell’ultima voce)",
+            "Before and after the rebuild": "Prima e dopo la ricostruzione",
+            "Terminal hash before the rebuild": "Hash terminale prima della ricostruzione",
+            "Terminal hash after the rebuild": "Hash terminale dopo la ricostruzione",
+            "The chain verifies again, but it is a different chain. Compare the last hash before and after.": "La catena verifica di nuovo, ma è una catena diversa. Confronta l’ultimo hash prima e dopo."
+          },
+          patterns: [
+            [/^Entry (\d+) is the first entry whose text no longer matches the hash it was sealed with\. Every entry before it still checks out\.$/, "La voce $1 è la prima il cui testo non corrisponde più all’hash con cui è stata sigillata. Tutte le voci prima di lei verificano ancora."]
+          ]
+        },
+        nl: {
+          strings: {
+            "Everything is computed on this device. Nothing is uploaded.": "Alles wordt op dit apparaat berekend. Er wordt niets geüpload.",
+            "Each entry’s hash is the SHA-256 of the previous hash, a new line, and the entry’s text. The chain starts from a first link of 64 zeros.": "De hash van elke invoer is de SHA-256 van de vorige hash, een nieuwe regel en de tekst van de invoer. De keten begint met een eerste schakel van 64 nullen.",
+            "New entry": "Nieuwe invoer",
+            "Type the text of the next entry": "Typ de tekst van de volgende invoer",
+            "Add entry": "Invoer toevoegen",
+            "Start with example entries": "Begin met de voorbeeldinvoer",
+            "Clear all": "Alles wissen",
+            "The chain": "De keten",
+            "No entries yet. Add one above, or start with the examples.": "Nog geen invoer. Voeg er hierboven een toe, of begin met de voorbeelden.",
+            "Verify chain": "Keten controleren",
+            "Rebuild hashes from the texts as they now stand": "Hashes opnieuw opbouwen uit de teksten zoals ze nu zijn",
+            "The exercise": "De oefening",
+            "Build a chain of at least five entries (or start with the examples). Verify it. Note the last hash: that is the chain’s terminal hash.": "Bouw een keten van minstens vijf invoeren (of begin met de voorbeelden). Controleer hem. Noteer de laatste hash: dat is de eindhash van de keten.",
+            "Change exactly one character in Entry 2. Do not rebuild. Verify again.": "Verander precies één teken in Invoer 2. Bouw niet opnieuw op. Controleer opnieuw.",
+            "Read where it breaks. That position is the lesson: the chain does not just say something changed, it says where.": "Kijk waar hij breekt. Die plek is de les: de keten zegt niet alleen dat er iets veranderd is, hij zegt ook waar.",
+            "Two questions to answer in your own words:": "Twee vragen om in je eigen woorden te beantwoorden:",
+            "What does a verifying chain prove?": "Wat bewijst een keten die de controle doorstaat?",
+            "What does a verifying chain NOT prove?": "Wat bewijst een keten die de controle doorstaat NIET?",
+            "Text changed since sealing — the sealed hash below no longer matches this text.": "De tekst is veranderd sinds het verzegelen — de verzegelde hash hieronder past niet meer bij deze tekst.",
+            "Sealed against previous hash": "Verzegeld tegen de vorige hash",
+            "Sealed hash": "Verzegelde hash",
+            "Add at least one entry first.": "Voeg eerst minstens één invoer toe.",
+            "Terminal hash (the last entry's sealed hash)": "Eindhash (de verzegelde hash van de laatste invoer)",
+            "Before and after the rebuild": "Voor en na het opnieuw opbouwen",
+            "Terminal hash before the rebuild": "Eindhash voor het opnieuw opbouwen",
+            "Terminal hash after the rebuild": "Eindhash na het opnieuw opbouwen",
+            "The chain verifies again, but it is a different chain. Compare the last hash before and after.": "De keten klopt weer bij controle, maar het is een andere keten. Vergelijk de laatste hash van voor en na."
+          },
+          patterns: [
+            [/^Entry (\d+) is the first entry whose text no longer matches the hash it was sealed with\. Every entry before it still checks out\.$/, "Invoer $1 is de eerste invoer waarvan de tekst niet meer past bij de hash waarmee hij verzegeld is. Elke invoer daarvoor klopt nog steeds bij controle."]
+          ]
+        },
+        ja: {
+          strings: {
+            "Everything is computed on this device. Nothing is uploaded.": "すべてこの端末で計算されます。何もアップロードされません。",
+            "Each entry’s hash is the SHA-256 of the previous hash, a new line, and the entry’s text. The chain starts from a first link of 64 zeros.": "各エントリのハッシュは、前のハッシュ、改行、そのエントリのテキストを合わせたものの SHA-256 です。チェーンは 64 個の 0 からなる最初のリンクから始まります。",
+            "New entry": "新しいエントリ",
+            "Type the text of the next entry": "次のエントリのテキストを入力してください",
+            "Add entry": "エントリを追加",
+            "Start with example entries": "例のエントリで始める",
+            "Clear all": "すべて消す",
+            "The chain": "チェーン",
+            "No entries yet. Add one above, or start with the examples.": "まだエントリがありません。上で1つ追加するか、例から始めてください。",
+            "Verify chain": "チェーンを検証",
+            "Rebuild hashes from the texts as they now stand": "今のテキストの状態からハッシュを作り直す",
+            "The exercise": "演習",
+            "Build a chain of at least five entries (or start with the examples). Verify it. Note the last hash: that is the chain’s terminal hash.": "少なくとも5つのエントリのチェーンを作ってください（または例から始めてください）。検証して、最後のハッシュを控えてください。それがチェーンのターミナルハッシュです。",
+            "Change exactly one character in Entry 2. Do not rebuild. Verify again.": "エントリ2の文字をちょうど1文字だけ変えてください。作り直さないで、もう一度検証してください。",
+            "Read where it breaks. That position is the lesson: the chain does not just say something changed, it says where.": "どこで切れるかを読んでください。その位置こそが教訓です。チェーンは「何かが変わった」だけでなく、「どこが変わったか」まで教えてくれます。",
+            "Two questions to answer in your own words:": "自分の言葉で答える2つの質問：",
+            "What does a verifying chain prove?": "検証が通るチェーンは何を証明しますか？",
+            "What does a verifying chain NOT prove?": "検証が通るチェーンは何を証明しませんか？",
+            "Text changed since sealing — the sealed hash below no longer matches this text.": "封印したあとでテキストが変わっています。下の封印ハッシュはもうこのテキストと一致しません。",
+            "Sealed against previous hash": "前のハッシュに対して封印",
+            "Sealed hash": "封印ハッシュ",
+            "Add at least one entry first.": "まず少なくとも1つのエントリを追加してください。",
+            "Terminal hash (the last entry's sealed hash)": "ターミナルハッシュ（最後のエントリの封印ハッシュ）",
+            "Before and after the rebuild": "作り直す前と後",
+            "Terminal hash before the rebuild": "作り直す前のターミナルハッシュ",
+            "Terminal hash after the rebuild": "作り直した後のターミナルハッシュ",
+            "The chain verifies again, but it is a different chain. Compare the last hash before and after.": "チェーンは再び検証が通りますが、それは別のチェーンです。前と後の最後のハッシュを比べてください。"
+          },
+          patterns: [
+            [/^Entry (\d+) is the first entry whose text no longer matches the hash it was sealed with\. Every entry before it still checks out\.$/, "エントリ $1 は、封印されたハッシュとテキストがもう一致しない最初のエントリです。それより前のエントリはすべて今も検証が通ります。"]
+          ]
+        }
+      };
+    </script>
+    <script src="/i18n.js?v=5"></script>
+  <script src="/kv-build.js?v=1"></script>
+</body>
+</html>

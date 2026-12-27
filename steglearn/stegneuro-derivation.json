@@ -1,0 +1,178 @@
+{
+ "page": "stegneuro-derivation",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "Derivation at Query Time — StegLearn",
+   "mr": "Query chya veli Vyutpatti — StegLearn",
+   "es": "Derivación en el momento de la consulta — StegLearn",
+   "fr": "La dérivation au moment de la requête — StegLearn",
+   "it": "Derivazione al momento della richiesta — StegLearn",
+   "nl": "Afleiding op het moment van de vraag — StegLearn",
+   "ja": "クエリ時の導出 — StegLearn"
+  },
+  {
+   "en": "Derivation at Query Time",
+   "mr": "Query chya veli Vyutpatti",
+   "es": "Derivación en el momento de la consulta",
+   "fr": "La dérivation au moment de la requête",
+   "it": "Derivazione al momento della richiesta",
+   "nl": "Afleiding op het moment van de vraag",
+   "ja": "クエリ時の導出"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "Nothing in StegNeuro is stored as state. Each segment's state is derived at query time from the receipted observation corpus: the derivation is run when someone asks, over the record as it stands at that moment, and its head is the corpus's anchor. There is no daemon and no polling loop behind it. The ping is the derivation. A surface that exists when called cannot be down between calls, and a grade taken from what the record can replay cannot be manufactured by an empty chair.",
+   "mr": "StegNeuro madhe kahich state mhanun sathavle jat nahi. Pratyek segment che state query chya veli pavati kelelya nirikshan corpus madhun derive kele jate: jevha koni vicharte tevha derivation chalavli jate, tya kshani record jashe ubhe aahe tyavar, ani tyacha head mhanje corpus cha anchor. Tyachya mage konatahi daemon nahi ani polling loop nahi. Ping hech derivation aahe. Je surface bolavlyavar astitvat yete te bolavnyachya darmyan down asu shakat nahi, ani record replay karu shakate tyavarun ghetlela grade rikamya khurchine banavta yet nahi.",
+   "es": "Nada en StegNeuro se almacena como estado. El estado de cada segmento se deriva en el momento de la consulta a partir del corpus de observaciones recibidas: la derivación se ejecuta cuando alguien pregunta, sobre el registro tal como está en ese momento, y su cabeza es el ancla del corpus. No hay ningún demonio ni ningún bucle de sondeo detrás de ella. El ping es la derivación. Una superficie que existe cuando se la llama no puede estar caída entre llamadas, y una calificación tomada de lo que el registro puede reproducir no puede fabricarse con una silla vacía.",
+   "fr": "Rien dans StegNeuro n'est stocké comme état. L'état de chaque segment est dérivé au moment de la requête à partir du corpus d'observations reçues : la dérivation est exécutée lorsque quelqu'un demande, sur le registre tel qu'il se tient à ce moment, et sa tête est l'ancre du corpus. Il n'y a derrière elle ni démon ni boucle de sondage. Le ping est la dérivation. Une surface qui existe lorsqu'on l'appelle ne peut pas être hors service entre les appels, et une note prise de ce que le registre peut rejouer ne peut pas être fabriquée par une chaise vide.",
+   "it": "Nulla in StegNeuro è memorizzato come stato. Lo stato di ogni segmento è derivato al momento della richiesta dal corpus di osservazioni ricevute: la derivazione viene eseguita quando qualcuno chiede, sul registro così com'è in quel momento, e la sua testa è l'ancora del corpus. Non c'è nessun demone e nessun ciclo di polling dietro di essa. Il ping è la derivazione. Una superficie che esiste quando viene chiamata non può essere giù tra le chiamate, e un giudizio preso da ciò che il registro può riprodurre non può essere fabbricato da una sedia vuota.",
+   "nl": "Niets in StegNeuro wordt als toestand opgeslagen. De toestand van elk segment wordt op het moment van de vraag afgeleid uit het ontvangen observatiecorpus: de afleiding wordt uitgevoerd wanneer iemand vraagt, over het record zoals het op dat moment staat, en haar hoofd is het anker van het corpus. Er zit geen daemon en geen pollinglus achter. De ping is de afleiding. Een oppervlak dat bestaat wanneer het wordt aangeroepen, kan tussen aanroepen niet down zijn, en een oordeel genomen uit wat het record kan herspelen, kan niet door een lege stoel worden vervaardigd.",
+   "ja": "StegNeuroでは、何も状態として保存されません。各セグメントの状態は、領収された観測コーパスからクエリ時に導出されます。導出は誰かが尋ねたときに、その時点の記録の状態に対して実行され、その先頭はコーパスのアンカーです。その背後にはデーモンもポーリングループもありません。ピングが導出です。呼ばれたときに存在するサーフェスは、呼び出しの間にダウンすることはなく、記録がリプレイできるものから取られた等級は、空の椅子によって作り出すことはできません。"
+  },
+  {
+   "en": "The five states",
+   "mr": "Pach states",
+   "es": "Los cinco estados",
+   "fr": "Les cinq états",
+   "it": "I cinque stati",
+   "nl": "De vijf toestanden",
+   "ja": "5つの状態"
+  },
+  {
+   "en": "A segment derives one of five states. STANDING: the governing evidence grades it standing. DEGRADED: it gets through, impaired. LOSS: the signal dies there. UNOBSERVED: no observation grades the segment, which is a different fact from standing and is never silently promoted to it. SHADOWED: the signal died upstream, so this segment's own state cannot be graded from this path's traffic.",
+   "mr": "Ek segment pach states paiki ek derive karte. STANDING: niyantrit purava tyala standing grade karte. DEGRADED: te paar padte, kharab houn. LOSS: signal tithe marto. UNOBSERVED: konatehi nirikshan segment la grade karat nahi, je standing peksha vegla fact aahe ani kadhihi gupchup tyat promote kele jat nahi. SHADOWED: signal varchya bajula mela, mhanun ya segment che swatache state ya path chya traffic madhun grade karata yet nahi.",
+   "es": "Un segmento deriva uno de cinco estados. STANDING: la evidencia gobernante lo califica como en pie. DEGRADED: pasa, deteriorado. LOSS: la señal muere allí. UNOBSERVED: ninguna observación califica el segmento, lo cual es un hecho diferente de estar en pie y nunca se promueve silenciosamente a ello. SHADOWED: la señal murió aguas arriba, de modo que el propio estado de este segmento no puede calificarse a partir del tráfico de esta ruta.",
+   "fr": "Un segment dérive l'un de cinq états. STANDING : la preuve gouvernante le note comme tenant. DEGRADED : il passe, altéré. LOSS : le signal y meurt. UNOBSERVED : aucune observation ne note le segment, ce qui est un fait différent de tenir et n'y est jamais promu silencieusement. SHADOWED : le signal est mort en amont, de sorte que l'état propre de ce segment ne peut pas être noté à partir du trafic de ce chemin.",
+   "it": "Un segmento deriva uno di cinque stati. STANDING: la prova governante lo giudica in piedi. DEGRADED: passa, compromesso. LOSS: il segnale muore lì. UNOBSERVED: nessuna osservazione giudica il segmento, il che è un fatto diverso dallo stare in piedi e non viene mai promosso silenziosamente ad esso. SHADOWED: il segnale è morto a monte, così lo stato proprio di questo segmento non può essere giudicato dal traffico di questo percorso.",
+   "nl": "Een segment leidt een van vijf toestanden af. STANDING: het regerende bewijs beoordeelt het als staande. DEGRADED: het komt erdoor, verminderd. LOSS: het signaal sterft daar. UNOBSERVED: geen observatie beoordeelt het segment, wat een ander feit is dan staande en er nooit stilzwijgend toe wordt gepromoveerd. SHADOWED: het signaal stierf stroomopwaarts, zodat de eigen toestand van dit segment niet kan worden beoordeeld uit het verkeer van dit pad.",
+   "ja": "セグメントは5つの状態のうちの1つを導出します。STANDING は、支配的な証拠がそれを立っていると等級付けします。DEGRADED は、損なわれながらも通過します。LOSS は、信号がそこで死にます。UNOBSERVED は、どの観測もセグメントを等級付けしておらず、これは立っていることとは異なる事実であり、決して静かにそれに昇格されることはありません。SHADOWED は、信号が上流で死んだため、このセグメント自体の状態をこの経路のトラフィックから等級付けできません。"
+  },
+  {
+   "en": "The derivation walks the path in order. For each segment it takes the governing observation under the precedence rules: strongest class present, worst signal within it. A segment with no governing observation derives UNOBSERVED, until the walk passes a LOSS. From there on, an unobserved segment derives SHADOWED instead: the record is no longer merely silent about it, the traffic that would have graded it never arrived. A downstream segment that carries its own governing observation of equal or stronger standing is graded by that observation itself; shadowing withholds a grade only where the path's own traffic was the evidence.",
+   "mr": "Derivation path la kramane chalvate. Pratyek segment sathi te precedence niyamankhali niyantrit nirikshan ghete: upasthit sarvat majboot varg, tyachya aat sarvat white signal. Jyala niyantrit nirikshan nahi asa segment UNOBSERVED derive karte, jo paryant chaal ek LOSS paar karat nahi. Titun pudhe, na pahilela segment tyaeivaji SHADOWED derive karte: record aata fakt tyachyabaddal gappa nahi, jya traffic ne tyala grade kele aste te kadhich aale nahi. Khali asalela segment jo swatache samaan kinva majboot standing che niyantrit nirikshan gheun yeto tyala tya nirikshananech grade kele jate; shadowing fakt tithech grade rokhte jithe path cha swatacha traffic ha purava hota.",
+   "es": "La derivación recorre la ruta en orden. Para cada segmento toma la observación gobernante bajo las reglas de precedencia: la clase más fuerte presente, la peor señal dentro de ella. Un segmento sin observación gobernante deriva UNOBSERVED, hasta que el recorrido pasa un LOSS. A partir de ahí, un segmento no observado deriva SHADOWED en su lugar: el registro ya no es simplemente silencioso sobre él, el tráfico que lo habría calificado nunca llegó. Un segmento posterior que lleva su propia observación gobernante de igual o mayor fuerza es calificado por esa observación misma; el sombreado retiene una calificación solo donde el propio tráfico de la ruta era la evidencia.",
+   "fr": "La dérivation parcourt le chemin dans l'ordre. Pour chaque segment, elle prend l'observation gouvernante selon les règles de préséance : la classe la plus forte présente, le pire signal en son sein. Un segment sans observation gouvernante dérive UNOBSERVED, jusqu'à ce que le parcours passe un LOSS. À partir de là, un segment non observé dérive SHADOWED à la place : le registre n'est plus simplement silencieux à son sujet, le trafic qui l'aurait noté n'est jamais arrivé. Un segment en aval qui porte sa propre observation gouvernante d'une force égale ou supérieure est noté par cette observation elle-même ; l'ombrage ne retient une note que là où le propre trafic du chemin était la preuve.",
+   "it": "La derivazione percorre il percorso in ordine. Per ogni segmento prende l'osservazione governante secondo le regole di precedenza: la classe più forte presente, il peggior segnale al suo interno. Un segmento senza osservazione governante deriva UNOBSERVED, finché il percorso non supera un LOSS. Da lì in poi, un segmento non osservato deriva invece SHADOWED: il registro non è più semplicemente silenzioso su di esso, il traffico che lo avrebbe giudicato non è mai arrivato. Un segmento a valle che porta la propria osservazione governante di forza pari o superiore è giudicato da quell'osservazione stessa; l'ombreggiatura trattiene un giudizio solo dove il traffico stesso del percorso era la prova.",
+   "nl": "De afleiding loopt het pad in volgorde af. Voor elk segment neemt zij de regerende observatie onder de voorrangsregels: sterkste aanwezige klasse, slechtste signaal daarbinnen. Een segment zonder regerende observatie leidt UNOBSERVED af, totdat de wandeling een LOSS passeert. Vanaf daar leidt een niet-geobserveerd segment in plaats daarvan SHADOWED af: het record is niet langer slechts stil over het, het verkeer dat het zou hebben beoordeeld, is nooit aangekomen. Een stroomafwaarts segment dat zijn eigen regerende observatie van gelijke of sterkere status draagt, wordt door die observatie zelf beoordeeld; schaduwen houdt alleen een oordeel in waar het eigen verkeer van het pad het bewijs was.",
+   "ja": "導出は経路を順番に歩きます。各セグメントについて、優先順位規則の下で支配的な観測を取ります。存在する最も強いクラス、その中での最も悪い信号です。支配的な観測がないセグメントは、歩行が LOSS を過ぎるまで UNOBSERVED を導出します。そこからは、観測されていないセグメントは代わりに SHADOWED を導出します。記録はもはや単にそれについて沈黙しているのではなく、それを等級付けしたはずのトラフィックが決して到着しなかったのです。同じかより強い地位の独自の支配的な観測を持つ下流のセグメントは、その観測自体によって等級付けされます。シャドウイングは、経路自体のトラフィックが証拠であった場所でのみ等級を差し控えます。"
+  },
+  {
+   "en": "Why shadowing matters",
+   "mr": "Shadowing ka mahatvache aahe",
+   "es": "Por qué importa el sombreado",
+   "fr": "Pourquoi l'ombrage compte",
+   "it": "Perché conta l'ombreggiatura",
+   "nl": "Waarom schaduwen ertoe doet",
+   "ja": "シャドウイングが重要な理由"
+  },
+  {
+   "en": "Without shadowing, every segment downstream of a failure inherits the failure's appearance. The far end presents as not performing, and the performer at the far end is graded for a signal that never reached it. Shadowing is the refusal of that inheritance. Downstream work is marked as performed under a dead signal, visible in the record, and not graded against the lane that performed it. The ratings lesson takes this up where the chamber folds it into grades; here the point is the derivation itself: the state names the epistemic position, not a verdict on the segment.",
+   "mr": "Shadowing shivay, apayshachya khali asalela pratyek segment apayshache swarup varasa mhanun ghete. Durcha shevat sadar karat nahi asa disato, ani dur asalelya kalakarala jya signal ne kadhich tyachyaparyant pohchle nahi tyasathi grade kele jate. Shadowing mhanje tya varsacha nakar. Khalche kaam melelya signal khali kelele mhanun chinhankit kele jate, record madhe disate, ani jyane te kele tya lane viruddha grade kele jat nahi. Ratings paath he jethe chamber tyala grades madhe gunte tithe ghete; ithe mudda derivation swatach aahe: state he gnyanatmak sthiti sangte, segment varcha verdict nahi.",
+   "es": "Sin sombreado, cada segmento aguas abajo de un fallo hereda la apariencia del fallo. El extremo lejano se presenta como si no rindiera, y el ejecutante del extremo lejano es calificado por una señal que nunca le llegó. El sombreado es el rechazo de esa herencia. El trabajo aguas abajo se marca como realizado bajo una señal muerta, visible en el registro, y no se califica en contra de la vía que lo realizó. La lección de calificaciones retoma esto donde la cámara lo pliega en calificaciones; aquí el punto es la derivación misma: el estado nombra la posición epistémica, no un veredicto sobre el segmento.",
+   "fr": "Sans ombrage, chaque segment en aval d'une défaillance hérite de l'apparence de la défaillance. L'extrémité lointaine se présente comme ne performant pas, et l'exécutant de l'extrémité lointaine est noté pour un signal qui ne l'a jamais atteint. L'ombrage est le refus de cet héritage. Le travail en aval est marqué comme accompli sous un signal mort, visible dans le registre, et n'est pas noté contre la voie qui l'a accompli. La leçon sur les notations reprend cela là où la chambre le plie en notes ; ici, le point est la dérivation elle-même : l'état nomme la position épistémique, et non un verdict sur le segment.",
+   "it": "Senza ombreggiatura, ogni segmento a valle di un guasto eredita l'aspetto del guasto. L'estremità lontana si presenta come non performante, e l'esecutore all'estremità lontana viene giudicato per un segnale che non lo ha mai raggiunto. L'ombreggiatura è il rifiuto di quell'eredità. Il lavoro a valle è segnato come svolto sotto un segnale morto, visibile nel registro, e non giudicato contro la corsia che lo ha svolto. La lezione sulle valutazioni riprende questo dove la camera lo piega in giudizi; qui il punto è la derivazione stessa: lo stato nomina la posizione epistemica, non un verdetto sul segmento.",
+   "nl": "Zonder schaduwen erft elk segment stroomafwaarts van een storing de schijn van de storing. Het verre uiteinde presenteert zich als niet-presterend, en de uitvoerder aan het verre uiteinde wordt beoordeeld voor een signaal dat hem nooit heeft bereikt. Schaduwen is de weigering van die erfenis. Stroomafwaarts werk wordt gemarkeerd als verricht onder een dood signaal, zichtbaar in het record, en niet beoordeeld tegen de baan die het heeft verricht. De beoordelingsles neemt dit op waar de kamer het in beoordelingen vouwt; hier is het punt de afleiding zelf: de toestand benoemt de epistemische positie, geen oordeel over het segment.",
+   "ja": "シャドウイングがなければ、障害の下流にあるすべてのセグメントは障害の外観を受け継ぎます。遠端は機能していないように見え、遠端の実行者は、決して届かなかった信号について等級付けされます。シャドウイングはその継承の拒否です。下流の作業は、死んだ信号の下で実行されたとしてマークされ、記録に表示され、それを実行したレーンに対して等級付けされません。評価のレッスンは、チャンバーがそれを等級に折り込むところでこれを取り上げます。ここでの要点は導出自体です。状態は認識論的な位置を名指すものであり、セグメントに対する評決ではありません。"
+  },
+  {
+   "en": "the derivation, in path order, over a path whose signal dies at the second segment: your phone: STANDING (graded by REPLAY) your WiFi: LOSS (graded by REPLAY) the cellular network: SHADOWED (no observation; the signal died upstream) the host: SHADOWED (no observation; the signal died upstream) the task registry: STANDING (graded by its own REPLAY, which grades the segment itself)",
+   "mr": "derivation, path chya kramane, asha path var jyacha signal dusrya segment var marto: your phone: STANDING (graded by REPLAY) your WiFi: LOSS (graded by REPLAY) the cellular network: SHADOWED (no observation; the signal died upstream) the host: SHADOWED (no observation; the signal died upstream) the task registry: STANDING (graded by its own REPLAY, which grades the segment itself)",
+   "es": "la derivación, en orden de ruta, sobre una ruta cuya señal muere en el segundo segmento: your phone: STANDING (graded by REPLAY) your WiFi: LOSS (graded by REPLAY) the cellular network: SHADOWED (no observation; the signal died upstream) the host: SHADOWED (no observation; the signal died upstream) the task registry: STANDING (graded by its own REPLAY, which grades the segment itself)",
+   "fr": "la dérivation, dans l'ordre du chemin, sur un chemin dont le signal meurt au deuxième segment : your phone: STANDING (graded by REPLAY) your WiFi: LOSS (graded by REPLAY) the cellular network: SHADOWED (no observation; the signal died upstream) the host: SHADOWED (no observation; the signal died upstream) the task registry: STANDING (graded by its own REPLAY, which grades the segment itself)",
+   "it": "la derivazione, in ordine di percorso, su un percorso il cui segnale muore al secondo segmento: your phone: STANDING (graded by REPLAY) your WiFi: LOSS (graded by REPLAY) the cellular network: SHADOWED (no observation; the signal died upstream) the host: SHADOWED (no observation; the signal died upstream) the task registry: STANDING (graded by its own REPLAY, which grades the segment itself)",
+   "nl": "de afleiding, in padvolgorde, over een pad waarvan het signaal sterft bij het tweede segment: your phone: STANDING (graded by REPLAY) your WiFi: LOSS (graded by REPLAY) the cellular network: SHADOWED (no observation; the signal died upstream) the host: SHADOWED (no observation; the signal died upstream) the task registry: STANDING (graded by its own REPLAY, which grades the segment itself)",
+   "ja": "第2セグメントで信号が死ぬ経路について、経路順に示した導出： your phone: STANDING (graded by REPLAY) your WiFi: LOSS (graded by REPLAY) the cellular network: SHADOWED (no observation; the signal died upstream) the host: SHADOWED (no observation; the signal died upstream) the task registry: STANDING (graded by its own REPLAY, which grades the segment itself)"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "Take the path you wrote in the path lesson and derive it by hand from the corpus specimens in these lessons: strongest class per segment, worst signal within it, UNOBSERVED where the record is silent, SHADOWED past the first LOSS. Then compare your derivation against the bench at the end of this set, which derives three paths under the same rules and checks yours in the page. The exercise is the walk: derivation is a fold over an ordered path, and the order is where the shadowing comes from.",
+   "mr": "Tumhi path paath madhe lihilela path ghya ani ya paathanmadheel corpus namunyavarun to hatane derive kara: pratyek segment sathi sarvat majboot varg, tyachya aat sarvat white signal, jethe record gappa aahe tethe UNOBSERVED, pahilya LOSS chya pudhe SHADOWED. Mag tumchi derivation ya set chya shevati asalelya bench shi tulana kara, jo tyach niyamankhali teen paths derive karte ani tumchi page madhe tapaste. Vyayam mhanje chaal: derivation mhanje kramane lavlelya path varcha fold, ani kram mhanunach shadowing yete.",
+   "es": "Toma la ruta que escribiste en la lección de rutas y derívala a mano a partir de los especímenes del corpus en estas lecciones: la clase más fuerte por segmento, la peor señal dentro de ella, UNOBSERVED donde el registro guarda silencio, SHADOWED más allá del primer LOSS. Luego compara tu derivación con el banco al final de este conjunto, que deriva tres rutas bajo las mismas reglas y comprueba la tuya en la página. El ejercicio es el recorrido: la derivación es un pliegue sobre una ruta ordenada, y el orden es de donde viene el sombreado.",
+   "fr": "Prenez le chemin que vous avez écrit dans la leçon sur les chemins et dérivez-le à la main à partir des spécimens du corpus dans ces leçons : la classe la plus forte par segment, le pire signal en son sein, UNOBSERVED là où le registre est silencieux, SHADOWED au-delà du premier LOSS. Puis comparez votre dérivation avec le banc à la fin de cet ensemble, qui dérive trois chemins sous les mêmes règles et vérifie la vôtre dans la page. L'exercice est le parcours : la dérivation est un pli sur un chemin ordonné, et l'ordre est d'où vient l'ombrage.",
+   "it": "Prendi il percorso che hai scritto nella lezione sui percorsi e derivarlo a mano dai campioni del corpus in queste lezioni: la classe più forte per segmento, il peggior segnale al suo interno, UNOBSERVED dove il registro tace, SHADOWED oltre il primo LOSS. Poi confronta la tua derivazione con il banco alla fine di questo insieme, che deriva tre percorsi sotto le stesse regole e controlla la tua nella pagina. L'esercizio è il percorso: la derivazione è una piega su un percorso ordinato, e l'ordine è da dove viene l'ombreggiatura.",
+   "nl": "Neem het pad dat je in de padles hebt geschreven en leid het met de hand af uit de corpus-specimens in deze lessen: sterkste klasse per segment, slechtste signaal daarbinnen, UNOBSERVED waar het record zwijgt, SHADOWED voorbij de eerste LOSS. Vergelijk dan je afleiding met de bank aan het einde van deze set, die drie paden onder dezelfde regels afleidt en de jouwe in de pagina controleert. De oefening is de wandeling: afleiding is een vouw over een geordend pad, en de volgorde is waar het schaduwen vandaan komt.",
+   "ja": "経路のレッスンで書いた経路を取り、これらのレッスンのコーパス標本から手作業で導出してください。セグメントごとの最も強いクラス、その中での最も悪い信号、記録が沈黙している場所では UNOBSERVED、最初の LOSS の先では SHADOWED です。次に、あなたの導出をこのセットの最後にあるベンチと比較してください。ベンチは同じ規則の下で3つの経路を導出し、ページ内であなたのものをチェックします。この演習は歩行です。導出は順序付けられた経路に対する折り畳みであり、順序こそがシャドウイングの由来です。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "The pair at this integration is the derivation and the corpus anchor it stands on. A derivation names the head of the corpus it folded, so two derivations that disagree can be compared exactly: same anchor, the disagreement is in the rules; different anchors, the record moved between the questions.",
+   "mr": "Ya integration var jodi mhanje derivation ani te jyavar ubhe aahe to corpus anchor. Derivation te fold kelelya corpus cha head sangte, mhanun matbhed asalelya done derivations chi nakki tulana karata yete: toch anchor, matbhed niyamanmadhe aahe; vegale anchors, prashnanchya darmyan record halala.",
+   "es": "El par en esta integración es la derivación y el ancla del corpus sobre la que se apoya. Una derivación nombra la cabeza del corpus que plegó, de modo que dos derivaciones que discrepan pueden compararse exactamente: mismo ancla, la discrepancia está en las reglas; anclas diferentes, el registro se movió entre las preguntas.",
+   "fr": "La paire à cette intégration est la dérivation et l'ancre du corpus sur laquelle elle repose. Une dérivation nomme la tête du corpus qu'elle a plié, de sorte que deux dérivations en désaccord peuvent être comparées exactement : même ancre, le désaccord est dans les règles ; ancres différentes, le registre a bougé entre les questions.",
+   "it": "La coppia in questa integrazione è la derivazione e l'ancora del corpus su cui si basa. Una derivazione nomina la testa del corpus che ha piegato, così due derivazioni in disaccordo possono essere confrontate esattamente: stessa ancora, il disaccordo è nelle regole; ancore diverse, il registro si è mosso tra le domande.",
+   "nl": "Het paar bij deze integratie is de afleiding en het corpusanker waarop zij staat. Een afleiding benoemt de kop van het corpus dat zij heeft gevouwen, zodat twee afleidingen die het oneens zijn exact kunnen worden vergeleken: zelfde anker, het meningsverschil zit in de regels; verschillende ankers, het record is tussen de vragen bewogen.",
+   "ja": "この統合におけるペアは、導出とそれが立つコーパスのアンカーです。導出は、それが折り畳んだコーパスの先頭を名指すため、意見が食い違う2つの導出を正確に比較できます。同じアンカーであれば、意見の食い違いは規則にあります。異なるアンカーであれば、質問の間に記録が移動しました。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: the state of every segment of a path can be derived from a receipted record at the moment of asking, with absence, silence, and upstream death kept as three distinct facts. What it does not prove: that the derivation is current in any wall-clock sense. It is current over the record. An observation that has not been recorded yet cannot be derived from, and the protocol says UNOBSERVED where a poller would have guessed.",
+   "mr": "Te kay siddha karta: path chya pratyek segment che state vicharnyachya kshani pavati kelelya record madhun derive karata yete, jyat anupasthiti, gappapana, ani varchya bajucha mrutyu he teen vegale facts mhanun thevle jatat. Te kay siddha karat nahi: ki derivation konatyahi wall-clock arthane current aahe. Te record var current aahe. Je nirikshan ajun record kele gele nahi tyavarun derive karata yet nahi, ani protocol UNOBSERVED sangte jithe poller ne andaj lavla aste.",
+   "es": "Lo que prueba: el estado de cada segmento de una ruta puede derivarse de un registro recibido en el momento de preguntar, manteniendo la ausencia, el silencio y la muerte aguas arriba como tres hechos distintos. Lo que no prueba: que la derivación sea actual en ningún sentido de reloj de pared. Es actual sobre el registro. Una observación que aún no ha sido registrada no puede derivarse, y el protocolo dice UNOBSERVED donde un sondeador habría adivinado.",
+   "fr": "Ce qu'elle prouve : l'état de chaque segment d'un chemin peut être dérivé d'un registre reçu au moment de la demande, l'absence, le silence et la mort en amont étant gardés comme trois faits distincts. Ce qu'elle ne prouve pas : que la dérivation soit actuelle en aucun sens d'horloge murale. Elle est actuelle sur le registre. Une observation qui n'a pas encore été enregistrée ne peut pas en être dérivée, et le protocole dit UNOBSERVED là où un sondeur aurait deviné.",
+   "it": "Cosa prova: lo stato di ogni segmento di un percorso può essere derivato da un registro ricevuto al momento della domanda, con assenza, silenzio e morte a monte mantenuti come tre fatti distinti. Cosa non prova: che la derivazione sia attuale in alcun senso di orologio. È attuale sul registro. Un'osservazione non ancora registrata non può essere derivata da esso, e il protocollo dice UNOBSERVED dove un sondatore avrebbe indovinato.",
+   "nl": "Wat het bewijst: de toestand van elk segment van een pad kan op het moment van vragen worden afgeleid uit een ontvangen record, waarbij afwezigheid, stilte en stroomopwaartse dood als drie afzonderlijke feiten behouden blijven. Wat het niet bewijst: dat de afleiding in enige wandklokzin actueel is. Zij is actueel over het record. Een observatie die nog niet is vastgelegd, kan er niet uit worden afgeleid, en het protocol zegt UNOBSERVED waar een poller zou hebben geraden.",
+   "ja": "何を証明するか。経路のすべてのセグメントの状態は、尋ねる瞬間に領収された記録から導出でき、不在、沈黙、上流の死は3つの異なる事実として保持されます。何を証明しないか。導出がウォールクロックの意味で最新であるということではありません。それは記録に対して最新です。まだ記録されていない観測からは導出できず、プロトコルはポーラーが推測したであろう場所で UNOBSERVED と言います。"
+  },
+  {
+   "en": "Back to StegNeuro",
+   "mr": "StegNeuro kade parat",
+   "es": "Volver a StegNeuro",
+   "fr": "Retour à StegNeuro",
+   "it": "Torna a StegNeuro",
+   "nl": "Terug naar StegNeuro",
+   "ja": "StegNeuroに戻る"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

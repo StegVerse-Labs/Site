@@ -1,0 +1,133 @@
+{
+ "page": "torn-tail",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "The Torn Tail",
+   "mr": "Fatlela Tail",
+   "es": "La cola rasgada",
+   "fr": "La queue déchirée",
+   "it": "La coda strappata",
+   "nl": "De gescheurde staart",
+   "ja": "破れた末尾"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "A chain is appended by writing lines to a segment file. If the writer dies mid-line, the segment ends in torn bytes: a partial entry that no hash can cover. The torn tail is the most ordinary disaster a chain can have, and the rule for it is absolute: nothing is ever appended after torn bytes. An append that continued past a tear would build the chain's future on a line that cannot be verified, and every later entry would inherit the doubt.",
+   "mr": "Chain segment file madhe oli lihun append keli jate. Lekhak oli chya madhyat mela tar, segment fatlelya bytes madhe sampato: eka aanshik entry var kontahi hash jhakata yet nahi. Fatlela tail ha chain la hou shaknara sarvat samanya aapatti aahe, ani tyacha niyam paripoorna aahe: fatlelya bytes nantar kahihi kadhich append kele jaat nahi. Fatnyachya pudhe chaloo thevalela append chain che bhavishya asha oli var bandhel ji padtalta yet nahi, ani pratyek nantarchi entry tya shankeche varasa gheil.",
+   "es": "Una cadena se añade escribiendo líneas en un archivo de segmento. Si el escritor muere a mitad de línea, el segmento termina en bytes rasgados: una entrada parcial que ningún hash puede cubrir. La cola rasgada es el desastre más ordinario que una cadena puede tener, y la regla para ella es absoluta: nunca se añade nada después de bytes rasgados. Una adición que continuara más allá de un rasgado construiría el futuro de la cadena sobre una línea que no puede verificarse, y cada entrada posterior heredaría la duda.",
+   "fr": "Une chaîne est ajoutée en écrivant des lignes dans un fichier de segment. Si l'écrivain meurt au milieu d'une ligne, le segment se termine en octets déchirés : une entrée partielle qu'aucun hachage ne peut couvrir. La queue déchirée est le désastre le plus ordinaire qu'une chaîne puisse avoir, et la règle pour elle est absolue : rien n'est jamais ajouté après des octets déchirés. Un ajout qui continuerait au-delà d'une déchirure construirait l'avenir de la chaîne sur une ligne qui ne peut pas être vérifiée, et chaque entrée ultérieure hériterait du doute.",
+   "it": "Una catena viene aggiunta scrivendo righe in un file di segmento. Se lo scrittore muore a metà riga, il segmento termina in byte strappati: una voce parziale che nessun hash può coprire. La coda strappata è il disastro più ordinario che una catena possa avere, e la regola per essa è assoluta: nulla viene mai aggiunto dopo byte strappati. Un'aggiunta che continuasse oltre uno strappo costruirebbe il futuro della catena su una riga che non può essere verificata, e ogni voce successiva erediterebbe il dubbio.",
+   "nl": "Een keten wordt toegevoegd door regels in een segmentbestand te schrijven. Als de schrijver midden in een regel sterft, eindigt het segment in gescheurde bytes: een gedeeltelijke invoer die geen hash kan dekken. De gescheurde staart is de meest gewone ramp die een keten kan hebben, en de regel ervoor is absoluut: er wordt nooit iets toegevoegd na gescheurde bytes. Een toevoeging die voorbij een scheur zou doorgaan, zou de toekomst van de keten bouwen op een regel die niet kan worden geverifieerd, en elke latere invoer zou de twijfel erven.",
+   "ja": "チェーンは、セグメントファイルに行を書くことによって追加されます。書き手が行の途中で死ぬと、セグメントは破れたバイトで終わります。どのハッシュもカバーできない部分的なエントリです。破れた末尾は、チェーンが持ちうる最も普通の災害であり、それに対するルールは絶対です。破れたバイトの後には何も決して追加されません。破れを超えて続く追加は、検証できない行の上にチェーンの未来を構築し、後のすべてのエントリがその疑いを引き継ぐことになります。"
+  },
+  {
+   "en": "The remedy is a recovery pair, and it runs at load time, before the chain accepts work. The torn segment is sealed in place under a preserved name, its bytes never deleted and never rewritten. The chain continues in a new segment whose first entries are the recovery pair: its prev is the last complete anchor before the tear, and its content names the preserved torn file, the torn byte count, and that anchor. The tear stays in the record forever, as a named event with a named remedy, which is what separates a recovered chain from a repaired-looking one.",
+   "mr": "Upay mhanje recovery pair, ani to load chya veli chalato, chain kaam swikarnya aadhi. Fatlela segment jaga varach ek jatan kelelya navakhali seal kelela aste, tyache bytes kadhich delete kelele nahit ani kadhich punha lihilele nahit. Chain navya segment madhe chaloo rahte jyachya pahilya entries recovery pair aahet: tyacha prev mhanje fatnyachya aadhi cha shevatcha purn anchor, ani tyachi samagri jatan kelelya fatlelya file la, fatlelya byte sankhyela, ani tya anchor la nav dete. Fatane record madhe kayamche rahte, nav dilelya upayasah nav dileli ghatana mhanun, je punarprapt chain la durust-disnarya chain pasun vegle karte.",
+   "es": "El remedio es un par de recuperación, y se ejecuta en el momento de la carga, antes de que la cadena acepte trabajo. El segmento rasgado se sella en su sitio bajo un nombre preservado, sus bytes nunca borrados y nunca reescritos. La cadena continúa en un nuevo segmento cuyas primeras entradas son el par de recuperación: su prev es el último ancla completa antes del rasgado, y su contenido nombra el archivo rasgado preservado, el conteo de bytes rasgados, y esa ancla. El rasgado permanece en el registro para siempre, como un evento nombrado con un remedio nombrado, que es lo que separa una cadena recuperada de una que parece reparada.",
+   "fr": "Le remède est une paire de récupération, et il s'exécute au moment du chargement, avant que la chaîne accepte du travail. Le segment déchiré est scellé en place sous un nom préservé, ses octets jamais supprimés et jamais réécrits. La chaîne continue dans un nouveau segment dont les premières entrées sont la paire de récupération : son prev est la dernière ancre complète avant la déchirure, et son contenu nomme le fichier déchiré préservé, le compte d'octets déchirés, et cette ancre. La déchirure reste dans l'enregistrement pour toujours, comme un événement nommé avec un remède nommé, ce qui sépare une chaîne récupérée d'une chaîne qui a l'air réparée.",
+   "it": "Il rimedio è una coppia di recupero, e si esegue al momento del caricamento, prima che la catena accetti lavoro. Il segmento strappato viene sigillato sul posto sotto un nome preservato, i suoi byte mai cancellati e mai riscritti. La catena continua in un nuovo segmento le cui prime voci sono la coppia di recupero: il suo prev è l'ultima ancora completa prima dello strappo, e il suo contenuto nomina il file strappato preservato, il conteggio dei byte strappati, e quell'ancora. Lo strappo resta nel record per sempre, come un evento nominato con un rimedio nominato, che è ciò che separa una catena recuperata da una che sembra riparata.",
+   "nl": "De remedie is een herstelpaar, en het draait bij het laden, voordat de keten werk aanvaardt. Het gescheurde segment wordt ter plaatse verzegeld onder een bewaarde naam, zijn bytes nooit verwijderd en nooit herschreven. De keten gaat verder in een nieuw segment waarvan de eerste invoeren het herstelpaar zijn: zijn prev is het laatste volledige anker vóór de scheur, en zijn inhoud noemt het bewaarde gescheurde bestand, het aantal gescheurde bytes, en dat anker. De scheur blijft voor altijd in het record, als een genoemde gebeurtenis met een genoemde remedie, wat een herstelde keten scheidt van een hersteld-lijkende.",
+   "ja": "是正策は回復ペアであり、それはチェーンが作業を受け入れる前に、ロード時に実行されます。破れたセグメントは、その場で保存された名前の下に封印され、そのバイトは決して削除されず、決して書き換えられません。チェーンは新しいセグメントで続き、その最初のエントリが回復ペアです。そのprevは破れの前の最後の完全なアンカーであり、その内容は、保存された破れたファイル、破れたバイト数、そしてそのアンカーを名指します。破れは、名前のある是正策を伴う名前のある出来事として、記録の中に永遠に残ります。それが、回復したチェーンと、修復されたように見えるチェーンを分けるものです。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "Apply the rule to the tail state below. State, in order, what happens to the torn segment, where the next entry is written, and what the recovery pair must name.",
+   "mr": "Niyam khalchya tail sthitivar laagu kara. Kramane sanga, fatlelya segment che kay hote, pudhchi entry kuthe lihili jate, ani recovery pair la kay nav dyayla have.",
+   "es": "Aplica la regla al estado de cola de abajo. Declara, en orden, qué pasa con el segmento rasgado, dónde se escribe la siguiente entrada, y qué debe nombrar el par de recuperación.",
+   "fr": "Appliquez la règle à l'état de queue ci-dessous. Dites, dans l'ordre, ce qui arrive au segment déchiré, où l'entrée suivante est écrite, et ce que la paire de récupération doit nommer.",
+   "it": "Applica la regola allo stato di coda qui sotto. Dichiara, in ordine, cosa accade al segmento strappato, dove viene scritta la voce successiva, e cosa deve nominare la coppia di recupero.",
+   "nl": "Pas de regel toe op de staarttoestand hieronder. Vermeld, in volgorde, wat er met het gescheurde segment gebeurt, waar de volgende invoer wordt geschreven, en wat het herstelpaar moet noemen.",
+   "ja": "以下の末尾の状態にルールを適用してください。順番に、破れたセグメントに何が起こるか、次のエントリがどこに書かれるか、そして回復ペアが何を名指さなければならないかを述べてください。"
+  },
+  {
+   "en": "segment-0002.jsonl ends as follows: … 41 complete entries, the last ending with anchor 9f2c… then 137 bytes of a 42nd entry, cut mid-line. A writer loads the chain to append a crossing.",
+   "mr": "segment-0002.jsonl khalilpramane sampato: … 41 purn entries, shevatchi anchor 9f2c… ne sampate, mag 42 vya entry che 137 bytes, oli chya madhyat kaplele. Ek lekhak crossing append karnyasaathi chain load karato.",
+   "es": "segment-0002.jsonl termina como sigue: … 41 entradas completas, la última terminando con el ancla 9f2c… luego 137 bytes de una entrada 42, cortada a mitad de línea. Un escritor carga la cadena para añadir un cruce.",
+   "fr": "segment-0002.jsonl se termine comme suit : … 41 entrées complètes, la dernière se terminant par l'ancre 9f2c… puis 137 octets d'une 42e entrée, coupée au milieu d'une ligne. Un écrivain charge la chaîne pour ajouter un croisement.",
+   "it": "segment-0002.jsonl termina come segue: … 41 voci complete, l'ultima che termina con l'ancora 9f2c… poi 137 byte di una 42a voce, tagliata a metà riga. Uno scrittore carica la catena per aggiungere un attraversamento.",
+   "nl": "segment-0002.jsonl eindigt als volgt: … 41 volledige invoeren, de laatste eindigend met anker 9f2c… daarna 137 bytes van een 42e invoer, midden in een regel afgebroken. Een schrijver laadt de keten om een crossing toe te voegen.",
+   "ja": "segment-0002.jsonlは次のように終わります。…41の完全なエントリ、最後はアンカー9f2c…で終わり、その後、行の途中で切断された42番目のエントリの137バイト。書き手がクロッシングを追加するためにチェーンをロードします。"
+  },
+  {
+   "en": "The segment is sealed under a preserved name carrying its torn byte count; nothing is written to it again. The next entries are the recovery pair, written at the head of a new segment, anchored on the last complete entry's hash, the 41st. The pair names three things: the preserved file, the 137 torn bytes, and the last complete anchor it succeeds. Only after the recovery pair stands does the crossing append.",
+   "mr": "Segment tyachya fatlelya byte sankhyela vahana jatan kelelya navakhali seal kelela aste; tyavar punha kahihi lihile jaat nahi. Pudhchya entries mhanje recovery pair, navya segment chya dokyavar lihilelya, shevatchya purn entry chya hash var anchored, 41 vya. Jodi teen goshtina nav dete: jatan keleli file, 137 fatlele bytes, ani ti jyache uttaradhikari aahe to shevatcha purn anchor. Recovery pair ubha rahilyavarach crossing append hote.",
+   "es": "El segmento se sella bajo un nombre preservado que lleva su conteo de bytes rasgados; nada se escribe en él de nuevo. Las siguientes entradas son el par de recuperación, escrito en la cabeza de un nuevo segmento, anclado en el hash de la última entrada completa, la 41. El par nombra tres cosas: el archivo preservado, los 137 bytes rasgados, y el último ancla completa al que sucede. Solo después de que el par de recuperación está en pie, el cruce se añade.",
+   "fr": "Le segment est scellé sous un nom préservé portant son compte d'octets déchirés ; rien n'y est écrit de nouveau. Les entrées suivantes sont la paire de récupération, écrite en tête d'un nouveau segment, ancrée sur le hachage de la dernière entrée complète, la 41e. La paire nomme trois choses : le fichier préservé, les 137 octets déchirés, et la dernière ancre complète à laquelle elle succède. Ce n'est qu'après que la paire de récupération se tient que le croisement s'ajoute.",
+   "it": "Il segmento viene sigillato sotto un nome preservato che porta il suo conteggio di byte strappati; nulla vi viene scritto di nuovo. Le voci successive sono la coppia di recupero, scritta in testa a un nuovo segmento, ancorata all'hash dell'ultima voce completa, la 41a. La coppia nomina tre cose: il file preservato, i 137 byte strappati, e l'ultima ancora completa a cui succede. Solo dopo che la coppia di recupero sta in piedi, l'attraversamento si aggiunge.",
+   "nl": "Het segment wordt verzegeld onder een bewaarde naam die zijn aantal gescheurde bytes draagt; er wordt nooit meer in geschreven. De volgende invoeren zijn het herstelpaar, geschreven aan de kop van een nieuw segment, verankerd op de hash van de laatste volledige invoer, de 41e. Het paar noemt drie dingen: het bewaarde bestand, de 137 gescheurde bytes, en het laatste volledige anker dat het opvolgt. Pas nadat het herstelpaar staat, voegt de crossing toe.",
+   "ja": "セグメントは、その破れたバイト数を保持する保存された名前の下に封印されます。そこに再び何かが書かれることはありません。次のエントリは回復ペアであり、新しいセグメントの先頭に書かれ、最後の完全なエントリ、41番目のハッシュに固定されます。ペアは3つのものを名指します。保存されたファイル、137の破れたバイト、そしてそれが継承する最後の完全なアンカーです。回復ペアが立った後にのみ、クロッシングが追加されます。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "At this integration the pair is the recovery pair itself: one side receipts the tear, the file and its bytes preserved as evidence; the other side is the anchor the chain continues from. The preserved segment and the new segment are the two custodians, and the check is that the new chain's recompute walks past the tear on the recovery pair's word, and finds the word exact.",
+   "mr": "Ya integration var jodi mhanje recovery pair swataha: ek bajoo fatnyala receipt karte, file ani tiche bytes purava mhanun jatan; dusari bajoo mhanje chain jyavarun pudhe jate to anchor. Jatan kelela segment ani navin segment he don sanrakshak aahet, ani tapas mhanje navya chain chi punha-mojani fatnyachya palikade recovery pair chya shabdavar chalate, ani shabd nemka sapadto.",
+   "es": "En esta integración el par es el propio par de recuperación: un lado recibe el rasgado, el archivo y sus bytes preservados como evidencia; el otro lado es el ancla desde la que la cadena continúa. El segmento preservado y el nuevo segmento son los dos custodios, y la comprobación es que el recómputo de la nueva cadena camina más allá del rasgado por la palabra del par de recuperación, y encuentra la palabra exacta.",
+   "fr": "À cette intégration, la paire est la paire de récupération elle-même : un côté reçoit la déchirure, le fichier et ses octets préservés comme preuve ; l'autre côté est l'ancre à partir de laquelle la chaîne continue. Le segment préservé et le nouveau segment sont les deux dépositaires, et la vérification est que le recalcul de la nouvelle chaîne marche au-delà de la déchirure sur la parole de la paire de récupération, et trouve la parole exacte.",
+   "it": "A questa integrazione la coppia è la coppia di recupero stessa: un lato riceve lo strappo, il file e i suoi byte preservati come prova; l'altro lato è l'ancora da cui la catena continua. Il segmento preservato e il nuovo segmento sono i due custodi, e la verifica è che il ricalcolo della nuova catena cammina oltre lo strappo sulla parola della coppia di recupero, e trova la parola esatta.",
+   "nl": "Bij deze integratie is het paar het herstelpaar zelf: de ene kant ontvangt de scheur, het bestand en zijn bytes bewaard als bewijs; de andere kant is het anker van waaruit de keten verdergaat. Het bewaarde segment en het nieuwe segment zijn de twee bewaarders, en de controle is dat de herberekening van de nieuwe keten voorbij de scheur loopt op het woord van het herstelpaar, en het woord exact vindt.",
+   "ja": "この統合では、ペアは回復ペア自体です。一方は破れを受け取り、ファイルとそのバイトは証拠として保存されます。他方は、チェーンがそこから続くアンカーです。保存されたセグメントと新しいセグメントが2人の管理者であり、確認とは、新しいチェーンの再計算が回復ペアの言葉によって破れを超えて進み、その言葉が正確であることを見つけることです。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: that a chain can lose its writer at the worst moment and lose nothing else: every complete entry stands, the incomplete one is named, and the continuation is receipted. What it does not prove: what the torn entry would have said. The tear is a real loss, and the record says so, which is the difference between a chain that survives its accidents and one that conceals them.",
+   "mr": "Te kay siddha karta: ki chain sarvat white kshani aapla lekhak gamavu shakate ani dusre kahihi gamavat nahi: pratyek purn entry ubhi rahte, apoorn entry la nav dile jate, ani pudhe jane receipt kele jate. Te kay siddha karat nahi: fatleli entry kay mhanali asti. Fatane ha khara tota aahe, ani record tase sangte, je aaplya apghatan pasun vachnarya chain ani tyana lapavnarya chain madhil farak aahe.",
+   "es": "Lo que prueba: que una cadena puede perder a su escritor en el peor momento y no perder nada más: cada entrada completa permanece, la incompleta es nombrada, y la continuación se recibe. Lo que no prueba: lo que la entrada rasgada habría dicho. El rasgado es una pérdida real, y el registro lo dice, que es la diferencia entre una cadena que sobrevive a sus accidentes y una que los oculta.",
+   "fr": "Ce qu'elle prouve : qu'une chaîne peut perdre son écrivain au pire moment et ne rien perdre d'autre : chaque entrée complète se tient, l'incomplète est nommée, et la continuation est reçue. Ce qu'elle ne prouve pas : ce que l'entrée déchirée aurait dit. La déchirure est une perte réelle, et l'enregistrement le dit, ce qui est la différence entre une chaîne qui survit à ses accidents et une qui les dissimule.",
+   "it": "Cosa prova: che una catena può perdere il suo scrittore nel momento peggiore e non perdere nient'altro: ogni voce completa sta in piedi, quella incompleta è nominata, e la continuazione viene ricevuta. Cosa non prova: cosa avrebbe detto la voce strappata. Lo strappo è una perdita reale, e il record lo dice, che è la differenza tra una catena che sopravvive ai suoi incidenti e una che li nasconde.",
+   "nl": "Wat het bewijst: dat een keten haar schrijver op het slechtste moment kan verliezen en niets anders verliest: elke volledige invoer staat, de onvolledige wordt genoemd, en de voortzetting wordt ontvangen. Wat het niet bewijst: wat de gescheurde invoer zou hebben gezegd. De scheur is een echt verlies, en het record zegt dat, wat het verschil is tussen een keten die haar ongelukken overleeft en een die ze verbergt.",
+   "ja": "証明すること：チェーンは最悪の瞬間にその書き手を失っても、それ以外は何も失わないこと。すべての完全なエントリが立ち、不完全なものは名指され、継続は領収されます。証明しないこと：破れたエントリが何を言っていたか。破れは本当の損失であり、記録はそう言います。それが、その事故を生き延びるチェーンと、それらを隠すチェーンの違いです。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

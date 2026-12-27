@@ -1,0 +1,115 @@
+{
+ "page": "assistant-at-work",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "The Assistant at Work",
+   "mr": "Assistant Kamavar",
+   "es": "El asistente en el trabajo",
+   "fr": "L'assistant au travail",
+   "it": "L'assistente al lavoro",
+   "nl": "De assistent aan het werk",
+   "ja": "働くアシスタント"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "One member KV, entered through the interface, and the Assistant's whole cycle inside it. The Assistant is born by the install transition. Ingress is unconditional and idempotent. Every act is a pair. Follow-ups are tracked as open obligations whose due states are read at query time. The watch recognizes relative change and ledgers the recognition. Discharge happens only against evidence, and refusal when the state does not allow the act. EOS is facilitated, never authored.",
+   "mr": "Ek sadasya KV, interface madhun pravesh kelela, ani tyachya aat Assistant che sampurn chakr. Assistant install transition ne janmala yeto. Pravesh bina-at ani idempotent aahe. Pratyek kruti ek jodi aahe. Follow-up he ughadya dayitva mhanun track kele jatat jyanchya dey sthiti query chya veli vachalya jatat. Watch sapeksh badal olakhte ani olakh ledger var nondavate. Discharge fakt puravyachya viruddha hote, ani sthiti krutila paravanagi det nasel tevha nakar. EOS sulabh kele jate, kadhich lekhak mhanun nahi.",
+   "es": "Un KV miembro, al que se entra por la interfaz, y el ciclo completo del Asistente dentro de él. El Asistente nace por la transición de instalación. El ingreso es incondicional e idempotente. Cada acto es un par. Los seguimientos se rastrean como obligaciones abiertas cuyos estados debidos se leen en el momento de la consulta. La vigilancia reconoce el cambio relativo y asienta el reconocimiento en el ledger. La descarga ocurre solo contra evidencia, y la negativa cuando el estado no permite el acto. EOS se facilita, nunca se crea.",
+   "fr": "Un KV membre, auquel on entre par l'interface, et le cycle entier de l'Assistant à l'intérieur. L'Assistant naît par la transition d'installation. L'entrée est inconditionnelle et idempotente. Chaque acte est une paire. Les suivis sont suivis comme des obligations ouvertes dont les états dus sont lus au moment de la requête. La surveillance reconnaît le changement relatif et inscrit la reconnaissance au ledger. La décharge n'a lieu que contre des preuves, et le refus lorsque l'état ne permet pas l'acte. EOS est facilité, jamais créé.",
+   "it": "Un KV membro, a cui si accede tramite l'interfaccia, e l'intero ciclo dell'Assistente al suo interno. L'Assistente nasce con la transizione di installazione. L'ingresso è incondizionato e idempotente. Ogni atto è una coppia. I follow-up sono tracciati come obblighi aperti i cui stati dovuti vengono letti al momento della query. La sorveglianza riconosce il cambiamento relativo e registra il riconoscimento nel ledger. La scarica avviene solo contro prove, e il rifiuto quando lo stato non consente l'atto. EOS è facilitato, mai creato.",
+   "nl": "Eén lid-KV, betreden via de interface, en de hele cyclus van de Assistent erbinnen. De Assistent wordt geboren door de installatieovergang. Toegang is onvoorwaardelijk en idempotent. Elke handeling is een paar. Follow-ups worden gevolgd als open verplichtingen waarvan de verschuldigde toestanden op het moment van de query worden gelezen. De wacht herkent relatieve verandering en boekt de herkenning in het ledger. Ontlasting gebeurt alleen tegen bewijs, en weigering wanneer de toestand de handeling niet toestaat. EOS wordt gefaciliteerd, nooit gecreëerd.",
+   "ja": "1つのメンバーKV、インターフェースを通って入るもの、そしてその中でのアシスタントの全サイクル。アシスタントはインストール遷移によって生まれます。入口は無条件で冪等です。すべての行為はペアです。フォローアップは、期限の状態がクエリ時に読み取られる、開いた義務として追跡されます。監視は相対的な変化を認識し、その認識を台帳に記録します。解放は証拠に対してのみ行われ、状態が行為を許可しない場合は拒否されます。EOSは促進されますが、作成されることは決してありません。"
+  },
+  {
+   "en": "The cycle's sharpest property is its last: the Assistant's standing is recomputed from the chain alone by a fresh resident. The Assistant has no state outside the record, so a new instance derives exactly the standing the record carries, neither more nor less.",
+   "mr": "Chakrachi sarvat tikshna malmatta tichi shevatchi aahe: Assistant chi sthiti ek tajya rahivashakadun fakt chain varun punha mojli jate. Assistant la record chya baher kontihi sthiti naste, mhanun ek naveen instance nemke record gheun jate tech sthan kadhte, jast nahi ani kami nahi.",
+   "es": "La propiedad más aguda del ciclo es la última: la posición del Asistente se recomputa solo desde la cadena por un residente nuevo. El Asistente no tiene estado fuera del registro, así que una nueva instancia deriva exactamente la posición que el registro lleva, ni más ni menos.",
+   "fr": "La propriété la plus tranchante du cycle est sa dernière : la position de l'Assistant est recomputée à partir de la chaîne seule par un résident frais. L'Assistant n'a aucun état en dehors de l'enregistrement, donc une nouvelle instance dérive exactement la position que l'enregistrement porte, ni plus ni moins.",
+   "it": "La proprietà più affilata del ciclo è l'ultima: la posizione dell'Assistente viene ricalcolata dalla sola catena da un residente fresco. L'Assistente non ha alcuno stato fuori dal record, così una nuova istanza deriva esattamente la posizione che il record porta, né più né meno.",
+   "nl": "De scherpste eigenschap van de cyclus is haar laatste: de positie van de Assistent wordt door een verse bewoner alleen uit de keten herberekend. De Assistent heeft geen toestand buiten het record, dus een nieuwe instantie leidt exact de positie af die het record draagt, niet meer en niet minder.",
+   "ja": "このサイクルの最も鋭い性質はその最後のものです。アシスタントの地位は、新しい居住者によってチェーンからのみ再計算されます。アシスタントは記録の外側に状態を持たないため、新しいインスタンスは記録が保持する地位を正確に導き出します。それ以上でもそれ以下でもありません。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "The exercise runs the cycle from the suite's own tree and then performs the recompute: a fresh resident reads the chain and states the Assistant's standing, and the student checks the derived standing against the cycle the first resident performed, act for act.",
+   "mr": "Vyayam suite chya swatachya zada pasun chakr chalavto ani mag punha mojmap karato: ek taja rahivasi chain vachato ani Assistant chi sthiti sangto, ani vidyarthi pahilya rahivashane kelelya chakrashi, kruti mage kruti, kadhleli sthiti tapasto.",
+   "es": "El ejercicio ejecuta el ciclo desde el propio árbol de la suite y luego realiza la recomputación: un residente nuevo lee la cadena y declara la posición del Asistente, y el estudiante comprueba la posición derivada contra el ciclo que el primer residente realizó, acto por acto.",
+   "fr": "L'exercice exécute le cycle depuis l'arbre propre de la suite, puis effectue la recomputation : un résident frais lit la chaîne et énonce la position de l'Assistant, et l'étudiant vérifie la position dérivée par rapport au cycle que le premier résident a effectué, acte par acte.",
+   "it": "L'esercizio esegue il ciclo dall'albero proprio della suite e poi esegue il ricalcolo: un residente fresco legge la catena e dichiara la posizione dell'Assistente, e lo studente verifica la posizione derivata rispetto al ciclo che il primo residente ha eseguito, atto per atto.",
+   "nl": "De oefening voert de cyclus uit vanuit de eigen boom van de suite en voert daarna de herberekening uit: een verse bewoner leest de keten en vermeldt de positie van de Assistent, en de student controleert de afgeleide positie tegen de cyclus die de eerste bewoner uitvoerde, handeling voor handeling.",
+   "ja": "この演習はスイート自身のツリーからサイクルを実行し、次に再計算を行います。新しい居住者がチェーンを読み、アシスタントの地位を述べ、学生は導き出された地位を、最初の居住者が実行したサイクルと行為ごとに照合します。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "The pair at this integration is the working resident's acts and the fresh resident's recompute. The first holds the performance; the second holds the derivation. Where they agree, the standing is the record's. Where they would disagree, the recompute is the authority, because it has nothing but the record to read.",
+   "mr": "Ya integration var jodi mhanje kam karanarya rahivashachya kruti ani tajya rahivashachi punha mojmap. Pahilyakade sadarikaran aste; dusryakade vyutpatti aste. Jithe te jultatat, tithe sthiti record chi aste. Jithe te vegle hotil, tithe punha mojmap ha adhikar aste, karan tichyakade vachayla record shivay kahich naste.",
+   "es": "El par en esta integración son los actos del residente que trabaja y la recomputación del residente nuevo. El primero sostiene la actuación; el segundo sostiene la derivación. Donde coinciden, la posición es la del registro. Donde discreparían, la recomputación es la autoridad, porque no tiene nada más que el registro para leer.",
+   "fr": "La paire à cette intégration est les actes du résident qui travaille et la recomputation du résident frais. Le premier détient la performance ; le second détient la dérivation. Là où ils concordent, la position est celle de l'enregistrement. Là où ils divergeraient, la recomputation est l'autorité, parce qu'elle n'a rien d'autre à lire que l'enregistrement.",
+   "it": "La coppia a questa integrazione sono gli atti del residente che lavora e il ricalcolo del residente fresco. Il primo detiene la prestazione; il secondo detiene la derivazione. Dove concordano, la posizione è quella del record. Dove divergerebbero, il ricalcolo è l'autorità, perché non ha nient'altro da leggere che il record.",
+   "nl": "Het paar bij deze integratie is de handelingen van de werkende bewoner en de herberekening van de verse bewoner. De eerste houdt de uitvoering; de tweede houdt de afleiding. Waar ze overeenkomen, is de positie die van het record. Waar ze zouden verschillen, is de herberekening de autoriteit, omdat zij niets anders te lezen heeft dan het record.",
+   "ja": "この統合におけるペアは、働く居住者の行為と新しい居住者の再計算です。前者は実行を保持し、後者は導出を保持します。両者が一致する場所では、地位は記録のものです。両者が食い違う場所では、再計算が権威となります。なぜなら、読むべきものは記録しかないからです。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: an assistant can work inside a record-keeping structure and remain fully accountable to the record, its standing derivable by a stranger to its session. What it does not prove: that its answers were correct. Standing is about provenance; correctness is graded on the answers' own evidence.",
+   "mr": "Te kay siddha karta: ek sahayyak record-thevnarya sanrachnet kaam karu shakto ani record prati purnapane jababdar rahu shakto, tyachi sthiti tyachya satrala anolakhi asalelya vyaktikadun kadhata yete. Te kay siddha karat nahi: ki tyachi uttare barobar hoti. Sthiti mhanje ugam; achukta uttaranchya swatachya puravyavar mojali jate.",
+   "es": "Lo que prueba: un asistente puede trabajar dentro de una estructura que guarda registros y seguir siendo plenamente responsable ante el registro, su posición derivable por un extraño a su sesión. Lo que no prueba: que sus respuestas fueran correctas. La posición trata de la procedencia; la corrección se califica sobre la evidencia propia de las respuestas.",
+   "fr": "Ce qu'elle prouve : un assistant peut travailler à l'intérieur d'une structure qui tient des enregistrements et rester pleinement responsable devant l'enregistrement, sa position dérivable par un étranger à sa session. Ce qu'elle ne prouve pas : que ses réponses étaient correctes. La position concerne la provenance ; l'exactitude se note sur les preuves propres des réponses.",
+   "it": "Cosa prova: un assistente può lavorare dentro una struttura che tiene record e restare pienamente responsabile verso il record, la sua posizione derivabile da un estraneo alla sua sessione. Cosa non prova: che le sue risposte fossero corrette. La posizione riguarda la provenienza; la correttezza si valuta sulle prove proprie delle risposte.",
+   "nl": "Wat het bewijst: een assistent kan binnen een structuur die records bijhoudt werken en volledig verantwoordelijk blijven tegenover het record, zijn positie afleidbaar door een vreemde voor zijn sessie. Wat het niet bewijst: dat zijn antwoorden correct waren. Positie gaat over herkomst; correctheid wordt beoordeeld op het eigen bewijs van de antwoorden.",
+   "ja": "証明すること：アシスタントは記録を保持する構造の中で働き、記録に対して完全に説明責任を持ち続けることができ、その地位はそのセッションにとって見知らぬ人にも導き出すことができます。証明しないこと：その回答が正しかったこと。地位は出所に関するものであり、正しさは回答自身の証拠によって評価されます。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

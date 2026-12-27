@@ -1,0 +1,115 @@
+{
+ "page": "projection",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "Projection",
+   "mr": "Projection",
+   "es": "Proyección",
+   "fr": "Projection",
+   "it": "Proiezione",
+   "nl": "Projectie",
+   "ja": "プロジェクション"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "A projection is how a KnowledgeVault shows itself without surrendering itself. The record is the owner's. What the world sees is derived from the KV's receipt pairs by a named rule, and the projection carries its derivation with it: the rule, the rule's hash, and the chain anchor it derives from. It stands only while it replays to the record's state.",
+   "mr": "Projection mhanje KnowledgeVault swatahala na sopavta swatahala dakhavnyacha marg. Record malkacha ahe. Jag je pahate te KV chya pavati jodyanvarun namankit niyamane derive kele jate, ani projection tyachi derivation sobat vahate: niyam, niyamacha hash, ani te jithun derive hote to chain anchor. Te fakt record chya stithila replay hote toparyantach ubhe rahate.",
+   "es": "Una proyección es cómo un KnowledgeVault se muestra sin entregarse. El registro es del dueño. Lo que el mundo ve se deriva de los pares de recibos del KV por una regla nombrada, y la proyección lleva su derivación consigo: la regla, el hash de la regla, y el ancla de cadena de la que se deriva. Está en pie solo mientras se reproduce hasta el estado del registro.",
+   "fr": "Une projection est la façon dont un KnowledgeVault se montre sans se livrer. Le registre appartient au propriétaire. Ce que le monde voit se dérive des paires de reçus du KV par une règle nommée, et la projection porte sa dérivation avec elle : la règle, le hash de la règle, et l'ancre de chaîne dont elle se dérive. Elle ne se tient que tant qu'elle se rejoue jusqu'à l'état du registre.",
+   "it": "Una proiezione è come un KnowledgeVault mostra se stesso senza consegnare se stesso. Il registro è del proprietario. Ciò che il mondo vede si deriva dalle coppie di ricevute del KV per una regola nominata, e la proiezione porta la sua derivazione con sé: la regola, l'hash della regola, e l'ancora di catena da cui si deriva. Sta in piedi solo mentre si riproduce fino allo stato del registro.",
+   "nl": "Een projectie is hoe een KnowledgeVault zichzelf toont zonder zichzelf over te geven. Het record is van de eigenaar. Wat de wereld ziet, wordt afgeleid uit de ontvangstparen van de KV door een genoemde regel, en de projectie draagt haar afleiding met zich mee: de regel, de hash van de regel, en het ketenanker waaruit zij afleidt. Zij staat alleen zolang zij opnieuw afspeelt tot de staat van het record.",
+   "ja": "プロジェクションは、KnowledgeVaultが自身を明け渡すことなく自身を示す方法です。記録は所有者のものです。世界が見るものは、名指された規則によってKVの領収書ペアから導出され、プロジェクションはその導出を伴います。規則、規則のハッシュ、そしてそれが導出されるチェーンアンカーです。それは記録の状態まで再生される間だけ立ちます。"
+  },
+  {
+   "en": "The variations are scopes on the rule. Public: anyone may read it, and only the acts the rule selects project at all. Private: the owner alone, and another reader is refused, the refusal receipted in the KV at zero. Scoped: one named holder, whose read is receipted. Compensable: a projection whose use pays its owner, under the terms it carries.",
+   "mr": "Badal mhanje niyamavaril vyapti. Sarvajanik: konihi te vachu shakto, ani fakt niyam je nivadto tech kruti project hotat. Khajgi: fakt malak, ani dusra vachak nakarla jato, nakar KV madhe shunya var pavati asalela. Vyaptibaddh: ek namankit dharak, jyache vachan pavati aslele. Bharpaable: jicha vapar tichya malkala paise deto ashi projection, ti vahate tya atinnusar.",
+   "es": "Las variaciones son alcances sobre la regla. Pública: cualquiera puede leerla, y solo los actos que la regla selecciona se proyectan en absoluto. Privada: solo el dueño, y otro lector es rechazado, el rechazo recibado en el KV a cero. Delimitada: un titular nombrado, cuya lectura es recibada. Compensable: una proyección cuyo uso paga a su dueño, bajo los términos que lleva.",
+   "fr": "Les variations sont des portées sur la règle. Publique : quiconque peut la lire, et seuls les actes que la règle sélectionne se projettent du tout. Privée : le propriétaire seul, et un autre lecteur est refusé, le refus reçu dans le KV à zéro. Délimitée : un détenteur nommé, dont la lecture est reçue. Compensable : une projection dont l'usage paie son propriétaire, selon les termes qu'elle porte.",
+   "it": "Le variazioni sono ambiti sulla regola. Pubblica: chiunque può leggerla, e solo gli atti che la regola seleziona si proiettano affatto. Privata: solo il proprietario, e un altro lettore è rifiutato, il rifiuto ricevutato nel KV a zero. Delimitata: un detentore nominato, la cui lettura è ricevutata. Compensabile: una proiezione il cui uso paga il suo proprietario, secondo i termini che porta.",
+   "nl": "De variaties zijn bereiken op de regel. Openbaar: iedereen mag haar lezen, en alleen de handelingen die de regel selecteert, projecteren überhaupt. Privé: alleen de eigenaar, en een andere lezer wordt geweigerd, de weigering ontvangen in de KV op nul. Afgebakend: één genoemde houder, wiens lezen wordt ontvangen. Compenseerbaar: een projectie waarvan het gebruik haar eigenaar betaalt, onder de voorwaarden die zij draagt.",
+   "ja": "バリエーションは規則に対するスコープです。公開：誰でも読むことができ、規則が選択する行為だけが投影されます。非公開：所有者のみであり、他の読者は拒否され、その拒否はKVにゼロで領収されます。スコープ付き：1人の名指された保持者で、その読み取りは領収されます。補償可能：その使用が所有者に支払うプロジェクションで、それが担う条件のもとにあります。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "The exercise projects one member KV four ways and exercises each variation at its own boundary, then proves standing by recompute: fresh at its anchor, stale when the chain advances, broken when its content is tampered with, and re-derivable from the ledger alone at the same anchor with an identical content hash. The student's check is the tamper case: the projection breaks, loudly, at exactly the property that was changed.",
+   "mr": "Ha sarav ek sadasya KV char prakare project karto ani pratyek badalachi tyachya swatachya seemevar kasoti gheto, mag punha-ganana karun stithi siddha karto: tyachya anchor var tajaa, chain pudhe gelyavar shila, tyachi samagri badallyavar tutlela, ani tyach anchor var eksarkha samagri hash gheun fakt ledger varun punha derive karnyajoga. Vidyarthyachi tapasani mhanje badalache prakaran: projection nemkya badallelya gunadharmavarach, mothya aavajat, tutate.",
+   "es": "El ejercicio proyecta un KV miembro de cuatro maneras y ejercita cada variación en su propio límite, luego prueba la posición por recálculo: fresca en su ancla, obsoleta cuando la cadena avanza, rota cuando su contenido es alterado, y re-derivable desde el libro solo en la misma ancla con un hash de contenido idéntico. La comprobación del estudiante es el caso de alteración: la proyección se rompe, ruidosamente, exactamente en la propiedad que fue cambiada.",
+   "fr": "L'exercice projette un KV membre de quatre façons et exerce chaque variation à sa propre limite, puis prouve la position par recalcul : fraîche à son ancre, périmée quand la chaîne avance, brisée quand son contenu est altéré, et re-dérivable depuis le grand livre seul à la même ancre avec un hash de contenu identique. La vérification de l'étudiant est le cas d'altération : la projection se brise, bruyamment, exactement à la propriété qui a été changée.",
+   "it": "L'esercizio proietta un KV membro in quattro modi ed esercita ogni variazione al suo proprio confine, poi prova la posizione per ricalcolo: fresca alla sua ancora, stantia quando la catena avanza, rotta quando il suo contenuto è alterato, e ri-derivabile dal libro mastro solo alla stessa ancora con un hash di contenuto identico. La verifica dello studente è il caso di alterazione: la proiezione si rompe, rumorosamente, esattamente alla proprietà che è stata cambiata.",
+   "nl": "De oefening projecteert één leden-KV op vier manieren en oefent elke variatie aan haar eigen grens, en bewijst dan standing door herberekening: vers bij haar anker, verouderd wanneer de keten vordert, gebroken wanneer haar inhoud wordt gemanipuleerd, en opnieuw afleidbaar uit het grootboek alleen bij hetzelfde anker met een identieke inhoudshash. De controle van de student is het manipulatiegeval: de projectie breekt, luid, precies bij de eigenschap die werd veranderd.",
+   "ja": "この演習は、1つのメンバーKVを4通りに投影し、各バリエーションをその固有の境界で実行し、次に再計算によって立場を証明します。そのアンカーで新鮮であり、チェーンが進むと古くなり、その内容が改ざんされると壊れ、同じアンカーで同一のコンテンツハッシュを持って台帳のみから再導出できます。学生の確認は改ざんのケースです。プロジェクションは、変更されたまさにその特性のところで、大きく壊れます。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "The pair at this integration is the KV's chain and the projection shown from it. The chain holds everything; the projection holds its derivation and only what its rule selected. A reader can check the showing against the record without being given the record, which is the entire construction: visibility with custody intact.",
+   "mr": "Ya integration var jodi mhanje KV chi chain ani tichyavarun dakhavlele projection. Chain sagle thevte; projection tyachi derivation ani fakt tyachya niyamane nivadlele thevte. Vachak record na deta dakhavlele record viruddha tapasu shakto, je sampurn bandhkam ahe: tabyat akhand thevun drishyamanata.",
+   "es": "El par en esta integración es la cadena del KV y la proyección mostrada desde ella. La cadena guarda todo; la proyección guarda su derivación y solo lo que su regla seleccionó. Un lector puede comprobar lo mostrado contra el registro sin que se le dé el registro, que es toda la construcción: visibilidad con la custodia intacta.",
+   "fr": "La paire à cette intégration est la chaîne du KV et la projection montrée depuis elle. La chaîne conserve tout ; la projection conserve sa dérivation et seulement ce que sa règle a sélectionné. Un lecteur peut vérifier ce qui est montré face au registre sans qu'on lui donne le registre, ce qui est toute la construction : visibilité avec la garde intacte.",
+   "it": "La coppia in questa integrazione è la catena del KV e la proiezione mostrata da essa. La catena conserva tutto; la proiezione conserva la sua derivazione e solo ciò che la sua regola ha selezionato. Un lettore può verificare ciò che è mostrato a confronto con il registro senza che gli venga dato il registro, che è l'intera costruzione: visibilità con la custodia intatta.",
+   "nl": "Het paar bij deze integratie is de keten van de KV en de projectie die eruit wordt getoond. De keten bewaart alles; de projectie bewaart haar afleiding en alleen wat haar regel selecteerde. Een lezer kan het getoonde controleren tegen het record zonder het record te krijgen, wat de hele constructie is: zichtbaarheid met bewaring intact.",
+   "ja": "この統合におけるペアは、KVのチェーンと、そこから示されるプロジェクションです。チェーンはすべてを保持し、プロジェクションはその導出と、その規則が選択したものだけを保持します。読者は、記録を与えられることなく、示されたものを記録と照合できます。それが構造のすべてです。保管を損なわない可視性です。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: a record can be shown in scoped, checkable views that expire with the state they derive from. What it does not prove: anything the rule did not select. A projection is evidence about its derivation, not a summary of the whole, and reading one as a summary is the reader's error, not the projection's claim.",
+   "mr": "Te kay siddha karta: record vyaptibaddh, tapasnyajogya view madhe dakhavta yeto je te jya stithitun derive hotat tichyabarobar sampatat. Te kay siddha karat nahi: niyamane je nivadle nahi tyabaddal kahihi. Projection mhanje tyachya derivation baddalcha purava, sampurnacha saransh nahi, ani ekala saransh mhanun vachne hi vachakachi chuk ahe, projection cha dava nahi.",
+   "es": "Lo que prueba: un registro puede mostrarse en vistas delimitadas y comprobables que expiran con el estado del que se derivan. Lo que no prueba: nada que la regla no seleccionó. Una proyección es evidencia sobre su derivación, no un resumen del todo, y leer una como un resumen es el error del lector, no la afirmación de la proyección.",
+   "fr": "Ce qu'elle prouve : un registre peut être montré dans des vues délimitées et vérifiables qui expirent avec l'état dont elles se dérivent. Ce qu'elle ne prouve pas : quoi que ce soit que la règle n'a pas sélectionné. Une projection est une preuve sur sa dérivation, pas un résumé du tout, et en lire une comme un résumé est l'erreur du lecteur, pas l'affirmation de la projection.",
+   "it": "Cosa prova: un registro può essere mostrato in viste delimitate e verificabili che scadono con lo stato da cui si derivano. Cosa non prova: nulla che la regola non ha selezionato. Una proiezione è evidenza sulla sua derivazione, non un riassunto del tutto, e leggerne una come un riassunto è l'errore del lettore, non l'affermazione della proiezione.",
+   "nl": "Wat het bewijst: een record kan worden getoond in afgebakende, controleerbare weergaven die vervallen met de staat waaruit zij afleiden. Wat het niet bewijst: iets dat de regel niet selecteerde. Een projectie is bewijs over haar afleiding, geen samenvatting van het geheel, en er een lezen als een samenvatting is de fout van de lezer, niet de claim van de projectie.",
+   "ja": "証明すること：記録は、その導出元の状態とともに期限切れになる、スコープ付きで確認可能なビューで示すことができます。証明しないこと：規則が選択しなかったものについては何も証明しません。プロジェクションはその導出に関する証拠であり、全体の要約ではありません。1つを要約として読むことは読者の誤りであり、プロジェクションの主張ではありません。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

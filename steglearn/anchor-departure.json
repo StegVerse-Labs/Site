@@ -1,0 +1,133 @@
+{
+ "page": "anchor-departure",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "When a Record Departs From Its Anchor",
+   "mr": "Ek Record Tyachya Anchor Pasun Vegla Zala Tar",
+   "es": "Cuando un registro se aparta de su ancla",
+   "fr": "Quand un enregistrement s'écarte de son ancre",
+   "it": "Quando un record si discosta dalla sua ancora",
+   "nl": "Wanneer een record afwijkt van zijn anker",
+   "ja": "記録がそのアンカーから離れるとき"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "An anchor is only useful when someone checks against it. The check is the one Lesson 3 taught: recompute the chain from its start, without trusting the record, and compare the terminal hash against the placed anchor. If they agree, the record is the record that was anchored. If they depart, the recompute also tells you where: the first entry whose recomputed hash differs from the hash the record carries is the first point of departure, and everything before it still stands.",
+   "mr": "Anchor tevdhach upayogi asto jevha koni tari tyachya viruddha tapasato. Tapas mhanje Paath 3 ne shikavlela toch: record var vishwas na thevta, saakhli tichya suruvatipasun punha mojun paha, ani shevatcha hash thevlelya anchor sobat tulana karun paha. Te julle tar, to record mhanje toch record jo anchor kelela hota. Te vegle zale tar, punha mojmap tumhala tehi sangte ki kuthe: jya entry cha punha mojlela hash record gheun jato tya hash peksha vegla asto ti pahili entry mhanje vegle honyacha pahila bindu, ani tichya aadhi che sagle ajun ubhe aahe.",
+   "es": "Un ancla solo es útil cuando alguien verifica contra ella. La verificación es la que enseñó la Lección 3: recomputar la cadena desde su inicio, sin confiar en el registro, y comparar el hash terminal con el ancla colocada. Si coinciden, el registro es el registro que fue anclado. Si se apartan, la recomputación también te dice dónde: la primera entrada cuyo hash recomputado difiere del hash que el registro lleva es el primer punto de apartamiento, y todo lo anterior a ella sigue en pie.",
+   "fr": "Une ancre n'est utile que lorsque quelqu'un vérifie par rapport à elle. La vérification est celle que la Leçon 3 a enseignée : recomputer la chaîne depuis son début, sans faire confiance à l'enregistrement, et comparer le hachage terminal à l'ancre placée. S'ils concordent, l'enregistrement est l'enregistrement qui a été ancré. S'ils s'écartent, la recomputation vous dit aussi où : la première entrée dont le hachage recomputé diffère du hachage que l'enregistrement porte est le premier point d'écart, et tout ce qui la précède tient toujours.",
+   "it": "Un'ancora è utile solo quando qualcuno verifica rispetto ad essa. La verifica è quella insegnata dalla Lezione 3: ricalcolare la catena dal suo inizio, senza fidarsi del record, e confrontare l'hash terminale con l'ancora posizionata. Se concordano, il record è il record che è stato ancorato. Se si discostano, il ricalcolo ti dice anche dove: la prima voce il cui hash ricalcolato differisce dall'hash che il record porta è il primo punto di discostamento, e tutto ciò che la precede resta in piedi.",
+   "nl": "Een anker is alleen nuttig wanneer iemand ertegen controleert. De controle is degene die Les 3 leerde: herbereken de keten vanaf haar begin, zonder het record te vertrouwen, en vergelijk de terminale hash met het geplaatste anker. Als ze overeenkomen, is het record het record dat werd verankerd. Als ze afwijken, vertelt de herberekening je ook waar: de eerste invoer waarvan de herberekende hash verschilt van de hash die het record draagt, is het eerste punt van afwijking, en alles ervoor staat nog.",
+   "ja": "アンカーは、誰かがそれと照合して確認するときにのみ役立ちます。その確認はレッスン3が教えたものです。記録を信頼せず、チェーンをその始まりから再計算し、終端ハッシュを配置されたアンカーと比較します。一致すれば、その記録はアンカーされた記録です。離れる場合、再計算はその場所も教えてくれます。再計算したハッシュが記録の保持するハッシュと異なる最初のエントリが、離脱の最初の地点であり、それより前のものはすべてそのまま立っています。"
+  },
+  {
+   "en": "This is how the anchor chain's readers work in practice. A reader recomputed all 77 entries of the public anchor chain and brought two questions back, each located at an exact entry. A departure found by recompute is not an accusation; it is a coordinate. What happened at that coordinate is a separate question, answered from the record around it.",
+   "mr": "Anchor chain che vachak vyavharat kase kaam kartat te he aahe. Ek vachakane sarvajanik anchor chain chya saglya 77 entries punha mojlya ani don prashna parat aanle, pratyek ek nakki entry var sthit. Punha mojmapane sapadlele vegle hone mhanje aarop nahi; te ek coordinate aahe. Tya coordinate var kay ghadle ha vegla prashna aahe, jyache uttar tyachya aaspaas chya record madhun milte.",
+   "es": "Así es como trabajan en la práctica los lectores de la cadena de anclaje. Un lector recomputó las 77 entradas de la cadena de anclaje pública y trajo de vuelta dos preguntas, cada una ubicada en una entrada exacta. Un apartamiento encontrado por recomputación no es una acusación; es una coordenada. Lo que ocurrió en esa coordenada es una pregunta aparte, respondida desde el registro que la rodea.",
+   "fr": "C'est ainsi que les lecteurs de la chaîne d'ancrage travaillent en pratique. Un lecteur a recomputé les 77 entrées de la chaîne d'ancrage publique et a rapporté deux questions, chacune située à une entrée exacte. Un écart trouvé par recomputation n'est pas une accusation ; c'est une coordonnée. Ce qui s'est passé à cette coordonnée est une question distincte, à laquelle on répond à partir de l'enregistrement qui l'entoure.",
+   "it": "È così che i lettori della catena di ancoraggio lavorano in pratica. Un lettore ha ricalcolato tutte le 77 voci della catena di ancoraggio pubblica e ha riportato due domande, ciascuna situata in una voce esatta. Uno discostamento trovato con il ricalcolo non è un'accusa; è una coordinata. Ciò che è accaduto a quella coordinata è una domanda separata, a cui si risponde dal record che la circonda.",
+   "nl": "Zo werken de lezers van de ankerketen in de praktijk. Een lezer herberekende alle 77 invoeren van de publieke ankerketen en bracht twee vragen terug, elk gelegen bij een exacte invoer. Een afwijking gevonden door herberekening is geen beschuldiging; het is een coördinaat. Wat er bij die coördinaat gebeurde is een aparte vraag, beantwoord vanuit het record eromheen.",
+   "ja": "これは、アンカーチェーンの読者が実際にどのように働くかです。ある読者は公開アンカーチェーンの77件すべてのエントリを再計算し、2つの質問を持ち帰りました。各質問は正確なエントリに位置しています。再計算によって見つかった離脱は告発ではありません。それは座標です。その座標で何が起きたかは別の問題であり、周囲の記録から答えられます。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "The record below is the standing example chain from Lessons 2 to 4, with its placed anchor. A second copy follows, in which one entry's text was changed after anchoring. Recompute the second copy in your head the way the chain rule works: each entry's hash covers the entry before it, so a change at one entry moves that entry's hash and every hash after it, and leaves the entries before it untouched. Name the first entry where the second copy departs.",
+   "mr": "Khali dilela record mhanje Paath 2 te 4 madhil ubhe udaharan chain, tichya thevlelya anchor sah. Dusri ek prat pudhe yete, jyat anchor kelyanantar eka entry cha text badallela aahe. Dusri prat tumchya dokyat punha mojun paha, chain cha niyam jasa kaam karto tashich: pratyek entry cha hash tichya aadhi chya entry la cover karto, mhanun eka entry varil badal tya entry cha hash ani tichya nantarcha pratyek hash halavto, ani tichya aadhi chya entries na sparsh na karta thevto. Dusri prat kuthe pahilyanda vegli hote ti pahili entry sanga.",
+   "es": "El registro siguiente es la cadena de ejemplo permanente de las Lecciones 2 a 4, con su ancla colocada. Sigue una segunda copia, en la que el texto de una entrada fue cambiado después del anclaje. Recomputa la segunda copia en tu cabeza tal como funciona la regla de la cadena: el hash de cada entrada cubre la entrada anterior a ella, de modo que un cambio en una entrada mueve el hash de esa entrada y cada hash posterior, y deja intactas las entradas anteriores. Nombra la primera entrada donde la segunda copia se aparta.",
+   "fr": "L'enregistrement ci-dessous est la chaîne d'exemple permanente des Leçons 2 à 4, avec son ancre placée. Une deuxième copie suit, dans laquelle le texte d'une entrée a été modifié après l'ancrage. Recomputez la deuxième copie dans votre tête de la manière dont fonctionne la règle de la chaîne : le hachage de chaque entrée couvre l'entrée qui la précède, de sorte qu'une modification à une entrée déplace le hachage de cette entrée et chaque hachage après elle, et laisse intactes les entrées qui la précèdent. Nommez la première entrée où la deuxième copie s'écarte.",
+   "it": "Il record qui sotto è la catena di esempio permanente dalle Lezioni 2 a 4, con la sua ancora posizionata. Segue una seconda copia, in cui il testo di una voce è stato cambiato dopo l'ancoraggio. Ricalcola la seconda copia nella tua testa nel modo in cui funziona la regola della catena: l'hash di ogni voce copre la voce che la precede, così un cambiamento in una voce sposta l'hash di quella voce e ogni hash successivo, e lascia intatte le voci che la precedono. Nomina la prima voce in cui la seconda copia si discosta.",
+   "nl": "Het record hieronder is de staande voorbeeldketen uit Lessen 2 tot 4, met zijn geplaatste anker. Er volgt een tweede kopie, waarin de tekst van één invoer na de verankering werd gewijzigd. Herbereken de tweede kopie in je hoofd zoals de ketenregel werkt: de hash van elke invoer dekt de invoer ervoor, dus een wijziging bij één invoer verplaatst de hash van die invoer en elke hash erna, en laat de invoeren ervoor onaangeroerd. Noem de eerste invoer waar de tweede kopie afwijkt.",
+   "ja": "以下の記録は、レッスン2から4までの立っている例のチェーンで、配置されたアンカーを伴います。2番目のコピーが続きます。そのコピーでは、アンカーした後に1つのエントリのテキストが変更されています。チェーンの規則が機能する方法で、2番目のコピーを頭の中で再計算してください。各エントリのハッシュはその前のエントリをカバーします。したがって、1つのエントリでの変更は、そのエントリのハッシュとそれ以降のすべてのハッシュを動かし、それより前のエントリには触れません。2番目のコピーが離れる最初のエントリを名指してください。"
+  },
+  {
+   "en": "The record as anchored: 1 | f67eca4b… | The door was opened. 2 | fd6f1a37… | A box was placed on the table. 3 | 47eaffbc… | The box held three keys. 4 | 5499661c… | One key was taken out. 5 | af9d2622… | The door was closed. anchor: af9d26225bfa1282688a32de557236931b83da243bba22bc0252a67c09cb7f8f The second copy: 1 | f67eca4b… | The door was opened. 2 | fd6f1a37… | A box was placed on the table. 3 | (recomputed hash differs) | The box held four keys. 4 | (differs) | One key was taken out. 5 | (differs) | The door was closed.",
+   "mr": "The record as anchored: 1 | f67eca4b… | The door was opened. 2 | fd6f1a37… | A box was placed on the table. 3 | 47eaffbc… | The box held three keys. 4 | 5499661c… | One key was taken out. 5 | af9d2622… | The door was closed. anchor: af9d26225bfa1282688a32de557236931b83da243bba22bc0252a67c09cb7f8f The second copy: 1 | f67eca4b… | The door was opened. 2 | fd6f1a37… | A box was placed on the table. 3 | (recomputed hash differs) | The box held four keys. 4 | (differs) | One key was taken out. 5 | (differs) | The door was closed.",
+   "es": "The record as anchored: 1 | f67eca4b… | The door was opened. 2 | fd6f1a37… | A box was placed on the table. 3 | 47eaffbc… | The box held three keys. 4 | 5499661c… | One key was taken out. 5 | af9d2622… | The door was closed. anchor: af9d26225bfa1282688a32de557236931b83da243bba22bc0252a67c09cb7f8f The second copy: 1 | f67eca4b… | The door was opened. 2 | fd6f1a37… | A box was placed on the table. 3 | (recomputed hash differs) | The box held four keys. 4 | (differs) | One key was taken out. 5 | (differs) | The door was closed.",
+   "fr": "The record as anchored: 1 | f67eca4b… | The door was opened. 2 | fd6f1a37… | A box was placed on the table. 3 | 47eaffbc… | The box held three keys. 4 | 5499661c… | One key was taken out. 5 | af9d2622… | The door was closed. anchor: af9d26225bfa1282688a32de557236931b83da243bba22bc0252a67c09cb7f8f The second copy: 1 | f67eca4b… | The door was opened. 2 | fd6f1a37… | A box was placed on the table. 3 | (recomputed hash differs) | The box held four keys. 4 | (differs) | One key was taken out. 5 | (differs) | The door was closed.",
+   "it": "The record as anchored: 1 | f67eca4b… | The door was opened. 2 | fd6f1a37… | A box was placed on the table. 3 | 47eaffbc… | The box held three keys. 4 | 5499661c… | One key was taken out. 5 | af9d2622… | The door was closed. anchor: af9d26225bfa1282688a32de557236931b83da243bba22bc0252a67c09cb7f8f The second copy: 1 | f67eca4b… | The door was opened. 2 | fd6f1a37… | A box was placed on the table. 3 | (recomputed hash differs) | The box held four keys. 4 | (differs) | One key was taken out. 5 | (differs) | The door was closed.",
+   "nl": "The record as anchored: 1 | f67eca4b… | The door was opened. 2 | fd6f1a37… | A box was placed on the table. 3 | 47eaffbc… | The box held three keys. 4 | 5499661c… | One key was taken out. 5 | af9d2622… | The door was closed. anchor: af9d26225bfa1282688a32de557236931b83da243bba22bc0252a67c09cb7f8f The second copy: 1 | f67eca4b… | The door was opened. 2 | fd6f1a37… | A box was placed on the table. 3 | (recomputed hash differs) | The box held four keys. 4 | (differs) | One key was taken out. 5 | (differs) | The door was closed.",
+   "ja": "The record as anchored: 1 | f67eca4b… | The door was opened. 2 | fd6f1a37… | A box was placed on the table. 3 | 47eaffbc… | The box held three keys. 4 | 5499661c… | One key was taken out. 5 | af9d2622… | The door was closed. anchor: af9d26225bfa1282688a32de557236931b83da243bba22bc0252a67c09cb7f8f The second copy: 1 | f67eca4b… | The door was opened. 2 | fd6f1a37… | A box was placed on the table. 3 | (recomputed hash differs) | The box held four keys. 4 | (differs) | One key was taken out. 5 | (differs) | The door was closed."
+  },
+  {
+   "en": "The departure stands at entry 3. Entries 1 and 2 recompute exactly as anchored; from entry 3 the copy is a different record, and its terminal hash cannot meet the placed anchor. The check does not say who changed the text, or when, or why. It says where, and that is enough to start.",
+   "mr": "Vegle hone entry 3 var ubhe aahe. Entry 1 ani 2 nemkya anchor kelyapramane punha mojlya jatat; entry 3 pasun ti prat ek vegla record aahe, ani ticha shevatcha hash thevlelya anchor la bhetu shakat nahi. Tapas he sangat nahi ki text koni badalla, kevha, kinva ka. Ti sangte kuthe, ani suruvat karayla tevdhe purese aahe.",
+   "es": "El apartamiento está en la entrada 3. Las entradas 1 y 2 se recomputan exactamente como fueron ancladas; desde la entrada 3 la copia es un registro diferente, y su hash terminal no puede encontrarse con el ancla colocada. La verificación no dice quién cambió el texto, ni cuándo, ni por qué. Dice dónde, y eso basta para empezar.",
+   "fr": "L'écart se trouve à l'entrée 3. Les entrées 1 et 2 se recomputent exactement comme ancrées ; à partir de l'entrée 3, la copie est un autre enregistrement, et son hachage terminal ne peut pas rencontrer l'ancre placée. La vérification ne dit pas qui a changé le texte, ni quand, ni pourquoi. Elle dit où, et cela suffit pour commencer.",
+   "it": "Lo discostamento sta alla voce 3. Le voci 1 e 2 si ricalcolano esattamente come ancorate; dalla voce 3 la copia è un record diverso, e il suo hash terminale non può incontrare l'ancora posizionata. La verifica non dice chi ha cambiato il testo, né quando, né perché. Dice dove, e questo basta per iniziare.",
+   "nl": "De afwijking staat bij invoer 3. Invoeren 1 en 2 herberekenen exact zoals verankerd; vanaf invoer 3 is de kopie een ander record, en haar terminale hash kan het geplaatste anker niet ontmoeten. De controle zegt niet wie de tekst veranderde, of wanneer, of waarom. Ze zegt waar, en dat is genoeg om te beginnen.",
+   "ja": "離脱はエントリ3に立っています。エントリ1と2はアンカーされたとおりに正確に再計算されます。エントリ3からは、そのコピーは別の記録であり、その終端ハッシュは配置されたアンカーに一致できません。この確認は、誰がテキストを変更したか、いつ、なぜかは言いません。どこかを言い、それで始めるには十分です。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "At this integration the pair is the placed anchor and the reader's recompute. The anchor is the service's half, standing from the moment of placement; the recompute is the reader's half, produced whenever a reader performs it. Neither half alone settles anything: an anchor never checked is a claim, and a recompute with nothing to compare against is arithmetic. Together they are a determination anyone can repeat.",
+   "mr": "Ya integration var jodi mhanje thevlela anchor ani vachakachi punha mojmap. Anchor mhanje service cha ardha bhag, thevlyachya kshanapasun ubha; punha mojmap mhanje vachakacha ardha bhag, vachak jevha kadhi ti karato tevha tayar honara. Ekta ardha bhag kahihi tharvat nahi: kadhich na tapaslela anchor mhanje ek dava, ani jyachyashi tulana karayla kahich nahi ashi punha mojmap mhanje ankaganit. Ekatra te mhanje konihi punha karu shakel asa nirnay.",
+   "es": "En esta integración, el par es el ancla colocada y la recomputación del lector. El ancla es la mitad del servicio, en pie desde el momento de la colocación; la recomputación es la mitad del lector, producida cada vez que un lector la realiza. Ninguna mitad por sí sola resuelve nada: un ancla nunca verificada es una afirmación, y una recomputación sin nada contra qué comparar es aritmética. Juntas son una determinación que cualquiera puede repetir.",
+   "fr": "À cette intégration, la paire est l'ancre placée et la recomputation du lecteur. L'ancre est la moitié du service, debout dès le moment du placement ; la recomputation est la moitié du lecteur, produite chaque fois qu'un lecteur l'effectue. Aucune moitié seule ne règle quoi que ce soit : une ancre jamais vérifiée est une affirmation, et une recomputation sans rien à quoi la comparer est de l'arithmétique. Ensemble, elles forment une détermination que n'importe qui peut répéter.",
+   "it": "A questa integrazione la coppia è l'ancora posizionata e il ricalcolo del lettore. L'ancora è la metà del servizio, in piedi dal momento del posizionamento; il ricalcolo è la metà del lettore, prodotto ogni volta che un lettore lo esegue. Nessuna metà da sola risolve nulla: un'ancora mai verificata è un'affermazione, e un ricalcolo senza nulla con cui confrontarlo è aritmetica. Insieme sono una determinazione che chiunque può ripetere.",
+   "nl": "Bij deze integratie is het paar het geplaatste anker en de herberekening van de lezer. Het anker is de helft van de dienst, staand vanaf het moment van plaatsing; de herberekening is de helft van de lezer, geproduceerd telkens wanneer een lezer haar uitvoert. Geen van beide helften beslecht alleen iets: een anker dat nooit wordt gecontroleerd is een bewering, en een herberekening zonder iets om mee te vergelijken is rekenkunde. Samen zijn ze een bepaling die iedereen kan herhalen.",
+   "ja": "この統合では、ペアは配置されたアンカーと読者の再計算です。アンカーはサービス側の半分であり、配置の瞬間から立っています。再計算は読者側の半分であり、読者がそれを行うたびに生成されます。どちらの半分も単独では何も確定しません。決して確認されないアンカーは主張であり、比較するものがない再計算は算術です。両方が一緒になって、誰でも繰り返せる判定となります。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: whether the record in hand is the record that was anchored, and if not, the first entry where it ceased to be. What it does not prove: that the anchored record was true. Anchoring fixes a record's identity, not its accuracy, and a departure proves change, never intent.",
+   "mr": "Te kay siddha karta: hatatla record mhanje toch record aahe ka jo anchor kelela hota, ani nasel tar, to to asne kuthe thamble ti pahili entry. Te kay siddha karat nahi: ki anchor kelela record khara hota. Anchoring record chi olakh nishchit karte, tyachi achukta nahi, ani vegle hone badal siddha karte, hetu kadhich nahi.",
+   "es": "Lo que prueba: si el registro en mano es el registro que fue anclado y, si no, la primera entrada donde dejó de serlo. Lo que no prueba: que el registro anclado fuera verdadero. El anclaje fija la identidad de un registro, no su exactitud, y un apartamiento prueba cambio, nunca intención.",
+   "fr": "Ce qu'elle prouve : si l'enregistrement en main est l'enregistrement qui a été ancré et, sinon, la première entrée où il a cessé de l'être. Ce qu'elle ne prouve pas : que l'enregistrement ancré était vrai. L'ancrage fixe l'identité d'un enregistrement, non son exactitude, et un écart prouve un changement, jamais une intention.",
+   "it": "Cosa prova: se il record in mano è il record che è stato ancorato e, in caso contrario, la prima voce in cui ha cessato di esserlo. Cosa non prova: che il record ancorato fosse vero. L'ancoraggio fissa l'identità di un record, non la sua accuratezza, e uno discostamento prova un cambiamento, mai un'intenzione.",
+   "nl": "Wat het bewijst: of het record in handen het record is dat werd verankerd en, zo niet, de eerste invoer waar het ophield dat te zijn. Wat het niet bewijst: dat het verankerde record waar was. Verankering legt de identiteit van een record vast, niet zijn nauwkeurigheid, en een afwijking bewijst verandering, nooit bedoeling.",
+   "ja": "証明すること：手元の記録がアンカーされた記録であるかどうか、そうでない場合は、それでなくなる最初のエントリ。証明しないこと：アンカーされた記録が真実であったこと。アンカーすることは記録の同一性を固定しますが、その正確さは固定しません。そして離脱は変化を証明しますが、意図は決して証明しません。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

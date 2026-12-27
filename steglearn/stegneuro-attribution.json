@@ -1,0 +1,205 @@
+{
+ "page": "stegneuro-attribution",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "Attribution in Plain Words — StegLearn",
+   "mr": "Sadhya shabdat shrey — StegLearn",
+   "es": "Atribución en palabras sencillas — StegLearn",
+   "fr": "L'attribution en mots simples — StegLearn",
+   "it": "Attribuzione in parole semplici — StegLearn",
+   "nl": "Toeschrijving in gewone woorden — StegLearn",
+   "ja": "平易な言葉での帰属 — StegLearn"
+  },
+  {
+   "en": "Attribution in Plain Words",
+   "mr": "Sadhya shabdat shrey",
+   "es": "Atribución en palabras sencillas",
+   "fr": "L'attribution en mots simples",
+   "it": "Attribuzione in parole semplici",
+   "nl": "Toeschrijving in gewone woorden",
+   "ja": "平易な言葉での帰属"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "A localization is a machine fact. The person whose path it is does not read machine facts; they read, or fail to read, a sentence. The protocol's last rendering step turns the localization into plain words, in the terms the owner uses for their own path, evidence underneath. The standing example from the reference implementation: the signal is dying at your WiFi, and everything past it is waiting on a signal that never arrives. Degradation gets its own sentence: the signal is degrading at your WiFi; it gets through, but impaired. The words are derived from the same localization the machines consume, not written beside it, so the sentence and the record cannot drift apart.",
+   "mr": "Localization he ek machine tathya ahe. Jya vyakticha ha marg ahe to machine tathye vachat nahi; to ek vaakya vachto, kinva vachu shakat nahi. Protocol che shevatche rendering payri localization la sadhya shabdat badalte, malak tyachya swatachya marga sathi je shabd vaparto tyach shabdat, khali purava asun. Reference implementation madhle ubhe udaharan: signal tumchya WiFi var martoy, ani tyachya pudhche sagle tya signal chi vaat pahat ahe jo kadhich yet nahi. Degradation la tyache swatache vaakya milte: signal tumchya WiFi var degrade hotoy; to pudhe jato, pan bighadlelya sthitit. Shabd tyach localization pasun kadhle jatat je machine vapartat, tyachya shejari lihilele nasatat, tyamule vaakya ani record vegle hou shakat nahit.",
+   "es": "Una localización es un hecho de máquina. La persona cuyo camino es no lee hechos de máquina; lee, o no logra leer, una frase. El último paso de representación del protocolo convierte la localización en palabras sencillas, en los términos que el propietario usa para su propio camino, con la evidencia debajo. El ejemplo permanente de la implementación de referencia: la señal se está muriendo en tu WiFi, y todo lo que está más allá espera una señal que nunca llega. La degradación tiene su propia frase: la señal se está degradando en tu WiFi; pasa, pero deteriorada. Las palabras se derivan de la misma localización que consumen las máquinas, no se escriben junto a ella, de modo que la frase y el registro no pueden separarse.",
+   "fr": "Une localisation est un fait de machine. La personne dont c'est le chemin ne lit pas les faits de machine ; elle lit, ou ne parvient pas à lire, une phrase. La dernière étape de rendu du protocole transforme la localisation en mots simples, dans les termes que le propriétaire utilise pour son propre chemin, la preuve en dessous. L'exemple permanent tiré de l'implémentation de référence : le signal est en train de mourir à votre WiFi, et tout ce qui est au-delà attend un signal qui n'arrive jamais. La dégradation a sa propre phrase : le signal se dégrade à votre WiFi ; il passe, mais affaibli. Les mots sont dérivés de la même localisation que les machines consomment, non écrits à côté d'elle, de sorte que la phrase et le registre ne peuvent pas s'écarter l'un de l'autre.",
+   "it": "Una localizzazione è un fatto di macchina. La persona a cui appartiene il percorso non legge i fatti di macchina; legge, o non riesce a leggere, una frase. L'ultimo passaggio di rappresentazione del protocollo trasforma la localizzazione in parole semplici, nei termini che il proprietario usa per il proprio percorso, con la prova sotto. L'esempio permanente dall'implementazione di riferimento: il segnale sta morendo al tuo WiFi, e tutto ciò che sta oltre sta aspettando un segnale che non arriva mai. La degradazione ha la sua frase: il segnale si sta degradando al tuo WiFi; passa, ma compromesso. Le parole sono derivate dalla stessa localizzazione che le macchine consumano, non scritte accanto ad essa, così la frase e il registro non possono allontanarsi.",
+   "nl": "Een lokalisatie is een machinefeit. De persoon wiens pad het is, leest geen machinefeiten; hij leest, of slaagt er niet in te lezen, een zin. De laatste weergavestap van het protocol zet de lokalisatie om in gewone woorden, in de termen die de eigenaar gebruikt voor zijn eigen pad, met het bewijs eronder. Het vaste voorbeeld uit de referentie-implementatie: het signaal sterft bij je WiFi, en alles daar voorbij wacht op een signaal dat nooit aankomt. Degradatie krijgt haar eigen zin: het signaal degradeert bij je WiFi; het komt erdoor, maar aangetast. De woorden zijn afgeleid van dezelfde lokalisatie die de machines verbruiken, niet ernaast geschreven, zodat de zin en het record niet uit elkaar kunnen drijven.",
+   "ja": "局在化は機械の事実です。その経路の持ち主である人は機械の事実を読みません。その人が読むのは、あるいは読めないのは、一つの文です。プロトコルの最後のレンダリング段階は、局在化を平易な言葉に変えます。持ち主が自分の経路について使う言葉で、下に証拠を添えて。リファレンス実装からの定番の例：信号はあなたのWiFiで死につつあり、それより先のすべては、決して届かない信号を待っています。劣化にはそれ自体の文があります：信号はあなたのWiFiで劣化しています。通過はしますが、損なわれています。言葉は、機械が消費するのと同じ局在化から導出され、その横に書かれるのではありません。だから文と記録が離れていくことはありません。"
+  },
+  {
+   "en": "The exoneration form",
+   "mr": "Doshmukti cha form",
+   "es": "El formulario de exoneración",
+   "fr": "Le formulaire d'exonération",
+   "it": "Il modulo di esonero",
+   "nl": "Het vrijpleitingsformulier",
+   "ja": "潔白証明の形式"
+  },
+  {
+   "en": "Half of attribution is blame correctly placed; the other half is blame correctly lifted. When the localization classifies as a topology artifact, the report says the segment is fine, and names the watching pattern as the failure. A work read on the wrong surface renders as: the segment is fine; the work was read on the wrong surface, and stood on another surface the whole time. A probe's false death renders as: the segment is fine; a weaker report said it was down, and its own record replays clean. Exoneration is a first-class output of the protocol, not a courtesy: a system that can accuse a segment from the record must be able to clear it from the same record, in the same words, or its accusations are worth nothing.",
+   "mr": "Shreyacha ardha bhag mhanje dosh barobar thikani thevne; dusra ardha bhag mhanje dosh barobar uchalne. Jevha localization topology artifact mhanun vargikrut hote, tevha report sangto ki segment changla ahe, ani watching pattern la apayash mhanun nav deto. Chukichya surface var vachlele kam ase render hote: segment changla ahe; kam chukichya surface var vachle gele, ani te sampurn vel dusrya surface var ubhe hote. Probe cha khota mrutyu ase render hote: segment changla ahe; ek kamkuvat report ne sangitle hote ki to khali ahe, ani tyacha swatacha record swachh replay hoto. Doshmukti ha protocol cha pratham darjacha output ahe, saajjanaya nahi: ji system record varun segment var aarop karu shakate, tila tyach record varun, tyach shabdat to nirdosh hi tharavta ale pahije, nahitar tichya aaropanna kahich kimmat nahi.",
+   "es": "La mitad de la atribución es la culpa correctamente colocada; la otra mitad es la culpa correctamente levantada. Cuando la localización se clasifica como un artefacto de topología, el informe dice que el segmento está bien, y nombra el patrón de observación como el fallo. Un trabajo leído en la superficie equivocada se representa así: el segmento está bien; el trabajo se leyó en la superficie equivocada, y estuvo todo el tiempo en otra superficie. La muerte falsa de una sonda se representa así: el segmento está bien; un informe más débil dijo que estaba caído, y su propio registro se reproduce limpio. La exoneración es un resultado de primera clase del protocolo, no una cortesía: un sistema que puede acusar a un segmento desde el registro debe poder absolverlo desde el mismo registro, en las mismas palabras, o sus acusaciones no valen nada.",
+   "fr": "La moitié de l'attribution, c'est le blâme correctement placé ; l'autre moitié, c'est le blâme correctement levé. Lorsque la localisation se classe comme un artefact de topologie, le rapport dit que le segment va bien, et nomme le motif d'observation comme la défaillance. Un travail lu sur la mauvaise surface se rend ainsi : le segment va bien ; le travail a été lu sur la mauvaise surface, et il se trouvait sur une autre surface tout ce temps. La fausse mort d'une sonde se rend ainsi : le segment va bien ; un rapport plus faible a dit qu'il était tombé, et son propre registre se rejoue sans faute. L'exonération est une sortie de première classe du protocole, pas une courtoisie : un système qui peut accuser un segment à partir du registre doit pouvoir le disculper à partir du même registre, dans les mêmes mots, sinon ses accusations ne valent rien.",
+   "it": "Metà dell'attribuzione è la colpa collocata correttamente; l'altra metà è la colpa tolta correttamente. Quando la localizzazione si classifica come un artefatto di topologia, il rapporto dice che il segmento sta bene, e nomina il modello di osservazione come il guasto. Un lavoro letto sulla superficie sbagliata si rende così: il segmento sta bene; il lavoro è stato letto sulla superficie sbagliata, ed è stato su un'altra superficie per tutto il tempo. La falsa morte di una sonda si rende così: il segmento sta bene; un rapporto più debole ha detto che era giù, e il suo stesso registro si riproduce pulito. L'esonero è un output di prima classe del protocollo, non una cortesia: un sistema che può accusare un segmento dal registro deve poterlo scagionare dallo stesso registro, con le stesse parole, o le sue accuse non valgono nulla.",
+   "nl": "De helft van toeschrijving is schuld correct geplaatst; de andere helft is schuld correct opgeheven. Wanneer de lokalisatie classificeert als een topologie-artefact, zegt het rapport dat het segment in orde is, en noemt het kijkpatroon als de mislukking. Een werk dat op het verkeerde oppervlak is gelezen, wordt zo weergegeven: het segment is in orde; het werk werd op het verkeerde oppervlak gelezen, en stond de hele tijd op een ander oppervlak. De valse dood van een probe wordt zo weergegeven: het segment is in orde; een zwakker rapport zei dat het neer was, en zijn eigen record speelt schoon opnieuw af. Vrijpleiting is een eersteklas output van het protocol, geen beleefdheid: een systeem dat een segment uit het record kan beschuldigen, moet het uit hetzelfde record, in dezelfde woorden, kunnen vrijpleiten, of zijn beschuldigingen zijn niets waard.",
+   "ja": "帰属の半分は、正しく置かれた非難であり、もう半分は、正しく取り除かれた非難です。局在化がトポロジーのアーティファクトとして分類されるとき、レポートはセグメントは問題ないと言い、観察パターンを障害として名指します。間違った表面で読まれた作業はこうレンダリングされます：セグメントは問題ありません。作業は間違った表面で読まれ、ずっと別の表面に立っていました。プローブの偽の死はこうレンダリングされます：セグメントは問題ありません。より弱いレポートがダウンしていると言いましたが、その自身の記録はきれいに再生されます。免責はプロトコルの一級の出力であり、礼儀ではありません。記録からセグメントを告発できるシステムは、同じ記録から、同じ言葉で、その潔白を証明できなければならず、そうでなければその告発には何の価値もありません。"
+  },
+  {
+   "en": "The corpus is the comparison set",
+   "mr": "Corpus mhanje tulana sanch",
+   "es": "El corpus es el conjunto de comparación",
+   "fr": "Le corpus est l'ensemble de comparaison",
+   "it": "Il corpus è l'insieme di confronto",
+   "nl": "Het corpus is de vergelijkingsset",
+   "ja": "コーパスは比較セットです"
+  },
+  {
+   "en": "Every observation lands in the corpus whether it flatters the path or not, and the corpus is kept by design as more than a log. Accumulated transmission-failure data, across paths and media, is the comparison set for the question the ecosystem exists to ask: how performance varies between state-transition topologies and traditional-runtime networks, which manufacture a recognizable share of their failures at their own seams, in their watching patterns. The artifact classifications in the corpus are that share, counted. A network that deletes its false alarms can never make the comparison; this one receipts them.",
+   "mr": "Pratyek nirikshan corpus madhe padte, te margala changle dakhavo kinva nako, ani corpus design ne log peksha jaast mhanun thevla jato. Marganvar ani madhyamanvar sathlela transmission-apayash data, ecosystem jya prashna vicharnyasathi astitvat ahe tyasathi tulana sanch ahe: state-transition topologies ani traditional-runtime networks madhe kamgiri kashi badalte, je network tyanchya swatachya shivnivar, tyanchya watching patterns madhe, tyanchya apayashancha olakhnyajoga hissa tayar kartat. Corpus madhle artifact vargikaran mhanje to hissa, mojun. Je network tyache khote alarm delete karte te kadhich hi tulana karu shakat nahi; he network tyanchya pavtya dete.",
+   "es": "Cada observación llega al corpus, favorezca o no al camino, y el corpus se conserva por diseño como más que un registro. Los datos acumulados de fallos de transmisión, a través de caminos y medios, son el conjunto de comparación para la pregunta que el ecosistema existe para hacer: cómo varía el rendimiento entre las topologías de transición de estado y las redes de tiempo de ejecución tradicional, que fabrican una parte reconocible de sus fallos en sus propias costuras, en sus patrones de observación. Las clasificaciones de artefactos en el corpus son esa parte, contada. Una red que elimina sus falsas alarmas nunca puede hacer la comparación; esta las registra con recibo.",
+   "fr": "Chaque observation atterrit dans le corpus, qu'elle flatte le chemin ou non, et le corpus est gardé par conception comme plus qu'un journal. Les données accumulées d'échecs de transmission, à travers les chemins et les médias, sont l'ensemble de comparaison pour la question que l'écosystème existe pour poser : comment la performance varie entre les topologies à transition d'état et les réseaux à exécution traditionnelle, qui fabriquent une part reconnaissable de leurs échecs à leurs propres coutures, dans leurs motifs d'observation. Les classifications d'artefacts dans le corpus sont cette part, comptée. Un réseau qui supprime ses fausses alarmes ne peut jamais faire la comparaison ; celui-ci les consigne par reçu.",
+   "it": "Ogni osservazione arriva nel corpus, che lusinghi il percorso o no, e il corpus è tenuto per progetto come più di un registro. I dati accumulati sui guasti di trasmissione, attraverso percorsi e media, sono l'insieme di confronto per la domanda che l'ecosistema esiste per porre: come varia la prestazione tra topologie a transizione di stato e reti a runtime tradizionale, che fabbricano una quota riconoscibile dei loro guasti alle proprie cuciture, nei loro modelli di osservazione. Le classificazioni di artefatti nel corpus sono quella quota, contata. Una rete che cancella i suoi falsi allarmi non può mai fare il confronto; questa li registra con ricevuta.",
+   "nl": "Elke observatie landt in het corpus, of zij het pad nu vleit of niet, en het corpus wordt naar ontwerp bewaard als meer dan een logboek. Verzamelde gegevens over transmissiefalen, over paden en media heen, zijn de vergelijkingsset voor de vraag die het ecosysteem bestaat om te stellen: hoe prestaties variëren tussen state-transition-topologieën en traditionele-runtime-netwerken, die een herkenbaar deel van hun mislukkingen vervaardigen aan hun eigen naden, in hun kijkpatronen. De artefactclassificaties in het corpus zijn dat deel, geteld. Een netwerk dat zijn valse alarmen verwijdert, kan de vergelijking nooit maken; dit netwerk geeft er ontvangstbewijzen voor.",
+   "ja": "すべての観測は、経路にとって都合が良いかどうかに関わらずコーパスに収まり、コーパスは設計上、単なるログ以上のものとして保持されます。経路とメディアを横断して蓄積された伝送障害データは、エコシステムが問うために存在する問いに対する比較セットです。状態遷移トポロジーと従来型ランタイムネットワークの間で性能がどう変わるか。後者は、自らの継ぎ目で、自らの観察パターンの中で、認識できる割合の障害を自ら作り出します。コーパス内のアーティファクト分類は、その割合を数えたものです。誤報を削除するネットワークは決して比較を行うことができません。このネットワークはそれらに領収書を発行します。"
+  },
+  {
+   "en": "The conjunction with the ratings",
+   "mr": "Ratings sobatchi jodani",
+   "es": "La conjunción con las calificaciones",
+   "fr": "La conjonction avec les évaluations",
+   "it": "La congiunzione con le valutazioni",
+   "nl": "De samenvoeging met de beoordelingen",
+   "ja": "評価との結合"
+  },
+  {
+   "en": "The chamber's lane ratings consume the signal map directly. A performance row, the receipted record of a lane's discharged work, carries the signal measure of the path the work traveled. Work performed downstream of a loss folds into the ratings visibly and is not graded against the performer: the row stands, its path state stands beside it, and the fold reads both. Routing can likewise avoid a degraded segment instead of condemning a good lane for a dying path. The ratings lesson in this set teaches the fold itself; the conjunction is the join this lesson exists to name.",
+   "mr": "Chamber che lane ratings signal map thet vapartat. Performance row, mhanje lane chya discharge kelelya kamacha pavati asalela record, kamane pravas kelelya margache signal map gheun jate. Loss chya downstream kelele kam ratings madhe dista yeyil ase fold hote ani te kam karnaryachya virodhat grade kele jat nahi: row ubhi rahate, tichi margachi sthiti tichya shejari ubhi rahate, ani fold donhi vachto. Routing tasech degrade jhalela segment talu shakto, marnarya margasathi changlya lane la doshi tharavnyaivaji. Ya sanchatil ratings paath fold swataha shikavto; sangam mhanje ha paath jya jodanila nav denyasathi astitvat ahe ti jodani.",
+   "es": "Las calificaciones de carriles de la cámara consumen directamente el mapa de señales. Una fila de rendimiento, el registro con recibo del trabajo descargado de un carril, lleva la medida de señal del camino que recorrió el trabajo. El trabajo realizado aguas abajo de una pérdida se pliega en las calificaciones de forma visible y no se califica en contra del ejecutante: la fila permanece, el estado de su camino permanece junto a ella, y el pliegue lee ambos. El enrutamiento también puede evitar un segmento degradado en lugar de condenar un buen carril por un camino moribundo. La lección de calificaciones de este conjunto enseña el pliegue mismo; la conjunción es la unión que esta lección existe para nombrar.",
+   "fr": "Les évaluations des voies de la chambre consomment directement la carte des signaux. Une ligne de performance, le registre consigné du travail déchargé d'une voie, porte la mesure de signal du chemin que le travail a parcouru. Le travail effectué en aval d'une perte se replie dans les évaluations de façon visible et n'est pas noté contre l'exécutant : la ligne tient, l'état de son chemin tient à côté d'elle, et le pli lit les deux. Le routage peut de même éviter un segment dégradé au lieu de condamner une bonne voie pour un chemin mourant. La leçon d'évaluations de cet ensemble enseigne le pli lui-même ; la conjonction est la jointure que cette leçon existe pour nommer.",
+   "it": "Le valutazioni delle corsie della camera consumano direttamente la mappa dei segnali. Una riga di prestazione, il registro con ricevuta del lavoro scaricato di una corsia, porta la misura del segnale del percorso che il lavoro ha viaggiato. Il lavoro svolto a valle di una perdita si piega nelle valutazioni in modo visibile e non viene valutato contro l'esecutore: la riga sta, lo stato del suo percorso sta accanto ad essa, e la piega legge entrambi. L'instradamento può allo stesso modo evitare un segmento degradato invece di condannare una buona corsia per un percorso morente. La lezione sulle valutazioni in questo insieme insegna la piega stessa; la congiunzione è la giunzione che questa lezione esiste per nominare.",
+   "nl": "De lane-beoordelingen van de kamer verbruiken de signaalkaart rechtstreeks. Een prestatierij, het van een ontvangstbewijs voorziene record van het ontladen werk van een lane, draagt de signaalmaat van het pad dat het werk aflegde. Werk dat stroomafwaarts van een verlies is verricht, vouwt zichtbaar in de beoordelingen en wordt niet tegen de uitvoerder beoordeeld: de rij staat, de padtoestand staat ernaast, en de vouw leest beide. Routering kan evenzo een gedegradeerd segment vermijden in plaats van een goede lane te veroordelen voor een stervend pad. De beoordelingsles in deze set leert de vouw zelf; de samenvoeging is de verbinding die deze les bestaat om te benoemen.",
+   "ja": "チャンバーのレーン評価は信号マップを直接消費します。パフォーマンス行、つまりレーンの完了した作業の領収済み記録は、作業が通った経路の信号測定値を保持します。損失の下流で行われた作業は、評価の中に目に見える形で折り込まれ、実行者に対して採点されることはありません。行は立ち、その経路の状態はその横に立ち、折り込みは両方を読みます。同様に、ルーティングは、死につつある経路のせいで良いレーンを非難する代わりに、劣化したセグメントを回避できます。このセットの評価レッスンは折り込み自体を教えます。結合とは、このレッスンが名付けるために存在する接合のことです。"
+  },
+  {
+   "en": "The display derivation",
+   "mr": "Display chi vyutpatti",
+   "es": "La derivación de la visualización",
+   "fr": "La dérivation de l'affichage",
+   "it": "La derivazione della visualizzazione",
+   "nl": "De weergave-afleiding",
+   "ja": "表示の導出"
+  },
+  {
+   "en": "The ratings display derives its bars from the same measure, under two rules. Each row's bar presents verified signal performance floored at 50 percent: the floor is the bottom of the scale, and performance maps from the floor to 100 percent on a square curve, so slight drops show more at the top end, where they are news, than at the bottom. A second bar, a margin spanning all rows, presents the degradation not attributed to any lane: 100 minus the best lane's signal measure, the best path proving what the shared environment allowed. What every lane suffered together shows as weather; what one lane suffered alone shows on its row. The derivation was exercised 17 of 17 at its landing, and the pixels ride the presentation surface as its receipt.",
+   "mr": "Ratings display tyache bar tyach mapapasun kadhto, don niyamankhali. Pratyek row cha bar 50 percent var floor keleli padtalleli signal kamgiri dakhavto: floor mhanje scale cha tal, ani kamgiri floor pasun 100 percent paryant square curve var map hote, tyamule varchya tokala, jithe te batmi ahe, lahan ghat jaast diste talakade peksha. Dusra bar, saglya row var pasarlela margin, konatyahi lane la shrey na dileli degradation dakhavto: 100 minus sarvottam lane che signal map, sarvottam marg samayik vatavaranane kay parvanagi dili te siddha karto. Saglya lane ni ekatra je soosle te havaaman mhanun diste; ek lane ne ektyane je soosle te tichya row var diste. Vyutpatti tichya landing var 17 of 17 chalavli geli, ani pixels presentation surface var tichi pavati mhanun pravas kartat.",
+   "es": "La visualización de calificaciones deriva sus barras de la misma medida, bajo dos reglas. La barra de cada fila presenta el rendimiento de señal verificado con un suelo en 50 percent: el suelo es la parte inferior de la escala, y el rendimiento se mapea desde el suelo hasta 100 percent en una curva cuadrada, de modo que las caídas leves se muestran más en el extremo superior, donde son noticia, que en el inferior. Una segunda barra, un margen que abarca todas las filas, presenta la degradación no atribuida a ningún carril: 100 menos la medida de señal del mejor carril, y el mejor camino prueba lo que el entorno compartido permitió. Lo que cada carril sufrió junto se muestra como clima; lo que un carril sufrió solo se muestra en su fila. La derivación se ejercitó 17 of 17 en su aterrizaje, y los píxeles viajan en la superficie de presentación como su recibo.",
+   "fr": "L'affichage des évaluations dérive ses barres de la même mesure, selon deux règles. La barre de chaque ligne présente la performance de signal vérifiée planchée à 50 percent : le plancher est le bas de l'échelle, et la performance se mappe du plancher à 100 percent sur une courbe carrée, de sorte que les légères baisses se voient plus à l'extrémité supérieure, où elles sont une nouvelle, qu'à l'extrémité inférieure. Une seconde barre, une marge couvrant toutes les lignes, présente la dégradation non attribuée à aucune voie : 100 moins la mesure de signal de la meilleure voie, le meilleur chemin prouvant ce que l'environnement partagé a permis. Ce que chaque voie a souffert ensemble se montre comme la météo ; ce qu'une voie a souffert seule se montre sur sa ligne. La dérivation a été exercée 17 of 17 à son atterrissage, et les pixels voyagent sur la surface de présentation comme son reçu.",
+   "it": "La visualizzazione delle valutazioni deriva le sue barre dalla stessa misura, secondo due regole. La barra di ogni riga presenta la prestazione del segnale verificata con un fondo a 50 percent: il fondo è la parte inferiore della scala, e la prestazione si mappa dal fondo a 100 percent su una curva quadrata, così le lievi cadute si mostrano di più all'estremità superiore, dove sono una notizia, che a quella inferiore. Una seconda barra, un margine che copre tutte le righe, presenta la degradazione non attribuita ad alcuna corsia: 100 meno la misura del segnale della corsia migliore, con il percorso migliore che prova ciò che l'ambiente condiviso ha permesso. Ciò che ogni corsia ha sofferto insieme si mostra come meteo; ciò che una corsia ha sofferto da sola si mostra sulla sua riga. La derivazione è stata esercitata 17 of 17 al suo atterraggio, e i pixel viaggiano sulla superficie di presentazione come la sua ricevuta.",
+   "nl": "De beoordelingsweergave leidt haar balken af van dezelfde maat, onder twee regels. De balk van elke rij toont geverifieerde signaalprestaties met een vloer op 50 percent: de vloer is de onderkant van de schaal, en prestaties worden van de vloer tot 100 percent afgebeeld op een kwadratische curve, zodat lichte dalingen meer zichtbaar zijn aan de bovenkant, waar ze nieuws zijn, dan aan de onderkant. Een tweede balk, een marge die alle rijen overspant, toont de degradatie die aan geen enkele lane wordt toegeschreven: 100 min de signaalmaat van de beste lane, waarbij het beste pad bewijst wat de gedeelde omgeving toestond. Wat elke lane samen leed, toont zich als weer; wat één lane alleen leed, toont zich op haar rij. De afleiding werd bij haar landing 17 of 17 uitgevoerd, en de pixels rijden op het presentatieoppervlak als haar ontvangstbewijs.",
+   "ja": "評価表示は、2つの規則の下で、同じ測定値からそのバーを導出します。各行のバーは、50 percentを下限とする検証済みの信号性能を示します。下限はスケールの底であり、性能は下限から100 percentまで二乗曲線でマッピングされるため、わずかな低下は、下部よりも、上部、つまりニュースとなる場所でより大きく見えます。2つ目のバーは、すべての行にわたる余白であり、どのレーンにも帰属しない劣化を示します。100から最良のレーンの信号測定値を引いたもので、最良の経路が共有環境が許したものを証明します。すべてのレーンが一緒に被ったことは天候として現れ、1つのレーンが単独で被ったことはその行に現れます。導出はその着地時に17 of 17実行され、ピクセルはその領収書としてプレゼンテーション表面に乗ります。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "Write the report for a failure on a path you own, in your own words for your own path, in at most two sentences: where the signal died, and what everything past it is doing. Then write the exoneration for a segment you have blamed for a failure that turned out to be in the watching. If the second sentence is harder to write than the first, that is the exercise: most operations cultures have a vocabulary for accusation and none for clearance, and the record keeps both or neither.",
+   "mr": "Tumchya malkichya margavaril apayashasathi report liha, tumchya swatachya margasathi tumchya swatachya shabdat, jastit jaast don vaakyanmadhye: signal kuthe mela, ani tyachya pudhche sagle kay karat ahe. Mag jya segment la tumhi ek apayashasathi dosh dila hota je shevti watching madhe nighale, tyasathi doshmukti liha. Dusre vaakya pahilya peksha lihayala kathin asel tar toch ha sarav ahe: bahutek operations sanskrutin kadey aaropasathi shabdasanchay ahe ani nirdosh tharavnyasathi ekhi nahi, ani record donhi thevto kinva ekhi thevat nahi.",
+   "es": "Escribe el informe de un fallo en un camino que posees, con tus propias palabras para tu propio camino, en como máximo dos frases: dónde murió la señal, y qué está haciendo todo lo que está más allá. Luego escribe la exoneración de un segmento al que has culpado de un fallo que resultó estar en la observación. Si la segunda frase es más difícil de escribir que la primera, ese es el ejercicio: la mayoría de las culturas de operaciones tienen un vocabulario para la acusación y ninguno para la absolución, y el registro guarda ambos o ninguno.",
+   "fr": "Écris le rapport d'une défaillance sur un chemin que tu possèdes, avec tes propres mots pour ton propre chemin, en deux phrases au maximum : où le signal est mort, et ce que fait tout ce qui est au-delà. Écris ensuite l'exonération d'un segment que tu as blâmé pour une défaillance qui s'est révélée être dans l'observation. Si la deuxième phrase est plus difficile à écrire que la première, c'est là l'exercice : la plupart des cultures d'opérations ont un vocabulaire pour l'accusation et aucun pour la disculpation, et le registre garde les deux ou aucun.",
+   "it": "Scrivi il rapporto per un guasto su un percorso che possiedi, con parole tue per il tuo percorso, in al massimo due frasi: dove è morto il segnale, e che cosa sta facendo tutto ciò che sta oltre. Poi scrivi l'esonero per un segmento che hai incolpato di un guasto che si è rivelato essere nell'osservazione. Se la seconda frase è più difficile da scrivere della prima, quello è l'esercizio: la maggior parte delle culture operative ha un vocabolario per l'accusa e nessuno per lo scagionamento, e il registro conserva entrambi o nessuno.",
+   "nl": "Schrijf het rapport voor een mislukking op een pad dat je bezit, in je eigen woorden voor je eigen pad, in hoogstens twee zinnen: waar het signaal stierf, en wat alles daar voorbij doet. Schrijf daarna de vrijpleiting voor een segment dat je de schuld hebt gegeven van een mislukking die in het kijken bleek te zitten. Als de tweede zin moeilijker te schrijven is dan de eerste, is dat de oefening: de meeste operationele culturen hebben een woordenschat voor beschuldiging en geen voor vrijpleiting, en het record bewaart beide of geen van beide.",
+   "ja": "あなたが所有する経路での障害について、自分の経路のために自分の言葉で、最大で2文でレポートを書いてください。信号がどこで死んだか、そしてそれより先のすべてが何をしているか。次に、観察の中にあることが判明した障害についてあなたが非難したセグメントの免責を書いてください。2つ目の文が1つ目より書きにくいなら、それが演習です。ほとんどの運用文化には告発のための語彙はありますが、潔白証明のための語彙はなく、記録は両方を保持するか、どちらも保持しません。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "The pair at this integration is the sentence and the localization under it. The plain-words report carries its evidence line, the class, the references, the observation, its time, so the sentence can be unfolded back into the derivation that produced it. Plain words are the rendering, never a replacement for the record they render.",
+   "mr": "Ya integration var jodi mhanje vaakya ani tyachya khalil localization. Sadhya shabdatil report tyachi purava ola, varg, sandarbha, nirikshan, tichi vel gheun jato, jenekarun vaakya te tayar kelelya vyutpattimadhye parat ughadta yeil. Sadhye shabd mhanje rendering, te jya record che rendering kartat tyachi jaga te kadhich ghet nahit.",
+   "es": "El par en esta integración es la frase y la localización bajo ella. El informe en palabras sencillas lleva su línea de evidencia, la clase, las referencias, la observación, su hora, para que la frase pueda desplegarse de nuevo en la derivación que la produjo. Las palabras sencillas son la representación, nunca un reemplazo del registro que representan.",
+   "fr": "La paire à cette intégration est la phrase et la localisation sous elle. Le rapport en mots simples porte sa ligne de preuve, la classe, les références, l'observation, son heure, afin que la phrase puisse se redéployer dans la dérivation qui l'a produite. Les mots simples sont le rendu, jamais un remplacement du registre qu'ils rendent.",
+   "it": "La coppia a questa integrazione è la frase e la localizzazione sotto di essa. Il rapporto in parole semplici porta la sua linea di prova, la classe, i riferimenti, l'osservazione, il suo orario, così che la frase possa essere dispiegata di nuovo nella derivazione che l'ha prodotta. Le parole semplici sono la rappresentazione, mai un sostituto del registro che rappresentano.",
+   "nl": "Het paar bij deze integratie is de zin en de lokalisatie eronder. Het rapport in gewone woorden draagt zijn bewijsregel, de klasse, de verwijzingen, de observatie, haar tijd, zodat de zin kan worden opengevouwen terug in de afleiding die haar voortbracht. Gewone woorden zijn de weergave, nooit een vervanging voor het record dat zij weergeven.",
+   "ja": "この統合におけるペアは、文とその下にある局在化です。平易な言葉のレポートは、その証拠行、クラス、参照、観測、その時刻を保持し、文を、それを生み出した導出へと再び展開できるようにします。平易な言葉はレンダリングであり、それがレンダリングする記録の代わりになることは決してありません。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: a failure can be attributed, and a segment exonerated, in the owner's own terms, from the same derivation the machines grade by, and the display of a performer's standing can separate the performer's weather from the performer's work. What it does not prove: that the owner will act on the sentence. Attribution ends at an honest report. The repair is the owner's, on their own path, and the protocol's claim stops at the accuracy of the map.",
+   "mr": "Te kay siddha karta: ek apayash shrey deta yete, ani ek segment nirdosh tharavta yete, malakachya swatachya shabdat, machine jya vyutpattine grade kartat tyach vyutpattipasun, ani kam karnaryachya sthitiche display kam karnaryachya havaamanala kam karnaryachya kamapasun vegle karu shakto. Te kay siddha karat nahi: malak tya vaakyavar kruti karel. Shrey denyache kam pramanik report var sampte. Durusti malkachi ahe, tyachya swatachya margavar, ani protocol cha daava nakashachya achooktevar thambto.",
+   "es": "Lo que prueba: un fallo puede atribuirse, y un segmento exonerarse, en los propios términos del propietario, desde la misma derivación con la que las máquinas califican, y la visualización de la posición de un ejecutante puede separar el clima del ejecutante de su trabajo. Lo que no prueba: que el propietario actuará según la frase. La atribución termina en un informe honesto. La reparación es del propietario, en su propio camino, y la afirmación del protocolo se detiene en la exactitud del mapa.",
+   "fr": "Ce qu'elle prouve : une défaillance peut être attribuée, et un segment exonéré, dans les propres termes du propriétaire, à partir de la même dérivation selon laquelle les machines notent, et l'affichage de la position d'un exécutant peut séparer la météo de l'exécutant de son travail. Ce qu'elle ne prouve pas : que le propriétaire agira selon la phrase. L'attribution se termine par un rapport honnête. La réparation appartient au propriétaire, sur son propre chemin, et l'affirmation du protocole s'arrête à l'exactitude de la carte.",
+   "it": "Cosa prova: un guasto può essere attribuito, e un segmento esonerato, nei termini propri del proprietario, dalla stessa derivazione con cui le macchine valutano, e la visualizzazione della posizione di un esecutore può separare il meteo dell'esecutore dal suo lavoro. Cosa non prova: che il proprietario agirà in base alla frase. L'attribuzione termina con un rapporto onesto. La riparazione è del proprietario, sul suo percorso, e l'affermazione del protocollo si ferma all'accuratezza della mappa.",
+   "nl": "Wat het bewijst: een mislukking kan worden toegeschreven, en een segment kan worden vrijgepleit, in de eigen termen van de eigenaar, uit dezelfde afleiding waarmee de machines beoordelen, en de weergave van de positie van een uitvoerder kan het weer van de uitvoerder scheiden van het werk van de uitvoerder. Wat het niet bewijst: dat de eigenaar naar de zin zal handelen. Toeschrijving eindigt bij een eerlijk rapport. De reparatie is van de eigenaar, op zijn eigen pad, en de claim van het protocol stopt bij de nauwkeurigheid van de kaart.",
+   "ja": "何を証明するか：障害を帰属させ、セグメントを免責することが、持ち主自身の言葉で、機械が採点するのと同じ導出からでき、実行者の地位の表示は、実行者の天候を実行者の作業から分離できます。何を証明しないか：持ち主がその文に基づいて行動すること。帰属は正直なレポートで終わります。修理は持ち主のもので、持ち主自身の経路上で行われ、プロトコルの主張は地図の正確さで止まります。"
+  },
+  {
+   "en": "The Ratings lesson",
+   "mr": "Ratings paath",
+   "es": "La lección de calificaciones",
+   "fr": "La leçon d'évaluations",
+   "it": "La lezione sulle valutazioni",
+   "nl": "De beoordelingsles",
+   "ja": "評価のレッスン"
+  },
+  {
+   "en": "Back to StegNeuro",
+   "mr": "StegNeuro kade parat",
+   "es": "Volver a StegNeuro",
+   "fr": "Retour à StegNeuro",
+   "it": "Torna a StegNeuro",
+   "nl": "Terug naar StegNeuro",
+   "ja": "StegNeuroに戻る"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "page": "eos-app-demo",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "The EOS App Demo",
+   "mr": "EOS App Demo",
+   "es": "La demostración de la app EOS",
+   "fr": "La démonstration de l'application EOS",
+   "it": "La dimostrazione dell'app EOS",
+   "nl": "De EOS-appdemo",
+   "ja": "EOSアプリのデモ"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "The rounded-out demo carries the connection rule Rigel landed on 2026-12-02 and corrected on 2026-12-03: EOS connects externally to any KV or StegWS the user already stands connected to, and handles the business done from within the apps through that connection. It reaches nothing on its own. Connected KVs are cards in EOS's deck.",
+   "mr": "Purn kelela demo Rigel ne 2026-12-02 la land kelela ani 2026-12-03 la durust kelela connection niyam vahato: EOS baherun kontyahi KV kinva StegWS la jodate jyala vaparkarta aadhich jodle ubha ahe, ani tya connection madhun app madhun kelele kam hatalate. Te swatahun kashaparyantahi pohochat nahi. Jodleli KV mhanje EOS chya deck madhil card ahet.",
+   "es": "La demostración completada lleva la regla de conexión que Rigel fijó el 2026-12-02 y corrigió el 2026-12-03: EOS se conecta externamente a cualquier KV o StegWS al que el usuario ya está conectado, y maneja el negocio hecho desde dentro de las apps a través de esa conexión. No alcanza nada por sí misma. Los KV conectados son tarjetas en la baraja de EOS.",
+   "fr": "La démonstration complétée porte la règle de connexion que Rigel a fixée le 2026-12-02 et corrigée le 2026-12-03 : EOS se connecte extérieurement à tout KV ou StegWS auquel l'utilisateur se tient déjà connecté, et traite les affaires faites depuis l'intérieur des applications à travers cette connexion. Elle n'atteint rien par elle-même. Les KV connectés sont des cartes dans le jeu de EOS.",
+   "it": "La dimostrazione completata porta la regola di connessione che Rigel ha fissato il 2026-12-02 e corretto il 2026-12-03: EOS si connette esternamente a qualsiasi KV o StegWS a cui l'utente è già connesso, e gestisce gli affari fatti dall'interno delle app attraverso quella connessione. Non raggiunge nulla da sola. I KV connessi sono carte nel mazzo di EOS.",
+   "nl": "De uitgebouwde demo draagt de verbindingsregel die Rigel op 2026-12-02 landde en op 2026-12-03 corrigeerde: EOS verbindt extern met elke KV of StegWS waarmee de gebruiker al verbonden staat, en handelt de zaken af die van binnen de apps via die verbinding worden gedaan. Zij bereikt niets op zichzelf. Verbonden KV's zijn kaarten in het deck van EOS.",
+   "ja": "完成したデモは、Rigelが2026-12-02に定め、2026-12-03に修正した接続ルールを担います。EOSは、ユーザーがすでにつながっている任意のKVまたはStegWSに外部接続し、その接続を通じてアプリ内から行われる業務を処理します。それは単独では何にも到達しません。接続されたKVは、EOSのデッキの中のカードです。"
+  },
+  {
+   "en": "Inside that boundary, the demo's acts are conversational: a friend's name in chat opens their Projection card, and several cards can open from one chat message, exactly as in the KV app. The deck is the user's standing connections, made visible and openable, not a directory of everything that exists.",
+   "mr": "Tya seemechya aat, demo chya kruti sambhashanachya ahet: chat madhe mitrache nav tyanche Projection card ughadte, ani ekach chat sandeshatun anek card ughadu shaktat, nemke KV app madhe jasa. Deck mhanje vaparkartyachi ubhi asaleli connection, drishyaman ani ughadata yenyajogi keleli, astitvat asalelya saglyanchi directory nahi.",
+   "es": "Dentro de ese límite, los actos de la demostración son conversacionales: el nombre de un amigo en el chat abre su tarjeta Projection, y varias tarjetas pueden abrirse desde un solo mensaje de chat, exactamente como en la app KV. La baraja son las conexiones en pie del usuario, hechas visibles y abribles, no un directorio de todo lo que existe.",
+   "fr": "À l'intérieur de cette limite, les actes de la démonstration sont conversationnels : le nom d'un ami dans le chat ouvre sa carte Projection, et plusieurs cartes peuvent s'ouvrir depuis un seul message de chat, exactement comme dans l'application KV. Le jeu est l'ensemble des connexions debout de l'utilisateur, rendues visibles et ouvrables, pas un répertoire de tout ce qui existe.",
+   "it": "Dentro quel confine, gli atti della dimostrazione sono conversazionali: il nome di un amico nella chat apre la sua carta Projection, e diverse carte possono aprirsi da un solo messaggio di chat, esattamente come nell'app KV. Il mazzo sono le connessioni in piedi dell'utente, rese visibili e apribili, non un elenco di tutto ciò che esiste.",
+   "nl": "Binnen die grens zijn de handelingen van de demo conversatiegericht: de naam van een vriend in de chat opent diens Projection-kaart, en meerdere kaarten kunnen openen vanuit één chatbericht, precies zoals in de KV-app. Het deck is de staande verbindingen van de gebruiker, zichtbaar en openbaar gemaakt, geen directory van alles wat bestaat.",
+   "ja": "その境界の内側では、デモの行為は会話的です。チャットの中の友人の名前は、その人のProjectionカードを開き、1つのチャットメッセージから複数のカードが開くことができます。ちょうどKVアプリと同じです。デッキはユーザーの立っている接続であり、見えて開けるようにされたもので、存在するすべてのもののディレクトリではありません。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "The exercise connects EOS to KVs the user already stands connected to, opens cards from names in chat, including several from one message, and checks the boundary: a KV the user does not stand connected to does not appear in the deck and cannot be opened. The student's check is the absence: it is the scope rule working.",
+   "mr": "Ha sarav EOS la vaparkarta aadhich jodle ubha asalelya KV la jodato, chat madhil navanvarun card ughadato, eka sandeshatun anekansah, ani seema tapasto: jya KV la vaparkarta jodle ubha nahi te deck madhe disat nahi ani ughadata yet nahi. Vidyarthyachi tapasani mhanje anupasthiti: ha vyapti niyam kam karat ahe.",
+   "es": "El ejercicio conecta EOS a KV a los que el usuario ya está conectado, abre tarjetas desde nombres en el chat, incluidas varias desde un solo mensaje, y comprueba el límite: un KV al que el usuario no está conectado no aparece en la baraja y no puede abrirse. La comprobación del estudiante es la ausencia: es la regla de alcance funcionando.",
+   "fr": "L'exercice connecte EOS à des KV auxquels l'utilisateur se tient déjà connecté, ouvre des cartes depuis des noms dans le chat, y compris plusieurs depuis un seul message, et vérifie la limite : un KV auquel l'utilisateur ne se tient pas connecté n'apparaît pas dans le jeu et ne peut pas être ouvert. La vérification de l'étudiant est l'absence : c'est la règle de portée qui fonctionne.",
+   "it": "L'esercizio connette EOS a KV a cui l'utente è già connesso, apre carte dai nomi nella chat, incluse diverse da un solo messaggio, e verifica il confine: un KV a cui l'utente non è connesso non appare nel mazzo e non può essere aperto. La verifica dello studente è l'assenza: è la regola di ambito che funziona.",
+   "nl": "De oefening verbindt EOS met KV's waarmee de gebruiker al verbonden staat, opent kaarten vanuit namen in de chat, waaronder meerdere vanuit één bericht, en controleert de grens: een KV waarmee de gebruiker niet verbonden staat, verschijnt niet in het deck en kan niet worden geopend. De controle van de student is de afwezigheid: dat is de bereikregel aan het werk.",
+   "ja": "この演習は、EOSをユーザーがすでにつながっているKVに接続し、チャットの名前からカードを開き、1つのメッセージから複数を開くことも含み、境界を確認します。ユーザーがつながっていないKVはデッキに現れず、開くことができません。学生の確認は不在です。それは範囲ルールが機能していることです。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "The pair at this integration is the user's standing connection and the card EOS opens from it. The connection stands on the KV's own record; the card is EOS's view of it. EOS can show only what the connection admits, and the pair makes that visible: no connection, no card, no exceptions for fluency.",
+   "mr": "Ya integration var jodi mhanje vaparkartyache ubhe connection ani EOS tyatun ughadte te card. Connection KV chya swatachya record var ubhe ahe; card mhanje EOS cha tyabaddalcha drishtikon. EOS fakt connection je mante tech dakhavu shakate, ani jodi te drishyaman karte: connection nahi, card nahi, asakhalitpanysathi apavaad nahi.",
+   "es": "El par en esta integración es la conexión en pie del usuario y la tarjeta que EOS abre desde ella. La conexión está en el propio registro del KV; la tarjeta es la vista que EOS tiene de ella. EOS puede mostrar solo lo que la conexión admite, y el par hace eso visible: sin conexión, no hay tarjeta, sin excepciones por fluidez.",
+   "fr": "La paire à cette intégration est la connexion debout de l'utilisateur et la carte que EOS ouvre depuis elle. La connexion se tient sur le propre registre du KV ; la carte est la vue que EOS en a. EOS ne peut montrer que ce que la connexion admet, et la paire rend cela visible : pas de connexion, pas de carte, aucune exception pour la fluidité.",
+   "it": "La coppia in questa integrazione è la connessione in piedi dell'utente e la carta che EOS apre da essa. La connessione sta sul registro proprio del KV; la carta è la vista che EOS ne ha. EOS può mostrare solo ciò che la connessione ammette, e la coppia lo rende visibile: nessuna connessione, nessuna carta, nessuna eccezione per la fluidità.",
+   "nl": "Het paar bij deze integratie is de staande verbinding van de gebruiker en de kaart die EOS eruit opent. De verbinding staat op het eigen record van de KV; de kaart is de weergave van EOS ervan. EOS kan alleen tonen wat de verbinding toelaat, en het paar maakt dat zichtbaar: geen verbinding, geen kaart, geen uitzonderingen voor vloeiendheid.",
+   "ja": "この統合におけるペアは、ユーザーの立っている接続と、EOSがそこから開くカードです。接続はKV自身の記録の上に立ち、カードはそれに対するEOSのビューです。EOSは接続が認めるものだけを示すことができ、このペアはそれを可視化します。接続なし、カードなし、流暢さのための例外なし、です。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: a query face can work across a user's own connections conversationally without becoming a browser of other people's records. What it does not prove: anything about the KVs it cannot see. The deck's boundary is the lesson.",
+   "mr": "Te kay siddha karta: eka query chehra vaparkartyachya swatachya connection var sambhashanane kam karu shakto, dusryanchya record cha browser na banta. Te kay siddha karat nahi: jya KV te pahu shakat nahi tyabaddal kahihi. Deck chi seema hach paath ahe.",
+   "es": "Lo que prueba: una cara de consulta puede trabajar a través de las propias conexiones de un usuario conversacionalmente sin convertirse en un navegador de los registros de otras personas. Lo que no prueba: nada sobre los KV que no puede ver. El límite de la baraja es la lección.",
+   "fr": "Ce qu'elle prouve : une face de requête peut travailler à travers les propres connexions d'un utilisateur de façon conversationnelle sans devenir un navigateur des registres d'autres personnes. Ce qu'elle ne prouve pas : quoi que ce soit sur les KV qu'elle ne peut pas voir. La limite du jeu est la leçon.",
+   "it": "Cosa prova: una faccia di interrogazione può lavorare attraverso le connessioni proprie di un utente in modo conversazionale senza diventare un navigatore dei registri di altre persone. Cosa non prova: nulla sui KV che non può vedere. Il confine del mazzo è la lezione.",
+   "nl": "Wat het bewijst: een vraaggezicht kan conversatiegericht werken over de eigen verbindingen van een gebruiker heen, zonder een browser te worden van de records van andere mensen. Wat het niet bewijst: iets over de KV's die het niet kan zien. De grens van het deck is de les.",
+   "ja": "証明すること：問い合わせの顔は、他人の記録のブラウザになることなく、ユーザー自身の接続を横断して会話的に作業できます。証明しないこと：それが見られないKVについては何も証明しません。デッキの境界こそがレッスンです。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

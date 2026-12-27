@@ -1,0 +1,484 @@
+{
+ "page": "signing-bench",
+ "title": "Signing Bench — StegLearn Lesson 5",
+ "form": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "StegLearn — Lesson 5: The Signature",
+   "mr": "StegLearn — Lesson 5: Sahi",
+   "es": "StegLearn — Lesson 5: La firma",
+   "fr": "StegLearn — Lesson 5: La signature",
+   "it": "StegLearn — Lesson 5: La firma",
+   "nl": "StegLearn — Lesson 5: De handtekening",
+   "ja": "StegLearn — Lesson 5: 署名"
+  },
+  {
+   "en": "Everything is computed on this device. Nothing is uploaded.",
+   "mr": "Sagla ganana yach device var hote. Kahich upload hot nahi.",
+   "es": "Todo se calcula en este dispositivo. No se sube nada.",
+   "fr": "Tout est calculé sur cet appareil. Rien n'est envoyé.",
+   "it": "Tutto viene calcolato su questo dispositivo. Non viene caricato niente.",
+   "nl": "Alles wordt op dit apparaat berekend. Er wordt niets geüpload.",
+   "ja": "すべてこのデバイス上で計算されます。何もアップロードされません。"
+  },
+  {
+   "en": "A hash, from Lesson 1, binds words to a fingerprint anyone can recompute. A signature does one thing more: it binds those exact words to one key. Anyone holding the public key can check the binding. Only the holder of the private key could have made it. On this page you make a key of your own, sign with it, and test a signature whose claimed key is not the key that signed.",
+   "mr": "Lesson 1 madhla hash shabdana asha fingerprint sobat jodto, jo konihi parat kadhu shakto. Sahi ek gosht ajun karte: ti tech shabd ekach key sobat jodte. Jyachyakade public key aahe, to hi jodani tapasu shakto. Private key jyachyakade aahe, tyanich ti sahi banavli asu shakte. Ya page var tumhi swatachi key banavta, tichyavar sahi karta, ani ashi sahi tapasta jichi sangitleli key hi sahi karnari key nahi.",
+   "es": "Un hash, de la Lesson 1, une unas palabras a una huella que cualquiera puede volver a calcular. Una firma hace una cosa más: une esas palabras exactas a una sola clave. Cualquiera que tenga la clave pública puede comprobar esa unión. Solo quien tiene la clave privada pudo haberla hecho. En esta página creas una clave propia, firmas con ella y pruebas una firma cuya clave declarada no es la clave que firmó.",
+   "fr": "Un hash, de la Lesson 1, lie des mots à une empreinte que n'importe qui peut recalculer. Une signature fait une chose de plus : elle lie ces mots exacts à une seule clé. Toute personne qui détient la clé publique peut vérifier ce lien. Seul le détenteur de la clé privée a pu le créer. Sur cette page, tu crées ta propre clé, tu signes avec elle et tu testes une signature dont la clé déclarée n'est pas celle qui a signé.",
+   "it": "Un hash, dalla Lesson 1, lega le parole a un'impronta che chiunque può ricalcolare. Una firma fa una cosa in più: lega quelle parole esatte a una sola chiave. Chiunque abbia la chiave pubblica può controllare quel legame. Solo chi ha la chiave privata poteva crearlo. In questa pagina crei una chiave tua, firmi con essa e metti alla prova una firma la cui chiave dichiarata non è la chiave che ha firmato.",
+   "nl": "Een hash, uit Lesson 1, bindt woorden aan een vingerafdruk die iedereen opnieuw kan berekenen. Een handtekening doet één ding meer: zij bindt die exacte woorden aan één sleutel. Iedereen met de openbare sleutel kan die binding controleren. Alleen de houder van de privésleutel kan hem hebben gemaakt. Op deze pagina maak je je eigen sleutel, onderteken je ermee, en test je een handtekening waarvan de beweerde sleutel niet de sleutel is die heeft ondertekend.",
+   "ja": "Lesson 1 のハッシュは、言葉を、誰でも再計算できる指紋に結びつけます。署名はそれにもう一つだけ多くを行います。その言葉そのものを、一つの鍵に結びつけるのです。公開鍵を持っている人なら誰でも、その結びつきを確認できます。その署名を作れたのは、秘密鍵の持ち主だけです。このページでは、自分の鍵を作り、それで署名し、署名したと称する鍵が実際には署名した鍵ではない署名を試します。"
+  },
+  {
+   "en": "1 · Your key",
+   "mr": "1 · Tumchi key",
+   "es": "1 · Tu clave",
+   "fr": "1 · Ta clé",
+   "it": "1 · La tua chiave",
+   "nl": "1 · Jouw sleutel",
+   "ja": "1 · あなたの鍵"
+  },
+  {
+   "en": "Your private key is never shown and never leaves this page. When the page closes, the key is gone.",
+   "mr": "Tumchi private key kadhich dakhavli jat nahi, ani he page sodun kadhich jat nahi. Page bandh zala ki key geli.",
+   "es": "Tu clave privada nunca se muestra y nunca sale de esta página. Cuando la página se cierra, la clave desaparece.",
+   "fr": "Ta clé privée n'est jamais affichée et ne quitte jamais cette page. Quand la page se ferme, la clé disparaît.",
+   "it": "La tua chiave privata non viene mai mostrata e non lascia mai questa pagina. Quando la pagina si chiude, la chiave non c'è più.",
+   "nl": "Je privésleutel wordt nooit getoond en verlaat deze pagina nooit. Als de pagina sluit, is de sleutel weg.",
+   "ja": "秘密鍵が表示されることは決してなく、このページの外に出ることも決してありません。ページを閉じると、鍵は消えます。"
+  },
+  {
+   "en": "Make my key",
+   "mr": "Majhi key banva",
+   "es": "Crear mi clave",
+   "fr": "Créer ma clé",
+   "it": "Crea la mia chiave",
+   "nl": "Maak mijn sleutel",
+   "ja": "鍵を作る"
+  },
+  {
+   "en": "No key yet. Everything on this page waits for one.",
+   "mr": "Ajun key nahi. Ya page varchi pratyek gosht eka key chi vaat pahate.",
+   "es": "Todavía no hay clave. Todo en esta página espera una.",
+   "fr": "Pas encore de clé. Tout sur cette page en attend une.",
+   "it": "Ancora nessuna chiave. Tutto in questa pagina ne aspetta una.",
+   "nl": "Nog geen sleutel. Alles op deze pagina wacht op er een.",
+   "ja": "まだ鍵がありません。このページのすべてが、鍵を待っています。"
+  },
+  {
+   "en": "Your public key",
+   "mr": "Tumchi public key",
+   "es": "Tu clave pública",
+   "fr": "Ta clé publique",
+   "it": "La tua chiave pubblica",
+   "nl": "Je openbare sleutel",
+   "ja": "あなたの公開鍵"
+  },
+  {
+   "en": "Make your key and it will stand here. This is the half of the key you can give to anyone.",
+   "mr": "Tumchi key banva, mag ti ithe ubhi rahil. Ha key cha ardha bhag aahe, jo tumhi konalahi deu shakta.",
+   "es": "Crea tu clave y aparecerá aquí. Esta es la mitad de la clave que puedes dar a cualquiera.",
+   "fr": "Crée ta clé et elle apparaîtra ici. C'est la moitié de la clé que tu peux donner à n'importe qui.",
+   "it": "Crea la tua chiave e comparirà qui. È la metà della chiave che puoi dare a chiunque.",
+   "nl": "Maak je sleutel en hij komt hier te staan. Dit is de helft van de sleutel die je aan iedereen kunt geven.",
+   "ja": "鍵を作ると、ここに表示されます。これは、誰にでも渡せる鍵の半分です。"
+  },
+  {
+   "en": "Your key's fingerprint — the SHA-256 of the public key",
+   "mr": "Tumchya key cha fingerprint — public key cha SHA-256",
+   "es": "La huella de tu clave: el SHA-256 de la clave pública",
+   "fr": "L'empreinte de ta clé — le SHA-256 de la clé publique",
+   "it": "L'impronta della tua chiave — lo SHA-256 della chiave pubblica",
+   "nl": "De vingerafdruk van je sleutel — de SHA-256 van de openbare sleutel",
+   "ja": "鍵の指紋 — 公開鍵の SHA-256"
+  },
+  {
+   "en": "No fingerprint yet.",
+   "mr": "Ajun fingerprint nahi.",
+   "es": "Todavía no hay huella.",
+   "fr": "Pas encore d'empreinte.",
+   "it": "Ancora nessuna impronta.",
+   "nl": "Nog geen vingerafdruk.",
+   "ja": "まだ指紋がありません。"
+  },
+  {
+   "en": "Message to sign",
+   "mr": "Sahi karaycha message",
+   "es": "Mensaje para firmar",
+   "fr": "Message à signer",
+   "it": "Messaggio da firmare",
+   "nl": "Bericht om te ondertekenen",
+   "ja": "署名するメッセージ"
+  },
+  {
+   "en": "Sign",
+   "mr": "Sahi kara",
+   "es": "Firmar",
+   "fr": "Signer",
+   "it": "Firma",
+   "nl": "Onderteken",
+   "ja": "署名する"
+  },
+  {
+   "en": "Signature",
+   "mr": "Sahi",
+   "es": "Firma",
+   "fr": "Signature",
+   "it": "Firma",
+   "nl": "Handtekening",
+   "ja": "署名"
+  },
+  {
+   "en": "Nothing signed yet.",
+   "mr": "Ajun sahi keli nahi.",
+   "es": "Todavía no se ha firmado nada.",
+   "fr": "Rien n'a encore été signé.",
+   "it": "Ancora niente firmato.",
+   "nl": "Nog niets ondertekend.",
+   "ja": "まだ何も署名されていません。"
+  },
+  {
+   "en": "2 · Verify",
+   "mr": "2 · Tapasa",
+   "es": "2 · Verificar",
+   "fr": "2 · Vérifier",
+   "it": "2 · Verifica",
+   "nl": "2 · Controleer",
+   "ja": "2 · 検証する"
+  },
+  {
+   "en": "Three things go in: the words, the signature, and the public key to test them against. One word comes out. When you sign above, these fields fill themselves from your own key, message, and signature — then every field stays editable, so you can change a word, or paste someone else's key, and test again.",
+   "mr": "Tin goshti aat jatat: shabd, sahi, ani jyachya viruddha tyanna tapasayche ti public key. Ekach shabd baher yeto. Var sahi kelyavar, hi fields tumchya swatachya key, message ani sahi varun swatahun bharatat — mag pratyek field badalta yete, tyamule tumhi ek shabd badlu shakta, kinva dusryachi key paste karun, parat tapasu shakta.",
+   "es": "Entran tres cosas: las palabras, la firma y la clave pública contra la que probarlas. Sale una sola palabra. Cuando firmas arriba, estos campos se rellenan solos con tu clave, tu mensaje y tu firma; después cada campo sigue siendo editable, así que puedes cambiar una palabra, o pegar la clave de otra persona, y probar de nuevo.",
+   "fr": "Trois choses entrent : les mots, la signature et la clé publique pour les tester. Un seul mot en sort. Quand tu signes ci-dessus, ces champs se remplissent tout seuls avec ta clé, ton message et ta signature — ensuite chaque champ reste modifiable, donc tu peux changer un mot, ou coller la clé de quelqu'un d'autre, et tester à nouveau.",
+   "it": "Entrano tre cose: le parole, la firma e la chiave pubblica con cui provarle. Esce una parola sola. Quando firmi sopra, questi campi si riempiono da soli con la tua chiave, il tuo messaggio e la tua firma — poi ogni campo resta modificabile, così puoi cambiare una parola, o incollare la chiave di qualcun altro, e provare di nuovo.",
+   "nl": "Drie dingen gaan erin: de woorden, de handtekening en de openbare sleutel om ze tegen te testen. Er komt één woord uit. Als je hierboven ondertekent, vullen deze velden zichzelf met je eigen sleutel, bericht en handtekening — daarna blijft elk veld bewerkbaar, dus je kunt een woord veranderen, of de sleutel van iemand anders plakken, en opnieuw testen.",
+   "ja": "入れるのは三つです。言葉、署名、そしてそれらを照らして試す公開鍵です。出てくるのは一つの言葉だけです。上で署名すると、これらの欄はあなたの鍵、メッセージ、署名で自動的に埋まります。その後も各欄は編集できるままなので、言葉を一つ変えたり、他の人の鍵を貼り付けたりして、もう一度試せます。"
+  },
+  {
+   "en": "Public key to verify against",
+   "mr": "Tapasaychi public key",
+   "es": "Clave pública para verificar",
+   "fr": "Clé publique pour la vérification",
+   "it": "Chiave pubblica per la verifica",
+   "nl": "Openbare sleutel om tegen te controleren",
+   "ja": "照合する公開鍵"
+  },
+  {
+   "en": "Verify",
+   "mr": "Tapasa",
+   "es": "Verificar",
+   "fr": "Vérifier",
+   "it": "Verifica",
+   "nl": "Controleer",
+   "ja": "検証する"
+  },
+  {
+   "en": "3 · The exhibit",
+   "mr": "3 · Purava",
+   "es": "3 · La prueba",
+   "fr": "3 · La pièce",
+   "it": "3 · Il reperto",
+   "nl": "3 · Het bewijsstuk",
+   "ja": "3 · 証拠品"
+  },
+  {
+   "en": "An exhibit. A message arrived with a signature and the public key it claims as its signer's. Test it.",
+   "mr": "Ek purava. Ek message sahi sobat aala, ani sahi karnaryachi mhanun ti sangte ti public key sobat. Tapasa.",
+   "es": "Una pieza de prueba. Llegó un mensaje con una firma y la clave pública que dice ser la de quien firmó. Pruébalo.",
+   "fr": "Une pièce. Un message est arrivé avec une signature et la clé publique qu'il déclare être celle de son signataire. Teste-la.",
+   "it": "Un reperto. È arrivato un messaggio con una firma e la chiave pubblica che dichiara di essere del firmatario. Mettilo alla prova.",
+   "nl": "Een bewijsstuk. Er kwam een bericht aan met een handtekening en de openbare sleutel waarvan het beweert dat die van de ondertekenaar is. Test het.",
+   "ja": "証拠品です。署名と、署名者のものだと称する公開鍵とともに、メッセージが届きました。試してみてください。"
+  },
+  {
+   "en": "The message",
+   "mr": "To message",
+   "es": "El mensaje",
+   "fr": "Le message",
+   "it": "Il messaggio",
+   "nl": "Het bericht",
+   "ja": "メッセージ"
+  },
+  {
+   "en": "The signature",
+   "mr": "Ti sahi",
+   "es": "La firma",
+   "fr": "La signature",
+   "it": "La firma",
+   "nl": "De handtekening",
+   "ja": "署名"
+  },
+  {
+   "en": "The public key it claims — fingerprint",
+   "mr": "Ti sangte ti public key — fingerprint",
+   "es": "La clave pública que dice ser — huella",
+   "fr": "La clé publique qu'elle déclare — empreinte",
+   "it": "La chiave pubblica che dichiara di essere — impronta",
+   "nl": "De openbare sleutel die het beweert te zijn — vingerafdruk",
+   "ja": "称する公開鍵 — 指紋"
+  },
+  {
+   "en": "The key that actually signed it — fingerprint",
+   "mr": "Jya key ne kharokhar sahi keli ti key — fingerprint",
+   "es": "La clave que realmente lo firmó — huella",
+   "fr": "La clé qui l'a réellement signée — empreinte",
+   "it": "La chiave che lo ha firmato davvero — impronta",
+   "nl": "De sleutel die het echt heeft ondertekend — vingerafdruk",
+   "ja": "実際に署名した鍵 — 指紋"
+  },
+  {
+   "en": "Two keys, two fingerprints. They are different objects. Now put the exhibit to the test:",
+   "mr": "Don key, don fingerprint. Tya veglya goshti aahet. Aata purava tapasa:",
+   "es": "Dos claves, dos huellas. Son objetos distintos. Ahora pon la prueba a prueba:",
+   "fr": "Deux clés, deux empreintes. Ce sont des objets différents. Maintenant, mets la pièce à l'épreuve :",
+   "it": "Due chiavi, due impronte. Sono oggetti diversi. Ora metti il reperto alla prova:",
+   "nl": "Twee sleutels, twee vingerafdrukken. Het zijn verschillende dingen. Leg het bewijsstuk nu op de proef:",
+   "ja": "二つの鍵、二つの指紋。それらは別のものです。では、証拠品を試しましょう："
+  },
+  {
+   "en": "Load the exhibit into the verify fields",
+   "mr": "Purava tapasnichya fields madhe taka",
+   "es": "Cargar la prueba en los campos de verificación",
+   "fr": "Charger la pièce dans les champs de vérification",
+   "it": "Carica il reperto nei campi di verifica",
+   "nl": "Laad het bewijsstuk in de controlevelden",
+   "ja": "証拠品を検証欄に読み込む"
+  },
+  {
+   "en": "Verify it against the key it claims. Then, as its own step:",
+   "mr": "Ti sangte tya key viruddha tapasa. Mag, tyachi swatachi payari mhanun:",
+   "es": "Verifícalo contra la clave que dice ser. Después, como paso propio:",
+   "fr": "Vérifie-la contre la clé qu'elle déclare. Ensuite, comme étape à part :",
+   "it": "Verificalo contro la chiave che dichiara di essere. Poi, come passo a sé:",
+   "nl": "Controleer het tegen de sleutel die het beweert te zijn. Daarna, als eigen stap:",
+   "ja": "称する鍵に対して検証してください。次に、それ自体のステップとして："
+  },
+  {
+   "en": "The key that actually signed it",
+   "mr": "Jya key ne kharokhar sahi keli ti key",
+   "es": "La clave que realmente lo firmó",
+   "fr": "La clé qui l'a réellement signée",
+   "it": "La chiave che lo ha firmato davvero",
+   "nl": "De sleutel die het echt heeft ondertekend",
+   "ja": "実際に署名した鍵"
+  },
+  {
+   "en": "The exercise",
+   "mr": "Sarav",
+   "es": "El ejercicio",
+   "fr": "L'exercice",
+   "it": "L'esercizio",
+   "nl": "De oefening",
+   "ja": "練習"
+  },
+  {
+   "en": "Make your key. Sign the message. Verify it: VALID.",
+   "mr": "Tumchi key banva. Message var sahi kara. Tapasa: VALID.",
+   "es": "Crea tu clave. Firma el mensaje. Verifícalo: VALID.",
+   "fr": "Crée ta clé. Signe le message. Vérifie-le : VALID.",
+   "it": "Crea la tua chiave. Firma il messaggio. Verificalo: VALID.",
+   "nl": "Maak je sleutel. Onderteken het bericht. Controleer het: VALID.",
+   "ja": "鍵を作ってください。メッセージに署名してください。検証すると：VALID。"
+  },
+  {
+   "en": "Change exactly one character of the message. Verify again: NOT VALID.",
+   "mr": "Message cha fakt ek akshar badla. Parat tapasa: NOT VALID.",
+   "es": "Cambia exactamente un carácter del mensaje. Verifica de nuevo: NOT VALID.",
+   "fr": "Change exactement un caractère du message. Vérifie à nouveau : NOT VALID.",
+   "it": "Cambia esattamente un carattere del messaggio. Verifica di nuovo: NOT VALID.",
+   "nl": "Verander precies één teken van het bericht. Controleer opnieuw: NOT VALID.",
+   "ja": "メッセージの文字をちょうど一つ変えてください。もう一度検証すると：NOT VALID。"
+  },
+  {
+   "en": "Load the exhibit. Verify it against the key it claims: NOT VALID. Then verify the same signature against the key that actually signed it: VALID. Same words, same signature. Only the key changed.",
+   "mr": "Purava taka. Ti sangte tya key viruddha tapasa: NOT VALID. Mag tich sahi, jya key ne kharokhar sahi keli, tichya viruddha tapasa: VALID. Tech shabd, tich sahi. Fakt key badalli.",
+   "es": "Carga la prueba. Verifícala contra la clave que dice ser: NOT VALID. Después verifica la misma firma contra la clave que realmente lo firmó: VALID. Las mismas palabras, la misma firma. Solo cambió la clave.",
+   "fr": "Charge la pièce. Vérifie-la contre la clé qu'elle déclare : NOT VALID. Puis vérifie la même signature contre la clé qui l'a réellement signée : VALID. Les mêmes mots, la même signature. Seule la clé a changé.",
+   "it": "Carica il reperto. Verificalo contro la chiave che dichiara di essere: NOT VALID. Poi verifica la stessa firma contro la chiave che lo ha firmato davvero: VALID. Le stesse parole, la stessa firma. È cambiata solo la chiave.",
+   "nl": "Laad het bewijsstuk. Controleer het tegen de sleutel die het beweert te zijn: NOT VALID. Controleer daarna dezelfde handtekening tegen de sleutel die het echt heeft ondertekend: VALID. Dezelfde woorden, dezelfde handtekening. Alleen de sleutel veranderde.",
+   "ja": "証拠品を読み込んでください。称する鍵に対して検証すると：NOT VALID。次に、同じ署名を実際に署名した鍵に対して検証すると：VALID。同じ言葉、同じ署名。変わったのは鍵だけです。"
+  },
+  {
+   "en": "Two questions to answer in your own words:",
+   "mr": "Don prashna, tumchya swatachya shabdat uttare dya:",
+   "es": "Dos preguntas para responder con tus propias palabras:",
+   "fr": "Deux questions auxquelles répondre avec tes propres mots :",
+   "it": "Due domande a cui rispondere con parole tue:",
+   "nl": "Twee vragen om in je eigen woorden te beantwoorden:",
+   "ja": "自分の言葉で答える二つの質問："
+  },
+  {
+   "en": "What does a valid signature prove?",
+   "mr": "Khari sahi kay siddha karte?",
+   "es": "¿Qué prueba una firma válida?",
+   "fr": "Qu'est-ce qu'une signature valide prouve ?",
+   "it": "Che cosa prova una firma valida?",
+   "nl": "Wat bewijst een geldige handtekening?",
+   "ja": "有効な署名は何を証明しますか？"
+  },
+  {
+   "en": "What does a valid signature",
+   "mr": "Khari sahi kay siddha",
+   "es": "¿Qué es lo que una firma válida",
+   "fr": "Qu'est-ce qu'une signature valide",
+   "it": "Che cosa una firma valida",
+   "nl": "Wat bewijst een geldige handtekening",
+   "ja": "有効な署名が"
+  },
+  {
+   "en": "NOT",
+   "mr": "NAHI",
+   "es": "NO",
+   "fr": "ne prouve",
+   "it": "NON",
+   "nl": "NIET",
+   "ja": "証明しない"
+  },
+  {
+   "en": "prove?",
+   "mr": "karte?",
+   "es": "prueba?",
+   "fr": "pas ?",
+   "it": "prova?",
+   "nl": "?",
+   "ja": "ことは何ですか？"
+  },
+  {
+   "en": "One thing to carry out of this lesson: the signature that verified in step 3 proves the key signed those words. It does not prove who held the key, that the words are true, or when they were signed. And the key you made in step 1 is already gone the moment this page closes — a signature outlives the page that made it, and verifies for anyone who kept the public key, the words, and the signature together.",
+   "mr": "Ya dhadyatun ek gosht sobat ghya: payari 3 madhe tapasleli sahi he siddha karte ki tya key ne tya shabdanvar sahi keli hoti. Key konakade hoti, te shabd khare aahet, kinva sahi kadhi zali, he ti siddha karat nahi. Ani payari 1 madhe tumhi banavleli key, he page bandh hota tya kshanala geli — sahi ti banavnarya page peksha jast jagte, ani jyane public key, shabd ani sahi ektr thevli, tya konasathihi ti tapasli jate.",
+   "es": "Una cosa para llevarte de esta lección: la firma que se verificó en el paso 3 prueba que la clave firmó esas palabras. No prueba quién tenía la clave, que las palabras sean verdaderas, ni cuándo se firmaron. Y la clave que creaste en el paso 1 ya desapareció en el momento en que esta página se cierra: una firma vive más que la página que la hizo, y se verifica para cualquiera que haya guardado juntos la clave pública, las palabras y la firma.",
+   "fr": "Une chose à retenir de cette leçon : la signature vérifiée à l'étape 3 prouve que la clé a signé ces mots. Elle ne prouve pas qui détenait la clé, que les mots sont vrais, ni quand ils ont été signés. Et la clé que tu as créée à l'étape 1 a déjà disparu dès que cette page se ferme — une signature survit à la page qui l'a faite, et elle se vérifie pour quiconque a gardé ensemble la clé publique, les mots et la signature.",
+   "it": "Una cosa da portare via da questa lezione: la firma verificata al passo 3 prova che la chiave ha firmato quelle parole. Non prova chi aveva la chiave, che le parole siano vere, né quando sono state firmate. E la chiave che hai creato al passo 1 non c'è già più nel momento in cui questa pagina si chiude — una firma sopravvive alla pagina che l'ha creata, e si verifica per chiunque abbia tenuto insieme la chiave pubblica, le parole e la firma.",
+   "nl": "Eén ding om uit deze les mee te nemen: de handtekening die in stap 3 werd gecontroleerd, bewijst dat de sleutel die woorden heeft ondertekend. Zij bewijst niet wie de sleutel had, dat de woorden waar zijn, of wanneer ze zijn ondertekend. En de sleutel die je in stap 1 maakte, is al weg op het moment dat deze pagina sluit — een handtekening overleeft de pagina die haar maakte, en controleert voor iedereen die de openbare sleutel, de woorden en de handtekening bij elkaar heeft gehouden.",
+   "ja": "このレッスンから持ち帰ることは一つです。ステップ 3 で検証された署名は、その鍵がそれらの言葉に署名したことを証明します。鍵を誰が持っていたか、それらの言葉が真実かどうか、いつ署名されたかは証明しません。そしてステップ 1 で作った鍵は、このページを閉じた瞬間にもう消えています。署名は、それを作ったページよりも長く生き、公開鍵、言葉、署名を一緒に保持した人なら誰に対しても検証できます。"
+  },
+  {
+   "en": "Copy failed — select the value and copy it by hand.",
+   "mr": "Copy zala nahi. Value nivda ani hatane copy kara.",
+   "es": "La copia falló: selecciona el valor y cópialo a mano.",
+   "fr": "La copie a échoué — sélectionne la valeur et copie-la à la main.",
+   "it": "Copia non riuscita: seleziona il valore e copialo a mano.",
+   "nl": "Kopiëren mislukt — selecteer de waarde en kopieer haar met de hand.",
+   "ja": "コピーに失敗しました。値を選択して、手でコピーしてください。"
+  },
+  {
+   "en": "Making your key…",
+   "mr": "Tumchi key bantaye…",
+   "es": "Creando tu clave…",
+   "fr": "Création de ta clé…",
+   "it": "Creazione della tua chiave…",
+   "nl": "Je sleutel wordt gemaakt…",
+   "ja": "鍵を作成しています…"
+  },
+  {
+   "en": "A new key stands where the old one stood. The old key is gone; signatures made with it will not verify against this new public key.",
+   "mr": "Jithe juni key hoti tithe navi key ubhi aahe. Juni key geli; tichyavar kelelya sahya ya navya public key viruddha tapaslya janar nahit.",
+   "es": "Una clave nueva está donde estaba la antigua. La clave antigua desapareció; las firmas hechas con ella no se verificarán contra esta nueva clave pública.",
+   "fr": "Une nouvelle clé se tient là où se tenait l'ancienne. L'ancienne clé a disparu ; les signatures faites avec elle ne se vérifieront pas contre cette nouvelle clé publique.",
+   "it": "Una chiave nuova sta dove stava quella vecchia. La vecchia chiave non c'è più; le firme fatte con essa non si verificheranno contro questa nuova chiave pubblica.",
+   "nl": "Een nieuwe sleutel staat waar de oude stond. De oude sleutel is weg; handtekeningen die ermee zijn gemaakt, zullen niet controleren tegen deze nieuwe openbare sleutel.",
+   "ja": "古い鍵があった場所に、新しい鍵が立っています。古い鍵は消えました。それで作られた署名は、この新しい公開鍵では検証できません。"
+  },
+  {
+   "en": "Your key is made. The public key and its fingerprint stand above; the private key never appears anywhere.",
+   "mr": "Tumchi key banli. Public key ani ticha fingerprint var ubhe aahet; private key kuthehi disat nahi.",
+   "es": "Tu clave está creada. La clave pública y su huella están arriba; la clave privada no aparece en ninguna parte.",
+   "fr": "Ta clé est créée. La clé publique et son empreinte sont ci-dessus ; la clé privée n'apparaît nulle part.",
+   "it": "La tua chiave è pronta. La chiave pubblica e la sua impronta sono sopra; la chiave privata non compare da nessuna parte.",
+   "nl": "Je sleutel is gemaakt. De openbare sleutel en haar vingerafdruk staan hierboven; de privésleutel verschijnt nergens.",
+   "ja": "鍵ができました。公開鍵とその指紋は上に表示されています。秘密鍵はどこにも表示されません。"
+  },
+  {
+   "en": "This browser could not make a key. Nothing was created.",
+   "mr": "Ya browser la key banavta ali nahi. Kahich banle nahi.",
+   "es": "Este navegador no pudo crear una clave. No se creó nada.",
+   "fr": "Ce navigateur n'a pas pu créer de clé. Rien n'a été créé.",
+   "it": "Questo browser non è riuscito a creare una chiave. Non è stato creato niente.",
+   "nl": "Deze browser kon geen sleutel maken. Er is niets gemaakt.",
+   "ja": "このブラウザでは鍵を作れませんでした。何も作成されていません。"
+  },
+  {
+   "en": "Make your key first — there is nothing to sign with yet.",
+   "mr": "Adhi tumchi key banva — ajun sahi karayla kahich nahi.",
+   "es": "Primero crea tu clave: todavía no hay nada con qué firmar.",
+   "fr": "Crée d'abord ta clé — il n'y a encore rien pour signer.",
+   "it": "Prima crea la tua chiave: non c'è ancora niente con cui firmare.",
+   "nl": "Maak eerst je sleutel — er is nog niets om mee te ondertekenen.",
+   "ja": "まず鍵を作ってください。まだ署名するものがありません。"
+  },
+  {
+   "en": "Signed. The verify fields below now hold this message, this signature, and your public key — press Verify.",
+   "mr": "Sahi zali. Khali tapasnichya fields madhe aata ha message, hi sahi ani tumchi public key aahet — Tapasa dabaya.",
+   "es": "Firmado. Los campos de verificación de abajo ahora contienen este mensaje, esta firma y tu clave pública: pulsa Verificar.",
+   "fr": "Signé. Les champs de vérification ci-dessous contiennent maintenant ce message, cette signature et ta clé publique — appuie sur Vérifier.",
+   "it": "Firmato. I campi di verifica sotto ora contengono questo messaggio, questa firma e la tua chiave pubblica: premi Verifica.",
+   "nl": "Ondertekend. De controlevelden hieronder bevatten nu dit bericht, deze handtekening en je openbare sleutel — druk op Controleer.",
+   "ja": "署名しました。下の検証欄には、このメッセージ、この署名、あなたの公開鍵が入っています。「検証する」を押してください。"
+  },
+  {
+   "en": "Signing failed. Nothing was signed.",
+   "mr": "Sahi zali nahi. Kahich sahi kele nahi.",
+   "es": "La firma falló. No se firmó nada.",
+   "fr": "La signature a échoué. Rien n'a été signé.",
+   "it": "Firma non riuscita. Non è stato firmato niente.",
+   "nl": "Ondertekenen mislukt. Er is niets ondertekend.",
+   "ja": "署名に失敗しました。何も署名されていません。"
+  },
+  {
+   "en": "All three fields are empty. Sign above, or load the exhibit, and the fields will fill themselves.",
+   "mr": "Tinahi fields rikami aahet. Var sahi kara, kinva purava taka, ani fields swatahun bharatil.",
+   "es": "Los tres campos están vacíos. Firma arriba, o carga la prueba, y los campos se rellenarán solos.",
+   "fr": "Les trois champs sont vides. Signe ci-dessus, ou charge la pièce, et les champs se rempliront tout seuls.",
+   "it": "Tutti e tre i campi sono vuoti. Firma sopra, o carica il reperto, e i campi si riempiranno da soli.",
+   "nl": "Alle drie de velden zijn leeg. Onderteken hierboven, of laad het bewijsstuk, en de velden vullen zichzelf.",
+   "ja": "三つの欄すべてが空です。上で署名するか、証拠品を読み込むと、欄は自動的に埋まります。"
+  },
+  {
+   "en": "That signature could not be read. A signature here is 64 bytes written in base64url — check that the whole of it was pasted and nothing else came with it. Nothing was verified.",
+   "mr": "Ti sahi vachata ali nahi. Ithe sahi mhanje base64url madhe lihilele 64 bytes — sampurna sahi paste zali aahe ani tichya sobat dusre kahich ale nahi, yachi khatri kara. Kahich tapasle nahi.",
+   "es": "Esa firma no se pudo leer. Aquí una firma son 64 bytes escritos en base64url: comprueba que se pegó la firma completa y que no vino nada más con ella. No se verificó nada.",
+   "fr": "Cette signature n'a pas pu être lue. Ici, une signature fait 64 octets écrits en base64url — vérifie que la signature entière a été collée et que rien d'autre n'est venu avec. Rien n'a été vérifié.",
+   "it": "Quella firma non è stata letta. Qui una firma è 64 byte scritti in base64url: controlla che sia stata incollata la firma intera e che non sia arrivato nient'altro con essa. Non è stato verificato niente.",
+   "nl": "Die handtekening kon niet worden gelezen. Een handtekening is hier 64 bytes geschreven in base64url — controleer dat de hele handtekening is geplakt en dat er niets anders mee is gekomen. Er is niets gecontroleerd.",
+   "ja": "その署名を読み取れませんでした。ここでの署名は、base64url で書かれた 64 バイトです。署名全体が貼り付けられ、それ以外のものが一緒に付いてきていないか確認してください。何も検証されていません。"
+  },
+  {
+   "en": "That public key could not be read. A public key here is 65 bytes written in base64url — check that the whole of it was pasted and nothing else came with it. Nothing was verified.",
+   "mr": "Ti public key vachata ali nahi. Ithe public key mhanje base64url madhe lihilele 65 bytes — sampurna key paste zali aahe ani tichya sobat dusre kahich ale nahi, yachi khatri kara. Kahich tapasle nahi.",
+   "es": "Esa clave pública no se pudo leer. Aquí una clave pública son 65 bytes escritos en base64url: comprueba que se pegó la clave completa y que no vino nada más con ella. No se verificó nada.",
+   "fr": "Cette clé publique n'a pas pu être lue. Ici, une clé publique fait 65 octets écrits en base64url — vérifie que la clé entière a été collée et que rien d'autre n'est venu avec. Rien n'a été vérifié.",
+   "it": "Quella chiave pubblica non è stata letta. Qui una chiave pubblica è 65 byte scritti in base64url: controlla che sia stata incollata la chiave intera e che non sia arrivato nient'altro con essa. Non è stato verificato niente.",
+   "nl": "Die openbare sleutel kon niet worden gelezen. Een openbare sleutel is hier 65 bytes geschreven in base64url — controleer dat de hele sleutel is geplakt en dat er niets anders mee is gekomen. Er is niets gecontroleerd.",
+   "ja": "その公開鍵を読み取れませんでした。ここでの公開鍵は、base64url で書かれた 65 バイトです。鍵全体が貼り付けられ、それ以外のものが一緒に付いてきていないか確認してください。何も検証されていません。"
+  },
+  {
+   "en": "This key signed these exact words, and the words have not changed since.",
+   "mr": "Ya key ne yach shabdanvar sahi keli, ani tevhapasun shabd badallele nahit.",
+   "es": "Esta clave firmó estas palabras exactas, y las palabras no han cambiado desde entonces.",
+   "fr": "Cette clé a signé ces mots exacts, et les mots n'ont pas changé depuis.",
+   "it": "Questa chiave ha firmato queste parole esatte, e le parole non sono cambiate da allora.",
+   "nl": "Deze sleutel heeft deze exacte woorden ondertekend, en de woorden zijn sindsdien niet veranderd.",
+   "ja": "この鍵はこれらの言葉そのものに署名し、それ以来、言葉は変わっていません。"
+  },
+  {
+   "en": "This signature does not stand for these words under this key. A changed word, a wrong key, or a wrong signature all land here, and the page cannot tell them apart.",
+   "mr": "Hi sahi ya key khali ya shabdan sathi ubhi rahat nahi. Badallela shabd, chukichi key, kinva chukichi sahi — tinhi ithech yetat, ani page la tyatla farak sangta yet nahi.",
+   "es": "Esta firma no vale para estas palabras bajo esta clave. Una palabra cambiada, una clave equivocada o una firma equivocada, todo cae aquí, y la página no puede distinguirlos.",
+   "fr": "Cette signature ne vaut pas pour ces mots sous cette clé. Un mot changé, une mauvaise clé ou une mauvaise signature aboutissent tous ici, et la page ne peut pas les distinguer.",
+   "it": "Questa firma non vale per queste parole sotto questa chiave. Una parola cambiata, una chiave sbagliata o una firma sbagliata finiscono tutti qui, e la pagina non sa distinguerli.",
+   "nl": "Deze handtekening geldt niet voor deze woorden onder deze sleutel. Een veranderd woord, een verkeerde sleutel of een verkeerde handtekening komen allemaal hier terecht, en de pagina kan ze niet uit elkaar houden.",
+   "ja": "この署名は、この鍵の下ではこれらの言葉に対して成り立ちません。変わった言葉、間違った鍵、間違った署名、そのどれもがここに行き着き、ページにはそれらを見分けることができません。"
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "page": "x402",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "What x402 Is",
+   "mr": "x402 Kay Aahe",
+   "es": "Qué es x402",
+   "fr": "Ce qu'est x402",
+   "it": "Cos'è x402",
+   "nl": "Wat x402 is",
+   "ja": "x402とは何か"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "x402 is a payment protocol built on the HTTP status code 402, Payment Required, which sat reserved and unused for decades. A service that gates an act behind x402 answers an unpaid request with a challenge: here is the resource, here is the price, here is where to pay, in what asset, on what network, and how long the quote stands. The payer signs an authorization, a transferWithAuthorization under EIP-3009, and presents it with the request. The service verifies the authorization before it performs the act, and settles it on the network.",
+   "mr": "x402 ha HTTP status code 402, Payment Required var bandhlela payment protocol aahe, jo dashake rakhoon thevlela ani na vaparlela rahila. x402 chya mage kruti gated karnari seva na-bharlelya vinantila ek aavhan deuun uttar dete: ha sansadhan aahe, hii kimmat aahe, ithe paise bhara, kontya asset madhe, kontya network var, ani andaj kiti vel ubha rahato. Bharnara adhikaravar sahi karato, EIP-3009 khali transferWithAuthorization, ani to vinantisah sadar karato. Seva kruti karnyaaadhi adhikar padtalte, ani to network var settled karte.",
+   "es": "x402 es un protocolo de pago construido sobre el código de estado HTTP 402, Payment Required, que permaneció reservado y sin usar durante décadas. Un servicio que protege un acto detrás de x402 responde a una solicitud no pagada con un desafío: aquí está el recurso, aquí está el precio, aquí es donde pagar, en qué activo, en qué red, y cuánto tiempo se mantiene la cotización. El pagador firma una autorización, un transferWithAuthorization bajo EIP-3009, y la presenta con la solicitud. El servicio verifica la autorización antes de realizar el acto, y la liquida en la red.",
+   "fr": "x402 est un protocole de paiement construit sur le code de statut HTTP 402, Payment Required, qui est resté réservé et inutilisé pendant des décennies. Un service qui protège un acte derrière x402 répond à une requête non payée par un défi : voici la ressource, voici le prix, voici où payer, dans quel actif, sur quel réseau, et combien de temps le devis tient. Le payeur signe une autorisation, un transferWithAuthorization sous EIP-3009, et la présente avec la requête. Le service vérifie l'autorisation avant d'effectuer l'acte, et la règle sur le réseau.",
+   "it": "x402 è un protocollo di pagamento costruito sul codice di stato HTTP 402, Payment Required, che è rimasto riservato e inutilizzato per decenni. Un servizio che protegge un atto dietro x402 risponde a una richiesta non pagata con una sfida: ecco la risorsa, ecco il prezzo, ecco dove pagare, in quale asset, su quale rete, e per quanto tempo vale il preventivo. Il pagatore firma un'autorizzazione, un transferWithAuthorization sotto EIP-3009, e la presenta con la richiesta. Il servizio verifica l'autorizzazione prima di eseguire l'atto, e la liquida sulla rete.",
+   "nl": "x402 is een betalingsprotocol gebouwd op de HTTP-statuscode 402, Payment Required, die decennialang gereserveerd en ongebruikt bleef. Een dienst die een handeling achter x402 afschermt, beantwoordt een onbetaald verzoek met een uitdaging: hier is het middel, hier is de prijs, hier moet worden betaald, in welk activum, op welk netwerk, en hoe lang de offerte staat. De betaler ondertekent een autorisatie, een transferWithAuthorization onder EIP-3009, en presenteert die met het verzoek. De dienst verifieert de autorisatie voordat zij de handeling uitvoert, en wikkelt haar af op het netwerk.",
+   "ja": "x402は、HTTPステータスコード402、Payment Requiredの上に構築された支払いプロトコルであり、何十年も予約されたまま使われていませんでした。x402の背後に行為をゲートするサービスは、未払いのリクエストに対してチャレンジで応答します。ここにリソースがあり、ここに価格があり、どこで支払うか、どの資産で、どのネットワークで、そして見積もりがどれだけの間有効か、です。支払者は認可に署名し、EIP-3009の下でのtransferWithAuthorizationを、リクエストとともに提示します。サービスは、行為を実行する前に認可を検証し、それをネットワーク上で決済します。"
+  },
+  {
+   "en": "The shape matters because the payer is a machine. No form, no account, no invoice, no net-30. The price is known before the act, the authorization is exact to the unit, and the payment is verified before the work is done, so neither side extends credit to the other. On this ecosystem's rail the asset is USDC on Base, and the quote carries two parts: the governance fee for the act, and a settlement charge quoted from the network's live gas, which moves as the network moves. The quote stands for 45 seconds.",
+   "mr": "Aakar mahatvacha aahe karan bharnara ek yantra aahe. Form nahi, khate nahi, invoice nahi, net-30 nahi. Kimmat krutichya aadhi mahit aste, adhikar ekkama paryant nemka aste, ani kaam honyapurvi payment padtalle jate, mhanun kontihi bajoo dusryala udhar det nahi. Ya ecosystem chya rail var asset mhanje Base var USDC, ani andajala don bhag astat: krutisathi governance fee, ani network chya jivant gas varun andaj kelela settlement charge, jo network halato tase halato. Andaj 45 seconds ubha rahato.",
+   "es": "La forma importa porque el pagador es una máquina. Sin formulario, sin cuenta, sin factura, sin net-30. El precio se conoce antes del acto, la autorización es exacta hasta la unidad, y el pago se verifica antes de que el trabajo se haga, de modo que ninguna parte extiende crédito a la otra. En el riel de este ecosistema el activo es USDC en Base, y la cotización lleva dos partes: la tarifa de gobernanza por el acto, y un cargo de liquidación cotizado desde el gas en vivo de la red, que se mueve como se mueve la red. La cotización se mantiene por 45 seconds.",
+   "fr": "La forme compte parce que le payeur est une machine. Pas de formulaire, pas de compte, pas de facture, pas de net-30. Le prix est connu avant l'acte, l'autorisation est exacte à l'unité près, et le paiement est vérifié avant que le travail soit fait, de sorte qu'aucune partie n'accorde de crédit à l'autre. Sur le rail de cet écosystème, l'actif est USDC sur Base, et le devis comporte deux parties : les frais de gouvernance pour l'acte, et un frais de règlement coté depuis le gaz en direct du réseau, qui bouge comme le réseau bouge. Le devis tient 45 seconds.",
+   "it": "La forma conta perché il pagatore è una macchina. Nessun modulo, nessun conto, nessuna fattura, nessun net-30. Il prezzo è noto prima dell'atto, l'autorizzazione è esatta fino all'unità, e il pagamento viene verificato prima che il lavoro sia fatto, così nessuna parte estende credito all'altra. Sul binario di questo ecosistema l'asset è USDC su Base, e il preventivo ha due parti: la commissione di governance per l'atto, e un costo di liquidazione quotato dal gas in diretta della rete, che si muove come si muove la rete. Il preventivo vale 45 seconds.",
+   "nl": "De vorm doet ertoe omdat de betaler een machine is. Geen formulier, geen account, geen factuur, geen net-30. De prijs is bekend vóór de handeling, de autorisatie is exact tot op de eenheid, en de betaling wordt geverifieerd voordat het werk is gedaan, zodat geen van beide partijen de andere krediet verleent. Op de rail van dit ecosysteem is het activum USDC op Base, en de offerte draagt twee delen: de bestuursvergoeding voor de handeling, en een afwikkelingskost geciteerd uit het live gas van het netwerk, die beweegt zoals het netwerk beweegt. De offerte staat 45 seconds.",
+   "ja": "この形が重要なのは、支払者が機械だからです。フォームも、アカウントも、請求書も、net-30もありません。価格は行為の前に分かり、認可は単位まで正確で、作業が行われる前に支払いが検証されるため、どちらの側も他方に信用を供与しません。このエコシステムのレールでは、資産はBase上のUSDCであり、見積もりには2つの部分があります。行為に対するガバナンス手数料と、ネットワークのライブガスから見積もられた決済手数料であり、後者はネットワークの動きに応じて変動します。見積もりは45 secondsの間有効です。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "The exhibit is a live challenge the rail issued to an unpaid crossing request. Take it apart: name the resource, the fee, the settlement charge, the total, the payee, the asset, and the network, and verify the arithmetic of the total.",
+   "mr": "Exhibit mhanje rail ne na-bharlelya crossing vinantila dilele jivant aavhan. Tyache tukade kara: sansadhan, fee, settlement charge, ekoon, payee, asset, ani network sanga, ani ekoon che ankaganit padtala.",
+   "es": "La exhibición es un desafío en vivo que el riel emitió a una solicitud de cruce no pagada. Desármalo: nombra el recurso, la tarifa, el cargo de liquidación, el total, el beneficiario, el activo, y la red, y verifica la aritmética del total.",
+   "fr": "L'exhibit est un défi en direct que le rail a émis à une requête de croisement non payée. Démontez-le : nommez la ressource, les frais, le frais de règlement, le total, le bénéficiaire, l'actif, et le réseau, et vérifiez l'arithmétique du total.",
+   "it": "L'exhibit è una sfida in diretta che il binario ha emesso a una richiesta di attraversamento non pagata. Smontala: nomina la risorsa, la commissione, il costo di liquidazione, il totale, il beneficiario, l'asset, e la rete, e verifica l'aritmetica del totale.",
+   "nl": "Het exhibit is een live uitdaging die de rail uitgaf aan een onbetaald crossing-verzoek. Haal haar uit elkaar: noem het middel, de vergoeding, de afwikkelingskost, het totaal, de begunstigde, het activum, en het netwerk, en verifieer de rekenkunde van het totaal.",
+   "ja": "展示は、レールが未払いのクロッシングリクエストに対して発行したライブチャレンジです。それを分解してください。リソース、手数料、決済手数料、合計、受取人、資産、そしてネットワークを名指し、合計の計算を検証してください。"
+  },
+  {
+   "en": "status: 402 resource: governed-evaluation network: eip155:8453 (Base) asset: 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913 (USDC) payTo: 0x7721aB66161e60fCcA59CCe2A86817cbdd9b16Be governance fee: 15,000 micro-USDC settlement charge: 1,408 micro-USDC total: 16,408 micro-USDC quote valid: 45 seconds",
+   "mr": "status: 402 resource: governed-evaluation network: eip155:8453 (Base) asset: 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913 (USDC) payTo: 0x7721aB66161e60fCcA59CCe2A86817cbdd9b16Be governance fee: 15,000 micro-USDC settlement charge: 1,408 micro-USDC total: 16,408 micro-USDC quote valid: 45 seconds",
+   "es": "status: 402 resource: governed-evaluation network: eip155:8453 (Base) asset: 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913 (USDC) payTo: 0x7721aB66161e60fCcA59CCe2A86817cbdd9b16Be governance fee: 15,000 micro-USDC settlement charge: 1,408 micro-USDC total: 16,408 micro-USDC quote valid: 45 seconds",
+   "fr": "status: 402 resource: governed-evaluation network: eip155:8453 (Base) asset: 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913 (USDC) payTo: 0x7721aB66161e60fCcA59CCe2A86817cbdd9b16Be governance fee: 15,000 micro-USDC settlement charge: 1,408 micro-USDC total: 16,408 micro-USDC quote valid: 45 seconds",
+   "it": "status: 402 resource: governed-evaluation network: eip155:8453 (Base) asset: 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913 (USDC) payTo: 0x7721aB66161e60fCcA59CCe2A86817cbdd9b16Be governance fee: 15,000 micro-USDC settlement charge: 1,408 micro-USDC total: 16,408 micro-USDC quote valid: 45 seconds",
+   "nl": "status: 402 resource: governed-evaluation network: eip155:8453 (Base) asset: 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913 (USDC) payTo: 0x7721aB66161e60fCcA59CCe2A86817cbdd9b16Be governance fee: 15,000 micro-USDC settlement charge: 1,408 micro-USDC total: 16,408 micro-USDC quote valid: 45 seconds",
+   "ja": "status: 402 resource: governed-evaluation network: eip155:8453 (Base) asset: 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913 (USDC) payTo: 0x7721aB66161e60fCcA59CCe2A86817cbdd9b16Be governance fee: 15,000 micro-USDC settlement charge: 1,408 micro-USDC total: 16,408 micro-USDC quote valid: 45 seconds"
+  },
+  {
+   "en": "The total is the sum: 15,000 + 1,408 = 16,408. The fee pays for the act itself and is fixed by the rail's price of record. The settlement charge pays the network to move the money, and it is the part that changes from quote to quote. A payer who cannot separate the two does not know what the act costs.",
+   "mr": "Ekoon mhanje berij: 15,000 + 1,408 = 16,408. Fee krutisathich bharate ani rail chya record chya kimmatine nishchit aste. Settlement charge paise halavnyasaathi network la bharato, ani to pratyek andajaganane badalnara bhag aahe. Donhana vegle karu na shaknara bharnara krutichi kimmat kiti te jaanat nahi.",
+   "es": "El total es la suma: 15,000 + 1,408 = 16,408. La tarifa paga el acto en sí y está fijada por el precio de registro del riel. El cargo de liquidación paga a la red para mover el dinero, y es la parte que cambia de cotización en cotización. Un pagador que no puede separar los dos no sabe lo que cuesta el acto.",
+   "fr": "Le total est la somme : 15,000 + 1,408 = 16,408. Les frais paient l'acte lui-même et sont fixés par le prix de record du rail. Le frais de règlement paie le réseau pour déplacer l'argent, et c'est la partie qui change de devis en devis. Un payeur qui ne peut pas séparer les deux ne sait pas ce que l'acte coûte.",
+   "it": "Il totale è la somma: 15,000 + 1,408 = 16,408. La commissione paga l'atto stesso ed è fissata dal prezzo di record del binario. Il costo di liquidazione paga la rete per spostare il denaro, ed è la parte che cambia da preventivo a preventivo. Un pagatore che non riesce a separare i due non sa quanto costa l'atto.",
+   "nl": "Het totaal is de som: 15,000 + 1,408 = 16,408. De vergoeding betaalt voor de handeling zelf en wordt vastgesteld door de prijs van record van de rail. De afwikkelingskost betaalt het netwerk om het geld te verplaatsen, en is het deel dat van offerte tot offerte verandert. Een betaler die de twee niet kan scheiden weet niet wat de handeling kost.",
+   "ja": "合計は和です。15,000 + 1,408 = 16,408。手数料は行為そのものに対して支払われ、レールの記録価格によって固定されます。決済手数料は、お金を移動させるためにネットワークに支払われ、見積もりごとに変わる部分です。その2つを分けることができない支払者は、行為にいくらかかるかを知りません。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "At this integration the pair is the challenge and the authorization. The rail holds its half: the quote it issued, at the price it named, to expire when it said. The payer holds theirs: the signed authorization, for exactly that amount, to exactly that payee. When the two meet and agree, the crossing proceeds; when they disagree, nothing has moved and nothing is owed.",
+   "mr": "Ya integration var jodi mhanje aavhan ani adhikar. Rail ticha ardha bhag thevate: tine dilela andaj, tine nav dilelya kimmatila, tine sangitale tevha sampanara. Bharnara tyancha ardha thevato: sahi kelela adhikar, nemkya tya rakmesaathi, nemkya tya payee saathi. Donhi bhetatat ani jultatat tevha, crossing pudhe jate; te julat nahit tevha, kahihi halale nahi ani kahihi dene nahi.",
+   "es": "En esta integración el par es el desafío y la autorización. El riel guarda su mitad: la cotización que emitió, al precio que nombró, para expirar cuando dijo. El pagador guarda la suya: la autorización firmada, por exactamente ese monto, a exactamente ese beneficiario. Cuando los dos se encuentran y concuerdan, el cruce procede; cuando discrepan, nada se ha movido y nada se debe.",
+   "fr": "À cette intégration, la paire est le défi et l'autorisation. Le rail détient sa moitié : le devis qu'il a émis, au prix qu'il a nommé, pour expirer quand il l'a dit. Le payeur détient la sienne : l'autorisation signée, pour exactement ce montant, à exactement ce bénéficiaire. Quand les deux se rencontrent et concordent, le croisement procède ; quand ils sont en désaccord, rien n'a bougé et rien n'est dû.",
+   "it": "A questa integrazione la coppia è la sfida e l'autorizzazione. Il binario detiene la sua metà: il preventivo che ha emesso, al prezzo che ha nominato, destinato a scadere quando ha detto. Il pagatore detiene la sua: l'autorizzazione firmata, per esattamente quell'importo, a esattamente quel beneficiario. Quando i due si incontrano e concordano, l'attraversamento procede; quando sono in disaccordo, nulla si è mosso e nulla è dovuto.",
+   "nl": "Bij deze integratie is het paar de uitdaging en de autorisatie. De rail houdt haar helft: de offerte die zij uitgaf, tegen de prijs die zij noemde, om te verlopen wanneer zij zei. De betaler houdt de zijne: de ondertekende autorisatie, voor precies dat bedrag, aan precies die begunstigde. Wanneer de twee elkaar ontmoeten en overeenkomen, gaat de crossing door; wanneer zij het oneens zijn, is er niets bewogen en is er niets verschuldigd.",
+   "ja": "この統合では、ペアはチャレンジと認可です。レールはその半分を保持します。それが発行した見積もり、名指した価格で、それが言ったときに期限切れになるものです。支払者は自分の分を保持します。署名された認可、ちょうどその金額で、ちょうどその受取人へのものです。両者が出会い、一致するとき、クロッシングは進行します。両者が食い違うとき、何も移動しておらず、何も借りはありません。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: that a price was named before the act and an authorization for exactly that price was signed by the payer. What it does not prove: that the act was performed, or performed well. Payment and performance are separate halves of the crossing, and the next lessons take up how the rail joins them, and how it refuses when they cannot be joined.",
+   "mr": "Te kay siddha karta: ki krutichya aadhi kimmat nav dili geli ani nemkya tya kimmaticha adhikar bharnaaryane sahi kelela hota. Te kay siddha karat nahi: ki kruti keli geli, kinva changlya prakare keli geli. Payment ani kamgiri mhanje crossing che vegle ardhe bhag, ani pudhche paath rail tyana kase jodate, ani te jodta yet nahit tevha te kase nakarate te ghetat.",
+   "es": "Lo que prueba: que un precio fue nombrado antes del acto y una autorización por exactamente ese precio fue firmada por el pagador. Lo que no prueba: que el acto fue realizado, o realizado bien. El pago y el desempeño son mitades separadas del cruce, y las próximas lecciones abordan cómo el riel las une, y cómo se niega cuando no pueden unirse.",
+   "fr": "Ce qu'elle prouve : qu'un prix a été nommé avant l'acte et qu'une autorisation pour exactement ce prix a été signée par le payeur. Ce qu'elle ne prouve pas : que l'acte a été effectué, ou bien effectué. Le paiement et la performance sont des moitiés séparées du croisement, et les prochaines leçons abordent comment le rail les joint, et comment il refuse quand elles ne peuvent pas être jointes.",
+   "it": "Cosa prova: che un prezzo è stato nominato prima dell'atto e un'autorizzazione per esattamente quel prezzo è stata firmata dal pagatore. Cosa non prova: che l'atto sia stato eseguito, o eseguito bene. Pagamento e prestazione sono metà separate dell'attraversamento, e le prossime lezioni affrontano come il binario le unisce, e come rifiuta quando non possono essere unite.",
+   "nl": "Wat het bewijst: dat een prijs vóór de handeling werd genoemd en een autorisatie voor precies die prijs door de betaler werd ondertekend. Wat het niet bewijst: dat de handeling werd uitgevoerd, of goed werd uitgevoerd. Betaling en prestatie zijn afzonderlijke helften van de crossing, en de volgende lessen nemen op hoe de rail ze samenvoegt, en hoe zij weigert wanneer zij niet kunnen worden samengevoegd.",
+   "ja": "証明すること：行為の前に価格が名指され、ちょうどその価格に対する認可が支払者によって署名されたこと。証明しないこと：行為が実行されたこと、あるいはうまく実行されたこと。支払いとパフォーマンスはクロッシングの別々の半分であり、次のレッスンでは、レールがそれらをどのように結びつけ、結びつけることができないときにどのように拒否するかを取り上げます。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

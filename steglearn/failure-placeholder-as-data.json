@@ -1,0 +1,169 @@
+{
+ "page": "failure-placeholder-as-data",
+ "title": "The Placeholder That Passed — StegLearn",
+ "form": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "The Placeholder That Passed",
+   "mr": "Jaagir mhanoon taklela shabd jo paas jhala",
+   "es": "El marcador que pasó",
+   "fr": "Le texte de remplacement qui est passé",
+   "it": "Il segnaposto che è passato",
+   "nl": "De tijdelijke aanduiding die erdoor kwam",
+   "ja": "通過したプレースホルダ"
+  },
+  {
+   "en": "A StegLearn lesson, from the Failure Series: Detection and Remediation — F-02. The specimen is anchor chain entry 333, on the public record.",
+   "mr": "StegLearn cha eka paath, Failure Series madhun: Detection and Remediation — F-02. Namuna mhanje anchor chain entry 333, sarvajanik record var.",
+   "es": "Una lección de StegLearn, de la Serie de Fallos: Detección y Remediación — F-02. El espécimen es la entrada 333 de la cadena ancla, en el registro público.",
+   "fr": "Une leçon StegLearn, de la Série des défaillances : Détection et correction — F-02. Le spécimen est l'entrée 333 de la chaîne d'ancrage, dans le registre public.",
+   "it": "Una lezione StegLearn, dalla Serie dei guasti: Rilevamento e rimedio — F-02. L'esemplare è la voce 333 della catena di ancoraggio, nel registro pubblico.",
+   "nl": "Een StegLearn-les, uit de Foutenserie: Detectie en herstel — F-02. Het specimen is invoer 333 van de ankerketen, in het openbare record.",
+   "ja": "StegLearnのレッスン、障害シリーズ「検出と修復」F-02。標本はアンカーチェーンのエントリ333で、公開記録にあります。"
+  },
+  {
+   "en": "A segment close is the entry that seals a span of a chain: it names the segment, its head, its span, and the SHA-256 of the segment's manifest, the document that lists what the segment contains. The manifest hash is the close's promise: hash the manifest yourself and compare. A hash field has a form — exactly 64 characters, each one a lowercase hexadecimal digit, 0 to 9 or a to f. Anything else in that field is not a hash, whatever the writer intended.",
+   "mr": "Segment close mhanje chain chya eka bhagala seal karnari entry: ti segment che naav, tyacha head, tyacha span, ani segment chya manifest cha SHA-256 sangte — manifest mhanje tya segment madhe kay aahe te sangnara document. Manifest hash mhanje close che vachan: manifest swatah hash kara ani tulana kara. Hash field cha ek form aahe — barobar 64 akshare, pratyek ek lowercase hexadecimal digit, 0 to 9 kinva a to f. Tya field madhe dusre kahihi asel tar te hash nahi, lekhakala kahihi mhanayche asle tari.",
+   "es": "Un cierre de segmento es la entrada que sella un tramo de una cadena: nombra el segmento, su cabeza, su tramo y el SHA-256 del manifiesto del segmento, el documento que enumera lo que el segmento contiene. El hash del manifiesto es la promesa del cierre: calcula tú mismo el hash del manifiesto y compáralo. Un campo de hash tiene una forma: exactamente 64 caracteres, cada uno un dígito hexadecimal en minúscula, de 0 a 9 o de a a f. Cualquier otra cosa en ese campo no es un hash, diga lo que diga quien lo escribió.",
+   "fr": "Une clôture de segment est l'entrée qui scelle une portion d'une chaîne : elle nomme le segment, sa tête, son étendue, et le SHA-256 du manifeste du segment, le document qui énumère ce que le segment contient. Le hash du manifeste est la promesse de la clôture : calculez vous-même le hash du manifeste et comparez. Un champ de hash a une forme : exactement 64 caractères, chacun un chiffre hexadécimal minuscule, de 0 à 9 ou de a à f. Tout autre contenu dans ce champ n'est pas un hash, quoi qu'en ait voulu l'auteur.",
+   "it": "Una chiusura di segmento è la voce che sigilla un tratto di una catena: nomina il segmento, la sua testa, il suo tratto e lo SHA-256 del manifesto del segmento, il documento che elenca ciò che il segmento contiene. L'hash del manifesto è la promessa della chiusura: calcola tu stesso l'hash del manifesto e confronta. Un campo hash ha una forma: esattamente 64 caratteri, ciascuno una cifra esadecimale minuscola, da 0 a 9 o da a a f. Qualsiasi altra cosa in quel campo non è un hash, qualunque cosa intendesse chi lo ha scritto.",
+   "nl": "Een segmentafsluiting is de invoer die een deel van een keten verzegelt: ze noemt het segment, zijn kop, zijn bereik en de SHA-256 van het manifest van het segment, het document dat opsomt wat het segment bevat. De manifesthash is de belofte van de afsluiting: bereken zelf de hash van het manifest en vergelijk. Een hashveld heeft een vorm: precies 64 tekens, elk een kleine hexadecimale cijfer, 0 tot 9 of a tot f. Alles anders in dat veld is geen hash, wat de schrijver ook bedoelde.",
+   "ja": "セグメントクローズは、チェーンの一区間を封印するエントリです。セグメント、そのヘッド、その範囲、そしてセグメントのマニフェスト（セグメントに何が含まれるかを列挙する文書）のSHA-256を名指します。マニフェストのハッシュはクローズの約束です。自分でマニフェストをハッシュして比較してください。ハッシュフィールドには形があります。ちょうど64文字で、各文字は小文字の16進数、0から9またはaからfです。そのフィールドにそれ以外のものがあれば、書き手の意図が何であれ、それはハッシュではありません。"
+  },
+  {
+   "en": "The specimen: the close at anchor chain 333 was issued with its manifest field carrying the literal text e37f676bPLACEHOLDER — the first eight characters of the true hash, and then the word a builder leaves in a draft. The chain accepted it. The twin chain accepted it. Replay recomputed both chains to MATCH, because replay checks that each entry's hash follows from the entry before it; it does not check that a field inside an entry is the kind of thing the field claims to be. The placeholder passed every check that existed, because no check tested the field's form.",
+   "mr": "Namuna: anchor chain 333 varcha close tyachya manifest field madhe aksharashah e37f676bPLACEHOLDER ha text gheun aala — kharya hash chi pahili aath akshare, ani mag builder draft madhe thevto to shabd. Chain ne te swikarle. Twin chain ne hi swikarle. Replay ne donhi chains MATCH mhanoon punha kadhle, karan replay pratyek entry cha hash aadhichya entry varun yeto ka te tapasto; entry chya aatle field te sangte tya prakarche aahe ka, he te tapasat nahi. Jaagir shabd astitvat asalelya pratyek chachanit paas jhala, karan konatihi chachani field cha form tapasat navhati.",
+   "es": "El espécimen: el cierre en la cadena ancla 333 se emitió con su campo de manifiesto llevando el texto literal e37f676bPLACEHOLDER: los primeros ocho caracteres del hash verdadero, y luego la palabra que un constructor deja en un borrador. La cadena lo aceptó. La cadena gemela lo aceptó. La reproducción recalculó ambas cadenas hasta MATCH, porque la reproducción comprueba que el hash de cada entrada sigue de la entrada anterior; no comprueba que un campo dentro de una entrada sea la clase de cosa que el campo dice ser. El marcador pasó todas las comprobaciones que existían, porque ninguna comprobaba la forma del campo.",
+   "fr": "Le spécimen : la clôture à l'entrée 333 de la chaîne d'ancrage a été émise avec son champ de manifeste portant le texte littéral e37f676bPLACEHOLDER — les huit premiers caractères du vrai hash, puis le mot qu'un constructeur laisse dans un brouillon. La chaîne l'a accepté. La chaîne jumelle l'a accepté. Le rejeu a recalculé les deux chaînes jusqu'à MATCH, parce que le rejeu vérifie que le hash de chaque entrée suit de l'entrée précédente ; il ne vérifie pas qu'un champ à l'intérieur d'une entrée soit la sorte de chose que le champ prétend être. Le texte de remplacement a passé tous les contrôles qui existaient, parce qu'aucun contrôle ne testait la forme du champ.",
+   "it": "L'esemplare: la chiusura alla voce 333 della catena di ancoraggio è stata emessa con il suo campo manifesto che portava il testo letterale e37f676bPLACEHOLDER — i primi otto caratteri dell'hash vero, e poi la parola che un costruttore lascia in una bozza. La catena lo ha accettato. La catena gemella lo ha accettato. La riproduzione ha ricalcolato entrambe le catene fino a MATCH, perché la riproduzione verifica che l'hash di ogni voce segua dalla voce precedente; non verifica che un campo dentro una voce sia il tipo di cosa che il campo dichiara di essere. Il segnaposto ha superato ogni controllo esistente, perché nessun controllo verificava la forma del campo.",
+   "nl": "Het specimen: de afsluiting bij invoer 333 van de ankerketen werd uitgegeven met in haar manifestveld de letterlijke tekst e37f676bPLACEHOLDER — de eerste acht tekens van de echte hash, en daarna het woord dat een bouwer in een kladversie laat staan. De keten accepteerde het. De tweelingketen accepteerde het. Herberekening rekende beide ketens opnieuw tot MATCH, omdat herberekening controleert dat de hash van elke invoer volgt uit de voorgaande invoer; ze controleert niet of een veld in een invoer de soort van ding is die het veld beweert te zijn. De tijdelijke aanduiding doorstond elke controle die bestond, omdat geen enkele controle de vorm van het veld toetste.",
+   "ja": "標本：アンカーチェーン333のクローズは、マニフェストフィールドにリテラルテキスト「e37f676bPLACEHOLDER」を載せて発行されました。本物のハッシュの最初の8文字と、その後に構築者が下書きに残す単語です。チェーンはそれを受け入れました。双子チェーンも受け入れました。リプレイは両チェーンをMATCHと再計算しました。リプレイは各エントリのハッシュが前のエントリから続くかをチェックするのであって、エントリ内のフィールドが、そのフィールドが主張する種類のものであるかはチェックしないからです。プレースホルダは存在したすべてのチェックを通過しました。フィールドの形をテストするチェックがなかったからです。"
+  },
+  {
+   "en": "Detection",
+   "mr": "Shodh",
+   "es": "Detección",
+   "fr": "Détection",
+   "it": "Rilevamento",
+   "nl": "Detectie",
+   "ja": "検出"
+  },
+  {
+   "en": "The detection is a form check, and it is a reader's act, not a writer's promise: for every field that claims to be a SHA-256, test the form — 64 characters, all lowercase hex. It costs nothing, it needs no one's permission, and it runs over the record as filed. Run over the closes, it flags entry 333 on sight. The lesson generalizes: a record can be internally perfect — every link recomputing, every signature verifying — and still carry a field that is not what it says it is. Form is a separate predicate from linkage, and each needs its own check.",
+   "mr": "Shodh mhanje form check, ani to vachakacha act aahe, lekhakache vachan nahi: je pratyek field SHA-256 asalyacha daava karte, tyacha form tapasa — 64 akshare, sagle lowercase hex. Tyala kahich kharch yet nahi, konachihi parwangi lagat nahi, ani to file kelelya record var chalto. Closes var chalavla tar to entry 333 la jagevar pakadto. Paath samanyikaran karto: ek record aatun paripoorna asu shakto — pratyek link punha julnara, pratyek signature padtalnara — ani tarihi tyat ase field asu shakto je te sangte te nahi. Form ha linkage peksha vegla predicate aahe, ani pratyekala swatachi chachani lagte.",
+   "es": "La detección es una comprobación de forma, y es un acto del lector, no una promesa del escritor: para cada campo que dice ser un SHA-256, prueba la forma: 64 caracteres, todo hexadecimal en minúscula. No cuesta nada, no necesita el permiso de nadie, y se ejecuta sobre el registro tal como está archivado. Ejecutada sobre los cierres, marca la entrada 333 al instante. La lección se generaliza: un registro puede ser internamente perfecto — cada enlace recalculando, cada firma verificando — y aun así llevar un campo que no es lo que dice ser. La forma es un predicado separado del encadenamiento, y cada uno necesita su propia comprobación.",
+   "fr": "La détection est un contrôle de forme, et c'est un acte du lecteur, non une promesse de l'auteur : pour chaque champ qui prétend être un SHA-256, testez la forme — 64 caractères, tout en hexadécimal minuscule. Cela ne coûte rien, n'exige la permission de personne, et s'exécute sur le registre tel qu'il est déposé. Exécuté sur les clôtures, il signale l'entrée 333 au premier coup d'œil. La leçon se généralise : un registre peut être intérieurement parfait — chaque lien se recalculant, chaque signature se vérifiant — et porter pourtant un champ qui n'est pas ce qu'il dit être. La forme est un prédicat distinct de l'enchaînement, et chacun exige son propre contrôle.",
+   "it": "Il rilevamento è un controllo di forma, ed è un atto del lettore, non una promessa dello scrittore: per ogni campo che dichiara di essere uno SHA-256, verifica la forma — 64 caratteri, tutti esadecimali minuscoli. Non costa nulla, non richiede il permesso di nessuno, e si esegue sul registro così com'è archiviato. Eseguito sulle chiusure, segnala la voce 333 a vista. La lezione si generalizza: un registro può essere internamente perfetto — ogni collegamento che si ricalcola, ogni firma che si verifica — e portare comunque un campo che non è ciò che dice di essere. La forma è un predicato separato dal concatenamento, e ciascuno richiede il proprio controllo.",
+   "nl": "De detectie is een vormcontrole, en ze is een handeling van de lezer, geen belofte van de schrijver: toets voor elk veld dat beweert een SHA-256 te zijn de vorm — 64 tekens, allemaal kleine hex. Ze kost niets, ze heeft niemands toestemming nodig, en ze loopt over het record zoals het is gedeponeerd. Over de afsluitingen uitgevoerd, markeert ze invoer 333 op sight. De les generaliseert: een record kan inwendig volmaakt zijn — elke schakel herberekend, elke handtekening geverifieerd — en toch een veld dragen dat niet is wat het zegt te zijn. Vorm is een apart predicaat van koppeling, en elk heeft zijn eigen controle nodig.",
+   "ja": "検出は形のチェックであり、書き手の約束ではなく読み手の行為です。SHA-256だと主張するすべてのフィールドについて形をテストしてください。64文字、すべて小文字の16進数です。費用はかからず、誰の許可も要らず、ファイルされたままの記録に対して実行できます。クローズに対して実行すれば、エントリ333を一目で検出します。教訓は一般化します。記録は内部的には完璧でありながら（すべてのリンクが再計算され、すべての署名が検証されながら）、それが言うものではないフィールドを持つことがあります。形は連結とは別の述語であり、それぞれに独自のチェックが必要です。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kriti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "Apply the form check to each manifest field in the exhibit, by hand, and name the verdict for each close: PASS, or FAIL with the reason (wrong length, or a character outside 0–9 a–f). Then check your verdicts against the printed results.",
+   "mr": "Exhibit madhil pratyek manifest field var form check hatane lava, ani pratyek close sathi nikal sanga: PASS, kinva FAIL karanasah (chukichi lambi, kinva 0–9 a–f chya baheril akshar). Mag tumche nikal chhaplelya parinamanshi tapasa.",
+   "es": "Aplica la comprobación de forma a cada campo de manifiesto de la exhibición, a mano, y nombra el veredicto para cada cierre: PASS, o FAIL con la razón (longitud incorrecta, o un carácter fuera de 0–9 a–f). Luego comprueba tus veredictos contra los resultados impresos.",
+   "fr": "Appliquez le contrôle de forme à chaque champ de manifeste de la pièce, à la main, et nommez le verdict pour chaque clôture : PASS, ou FAIL avec la raison (longueur fausse, ou un caractère hors de 0–9 a–f). Vérifiez ensuite vos verdicts contre les résultats imprimés.",
+   "it": "Applica il controllo di forma a ciascun campo manifesto dell'esposizione, a mano, e nomina il verdetto per ciascuna chiusura: PASS, oppure FAIL con la ragione (lunghezza errata, o un carattere fuori da 0–9 a–f). Poi confronta i tuoi verdetti con i risultati stampati.",
+   "nl": "Pas de vormcontrole met de hand toe op elk manifestveld in het exhibit, en noem het oordeel voor elke afsluiting: PASS, of FAIL met de reden (verkeerde lengte, of een teken buiten 0–9 a–f). Controleer daarna je oordelen tegen de afgedrukte resultaten.",
+   "ja": "展示の各マニフェストフィールドに形のチェックを手で適用し、各クローズについて判定を述べてください。PASS、または理由付きのFAIL（長さが違う、または0–9 a–fの範囲外の文字）。その後、自分の判定を印刷された結果と照合してください。"
+  },
+  {
+   "en": "Field A is the quieter lesson. Its value looks like a hash and is made of the right characters; only the count betrays it. A check that eyeballs the shape passes it. A check that counts does not.",
+   "mr": "Field A ha shant pane mahatvacha paath aahe. Tyache mulya hash sarkhe disate ani barobar aksharanche banlele aahe; fakt mojmap tyala pakadte. Aakar andajane pahnari chachani tyala paas karte. Mojnaari chachani karat nahi.",
+   "es": "El campo A es la lección más silenciosa. Su valor parece un hash y está hecho de los caracteres correctos; solo el conteo lo delata. Una comprobación que mira la forma por encima lo pasa. Una comprobación que cuenta, no.",
+   "fr": "Le champ A est la leçon la plus discrète. Sa valeur ressemble à un hash et est faite des bons caractères ; seul le compte la trahit. Un contrôle qui regarde la forme du coin de l'œil la laisse passer. Un contrôle qui compte, non.",
+   "it": "Il campo A è la lezione più silenziosa. Il suo valore sembra un hash ed è fatto dei caratteri giusti; solo il conteggio lo tradisce. Un controllo che guarda la forma con un'occhiata lo lascia passare. Un controllo che conta, no.",
+   "nl": "Veld A is de stillere les. Zijn waarde lijkt op een hash en is gemaakt van de juiste tekens; alleen de telling verraadt hem. Een controle die de vorm vluchtig bekijkt, laat hem door. Een controle die telt, niet.",
+   "ja": "フィールドAは、より静かな教訓です。その値はハッシュのように見え、正しい文字でできています。それを暴くのは数だけです。形を目で追うチェックはそれを通します。数えるチェックは通しません。"
+  },
+  {
+   "en": "Remediation",
+   "mr": "Upaay",
+   "es": "Remediación",
+   "fr": "Correction",
+   "it": "Rimedio",
+   "nl": "Herstel",
+   "ja": "修復"
+  },
+  {
+   "en": "The remediation stands in two halves, and both are on the record. The filed entry is never edited: a correction entry (anchor chain 334, with its twin) binds the true manifest hash, e37f676bd7f079e9137e41b93aade90a588bad620ed8adf88b4c4c1902da9a60, and names the defect it corrects. And the writer now refuses: a segment close whose manifest field is not 64 lowercase hex characters is not issued, and the refusal itself is receipted on the chain, so the record shows both the attempts and their dispositions. Detection by readers found the specimen; the writer's guard is what keeps the next one from being filed.",
+   "mr": "Upaay don ardhyat ubha aahe, ani donhi record var aahet. File keleli entry kadhihi edit keli jat nahi: ek correction entry (anchor chain 334, tyachya twin sah) khara manifest hash bandhte, e37f676bd7f079e9137e41b93aade90a588bad620ed8adf88b4c4c1902da9a60, ani ti durust karat asalela dosh naavane sangte. Ani lekhak aata nakar deto: jya segment close cha manifest field 64 lowercase hex akshare nahi, to issue kela jat nahi, ani nakar swatah chain var receipted aahe, mhanje record prayatna ani tyanche nikal donhi dakhavto. Vachakanchya shodhane namuna sapadla; lekhakacha rakshak mhanje pudcha file honya pasun thambavto.",
+   "es": "La remediación se sostiene en dos mitades, y ambas están en el registro. La entrada archivada nunca se edita: una entrada de corrección (cadena ancla 334, con su gemela) vincula el hash de manifiesto verdadero, e37f676bd7f079e9137e41b93aade90a588bad620ed8adf88b4c4c1902da9a60, y nombra el defecto que corrige. Y el escritor ahora se niega: un cierre de segmento cuyo campo de manifiesto no tiene 64 caracteres hexadecimales en minúscula no se emite, y la negativa misma queda asentada en la cadena, de modo que el registro muestra tanto los intentos como sus disposiciones. La detección por los lectores encontró el espécimen; la guarda del escritor es lo que impide que el siguiente se archive.",
+   "fr": "La correction tient en deux moitiés, et les deux sont dans le registre. L'entrée déposée n'est jamais modifiée : une entrée de correction (chaîne d'ancrage 334, avec sa jumelle) lie le vrai hash de manifeste, e37f676bd7f079e9137e41b93aade90a588bad620ed8adf88b4c4c1902da9a60, et nomme le défaut qu'elle corrige. Et l'auteur refuse désormais : une clôture de segment dont le champ de manifeste n'a pas 64 caractères hexadécimaux minuscules n'est pas émise, et le refus lui-même est consigné dans la chaîne, si bien que le registre montre à la fois les tentatives et leurs dispositions. La détection par les lecteurs a trouvé le spécimen ; la garde de l'auteur est ce qui empêche le suivant d'être déposé.",
+   "it": "Il rimedio si regge in due metà, ed entrambe sono nel registro. La voce archiviata non viene mai modificata: una voce di correzione (catena di ancoraggio 334, con la sua gemella) vincola l'hash di manifesto vero, e37f676bd7f079e9137e41b93aade90a588bad620ed8adf88b4c4c1902da9a60, e nomina il difetto che corregge. E lo scrittore ora rifiuta: una chiusura di segmento il cui campo manifesto non ha 64 caratteri esadecimali minuscoli non viene emessa, e il rifiuto stesso è registrato sulla catena, così il registro mostra sia i tentativi sia le loro disposizioni. Il rilevamento da parte dei lettori ha trovato l'esemplare; la guardia dello scrittore è ciò che impedisce al prossimo di essere archiviato.",
+   "nl": "Het herstel staat in twee helften, en beide staan in het record. De gedeponeerde invoer wordt nooit bewerkt: een correctie-invoer (ankerketen 334, met haar tweeling) bindt de echte manifesthash, e37f676bd7f079e9137e41b93aade90a588bad620ed8adf88b4c4c1902da9a60, en noemt het defect dat ze corrigeert. En de schrijver weigert nu: een segmentafsluiting waarvan het manifestveld geen 64 kleine hex-tekens telt, wordt niet uitgegeven, en de weigering zelf wordt op de keten geregistreerd, zodat het record zowel de pogingen als hun beschikkingen toont. Detectie door lezers vond het specimen; de wacht van de schrijver is wat voorkomt dat de volgende wordt gedeponeerd.",
+   "ja": "修復は二つの半分から成り、どちらも記録にあります。ファイルされたエントリは決して編集されません。訂正エントリ（アンカーチェーン334、その双子とともに）が本物のマニフェストハッシュ e37f676bd7f079e9137e41b93aade90a588bad620ed8adf88b4c4c1902da9a60 を結びつけ、それが訂正する欠陥を名指します。そして書き手は今や拒否します。マニフェストフィールドが小文字16進数64文字でないセグメントクローズは発行されず、拒否自体がチェーンに記録されるため、記録は試みとその処理の両方を示します。読み手による検出が標本を見つけました。書き手のガードが、次のものがファイルされるのを防ぎます。"
+  },
+  {
+   "en": "Assessment",
+   "mr": "Mulyankan",
+   "es": "Evaluación",
+   "fr": "Évaluation",
+   "it": "Valutazione",
+   "nl": "Beoordeling",
+   "ja": "評価"
+  },
+  {
+   "en": "1. State the form of a SHA-256 field. 2. Why did replay return MATCH over a chain carrying the placeholder? 3. In the exhibit, which field fails on length alone, and which on character set? 4. The remediation has two halves: what does each half do, and why is the filed entry itself left standing?",
+   "mr": "1. SHA-256 field cha form sanga. 2. Placeholder asnarya chain var replay ne MATCH ka dile? 3. Exhibit madhe, konte field fakt lambivar apayshi tharte, ani konte akshar-sanchavar? 4. Upaayache don ardha aahet: pratyek ardha kay karto, ani file keleli entry swatah tashi ka thevli jate?",
+   "es": "1. Enuncia la forma de un campo SHA-256. 2. ¿Por qué la reproducción devolvió MATCH sobre una cadena que llevaba el marcador? 3. En la exhibición, ¿qué campo falla solo por longitud, y cuál por el conjunto de caracteres? 4. La remediación tiene dos mitades: ¿qué hace cada mitad, y por qué la entrada archivada misma queda en pie?",
+   "fr": "1. Énoncez la forme d'un champ SHA-256. 2. Pourquoi le rejeu a-t-il renvoyé MATCH sur une chaîne portant le texte de remplacement ? 3. Dans la pièce, quel champ échoue sur la seule longueur, et lequel sur le jeu de caractères ? 4. La correction a deux moitiés : que fait chaque moitié, et pourquoi l'entrée déposée elle-même reste-t-elle en place ?",
+   "it": "1. Enuncia la forma di un campo SHA-256. 2. Perché la riproduzione ha restituito MATCH su una catena che portava il segnaposto? 3. Nell'esposizione, quale campo fallisce solo per la lunghezza, e quale per l'insieme di caratteri? 4. Il rimedio ha due metà: cosa fa ciascuna metà, e perché la voce archiviata stessa resta in piedi?",
+   "nl": "1. Noem de vorm van een SHA-256-veld. 2. Waarom gaf herberekening MATCH over een keten die de tijdelijke aanduiding droeg? 3. Welk veld in het exhibit faalt alleen op lengte, en welk op de tekenset? 4. Het herstel heeft twee helften: wat doet elke helft, en waarom blijft de gedeponeerde invoer zelf staan?",
+   "ja": "1. SHA-256フィールドの形を述べてください。2. プレースホルダを持つチェーンに対してリプレイがMATCHを返したのはなぜですか。3. 展示では、どのフィールドが長さだけで不合格になり、どのフィールドが文字集合で不合格になりますか。4. 修復には二つの半分があります。各半分は何をし、ファイルされたエントリ自体はなぜそのまま残されるのですか。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karte, ani kay siddha karat nahi",
+   "es": "Lo que demuestra, y lo que no demuestra",
+   "fr": "Ce que cela prouve, et ce que cela ne prouve pas",
+   "it": "Cosa dimostra, e cosa non dimostra",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "それが証明することと、証明しないこと"
+  },
+  {
+   "en": "What it proves: form is checkable by any reader at no cost, and a writer can be made to refuse what the form forbids, with the refusal on the record. What it does not prove: that a well-formed hash is the right hash. A 64-character hex string can still name the wrong manifest; form is necessary, never sufficient — the binding is proved by hashing the manifest and comparing, which is the act the close exists to invite.",
+   "mr": "Te kay siddha karte: form konatahi vachak fukat tapasu shakto, ani lekhakala form je manai karte te nakar karayla lavta yete, nakar record var asun. Te kay siddha karat nahi: yogya form cha hash mhanje barobar hash. 64-akshari hex string tarihi chukicha manifest sangu shakto; form avashyak aahe, kadhihi puresa nahi — bandhan manifest hash karun ani tulana karun siddha hote, jo act close aamantrit karayla astitvat aahe.",
+   "es": "Lo que demuestra: la forma la puede comprobar cualquier lector sin costo, y se puede hacer que un escritor se niegue a lo que la forma prohíbe, con la negativa en el registro. Lo que no demuestra: que un hash bien formado sea el hash correcto. Una cadena hexadecimal de 64 caracteres aún puede nombrar el manifiesto equivocado; la forma es necesaria, nunca suficiente: el vínculo se demuestra calculando el hash del manifiesto y comparando, que es el acto que el cierre existe para invitar.",
+   "fr": "Ce que cela prouve : la forme peut être vérifiée par tout lecteur sans coût, et l'on peut obliger un auteur à refuser ce que la forme interdit, le refus étant dans le registre. Ce que cela ne prouve pas : qu'un hash bien formé soit le bon hash. Une chaîne hexadécimale de 64 caractères peut encore nommer le mauvais manifeste ; la forme est nécessaire, jamais suffisante — le lien se prouve en calculant le hash du manifeste et en comparant, qui est l'acte que la clôture existe pour inviter.",
+   "it": "Cosa dimostra: la forma è verificabile da qualsiasi lettore senza costo, e si può far sì che uno scrittore rifiuti ciò che la forma vieta, con il rifiuto nel registro. Cosa non dimostra: che un hash ben formato sia l'hash giusto. Una stringa esadecimale di 64 caratteri può ancora nominare il manifesto sbagliato; la forma è necessaria, mai sufficiente — il vincolo si dimostra calcolando l'hash del manifesto e confrontando, che è l'atto che la chiusura esiste per invitare.",
+   "nl": "Wat het bewijst: de vorm is door elke lezer kosteloos te controleren, en een schrijver kan ertoe gebracht worden te weigeren wat de vorm verbiedt, met de weigering in het record. Wat het niet bewijst: dat een goedgevormde hash de juiste hash is. Een hexstring van 64 tekens kan nog steeds het verkeerde manifest noemen; vorm is noodzakelijk, nooit voldoende — de binding wordt bewezen door het manifest te hashen en te vergelijken, wat de handeling is waartoe de afsluiting bestaat uit te nodigen.",
+   "ja": "それが証明すること：形はどの読み手でも無償でチェックでき、書き手に形が禁じるものを拒否させることができ、その拒否は記録に残ります。それが証明しないこと：整った形のハッシュが正しいハッシュであること。64文字の16進文字列でも、間違ったマニフェストを指すことがあります。形は必要ですが、決して十分ではありません。結びつきは、マニフェストをハッシュして比較することで証明されます。それはクローズが招くために存在する行為です。"
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50.",
+   "mr": "Shikshan khule aahe. Padtalni ha gated act aahe, manjur $0.50 var.",
+   "es": "El aprendizaje es abierto. La validación es el acto controlado, al precio ratificado de $0.50.",
+   "fr": "L'apprentissage est ouvert. La validation est l'acte contrôlé, au tarif ratifié de 0,50 $.",
+   "it": "L'apprendimento è aperto. La convalida è l'atto controllato, alla tariffa ratificata di $0.50.",
+   "nl": "Leren is open. Validatie is de gecontroleerde handeling, tegen het bekrachtigde tarief van $0,50.",
+   "ja": "学習は開かれています。検証はゲートされた行為で、批准された$0.50です。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Vishay suchikade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retour à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

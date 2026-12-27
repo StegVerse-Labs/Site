@@ -1,0 +1,133 @@
+{
+ "page": "settlement",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "Settlement",
+   "mr": "Settlement",
+   "es": "Liquidación",
+   "fr": "Règlement",
+   "it": "Liquidazione",
+   "nl": "Afwikkeling",
+   "ja": "決済"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "A crossing's payment is authorized at presentation and settled after the act. Between the two, the obligation stands on the chain as PENDING, receipted before any network call is made, so the rail's duty to settle exists on the record before it exists on the network. Settlement itself moves the authorized USDC to the payee on Base. For the specimen crossing, settlement completed through the endpoint's own relayer: transaction 0x676a086b1735d3013cff877613f7fa071ffa6a76b2a3ba89cf513855138275ae, block 70095114, and the pair's settlement state reads SETTLED.",
+   "mr": "Crossing che payment sadar kartana adhikrut kele jate ani kruti nantar settled kele jate. Donhinchya darmyan, dayitva chain var PENDING mhanun ubhe aste, kontyahi network call chya aadhi receipt kelele, mhanun settle karnyache rail che kartavya network var astitvat yenyaaadhi record var astitvat aste. Settlement swataha adhikrut USDC Base var payee kade halavate. Namuna crossing saathi, settlement endpoint chya swatachya relayer dware purn jhale: transaction 0x676a086b1735d3013cff877613f7fa071ffa6a76b2a3ba89cf513855138275ae, block 70095114, ani jodichi settlement sthiti SETTLED vachate.",
+   "es": "El pago de un cruce se autoriza en la presentación y se liquida después del acto. Entre ambos, la obligación está en la cadena como PENDING, recibida antes de que se haga cualquier llamada de red, de modo que el deber del riel de liquidar existe en el registro antes de existir en la red. La liquidación en sí mueve el USDC autorizado al beneficiario en Base. Para el cruce espécimen, la liquidación se completó a través del propio relayer del endpoint: transacción 0x676a086b1735d3013cff877613f7fa071ffa6a76b2a3ba89cf513855138275ae, bloque 70095114, y el estado de liquidación del par lee SETTLED.",
+   "fr": "Le paiement d'un croisement est autorisé à la présentation et réglé après l'acte. Entre les deux, l'obligation se tient sur la chaîne comme PENDING, reçue avant qu'aucun appel réseau soit fait, de sorte que le devoir du rail de régler existe sur l'enregistrement avant d'exister sur le réseau. Le règlement lui-même déplace l'USDC autorisé vers le bénéficiaire sur Base. Pour le croisement spécimen, le règlement s'est achevé par le propre relayer de l'endpoint : transaction 0x676a086b1735d3013cff877613f7fa071ffa6a76b2a3ba89cf513855138275ae, bloc 70095114, et l'état de règlement de la paire lit SETTLED.",
+   "it": "Il pagamento di un attraversamento viene autorizzato alla presentazione e liquidato dopo l'atto. Tra i due, l'obbligo sta sulla catena come PENDING, ricevuto prima che venga fatta qualsiasi chiamata di rete, così il dovere del binario di liquidare esiste sul record prima di esistere sulla rete. La liquidazione stessa sposta l'USDC autorizzato al beneficiario su Base. Per l'attraversamento campione, la liquidazione si è completata attraverso il relayer proprio dell'endpoint: transazione 0x676a086b1735d3013cff877613f7fa071ffa6a76b2a3ba89cf513855138275ae, blocco 70095114, e lo stato di liquidazione della coppia legge SETTLED.",
+   "nl": "De betaling van een crossing wordt bij presentatie geautoriseerd en na de handeling afgewikkeld. Tussen de twee staat de verplichting op de keten als PENDING, ontvangen voordat er een netwerkaanroep wordt gedaan, zodat de plicht van de rail om af te wikkelen op het record bestaat voordat zij op het netwerk bestaat. Afwikkeling zelf verplaatst de geautoriseerde USDC naar de begunstigde op Base. Voor de specimen-crossing voltooide de afwikkeling via de eigen relayer van het endpoint: transactie 0x676a086b1735d3013cff877613f7fa071ffa6a76b2a3ba89cf513855138275ae, blok 70095114, en de afwikkelingstoestand van het paar leest SETTLED.",
+   "ja": "クロッシングの支払いは提示時に認可され、行為の後に決済されます。その間、義務はチェーン上にPENDINGとして立ち、ネットワークコールが行われる前に領収されるため、レールが決済する義務は、ネットワーク上に存在する前に記録上に存在します。決済自体は、認可されたUSDCをBase上の受取人に移動させます。標本クロッシングについては、決済はエンドポイント自身のリレイヤーを通じて完了しました。トランザクション0x676a086b1735d3013cff877613f7fa071ffa6a76b2a3ba89cf513855138275ae、ブロック70095114、そしてペアの決済状態はSETTLEDと読みます。"
+  },
+  {
+   "en": "The rail is demand-instantiated: it is born by the act that needs it and dismisses itself when nothing is owed. That shape creates an obligation of its own: an instance that dismisses itself with a settlement still PENDING must not lose it. So dismissal is gated on proof that nothing is owed, and the next instance an act births runs a sweeper that enumerates pending settlements from the chain and resumes them. The record, not the process, is what remembers what the rail owes.",
+   "mr": "Rail maganine tayar hote: ti jya kruticha garaj aste tya krutine janmala yete ani jevha kahihi dene naste tevha swatala barkhast karte. To aakar tyache swata che dayitva nirman karato: settlement ajunahi PENDING asatana swatala barkhast karnarya instance ne te haravta kaama naye. Mhanun barkhasti kahihi dene nahiye ya puravyavar gated aahe, ani pudhcha instance jo ek kruti janmala dete to ek sweeper chalavto jo chain varun pending settlements mojato ani tyana punha suru karato. Record, prakriya nahi, rail kay dete te aathavte.",
+   "es": "El riel se instancia por demanda: nace por el acto que lo necesita y se despide a sí mismo cuando no se debe nada. Esa forma crea una obligación propia: una instancia que se despide con una liquidación todavía PENDING no debe perderla. Así que el despido está condicionado a la prueba de que no se debe nada, y la siguiente instancia que un acto hace nacer ejecuta un barrendero que enumera las liquidaciones pendientes desde la cadena y las reanuda. El registro, no el proceso, es lo que recuerda lo que el riel debe.",
+   "fr": "Le rail est instancié à la demande : il naît par l'acte qui en a besoin et se congédie lui-même lorsque rien n'est dû. Cette forme crée une obligation propre : une instance qui se congédie avec un règlement encore PENDING ne doit pas le perdre. Donc le congédiement est conditionné à la preuve que rien n'est dû, et l'instance suivante qu'un acte fait naître exécute un balayeur qui énumère les règlements en attente depuis la chaîne et les reprend. L'enregistrement, non le processus, est ce qui se souvient de ce que le rail doit.",
+   "it": "Il binario è istanziato a domanda: nasce dall'atto che ne ha bisogno e si congeda da sé quando nulla è dovuto. Quella forma crea un obbligo proprio: un'istanza che si congeda con una liquidazione ancora PENDING non deve perderla. Così il congedo è condizionato alla prova che nulla è dovuto, e l'istanza successiva che un atto fa nascere esegue uno spazzino che enumera le liquidazioni in sospeso dalla catena e le riprende. Il record, non il processo, è ciò che ricorda ciò che il binario deve.",
+   "nl": "De rail wordt op aanvraag geïnstantieerd: zij wordt geboren door de handeling die haar nodig heeft en ontslaat zichzelf wanneer er niets verschuldigd is. Die vorm schept een eigen verplichting: een instantie die zichzelf ontslaat met een afwikkeling nog PENDING mag haar niet verliezen. Dus is ontslag gegateerd op bewijs dat er niets verschuldigd is, en de volgende instantie die een handeling baart draait een veger die openstaande afwikkelingen uit de keten opsomt en hervat. Het record, niet het proces, is wat onthoudt wat de rail verschuldigd is.",
+   "ja": "レールは需要によってインスタンス化されます。それを必要とする行為によって生まれ、借りが何もなくなると自らを解散します。その形は独自の義務を生み出します。決済がまだPENDINGである状態で自らを解散するインスタンスは、それを失ってはなりません。そのため、解散は、何も借りがないことの証明によってゲートされ、行為が生み出す次のインスタンスは、チェーンから保留中の決済を列挙し、それらを再開するスイーパーを実行します。プロセスではなく記録が、レールが何を借りているかを覚えています。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "Match the settlement leg to its crossing from the exhibit. Name the three terms that must agree between them, and the state the leg stood in before the network answered.",
+   "mr": "Settlement leg tyachya crossing shi exhibit varun julava. Donhin madhe julayalach havya tya teen ati sanga, ani network ne uttar denyapurvi leg jya sthitit ubha hota ti sthiti sanga.",
+   "es": "Empareja el tramo de liquidación con su cruce desde la exhibición. Nombra los tres términos que deben concordar entre ellos, y el estado en que el tramo estaba antes de que la red respondiera.",
+   "fr": "Appariez la jambe de règlement à son croisement à partir de l'exhibit. Nommez les trois termes qui doivent concorder entre eux, et l'état dans lequel la jambe se tenait avant que le réseau réponde.",
+   "it": "Abbina la gamba di liquidazione al suo attraversamento dall'exhibit. Nomina i tre termini che devono concordare tra loro, e lo stato in cui la gamba stava prima che la rete rispondesse.",
+   "nl": "Koppel de afwikkelingsbeen aan haar crossing vanuit het exhibit. Noem de drie termen die tussen hen moeten overeenkomen, en de toestand waarin het been stond voordat het netwerk antwoordde.",
+   "ja": "展示から、決済レッグをそのクロッシングと対応させてください。その間で一致しなければならない3つの条件と、ネットワークが応答する前にレッグが立っていた状態を名指してください。"
+  },
+  {
+   "en": "Crossing: PAIR-000307, amount 16,408 micro-USDC, payTo 0x7721aB66161e60fCcA59CCe2A86817cbdd9b16Be. Settlement leg, same pair: amount 16,408 micro-USDC, to the same payTo, state at receipt: PENDING. Settlement outcome: SETTLED, transaction 0x676a086b…, block 70095114, relayer 0xB4a019cfd17DE2E6B00Aa2DAB159e24d9235Fb17.",
+   "mr": "Crossing: PAIR-000307, amount 16,408 micro-USDC, payTo 0x7721aB66161e60fCcA59CCe2A86817cbdd9b16Be. Settlement leg, same pair: amount 16,408 micro-USDC, to the same payTo, state at receipt: PENDING. Settlement outcome: SETTLED, transaction 0x676a086b…, block 70095114, relayer 0xB4a019cfd17DE2E6B00Aa2DAB159e24d9235Fb17.",
+   "es": "Crossing: PAIR-000307, amount 16,408 micro-USDC, payTo 0x7721aB66161e60fCcA59CCe2A86817cbdd9b16Be. Settlement leg, same pair: amount 16,408 micro-USDC, to the same payTo, state at receipt: PENDING. Settlement outcome: SETTLED, transaction 0x676a086b…, block 70095114, relayer 0xB4a019cfd17DE2E6B00Aa2DAB159e24d9235Fb17.",
+   "fr": "Crossing: PAIR-000307, amount 16,408 micro-USDC, payTo 0x7721aB66161e60fCcA59CCe2A86817cbdd9b16Be. Settlement leg, same pair: amount 16,408 micro-USDC, to the same payTo, state at receipt: PENDING. Settlement outcome: SETTLED, transaction 0x676a086b…, block 70095114, relayer 0xB4a019cfd17DE2E6B00Aa2DAB159e24d9235Fb17.",
+   "it": "Crossing: PAIR-000307, amount 16,408 micro-USDC, payTo 0x7721aB66161e60fCcA59CCe2A86817cbdd9b16Be. Settlement leg, same pair: amount 16,408 micro-USDC, to the same payTo, state at receipt: PENDING. Settlement outcome: SETTLED, transaction 0x676a086b…, block 70095114, relayer 0xB4a019cfd17DE2E6B00Aa2DAB159e24d9235Fb17.",
+   "nl": "Crossing: PAIR-000307, amount 16,408 micro-USDC, payTo 0x7721aB66161e60fCcA59CCe2A86817cbdd9b16Be. Settlement leg, same pair: amount 16,408 micro-USDC, to the same payTo, state at receipt: PENDING. Settlement outcome: SETTLED, transaction 0x676a086b…, block 70095114, relayer 0xB4a019cfd17DE2E6B00Aa2DAB159e24d9235Fb17.",
+   "ja": "Crossing: PAIR-000307, amount 16,408 micro-USDC, payTo 0x7721aB66161e60fCcA59CCe2A86817cbdd9b16Be. Settlement leg, same pair: amount 16,408 micro-USDC, to the same payTo, state at receipt: PENDING. Settlement outcome: SETTLED, transaction 0x676a086b…, block 70095114, relayer 0xB4a019cfd17DE2E6B00Aa2DAB159e24d9235Fb17."
+  },
+  {
+   "en": "The pair id, the amount, and the payee agree, which is what makes this leg this crossing's settlement and no other. Before the network answered, the leg stood PENDING on the chain: the obligation was already a fact of the record while it was not yet a fact of the network, and had the instance died there, the sweeper's enumeration would have found it by that state alone.",
+   "mr": "Pair id, rakam, ani payee jultatat, jach ha leg ya crossing cha settlement banavate ani dusrya kontyahi nahi. Network ne uttar denyapurvi, leg chain var PENDING ubha hota: dayitva aadhich record cha tathya hote jevha te ajunahi network cha tathya navhate, ani instance tithe melihi asti tar, sweeper chya mojanila te fakt tya sthitivarun sapadle aste.",
+   "es": "El id del par, el monto y el beneficiario concuerdan, que es lo que hace de este tramo la liquidación de este cruce y de ningún otro. Antes de que la red respondiera, el tramo estaba PENDING en la cadena: la obligación ya era un hecho del registro mientras aún no era un hecho de la red, y si la instancia hubiera muerto allí, la enumeración del barrendero la habría encontrado solo por ese estado.",
+   "fr": "L'identifiant de la paire, le montant et le bénéficiaire concordent, ce qui fait de cette jambe le règlement de ce croisement et d'aucun autre. Avant que le réseau réponde, la jambe se tenait PENDING sur la chaîne : l'obligation était déjà un fait de l'enregistrement alors qu'elle n'était pas encore un fait du réseau, et si l'instance y était morte, l'énumération du balayeur l'aurait trouvée par cet état seul.",
+   "it": "L'id della coppia, l'importo e il beneficiario concordano, che è ciò che rende questa gamba la liquidazione di questo attraversamento e di nessun altro. Prima che la rete rispondesse, la gamba stava PENDING sulla catena: l'obbligo era già un fatto del record mentre non era ancora un fatto della rete, e se l'istanza fosse morta lì, l'enumerazione dello spazzino l'avrebbe trovata solo per quello stato.",
+   "nl": "De paar-id, het bedrag en de begunstigde komen overeen, wat dit been tot de afwikkeling van deze crossing maakt en van geen andere. Voordat het netwerk antwoordde, stond het been PENDING op de keten: de verplichting was al een feit van het record terwijl zij nog geen feit van het netwerk was, en als de instantie daar was gestorven, zou de opsomming van de veger haar alleen aan die toestand hebben gevonden.",
+   "ja": "ペアid、金額、そして受取人が一致します。それが、このレッグをこのクロッシングの決済とし、他のものではないものにしています。ネットワークが応答する前、レッグはチェーン上にPENDINGとして立っていました。義務は、まだネットワークの事実ではない間に、すでに記録の事実であり、インスタンスがそこで死んでいたとしても、スイーパーの列挙はその状態だけでそれを見つけていたでしょう。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "At this integration the pair is the chain's settlement receipt and the network's transaction. The chain holds the obligation and its outcome; the network holds the transfer, visible to anyone. Either can be checked without the other, and a settlement claimed on the chain with no transaction on the network, or a transfer on the network with no pair on the chain, is a defect with a name and a location.",
+   "mr": "Ya integration var jodi mhanje chain cha settlement receipt ani network cha transaction. Chain dayitva ani tyacha nikal thevate; network hastantaran thevate, konalahi disel ase. Donhi ekamekashivay tapasata yetat, ani chain var dava kelela settlement jyacha network var transaction nahi, kinva network varil hastantaran jyachi chain var jodi nahi, ha nav ani sthan asalela dosh aahe.",
+   "es": "En esta integración, el par es el recibo de liquidación de la cadena y la transacción de la red. La cadena guarda la obligación y su resultado; la red guarda la transferencia, visible para cualquiera. Cada uno puede comprobarse sin el otro, y una liquidación reclamada en la cadena sin transacción en la red, o una transferencia en la red sin par en la cadena, es un defecto con un nombre y una ubicación.",
+   "fr": "À cette intégration, la paire est le reçu de règlement de la chaîne et la transaction du réseau. La chaîne détient l'obligation et son résultat ; le réseau détient le transfert, visible par n'importe qui. Chacun peut être vérifié sans l'autre, et un règlement réclamé sur la chaîne sans transaction sur le réseau, ou un transfert sur le réseau sans paire sur la chaîne, est un défaut avec un nom et un emplacement.",
+   "it": "A questa integrazione la coppia è la ricevuta di liquidazione della catena e la transazione della rete. La catena detiene l'obbligo e il suo esito; la rete detiene il trasferimento, visibile a chiunque. Ciascuno può essere verificato senza l'altro, e una liquidazione reclamata sulla catena senza transazione sulla rete, o un trasferimento sulla rete senza coppia sulla catena, è un difetto con un nome e una posizione.",
+   "nl": "Bij deze integratie is het paar het afwikkelingsontvangstbewijs van de keten en de transactie van het netwerk. De keten houdt de verplichting en haar uitkomst; het netwerk houdt de overdracht, zichtbaar voor iedereen. Elk kan zonder de andere worden gecontroleerd, en een afwikkeling die op de keten wordt opgeëist zonder transactie op het netwerk, of een overdracht op het netwerk zonder paar op de keten, is een defect met een naam en een locatie.",
+   "ja": "この統合では、ペアはチェーンの決済領収書とネットワークのトランザクションです。チェーンは義務とその結果を保持し、ネットワークは、誰にでも見える転送を保持します。どちらも他方なしに確認でき、チェーン上で主張された決済でネットワーク上にトランザクションがないもの、あるいはネットワーク上の転送でチェーン上にペアがないものは、名前と場所のある欠陥です。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: that the money moved, in the amount and to the payee the crossing named, and that the obligation was carried on the record from before the move until after it. What it does not prove: that the payer was wise to pay, or the evaluation worth its price. Settlement is the rail keeping its word about movement; the worth of what moved is graded elsewhere.",
+   "mr": "Te kay siddha karta: ki paise halale, crossing ne nav dilelya rakmet ani payee kade, ani dayitva halanyachya aadhi pasun halalya nantar paryant record var nele gele. Te kay siddha karat nahi: ki bharnara paise bharnyat shahana hota, kinva mulyankan tyachya kimmatila layak hote. Settlement mhanje rail halchali baddal aapla shabd palte; je halale tyachi kimmat itar thikani mojali jate.",
+   "es": "Lo que prueba: que el dinero se movió, en el monto y al beneficiario que el cruce nombró, y que la obligación fue llevada en el registro desde antes del movimiento hasta después de él. Lo que no prueba: que el pagador fue sabio al pagar, o que la evaluación valiera su precio. La liquidación es el riel cumpliendo su palabra sobre el movimiento; el valor de lo que se movió se califica en otra parte.",
+   "fr": "Ce qu'elle prouve : que l'argent a bougé, dans le montant et vers le bénéficiaire que le croisement a nommés, et que l'obligation a été portée sur l'enregistrement depuis avant le mouvement jusqu'après lui. Ce qu'elle ne prouve pas : que le payeur a été sage de payer, ou que l'évaluation valait son prix. Le règlement est le rail tenant sa parole sur le mouvement ; la valeur de ce qui a bougé se note ailleurs.",
+   "it": "Cosa prova: che il denaro si è mosso, nell'importo e al beneficiario che l'attraversamento ha nominato, e che l'obbligo è stato portato sul record da prima del movimento fino a dopo di esso. Cosa non prova: che il pagatore sia stato saggio a pagare, o che la valutazione valesse il suo prezzo. La liquidazione è il binario che mantiene la sua parola sul movimento; il valore di ciò che si è mosso si valuta altrove.",
+   "nl": "Wat het bewijst: dat het geld bewoog, in het bedrag en naar de begunstigde die de crossing noemde, en dat de verplichting op het record werd gedragen van vóór de beweging tot erna. Wat het niet bewijst: dat de betaler wijs was om te betalen, of dat de evaluatie haar prijs waard was. Afwikkeling is de rail die haar woord over beweging houdt; de waarde van wat bewoog wordt elders beoordeeld.",
+   "ja": "証明すること：お金が移動したこと、クロッシングが名指した金額で、名指した受取人へ、そして義務が移動の前から移動の後まで記録上に保持されたこと。証明しないこと：支払者が支払うことが賢明であったこと、あるいは評価がその価格に値したこと。決済とは、レールが移動についての言葉を守ることです。移動したものの価値は、他の場所で評価されます。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

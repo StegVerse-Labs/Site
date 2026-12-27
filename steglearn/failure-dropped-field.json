@@ -1,0 +1,169 @@
+{
+ "page": "failure-dropped-field",
+ "title": "The Field the Builder Dropped — StegLearn",
+ "form": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "The Field the Builder Dropped",
+   "mr": "Builder ne takun dilele field",
+   "es": "El campo que el constructor dejó caer",
+   "fr": "Le champ que le constructeur a laissé tomber",
+   "it": "Il campo che il costruttore ha lasciato cadere",
+   "nl": "Het veld dat de bouwer liet vallen",
+   "ja": "構築者が落としたフィールド"
+  },
+  {
+   "en": "A StegLearn lesson, from the Failure Series: Detection and Remediation — F-33. The specimen is anchor chain entries 324 and 325, on the public record.",
+   "mr": "StegLearn cha ek paath, Failure Series madhun: Detection and Remediation — F-33. Namuna mhanje anchor chain entry 324 ani 325, sarvajanik record var.",
+   "es": "Una lección de StegLearn, de la Serie de Fallos: Detección y Remediación — F-33. El espécimen son las entradas 324 y 325 de la cadena ancla, en el registro público.",
+   "fr": "Une leçon StegLearn, de la Série des défaillances : Détection et correction — F-33. Le spécimen est constitué des entrées 324 et 325 de la chaîne d'ancrage, dans le registre public.",
+   "it": "Una lezione StegLearn, dalla Serie dei guasti: Rilevamento e rimedio — F-33. L'esemplare sono le voci 324 e 325 della catena di ancoraggio, nel registro pubblico.",
+   "nl": "Een StegLearn-les, uit de Foutenserie: Detectie en herstel — F-33. Het specimen zijn invoeren 324 en 325 van de ankerketen, in het openbare record.",
+   "ja": "StegLearnのレッスン、障害シリーズ「検出と修復」F-33。標本はアンカーチェーンのエントリ324と325で、公開記録にあります。"
+  },
+  {
+   "en": "A segment close is the entry that seals a span of a chain. It carries a required set of fields: the segment it seals, the span it covers, the segment's head, and manifest_sha256, the SHA-256 of the segment's manifest, the document that lists what the segment contains. The manifest hash is the field a reader checks the segment against: hash the manifest yourself and compare. Before a field can be checked for form, it must be there. A close missing a required field has not made a malformed promise; in the place where the promise belongs, it has made no promise at all.",
+   "mr": "Segment close mhanje chain chya eka bhagala seal karnari entry. Tyat avashyak fieldancha ek sanch asto: to seal karat asalela segment, to vyapat asalela span, segment cha head, ani manifest_sha256 — segment chya manifest cha SHA-256, manifest mhanje tya segment madhe kay aahe te sangnara document. Manifest hash mhanje te field jyachya viruddha vachak segment tapasto: manifest swatah hash kara ani tulana kara. Ekhadya field cha form tapasnya aadhi, te field tithe asavach lagte. Avashyak field nasalela close vikrut vachan det nahi; jya jagevar vachan asayala have, tithe to kahich vachan det nahi.",
+   "es": "Un cierre de segmento es la entrada que sella un tramo de una cadena. Lleva un conjunto requerido de campos: el segmento que sella, el tramo que cubre, la cabeza del segmento, y manifest_sha256, el SHA-256 del manifiesto del segmento, el documento que enumera lo que el segmento contiene. El hash del manifiesto es el campo contra el que un lector comprueba el segmento: calcula tú mismo el hash del manifiesto y compáralo. Antes de que un campo pueda comprobarse en su forma, tiene que estar ahí. Un cierre al que le falta un campo requerido no ha hecho una promesa malformada; en el lugar donde pertenece la promesa, no ha hecho promesa alguna.",
+   "fr": "Une clôture de segment est l'entrée qui scelle une portion d'une chaîne. Elle porte un ensemble requis de champs : le segment qu'elle scelle, l'étendue qu'elle couvre, la tête du segment, et manifest_sha256, le SHA-256 du manifeste du segment, le document qui énumère ce que le segment contient. Le hash du manifeste est le champ auquel un lecteur mesure le segment : calculez vous-même le hash du manifeste et comparez. Avant qu'un champ puisse être contrôlé dans sa forme, il doit être là. Une clôture à qui il manque un champ requis n'a pas fait une promesse malformée ; à l'endroit où la promesse a sa place, elle n'a fait aucune promesse du tout.",
+   "it": "Una chiusura di segmento è la voce che sigilla un tratto di una catena. Porta un insieme richiesto di campi: il segmento che sigilla, il tratto che copre, la testa del segmento, e manifest_sha256, lo SHA-256 del manifesto del segmento, il documento che elenca ciò che il segmento contiene. L'hash del manifesto è il campo rispetto al quale un lettore verifica il segmento: calcola tu stesso l'hash del manifesto e confronta. Prima che un campo possa essere verificato nella forma, deve esserci. Una chiusura a cui manca un campo richiesto non ha fatto una promessa malformata; nel luogo dove appartiene la promessa, non ha fatto alcuna promessa.",
+   "nl": "Een segmentafsluiting is de invoer die een deel van een keten verzegelt. Ze draagt een vereiste verzameling velden: het segment dat ze verzegelt, het bereik dat ze dekt, de kop van het segment, en manifest_sha256, de SHA-256 van het manifest van het segment, het document dat opsomt wat het segment bevat. De manifesthash is het veld waaraan een lezer het segment toetst: bereken zelf de hash van het manifest en vergelijk. Voordat een veld op vorm getoetst kan worden, moet het er zijn. Een afsluiting die een vereist veld mist, heeft geen misvormde belofte gedaan; op de plaats waar de belofte hoort, heeft ze helemaal geen belofte gedaan.",
+   "ja": "セグメントクローズは、チェーンの一区間を封印するエントリです。それは必須フィールドの集合を持ちます。封印するセグメント、カバーする範囲、セグメントのヘッド、そしてmanifest_sha256、すなわちセグメントのマニフェスト（セグメントに何が含まれるかを列挙する文書）のSHA-256です。マニフェストのハッシュは、読み手がセグメントを照合するフィールドです。自分でマニフェストをハッシュして比較してください。フィールドの形をチェックする前に、そのフィールドがそこになければなりません。必須フィールドを欠いたクローズは、不正な形の約束をしたのではありません。約束が属する場所に、約束がまったくないのです。"
+  },
+  {
+   "en": "The specimen: the unified close at anchor chain 324 was issued without its segment manifest field at all. The payload builder that assembled the close dropped manifest_sha256, and the close went out carrying the segment, the span, and the head — and nothing a reader could check the segment against. Every field present was well-formed; there was nothing malformed to catch. The binding had to be supplied by the following entry: anchor chain 325, \"PQ MANIFEST BINDING (correction of the AC 324 twin close)\", which binds the ethereum rail v2 successor manifest, whose hash the DCAC twin carried. The close at 324 was never edited. It stands as issued, and the record carries its binding beside it, one entry later.",
+   "mr": "Namuna: anchor chain 324 varcha unified close tyachya segment manifest field shivayach issue jhala. Close ekatra karnarya payload builder ne manifest_sha256 takun dile, ani close segment, span, ani head gheun baher padla — ani vachak segment jyachya viruddha tapasu shakel ase kahich navhate. Astitvat asalele pratyek field yogya form madhe hote; pakadnyasarkhe vikrut kahich navhate. Bandhan pudchya entry ne puravave lagle: anchor chain 325, 'PQ MANIFEST BINDING (correction of the AC 324 twin close)', je ethereum rail v2 successor manifest bandhte, jyacha hash DCAC twin ne nela hota. 324 varcha close kadhihi edit kela gela nahi. To jasa issue jhala tasa ubha aahe, ani record tyache bandhan tyachya bajula, ek entry nantar, gheun ubha aahe.",
+   "es": "El espécimen: el cierre unificado en la cadena ancla 324 se emitió sin su campo de manifiesto de segmento en absoluto. El constructor de carga que ensambló el cierre dejó caer manifest_sha256, y el cierre salió llevando el segmento, el tramo y la cabeza — y nada contra lo que un lector pudiera comprobar el segmento. Cada campo presente estaba bien formado; no había nada malformado que atrapar. El vínculo tuvo que ser suministrado por la entrada siguiente: la cadena ancla 325, «PQ MANIFEST BINDING (correction of the AC 324 twin close)», que vincula el manifiesto sucesor v2 del rail de ethereum, cuyo hash llevó la gemela DCAC. El cierre en 324 nunca fue editado. Permanece tal como se emitió, y el registro lleva su vínculo a su lado, una entrada después.",
+   "fr": "Le spécimen : la clôture unifiée à l'entrée 324 de la chaîne d'ancrage a été émise sans son champ de manifeste de segment du tout. Le constructeur de charge qui a assemblé la clôture a laissé tomber manifest_sha256, et la clôture est sortie portant le segment, l'étendue et la tête — et rien à quoi un lecteur puisse mesurer le segment. Chaque champ présent était bien formé ; il n'y avait rien de malformé à attraper. Le lien a dû être fourni par l'entrée suivante : la chaîne d'ancrage 325, « PQ MANIFEST BINDING (correction of the AC 324 twin close) », qui lie le manifeste successeur v2 du rail ethereum, dont la jumelle DCAC portait le hash. La clôture en 324 n'a jamais été modifiée. Elle demeure telle qu'émise, et le registre porte son lien à côté d'elle, une entrée plus tard.",
+   "it": "L'esemplare: la chiusura unificata alla voce 324 della catena di ancoraggio è stata emessa del tutto senza il suo campo manifesto di segmento. Il costruttore di carico che ha assemblato la chiusura ha lasciato cadere manifest_sha256, e la chiusura è uscita portando il segmento, il tratto e la testa — e nulla rispetto a cui un lettore potesse verificare il segmento. Ogni campo presente era ben formato; non c'era nulla di malformato da catturare. Il vincolo ha dovuto essere fornito dalla voce seguente: la catena di ancoraggio 325, «PQ MANIFEST BINDING (correction of the AC 324 twin close)», che vincola il manifesto successore v2 del rail ethereum, il cui hash portava la gemella DCAC. La chiusura alla 324 non è mai stata modificata. Resta come emessa, e il registro porta il suo vincolo accanto a essa, una voce dopo.",
+   "nl": "Het specimen: de verenigde afsluiting bij invoer 324 van de ankerketen werd uitgegeven geheel zonder haar segmentmanifestveld. De ladingbouwer die de afsluiting samenstelde, liet manifest_sha256 vallen, en de afsluiting ging uit met het segment, het bereik en de kop — en niets waaraan een lezer het segment kon toetsen. Elk aanwezig veld was goedgevormd; er was niets misvormds om te vangen. De binding moest geleverd worden door de volgende invoer: ankerketen 325, 'PQ MANIFEST BINDING (correction of the AC 324 twin close)', die het ethereum-rail v2-opvolgermanifest bindt, waarvan de DCAC-tweeling de hash droeg. De afsluiting bij 324 werd nooit bewerkt. Ze staat zoals uitgegeven, en het record draagt haar binding naast haar, één invoer later.",
+   "ja": "標本：アンカーチェーン324の統合クローズは、セグメントマニフェストフィールドをまったく持たずに発行されました。クローズを組み立てたペイロード構築者がmanifest_sha256を落とし、クローズはセグメント、範囲、ヘッドを持って出ていきました。そして読み手がセグメントを照合できるものは何もありませんでした。存在するすべてのフィールドは整った形であり、捕まえるべき不正な形のものは何もありませんでした。結びつきは次のエントリによって供給されなければなりませんでした。アンカーチェーン325「PQ MANIFEST BINDING (correction of the AC 324 twin close)」は、イーサリアムレールv2後継マニフェストを結びつけ、そのハッシュはDCACの双子が保持していました。324のクローズは決して編集されませんでした。それは発行されたまま存続し、記録はその結びつきを1エントリ後に隣に保持しています。"
+  },
+  {
+   "en": "Detection",
+   "mr": "Shodh",
+   "es": "Detección",
+   "fr": "Détection",
+   "it": "Rilevamento",
+   "nl": "Detectie",
+   "ja": "検出"
+  },
+  {
+   "en": "The detection is a completeness check, and it is a reader's act: name the required set, then ask of each member, is it here? It must run before the form check of the F-02 lesson, and the order is the lesson. A form check examines the fields that arrived; run over the close at 324, it finds every present field well-formed and condemns nothing, because the field it most needs to examine never arrived. Completeness is the prior predicate: presence first, form second. A record can pass every form check ever written and still lack the one field that makes it checkable.",
+   "mr": "Shodh mhanje completeness check, ani to vachakacha act aahe: avashyak sanchache naav ghya, mag pratyek sadasyala vichara, to ithe aahe ka? To F-02 paathachya form check chya aadhi chalavach lagto, ani kram haach paath aahe. Form check aalelya fieldanchi tapasani karto; 324 varchya close var chalavla tar tyala astitvat asalele pratyek field yogya form che sapadte ani to kashachach nishedh karat nahi, karan jyachi tapasani karne sarvat garjeche aahe te field kadhich aale nahi. Completeness ha aadhi cha predicate aahe: aadhi upasthiti, mag form. Ek record lihile gelele pratyek form check paas karu shakto, ani tarihi tyat te ek field nasu shakto jya mule to tapasnyayogya hoto.",
+   "es": "La detección es una comprobación de completitud, y es un acto del lector: nombra el conjunto requerido, y luego pregunta de cada miembro, ¿está aquí? Debe ejecutarse antes de la comprobación de forma de la lección F-02, y el orden es la lección. Una comprobación de forma examina los campos que llegaron; ejecutada sobre el cierre en 324, encuentra cada campo presente bien formado y no condena nada, porque el campo que más necesita examinar nunca llegó. La completitud es el predicado previo: primero la presencia, después la forma. Un registro puede pasar todas las comprobaciones de forma jamás escritas y aun así carecer del único campo que lo hace comprobable.",
+   "fr": "La détection est un contrôle de complétude, et c'est un acte du lecteur : nommez l'ensemble requis, puis demandez de chaque membre, est-il ici ? Il doit s'exécuter avant le contrôle de forme de la leçon F-02, et l'ordre est la leçon. Un contrôle de forme examine les champs qui sont arrivés ; exécuté sur la clôture en 324, il trouve chaque champ présent bien formé et ne condamne rien, parce que le champ qu'il a le plus besoin d'examiner n'est jamais arrivé. La complétude est le prédicat préalable : la présence d'abord, la forme ensuite. Un registre peut passer tous les contrôles de forme jamais écrits et manquer pourtant du seul champ qui le rend contrôlable.",
+   "it": "Il rilevamento è un controllo di completezza, ed è un atto del lettore: nomina l'insieme richiesto, poi chiedi di ciascun membro, è qui? Deve eseguirsi prima del controllo di forma della lezione F-02, e l'ordine è la lezione. Un controllo di forma esamina i campi che sono arrivati; eseguito sulla chiusura alla 324, trova ogni campo presente ben formato e non condanna nulla, perché il campo che ha più bisogno di esaminare non è mai arrivato. La completezza è il predicato previo: prima la presenza, poi la forma. Un registro può superare ogni controllo di forma mai scritto e mancare comunque dell'unico campo che lo rende verificabile.",
+   "nl": "De detectie is een volledigheidscontrole, en ze is een handeling van de lezer: noem de vereiste verzameling, en vraag dan van elk lid, is het hier? Ze moet lopen vóór de vormcontrole van de F-02-les, en de volgorde is de les. Een vormcontrole onderzoekt de velden die aankwamen; over de afsluiting bij 324 uitgevoerd, vindt ze elk aanwezig veld goedgevormd en veroordeelt ze niets, omdat het veld dat ze het meest moet onderzoeken nooit aankwam. Volledigheid is het voorafgaande predicaat: eerst aanwezigheid, dan vorm. Een record kan elke ooit geschreven vormcontrole doorstaan en toch het ene veld missen dat het toetsbaar maakt.",
+   "ja": "検出は完全性チェックであり、読み手の行為です。必須集合を名指し、各メンバーについて「ここにあるか」と問うてください。それはF-02レッスンの形チェックより前に実行されなければならず、その順序こそが教訓です。形チェックは到着したフィールドを調べます。324のクローズに対して実行すれば、存在するすべてのフィールドが整った形であることを見つけ、何も非難しません。最も調べる必要のあるフィールドが決して到着しなかったからです。完全性は先行する述語です。まず存在、次に形です。記録は、書かれたすべての形チェックを通過しながら、それをチェック可能にする唯一のフィールドを欠くことがあります。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kriti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "Run both checks over the two closes in the exhibit, in order — completeness first, then form — and name the verdict of each check for each close: PASS, or FAIL with the field named. Then check your verdicts against the printed results.",
+   "mr": "Exhibit madhil don closes var donhi checks krama ne chalava — aadhi completeness, mag form — ani pratyek close sathi pratyek check cha nikal sanga: PASS, kinva FAIL, field che naav gheun. Mag tumche nikal chhaplelya parinamanshi tapasa.",
+   "es": "Ejecuta ambas comprobaciones sobre los dos cierres de la exhibición, en orden — primero completitud, luego forma — y nombra el veredicto de cada comprobación para cada cierre: PASS, o FAIL nombrando el campo. Luego comprueba tus veredictos contra los resultados impresos.",
+   "fr": "Exécutez les deux contrôles sur les deux clôtures de la pièce, dans l'ordre — la complétude d'abord, puis la forme — et nommez le verdict de chaque contrôle pour chaque clôture : PASS, ou FAIL en nommant le champ. Vérifiez ensuite vos verdicts contre les résultats imprimés.",
+   "it": "Esegui entrambi i controlli sulle due chiusure dell'esposizione, in ordine — prima la completezza, poi la forma — e nomina il verdetto di ciascun controllo per ciascuna chiusura: PASS, oppure FAIL nominando il campo. Poi confronta i tuoi verdetti con i risultati stampati.",
+   "nl": "Voer beide controles uit over de twee afsluitingen in het exhibit, in volgorde — eerst volledigheid, dan vorm — en noem het oordeel van elke controle voor elke afsluiting: PASS, of FAIL met het veld genoemd. Controleer daarna je oordelen tegen de afgedrukte resultaten.",
+   "ja": "展示の2つのクローズに対して、両方のチェックを順番に実行してください。まず完全性、次に形です。各クローズについて各チェックの判定を述べてください。PASS、またはフィールドを名指したFAIL。その後、自分の判定を印刷された結果と照合してください。"
+  },
+  {
+   "en": "Close B is the quieter lesson. Nothing in it is wrong: every value it carries is the right value, in the right form. It is still not a close a reader can use, because the field the whole entry exists to carry is not in it. A malformed field announces itself to anyone who looks; an absent field is visible only to a reader who knows what should be standing there. That is why the required set must be named before it can be checked.",
+   "mr": "Close B ha shant pane mahatvacha paath aahe. Tyat kahich chukiche nahi: to gheun ye to pratyek mulya barobar mulya aahe, barobar form madhe. Tarihi to vachak vaparu shakel asa close nahi, karan jya field sathi sampurna entry astitvat aahe tech tyat nahi. Vikrut field jo koni baghto tyala swatachi olakh dete; anupasthit field fakt tya vachakalach disate jyala tithe kay ubhe asayala have te mahit aahe. Mhanunach avashyak sanch tapasnya aadhi tyache naav ghyave lagte.",
+   "es": "El cierre B es la lección más silenciosa. Nada en él está mal: cada valor que lleva es el valor correcto, en la forma correcta. Aun así no es un cierre que un lector pueda usar, porque el campo para el que existe toda la entrada no está en él. Un campo malformado se anuncia a cualquiera que mire; un campo ausente solo es visible para un lector que sabe lo que debería estar ahí. Por eso el conjunto requerido debe nombrarse antes de poder comprobarse.",
+   "fr": "La clôture B est la leçon la plus discrète. Rien en elle n'est faux : chaque valeur qu'elle porte est la bonne valeur, dans la bonne forme. Ce n'est pourtant pas une clôture qu'un lecteur puisse utiliser, parce que le champ pour lequel l'entrée entière existe n'y est pas. Un champ malformé s'annonce à quiconque regarde ; un champ absent n'est visible que pour un lecteur qui sait ce qui devrait se tenir là. C'est pourquoi l'ensemble requis doit être nommé avant de pouvoir être contrôlé.",
+   "it": "La chiusura B è la lezione più silenziosa. Nulla in essa è sbagliato: ogni valore che porta è il valore giusto, nella forma giusta. Eppure non è una chiusura che un lettore possa usare, perché il campo per cui esiste l'intera voce non è in essa. Un campo malformato si annuncia a chiunque guardi; un campo assente è visibile solo a un lettore che sa cosa dovrebbe stare lì. Ecco perché l'insieme richiesto deve essere nominato prima di poter essere verificato.",
+   "nl": "Afsluiting B is de stillere les. Niets erin is verkeerd: elke waarde die ze draagt is de juiste waarde, in de juiste vorm. Toch is ze geen afsluiting die een lezer kan gebruiken, omdat het veld waarvoor de hele invoer bestaat er niet in staat. Een misvormd veld kondigt zichzelf aan aan iedereen die kijkt; een afwezig veld is alleen zichtbaar voor een lezer die weet wat daar zou moeten staan. Daarom moet de vereiste verzameling genoemd worden voordat ze getoetst kan worden.",
+   "ja": "クローズBは、より静かな教訓です。その中の何も間違っていません。それが保持するすべての値は正しい値であり、正しい形です。それでも読み手が使えるクローズではありません。エントリ全体が存在するためにあるフィールドが、その中にないからです。不正な形のフィールドは、見る者すべてに自らを知らせます。欠けたフィールドは、そこに何があるべきかを知っている読み手にだけ見えます。だからこそ必須集合は、チェックされる前に名指されなければならないのです。"
+  },
+  {
+   "en": "Remediation",
+   "mr": "Upaay",
+   "es": "Remediación",
+   "fr": "Correction",
+   "it": "Rimedio",
+   "nl": "Herstel",
+   "ja": "修復"
+  },
+  {
+   "en": "The remediation stands in two halves, and both are on the record. The filed close is never edited: the following entry (anchor chain 325) supplies the binding the close lacks — the ethereum rail v2 successor manifest, whose hash the DCAC twin carried — and names the close it corrects. And the writer now refuses: a close missing any required field is not issued, and the refusal itself is receipted on the chain, so the record shows both the attempts and their dispositions. Detection by readers found the specimen; the writer's schema guard is what keeps the next one from being filed.",
+   "mr": "Upaay don ardhyat ubha aahe, ani donhi record var aahet. File kelela close kadhihi edit kela jat nahi: pudhchi entry (anchor chain 325) close la kamatarata asalela bandhan puravate — ethereum rail v2 successor manifest, jyacha hash DCAC twin ne nela hota — ani ti durust karat asalelya close che naav sangte. Ani lekhak aata nakar deto: konatehi avashyak field nasalela close issue kela jat nahi, ani nakar swatah chain var receipted aahe, mhanje record prayatna ani tyanche nikal donhi dakhavto. Vachakanchya shodhane namuna sapadla; lekhakacha schema rakshak mhanje pudcha file honya pasun thambavto.",
+   "es": "La remediación se sostiene en dos mitades, y ambas están en el registro. El cierre archivado nunca se edita: la entrada siguiente (cadena ancla 325) suministra el vínculo que le falta al cierre — el manifiesto sucesor v2 del rail de ethereum, cuyo hash llevó la gemela DCAC — y nombra el cierre que corrige. Y el escritor ahora se niega: un cierre al que le falta cualquier campo requerido no se emite, y la negativa misma queda asentada en la cadena, de modo que el registro muestra tanto los intentos como sus disposiciones. La detección por los lectores encontró el espécimen; la guarda de esquema del escritor es lo que impide que el siguiente se archive.",
+   "fr": "La correction tient en deux moitiés, et les deux sont dans le registre. La clôture déposée n'est jamais modifiée : l'entrée suivante (chaîne d'ancrage 325) fournit le lien qui manque à la clôture — le manifeste successeur v2 du rail ethereum, dont la jumelle DCAC portait le hash — et nomme la clôture qu'elle corrige. Et l'auteur refuse désormais : une clôture à qui il manque un champ requis quelconque n'est pas émise, et le refus lui-même est consigné dans la chaîne, si bien que le registre montre à la fois les tentatives et leurs dispositions. La détection par les lecteurs a trouvé le spécimen ; la garde de schéma de l'auteur est ce qui empêche la suivante d'être déposée.",
+   "it": "Il rimedio si regge in due metà, ed entrambe sono nel registro. La chiusura archiviata non viene mai modificata: la voce seguente (catena di ancoraggio 325) fornisce il vincolo che manca alla chiusura — il manifesto successore v2 del rail ethereum, il cui hash portava la gemella DCAC — e nomina la chiusura che corregge. E lo scrittore ora rifiuta: una chiusura a cui manca qualsiasi campo richiesto non viene emessa, e il rifiuto stesso è registrato sulla catena, così il registro mostra sia i tentativi sia le loro disposizioni. Il rilevamento da parte dei lettori ha trovato l'esemplare; la guardia di schema dello scrittore è ciò che impedisce alla prossima di essere archiviata.",
+   "nl": "Het herstel staat in twee helften, en beide staan in het record. De gedeponeerde afsluiting wordt nooit bewerkt: de volgende invoer (ankerketen 325) levert de binding die de afsluiting mist — het ethereum-rail v2-opvolgermanifest, waarvan de DCAC-tweeling de hash droeg — en noemt de afsluiting die ze corrigeert. En de schrijver weigert nu: een afsluiting die enig vereist veld mist, wordt niet uitgegeven, en de weigering zelf wordt op de keten geregistreerd, zodat het record zowel de pogingen als hun beschikkingen toont. Detectie door lezers vond het specimen; de schemawacht van de schrijver is wat voorkomt dat de volgende wordt gedeponeerd.",
+   "ja": "修復は二つの半分から成り、どちらも記録にあります。ファイルされたクローズは決して編集されません。次のエントリ（アンカーチェーン325）が、クローズに欠けている結びつき、すなわちイーサリアムレールv2後継マニフェストを供給します。そのハッシュはDCACの双子が保持していました。そしてそれが訂正するクローズを名指します。そして書き手は今や拒否します。必須フィールドを欠いたクローズは発行されず、拒否自体がチェーンに記録されるため、記録は試みとその処理の両方を示します。読み手による検出が標本を見つけました。書き手のスキーマガードが、次のものがファイルされるのを防ぎます。"
+  },
+  {
+   "en": "Assessment",
+   "mr": "Mulyankan",
+   "es": "Evaluación",
+   "fr": "Évaluation",
+   "it": "Valutazione",
+   "nl": "Beoordeling",
+   "ja": "評価"
+  },
+  {
+   "en": "1. Name the four required fields of a segment close, as the exhibit states them. 2. Why does the form check pass every field of Close B? 3. Why must the completeness check run before the form check — what does each one examine? 4. The remediation has two halves: what does each half do, and why is the filed close itself left standing?",
+   "mr": "1. Exhibit sangte tya pramane segment close chi chaar avashyak fielde sanga. 2. Form check Close B che pratyek field ka paas karto? 3. Completeness check form check chya aadhi ka chalavava lagto — pratyek kay tapasto? 4. Upaayache don ardha aahet: pratyek ardha kay karto, ani file kelela close swatah tasa ka thevla jato?",
+   "es": "1. Nombra los cuatro campos requeridos de un cierre de segmento, tal como los enuncia la exhibición. 2. ¿Por qué la comprobación de forma pasa cada campo del cierre B? 3. ¿Por qué debe ejecutarse la comprobación de completitud antes que la de forma — qué examina cada una? 4. La remediación tiene dos mitades: ¿qué hace cada mitad, y por qué el cierre archivado mismo queda en pie?",
+   "fr": "1. Nommez les quatre champs requis d'une clôture de segment, tels que la pièce les énonce. 2. Pourquoi le contrôle de forme laisse-t-il passer chaque champ de la clôture B ? 3. Pourquoi le contrôle de complétude doit-il s'exécuter avant le contrôle de forme — qu'examine chacun ? 4. La correction a deux moitiés : que fait chaque moitié, et pourquoi la clôture déposée elle-même reste-t-elle en place ?",
+   "it": "1. Nomina i quattro campi richiesti di una chiusura di segmento, come li enuncia l'esposizione. 2. Perché il controllo di forma lascia passare ogni campo della chiusura B? 3. Perché il controllo di completezza deve eseguirsi prima del controllo di forma — cosa esamina ciascuno? 4. Il rimedio ha due metà: cosa fa ciascuna metà, e perché la chiusura archiviata stessa resta in piedi?",
+   "nl": "1. Noem de vier vereiste velden van een segmentafsluiting, zoals het exhibit ze stelt. 2. Waarom laat de vormcontrole elk veld van afsluiting B door? 3. Waarom moet de volledigheidscontrole vóór de vormcontrole lopen — wat onderzoekt elk? 4. Het herstel heeft twee helften: wat doet elke helft, en waarom blijft de gedeponeerde afsluiting zelf staan?",
+   "ja": "1. 展示が述べる通りに、セグメントクローズの4つの必須フィールドを述べてください。2. 形チェックがクローズBのすべてのフィールドを通過させるのはなぜですか。3. 完全性チェックが形チェックより前に実行されなければならないのはなぜですか。各チェックは何を調べますか。4. 修復には二つの半分があります。各半分は何をし、ファイルされたクローズ自体はなぜそのまま残されるのですか。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karte, ani kay siddha karat nahi",
+   "es": "Lo que demuestra, y lo que no demuestra",
+   "fr": "Ce que cela prouve, et ce que cela ne prouve pas",
+   "it": "Cosa dimostra, e cosa non dimostra",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "それが証明することと、証明しないこと"
+  },
+  {
+   "en": "What it proves: completeness is checkable by any reader at no cost — the required set is finite, named, and presence is decidable at a glance — and a writer can be made to refuse an incomplete close, with the refusal on the record. What it does not prove: that a complete close is a true close. A close can carry every required field, each one well-formed, and still bind the wrong manifest; presence and form are necessary, never sufficient — the binding is proved by hashing the manifest and comparing, which is the act the close exists to invite.",
+   "mr": "Te kay siddha karte: completeness konatahi vachak fukat tapasu shakto — avashyak sanch maryadit aahe, naav dilela aahe, ani upasthiti ek nazret tharvata yete — ani lekhakala apoorn close nakar karayla lavta yete, nakar record var asun. Te kay siddha karat nahi: sampurna close mhanje khara close. Ek close pratyek avashyak field gheun yeu shakto, pratyek yogya form madhe, ani tarihi chukicha manifest bandhu shakto; upasthiti ani form avashyak aahet, kadhihi purese nahit — bandhan manifest hash karun ani tulana karun siddha hote, jo act close aamantrit karayla astitvat aahe.",
+   "es": "Lo que demuestra: la completitud la puede comprobar cualquier lector sin costo — el conjunto requerido es finito, está nombrado, y la presencia se decide de un vistazo — y se puede hacer que un escritor se niegue a un cierre incompleto, con la negativa en el registro. Lo que no demuestra: que un cierre completo sea un cierre verdadero. Un cierre puede llevar cada campo requerido, cada uno bien formado, y aun así vincular el manifiesto equivocado; la presencia y la forma son necesarias, nunca suficientes: el vínculo se demuestra calculando el hash del manifiesto y comparando, que es el acto que el cierre existe para invitar.",
+   "fr": "Ce que cela prouve : la complétude peut être vérifiée par tout lecteur sans coût — l'ensemble requis est fini, nommé, et la présence se décide d'un coup d'œil — et l'on peut obliger un auteur à refuser une clôture incomplète, le refus étant dans le registre. Ce que cela ne prouve pas : qu'une clôture complète soit une clôture vraie. Une clôture peut porter chaque champ requis, chacun bien formé, et lier pourtant le mauvais manifeste ; la présence et la forme sont nécessaires, jamais suffisantes — le lien se prouve en calculant le hash du manifeste et en comparant, qui est l'acte que la clôture existe pour inviter.",
+   "it": "Cosa dimostra: la completezza è verificabile da qualsiasi lettore senza costo — l'insieme richiesto è finito, nominato, e la presenza si decide a colpo d'occhio — e si può far sì che uno scrittore rifiuti una chiusura incompleta, con il rifiuto nel registro. Cosa non dimostra: che una chiusura completa sia una chiusura vera. Una chiusura può portare ogni campo richiesto, ciascuno ben formato, e vincolare comunque il manifesto sbagliato; la presenza e la forma sono necessarie, mai sufficienti — il vincolo si dimostra calcolando l'hash del manifesto e confrontando, che è l'atto che la chiusura esiste per invitare.",
+   "nl": "Wat het bewijst: volledigheid is door elke lezer kosteloos te controleren — de vereiste verzameling is eindig, genoemd, en aanwezigheid is in één oogopslag te beslissen — en een schrijver kan ertoe gebracht worden een onvolledige afsluiting te weigeren, met de weigering in het record. Wat het niet bewijst: dat een volledige afsluiting een ware afsluiting is. Een afsluiting kan elk vereist veld dragen, elk goedgevormd, en toch het verkeerde manifest binden; aanwezigheid en vorm zijn noodzakelijk, nooit voldoende — de binding wordt bewezen door het manifest te hashen en te vergelijken, wat de handeling is waartoe de afsluiting bestaat uit te nodigen.",
+   "ja": "それが証明すること：完全性はどの読み手でも無償でチェックできます。必須集合は有限で、名指されており、存在は一目で判定できます。そして書き手に不完全なクローズを拒否させることができ、その拒否は記録に残ります。それが証明しないこと：完全なクローズが真のクローズであること。クローズはすべての必須フィールドを持ち、それぞれが整った形でありながら、間違ったマニフェストを結びつけることがあります。存在と形は必要ですが、決して十分ではありません。結びつきは、マニフェストをハッシュして比較することで証明されます。それはクローズが招くために存在する行為です。"
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50.",
+   "mr": "Shikshan khule aahe. Padtalni ha gated act aahe, manjur $0.50 var.",
+   "es": "El aprendizaje es abierto. La validación es el acto controlado, al precio ratificado de $0.50.",
+   "fr": "L'apprentissage est ouvert. La validation est l'acte contrôlé, au tarif ratifié de 0,50 $.",
+   "it": "L'apprendimento è aperto. La convalida è l'atto controllato, alla tariffa ratificata di $0.50.",
+   "nl": "Leren is open. Validatie is de gecontroleerde handeling, tegen het bekrachtigde tarief van $0,50.",
+   "ja": "学習は開かれています。検証はゲートされた行為で、批准された$0.50です。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Vishay suchikade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retour à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

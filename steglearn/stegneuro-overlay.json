@@ -1,0 +1,214 @@
+{
+ "page": "stegneuro-overlay",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "The Dual Receipt Overlay — StegLearn",
+   "mr": "Don Pavtyancha Overlay — StegLearn",
+   "es": "La superposición del doble recibo — StegLearn",
+   "fr": "La superposition du double reçu — StegLearn",
+   "it": "La sovrapposizione della doppia ricevuta — StegLearn",
+   "nl": "De overlay van het dubbele ontvangstbewijs — StegLearn",
+   "ja": "二重領収書のオーバーレイ — StegLearn"
+  },
+  {
+   "en": "The Dual Receipt Overlay",
+   "mr": "Don Pavtyancha Overlay",
+   "es": "La superposición del doble recibo",
+   "fr": "La superposition du double reçu",
+   "it": "La sovrapposizione della doppia ricevuta",
+   "nl": "De overlay van het dubbele ontvangstbewijs",
+   "ja": "二重領収書のオーバーレイ"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "The dual receipt overlay is the protocol's youngest mechanism, and the one that generalizes the ecosystem's oldest form. A crossing that two independent derivations can each receipt is observed by both: each route derives the crossing's feature by its own computation and issues its own receipt, the two receipts forming a pair under one pair identifier. The pair stands as RECEIPT_PAIR evidence, second only to a replay of the record itself. A pair standing on one side only, or whose sides disagree on the crossing's identity fields, is not weak evidence; it is a defect of the crossing's record, graded as such.",
+   "mr": "Dual receipt overlay ha protocol cha sarvat tarun mechanism aahe, ani ecosystem chya sarvat junya form la samanya karnara aahe. Je crossing don swatantra derivation pratyek pavati deu shaktat te donhikadun pahile jate: pratyek marg crossing che feature aaplya gananene derive karto ani aapli pavati deto, don pavtya ekach pair olakhikhali jodi tayar kartat. Jodi RECEIPT_PAIR purava mhanun ubhi rahate, record chya replay nantar dusrya kramankavar. Ekach bajula ubhi asaleli jodi, kinva jichya bajoo crossing chya olakh field var sahamat nahit, ti kamkuvat purava nahi; ti crossing chya record cha dosh aahe, tasach graded kelela.",
+   "es": "La superposición del doble recibo es el mecanismo más joven del protocolo, y el que generaliza la forma más antigua del ecosistema. Un cruce que dos derivaciones independientes pueden cada una recibir es observado por ambas: cada ruta deriva la característica del cruce por su propio cálculo y emite su propio recibo, los dos recibos formando un par bajo un identificador de par. El par se sostiene como evidencia RECEIPT_PAIR, solo superada por una repetición del registro mismo. Un par que se sostiene en un solo lado, o cuyos lados discrepan en los campos de identidad del cruce, no es evidencia débil; es un defecto del registro del cruce, calificado como tal.",
+   "fr": "La superposition du double reçu est le mécanisme le plus jeune du protocole, et celui qui généralise la forme la plus ancienne de l'écosystème. Un croisement que deux dérivations indépendantes peuvent chacune recevoir est observé par les deux : chaque route dérive la caractéristique du croisement par son propre calcul et émet son propre reçu, les deux reçus formant une paire sous un identifiant de paire. La paire se tient comme preuve RECEIPT_PAIR, juste après une relecture du registre lui-même. Une paire qui ne tient que d'un côté, ou dont les côtés divergent sur les champs d'identité du croisement, n'est pas une preuve faible ; c'est un défaut du registre du croisement, noté comme tel.",
+   "it": "La sovrapposizione della doppia ricevuta è il meccanismo più giovane del protocollo, e quello che generalizza la forma più antica dell'ecosistema. Un attraversamento che due derivazioni indipendenti possono ciascuna ricevere è osservato da entrambe: ogni rotta deriva la caratteristica dell'attraversamento con il proprio calcolo ed emette la propria ricevuta, le due ricevute formano una coppia sotto un identificatore di coppia. La coppia sta come prova RECEIPT_PAIR, seconda solo a una riproduzione del registro stesso. Una coppia che sta da un solo lato, o i cui lati non concordano sui campi di identità dell'attraversamento, non è una prova debole; è un difetto del registro dell'attraversamento, valutato come tale.",
+   "nl": "De overlay van het dubbele ontvangstbewijs is het jongste mechanisme van het protocol, en het mechanisme dat de oudste vorm van het ecosysteem generaliseert. Een crossing die twee onafhankelijke afleidingen elk kunnen receipten, wordt door beide waargenomen: elke route leidt het kenmerk van de crossing af met haar eigen berekening en geeft haar eigen ontvangstbewijs uit, de twee ontvangstbewijzen vormen een paar onder één paaridentificatie. Het paar staat als RECEIPT_PAIR-bewijs, alleen onder een replay van het record zelf. Een paar dat slechts aan één kant staat, of waarvan de kanten het oneens zijn over de identiteitsvelden van de crossing, is geen zwak bewijs; het is een defect van het record van de crossing, als zodanig beoordeeld.",
+   "ja": "二重領収書のオーバーレイは、プロトコルの最も若い仕組みであり、生態系の最も古い形式を一般化するものです。2つの独立した導出がそれぞれ領収できる交差は、両方によって観測されます。各ルートは独自の計算で交差の特徴を導出し、独自の領収書を発行し、2つの領収書が1つのペア識別子のもとでペアを形成します。そのペアはRECEIPT_PAIRの証拠として立ち、記録自体のリプレイに次ぐものです。一方の側にしか立たないペア、またはその両側が交差の識別フィールドについて一致しないペアは、弱い証拠ではありません。それは交差の記録の欠陥であり、そのように評価されます。"
+  },
+  {
+   "en": "Exhibit one: the standing pair record",
+   "mr": "Pradarshan ek: ubhi jodi record",
+   "es": "Exhibición uno: el registro de pares en pie",
+   "fr": "Pièce un : le registre de paires debout",
+   "it": "Mostra uno: il registro delle coppie standing",
+   "nl": "Exhibit één: het staande paarrecord",
+   "ja": "展示1：立っているペア記録"
+  },
+  {
+   "en": "On 2026-12-14 every pair in the ecosystem's two standing pair records was censused: the payment endpoint's chain and the crossing chain. Each pair's sides were compared on the crossing's identity fields, the payload digest, the operation identifier, the scope on one record; the amount, the asset, the parties, the transaction identifier on the other.",
+   "mr": "2026-12-14 roji ecosystem chya don ubhya pair record madhil pratyek jodi census keli geli: payment endpoint chi saakhli ani crossing saakhli. Pratyek jodichya bajoo crossing chya olakh field var tulna kelya, ek record var payload digest, operation olakh, scope; dusrya var amount, asset, paksha, transaction olakh.",
+   "es": "El 2026-12-14 se censó cada par en los dos registros de pares en pie del ecosistema: la cadena del endpoint de pago y la cadena de cruces. Los lados de cada par se compararon en los campos de identidad del cruce, el resumen de la carga útil, el identificador de operación, el alcance en un registro; el importe, el activo, las partes, el identificador de transacción en el otro.",
+   "fr": "Le 2026-12-14, chaque paire des deux registres de paires debout de l'écosystème a été recensée : la chaîne du point de terminaison de paiement et la chaîne de croisements. Les côtés de chaque paire ont été comparés sur les champs d'identité du croisement, le résumé de la charge utile, l'identifiant d'opération, la portée sur un registre ; le montant, l'actif, les parties, l'identifiant de transaction sur l'autre.",
+   "it": "Il 2026-12-14 ogni coppia nei due registri di coppie standing dell'ecosistema è stata censita: la catena dell'endpoint di pagamento e la catena degli attraversamenti. I lati di ogni coppia sono stati confrontati sui campi di identità dell'attraversamento, il digest del payload, l'identificatore dell'operazione, l'ambito su un registro; l'importo, l'asset, le parti, l'identificatore della transazione sull'altro.",
+   "nl": "Op 2026-12-14 werd elk paar in de twee staande paarrecords van het ecosysteem geteld: de keten van het betaalendpoint en de crossingketen. De kanten van elk paar werden vergeleken op de identiteitsvelden van de crossing, de payload digest, de operatie-identificatie, de scope op het ene record; het bedrag, het asset, de partijen, de transactie-identificatie op het andere.",
+   "ja": "2026-12-14、生態系の2つの立っているペア記録のすべてのペアが調査されました。支払いエンドポイントのチェーンと交差チェーンです。各ペアの両側は、交差の識別フィールドについて比較されました。一方の記録ではペイロードダイジェスト、操作識別子、範囲が、他方では金額、資産、当事者、取引識別子が比較されました。"
+  },
+  {
+   "en": "endpoint pair record: 312 pairs, 312 bilateral, 0 one-sided, 0 identity disagreements crossing pair record: 22 pairs, 22 bilateral, 0 one-sided, 0 identity disagreements combined: 334 of 334 pairs bilateral and agreeing; both chains replay MATCH",
+   "mr": "endpoint pair record: 312 pairs, 312 bilateral, 0 one-sided, 0 identity disagreements crossing pair record: 22 pairs, 22 bilateral, 0 one-sided, 0 identity disagreements combined: 334 of 334 pairs bilateral and agreeing; both chains replay MATCH",
+   "es": "endpoint pair record: 312 pairs, 312 bilateral, 0 one-sided, 0 identity disagreements crossing pair record: 22 pairs, 22 bilateral, 0 one-sided, 0 identity disagreements combined: 334 of 334 pairs bilateral and agreeing; both chains replay MATCH",
+   "fr": "endpoint pair record: 312 pairs, 312 bilateral, 0 one-sided, 0 identity disagreements crossing pair record: 22 pairs, 22 bilateral, 0 one-sided, 0 identity disagreements combined: 334 of 334 pairs bilateral and agreeing; both chains replay MATCH",
+   "it": "endpoint pair record: 312 pairs, 312 bilateral, 0 one-sided, 0 identity disagreements crossing pair record: 22 pairs, 22 bilateral, 0 one-sided, 0 identity disagreements combined: 334 of 334 pairs bilateral and agreeing; both chains replay MATCH",
+   "nl": "endpoint pair record: 312 pairs, 312 bilateral, 0 one-sided, 0 identity disagreements crossing pair record: 22 pairs, 22 bilateral, 0 one-sided, 0 identity disagreements combined: 334 of 334 pairs bilateral and agreeing; both chains replay MATCH",
+   "ja": "endpoint pair record: 312 pairs, 312 bilateral, 0 one-sided, 0 identity disagreements crossing pair record: 22 pairs, 22 bilateral, 0 one-sided, 0 identity disagreements combined: 334 of 334 pairs bilateral and agreeing; both chains replay MATCH"
+  },
+  {
+   "en": "Pair-level crossing fidelity over live bidirectional traffic: every crossing receipted from both sides, and the two sides agreeing on what crossed. The census observations stand in the corpus at the RECEIPT_PAIR class, which that day went from zero observations in the corpus to an exercised class.",
+   "mr": "Jivant dvimargi traffic var pair-patali crossing vishwasarhata: pratyek crossing donhi bajunni receipt kelele, ani don bajoo kay cross jhale yavar sahamat. Census observation corpus madhe RECEIPT_PAIR vargat ubhya aahet, jo tya divashi corpus madhe shunya observation varun ek vaparlela varg jhala.",
+   "es": "Fidelidad de cruce a nivel de par sobre tráfico bidireccional en vivo: cada cruce recibido desde ambos lados, y los dos lados de acuerdo sobre lo que cruzó. Las observaciones del censo están en el corpus en la clase RECEIPT_PAIR, que ese día pasó de cero observaciones en el corpus a una clase ejercida.",
+   "fr": "Fidélité de croisement au niveau de la paire sur un trafic bidirectionnel en direct : chaque croisement reçu des deux côtés, et les deux côtés d'accord sur ce qui a croisé. Les observations du recensement se tiennent dans le corpus à la classe RECEIPT_PAIR, qui ce jour-là est passée de zéro observation dans le corpus à une classe exercée.",
+   "it": "Fedeltà di attraversamento a livello di coppia su traffico bidirezionale dal vivo: ogni attraversamento ricevuto da entrambi i lati, e i due lati concordi su ciò che ha attraversato. Le osservazioni del censimento stanno nel corpus nella classe RECEIPT_PAIR, che quel giorno è passata da zero osservazioni nel corpus a una classe esercitata.",
+   "nl": "Crossinggetrouwheid op paarniveau over live bidirectioneel verkeer: elke crossing van beide kanten gereceipt, en de twee kanten het eens over wat er kruiste. De censuswaarnemingen staan in het corpus in de RECEIPT_PAIR-klasse, die die dag van nul waarnemingen in het corpus naar een uitgeoefende klasse ging.",
+   "ja": "ライブの双方向トラフィックにおけるペアレベルの交差の忠実度：すべての交差が両側から領収され、両側が何が交差したかについて一致しています。調査の観測はコーパスにRECEIPT_PAIRクラスとして立っており、その日、そのクラスはコーパス内の観測ゼロから、行使されたクラスになりました。"
+  },
+  {
+   "en": "Exhibit two: a trained network's activations",
+   "mr": "Pradarshan don: prashikshit network chi activation",
+   "es": "Exhibición dos: las activaciones de una red entrenada",
+   "fr": "Pièce deux : les activations d'un réseau entraîné",
+   "it": "Mostra due: le attivazioni di una rete addestrata",
+   "nl": "Exhibit twee: de activaties van een getraind netwerk",
+   "ja": "展示2：訓練されたネットワークの活性化"
+  },
+  {
+   "en": "The same day, a real multilayer perceptron trained on handwritten digits became a path: input, first hidden layer, second hidden layer, output, with an activation vector crossing each layer boundary. Every crossing of 200 held-out samples was receipted, 2,400 receipts, the chain replaying MATCH, and each crossing was computed by two independent forward routes over the same trained weights. In the clean arm the routes agreed at measurement precision. In the negative control, one route's weights between the hidden layers were coarsely quantized, and the overlay derived the loss at exactly the degraded crossing: agreement fell from full to zero there, divergence rose from 0.0000058 to 0.713, and the loss propagated measurably to the output, divergence 1.387, while the network's decisions held at 99 percent agreement. Fidelity loss and decision loss are different quantities. The overlay measures the first, per segment; a system that only watches decisions would have called the degraded network healthy.",
+   "mr": "Tyach divashi, hastalikhit ankanvar prashikshit ek khare multilayer perceptron ek path banle: input, pahila hidden layer, dusra hidden layer, output, pratyek layer simevar activation vector cross hot. 200 held-out sample che pratyek crossing receipt kele, 2,400 pavtya, saakhli replay MATCH, ani pratyek crossing ekach prashikshit weight var don swatantra forward marganni mojala. Clean arm madhe marg measurement achooktevar sahamat jhale. Negative control madhe, hidden layer darmyanchya ek margachya weight khadbadit quantized kelya, ani overlay ne nuksan nemkya degraded crossing var derive kele: tithe sahmati purna varun shunya var aali, divergence 0.0000058 varun 0.713 var gele, ani nuksan mojata yeil ase output paryant pasarle, divergence 1.387, tarrhi network che nirnay 99 takke sahmatine tikle. Vishwasarhata nuksan ani nirnay nuksan he vegvegle praman aahet. Overlay pahile mojto, pratyek segment nusar; je system fakt nirnay pahate tyane degraded network nirogi mhatle aste.",
+   "es": "El mismo día, un perceptrón multicapa real entrenado en dígitos manuscritos se convirtió en una ruta: entrada, primera capa oculta, segunda capa oculta, salida, con un vector de activación cruzando cada frontera de capa. Cada cruce de 200 muestras retenidas fue recibido, 2,400 recibos, la cadena repitiendo MATCH, y cada cruce fue calculado por dos rutas hacia adelante independientes sobre los mismos pesos entrenados. En el brazo limpio las rutas acordaron con precisión de medición. En el control negativo, los pesos de una ruta entre las capas ocultas fueron cuantizados groseramente, y la superposición derivó la pérdida exactamente en el cruce degradado: el acuerdo cayó de pleno a cero allí, la divergencia subió de 0.0000058 a 0.713, y la pérdida se propagó mediblemente a la salida, divergencia 1.387, mientras las decisiones de la red se mantuvieron en 99 por ciento de acuerdo. La pérdida de fidelidad y la pérdida de decisión son cantidades diferentes. La superposición mide la primera, por segmento; un sistema que solo observa decisiones habría llamado sano a la red degradada.",
+   "fr": "Le même jour, un perceptron multicouche réel entraîné sur des chiffres manuscrits est devenu un chemin : entrée, première couche cachée, deuxième couche cachée, sortie, avec un vecteur d'activation traversant chaque frontière de couche. Chaque croisement de 200 échantillons retenus a été reçu, 2,400 reçus, la chaîne rejouant MATCH, et chaque croisement a été calculé par deux routes avant indépendantes sur les mêmes poids entraînés. Dans le bras propre, les routes se sont accordées à la précision de mesure. Dans le contrôle négatif, les poids d'une route entre les couches cachées ont été quantifiés grossièrement, et la superposition a dérivé la perte exactement au croisement dégradé : l'accord est tombé de plein à zéro là, la divergence est montée de 0.0000058 à 0.713, et la perte s'est propagée de façon mesurable à la sortie, divergence 1.387, tandis que les décisions du réseau se maintenaient à 99 pour cent d'accord. La perte de fidélité et la perte de décision sont des quantités différentes. La superposition mesure la première, par segment ; un système qui ne regarde que les décisions aurait dit le réseau dégradé sain.",
+   "it": "Lo stesso giorno, un percettrone multistrato reale addestrato su cifre manoscritte è diventato un percorso: input, primo strato nascosto, secondo strato nascosto, output, con un vettore di attivazione che attraversa ogni confine di strato. Ogni attraversamento di 200 campioni trattenuti è stato ricevuto, 2,400 ricevute, la catena che riproduce MATCH, e ogni attraversamento è stato calcolato da due rotte in avanti indipendenti sugli stessi pesi addestrati. Nel braccio pulito le rotte hanno concordato con precisione di misurazione. Nel controllo negativo, i pesi di una rotta tra gli strati nascosti sono stati quantizzati grossolanamente, e la sovrapposizione ha derivato la perdita esattamente all'attraversamento degradato: l'accordo è caduto da pieno a zero lì, la divergenza è salita da 0.0000058 a 0.713, e la perdita si è propagata in modo misurabile all'output, divergenza 1.387, mentre le decisioni della rete si sono mantenute al 99 per cento di accordo. La perdita di fedeltà e la perdita di decisione sono quantità diverse. La sovrapposizione misura la prima, per segmento; un sistema che osserva solo le decisioni avrebbe chiamato sana la rete degradata.",
+   "nl": "Op dezelfde dag werd een echte multilayer perceptron, getraind op handgeschreven cijfers, een pad: input, eerste verborgen laag, tweede verborgen laag, output, met een activatievector die elke laaggrens kruist. Elke crossing van 200 achtergehouden samples werd gereceipt, 2,400 ontvangstbewijzen, de keten replayde MATCH, en elke crossing werd berekend door twee onafhankelijke voorwaartse routes over dezelfde getrainde gewichten. In de schone arm kwamen de routes overeen met meetprecisie. In de negatieve controle werden de gewichten van één route tussen de verborgen lagen grof gekwantiseerd, en de overlay leidde het verlies af op precies de gedegradeerde crossing: de overeenstemming viel daar van volledig naar nul, de divergentie steeg van 0.0000058 naar 0.713, en het verlies plantte zich meetbaar voort naar de output, divergentie 1.387, terwijl de beslissingen van het netwerk op 99 procent overeenstemming bleven. Getrouwheidsverlies en beslissingsverlies zijn verschillende hoeveelheden. De overlay meet de eerste, per segment; een systeem dat alleen naar beslissingen kijkt, zou het gedegradeerde netwerk gezond hebben genoemd.",
+   "ja": "同じ日、手書き数字で訓練された実際の多層パーセプトロンが経路になりました。入力、第1隠れ層、第2隠れ層、出力で、活性化ベクトルが各層の境界を交差します。200件のホールドアウトサンプルのすべての交差が領収され、2,400件の領収書があり、チェーンはMATCHをリプレイし、各交差は同じ訓練済み重みに対して2つの独立した順方向ルートで計算されました。クリーンなアームでは、ルートは測定精度で一致しました。陰性対照では、隠れ層の間にある一方のルートの重みが粗く量子化され、オーバーレイは劣化した交差のちょうどその場所で損失を導出しました。そこでは一致が完全からゼロに落ち、乖離は0.0000058から0.713に上昇し、損失は出力まで測定可能に伝播し、乖離は1.387でしたが、ネットワークの決定は99パーセントの一致を保持しました。忠実度の損失と決定の損失は異なる量です。オーバーレイは前者をセグメントごとに測定します。決定だけを見るシステムは、劣化したネットワークを健全と呼んだでしょう。"
+  },
+  {
+   "en": "Exhibit three: human EEG",
+   "mr": "Pradarshan teen: manavi EEG",
+   "es": "Exhibición tres: EEG humano",
+   "fr": "Pièce trois : EEG humain",
+   "it": "Mostra tre: EEG umano",
+   "nl": "Exhibit drie: menselijke EEG",
+   "ja": "展示3：人間のEEG"
+  },
+  {
+   "en": "Beside it, published de-identified human EEG was framed the same way: five scalp regions as segments, one window's alpha-band power as the crossing, two independent signal translations as the pair. The clean arms agreed on all 61 windows in both recordings, every region STANDING. The control, one route's central-region signal scaled, derived LOST at the central region only. The classification lesson in this set tells the story of that experiment's defective first run, which the overlay caught as a translation defect rather than a dead signal.",
+   "mr": "Tyachya shejari, prakashit olakh-khuna nasalela manavi EEG tashach prakare frame kelela hota: paach scalp region segment mhanun, ek window chi alpha-band power crossing mhanun, don swatantra signal anuvad jodi mhanun. Clean arm donhi recording madhe saglya 61 window var sahamat jhale, pratyek region STANDING. Control, ek margacha central-region signal scale kelela, fakt central region var LOST derive jhala. Ya set madhil vargikaran paath tya prayogachya sadosh pahilya run chi katha sangto, jo overlay ne melala signal aivaji anuvad dosh mhanun pakadla.",
+   "es": "Junto a ella, EEG humano desidentificado publicado fue enmarcado de la misma manera: cinco regiones del cuero cabelludo como segmentos, la potencia de banda alfa de una ventana como cruce, dos traducciones de señal independientes como par. Los brazos limpios acordaron en las 61 ventanas en ambas grabaciones, cada región STANDING. El control, la señal de la región central de una ruta escalada, derivó LOST solo en la región central. La lección de clasificación en este conjunto cuenta la historia de la primera ejecución defectuosa de ese experimento, que la superposición atrapó como un defecto de traducción en lugar de una señal muerta.",
+   "fr": "À côté, de l'EEG humain désidentifié publié a été cadré de la même manière : cinq régions du cuir chevelu comme segments, la puissance de bande alpha d'une fenêtre comme croisement, deux traductions de signal indépendantes comme paire. Les bras propres se sont accordés sur les 61 fenêtres dans les deux enregistrements, chaque région STANDING. Le contrôle, le signal de la région centrale d'une route mis à l'échelle, a dérivé LOST à la région centrale seulement. La leçon de classification de cet ensemble raconte l'histoire de la première exécution défectueuse de cette expérience, que la superposition a attrapée comme un défaut de traduction plutôt qu'un signal mort.",
+   "it": "Accanto, EEG umano de-identificato pubblicato è stato inquadrato allo stesso modo: cinque regioni del cuoio capelluto come segmenti, la potenza della banda alfa di una finestra come attraversamento, due traduzioni di segnale indipendenti come coppia. I bracci puliti hanno concordato su tutte le 61 finestre in entrambe le registrazioni, ogni regione STANDING. Il controllo, il segnale della regione centrale di una rotta scalato, ha derivato LOST solo nella regione centrale. La lezione di classificazione in questo insieme racconta la storia della prima esecuzione difettosa di quell'esperimento, che la sovrapposizione ha catturato come un difetto di traduzione piuttosto che un segnale morto.",
+   "nl": "Ernaast werd gepubliceerde gedeïdentificeerde menselijke EEG op dezelfde manier geframed: vijf hoofdhuidgebieden als segmenten, het alfagolfvermogen van één venster als crossing, twee onafhankelijke signaalvertalingen als paar. De schone armen kwamen overeen op alle 61 vensters in beide opnames, elk gebied STANDING. De controle, het signaal van het centrale gebied van één route geschaald, leidde alleen bij het centrale gebied LOST af. De classificatieles in deze set vertelt het verhaal van de gebrekkige eerste run van dat experiment, die de overlay ving als een vertaalfout in plaats van een dood signaal.",
+   "ja": "その横で、公開された匿名化された人間のEEGが同じように構成されました。5つの頭皮領域をセグメントとし、1つのウィンドウのアルファ帯域パワーを交差とし、2つの独立した信号変換をペアとしました。クリーンなアームは両方の記録の61ウィンドウすべてで一致し、すべての領域がSTANDINGでした。対照は、一方のルートの中央領域の信号をスケーリングしたもので、中央領域でのみLOSTを導出しました。このセットの分類のレッスンは、その実験の欠陥のある最初の実行の物語を語ります。オーバーレイはそれを死んだ信号ではなく、変換の欠陥として捉えました。"
+  },
+  {
+   "en": "The grades of the overlay",
+   "mr": "Overlay che grade",
+   "es": "Los grados de la superposición",
+   "fr": "Les grades de la superposition",
+   "it": "I gradi della sovrapposizione",
+   "nl": "De graden van de overlay",
+   "ja": "オーバーレイの評価"
+  },
+  {
+   "en": "The overlay stands Demonstrated on the three exercises above, across three media. Its per-medium exercise grade in the two controlled media, the trained network and the EEG, stands at Provisional: one verified exercise each, with repetitions to accumulate. The overlay over the live pair record stands exercised at 334 pairs. Nothing here grades the media themselves; the EEG exercise is a data leg at specimen grade, and no crossing of a living channel stands behind it.",
+   "mr": "Overlay varil teen vyayamavar Demonstrated ubha aahe, teen madhyamanmadhye. Don niyantrit madhyamanmadhye tyacha pratyek-madhyam vyayam grade, prashikshit network ani EEG, Provisional ubha aahe: pratyeki ek padtallela vyayam, punaravrutti jama vhaychya aahet. Jivant pair record varil overlay 334 jodyanvar vaparlela ubha aahe. Ithe kahihi madhyamanche swatahun grade karat nahi; EEG vyayam namuna grade var data leg aahe, ani tyachya mage jivant channel che konatehi crossing ubhe nahi.",
+   "es": "La superposición se sostiene Demonstrated en los tres ejercicios anteriores, en tres medios. Su grado de ejercicio por medio en los dos medios controlados, la red entrenada y el EEG, se sostiene en Provisional: un ejercicio verificado cada uno, con repeticiones por acumular. La superposición sobre el registro de pares en vivo se sostiene ejercida en 334 pares. Nada aquí califica a los medios mismos; el ejercicio de EEG es una pata de datos de grado de espécimen, y ningún cruce de un canal vivo está detrás de él.",
+   "fr": "La superposition se tient Demonstrated sur les trois exercices ci-dessus, dans trois médias. Son grade d'exercice par média dans les deux médias contrôlés, le réseau entraîné et l'EEG, se tient à Provisional : un exercice vérifié chacun, avec des répétitions à accumuler. La superposition sur le registre de paires en direct se tient exercée à 334 paires. Rien ici ne note les médias eux-mêmes ; l'exercice EEG est une jambe de données au grade de spécimen, et aucun croisement d'un canal vivant ne se tient derrière lui.",
+   "it": "La sovrapposizione sta Demonstrated sui tre esercizi sopra, in tre mezzi. Il suo grado di esercizio per mezzo nei due mezzi controllati, la rete addestrata e l'EEG, sta a Provisional: un esercizio verificato ciascuno, con ripetizioni da accumulare. La sovrapposizione sul registro delle coppie dal vivo sta esercitata a 334 coppie. Niente qui valuta i mezzi stessi; l'esercizio EEG è una gamba di dati di grado campione, e nessun attraversamento di un canale vivente sta dietro di esso.",
+   "nl": "De overlay staat Demonstrated op de drie bovenstaande oefeningen, in drie media. Haar oefengraad per medium in de twee gecontroleerde media, het getrainde netwerk en de EEG, staat op Provisional: elk één geverifieerde oefening, met herhalingen die zich nog moeten opbouwen. De overlay over het live paarrecord staat uitgeoefend op 334 paren. Niets hier beoordeelt de media zelf; de EEG-oefening is een datapoot van voorbeeldgraad, en geen crossing van een levend kanaal staat erachter.",
+   "ja": "オーバーレイは、上記の3つの演習において、3つの媒体にわたってDemonstratedとして立っています。制御された2つの媒体、訓練されたネットワークとEEGにおける媒体ごとの演習評価は、Provisionalとして立っています。それぞれ検証された演習が1つずつあり、繰り返しが蓄積される予定です。ライブのペア記録に対するオーバーレイは、334ペアで行使されたものとして立っています。ここでは媒体自体を評価するものは何もありません。EEGの演習は標本グレードのデータレグであり、その背後に生きているチャネルの交差は立っていません。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "Take any quantity your work derives twice by different routes, two implementations, two instruments, two translations of one signal, and receipt both derivations of the same crossings under one identifier. Then compare them per segment, not in aggregate. Aggregate agreement hides the segment where the routes part; the overlay exists to refuse the aggregate. The exercise is the pairing discipline: one crossing, two independent derivations, both receipted, compared where they cross.",
+   "mr": "Tumche kaam vegveglya marganni donada derive karte ti konatihi quantity ghya, don amalbajavani, don upkarane, ek signal che don anuvad, ani ekach olakhikhali ekach crossing chya donhi derivation la pavati dya. Mag tyanchi tulna pratyek segment nusar kara, ektrit nahi. Ekrit sahmati to segment lapavte jithe marg vegle hotat; overlay ekrit la nakar denyasathi astitvat aahe. Vyayam mhanje jodi shist: ek crossing, don swatantra derivation, donhi pavati dilelya, te jithe cross hotat tithe tulna kelelya.",
+   "es": "Toma cualquier cantidad que tu trabajo derive dos veces por rutas diferentes, dos implementaciones, dos instrumentos, dos traducciones de una señal, y recibe ambas derivaciones de los mismos cruces bajo un identificador. Luego compáralas por segmento, no en agregado. El acuerdo agregado oculta el segmento donde las rutas se separan; la superposición existe para rechazar el agregado. El ejercicio es la disciplina de emparejamiento: un cruce, dos derivaciones independientes, ambas recibidas, comparadas donde se cruzan.",
+   "fr": "Prenez toute quantité que votre travail dérive deux fois par des routes différentes, deux implémentations, deux instruments, deux traductions d'un signal, et recevez les deux dérivations des mêmes croisements sous un identifiant. Puis comparez-les par segment, pas en agrégat. L'accord agrégé cache le segment où les routes se séparent ; la superposition existe pour refuser l'agrégat. L'exercice est la discipline d'appariement : un croisement, deux dérivations indépendantes, toutes deux reçues, comparées là où elles se croisent.",
+   "it": "Prendi qualsiasi quantità che il tuo lavoro deriva due volte per rotte diverse, due implementazioni, due strumenti, due traduzioni di un segnale, e ricevi entrambe le derivazioni degli stessi attraversamenti sotto un identificatore. Poi confrontale per segmento, non in aggregato. L'accordo aggregato nasconde il segmento in cui le rotte si separano; la sovrapposizione esiste per rifiutare l'aggregato. L'esercizio è la disciplina dell'accoppiamento: un attraversamento, due derivazioni indipendenti, entrambe ricevute, confrontate dove si incrociano.",
+   "nl": "Neem elke hoeveelheid die je werk tweemaal afleidt via verschillende routes, twee implementaties, twee instrumenten, twee vertalingen van één signaal, en receipt beide afleidingen van dezelfde crossings onder één identificatie. Vergelijk ze dan per segment, niet in aggregaat. Geaggregeerde overeenstemming verbergt het segment waar de routes uiteengaan; de overlay bestaat om het aggregaat te weigeren. De oefening is de paaringsdiscipline: één crossing, twee onafhankelijke afleidingen, beide gereceipt, vergeleken waar ze kruisen.",
+   "ja": "あなたの仕事が異なるルートで2回導出する量を取り、2つの実装、2つの機器、1つの信号の2つの変換など、同じ交差の両方の導出を1つの識別子のもとで領収してください。次に、それらを集計ではなく、セグメントごとに比較してください。集計された一致は、ルートが分かれるセグメントを隠します。オーバーレイは集計を拒否するために存在します。この演習はペアリングの規律です。1つの交差、2つの独立した導出、両方が領収され、それらが交差する場所で比較されます。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "At this integration the pair is the mechanism itself: two receipts of one crossing, each from an independent derivation, standing or falling together. Either receipt alone is one route's claim. The pair, agreeing on the crossing's identity and diverging only within the medium's floor, is evidence of the crossing itself.",
+   "mr": "Ya integration var jodi mhanje mechanism swatah: ek crossing chya don pavtya, pratyek swatantra derivation madhun, ektrit ubhya kinva padnarya. Ek pavati ektyane ek margacha dava aahe. Jodi, crossing chya olakhivar sahamat ani madhyamachya majlyachya aatach vegli, crossing chach purava aahe.",
+   "es": "En esta integración el par es el mecanismo mismo: dos recibos de un cruce, cada uno de una derivación independiente, en pie o cayendo juntos. Cualquiera de los recibos solo es la afirmación de una ruta. El par, de acuerdo en la identidad del cruce y divergiendo solo dentro del suelo del medio, es evidencia del cruce mismo.",
+   "fr": "À cette intégration, la paire est le mécanisme lui-même : deux reçus d'un croisement, chacun d'une dérivation indépendante, debout ou tombant ensemble. Chaque reçu seul est l'affirmation d'une route. La paire, d'accord sur l'identité du croisement et ne divergeant que dans le plancher du média, est la preuve du croisement lui-même.",
+   "it": "In questa integrazione la coppia è il meccanismo stesso: due ricevute di un attraversamento, ciascuna da una derivazione indipendente, che stanno o cadono insieme. Ogni ricevuta da sola è l'affermazione di una rotta. La coppia, concorde sull'identità dell'attraversamento e divergente solo entro il pavimento del mezzo, è prova dell'attraversamento stesso.",
+   "nl": "Bij deze integratie is het paar het mechanisme zelf: twee ontvangstbewijzen van één crossing, elk van een onafhankelijke afleiding, samen staand of vallend. Elk ontvangstbewijs alleen is de claim van één route. Het paar, het eens over de identiteit van de crossing en alleen uiteenlopend binnen de vloer van het medium, is bewijs van de crossing zelf.",
+   "ja": "この統合では、ペアは仕組みそのものです。1つの交差に対する2つの領収書で、それぞれが独立した導出から来ており、共に立ったり倒れたりします。どちらか一方の領収書だけでは、1つのルートの主張です。交差の識別について一致し、媒体のフロア内でのみ乖離するペアは、交差自体の証拠です。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: a crossing's fidelity can be isolated per segment by paired independent derivations, in any medium whose crossings can be receipted twice, and defects of the crossing's record, one-sided pairs, identity disagreements, are themselves graded findings. What it does not prove: that the two routes are right. Agreement between two derivations bounds their divergence; a defect both routes share passes between them invisibly, which is why the overlay's grades stand below a replay of the record itself.",
+   "mr": "Te kay siddha karta: crossing chi vishwasarhata pratyek segment nusar jodi kelelya swatantra derivation ne vegli karata yete, konatyahi madhyamat jiche crossing donada pavati deu shakte, ani crossing chya record che dosh, ek bajuchi jodi, olakh asahmati, he swatah graded nishkarsh aahet. Te kay siddha karat nahi: don marg barobar aahet. Don derivation madhil sahmati tyanchi divergence maryadit karte; don marganmadhye samayik dosh tyanchya darmyan adrushyapane pas hoto, mhanunach overlay che grade record chya replay chya khali ubhe aahet.",
+   "es": "Lo que prueba: la fidelidad de un cruce puede aislarse por segmento mediante derivaciones independientes emparejadas, en cualquier medio cuyos cruces puedan recibirse dos veces, y los defectos del registro del cruce, pares unilaterales, desacuerdos de identidad, son en sí mismos hallazgos calificados. Lo que no prueba: que las dos rutas sean correctas. El acuerdo entre dos derivaciones limita su divergencia; un defecto que ambas rutas comparten pasa entre ellas invisiblemente, por lo que los grados de la superposición están por debajo de una repetición del registro mismo.",
+   "fr": "Ce qu'elle prouve : la fidélité d'un croisement peut être isolée par segment par des dérivations indépendantes appariées, dans tout média dont les croisements peuvent être reçus deux fois, et les défauts du registre du croisement, paires unilatérales, désaccords d'identité, sont eux-mêmes des constatations notées. Ce qu'elle ne prouve pas : que les deux routes sont justes. L'accord entre deux dérivations borne leur divergence ; un défaut que les deux routes partagent passe entre elles invisiblement, c'est pourquoi les grades de la superposition se tiennent en dessous d'une relecture du registre lui-même.",
+   "it": "Cosa prova: la fedeltà di un attraversamento può essere isolata per segmento da derivazioni indipendenti accoppiate, in qualsiasi mezzo i cui attraversamenti possono essere ricevuti due volte, e i difetti del registro dell'attraversamento, coppie unilaterali, disaccordi di identità, sono essi stessi risultati valutati. Cosa non prova: che le due rotte siano giuste. L'accordo tra due derivazioni limita la loro divergenza; un difetto che entrambe le rotte condividono passa tra loro invisibilmente, ed è per questo che i gradi della sovrapposizione stanno sotto una riproduzione del registro stesso.",
+   "nl": "Wat het bewijst: de getrouwheid van een crossing kan per segment worden geïsoleerd door gepaarde onafhankelijke afleidingen, in elk medium waarvan de crossings tweemaal kunnen worden gereceipt, en defecten van het record van de crossing, eenzijdige paren, identiteitsonenigheden, zijn zelf beoordeelde bevindingen. Wat het niet bewijst: dat de twee routes juist zijn. Overeenstemming tussen twee afleidingen begrenst hun divergentie; een defect dat beide routes delen, passeert onzichtbaar tussen hen, daarom staan de graden van de overlay onder een replay van het record zelf.",
+   "ja": "何を証明するか：交差の忠実度は、交差を2回領収できるあらゆる媒体において、ペアになった独立した導出によってセグメントごとに分離でき、交差の記録の欠陥、一方的なペア、識別の不一致は、それ自体が評価された所見です。何を証明しないか：2つのルートが正しいこと。2つの導出の間の一致は、その乖離を制限します。両方のルートが共有する欠陥は、それらの間を目に見えずに通過します。そのため、オーバーレイの評価は記録自体のリプレイの下に立っています。"
+  },
+  {
+   "en": "Back to StegNeuro",
+   "mr": "StegNeuro kade parat",
+   "es": "Volver a StegNeuro",
+   "fr": "Retour à StegNeuro",
+   "it": "Torna a StegNeuro",
+   "nl": "Terug naar StegNeuro",
+   "ja": "StegNeuroに戻る"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

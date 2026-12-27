@@ -1,0 +1,115 @@
+{
+ "page": "social",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "Social",
+   "mr": "Samajik",
+   "es": "Social",
+   "fr": "Social",
+   "it": "Sociale",
+   "nl": "Sociaal",
+   "ja": "ソーシャル"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "The social layer is built from the projection machinery. A public post is a projection with terms: an expiry it is posted with, a price a copy pays, and a pixel receipt frame in its sections. Nothing about it is a feed entry on a platform's server; it is a view derived from the owner's record, carrying its terms with it.",
+   "mr": "Samajik thar projection yantretun bandhla gela ahe. Sarvajanik post mhanje atinsah projection: ti jya kalmaryadesah post keli jate, eka pratisathi dile jate te mulya, ani tichya vibhaganmadhye pixel pavati chaukat. Tyachyabaddal kahich platform chya server varil feed nond nahi; te malkachya record varun derive kelele view ahe, tyachya ati sobat gheun.",
+   "es": "La capa social está construida desde la maquinaria de proyección. Una publicación pública es una proyección con términos: una expiración con la que se publica, un precio que una copia paga, y un marco de recibo de píxel en sus secciones. Nada de ello es una entrada de feed en el servidor de una plataforma; es una vista derivada del registro del dueño, llevando sus términos consigo.",
+   "fr": "La couche sociale est construite depuis la machinerie de projection. Une publication publique est une projection avec des termes : une expiration avec laquelle elle est publiée, un prix qu'une copie paie, et un cadre de reçu de pixel dans ses sections. Rien d'elle n'est une entrée de fil sur le serveur d'une plateforme ; c'est une vue dérivée du registre du propriétaire, portant ses termes avec elle.",
+   "it": "Lo strato sociale è costruito dalla macchina di proiezione. Un post pubblico è una proiezione con termini: una scadenza con cui è pubblicato, un prezzo che una copia paga, e una cornice di ricevuta di pixel nelle sue sezioni. Niente di esso è una voce di feed sul server di una piattaforma; è una vista derivata dal registro del proprietario, che porta i suoi termini con sé.",
+   "nl": "De sociale laag is gebouwd uit de projectiemachinerie. Een openbare post is een projectie met voorwaarden: een vervaldatum waarmee zij wordt gepost, een prijs die een kopie betaalt, en een pixelontvangstframe in haar secties. Niets ervan is een feedpost op de server van een platform; het is een weergave afgeleid uit het record van de eigenaar, die haar voorwaarden met zich meedraagt.",
+   "ja": "ソーシャル層はプロジェクションの仕組みから構築されています。公開投稿は、条件を伴うプロジェクションです。それが投稿される有効期限、コピーが支払う価格、そしてそのセクション内のピクセル領収書フレームです。そのどれもプラットフォームのサーバー上のフィードエントリではありません。それは所有者の記録から導出されたビューであり、その条件を伴います。"
+  },
+  {
+   "en": "Interactions are acts in the viewer's own KV, never writes into the owner's. And the owner's notifications are exactly those acts read back: there is no notification system, only the record read from the other side. A copy made under agreement carries the post's expiry and compensates the owner; a converted copy of the image still carries the frame's shape, and a usage search finds it.",
+   "mr": "Parasparkriya mhanje pahnaryachya swatachya KV madhil kruti, kadhihi malkachya KV madhe lihine nahi. Ani malkachya soochana mhanje nemkya tyach kruti parat vachlelya: soochana pranali astitvat nahi, fakt dusrya bajune vachlela record. Kararanusar banvleli prat post chi kalmaryada vahate ani malkala bharpaai dete; pratimechi rupantarit prat tarihi chaukaticha aakar vahate, ani vaparacha shodh tila shodhto.",
+   "es": "Las interacciones son actos en el propio KV del espectador, nunca escrituras en el del dueño. Y las notificaciones del dueño son exactamente esos actos leídos de vuelta: no hay sistema de notificaciones, solo el registro leído desde el otro lado. Una copia hecha bajo acuerdo lleva la expiración de la publicación y compensa al dueño; una copia convertida de la imagen aún lleva la forma del marco, y una búsqueda de uso la encuentra.",
+   "fr": "Les interactions sont des actes dans le propre KV du spectateur, jamais des écritures dans celui du propriétaire. Et les notifications du propriétaire sont exactement ces actes relus : il n'y a pas de système de notification, seulement le registre lu depuis l'autre côté. Une copie faite sous accord porte l'expiration de la publication et compense le propriétaire ; une copie convertie de l'image porte encore la forme du cadre, et une recherche d'usage la trouve.",
+   "it": "Le interazioni sono atti nel KV proprio dello spettatore, mai scritture in quello del proprietario. E le notifiche del proprietario sono esattamente quegli atti riletti: non esiste un sistema di notifiche, solo il registro letto dall'altro lato. Una copia fatta sotto accordo porta la scadenza del post e compensa il proprietario; una copia convertita dell'immagine porta ancora la forma della cornice, e una ricerca d'uso la trova.",
+   "nl": "Interacties zijn handelingen in de eigen KV van de kijker, nooit schrijfacties in die van de eigenaar. En de meldingen van de eigenaar zijn precies die handelingen teruggelezen: er is geen meldingssysteem, alleen het record gelezen van de andere kant. Een kopie gemaakt onder overeenkomst draagt de vervaldatum van de post en compenseert de eigenaar; een geconverteerde kopie van de afbeelding draagt nog steeds de vorm van het frame, en een gebruiksonderzoek vindt haar.",
+   "ja": "相互作用は、閲覧者自身のKVにおける行為であり、所有者のKVへの書き込みでは決してありません。そして所有者の通知は、まさにそれらの行為を読み戻したものです。通知システムは存在せず、反対側から読まれた記録があるだけです。合意のもとで作られたコピーは投稿の有効期限を担い、所有者に補償します。変換された画像のコピーは依然としてフレームの形を担い、使用検索がそれを見つけます。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "The exercise posts with terms, interacts from a viewer's KV, reads the owner's notifications back as the viewer's acts, copies under agreement and checks the compensation and the carried expiry, and converts a copy and finds its frame by search. The student's check is the notification: it is the viewer's own act, found in the viewer's own record, not a message the platform pushed.",
+   "mr": "Ha sarav atinsah post karto, pahnaryachya KV madhun parasparkriya karto, malkachya soochana pahnaryachya kruti mhanun parat vachto, kararanusar nakkal karto ani bharpaai ani vahileli kalmaryada tapasto, ani prat rupantarit karun shodhane tichi chaukat shodhto. Vidyarthyachi tapasani mhanje soochana: ti pahnaryachi swatachi kruti ahe, pahnaryachya swatachya record madhe sapadli, platform ne dhakallela sandesh nahi.",
+   "es": "El ejercicio publica con términos, interactúa desde el KV de un espectador, lee las notificaciones del dueño de vuelta como los actos del espectador, copia bajo acuerdo y comprueba la compensación y la expiración llevada, y convierte una copia y encuentra su marco por búsqueda. La comprobación del estudiante es la notificación: es el propio acto del espectador, encontrado en el propio registro del espectador, no un mensaje que la plataforma empujó.",
+   "fr": "L'exercice publie avec des termes, interagit depuis le KV d'un spectateur, relit les notifications du propriétaire comme les actes du spectateur, copie sous accord et vérifie la compensation et l'expiration portée, et convertit une copie et trouve son cadre par recherche. La vérification de l'étudiant est la notification : c'est le propre acte du spectateur, trouvé dans le propre registre du spectateur, pas un message que la plateforme a poussé.",
+   "it": "L'esercizio pubblica con termini, interagisce dal KV di uno spettatore, rilegge le notifiche del proprietario come gli atti dello spettatore, copia sotto accordo e verifica la compensazione e la scadenza portata, e converte una copia e trova la sua cornice per ricerca. La verifica dello studente è la notifica: è l'atto proprio dello spettatore, trovato nel registro proprio dello spettatore, non un messaggio che la piattaforma ha spinto.",
+   "nl": "De oefening post met voorwaarden, interageert vanuit de KV van een kijker, leest de meldingen van de eigenaar terug als de handelingen van de kijker, kopieert onder overeenkomst en controleert de compensatie en de gedragen vervaldatum, en converteert een kopie en vindt haar frame door zoeken. De controle van de student is de melding: het is de eigen handeling van de kijker, gevonden in het eigen record van de kijker, geen bericht dat het platform duwde.",
+   "ja": "この演習は、条件付きで投稿し、閲覧者のKVから相互作用し、所有者の通知を閲覧者の行為として読み戻し、合意のもとでコピーして補償と担われた有効期限を確認し、コピーを変換して検索でそのフレームを見つけます。学生の確認は通知です。それは閲覧者自身の行為であり、閲覧者自身の記録の中に見つかり、プラットフォームがプッシュしたメッセージではありません。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "The pair at this integration is the act in the viewer's KV and the notification read from the owner's side. Two records, one interaction. The owner can verify the act against the viewer's chain, and the viewer can verify the notification is nothing more than their own act returning, which is what notifications honestly are.",
+   "mr": "Ya integration var jodi mhanje pahnaryachya KV madhil kruti ani malkachya bajune vachleli soochana. Don record, ek parasparkriya. Malak kruti pahnaryachya chain viruddha padtaloo shakto, ani pahnara padtaloo shakto ki soochana mhanje tyachya swatachya krutichya parat yenyashivay dusre kahich nahi, je soochana pramanikpane ahet tech.",
+   "es": "El par en esta integración es el acto en el KV del espectador y la notificación leída desde el lado del dueño. Dos registros, una interacción. El dueño puede verificar el acto contra la cadena del espectador, y el espectador puede verificar que la notificación no es nada más que su propio acto regresando, que es lo que las notificaciones honestamente son.",
+   "fr": "La paire à cette intégration est l'acte dans le KV du spectateur et la notification lue depuis le côté du propriétaire. Deux registres, une interaction. Le propriétaire peut vérifier l'acte face à la chaîne du spectateur, et le spectateur peut vérifier que la notification n'est rien de plus que son propre acte qui revient, ce que les notifications sont honnêtement.",
+   "it": "La coppia in questa integrazione è l'atto nel KV dello spettatore e la notifica letta dal lato del proprietario. Due registri, una interazione. Il proprietario può verificare l'atto a confronto con la catena dello spettatore, e lo spettatore può verificare che la notifica non è nient'altro che il suo proprio atto che ritorna, che è ciò che le notifiche onestamente sono.",
+   "nl": "Het paar bij deze integratie is de handeling in de KV van de kijker en de melding gelezen van de kant van de eigenaar. Twee records, één interactie. De eigenaar kan de handeling verifiëren tegen de keten van de kijker, en de kijker kan verifiëren dat de melding niets meer is dan haar eigen handeling die terugkeert, wat meldingen eerlijk zijn.",
+   "ja": "この統合におけるペアは、閲覧者のKVにおける行為と、所有者側から読まれた通知です。2つの記録、1つの相互作用。所有者は閲覧者のチェーンに対して行為を検証でき、閲覧者は通知が自分の行為が戻ってくることに過ぎないことを検証できます。それが通知の正直な姿です。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: social acts, copies, compensation, and notifications can all be carried by records the parties themselves hold, with terms traveling with the content. What it does not prove: reach. The layer governs acts between records; how far a post travels outside them is not a fact this record can state.",
+   "mr": "Te kay siddha karta: samajik kruti, prati, bharpaai, ani soochana sarv paksha swataha thevtat tya record dware vahile jau shaktat, ati samagrisobat pravas karun. Te kay siddha karat nahi: pohach. Thar record madhil kruti niyantrit karto; post tyanchya baher kiti lamb pravas karte ha ha record sangu shakto assa tathya nahi.",
+   "es": "Lo que prueba: los actos sociales, las copias, la compensación y las notificaciones pueden todos ser llevados por registros que las propias partes guardan, con los términos viajando con el contenido. Lo que no prueba: alcance. La capa gobierna actos entre registros; qué tan lejos viaja una publicación fuera de ellos no es un hecho que este registro pueda afirmar.",
+   "fr": "Ce qu'elle prouve : les actes sociaux, les copies, la compensation et les notifications peuvent tous être portés par des registres que les parties elles-mêmes conservent, avec les termes voyageant avec le contenu. Ce qu'elle ne prouve pas : la portée. La couche gouverne les actes entre registres ; jusqu'où une publication voyage en dehors d'eux n'est pas un fait que ce registre peut énoncer.",
+   "it": "Cosa prova: gli atti sociali, le copie, la compensazione e le notifiche possono tutti essere portati da registri che le parti stesse conservano, con i termini che viaggiano con il contenuto. Cosa non prova: portata. Lo strato governa gli atti tra registri; quanto lontano un post viaggia fuori di essi non è un fatto che questo registro può affermare.",
+   "nl": "Wat het bewijst: sociale handelingen, kopieën, compensatie en meldingen kunnen allemaal worden gedragen door records die de partijen zelf bewaren, met voorwaarden die met de inhoud meereizen. Wat het niet bewijst: bereik. De laag bestuurt handelingen tussen records; hoe ver een post buiten hen reist, is geen feit dat dit record kan vaststellen.",
+   "ja": "証明すること：社会的な行為、コピー、補償、通知はすべて、当事者自身が保持する記録によって運ぶことができ、条件はコンテンツとともに移動します。証明しないこと：リーチ。この層は記録間の行為を統治します。投稿がその外側へどれだけ遠くまで移動するかは、この記録が述べることができる事実ではありません。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

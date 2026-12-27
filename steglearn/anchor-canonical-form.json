@@ -1,0 +1,133 @@
+{
+ "page": "anchor-canonical-form",
+ "title": "The Anchor Chain's Canonical Form — StegLearn",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "The Anchor Chain's Canonical Form",
+   "mr": "Anchor Chain che Canonical Form",
+   "es": "La forma canónica de la cadena de anclaje",
+   "fr": "La forme canonique de la chaîne d'ancrage",
+   "it": "La forma canonica della catena di ancoraggio",
+   "nl": "De canonieke vorm van de ankerketen",
+   "ja": "アンカーチェーンの正規形"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "StegVerse cha ek dhada, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, tratta dal registro StegVerse",
+   "nl": "Een les van StegVerse, uit het record van StegVerse",
+   "ja": "StegVerse の記録から取られた、StegVerse のレッスン"
+  },
+  {
+   "en": "An outside examiner's findings stood on this record with a gap in them: the anchor chain's canonical serialization was unspecified. The chain replayed under its own service, but no statement anywhere said which bytes a stranger must hash to check it, so the chain could be verified only by trusting the service's own code to say how. A form that only its keeper can state is a claim, not a check. This lesson is the statement, and it is short enough to hold whole: four facts.",
+   "mr": "Ek baherchya examiner che findings ya record var ek gap sah ubhe hote: anchor chain che canonical serialization unspecified hote. Chain tichya swatachya service khali replay zali, pan kuthehi ekahi statement ne sangitle nahi ki ekhadya anolakhi vyaktila ti tapasayla kontya bytes cha hash karaycha, tyamule chain fakt service chya swatachya code var vishwas thevunach verify karta yet hoti ki to kasa sangato. Je form fakt tyacha rakhandaarach sangu shakato te ek claim aahe, check nahi. Ha dhada tech statement aahe, aani to sampurna dharun thevnyaitka chota aahe: chaar facts.",
+   "es": "Los hallazgos de un examinador externo constaban en este registro con un vacío en ellos: la serialización canónica de la cadena de anclaje no estaba especificada. La cadena se reproducía bajo su propio servicio, pero ninguna declaración en ninguna parte decía qué bytes debe hashear un extraño para comprobarla, así que la cadena solo podía verificarse confiando en que el propio código del servicio dijera cómo. Una forma que solo su custodio puede enunciar es una afirmación, no una comprobación. Esta lección es la declaración, y es lo bastante breve para sostenerla entera: cuatro hechos.",
+   "fr": "Les conclusions d'un examinateur extérieur figuraient sur ce registre avec un vide en elles : la sérialisation canonique de la chaîne d'ancrage n'était pas spécifiée. La chaîne se rejouait sous son propre service, mais aucune déclaration nulle part ne disait quels octets un étranger doit hasher pour la vérifier, de sorte que la chaîne ne pouvait être vérifiée qu'en faisant confiance au propre code du service pour dire comment. Une forme que seul son gardien peut énoncer est une affirmation, pas une vérification. Cette leçon est la déclaration, et elle est assez courte pour être tenue entière : quatre faits.",
+   "it": "I risultati di un esaminatore esterno figuravano su questo registro con un vuoto al loro interno: la serializzazione canonica della catena di ancoraggio non era specificata. La catena si rigiocava sotto il suo stesso servizio, ma nessuna dichiarazione da nessuna parte diceva quali byte uno sconosciuto deve hashare per controllarla, così la catena poteva essere verificata solo fidandosi che il codice stesso del servizio dicesse come. Una forma che solo il suo custode può enunciare è un'affermazione, non un controllo. Questa lezione è la dichiarazione, ed è abbastanza breve da tenerla intera: quattro fatti.",
+   "nl": "De bevindingen van een externe examinator stonden op dit record met een gat erin: de canonieke serialisatie van de ankerketen was niet gespecificeerd. De keten speelde opnieuw onder zijn eigen dienst, maar geen verklaring ergens zei welke bytes een vreemde moet hashen om haar te controleren, dus de keten kon alleen worden geverifieerd door erop te vertrouwen dat de eigen code van de dienst zei hoe. Een vorm die alleen haar bewaarder kan verklaren is een claim, geen controle. Deze les is de verklaring, en ze is kort genoeg om haar geheel te houden: vier feiten.",
+   "ja": "外部の審査者の所見は、この記録の上に一つの空白を伴って立っていました。アンカーチェーンの正規シリアル化が未指定だったのです。チェーンは自らのサービスの下で再生されましたが、見知らぬ者がそれをチェックするためにどのバイトをハッシュすべきかを述べる宣言はどこにもなく、そのためチェーンは、サービスの自らのコードが方法を述べることを信頼することでのみ検証できました。その保持者だけが述べられる形は、主張であってチェックではありません。このレッスンがその宣言であり、全体を保持できるほど短いのです。四つの事実です。"
+  },
+  {
+   "en": "First, the entries are numbered from 1, and the first entry's prev is the literal word GENESIS, not a hash and not zeros. Second, an entry's hash is the SHA-256 of exactly one object, holding three fields: seq, prev, and payload. The stored hash itself is not inside what is hashed. Third, that object is serialized as JSON with its keys in sorted order and the tight separators, a comma and a colon with no spaces: those bytes, and no others, are what the hash covers. Fourth, the line stored in the chain file is ordinary JSON, with spaces after its colons and commas. The stored bytes are not the hashed bytes. A checker who hashes the stored line mismatches at the first entry and reports a sound chain broken, which is why the form had to be stated and not merely practiced.",
+   "mr": "Pahile, entries 1 pasun number dilelya aahet, aani pahilya entry cha prev ha akshari shabd GENESIS aahe, hash nahi aani shunya nahi. Dusre, ekhadya entry cha hash mhanje fakt ekach object cha SHA-256, jyat teen fields aahet: seq, prev, aani payload. Stored hash swataha jyacha hash kela jato tyachya aat nasato. Tisre, to object JSON mhanun serialize kela jato, tyachya keys kramane lavlelya aani ghatt separators sah, swalpviram aani apurnviram jaga na sodta: tech bytes, aani dusre nahi, hash chya vyaptit yetat. Chauthe, chain file madhe stored keleli ol mhanje samanya JSON, tichya apurnviram aani swalpviram nantar jaga asaleli. Stored bytes he hashed bytes nahit. Jo checker stored ol cha hash karato to pahilyach entry var mismatch karato aani ek changli chain tutleli mhanun report karato, mhanunch he form sangave lagle, fakt practice karun nahi.",
+   "es": "Primero, las entradas están numeradas desde 1, y el prev de la primera entrada es la palabra literal GENESIS, no un hash y no ceros. Segundo, el hash de una entrada es el SHA-256 de exactamente un objeto, que contiene tres campos: seq, prev y payload. El hash almacenado en sí no está dentro de lo que se hashea. Tercero, ese objeto se serializa como JSON con sus claves en orden ordenado y los separadores ajustados, una coma y dos puntos sin espacios: esos bytes, y ningún otro, son los que cubre el hash. Cuarto, la línea almacenada en el archivo de la cadena es JSON ordinario, con espacios después de sus dos puntos y comas. Los bytes almacenados no son los bytes hasheados. Un comprobador que hashea la línea almacenada discrepa en la primera entrada e informa de una cadena sana como rota, y por eso la forma tuvo que ser enunciada y no meramente practicada.",
+   "fr": "Premièrement, les entrées sont numérotées à partir de 1, et le prev de la première entrée est le mot littéral GENESIS, ni un hash ni des zéros. Deuxièmement, le hash d'une entrée est le SHA-256 d'exactement un objet, tenant trois champs : seq, prev et payload. Le hash stocké lui-même n'est pas à l'intérieur de ce qui est hashé. Troisièmement, cet objet est sérialisé en JSON avec ses clés en ordre trié et les séparateurs serrés, une virgule et un deux-points sans espaces : ces octets, et aucun autre, sont ce que le hash couvre. Quatrièmement, la ligne stockée dans le fichier de la chaîne est du JSON ordinaire, avec des espaces après ses deux-points et ses virgules. Les octets stockés ne sont pas les octets hashés. Un vérificateur qui hashe la ligne stockée échoue dès la première entrée et déclare rompue une chaîne saine, et c'est pourquoi la forme a dû être énoncée et pas simplement pratiquée.",
+   "it": "Primo, le voci sono numerate da 1, e il prev della prima voce è la parola letterale GENESIS, non un hash e non zeri. Secondo, l'hash di una voce è lo SHA-256 di esattamente un oggetto, che contiene tre campi: seq, prev e payload. L'hash memorizzato stesso non è dentro ciò che viene hashato. Terzo, quell'oggetto è serializzato come JSON con le sue chiavi in ordine ordinato e i separatori stretti, una virgola e due punti senza spazi: quei byte, e nessun altro, sono ciò che l'hash copre. Quarto, la riga memorizzata nel file della catena è JSON ordinario, con spazi dopo i suoi due punti e le sue virgole. I byte memorizzati non sono i byte hashati. Un controllore che hasha la riga memorizzata non corrisponde alla prima voce e segnala come rotta una catena sana, ed è per questo che la forma ha dovuto essere enunciata e non meramente praticata.",
+   "nl": "Ten eerste zijn de entries genummerd vanaf 1, en de prev van de eerste entry is het letterlijke woord GENESIS, geen hash en geen nullen. Ten tweede is de hash van een entry de SHA-256 van precies één object, met drie velden: seq, prev en payload. De opgeslagen hash zelf zit niet in wat wordt gehasht. Ten derde wordt dat object geserialiseerd als JSON met zijn sleutels in gesorteerde volgorde en de strakke scheidingstekens, een komma en een dubbele punt zonder spaties: die bytes, en geen andere, zijn wat de hash dekt. Ten vierde is de regel die in het ketenbestand is opgeslagen gewone JSON, met spaties na zijn dubbele punten en komma's. De opgeslagen bytes zijn niet de gehashte bytes. Een controleur die de opgeslagen regel hasht mist al bij de eerste entry en meldt een gezonde keten als gebroken, en daarom moest de vorm worden verklaard en niet slechts beoefend.",
+   "ja": "第一に、エントリは 1 から番号付けされ、最初のエントリの prev はリテラルな単語 GENESIS であり、ハッシュでもゼロでもありません。第二に、エントリのハッシュは、seq、prev、payload という三つのフィールドを持つ、正確に一つのオブジェクトの SHA-256 です。保存されたハッシュ自体は、ハッシュされる対象の中には含まれません。第三に、そのオブジェクトは、キーがソートされた順序で、タイトな区切り文字、すなわちスペースのないカンマとコロンで JSON としてシリアル化されます。そのバイトこそが、他のいかなるバイトでもなく、ハッシュが対象とするものです。第四に、チェーンファイルに保存される行は通常の JSON で、コロンとカンマの後にスペースがあります。保存されたバイトはハッシュされたバイトではありません。保存された行をハッシュするチェック者は最初のエントリで不一致となり、健全なチェーンを壊れたものとして報告します。だからこそ、この形は実践されるだけでなく、述べられなければならなかったのです。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "Recompute the exhibit. Build the object with the three fields, serialize it under the third fact, hash it, and meet the stored hash. Then state which of the four facts each step used.",
+   "mr": "Exhibit punha ganana kara. Teen fields sah object banva, tisrya fact khali tyala serialize kara, tyacha hash kara, aani stored hash la bheta. Mag pratyek step ne chaar facts paiki konta fact vaparla te sanga.",
+   "es": "Recalcula la prueba exhibida. Construye el objeto con los tres campos, serialízalo bajo el tercer hecho, hashealo, y encuentra el hash almacenado. Luego enuncia cuál de los cuatro hechos usó cada paso.",
+   "fr": "Recalculez la pièce exposée. Construisez l'objet avec les trois champs, sérialisez-le sous le troisième fait, hashez-le, et rejoignez le hash stocké. Énoncez ensuite lequel des quatre faits chaque étape a utilisé.",
+   "it": "Ricalcola la prova esposta. Costruisci l'oggetto con i tre campi, serializzalo sotto il terzo fatto, hashalo, e raggiungi l'hash memorizzato. Poi enuncia quale dei quattro fatti ha usato ciascun passo.",
+   "nl": "Herbereken het exhibit. Bouw het object met de drie velden, serialiseer het onder het derde feit, hash het, en kom uit op de opgeslagen hash. Noem daarna welk van de vier feiten elke stap gebruikte.",
+   "ja": "展示物を再計算してください。三つのフィールドでオブジェクトを構築し、第三の事実の下でそれをシリアル化し、ハッシュし、保存されたハッシュに一致させてください。その後、各ステップが四つの事実のどれを使ったかを述べてください。"
+  },
+  {
+   "en": "Issuance chain, entry 3.\nseq: 3\nprev: ff48646ba404dd274e02aa7dedc36d03f7af3a3aa3d87f84cea77a8f47bfe0a2\npayload: {\"digest\": \"18b02ec9c35209bfbe5b8f9eef7c5dfc2bbf77f55e2de7ae44a812b662373e14\", \"label\": \"\", \"issued_at\": \"2026-12-05T04:38:00Z\", \"payment\": {\"ref\": null, \"standing\": \"NONE\"}}\nstored hash: 7a711fc76b0ed96ce8c2cfddc1ac86ebab75896270178774dd8a232e7255fa4d",
+   "mr": "Issuance chain chi entry 3.\nseq: 3\nprev: ff48646ba404dd274e02aa7dedc36d03f7af3a3aa3d87f84cea77a8f47bfe0a2\npayload: {\"digest\": \"18b02ec9c35209bfbe5b8f9eef7c5dfc2bbf77f55e2de7ae44a812b662373e14\", \"label\": \"\", \"issued_at\": \"2026-12-05T04:38:00Z\", \"payment\": {\"ref\": null, \"standing\": \"NONE\"}}\nstored hash: 7a711fc76b0ed96ce8c2cfddc1ac86ebab75896270178774dd8a232e7255fa4d",
+   "es": "Cadena de emisión, entrada 3.\nseq: 3\nprev: ff48646ba404dd274e02aa7dedc36d03f7af3a3aa3d87f84cea77a8f47bfe0a2\npayload: {\"digest\": \"18b02ec9c35209bfbe5b8f9eef7c5dfc2bbf77f55e2de7ae44a812b662373e14\", \"label\": \"\", \"issued_at\": \"2026-12-05T04:38:00Z\", \"payment\": {\"ref\": null, \"standing\": \"NONE\"}}\nstored hash: 7a711fc76b0ed96ce8c2cfddc1ac86ebab75896270178774dd8a232e7255fa4d",
+   "fr": "Chaîne d'émission, entrée 3.\nseq: 3\nprev: ff48646ba404dd274e02aa7dedc36d03f7af3a3aa3d87f84cea77a8f47bfe0a2\npayload: {\"digest\": \"18b02ec9c35209bfbe5b8f9eef7c5dfc2bbf77f55e2de7ae44a812b662373e14\", \"label\": \"\", \"issued_at\": \"2026-12-05T04:38:00Z\", \"payment\": {\"ref\": null, \"standing\": \"NONE\"}}\nstored hash: 7a711fc76b0ed96ce8c2cfddc1ac86ebab75896270178774dd8a232e7255fa4d",
+   "it": "Catena di emissione, voce 3.\nseq: 3\nprev: ff48646ba404dd274e02aa7dedc36d03f7af3a3aa3d87f84cea77a8f47bfe0a2\npayload: {\"digest\": \"18b02ec9c35209bfbe5b8f9eef7c5dfc2bbf77f55e2de7ae44a812b662373e14\", \"label\": \"\", \"issued_at\": \"2026-12-05T04:38:00Z\", \"payment\": {\"ref\": null, \"standing\": \"NONE\"}}\nstored hash: 7a711fc76b0ed96ce8c2cfddc1ac86ebab75896270178774dd8a232e7255fa4d",
+   "nl": "Uitgifteketen, entry 3.\nseq: 3\nprev: ff48646ba404dd274e02aa7dedc36d03f7af3a3aa3d87f84cea77a8f47bfe0a2\npayload: {\"digest\": \"18b02ec9c35209bfbe5b8f9eef7c5dfc2bbf77f55e2de7ae44a812b662373e14\", \"label\": \"\", \"issued_at\": \"2026-12-05T04:38:00Z\", \"payment\": {\"ref\": null, \"standing\": \"NONE\"}}\nstored hash: 7a711fc76b0ed96ce8c2cfddc1ac86ebab75896270178774dd8a232e7255fa4d",
+   "ja": "発行チェーン、エントリ 3。\nseq: 3\nprev: ff48646ba404dd274e02aa7dedc36d03f7af3a3aa3d87f84cea77a8f47bfe0a2\npayload: {\"digest\": \"18b02ec9c35209bfbe5b8f9eef7c5dfc2bbf77f55e2de7ae44a812b662373e14\", \"label\": \"\", \"issued_at\": \"2026-12-05T04:38:00Z\", \"payment\": {\"ref\": null, \"standing\": \"NONE\"}}\nstored hash: 7a711fc76b0ed96ce8c2cfddc1ac86ebab75896270178774dd8a232e7255fa4d"
+  },
+  {
+   "en": "Both of the service's chains stand in this one form: the issuance chain, 80 entries as this lesson is written, and the refusals chain, 5. Recomputed from this statement alone, by a reader who never saw the service's code, both replay to their standing heads. That is the whole of what a canonical form is for: the check leaves the keeper's hands.",
+   "mr": "Service chya donhi chains yach ek form madhe ubhya aahet: issuance chain, ha dhada lihila jato tevha 80 entries, aani refusals chain, 5. Fakt yach statement varun punha ganana kelya, asha vachkakadun jyane service cha code kadhich pahila nahi, donhi aaplya ubhya heads parant replay hotat. Canonical form kashasathi aahe yacha ha sampurna arth aahe: check rakhandaarachya hatatun baher padato.",
+   "es": "Ambas cadenas del servicio constan en esta única forma: la cadena de emisión, 80 entradas mientras se escribe esta lección, y la cadena de rechazos, 5. Recalculadas desde esta declaración sola, por un lector que nunca vio el código del servicio, ambas se reproducen hasta sus cabeceras vigentes. Eso es todo para lo que sirve una forma canónica: la comprobación sale de las manos del custodio.",
+   "fr": "Les deux chaînes du service figurent dans cette seule forme : la chaîne d'émission, 80 entrées au moment où cette leçon s'écrit, et la chaîne des refus, 5. Recalculées à partir de cette seule déclaration, par un lecteur qui n'a jamais vu le code du service, toutes deux se rejouent jusqu'à leurs têtes en vigueur. C'est tout ce à quoi sert une forme canonique : la vérification quitte les mains du gardien.",
+   "it": "Entrambe le catene del servizio figurano in questa unica forma: la catena di emissione, 80 voci mentre si scrive questa lezione, e la catena dei rifiuti, 5. Ricalcolate da questa dichiarazione sola, da un lettore che non ha mai visto il codice del servizio, entrambe si rigiocano fino alle loro teste vigenti. Questo è tutto ciò a cui serve una forma canonica: il controllo lascia le mani del custode.",
+   "nl": "Beide ketens van de dienst staan in deze ene vorm: de uitgifteketen, 80 entries terwijl deze les wordt geschreven, en de weigeringsketen, 5. Herberekend uit alleen deze verklaring, door een lezer die de code van de dienst nooit zag, spelen beide opnieuw tot hun staande koppen. Dat is alles waar een canonieke vorm voor is: de controle verlaat de handen van de bewaarder.",
+   "ja": "サービスの二つのチェーンはどちらもこの一つの形で立っています。発行チェーンはこのレッスンが書かれる時点で 80 エントリ、拒否チェーンは 5 です。この宣言だけから再計算すれば、サービスのコードを一度も見たことのない読者でも、両者はその現在のヘッドまで再生されます。正規形とはそのためのものです。チェックが保持者の手を離れるのです。"
+  },
+  {
+   "en": "Assessment",
+   "mr": "Mulyankan",
+   "es": "Evaluación",
+   "fr": "Évaluation",
+   "it": "Valutazione",
+   "nl": "Beoordeling",
+   "ja": "評価"
+  },
+  {
+   "en": "1. Whose examination findings named this gap, and under what case number does this ecosystem stand in that examiner's public register? 2. State the four facts of the form without looking. 3. A checker hashes the stored line of entry 1, mismatches, and reports the chain broken: which fact did they violate, and what should they have hashed?",
+   "mr": "1. Konachya examination findings ne ya gap che naav sangitle, aani kontya case number khali he ecosystem tya examiner chya public register madhe ubhe aahe? 2. Na baghta form che chaar facts sanga. 3. Ek checker entry 1 chya stored ol cha hash karato, mismatch karato, aani chain tutleli mhanun report karato: tyane konta fact modla, aani tyane kashacha hash karayla hava hota?",
+   "es": "1. ¿Los hallazgos de examen de quién nombraron este vacío, y bajo qué número de caso consta este ecosistema en el registro público de ese examinador? 2. Enuncia los cuatro hechos de la forma sin mirar. 3. Un comprobador hashea la línea almacenada de la entrada 1, discrepa, e informa de la cadena como rota: ¿qué hecho violó, y qué debería haber hasheado?",
+   "fr": "1. Les conclusions d'examen de qui ont nommé ce vide, et sous quel numéro de dossier cet écosystème figure-t-il dans le registre public de cet examinateur ? 2. Énoncez les quatre faits de la forme sans regarder. 3. Un vérificateur hashe la ligne stockée de l'entrée 1, échoue, et déclare la chaîne rompue : quel fait a-t-il violé, et qu'aurait-il dû hasher ?",
+   "it": "1. I risultati d'esame di chi hanno nominato questo vuoto, e sotto quale numero di caso figura questo ecosistema nel registro pubblico di quell'esaminatore? 2. Enuncia i quattro fatti della forma senza guardare. 3. Un controllore hasha la riga memorizzata della voce 1, non corrisponde, e segnala la catena come rotta: quale fatto ha violato, e cosa avrebbe dovuto hashare?",
+   "nl": "1. Wiens examenbevindingen noemden dit gat, en onder welk zaaknummer staat dit ecosysteem in het openbare register van die examinator? 2. Noem de vier feiten van de vorm zonder te kijken. 3. Een controleur hasht de opgeslagen regel van entry 1, mist, en meldt de keten als gebroken: welk feit schond hij, en wat had hij moeten hashen?",
+   "ja": "1. 誰の審査所見がこの空白を名指しましたか。また、このエコシステムはその審査者の公開登録簿にどのケース番号で立っていますか。2. 見ないで、形の四つの事実を述べてください。3. チェック者がエントリ 1 の保存された行をハッシュし、不一致となり、チェーンが壊れたと報告しました。どの事実に違反し、何をハッシュすべきだったのですか。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karate, aani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce que cela prouve, et ce que cela ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "それが証明すること、証明しないこと"
+  },
+  {
+   "en": "What it proves: the anchor chain's hashed form is now stated on the record, and any reader can recompute both chains from the statement alone, as the exhibit does for one entry. What it does not prove: that any entry's payload deserved its place. Canonical form settles how bytes are hashed; what the bytes say is graded by the chains' other readers.",
+   "mr": "Te kay siddha karate: anchor chain che hashed form aata record var sangitle aahe, aani konatahi vachak fakt statement varun donhi chains punha ganana karu shakato, jase exhibit ek entry sathi karate. Te kay siddha karat nahi: ki ekhadya entry chya payload la tyachi jaga milayla havi hoti. Canonical form he tharavate ki bytes kasa hash hotat; bytes kay sangatat yache grading chains che itar vachak karatat.",
+   "es": "Lo que prueba: la forma hasheada de la cadena de anclaje está ahora enunciada en el registro, y cualquier lector puede recalcular ambas cadenas desde la declaración sola, como hace la prueba exhibida para una entrada. Lo que no prueba: que el payload de alguna entrada mereciera su lugar. La forma canónica zanja cómo se hashean los bytes; lo que dicen los bytes lo califican los demás lectores de las cadenas.",
+   "fr": "Ce que cela prouve : la forme hashée de la chaîne d'ancrage est maintenant énoncée sur le registre, et tout lecteur peut recalculer les deux chaînes à partir de la seule déclaration, comme la pièce exposée le fait pour une entrée. Ce que cela ne prouve pas : que le payload d'une entrée méritait sa place. La forme canonique tranche la manière dont les octets sont hashés ; ce que les octets disent est noté par les autres lecteurs des chaînes.",
+   "it": "Cosa prova: la forma hashata della catena di ancoraggio è ora enunciata sul registro, e qualsiasi lettore può ricalcolare entrambe le catene dalla dichiarazione sola, come fa la prova esposta per una voce. Cosa non prova: che il payload di una voce meritasse il suo posto. La forma canonica stabilisce come i byte vengono hashati; ciò che i byte dicono lo valutano gli altri lettori delle catene.",
+   "nl": "Wat het bewijst: de gehashte vorm van de ankerketen is nu op het record verklaard, en elke lezer kan beide ketens herberekenen uit alleen de verklaring, zoals het exhibit voor één entry doet. Wat het niet bewijst: dat de payload van een entry zijn plaats verdiende. De canonieke vorm beslecht hoe bytes worden gehasht; wat de bytes zeggen wordt beoordeeld door de andere lezers van de ketens.",
+   "ja": "それが証明すること: アンカーチェーンのハッシュされた形が今や記録上に述べられ、どの読者も宣言だけから両チェーンを再計算できます。展示物が一つのエントリについて行う通りです。それが証明しないこと: あるエントリのペイロードがその場所に値したこと。正規形はバイトがどのようにハッシュされるかを決着させます。バイトが何を言うかは、チェーンの他の読者が評価します。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanike kade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retour à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

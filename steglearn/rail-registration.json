@@ -1,0 +1,133 @@
+{
+ "page": "rail-registration",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "Registering With the Rail",
+   "mr": "Rail Sobat Nondani Karne",
+   "es": "Registrarse con el riel",
+   "fr": "S'enregistrer auprès du rail",
+   "it": "Registrarsi con il binario",
+   "nl": "Registreren bij de rail",
+   "ja": "レールへの登録"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "A rail that accepts crossings from anyone, for anything, is not a rail; it is a pipe. Registration is how a counterparty comes to stand inside an admitted scope: a named set of actions the rail will perform for it, at named depths, under a named policy. On this rail the scope stands in the endpoint's configuration, and the admitted scope for governed evaluation is ME-EVAL-01, which admits two actions: evaluate, and issue-receipt-pair.",
+   "mr": "Kontyahi konasaathi, kashasaathihi crossings swikarnara rail mhanje rail nahi; to ek pipe aahe. Nondani mhanje counterparty ek pravesh dilelya vyaptichya aat kashi ubhi rahate: rail tichyaasaathi karel asha nav dilelya krutincha sanch, nav dilelya kholivar, nav dilelya policy khali. Ya rail var vyapti endpoint chya configuration madhe ubhi aahe, ani shasit mulyankanasaathi pravesh dileli vyapti ME-EVAL-01 aahe, ji don kruti pravesh dete: evaluate, ani issue-receipt-pair.",
+   "es": "Un riel que acepta cruces de cualquiera, para cualquier cosa, no es un riel; es una tubería. El registro es cómo una contraparte llega a estar dentro de un ámbito admitido: un conjunto nombrado de acciones que el riel realizará para ella, a profundidades nombradas, bajo una política nombrada. En este riel el ámbito está en la configuración del endpoint, y el ámbito admitido para la evaluación gobernada es ME-EVAL-01, que admite dos acciones: evaluate, y issue-receipt-pair.",
+   "fr": "Un rail qui accepte des croisements de n'importe qui, pour n'importe quoi, n'est pas un rail ; c'est un tuyau. L'enregistrement est la manière dont une contrepartie vient se tenir à l'intérieur d'un champ admis : un ensemble nommé d'actions que le rail effectuera pour elle, à des profondeurs nommées, sous une politique nommée. Sur ce rail, le champ se tient dans la configuration de l'endpoint, et le champ admis pour l'évaluation gouvernée est ME-EVAL-01, qui admet deux actions : evaluate, et issue-receipt-pair.",
+   "it": "Un binario che accetta attraversamenti da chiunque, per qualsiasi cosa, non è un binario; è un tubo. La registrazione è il modo in cui una controparte arriva a stare dentro un ambito ammesso: un insieme nominato di azioni che il binario eseguirà per essa, a profondità nominate, sotto una politica nominata. Su questo binario l'ambito sta nella configurazione dell'endpoint, e l'ambito ammesso per la valutazione governata è ME-EVAL-01, che ammette due azioni: evaluate, e issue-receipt-pair.",
+   "nl": "Een rail die crossings van iedereen aanvaardt, voor wat dan ook, is geen rail; het is een pijp. Registratie is hoe een tegenpartij binnen een toegelaten bereik komt te staan: een genoemde verzameling handelingen die de rail voor haar zal uitvoeren, op genoemde diepten, onder een genoemd beleid. Op deze rail staat het bereik in de configuratie van het endpoint, en het toegelaten bereik voor bestuurde evaluatie is ME-EVAL-01, dat twee handelingen toelaat: evaluate, en issue-receipt-pair.",
+   "ja": "誰からでも、何のためにでもクロッシングを受け入れるレールは、レールではありません。それはパイプです。登録とは、相手方が認められた範囲の内側に立つようになる方法です。レールがその相手方のために実行する、名前のある一連の行為を、名前のある深さで、名前のあるポリシーの下で行います。このレールでは、範囲はエンドポイントの構成の中に立っており、統治された評価のために認められた範囲はME-EVAL-01であり、2つの行為を認めます。evaluateとissue-receipt-pairです。"
+  },
+  {
+   "en": "The offer document is the registration's public face. It names the resources the rail sells and the depth of each: receipt-pair issuance at receipt-only depth for 500 micro-USDC, and governed evaluation at full depth for 15,000 micro-USDC plus settlement. A crossing that asks for an action outside the admitted scope, or a resource the offer does not name, is refused before payment is ever discussed. The scope is the rail's promise about itself, and it is read at query time from the configuration that governs, not from a description of it.",
+   "mr": "Offer dastaivaj mhanje nondanicha sarvajanik chehra. To rail vikate tya sansadhanana ani pratyekachya kholila nav deto: 500 micro-USDC saathi receipt-only kholivar receipt-pair jari karne, ani 15,000 micro-USDC adhik settlement saathi purn kholivar shasit mulyankan. Pravesh dilelya vyaptichya baheril kruti maganara crossing, kinva offer nav det naslele sansadhan, payment baddal kadhich charcha honyaaadhi nakarla jato. Vyapti mhanje rail che swatahbaddal che vachan, ani ti shasan karanarya configuration varun query chya veli vachli jate, tichya varnanavarun nahi.",
+   "es": "El documento de oferta es el rostro público del registro. Nombra los recursos que el riel vende y la profundidad de cada uno: emisión de par de recibos a profundidad de solo recibo por 500 micro-USDC, y evaluación gobernada a profundidad completa por 15,000 micro-USDC más la liquidación. Un cruce que pide una acción fuera del ámbito admitido, o un recurso que la oferta no nombra, es rechazado antes de que el pago se discuta siquiera. El ámbito es la promesa del riel sobre sí mismo, y se lee en el momento de la consulta desde la configuración que gobierna, no desde una descripción de él.",
+   "fr": "Le document d'offre est le visage public de l'enregistrement. Il nomme les ressources que le rail vend et la profondeur de chacune : l'émission de paire de reçus à profondeur de reçu seul pour 500 micro-USDC, et l'évaluation gouvernée à pleine profondeur pour 15,000 micro-USDC plus le règlement. Un croisement qui demande une action en dehors du champ admis, ou une ressource que l'offre ne nomme pas, est refusé avant que le paiement soit jamais discuté. Le champ est la promesse du rail sur lui-même, et il se lit au moment de la requête depuis la configuration qui gouverne, non depuis une description de lui.",
+   "it": "Il documento di offerta è il volto pubblico della registrazione. Nomina le risorse che il binario vende e la profondità di ciascuna: emissione di coppia di ricevute a profondità di sola ricevuta per 500 micro-USDC, e valutazione governata a piena profondità per 15,000 micro-USDC più la liquidazione. Un attraversamento che chiede un'azione fuori dall'ambito ammesso, o una risorsa che l'offerta non nomina, viene rifiutato prima che il pagamento venga mai discusso. L'ambito è la promessa del binario su se stesso, e si legge al momento della query dalla configurazione che governa, non da una sua descrizione.",
+   "nl": "Het aanbiedingsdocument is het publieke gezicht van de registratie. Het noemt de middelen die de rail verkoopt en de diepte van elk: paar-van-ontvangstbewijzen-uitgifte op alleen-ontvangst-diepte voor 500 micro-USDC, en bestuurde evaluatie op volle diepte voor 15,000 micro-USDC plus afwikkeling. Een crossing die een handeling buiten het toegelaten bereik vraagt, of een middel dat het aanbod niet noemt, wordt geweigerd voordat betaling ooit wordt besproken. Het bereik is de belofte van de rail over zichzelf, en het wordt op het moment van de query gelezen uit de configuratie die bestuurt, niet uit een beschrijving ervan.",
+   "ja": "オファー文書は登録の公開された顔です。それはレールが販売するリソースとそれぞれの深さを名指します。500 micro-USDCで領収書のみの深さでの領収書ペア発行、そして15,000 micro-USDCに決済を加えた全深度での統治された評価です。認められた範囲の外側の行為を求めるクロッシング、あるいはオファーが名指さないリソースは、支払いが議論される前に拒否されます。範囲はレール自身についての約束であり、それはクエリ時に、統治する構成から読み取られ、それについての説明からではありません。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "Judge the three crossings below against the admitted scope, ME-EVAL-01: evaluate and issue-receipt-pair, on the resource governed-evaluation. For each, state whether the rail admits it, and the exact term that decides.",
+   "mr": "Khali dilelya teen crossings cha pravesh dilelya vyaptiviruddha nirnay kara, ME-EVAL-01: evaluate ani issue-receipt-pair, governed-evaluation sansadhanavar. Pratyekasaathi, rail tyala pravesh dete ka te sanga, ani nemki ji at tharavate ti.",
+   "es": "Juzga los tres cruces siguientes contra el ámbito admitido, ME-EVAL-01: evaluate y issue-receipt-pair, sobre el recurso governed-evaluation. Para cada uno, declara si el riel lo admite, y el término exacto que decide.",
+   "fr": "Jugez les trois croisements ci-dessous par rapport au champ admis, ME-EVAL-01 : evaluate et issue-receipt-pair, sur la ressource governed-evaluation. Pour chacun, dites si le rail l'admet, et le terme exact qui décide.",
+   "it": "Giudica i tre attraversamenti qui sotto rispetto all'ambito ammesso, ME-EVAL-01: evaluate e issue-receipt-pair, sulla risorsa governed-evaluation. Per ciascuno, dichiara se il binario lo ammette, e il termine esatto che decide.",
+   "nl": "Beoordeel de drie crossings hieronder tegen het toegelaten bereik, ME-EVAL-01: evaluate en issue-receipt-pair, op het middel governed-evaluation. Vermeld voor elk of de rail haar toelaat, en de exacte term die beslist.",
+   "ja": "以下の3つのクロッシングを、認められた範囲ME-EVAL-01（evaluateとissue-receipt-pair、リソースgoverned-evaluation上）に対して判断してください。それぞれについて、レールがそれを認めるかどうか、そして決定する正確な条件を述べてください。"
+  },
+  {
+   "en": "Crossing one: counterparty StegLearn, action evaluate, resource governed-evaluation. Crossing two: counterparty StegLearn, action delete-record, resource governed-evaluation. Crossing three: counterparty StegLearn, action issue-receipt-pair, resource governed-evaluation.",
+   "mr": "Crossing ek: counterparty StegLearn, kruti evaluate, sansadhan governed-evaluation. Crossing don: counterparty StegLearn, kruti delete-record, sansadhan governed-evaluation. Crossing teen: counterparty StegLearn, kruti issue-receipt-pair, sansadhan governed-evaluation.",
+   "es": "Cruce uno: contraparte StegLearn, acción evaluate, recurso governed-evaluation. Cruce dos: contraparte StegLearn, acción delete-record, recurso governed-evaluation. Cruce tres: contraparte StegLearn, acción issue-receipt-pair, recurso governed-evaluation.",
+   "fr": "Croisement un : contrepartie StegLearn, action evaluate, ressource governed-evaluation. Croisement deux : contrepartie StegLearn, action delete-record, ressource governed-evaluation. Croisement trois : contrepartie StegLearn, action issue-receipt-pair, ressource governed-evaluation.",
+   "it": "Attraversamento uno: controparte StegLearn, azione evaluate, risorsa governed-evaluation. Attraversamento due: controparte StegLearn, azione delete-record, risorsa governed-evaluation. Attraversamento tre: controparte StegLearn, azione issue-receipt-pair, risorsa governed-evaluation.",
+   "nl": "Crossing één: tegenpartij StegLearn, handeling evaluate, middel governed-evaluation. Crossing twee: tegenpartij StegLearn, handeling delete-record, middel governed-evaluation. Crossing drie: tegenpartij StegLearn, handeling issue-receipt-pair, middel governed-evaluation.",
+   "ja": "クロッシング1：相手方StegLearn、行為evaluate、リソースgoverned-evaluation。クロッシング2：相手方StegLearn、行為delete-record、リソースgoverned-evaluation。クロッシング3：相手方StegLearn、行為issue-receipt-pair、リソースgoverned-evaluation。"
+  },
+  {
+   "en": "One and three stand inside the scope: the actions are the two the scope names. Two does not, and the deciding term is the action, not the counterparty and not the resource: registration admits actions, and delete-record is not among them. A registered counterparty has no more right to an unadmitted action than a stranger does.",
+   "mr": "Ek ani teen vyaptichya aat ubhe aahet: kruti mhanje vyapti nav dete tya don. Don naste, ani tharavnari at mhanje kruti, counterparty nahi ani sansadhan nahi: nondani kruti pravesh dete, ani delete-record tyanchya madhe nahi. Nondavlelya counterparty la anolakhi vyaktipeksha pravesh na dilelya kruticha adhik adhikar nasto.",
+   "es": "Uno y tres están dentro del ámbito: las acciones son las dos que el ámbito nombra. Dos no, y el término que decide es la acción, no la contraparte y no el recurso: el registro admite acciones, y delete-record no está entre ellas. Una contraparte registrada no tiene más derecho a una acción no admitida que un extraño.",
+   "fr": "Un et trois se tiennent à l'intérieur du champ : les actions sont les deux que le champ nomme. Deux ne s'y tient pas, et le terme qui décide est l'action, non la contrepartie et non la ressource : l'enregistrement admet des actions, et delete-record n'est pas parmi elles. Une contrepartie enregistrée n'a pas plus de droit à une action non admise qu'un étranger.",
+   "it": "Uno e tre stanno dentro l'ambito: le azioni sono le due che l'ambito nomina. Due no, e il termine che decide è l'azione, non la controparte e non la risorsa: la registrazione ammette azioni, e delete-record non è tra esse. Una controparte registrata non ha più diritto a un'azione non ammessa di un estraneo.",
+   "nl": "Eén en drie staan binnen het bereik: de handelingen zijn de twee die het bereik noemt. Twee niet, en de beslissende term is de handeling, niet de tegenpartij en niet het middel: registratie laat handelingen toe, en delete-record is daar niet onder. Een geregistreerde tegenpartij heeft niet meer recht op een niet-toegelaten handeling dan een vreemde.",
+   "ja": "1と3は範囲の内側に立っています。その行為は、範囲が名指す2つです。2はそうではなく、決定する条件は行為であり、相手方でもリソースでもありません。登録は行為を認めるのであり、delete-recordはその中にありません。登録された相手方は、認められていない行為に対して、見知らぬ人以上の権利を持ちません。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "At this integration the pair is the scope as configured and the crossing as presented. The rail holds the scope; the counterparty holds its request. Admission is the moment the two are compared, and the comparison is receipted with the crossing itself, so a refusal can be checked against the scope that produced it.",
+   "mr": "Ya integration var jodi mhanje vyapti jashi configure keleli aahe ani crossing jase sadar kelele aahe. Rail vyapti thevate; counterparty tichi vinanti thevate. Pravesh mhanje donhi tulana kele jaat to kshan, ani tulana swataha crossing barobar receipt keli jate, mhanun nakar tila nirman karanarya vyaptiviruddha tapasata yeto.",
+   "es": "En esta integración, el par es el ámbito tal como está configurado y el cruce tal como se presenta. El riel guarda el ámbito; la contraparte guarda su solicitud. La admisión es el momento en que ambos se comparan, y la comparación se recibe con el propio cruce, de modo que un rechazo puede comprobarse contra el ámbito que lo produjo.",
+   "fr": "À cette intégration, la paire est le champ tel que configuré et le croisement tel que présenté. Le rail détient le champ ; la contrepartie détient sa demande. L'admission est le moment où les deux sont comparés, et la comparaison est reçue avec le croisement lui-même, de sorte qu'un refus peut être vérifié par rapport au champ qui l'a produit.",
+   "it": "A questa integrazione la coppia è l'ambito come configurato e l'attraversamento come presentato. Il binario detiene l'ambito; la controparte detiene la sua richiesta. L'ammissione è il momento in cui i due vengono confrontati, e il confronto viene ricevuto con l'attraversamento stesso, così un rifiuto può essere verificato rispetto all'ambito che l'ha prodotto.",
+   "nl": "Bij deze integratie is het paar het bereik zoals geconfigureerd en de crossing zoals gepresenteerd. De rail houdt het bereik; de tegenpartij houdt haar verzoek. Toelating is het moment waarop de twee worden vergeleken, en de vergelijking wordt met de crossing zelf ontvangen, zodat een weigering kan worden gecontroleerd tegen het bereik dat haar voortbracht.",
+   "ja": "この統合では、ペアは構成されたとおりの範囲と、提示されたとおりのクロッシングです。レールは範囲を保持し、相手方はその要求を保持します。承認は両者が比較される瞬間であり、その比較はクロッシング自体とともに領収されるため、拒否はそれを生み出した範囲に対して確認できます。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: that a crossing stood inside a named scope at the moment it was admitted, under a policy that can be read back. What it does not prove: that registration makes a counterparty trustworthy. Scope bounds what the rail will do; it says nothing about what the counterparty will do with the result.",
+   "mr": "Te kay siddha karta: ki ek crossing pravesh milalyachya kshani nav dilelya vyaptichya aat ubha hota, vachata yenarya policy khali. Te kay siddha karat nahi: ki nondani counterparty la vishwasarh banavate. Vyapti rail kay karel te bandhte; counterparty nikalasobat kay karel yabaddal ti kahihi sangat nahi.",
+   "es": "Lo que prueba: que un cruce estuvo dentro de un ámbito nombrado en el momento en que fue admitido, bajo una política que puede leerse de vuelta. Lo que no prueba: que el registro haga a una contraparte digna de confianza. El ámbito delimita lo que el riel hará; no dice nada sobre lo que la contraparte hará con el resultado.",
+   "fr": "Ce qu'elle prouve : qu'un croisement se tenait à l'intérieur d'un champ nommé au moment où il a été admis, sous une politique qui peut être relue. Ce qu'elle ne prouve pas : que l'enregistrement rend une contrepartie digne de confiance. Le champ borne ce que le rail fera ; il ne dit rien sur ce que la contrepartie fera du résultat.",
+   "it": "Cosa prova: che un attraversamento stava dentro un ambito nominato nel momento in cui è stato ammesso, sotto una politica che può essere riletta. Cosa non prova: che la registrazione renda una controparte affidabile. L'ambito delimita ciò che il binario farà; non dice nulla su ciò che la controparte farà con il risultato.",
+   "nl": "Wat het bewijst: dat een crossing binnen een genoemd bereik stond op het moment dat zij werd toegelaten, onder een beleid dat kan worden teruggelezen. Wat het niet bewijst: dat registratie een tegenpartij betrouwbaar maakt. Bereik begrenst wat de rail zal doen; het zegt niets over wat de tegenpartij met het resultaat zal doen.",
+   "ja": "証明すること：クロッシングは、それが認められた瞬間に、読み戻すことができるポリシーの下で、名前のある範囲の内側に立っていたこと。証明しないこと：登録が相手方を信頼できるものにすること。範囲はレールが行うことを区切ります。相手方が結果に対して何をするかについては何も言いません。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

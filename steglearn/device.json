@@ -1,0 +1,115 @@
+{
+ "page": "device",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "Device Continuity",
+   "mr": "Device satatya",
+   "es": "Continuidad de dispositivos",
+   "fr": "Continuité des appareils",
+   "it": "Continuità dei dispositivi",
+   "nl": "Apparaatcontinuïteit",
+   "ja": "デバイスの継続性"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "Devices join and leave; the record must know which device is which and what state it carries. The device capability proves the 2026-12-01 determinations end to end: node standing read at install; backup signals opening expectations; backup-only devices left undisturbed; installs matched and unmatched against what the chain expects.",
+   "mr": "Device jodtat ani nighun jatat; record la mahit asale pahije ki konte device konte ahe ani te konti stithi vahate. Device kshamata 2026-12-01 che nirnay suruvatipasun shevatparyant siddha karte: install chya veli vachleli node stithi; backup signal ughadat asalelya apeksha; fakt backup asaleli device abadhit thevleli; chain jya apeksha karte tyashi jullele ani na jullele install.",
+   "es": "Los dispositivos se unen y se van; el registro debe saber qué dispositivo es cuál y qué estado lleva. La capacidad de dispositivo prueba las determinaciones de 2026-12-01 de principio a fin: posición del nodo leída en la instalación; señales de respaldo que abren expectativas; dispositivos de solo respaldo dejados sin perturbar; instalaciones coincidentes y no coincidentes frente a lo que la cadena espera.",
+   "fr": "Les appareils rejoignent et partent ; le registre doit savoir quel appareil est lequel et quel état il porte. La capacité d'appareil prouve les déterminations du 2026-12-01 de bout en bout : position du nœud lue à l'installation ; signaux de sauvegarde ouvrant des attentes ; appareils de sauvegarde uniquement laissés sans dérangement ; installations appariées et non appariées face à ce que la chaîne attend.",
+   "it": "I dispositivi si uniscono e se ne vanno; il registro deve sapere quale dispositivo è quale e quale stato porta. La capacità di dispositivo prova le determinazioni del 2026-12-01 da un capo all'altro: posizione del nodo letta all'installazione; segnali di backup che aprono aspettative; dispositivi di solo backup lasciati indisturbati; installazioni abbinate e non abbinate rispetto a ciò che la catena si aspetta.",
+   "nl": "Apparaten sluiten zich aan en vertrekken; het record moet weten welk apparaat welk is en welke staat het draagt. De apparaatcapaciteit bewijst de bepalingen van 2026-12-01 van begin tot eind: nodestanding gelezen bij installatie; back-upsignalen die verwachtingen openen; apparaten met alleen back-up ongestoord gelaten; installaties gematcht en niet gematcht tegen wat de keten verwacht.",
+   "ja": "デバイスは参加したり離れたりします。記録は、どのデバイスがどれであり、どのような状態を保持しているかを知らなければなりません。デバイス機能は、2026-12-01の決定を端から端まで証明します。インストール時に読み取られるノードの立場、期待を開くバックアップ信号、バックアップ専用デバイスが邪魔されないこと、チェーンが期待するものと一致するインストールと一致しないインストールです。"
+  },
+  {
+   "en": "Backup counts derive from the chain rather than from the device's claim. Rollback is recognized as rollback, and re-anchored by delta rather than replayed blindly. And an act that already stands is never applied twice, which is the failure that makes continuity systems quietly corrupt the records they were built to protect.",
+   "mr": "Backup ganana device chya davyavarun nahi tar chain varun derive hote. Rollback ha rollback mhanun olakhla jato, ani aandhalepanane replay na karata delta ne punha anchor kele jato. Ani ji kruti aadhich ubhi ahe ti kadhihi donada lagoo keli jaat nahi, je apayash satatya pranalinna jya record che sanrakshan karnyasathi tya bandhlya gelya hotya tya record la gupchoop bhrasht karayala lavte.",
+   "es": "Los conteos de respaldo se derivan de la cadena y no de la afirmación del dispositivo. La reversión se reconoce como reversión, y se re-ancla por delta en lugar de reproducirse a ciegas. Y un acto que ya está en pie nunca se aplica dos veces, que es el fallo que hace que los sistemas de continuidad corrompan silenciosamente los registros que fueron construidos para proteger.",
+   "fr": "Les comptes de sauvegarde se dérivent de la chaîne plutôt que de l'affirmation de l'appareil. Le retour en arrière est reconnu comme retour en arrière, et ré-ancré par delta plutôt que rejoué aveuglément. Et un acte qui se tient déjà n'est jamais appliqué deux fois, ce qui est la défaillance qui fait que les systèmes de continuité corrompent silencieusement les registres qu'ils ont été construits pour protéger.",
+   "it": "I conteggi di backup si derivano dalla catena piuttosto che dall'affermazione del dispositivo. Il rollback è riconosciuto come rollback, e ri-ancorato per delta piuttosto che riprodotto alla cieca. E un atto che già sta in piedi non viene mai applicato due volte, che è il guasto che fa sì che i sistemi di continuità corrompano silenziosamente i registri che sono stati costruiti per proteggere.",
+   "nl": "Back-uptellingen leiden af van de keten in plaats van uit de claim van het apparaat. Rollback wordt herkend als rollback, en opnieuw verankerd per delta in plaats van blind opnieuw afgespeeld. En een handeling die al staat, wordt nooit tweemaal toegepast, wat de mislukking is die continuïteitssystemen stilletjes de records laat corrumperen die zij gebouwd waren om te beschermen.",
+   "ja": "バックアップ数は、デバイスの主張からではなくチェーンから導出されます。ロールバックはロールバックとして認識され、盲目的に再生されるのではなく、デルタによって再アンカーされます。そして、すでに立っている行為が二度適用されることは決してありません。それは、継続性システムが、保護するために構築された記録を静かに破損させる障害です。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "The exercise runs the determinations over a real resident: installs matched and unmatched, a backup-only device left alone, a rollback presented and recognized, its re-anchor computed as a delta, and already-standing acts offered again and not re-applied. The student's check is the counts: they come from the chain, and they do not move when a device merely claims they should.",
+   "mr": "Ha sarav vastavik rahivashavar nirnay chalavto: jullele ani na jullele install, ekte thevlele fakt-backup device, sadar kelela ani olakhlela rollback, tyacha delta mhanun ganana kelela punha-anchor, ani aadhich ubhya asalelya kruti punha offer kelya ani punha lagoo na kelya. Vidyarthyachi tapasani mhanje ganana: tya chain madhun yetat, ani device fakt tase vhaila have assa dava karte tevha tya halat nahit.",
+   "es": "El ejercicio ejecuta las determinaciones sobre un residente real: instalaciones coincidentes y no coincidentes, un dispositivo de solo respaldo dejado solo, una reversión presentada y reconocida, su re-ancla calculada como un delta, y actos ya en pie ofrecidos de nuevo y no re-aplicados. La comprobación del estudiante son los conteos: vienen de la cadena, y no se mueven cuando un dispositivo simplemente afirma que deberían.",
+   "fr": "L'exercice fait tourner les déterminations sur un résident réel : installations appariées et non appariées, un appareil de sauvegarde uniquement laissé seul, un retour en arrière présenté et reconnu, son ré-ancrage calculé comme un delta, et des actes déjà debout offerts à nouveau et non ré-appliqués. La vérification de l'étudiant, ce sont les comptes : ils viennent de la chaîne, et ils ne bougent pas quand un appareil prétend simplement qu'ils le devraient.",
+   "it": "L'esercizio esegue le determinazioni su un residente reale: installazioni abbinate e non abbinate, un dispositivo di solo backup lasciato solo, un rollback presentato e riconosciuto, il suo ri-ancoraggio calcolato come un delta, e atti già in piedi offerti di nuovo e non ri-applicati. La verifica dello studente sono i conteggi: vengono dalla catena, e non si muovono quando un dispositivo afferma semplicemente che dovrebbero.",
+   "nl": "De oefening draait de bepalingen over een echte bewoner: installaties gematcht en niet gematcht, een apparaat met alleen back-up dat met rust wordt gelaten, een rollback die wordt gepresenteerd en herkend, haar herverankering berekend als een delta, en reeds staande handelingen die opnieuw worden aangeboden en niet opnieuw worden toegepast. De controle van de student zijn de tellingen: zij komen uit de keten, en zij bewegen niet wanneer een apparaat slechts beweert dat zij dat zouden moeten.",
+   "ja": "この演習は、実際の常駐者に対して決定を実行します。一致するインストールと一致しないインストール、放置されたバックアップ専用デバイス、提示され認識されたロールバック、デルタとして計算されたその再アンカー、そしてすでに立っている行為が再び提供されて再適用されないことです。学生の確認は数です。それらはチェーンから来ており、デバイスがそうあるべきだと単に主張しても動きません。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "The pair at this integration is the device's signal and the chain's expectation. The device holds its local state; the chain holds what the record expects of it. Continuity is the two agreeing, and every disagreement is a named event with a governed remedy, never a silent merge.",
+   "mr": "Ya integration var jodi mhanje device cha signal ani chain chi apeksha. Device tyachi sthanik stithi thevte; chain record tyachyabaddal kay apeksha karte te thevte. Satatya mhanje doghanchi sahmati, ani pratyek matbhed ha niyantrit upayasah namankit ghatna ahe, kadhihi mook vilinikaran nahi.",
+   "es": "El par en esta integración es la señal del dispositivo y la expectativa de la cadena. El dispositivo guarda su estado local; la cadena guarda lo que el registro espera de él. La continuidad es los dos de acuerdo, y cada desacuerdo es un evento nombrado con un remedio gobernado, nunca una fusión silenciosa.",
+   "fr": "La paire à cette intégration est le signal de l'appareil et l'attente de la chaîne. L'appareil conserve son état local ; la chaîne conserve ce que le registre attend de lui. La continuité, c'est les deux d'accord, et chaque désaccord est un événement nommé avec un remède gouverné, jamais une fusion silencieuse.",
+   "it": "La coppia in questa integrazione è il segnale del dispositivo e l'aspettativa della catena. Il dispositivo conserva il suo stato locale; la catena conserva ciò che il registro si aspetta da esso. La continuità è i due d'accordo, e ogni disaccordo è un evento nominato con un rimedio governato, mai una fusione silenziosa.",
+   "nl": "Het paar bij deze integratie is het signaal van het apparaat en de verwachting van de keten. Het apparaat bewaart zijn lokale staat; de keten bewaart wat het record van hem verwacht. Continuïteit is de twee die het eens zijn, en elke onenigheid is een genoemde gebeurtenis met een bestuurde remedie, nooit een stille samenvoeging.",
+   "ja": "この統合におけるペアは、デバイスの信号とチェーンの期待です。デバイスはそのローカルな状態を保持し、チェーンは記録がそれに期待するものを保持します。継続性とは両者が一致することであり、すべての不一致は統治された救済策を持つ名指されたイベントであり、決して静かなマージではありません。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: a record can keep its devices straight across installs, backups, and rollbacks, from its own evidence. What it does not prove: anything about a device's hardware health or its owner's care of it. The capability governs the record's knowledge, not the device's condition.",
+   "mr": "Te kay siddha karta: record swatachya puravyavarun install, backup, ani rollback darmyan aaplya device la vyavasthit thevu shakto. Te kay siddha karat nahi: device chya hardware chya aarogyabaddal kinva tyachya malkane tyachi ghetalelya kaljibaddal kahihi. Kshamata record chya dnyanala niyantrit karte, device chya stithila nahi.",
+   "es": "Lo que prueba: un registro puede mantener sus dispositivos en orden a través de instalaciones, respaldos y reversiones, desde su propia evidencia. Lo que no prueba: nada sobre la salud del hardware de un dispositivo o el cuidado que su dueño tiene de él. La capacidad gobierna el conocimiento del registro, no la condición del dispositivo.",
+   "fr": "Ce qu'elle prouve : un registre peut garder ses appareils en ordre à travers installations, sauvegardes et retours en arrière, depuis sa propre preuve. Ce qu'elle ne prouve pas : quoi que ce soit sur la santé matérielle d'un appareil ou le soin que son propriétaire en prend. La capacité gouverne la connaissance du registre, pas l'état de l'appareil.",
+   "it": "Cosa prova: un registro può mantenere i suoi dispositivi in ordine attraverso installazioni, backup e rollback, dalla sua propria evidenza. Cosa non prova: nulla sulla salute dell'hardware di un dispositivo o sulla cura che il suo proprietario ne ha. La capacità governa la conoscenza del registro, non la condizione del dispositivo.",
+   "nl": "Wat het bewijst: een record kan zijn apparaten op orde houden over installaties, back-ups en rollbacks heen, uit zijn eigen bewijs. Wat het niet bewijst: iets over de hardwaregezondheid van een apparaat of de zorg van zijn eigenaar ervoor. De capaciteit bestuurt de kennis van het record, niet de toestand van het apparaat.",
+   "ja": "証明すること：記録は、インストール、バックアップ、ロールバックを通じて、自身の証拠からデバイスを整理しておくことができます。証明しないこと：デバイスのハードウェアの健全性や、その所有者がそれをどう扱っているかについては何も証明しません。この機能は記録の知識を統治し、デバイスの状態は統治しません。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "page": "kv-assistant-capability",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "KV Assistant Capability",
+   "mr": "KV Assistant kshamata",
+   "es": "Capacidad del Asistente KV",
+   "fr": "Capacité de l'Assistant KV",
+   "it": "Capacità dell'Assistente KV",
+   "nl": "KV-assistentcapaciteit",
+   "ja": "KVアシスタント機能"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "The KV Assistant capability is the component itself, carried byte-identical to the SDK, because a simulated resident would make every claim downstream of it a performance. Its exercise is the full life of the resident: two residents installed into fresh roots and stood up over HTTP; an act passed through ingress; a manifested act hopped between the standing residents; a bad manifest refused as a defect with the destination untouched; discharge at the destination; and both residents shut down and stood back up from their roots alone.",
+   "mr": "KV Assistant kshamata mhanje swatah ghatak, SDK shi byte-identical vahilela, karan nakali rahivashi tyachya pudhil pratyek davyala ek sadarikaran banvel. Tyacha sarav mhanje rahivashache purn ayushya: don rahivashi naveen mulanmadhye install kelele ani HTTP var ubhe kelele; praveshatun paar keleli kruti; ubhya asalelya rahivashanmadhye hop keleli prakat kruti; gantavya ala sparsh na karata dosh mhanun nakarlela kharab manifest; gantavyavar discharge; ani donhi rahivashi band karun fakt tyanchya mulanvarun punha ubhe kelele.",
+   "es": "La capacidad del Asistente KV es el componente mismo, llevado byte-idéntico al SDK, porque un residente simulado haría de cada afirmación aguas abajo de él una representación. Su ejercicio es la vida completa del residente: dos residentes instalados en raíces nuevas y levantados sobre HTTP; un acto pasado por el ingreso; un acto manifestado saltado entre los residentes en pie; un manifiesto malo rechazado como un defecto con el destino intacto; descarga en el destino; y ambos residentes apagados y levantados de nuevo desde sus raíces solas.",
+   "fr": "La capacité de l'Assistant KV est le composant lui-même, porté à l'octet près identique au SDK, parce qu'un résident simulé ferait de chaque affirmation en aval de lui une représentation. Son exercice est la vie entière du résident : deux résidents installés dans des racines nouvelles et dressés sur HTTP ; un acte passé par l'entrée ; un acte manifesté sauté entre les résidents debout ; un manifeste mauvais refusé comme un défaut avec la destination intacte ; décharge à la destination ; et les deux résidents éteints et redressés depuis leurs racines seules.",
+   "it": "La capacità dell'Assistente KV è il componente stesso, portato byte-identico all'SDK, perché un residente simulato renderebbe ogni affermazione a valle di esso una rappresentazione. Il suo esercizio è la vita intera del residente: due residenti installati in radici nuove e alzati su HTTP; un atto passato attraverso l'ingresso; un atto manifestato saltato tra i residenti in piedi; un manifesto cattivo rifiutato come un difetto con la destinazione intatta; scarico alla destinazione; ed entrambi i residenti spenti e rialzati dalle loro radici sole.",
+   "nl": "De KV-assistentcapaciteit is het component zelf, byte-identiek gedragen aan de SDK, omdat een gesimuleerde bewoner van elke claim stroomafwaarts ervan een voorstelling zou maken. Haar oefening is het volledige leven van de bewoner: twee bewoners geïnstalleerd in nieuwe wortels en overeind gezet over HTTP; een handeling doorgegeven via binnenkomst; een gemanifesteerde handeling die tussen de staande bewoners springt; een slecht manifest geweigerd als een defect met de bestemming onaangeroerd; ontlading op de bestemming; en beide bewoners uitgeschakeld en weer overeind gezet uit hun wortels alleen.",
+   "ja": "KVアシスタント機能は、コンポーネント自体であり、SDKとバイト単位で同一に運ばれます。シミュレートされた常駐者は、その下流のすべての主張をパフォーマンスにしてしまうからです。その演習は常駐者の全生涯です。2人の常駐者が新しいルートにインストールされ、HTTP上で立ち上げられ、行為が入口を通過し、顕在化した行為が立っている常駐者の間をホップし、悪いマニフェストが宛先に触れることなく欠陥として拒否され、宛先で放電され、そして両方の常駐者がシャットダウンされ、そのルートのみから再び立ち上げられます。"
+  },
+  {
+   "en": "The hop is the capability's signature act: an act manifested at one resident executes at another, and the receipts land at both ends, the hop receipt ledgered at the destination and the return at the origin.",
+   "mr": "Hop mhanje kshamatechi sahi kruti: eka rahivashakade prakat keleli kruti dusryakade amalbajavni hote, ani pavtya donhi tokanna land hotat, hop pavati gantavyavar ledger madhe nondleli ani paratichi mool sthani.",
+   "es": "El salto es el acto distintivo de la capacidad: un acto manifestado en un residente se ejecuta en otro, y los recibos caen en ambos extremos, el recibo del salto asentado en el libro en el destino y el retorno en el origen.",
+   "fr": "Le saut est l'acte signature de la capacité : un acte manifesté chez un résident s'exécute chez un autre, et les reçus atterrissent aux deux extrémités, le reçu du saut inscrit au grand livre à la destination et le retour à l'origine.",
+   "it": "Il salto è l'atto distintivo della capacità: un atto manifestato presso un residente si esegue presso un altro, e le ricevute atterrano a entrambe le estremità, la ricevuta del salto registrata nel libro mastro alla destinazione e il ritorno all'origine.",
+   "nl": "De sprong is de handtekeningshandeling van de capaciteit: een handeling die bij één bewoner wordt gemanifesteerd, wordt uitgevoerd bij een andere, en de ontvangstbewijzen landen aan beide uiteinden, het sprongontvangstbewijs geboekt in het grootboek op de bestemming en de retour bij de oorsprong.",
+   "ja": "ホップはこの機能の署名となる行為です。1人の常駐者で顕在化した行為が別の常駐者で実行され、領収書は両端に着地します。ホップの領収書は宛先で台帳に記録され、戻りは起源で記録されます。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "The exercise is the act: the student reads its run record and checks each stage against the residents' chains, ending with the reconstruction: after shutdown, both residents stand again from their roots alone, their standing re-derived from their ledgers and nothing else.",
+   "mr": "Sarav mhanjech kruti: vidyarthi tyacha run record vachto ani pratyek tappa rahivashanchya chain viruddha tapasto, shevti punarbandhani: band kelyanantar, donhi rahivashi punha fakt tyanchya mulanvarun ubhe rahatat, tyanchi stithi tyanchya ledger madhun ani dusrya kashatahunahi nahi punha derive keli jate.",
+   "es": "El ejercicio es el acto: el estudiante lee su registro de ejecución y comprueba cada etapa contra las cadenas de los residentes, terminando con la reconstrucción: después del apagado, ambos residentes están en pie de nuevo desde sus raíces solas, su posición re-derivada de sus libros y de nada más.",
+   "fr": "L'exercice est l'acte : l'étudiant lit son registre d'exécution et vérifie chaque étape face aux chaînes des résidents, en terminant par la reconstruction : après l'extinction, les deux résidents se tiennent de nouveau depuis leurs racines seules, leur position re-dérivée de leurs grands livres et de rien d'autre.",
+   "it": "L'esercizio è l'atto: lo studente legge il suo registro di esecuzione e verifica ogni fase a confronto con le catene dei residenti, terminando con la ricostruzione: dopo lo spegnimento, entrambi i residenti stanno di nuovo in piedi dalle loro radici sole, la loro posizione ri-derivata dai loro libri mastri e da nient'altro.",
+   "nl": "De oefening is de handeling: de student leest haar draairecord en controleert elke fase tegen de ketens van de bewoners, eindigend met de reconstructie: na uitschakeling staan beide bewoners weer overeind uit hun wortels alleen, hun standing opnieuw afgeleid uit hun grootboeken en niets anders.",
+   "ja": "演習こそが行為です。学生はその実行記録を読み、各段階を常駐者のチェーンと照合し、最後は再構築で終わります。シャットダウンの後、両方の常駐者はそのルートのみから再び立ち、その立場は台帳からのみ再導出され、それ以外の何からも導出されません。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "The pair at this integration is the hop's two ledger entries, destination and origin. One crossing, two ledgers, two custodians. A hop claimed at the origin with no entry at the destination is a story; the pair is the proof.",
+   "mr": "Ya integration var jodi mhanje hop chya don ledger nondi, gantavya ani mool. Ek crossing, don ledger, don tabedar. Mool sthani dava kelela hop gantavyavar nond naslela mhanje ek katha; jodi mhanje purava.",
+   "es": "El par en esta integración son las dos entradas de libro del salto, destino y origen. Un cruce, dos libros, dos custodios. Un salto afirmado en el origen sin entrada en el destino es una historia; el par es la prueba.",
+   "fr": "La paire à cette intégration est les deux entrées de grand livre du saut, destination et origine. Un croisement, deux grands livres, deux gardiens. Un saut affirmé à l'origine sans entrée à la destination est une histoire ; la paire est la preuve.",
+   "it": "La coppia in questa integrazione sono le due voci di libro mastro del salto, destinazione e origine. Un incrocio, due libri mastri, due custodi. Un salto affermato all'origine senza voce alla destinazione è una storia; la coppia è la prova.",
+   "nl": "Het paar bij deze integratie zijn de twee grootboekposten van de sprong, bestemming en oorsprong. Eén kruising, twee grootboeken, twee bewaarders. Een sprong die bij de oorsprong wordt geclaimd zonder post op de bestemming, is een verhaal; het paar is het bewijs.",
+   "ja": "この統合におけるペアは、ホップの2つの台帳エントリ、宛先と起源です。1つの横断、2つの台帳、2人の保管者。起源で主張され、宛先にエントリのないホップは物語です。ペアこそが証明です。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: the resident installs, acts, refuses, discharges, and reconstructs from its ledger alone, at the grade of a capability the lanes can build on. What it does not prove: production bindings, which stand on their own records and are not claimed by a capability exercise.",
+   "mr": "Te kay siddha karta: rahivashi fakt tyachya ledger varun install hoto, kruti karto, nakar deto, discharge karto, ani punha ubha rahato, lane jyavar bandhu shaktat asha kshamatechya darjavar. Te kay siddha karat nahi: production binding, je tyanchya swatachya record var ubhe ahet ani kshamatechya saravane tyancha dava kelela nasto.",
+   "es": "Lo que prueba: el residente se instala, actúa, rechaza, descarga y se reconstruye desde su libro solo, al grado de una capacidad sobre la que las líneas pueden construir. Lo que no prueba: los enlaces de producción, que están sobre sus propios registros y no son afirmados por un ejercicio de capacidad.",
+   "fr": "Ce qu'elle prouve : le résident s'installe, agit, refuse, décharge, et se reconstruit depuis son grand livre seul, au grade d'une capacité sur laquelle les voies peuvent construire. Ce qu'elle ne prouve pas : les liaisons de production, qui se tiennent sur leurs propres registres et ne sont pas revendiquées par un exercice de capacité.",
+   "it": "Cosa prova: il residente si installa, agisce, rifiuta, scarica, e si ricostruisce dal suo libro mastro solo, al grado di una capacità su cui le corsie possono costruire. Cosa non prova: i legami di produzione, che stanno sui loro propri registri e non sono affermati da un esercizio di capacità.",
+   "nl": "Wat het bewijst: de bewoner installeert, handelt, weigert, ontlaadt, en reconstrueert uit zijn grootboek alleen, op het niveau van een capaciteit waarop de banen kunnen bouwen. Wat het niet bewijst: productieverbindingen, die op hun eigen records staan en niet door een capaciteitsoefening worden geclaimd.",
+   "ja": "証明すること：常駐者は、その台帳のみからインストールし、行為し、拒否し、放電し、再構築します。レーンがその上に構築できる機能のグレードで。証明しないこと：本番のバインディング。それは自身の記録の上に立ち、機能の演習によって主張されることはありません。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

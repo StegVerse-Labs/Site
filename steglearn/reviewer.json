@@ -1,0 +1,115 @@
+{
+ "page": "reviewer",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "The Reviewer",
+   "mr": "Samikshak",
+   "es": "El revisor",
+   "fr": "L'examinateur",
+   "it": "Il revisore",
+   "nl": "De beoordelaar",
+   "ja": "レビュアー"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "The reviewer is an alternative fold over the lanes' record, built to recognize the shapes that coordination failures take. Three shapes stand in its specimens: a lane accruing closes under one failed predicate; a lane documenting entrances and checking nothing out while work stands; and an item passed over by the whole field. Each shape is a pattern of motion without discharge, visible only across many closes, which is why the sensor is a fold and not a reader of single acts.",
+   "mr": "Samikshak mhanje lane chya record varil paryayi fold, samanvay apayash je aakar ghetat te olakhnyasathi bandhlela. Tyachya namunanmadhye teen aakar ubhe ahet: eka ayashasvi vidhanakhali close jama karnari lane; kam ubhe astana praveshanchi nond karnari ani kahich check out na karnari lane; ani sampurn kshetra ne durlakshit keleli vastu. Pratyek aakar mhanje discharge shivay gaticha pattern, fakt anek close madhunach disnara, yachmule sensor ha ek fold ahe, ekal krutincha vachak nahi.",
+   "es": "El revisor es un pliegue alternativo sobre el registro de las líneas, construido para reconocer las formas que toman los fallos de coordinación. Tres formas están en sus especímenes: una línea acumulando cierres bajo un predicado fallido; una línea documentando entradas y no retirando nada mientras el trabajo está en pie; y un elemento pasado por alto por todo el campo. Cada forma es un patrón de movimiento sin descarga, visible solo a través de muchos cierres, que es por lo que el sensor es un pliegue y no un lector de actos únicos.",
+   "fr": "L'examinateur est un pli alternatif sur le registre des voies, construit pour reconnaître les formes que prennent les échecs de coordination. Trois formes se tiennent dans ses spécimens : une voie accumulant des clôtures sous un prédicat échoué ; une voie documentant des entrées et ne retirant rien pendant que le travail se tient ; et un élément passé par tout le champ. Chaque forme est un motif de mouvement sans décharge, visible seulement à travers de nombreuses clôtures, ce qui explique pourquoi le capteur est un pli et non un lecteur d'actes uniques.",
+   "it": "Il revisore è una piega alternativa sul registro delle corsie, costruito per riconoscere le forme che i fallimenti di coordinamento prendono. Tre forme stanno nei suoi esemplari: una corsia che accumula chiusure sotto un predicato fallito; una corsia che documenta ingressi e non ritira nulla mentre il lavoro sta in piedi; e un elemento trascurato da tutto il campo. Ogni forma è un modello di movimento senza scarico, visibile solo attraverso molte chiusure, che è perché il sensore è una piega e non un lettore di atti singoli.",
+   "nl": "De beoordelaar is een alternatieve vouw over het record van de banen, gebouwd om de vormen te herkennen die coördinatiefalen aannemen. Drie vormen staan in haar specimens: een baan die sluitingen opbouwt onder één gefaald predicaat; een baan die ingangen documenteert en niets uitcheckt terwijl werk staat; en een item dat door het hele veld wordt overgeslagen. Elke vorm is een patroon van beweging zonder ontlading, alleen zichtbaar over vele sluitingen, wat de reden is dat de sensor een vouw is en geen lezer van enkelvoudige handelingen.",
+   "ja": "レビュアーは、レーンの記録に対する代替の折り畳みであり、調整の失敗が取る形を認識するために構築されています。3つの形がその標本に立っています。1つの失敗した述語のもとで閉鎖を蓄積するレーン、作業が立っている間に入場を記録し何もチェックアウトしないレーン、そして全体のフィールドに見過ごされたアイテムです。各形は放電のない動きのパターンであり、多くの閉鎖を通してのみ見えるため、センサーは単一の行為の読者ではなく折り畳みなのです。"
+  },
+  {
+   "en": "Findings are reported to the Sandbox as chamber matters, with the evidence as positions on the record. Reporting is idempotent: reporting the same finding twice files nothing new, because a sensor that duplicates its own findings becomes part of the noise it exists to detect.",
+   "mr": "Nishkarsh Sandbox la chamber vishay mhanun ahval dile jatat, purava record varil stithi mhanun. Ahval dene idempotent ahe: toch nishkarsh donada dilyane kahich naveen file hot nahi, karan jo sensor swatachya nishkarshanchi nakkal karto to to jya gondhal shodhnyasathi astitvat ahe tyacha bhag banato.",
+   "es": "Los hallazgos se informan al Sandbox como asuntos de cámara, con la evidencia como posiciones en el registro. Informar es idempotente: informar el mismo hallazgo dos veces no archiva nada nuevo, porque un sensor que duplica sus propios hallazgos se convierte en parte del ruido que existe para detectar.",
+   "fr": "Les constatations sont rapportées au Sandbox comme des affaires de chambre, avec la preuve comme positions dans le registre. Rapporter est idempotent : rapporter la même constatation deux fois ne dépose rien de nouveau, parce qu'un capteur qui duplique ses propres constatations devient partie du bruit qu'il existe pour détecter.",
+   "it": "I risultati sono riportati al Sandbox come questioni di camera, con l'evidenza come posizioni nel registro. Riportare è idempotente: riportare lo stesso risultato due volte non archivia nulla di nuovo, perché un sensore che duplica i suoi propri risultati diventa parte del rumore che esiste per rilevare.",
+   "nl": "Bevindingen worden gerapporteerd aan de Sandbox als kamerzaken, met het bewijs als posities in het record. Rapporteren is idempotent: dezelfde bevinding tweemaal rapporteren dient niets nieuws in, omdat een sensor die haar eigen bevindingen dupliceert, deel wordt van de ruis die zij bestaat om te detecteren.",
+   "ja": "調査結果は、証拠を記録上の立場として、チャンバーの案件としてSandboxに報告されます。報告は冪等です。同じ調査結果を2回報告しても新しいものは何もファイルされません。自身の調査結果を複製するセンサーは、それが検出するために存在するノイズの一部になるからです。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "The exercise runs the fold over the three specimen shapes and one healthy lane, and checks the outcomes: three matters filed with their evidence positions, the healthy lane left alone, and a second run filing nothing. The student's check is the healthy lane: the fold's silence about it is a result, not an omission.",
+   "mr": "Ha sarav teen namuna aakaranvar ani eka nirogi lane var fold chalavto, ani nikal tapasto: tyanchya purava stithinsah teen vishay file kelele, nirogi lane ekte sodleli, ani dusri dhav kahich file na karnari. Vidyarthyachi tapasani mhanje nirogi lane: fold che tichyabaddalche maun ha nikal ahe, vagalepan nahi.",
+   "es": "El ejercicio ejecuta el pliegue sobre las tres formas espécimen y una línea sana, y comprueba los resultados: tres asuntos archivados con sus posiciones de evidencia, la línea sana dejada sola, y una segunda ejecución que no archiva nada. La comprobación del estudiante es la línea sana: el silencio del pliegue sobre ella es un resultado, no una omisión.",
+   "fr": "L'exercice fait tourner le pli sur les trois formes spécimens et une voie saine, et vérifie les résultats : trois affaires déposées avec leurs positions de preuve, la voie saine laissée seule, et une deuxième exécution qui ne dépose rien. La vérification de l'étudiant est la voie saine : le silence du pli à son sujet est un résultat, pas une omission.",
+   "it": "L'esercizio esegue la piega sulle tre forme esemplari e una corsia sana, e verifica gli esiti: tre questioni archiviate con le loro posizioni di evidenza, la corsia sana lasciata sola, e una seconda esecuzione che non archivia nulla. La verifica dello studente è la corsia sana: il silenzio della piega su di essa è un risultato, non un'omissione.",
+   "nl": "De oefening draait de vouw over de drie specimenvormen en één gezonde baan, en controleert de uitkomsten: drie zaken ingediend met hun bewijsposities, de gezonde baan met rust gelaten, en een tweede run die niets indient. De controle van de student is de gezonde baan: de stilte van de vouw over haar is een resultaat, geen omissie.",
+   "ja": "この演習は、3つの標本の形と1つの健全なレーンに対して折り畳みを実行し、結果を確認します。証拠の立場とともにファイルされた3つの案件、放置された健全なレーン、そして何もファイルしない2回目の実行です。学生の確認は健全なレーンです。それについての折り畳みの沈黙は、省略ではなく結果です。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "The pair at this integration is the fold's finding and the Sandbox matter it files. The finding is the derivation; the matter is the standing item the lanes must answer. Either can be checked against the closes that produced it, because the evidence travels as positions, not as the reviewer's summary.",
+   "mr": "Ya integration var jodi mhanje fold cha nishkarsh ani to file karto to Sandbox vishay. Nishkarsh mhanje derivation; vishay mhanje lane ni uttar dile pahije assa ubha mudda. Donhinpaiki kontihi te nirman kelelya close viruddha tapasle jau shakte, karan purava samikshakachya saransha mhanun nahi tar stithi mhanun pravas karto.",
+   "es": "El par en esta integración es el hallazgo del pliegue y el asunto del Sandbox que archiva. El hallazgo es la derivación; el asunto es el elemento en pie que las líneas deben responder. Cualquiera puede comprobarse contra los cierres que lo produjeron, porque la evidencia viaja como posiciones, no como el resumen del revisor.",
+   "fr": "La paire à cette intégration est la constatation du pli et l'affaire du Sandbox qu'elle dépose. La constatation est la dérivation ; l'affaire est l'élément debout auquel les voies doivent répondre. L'une ou l'autre peut être vérifiée face aux clôtures qui l'ont produite, parce que la preuve voyage comme des positions, pas comme le résumé de l'examinateur.",
+   "it": "La coppia in questa integrazione è il risultato della piega e la questione del Sandbox che archivia. Il risultato è la derivazione; la questione è l'elemento in piedi a cui le corsie devono rispondere. Ciascuno può essere verificato a confronto con le chiusure che lo hanno prodotto, perché l'evidenza viaggia come posizioni, non come il riassunto del revisore.",
+   "nl": "Het paar bij deze integratie is de bevinding van de vouw en de Sandbox-zaak die zij indient. De bevinding is de afleiding; de zaak is het staande item dat de banen moeten beantwoorden. Elk kan worden gecontroleerd tegen de sluitingen die haar produceerden, omdat het bewijs als posities reist, niet als de samenvatting van de beoordelaar.",
+   "ja": "この統合におけるペアは、折り畳みの調査結果と、それがファイルするSandboxの案件です。調査結果は導出であり、案件はレーンが答えなければならない立っているアイテムです。証拠はレビュアーの要約としてではなく立場として移動するため、どちらもそれを生み出した閉鎖と照合できます。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: systemic failure shapes can be detected from the record itself, by derivation, without waiting for a principal to notice them. What it does not prove: intent. The fold recognizes shapes of motion, and a shape has causes the record may or may not carry; the matter opens the question, it does not close it.",
+   "mr": "Te kay siddha karta: pranaligat apayashache aakar record varunach, derivation ne, shodhla jau shakto, pramukhachya lakshat yenyachi vaat na pahata. Te kay siddha karat nahi: hetu. Fold gatichya aakaranna olakhte, ani ek aakarala karane astat je record kadachit vahil kinva nahi; vishay prashna ughadato, to band karat nahi.",
+   "es": "Lo que prueba: las formas de fallo sistémico pueden detectarse desde el propio registro, por derivación, sin esperar a que un principal las note. Lo que no prueba: intención. El pliegue reconoce formas de movimiento, y una forma tiene causas que el registro puede o no llevar; el asunto abre la pregunta, no la cierra.",
+   "fr": "Ce qu'elle prouve : les formes d'échec systémique peuvent être détectées depuis le registre lui-même, par dérivation, sans attendre qu'un principal les remarque. Ce qu'elle ne prouve pas : l'intention. Le pli reconnaît des formes de mouvement, et une forme a des causes que le registre peut ou non porter ; l'affaire ouvre la question, elle ne la ferme pas.",
+   "it": "Cosa prova: le forme di fallimento sistemico possono essere rilevate dal registro stesso, per derivazione, senza aspettare che un principale le noti. Cosa non prova: intenzione. La piega riconosce forme di movimento, e una forma ha cause che il registro può o non può portare; la questione apre la domanda, non la chiude.",
+   "nl": "Wat het bewijst: systemische faalvormen kunnen uit het record zelf worden gedetecteerd, door afleiding, zonder te wachten tot een opdrachtgever ze opmerkt. Wat het niet bewijst: intentie. De vouw herkent vormen van beweging, en een vorm heeft oorzaken die het record wel of niet kan dragen; de zaak opent de vraag, zij sluit haar niet.",
+   "ja": "証明すること：システム的な失敗の形は、プリンシパルがそれらに気づくのを待つことなく、導出によって記録自体から検出できます。証明しないこと：意図。折り畳みは動きの形を認識し、形には記録が担うかもしれないし担わないかもしれない原因があります。案件は問いを開くのであって、それを閉じるのではありません。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

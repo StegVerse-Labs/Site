@@ -1,0 +1,367 @@
+{
+ "page": "divergence-finder",
+ "title": "Divergence Finder — StegLearn Lesson 4",
+ "form": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "Everything is computed on this device. Nothing is uploaded.",
+   "mr": "Sagla ganana yach device var hote. Kahich upload hot nahi.",
+   "es": "Todo se calcula en este dispositivo. No se sube nada.",
+   "fr": "Tout est calculé sur cet appareil. Rien n'est envoyé.",
+   "it": "Tutto viene calcolato su questo dispositivo. Non viene caricato nulla.",
+   "nl": "Alles wordt op dit apparaat berekend. Er wordt niets geüpload.",
+   "ja": "すべてこのデバイス上で計算されます。何もアップロードされません。"
+  },
+  {
+   "en": "Two copies of one record stand side by side. This page walks them entry by entry and finds the first point where they differ. Everything before that point is agreement. Everything after it stands in the shadow of the difference, because once two copies part, their later entries are no longer known to be about the same history.",
+   "mr": "Ek record chya don copies bajula bajula ubhya astat. He page tya entry-entry ne chalate ani tya veglya honacha pahila bindu shodhate. Tya bindu chya adhi sagla jullela aste. Tya nantar che sagla tya farkachya savalit ubhe aste, karan ekda don copies veglya zalya ki tyanchya pudhchya entries ekach itihasa baddal aahet ki nahi he mahit rahat nahi.",
+   "es": "Dos copias de un mismo registro están una junto a la otra. Esta página las recorre entrada por entrada y encuentra el primer punto en el que difieren. Todo lo anterior a ese punto es acuerdo. Todo lo posterior queda a la sombra de la diferencia, porque una vez que dos copias se separan, ya no se sabe si sus entradas posteriores hablan de la misma historia.",
+   "fr": "Deux copies d'un même enregistrement se tiennent côte à côte. Cette page les parcourt entrée par entrée et trouve le premier point où elles diffèrent. Tout ce qui précède ce point est un accord. Tout ce qui suit se tient dans l'ombre de la différence, car une fois que deux copies se séparent, on ne sait plus si leurs entrées suivantes parlent de la même histoire.",
+   "it": "Due copie di uno stesso record stanno una accanto all'altra. Questa pagina le percorre voce per voce e trova il primo punto in cui differiscono. Tutto ciò che sta prima di quel punto è accordo. Tutto ciò che segue sta all'ombra della differenza, perché una volta che due copie si separano, non si sa più se le loro voci successive riguardano la stessa storia.",
+   "nl": "Twee kopieën van één record staan naast elkaar. Deze pagina loopt ze item voor item door en vindt het eerste punt waarop ze verschillen. Alles vóór dat punt is overeenstemming. Alles erna staat in de schaduw van het verschil, want zodra twee kopieën uiteengaan, is niet meer bekend of hun latere items over dezelfde geschiedenis gaan.",
+   "ja": "1つの記録の2つのコピーが並んでいます。このページはそれらをエントリごとにたどり、最初に食い違う地点を見つけます。その地点より前はすべて一致です。その地点より後は違いの影の中にあります。2つのコピーが分かれてしまうと、それ以降のエントリが同じ履歴についてのものかどうか分からなくなるからです。"
+  },
+  {
+   "en": "The record format",
+   "mr": "Record cha format",
+   "es": "El formato del registro",
+   "fr": "Le format de l'enregistrement",
+   "it": "Il formato del record",
+   "nl": "Het recordformaat",
+   "ja": "記録の形式"
+  },
+  {
+   "en": "A record is plain text, in this shape:",
+   "mr": "Record mhanje sadha text, ya aakarat:",
+   "es": "Un registro es texto plano, con esta forma:",
+   "fr": "Un enregistrement est du texte brut, sous cette forme :",
+   "it": "Un record è testo semplice, in questa forma:",
+   "nl": "Een record is gewone tekst, in deze vorm:",
+   "ja": "記録はプレーンテキストで、次の形をしています："
+  },
+  {
+   "en": "First line:",
+   "mr": "Pahili ol:",
+   "es": "Primera línea:",
+   "fr": "Première ligne :",
+   "it": "Prima riga:",
+   "nl": "Eerste regel:",
+   "ja": "1行目："
+  },
+  {
+   "en": "followed by the record's stated terminal hash — 64 hex characters.",
+   "mr": "tya pudhe record cha sangitlela shevatcha hash — 64 hex akshare.",
+   "es": "seguido del hash terminal declarado del registro: 64 caracteres hexadecimales.",
+   "fr": "suivi du hachage terminal déclaré de l'enregistrement — 64 caractères hexadécimaux.",
+   "it": "seguito dall'hash terminale dichiarato del record — 64 caratteri esadecimali.",
+   "nl": "gevolgd door de opgegeven eindhash van het record — 64 hexadecimale tekens.",
+   "ja": "その後に記録の記載された末端ハッシュ（16進数64文字）が続きます。"
+  },
+  {
+   "en": "Then one line per entry: the entry number, then",
+   "mr": "Mag pratyek entry sathi ek ol: entry cha number, mag",
+   "es": "Después, una línea por entrada: el número de entrada, luego",
+   "fr": "Puis une ligne par entrée : le numéro de l'entrée, puis",
+   "it": "Poi una riga per voce: il numero della voce, poi",
+   "nl": "Daarna één regel per item: het itemnummer, dan",
+   "ja": "次に、エントリごとに1行：エントリ番号、続いて"
+  },
+  {
+   "en": ", then the entry's stated hash, then",
+   "mr": ", mag entry cha sangitlela hash, mag",
+   "es": ", luego el hash declarado de la entrada, luego",
+   "fr": ", puis le hachage déclaré de l'entrée, puis",
+   "it": ", poi l'hash dichiarato della voce, poi",
+   "nl": ", dan de opgegeven hash van het item, dan",
+   "ja": "、続いてエントリの記載されたハッシュ、続いて"
+  },
+  {
+   "en": ", then the entry's text.",
+   "mr": ", mag entry cha text.",
+   "es": ", luego el texto de la entrada.",
+   "fr": ", puis le texte de l'entrée.",
+   "it": ", poi il testo della voce.",
+   "nl": ", dan de tekst van het item.",
+   "ja": "、続いてエントリのテキスト。"
+  },
+  {
+   "en": "Spaces around the",
+   "mr": "Separator",
+   "es": "Los espacios alrededor de los",
+   "fr": "Les espaces autour des",
+   "it": "Gli spazi intorno ai",
+   "nl": "De spaties rond de",
+   "ja": "記号の前後の空白は"
+  },
+  {
+   "en": "separators may vary and blank lines are ignored. Hashes may be in capitals; they are read as lowercase. If a line cannot be read, the page says so and stops. It never guesses.",
+   "mr": "chya bhovtalchya jaga badlu shaktat, ani rikamya oli sodun dilya jatat. Hash mothya aksharat asu shaktat; te lahan aksharat vachle jatat. Ekadi ol vachata ali nahi tar page tase sangte ani thambte. Te kadhich andaj lavat nahi.",
+   "es": "separadores pueden variar y las líneas en blanco se ignoran. Los hashes pueden estar en mayúsculas; se leen en minúsculas. Si una línea no se puede leer, la página lo dice y se detiene. Nunca adivina.",
+   "fr": "séparateurs peuvent varier et les lignes vides sont ignorées. Les hachages peuvent être en majuscules ; ils sont lus en minuscules. Si une ligne ne peut pas être lue, la page le dit et s'arrête. Elle ne devine jamais.",
+   "it": "separatori possono variare e le righe vuote vengono ignorate. Gli hash possono essere in maiuscolo; vengono letti in minuscolo. Se una riga non può essere letta, la pagina lo dice e si ferma. Non indovina mai.",
+   "nl": "scheidingstekens kunnen verschillen en lege regels worden genegeerd. Hashes kunnen in hoofdletters staan; ze worden als kleine letters gelezen. Als een regel niet gelezen kan worden, zegt de pagina dat en stopt. Ze raadt nooit.",
+   "ja": "変わってもよく、空行は無視されます。ハッシュは大文字でもよく、小文字として読み取られます。読めない行があると、ページはそう伝えて停止します。推測は決してしません。"
+  },
+  {
+   "en": "At each entry position the page compares both the text and the stated hash of Copy A against Copy B. The copies differ at a position if the texts differ, or the texts agree but the hashes differ, or one copy has an entry there and the other has ended. The two anchors are compared as well.",
+   "mr": "Pratyek entry chya sthanavar page Copy A chya text chi ani sangitlelya hash chi Copy B sobat tulana karte. Ekhadya sthanavar copies veglya astat — jar texts vegle astil, kinva texts julat astil pan hashes vegle astil, kinva eka copy madhe tithe entry asel ani dusri sampaleli asel. Donhi anchors chi sudha tulana hote.",
+   "es": "En cada posición, la página compara el texto y el hash declarado de Copy A con Copy B. Las copias difieren en una posición si los textos difieren, o si los textos coinciden pero los hashes difieren, o si una copia tiene una entrada ahí y la otra ha terminado. Las dos anclas también se comparan.",
+   "fr": "À chaque position, la page compare le texte et le hachage déclaré de Copy A avec ceux de Copy B. Les copies diffèrent à une position si les textes diffèrent, ou si les textes concordent mais que les hachages diffèrent, ou si une copie a une entrée là où l'autre s'est terminée. Les deux ancres sont aussi comparées.",
+   "it": "In ogni posizione la pagina confronta il testo e l'hash dichiarato di Copy A con Copy B. Le copie differiscono in una posizione se i testi differiscono, o se i testi concordano ma gli hash differiscono, o se una copia ha una voce lì e l'altra è terminata. Anche le due ancore vengono confrontate.",
+   "nl": "Op elke positie vergelijkt de pagina zowel de tekst als de opgegeven hash van Copy A met Copy B. De kopieën verschillen op een positie als de teksten verschillen, of als de teksten overeenkomen maar de hashes verschillen, of als de ene kopie daar een item heeft en de andere is geëindigd. Ook de twee ankers worden vergeleken.",
+   "ja": "各エントリの位置で、ページは Copy A のテキストと記載されたハッシュの両方を Copy B と比べます。テキストが違う場合、テキストは一致してもハッシュが違う場合、または一方のコピーにはそこにエントリがあり、もう一方が終わっている場合、その位置でコピーは食い違います。2つのアンカーも比べられます。"
+  },
+  {
+   "en": "Compare two copies",
+   "mr": "Don copies chi tulana kara",
+   "es": "Comparar dos copias",
+   "fr": "Comparer deux copies",
+   "it": "Confronta due copie",
+   "nl": "Vergelijk twee kopieën",
+   "ja": "2つのコピーを比べる"
+  },
+  {
+   "en": "This page can show you where two copies part. It cannot tell you which copy is right.",
+   "mr": "He page tumhala don copies kuthe veglya hotat te dakhavu shakte. Konti copy barobar aahe, he te sangu shakat nahi.",
+   "es": "Esta página puede mostrarte dónde se separan dos copias. No puede decirte qué copia es la correcta.",
+   "fr": "Cette page peut vous montrer où deux copies se séparent. Elle ne peut pas vous dire quelle copie est la bonne.",
+   "it": "Questa pagina può mostrarti dove due copie si separano. Non può dirti quale copia è quella giusta.",
+   "nl": "Deze pagina kan je laten zien waar twee kopieën uiteengaan. Ze kan je niet vertellen welke kopie de juiste is.",
+   "ja": "このページは2つのコピーがどこで分かれるかを示すことができます。どちらのコピーが正しいかは教えてくれません。"
+  },
+  {
+   "en": "Load a pair:",
+   "mr": "Ek jodi load kara:",
+   "es": "Carga un par:",
+   "fr": "Chargez une paire :",
+   "it": "Carica una coppia:",
+   "nl": "Laad een paar:",
+   "ja": "ペアを読み込む："
+  },
+  {
+   "en": "Pair 1",
+   "mr": "Jodi 1",
+   "es": "Par 1",
+   "fr": "Paire 1",
+   "it": "Coppia 1",
+   "nl": "Paar 1",
+   "ja": "ペア 1"
+  },
+  {
+   "en": "Pair 2",
+   "mr": "Jodi 2",
+   "es": "Par 2",
+   "fr": "Paire 2",
+   "it": "Coppia 2",
+   "nl": "Paar 2",
+   "ja": "ペア 2"
+  },
+  {
+   "en": "Or paste two records of your own, in the same format, one in each field:",
+   "mr": "Kinva tumche swatache don records tyach format madhe paste kara, pratyek field madhe ek:",
+   "es": "O pega dos registros tuyos, en el mismo formato, uno en cada campo:",
+   "fr": "Ou collez deux enregistrements à vous, dans le même format, un dans chaque champ :",
+   "it": "Oppure incolla due record tuoi, nello stesso formato, uno in ciascun campo:",
+   "nl": "Of plak twee records van jezelf, in hetzelfde formaat, één in elk veld:",
+   "ja": "または、自分の記録を2つ、同じ形式で、各フィールドに1つずつ貼り付けてください："
+  },
+  {
+   "en": "Compare pasted records",
+   "mr": "Paste kelelya records chi tulana kara",
+   "es": "Comparar los registros pegados",
+   "fr": "Comparer les enregistrements collés",
+   "it": "Confronta i record incollati",
+   "nl": "Vergelijk geplakte records",
+   "ja": "貼り付けた記録を比べる"
+  },
+  {
+   "en": "The exercise",
+   "mr": "Sarav",
+   "es": "El ejercicio",
+   "fr": "L'exercice",
+   "it": "L'esercizio",
+   "nl": "De oefening",
+   "ja": "演習"
+  },
+  {
+   "en": "Load Pair 1 and compare. Name the entry where the copies part.",
+   "mr": "Jodi 1 load kara ani tulana kara. Copies kuthe veglya hotat ti entry sanga.",
+   "es": "Carga el Par 1 y compara. Nombra la entrada en la que las copias se separan.",
+   "fr": "Chargez la Paire 1 et comparez. Nommez l'entrée où les copies se séparent.",
+   "it": "Carica la Coppia 1 e confronta. Nomina la voce in cui le copie si separano.",
+   "nl": "Laad Paar 1 en vergelijk. Noem het item waar de kopieën uiteengaan.",
+   "ja": "ペア 1 を読み込んで比べてください。コピーが分かれるエントリを挙げてください。"
+  },
+  {
+   "en": "Load Pair 2 and compare.",
+   "mr": "Jodi 2 load kara ani tulana kara.",
+   "es": "Carga el Par 2 y compara.",
+   "fr": "Chargez la Paire 2 et comparez.",
+   "it": "Carica la Coppia 2 e confronta.",
+   "nl": "Laad Paar 2 en vergelijk.",
+   "ja": "ペア 2 を読み込んで比べてください。"
+  },
+  {
+   "en": "Notice what the finder never told you: which copy is right. Locating a disagreement and settling it are two different acts.",
+   "mr": "Finder ne tumhala kadhich kay sangitle nahi te lakshat ghya: konti copy barobar aahe. Matbhed shodhne ani to mitavne hi don vegli kama aahet.",
+   "es": "Fíjate en lo que el buscador nunca te dijo: qué copia es la correcta. Localizar un desacuerdo y resolverlo son dos actos distintos.",
+   "fr": "Remarquez ce que l'outil ne vous a jamais dit : quelle copie est la bonne. Repérer un désaccord et le régler sont deux actes différents.",
+   "it": "Nota ciò che lo strumento non ti ha mai detto: quale copia è quella giusta. Individuare un disaccordo e risolverlo sono due atti diversi.",
+   "nl": "Let op wat de zoeker je nooit heeft verteld: welke kopie de juiste is. Een meningsverschil vinden en het oplossen zijn twee verschillende handelingen.",
+   "ja": "この探索ツールが決して教えてくれなかったことに気づいてください：どちらのコピーが正しいかです。食い違いを見つけることと、それを解決することは、別の行為です。"
+  },
+  {
+   "en": "Two questions to answer in your own words:",
+   "mr": "Don prashna, tumchya swatachya shabdat uttare dya:",
+   "es": "Dos preguntas para responder con tus propias palabras:",
+   "fr": "Deux questions auxquelles répondre avec vos propres mots :",
+   "it": "Due domande a cui rispondere con parole tue:",
+   "nl": "Twee vragen om in je eigen woorden te beantwoorden:",
+   "ja": "自分の言葉で答える2つの質問："
+  },
+  {
+   "en": "What does comparing two records prove?",
+   "mr": "Don records chi tulana kelyane kay siddha hote?",
+   "es": "¿Qué prueba comparar dos registros?",
+   "fr": "Que prouve la comparaison de deux enregistrements ?",
+   "it": "Che cosa dimostra il confronto di due record?",
+   "nl": "Wat bewijst het vergelijken van twee records?",
+   "ja": "2つの記録を比べることで何が証明されますか？"
+  },
+  {
+   "en": "What does comparing two records",
+   "mr": "Don records chi tulana kelyane kay siddha hot",
+   "es": "¿Qué",
+   "fr": "Qu'est-ce que comparer deux enregistrements ne prouve",
+   "it": "Che cosa",
+   "nl": "Wat bewijst het vergelijken van twee records",
+   "ja": "2つの記録を比べることで"
+  },
+  {
+   "en": "NOT",
+   "mr": "NAHI?",
+   "es": "NO",
+   "fr": "PAS",
+   "it": "NON",
+   "nl": "NIET",
+   "ja": "証明できない"
+  },
+  {
+   "en": "prove?",
+   "mr": "",
+   "es": "prueba comparar dos registros?",
+   "fr": "?",
+   "it": "dimostra il confronto di due record?",
+   "nl": "?",
+   "ja": "ことは何ですか？"
+  },
+  {
+   "en": "Stated hash",
+   "mr": "Sangitlela hash",
+   "es": "Hash declarado",
+   "fr": "Hachage déclaré",
+   "it": "Hash dichiarato",
+   "nl": "Opgegeven hash",
+   "ja": "記載されたハッシュ"
+  },
+  {
+   "en": "No entry here — Copy A has ended.",
+   "mr": "Ithe entry nahi — Copy A sampali aahe.",
+   "es": "Aquí no hay entrada: Copy A ha terminado.",
+   "fr": "Aucune entrée ici — Copy A s'est terminée.",
+   "it": "Nessuna voce qui — Copy A è terminata.",
+   "nl": "Hier geen item — Copy A is geëindigd.",
+   "ja": "ここにエントリはありません — Copy A は終わっています。"
+  },
+  {
+   "en": "No entry here — Copy B has ended.",
+   "mr": "Ithe entry nahi — Copy B sampali aahe.",
+   "es": "Aquí no hay entrada: Copy B ha terminado.",
+   "fr": "Aucune entrée ici — Copy B s'est terminée.",
+   "it": "Nessuna voce qui — Copy B è terminata.",
+   "nl": "Hier geen item — Copy B is geëindigd.",
+   "ja": "ここにエントリはありません — Copy B は終わっています。"
+  },
+  {
+   "en": "Copy A has ended — there is no entry at this position in Copy A.",
+   "mr": "Copy A sampali aahe — ya sthanavar Copy A madhe entry ch nahi.",
+   "es": "Copy A ha terminado: no hay ninguna entrada en esta posición en Copy A.",
+   "fr": "Copy A s'est terminée — il n'y a aucune entrée à cette position dans Copy A.",
+   "it": "Copy A è terminata — in questa posizione non c'è nessuna voce in Copy A.",
+   "nl": "Copy A is geëindigd — er is geen item op deze positie in Copy A.",
+   "ja": "Copy A は終わっています — この位置に Copy A のエントリはありません。"
+  },
+  {
+   "en": "Copy B has ended — there is no entry at this position in Copy B.",
+   "mr": "Copy B sampali aahe — ya sthanavar Copy B madhe entry ch nahi.",
+   "es": "Copy B ha terminado: no hay ninguna entrada en esta posición en Copy B.",
+   "fr": "Copy B s'est terminée — il n'y a aucune entrée à cette position dans Copy B.",
+   "it": "Copy B è terminata — in questa posizione non c'è nessuna voce in Copy B.",
+   "nl": "Copy B is geëindigd — er is geen item op deze positie in Copy B.",
+   "ja": "Copy B は終わっています — この位置に Copy B のエントリはありません。"
+  },
+  {
+   "en": "The texts differ at this entry.",
+   "mr": "Ya entry var texts vegle aahet.",
+   "es": "Los textos difieren en esta entrada.",
+   "fr": "Les textes diffèrent à cette entrée.",
+   "it": "I testi differiscono in questa voce.",
+   "nl": "De teksten verschillen bij dit item.",
+   "ja": "このエントリではテキストが違います。"
+  },
+  {
+   "en": "The texts agree at this entry, but the stated hashes differ.",
+   "mr": "Ya entry var texts julatat, pan sangitlele hashes vegle aahet.",
+   "es": "Los textos coinciden en esta entrada, pero los hashes declarados difieren.",
+   "fr": "Les textes concordent à cette entrée, mais les hachages déclarés diffèrent.",
+   "it": "I testi concordano in questa voce, ma gli hash dichiarati differiscono.",
+   "nl": "De teksten komen overeen bij dit item, maar de opgegeven hashes verschillen.",
+   "ja": "このエントリではテキストは一致していますが、記載されたハッシュが違います。"
+  },
+  {
+   "en": "This position stands after the first divergence, so it is not known to be about the same history.",
+   "mr": "He sthan pahilya farkachya nantar yete, mhanun te tyach itihasa baddal aahe ki nahi he mahit nahi.",
+   "es": "Esta posición está después de la primera divergencia, así que no se sabe si habla de la misma historia.",
+   "fr": "Cette position se tient après la première divergence, donc on ne sait pas si elle parle de la même histoire.",
+   "it": "Questa posizione sta dopo la prima divergenza, quindi non si sa se riguarda la stessa storia.",
+   "nl": "Deze positie staat na het eerste verschil, dus het is niet bekend of ze over dezelfde geschiedenis gaat.",
+   "ja": "この位置は最初の食い違いの後にあるため、同じ履歴についてのものかどうか分かりません。"
+  },
+  {
+   "en": "The two copies agree at every entry — same texts, same stated hashes, same length.",
+   "mr": "Donhi copies pratyek entry var julatat — tech texts, tech sangitlele hashes, ani tich lambi.",
+   "es": "Las dos copias coinciden en cada entrada: mismos textos, mismos hashes declarados, misma longitud.",
+   "fr": "Les deux copies concordent à chaque entrée — mêmes textes, mêmes hachages déclarés, même longueur.",
+   "it": "Le due copie concordano in ogni voce — stessi testi, stessi hash dichiarati, stessa lunghezza.",
+   "nl": "De twee kopieën komen bij elk item overeen — dezelfde teksten, dezelfde opgegeven hashes, dezelfde lengte.",
+   "ja": "2つのコピーはすべてのエントリで一致しています — 同じテキスト、同じ記載されたハッシュ、同じ長さです。"
+  },
+  {
+   "en": "The copies part at the very first entry. Nothing before it is shared, because there is nothing before it.",
+   "mr": "Copies pahilya ch entry var veglya hotat. Tyachya adhi kahich samayik nahi, karan tyachya adhi kahich nahi.",
+   "es": "Las copias se separan en la primera entrada. Nada antes de ella es compartido, porque no hay nada antes de ella.",
+   "fr": "Les copies se séparent dès la toute première entrée. Rien avant elle n'est partagé, car il n'y a rien avant elle.",
+   "it": "Le copie si separano già alla prima voce. Niente prima di essa è condiviso, perché prima di essa non c'è niente.",
+   "nl": "De kopieën gaan uiteen bij het allereerste item. Niets ervoor wordt gedeeld, omdat er niets voor is.",
+   "ja": "コピーは最初のエントリで分かれます。その前には共有されるものは何もありません。その前には何も存在しないからです。"
+  },
+  {
+   "en": "Copy failed — select the hash and copy it by hand.",
+   "mr": "Copy zala nahi — hash nivda ani hatane copy kara.",
+   "es": "No se pudo copiar: selecciona el hash y cópialo a mano.",
+   "fr": "La copie a échoué — sélectionnez le hachage et copiez-le à la main.",
+   "it": "Copia non riuscita — seleziona l'hash e copialo a mano.",
+   "nl": "Kopiëren mislukt — selecteer de hash en kopieer hem met de hand.",
+   "ja": "コピーに失敗しました — ハッシュを選択して手動でコピーしてください。"
+  }
+ ]
+}

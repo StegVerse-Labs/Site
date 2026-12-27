@@ -1,0 +1,142 @@
+{
+ "page": "inherited-offset",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "The Inherited Offset",
+   "mr": "Varasa Millela Offset",
+   "es": "El desplazamiento heredado",
+   "fr": "Le décalage hérité",
+   "it": "L'offset ereditato",
+   "nl": "De geërfde offset",
+   "ja": "継承されたオフセット"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "The fork of the stale-head lesson left a residue: from its branch point, the chain's stored indices stand two behind the file positions, permanently. The append rule derived each next stored index from the last stored index, so every pair appended after the fork inherited the offset and was born carrying two index-gap problems: at file entry N, the stored index reads N minus 2, and the replay names the disagreement.",
+   "mr": "Stale-head paathachya fork ne ek avashesh sodla: tyachya branch bindu pasun, chain che sangrahit indices file positions chya don mage ubhe aahet, kayamche. Append niyamane pratyek pudhcha sangrahit index shevatchya sangrahit index varun kadhla, mhanun fork nantar jodleli pratyek jodi offset varasa gheun aali ani don index-gap samasya gheun janmala aali: file entry N var, sangrahit index N vaja 2 vachato, ani replay matbhed nav dete.",
+   "es": "La bifurcación de la lección de la cabeza obsoleta dejó un residuo: desde su punto de ramificación, los índices almacenados de la cadena están dos detrás de las posiciones del archivo, permanentemente. La regla de anexado derivaba cada índice almacenado siguiente del último índice almacenado, así que cada par anexado después de la bifurcación heredó el desplazamiento y nació llevando dos problemas de brecha de índice: en la entrada de archivo N, el índice almacenado lee N menos 2, y la reproducción nombra el desacuerdo.",
+   "fr": "La fourche de la leçon de la tête périmée a laissé un résidu : depuis son point de branche, les indices stockés de la chaîne se tiennent deux derrière les positions du fichier, en permanence. La règle d'ajout dérivait chaque indice stocké suivant du dernier indice stocké, de sorte que chaque paire ajoutée après la fourche a hérité le décalage et est née portant deux problèmes d'écart d'indice : à l'entrée de fichier N, l'indice stocké lit N moins 2, et la relecture nomme le désaccord.",
+   "it": "La biforcazione della lezione della testa obsoleta ha lasciato un residuo: dal suo punto di diramazione, gli indici memorizzati della catena stanno due dietro le posizioni del file, permanentemente. La regola di aggiunta derivava ogni indice memorizzato successivo dall'ultimo indice memorizzato, così ogni coppia aggiunta dopo la biforcazione ha ereditato l'offset ed è nata portando due problemi di divario di indice: alla voce di file N, l'indice memorizzato legge N meno 2, e la riproduzione nomina il disaccordo.",
+   "nl": "De vork van de les over de verouderde kop liet een residu achter: vanaf haar vertakkingspunt staan de opgeslagen indices van de keten twee achter de bestandsposities, permanent. De append-regel leidde elke volgende opgeslagen index af van de laatste opgeslagen index, dus elk paar dat na de vork werd toegevoegd erfde de offset en werd geboren met twee index-gatproblemen: bij bestandsinvoer N leest de opgeslagen index N min 2, en de replay noemt het meningsverschil.",
+   "ja": "古いヘッドのレッスンのフォークは残留物を残しました。その分岐点から、チェーンの格納されたインデックスはファイル位置の2つ後ろに永久に立っています。追加規則は、次の格納インデックスを最後の格納インデックスから導出したため、フォークの後に追加されたすべてのペアはオフセットを継承し、2つのインデックスギャップの問題を抱えて生まれました。ファイルエントリNでは、格納されたインデックスはNマイナス2と読み、リプレイは不一致を名指します。"
+  },
+  {
+   "en": "The first remedy was accounting. A cure pair can name structural problems exactly, check by check and entry by entry, and a problem a cure names truly is reported as accounted rather than as a standing mismatch. The accounting ran as a cadence: cure pairs named each span of gaps as it accrued, most fully at PAIR-000302 on 2026-12-13, which accounted the backlog through entry 874. But a cadence is a treadmill: in the hours after that cure, six more pairs landed, entries 875 to 886, and the replay read MISMATCH again on exactly twelve new gaps. The content was never damaged. The accounting was always behind.",
+   "mr": "Pahila upay mhanje hisheb. Ek cure jodi sanrachanatmak samasya nemkya sangushakte, tapas mage tapas ani entry mage entry, ani ek samasya ji cure kharepane nav dete ti ubhya visangaticha aivaji hishebat mhanun nondavli jate. Hisheb ek cadence mhanun chalala: cure jodyanni antarache pratyek span te vadhle tase nav dile, sarvat purnapane PAIR-000302 var 2026-12-13 roji, jyane entry 874 paryant cha backlog hishebat ghetala. Pan cadence mhanje treadmill: tya cure nantarchya tasat, aanakhi sahaa jodya aalya, entries 875 te 886, ani replay ne nemkya baara naveen antaran var punha MISMATCH vachale. Samagri kadhich kharab jhali nahi. Hisheb nehmich mage hota.",
+   "es": "El primer remedio fue la contabilidad. Un par de cura puede nombrar problemas estructurales exactamente, comprobación por comprobación y entrada por entrada, y un problema que una cura nombra verdaderamente se reporta como contabilizado en lugar de como una discrepancia en pie. La contabilidad corrió como una cadencia: los pares de cura nombraban cada tramo de brechas a medida que se acumulaba, más plenamente en PAIR-000302 el 2026-12-13, que contabilizó el atraso hasta la entrada 874. Pero una cadencia es una cinta de correr: en las horas después de esa cura, llegaron seis pares más, entradas 875 a 886, y la reproducción leyó MISMATCH de nuevo en exactamente doce brechas nuevas. El contenido nunca fue dañado. La contabilidad siempre iba detrás.",
+   "fr": "Le premier remède fut la comptabilité. Une paire de cure peut nommer les problèmes structurels exactement, vérification par vérification et entrée par entrée, et un problème qu'une cure nomme vraiment est rapporté comme comptabilisé plutôt que comme un désaccord debout. La comptabilité a couru comme une cadence : les paires de cure nommaient chaque étendue d'écarts à mesure qu'elle s'accumulait, le plus pleinement à PAIR-000302 le 2026-12-13, qui a comptabilisé l'arriéré jusqu'à l'entrée 874. Mais une cadence est un tapis roulant : dans les heures après cette cure, six paires de plus sont arrivées, entrées 875 à 886, et la relecture a lu MISMATCH à nouveau sur exactement douze nouveaux écarts. Le contenu n'a jamais été endommagé. La comptabilité était toujours en retard.",
+   "it": "Il primo rimedio è stata la contabilità. Una coppia di cura può nominare i problemi strutturali esattamente, verifica per verifica e voce per voce, e un problema che una cura nomina veramente viene riportato come contabilizzato invece che come una discrepanza in piedi. La contabilità è corsa come una cadenza: le coppie di cura nominavano ogni tratto di divari man mano che si accumulava, più pienamente a PAIR-000302 il 2026-12-13, che ha contabilizzato l'arretrato fino alla voce 874. Ma una cadenza è un tapis roulant: nelle ore dopo quella cura, sono arrivate altre sei coppie, voci da 875 a 886, e la riproduzione ha letto di nuovo MISMATCH su esattamente dodici nuovi divari. Il contenuto non è mai stato danneggiato. La contabilità era sempre indietro.",
+   "nl": "De eerste remedie was boekhouding. Een kuurpaar kan structurele problemen exact noemen, controle per controle en invoer per invoer, en een probleem dat een kuur waarlijk noemt wordt gerapporteerd als verantwoord in plaats van als een staande mismatch. De boekhouding liep als een cadans: kuurparen noemden elke spanne van gaten naarmate zij aangroeide, het volledigst bij PAIR-000302 op 2026-12-13, die de achterstand tot invoer 874 verantwoordde. Maar een cadans is een loopband: in de uren na die kuur landden er nog zes paren, invoeren 875 tot 886, en de replay las opnieuw MISMATCH op exact twaalf nieuwe gaten. De inhoud werd nooit beschadigd. De boekhouding liep altijd achter.",
+   "ja": "最初の救済策は会計でした。キュアペアは構造的な問題を正確に名指すことができ、確認ごとに、エントリごとに、そしてキュアが真に名指す問題は、立っている不一致としてではなく、会計済みとして報告されます。会計はケイデンスとして実行されました。キュアペアは、ギャップの各範囲が蓄積するにつれてそれを名指し、最も完全だったのは2026-12-13のPAIR-000302で、エントリ874までの滞留分を会計しました。しかし、ケイデンスはトレッドミルです。そのキュアの後の数時間で、さらに6つのペアが着地し、エントリ875から886まで、そしてリプレイは正確に12の新しいギャップで再びMISMATCHを読みました。内容が損傷したことは決してありませんでした。会計は常には後れを取っていました。"
+  },
+  {
+   "en": "The second remedy closed the class. Directed by the principal on 2026-12-13, the append rule was amended: the next stored index now derives from the file position, the number of entries standing, so a new pair is born with its stored index equal to its position and gives rise to no gap. The amendment was carried on the chain as CHANGELOG PAIR-000309, and a final cure, PAIR-000310, accounted the twelve standing gaps and closed the cadence by name. The chain now stands at 890 entries, replay MATCH, 443 accounted problems, and the two remedy pairs are themselves the proof of the fix: their stored indices, 887 to 890, equal their file positions.",
+   "mr": "Dusra upay varg band karato. Principal ne 2026-12-13 roji nirdeshit kele, append niyam sudharla gela: pudhcha sangrahit index aata file position varun yeto, ubhya asalelya entries chi sankhya, mhanun ek naveen jodi ticha sangrahit index tichya sthanashi barobar gheun janmala yete ani kontyahi antarala janma det nahi. Sudharana chain var CHANGELOG PAIR-000309 mhanun neli geli, ani ek antim cure, PAIR-000310, baara ubhi antara hishebat ghetali ani cadence navane band keli. Chain aata 890 entries var ubhi aahe, replay MATCH, 443 hishebat asalelya samasya, ani don upay jodya swataha durusticha purava aahet: tyanche sangrahit indices, 887 te 890, tyanchya file positions shi barobar aahet.",
+   "es": "El segundo remedio cerró la clase. Dirigido por el principal el 2026-12-13, la regla de anexado fue enmendada: el siguiente índice almacenado ahora deriva de la posición del archivo, el número de entradas en pie, de modo que un par nuevo nace con su índice almacenado igual a su posición y no da lugar a ninguna brecha. La enmienda fue llevada en la cadena como CHANGELOG PAIR-000309, y una cura final, PAIR-000310, contabilizó las doce brechas en pie y cerró la cadencia por nombre. La cadena ahora está en 890 entradas, reproducción MATCH, 443 problemas contabilizados, y los dos pares de remedio son ellos mismos la prueba de la corrección: sus índices almacenados, 887 a 890, igualan sus posiciones de archivo.",
+   "fr": "Le second remède a fermé la classe. Dirigée par le principal le 2026-12-13, la règle d'ajout a été amendée : l'indice stocké suivant dérive maintenant de la position du fichier, le nombre d'entrées debout, de sorte qu'une nouvelle paire naît avec son indice stocké égal à sa position et ne donne lieu à aucun écart. L'amendement a été porté sur la chaîne comme CHANGELOG PAIR-000309, et une cure finale, PAIR-000310, a comptabilisé les douze écarts debout et fermé la cadence par nom. La chaîne se tient maintenant à 890 entrées, relecture MATCH, 443 problèmes comptabilisés, et les deux paires de remède sont elles-mêmes la preuve de la correction : leurs indices stockés, 887 à 890, égalent leurs positions de fichier.",
+   "it": "Il secondo rimedio ha chiuso la classe. Diretto dal principale il 2026-12-13, la regola di aggiunta è stata modificata: l'indice memorizzato successivo ora deriva dalla posizione del file, il numero di voci in piedi, così una nuova coppia nasce con il suo indice memorizzato uguale alla sua posizione e non dà luogo ad alcun divario. La modifica è stata portata sulla catena come CHANGELOG PAIR-000309, e una cura finale, PAIR-000310, ha contabilizzato i dodici divari in piedi e ha chiuso la cadenza per nome. La catena ora sta a 890 voci, riproduzione MATCH, 443 problemi contabilizzati, e le due coppie di rimedio sono esse stesse la prova della correzione: i loro indici memorizzati, da 887 a 890, uguagliano le loro posizioni di file.",
+   "nl": "De tweede remedie sloot de klasse. Op aanwijzing van de principal op 2026-12-13 werd de append-regel gewijzigd: de volgende opgeslagen index leidt nu af van de bestandspositie, het aantal staande invoeren, zodat een nieuw paar wordt geboren met zijn opgeslagen index gelijk aan zijn positie en geen aanleiding geeft tot een gat. De wijziging werd op de keten gedragen als CHANGELOG PAIR-000309, en een laatste kuur, PAIR-000310, verantwoordde de twaalf staande gaten en sloot de cadans bij naam. De keten staat nu op 890 invoeren, replay MATCH, 443 verantwoorde problemen, en de twee remedieparen zijn zelf het bewijs van de correctie: hun opgeslagen indices, 887 tot 890, zijn gelijk aan hun bestandsposities.",
+   "ja": "2番目の救済策はクラスを閉じました。2026-12-13にプリンシパルによって指示され、追加規則が改正されました。次の格納インデックスはファイル位置、つまり立っているエントリの数から導かれるようになり、新しいペアはその格納インデックスがその位置と等しい状態で生まれ、ギャップを生じさせません。この改正はCHANGELOG PAIR-000309としてチェーン上に運ばれ、最終的なキュアであるPAIR-000310が、立っている12のギャップを会計し、ケイデンスを名前で閉じました。チェーンは現在890エントリに立ち、リプレイはMATCH、443の問題が会計済みであり、2つの救済ペア自体が修正の証明です。その格納インデックス887から890は、そのファイル位置と等しくなっています。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "Verify the final accounting from the exhibit. Count the cure's declarations against the span, and check the remedy pairs' own indices against their positions.",
+   "mr": "Antim hisheb exhibit varun padtala. Span viruddha cure chya ghoshna mojun paha, ani upay jodyanchya swatachya indices tyanchya sthananshi tapasa.",
+   "es": "Verifica la contabilidad final desde la exhibición. Cuenta las declaraciones de la cura contra el tramo, y comprueba los propios índices de los pares de remedio contra sus posiciones.",
+   "fr": "Vérifiez la comptabilité finale à partir de l'exhibit. Comptez les déclarations de la cure par rapport à l'étendue, et vérifiez les propres indices des paires de remède par rapport à leurs positions.",
+   "it": "Verifica la contabilità finale dall'exhibit. Conta le dichiarazioni della cura rispetto al tratto, e controlla gli indici propri delle coppie di rimedio rispetto alle loro posizioni.",
+   "nl": "Verifieer de uiteindelijke boekhouding vanuit het exhibit. Tel de verklaringen van de kuur tegen de spanne, en controleer de eigen indices van de remedieparen tegen hun posities.",
+   "ja": "展示から最終的な会計を検証してください。範囲に対してキュアの宣言を数え、救済ペア自身のインデックスをその位置と照合してください。"
+  },
+  {
+   "en": "Standing problems before the remedy: entry 875: index gap (stored 873) … entry 886: index gap (stored 884). Twelve problems, positions 875 to 886. PAIR-000310 accounts_structural_problems: 12 declarations, one per position, each naming its check exactly: entry N: index gap (stored N minus 2), file_entries [N], for N from 875 to 886. PAIR-000309: file entries 887, 888; stored indices 887, 888. PAIR-000310: file entries 889, 890; stored indices 889, 890. Replay after the remedy: MATCH, problems none, accounted 443.",
+   "mr": "Standing problems before the remedy: entry 875: index gap (stored 873) … entry 886: index gap (stored 884). Twelve problems, positions 875 to 886. PAIR-000310 accounts_structural_problems: 12 declarations, one per position, each naming its check exactly: entry N: index gap (stored N minus 2), file_entries [N], for N from 875 to 886. PAIR-000309: file entries 887, 888; stored indices 887, 888. PAIR-000310: file entries 889, 890; stored indices 889, 890. Replay after the remedy: MATCH, problems none, accounted 443.",
+   "es": "Standing problems before the remedy: entry 875: index gap (stored 873) … entry 886: index gap (stored 884). Twelve problems, positions 875 to 886. PAIR-000310 accounts_structural_problems: 12 declarations, one per position, each naming its check exactly: entry N: index gap (stored N minus 2), file_entries [N], for N from 875 to 886. PAIR-000309: file entries 887, 888; stored indices 887, 888. PAIR-000310: file entries 889, 890; stored indices 889, 890. Replay after the remedy: MATCH, problems none, accounted 443.",
+   "fr": "Standing problems before the remedy: entry 875: index gap (stored 873) … entry 886: index gap (stored 884). Twelve problems, positions 875 to 886. PAIR-000310 accounts_structural_problems: 12 declarations, one per position, each naming its check exactly: entry N: index gap (stored N minus 2), file_entries [N], for N from 875 to 886. PAIR-000309: file entries 887, 888; stored indices 887, 888. PAIR-000310: file entries 889, 890; stored indices 889, 890. Replay after the remedy: MATCH, problems none, accounted 443.",
+   "it": "Standing problems before the remedy: entry 875: index gap (stored 873) … entry 886: index gap (stored 884). Twelve problems, positions 875 to 886. PAIR-000310 accounts_structural_problems: 12 declarations, one per position, each naming its check exactly: entry N: index gap (stored N minus 2), file_entries [N], for N from 875 to 886. PAIR-000309: file entries 887, 888; stored indices 887, 888. PAIR-000310: file entries 889, 890; stored indices 889, 890. Replay after the remedy: MATCH, problems none, accounted 443.",
+   "nl": "Standing problems before the remedy: entry 875: index gap (stored 873) … entry 886: index gap (stored 884). Twelve problems, positions 875 to 886. PAIR-000310 accounts_structural_problems: 12 declarations, one per position, each naming its check exactly: entry N: index gap (stored N minus 2), file_entries [N], for N from 875 to 886. PAIR-000309: file entries 887, 888; stored indices 887, 888. PAIR-000310: file entries 889, 890; stored indices 889, 890. Replay after the remedy: MATCH, problems none, accounted 443.",
+   "ja": "Standing problems before the remedy: entry 875: index gap (stored 873) … entry 886: index gap (stored 884). Twelve problems, positions 875 to 886. PAIR-000310 accounts_structural_problems: 12 declarations, one per position, each naming its check exactly: entry N: index gap (stored N minus 2), file_entries [N], for N from 875 to 886. PAIR-000309: file entries 887, 888; stored indices 887, 888. PAIR-000310: file entries 889, 890; stored indices 889, 890. Replay after the remedy: MATCH, problems none, accounted 443."
+  },
+  {
+   "en": "The declarations cover the span exactly: twelve positions, twelve declarations, no position named twice and none skipped, which is the condition under which the verifier diverts them. And the remedy pairs stand stored equal to position, the first pairs since the fork of which that is true. A pair born under the old rule would have read 885 to 888, and the cure would have had to name its own gaps as well, as the earlier cures did.",
+   "mr": "Ghoshna span nemke cover kartat: baara sthane, baara ghoshna, kontahi sthan donada nav dilele nahi ani ekahi vagallele nahi, ji at aahe jya antargat padtalanikarta tyana valavto. Ani upay jodya sangrahit sthanashi barobar ubhya aahet, fork pasunchya pahilya jodya jyanchya baddal he khare aahe. Junya niyama khali janmaleli jodi 885 te 888 vachli asti, ani cure la tichya swatachya antaranna hi nav dyave lagle aste, jase aadhi chya cures ni kele.",
+   "es": "Las declaraciones cubren el tramo exactamente: doce posiciones, doce declaraciones, ninguna posición nombrada dos veces y ninguna omitida, que es la condición bajo la cual el verificador las desvía. Y los pares de remedio están almacenados iguales a la posición, los primeros pares desde la bifurcación de los que eso es verdad. Un par nacido bajo la regla antigua habría leído 885 a 888, y la cura habría tenido que nombrar también sus propias brechas, como hicieron las curas anteriores.",
+   "fr": "Les déclarations couvrent l'étendue exactement : douze positions, douze déclarations, aucune position nommée deux fois et aucune sautée, ce qui est la condition sous laquelle le vérificateur les détourne. Et les paires de remède se tiennent stockées égales à la position, les premières paires depuis la fourche dont cela est vrai. Une paire née sous l'ancienne règle aurait lu 885 à 888, et la cure aurait dû nommer aussi ses propres écarts, comme les cures précédentes l'ont fait.",
+   "it": "Le dichiarazioni coprono il tratto esattamente: dodici posizioni, dodici dichiarazioni, nessuna posizione nominata due volte e nessuna saltata, che è la condizione sotto la quale il verificatore le devia. E le coppie di rimedio stanno memorizzate uguali alla posizione, le prime coppie dalla biforcazione di cui ciò è vero. Una coppia nata sotto la vecchia regola avrebbe letto da 885 a 888, e la cura avrebbe dovuto nominare anche i propri divari, come fecero le cure precedenti.",
+   "nl": "De verklaringen dekken de spanne exact: twaalf posities, twaalf verklaringen, geen positie tweemaal genoemd en geen overgeslagen, wat de voorwaarde is waaronder de verificateur ze afleidt. En de remedieparen staan opgeslagen gelijk aan positie, de eerste paren sinds de vork waarvan dat waar is. Een paar geboren onder de oude regel zou 885 tot 888 hebben gelezen, en de kuur had ook haar eigen gaten moeten noemen, zoals de eerdere kuren deden.",
+   "ja": "宣言は範囲を正確にカバーします。12の位置、12の宣言、2度名指される位置はなく、省略される位置もありません。それが検証者がそれらを転用する条件です。そして救済ペアは位置と等しく格納されて立っており、フォーク以来それが真である最初のペアです。古い規則の下で生まれたペアは885から888と読み、キュアは以前のキュアが行ったように、自身のギャップも名指さなければならなかったでしょう。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "At this integration the pair is the cure's declarations and the verifier's accounted bucket. The cure names; the verifier checks the naming against the bytes and reports each problem as accounted, by name, with the cure that named it. Nothing is absorbed silently: an unnamed gap would still read MISMATCH, and a wrongly named one receipts an integrity problem of its own.",
+   "mr": "Ya integration var jodi mhanje cure chya ghoshna ani verifier chi hishebat asaleli bucket. Cure nav dete; verifier nav bytes viruddha tapasto ani pratyek samasya hishebat mhanun nondavto, navane, tila nav denarya cure sah. Kahihi gupchap shoshle jaat nahi: na nav dilele antar ajunahi MISMATCH vachle jail, ani chukiche nav dilele tyachi swatachi akhandata samasya receipt karel.",
+   "es": "En esta integración, el par es las declaraciones de la cura y el cubo contabilizado del verificador. La cura nombra; el verificador comprueba el nombramiento contra los bytes y reporta cada problema como contabilizado, por nombre, con la cura que lo nombró. Nada se absorbe en silencio: una brecha sin nombrar todavía leería MISMATCH, y una nombrada erróneamente recibe un problema de integridad propio.",
+   "fr": "À cette intégration, la paire est les déclarations de la cure et le seau comptabilisé du vérificateur. La cure nomme ; le vérificateur vérifie la nomination par rapport aux octets et rapporte chaque problème comme comptabilisé, par nom, avec la cure qui l'a nommé. Rien n'est absorbé silencieusement : un écart sans nom lirait encore MISMATCH, et un écart mal nommé reçoit un problème d'intégrité propre.",
+   "it": "A questa integrazione la coppia è le dichiarazioni della cura e il secchio contabilizzato del verificatore. La cura nomina; il verificatore controlla la nomina rispetto ai byte e riporta ogni problema come contabilizzato, per nome, con la cura che l'ha nominato. Nulla viene assorbito in silenzio: un divario senza nome leggerebbe ancora MISMATCH, e uno nominato erroneamente riceve un problema di integrità proprio.",
+   "nl": "Bij deze integratie is het paar de verklaringen van de kuur en de verantwoorde emmer van de verificateur. De kuur noemt; de verificateur controleert de benoeming tegen de bytes en rapporteert elk probleem als verantwoord, bij naam, met de kuur die het noemde. Niets wordt stilletjes geabsorbeerd: een onbenoemd gat zou nog steeds MISMATCH lezen, en een verkeerd benoemd gat ontvangt een eigen integriteitsprobleem.",
+   "ja": "この統合では、ペアはキュアの宣言と検証者の会計済みバケットです。キュアは名指し、検証者はその指名をバイトと照合し、各問題を、名前で、それを名指したキュアとともに、会計済みとして報告します。何も静かに吸収されることはありません。名前のないギャップは依然としてMISMATCHと読み、誤って名指されたものは、それ自体の完全性の問題を領収します。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: that a positional defect can be carried honestly for as long as it stands, accounted span by span, and then closed at its source without editing a single historical byte. What it does not prove: that the entries under the offset were otherwise sound. The accounting speaks to placement only; each pair's substance stands on its own evidence, exactly as written.",
+   "mr": "Te kay siddha karta: ki ek sthanik dosh jo paryant ubha aahe to paryant pramanikpane nela jau shakto, span mage span hishebat, ani mag ekahi aitihasik byte sampadit na karta tyachya srotavar band kele jau shakate. Te kay siddha karat nahi: ki offset khalil entries itar prakare changlya hotya. Hisheb fakt sthanabaddal bolto; pratyek jodicha sar tyachya swatachya puravyavar ubha aahe, nemka lihilyapramane.",
+   "es": "Lo que prueba: que un defecto posicional puede llevarse honestamente durante todo el tiempo que esté en pie, contabilizado tramo por tramo, y luego cerrarse en su fuente sin editar un solo byte histórico. Lo que no prueba: que las entradas bajo el desplazamiento fueran por lo demás sólidas. La contabilidad habla solo de la colocación; la sustancia de cada par está sobre su propia evidencia, exactamente como fue escrita.",
+   "fr": "Ce qu'elle prouve : qu'un défaut de position peut être porté honnêtement aussi longtemps qu'il se tient, comptabilisé étendue par étendue, puis fermé à sa source sans éditer un seul octet historique. Ce qu'elle ne prouve pas : que les entrées sous le décalage étaient par ailleurs saines. La comptabilité ne parle que du placement ; la substance de chaque paire se tient sur ses propres preuves, exactement comme écrite.",
+   "it": "Cosa prova: che un difetto posizionale può essere portato onestamente per tutto il tempo in cui sta in piedi, contabilizzato tratto per tratto, e poi chiuso alla sua fonte senza modificare un singolo byte storico. Cosa non prova: che le voci sotto l'offset fossero altrimenti solide. La contabilità parla solo del posizionamento; la sostanza di ogni coppia sta sulle proprie prove, esattamente come scritta.",
+   "nl": "Wat het bewijst: dat een positioneel defect eerlijk kan worden gedragen zolang het staat, spanne voor spanne verantwoord, en dan bij zijn bron kan worden gesloten zonder één historische byte te bewerken. Wat het niet bewijst: dat de invoeren onder de offset verder deugdelijk waren. De boekhouding spreekt alleen over plaatsing; de substantie van elk paar staat op haar eigen bewijs, exact zoals geschreven.",
+   "ja": "証明すること：位置の欠陥は、それが立っている限り、正直に保持でき、範囲ごとに会計され、その後、歴史的なバイトを一切編集することなく、その源で閉じることができること。証明しないこと：オフセットの下のエントリがその他の点で健全であったこと。会計は配置についてのみ語ります。各ペアの実質は、書かれたとおり正確に、それ自身の証拠の上に立っています。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

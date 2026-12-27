@@ -1,0 +1,724 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Hash Check</title>
+<link rel="alternate" type="application/json" href="/hash-check.json">
+<style>
+  :root{
+    --bg:#ffffff;
+    --fg:#111111;
+    --muted:#555555;
+    --line:#c8c8c8;
+    --panel:#f4f4f4;
+    --field:#ffffff;
+    --btn-bg:#111111;
+    --btn-fg:#ffffff;
+    --copy-bg:#e8e8e8;
+    --copy-fg:#111111;
+    --match-bg:#0b6e2f;
+    --match-fg:#ffffff;
+    --mismatch-bg:#b00020;
+    --mismatch-fg:#ffffff;
+    --focus:#005fcc;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#121212;
+      --fg:#f2f2f2;
+      --muted:#aaaaaa;
+      --line:#3a3a3a;
+      --panel:#1c1c1c;
+      --field:#1a1a1a;
+      --btn-bg:#f2f2f2;
+      --btn-fg:#111111;
+      --copy-bg:#2c2c2c;
+      --copy-fg:#f2f2f2;
+      --match-bg:#1a9e4b;
+      --match-fg:#ffffff;
+      --mismatch-bg:#d32f2f;
+      --mismatch-fg:#ffffff;
+      --focus:#66aaff;
+    }
+  }
+  *{ box-sizing:border-box; }
+  html{ -webkit-text-size-adjust:100%; }
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--fg);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size:18px;
+    line-height:1.5;
+    padding:20px 16px 32px;
+    padding-bottom: max(32px, env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+  }
+  main{ max-width:720px; margin:0 auto; }
+  h1{ font-size:32px; line-height:1.15; margin:0 0 8px; font-weight:700; letter-spacing:-0.01em; }
+  h2{ font-size:21px; line-height:1.25; margin:0 0 10px; font-weight:700; }
+  .ondevice{ font-size:17px; color:var(--fg); margin:0 0 24px; font-weight:600; }
+  section{ border-top:2px solid var(--fg); padding:20px 0 24px; }
+  section:first-of-type{ border-top:none; padding-top:4px; }
+  label.field-label{ display:block; font-weight:700; font-size:17px; margin-bottom:8px; }
+  textarea, input[type="text"]{
+    width:100%;
+    font:inherit;
+    color:var(--fg);
+    background:var(--field);
+    border:2px solid var(--line);
+    border-radius:8px;
+    padding:12px;
+    min-height:48px;
+  }
+  textarea{ min-height:110px; resize:vertical; line-height:1.45; }
+  textarea:focus, input[type="text"]:focus{ outline:3px solid var(--focus); outline-offset:1px; border-color:var(--focus); }
+  .meta{ font-size:15px; color:var(--muted); margin-top:6px; }
+  .hash-block{ margin-top:16px; }
+  .hash-head{ display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:6px; }
+  .hash-name{ font-weight:700; font-size:16px; letter-spacing:0.02em; }
+  .hash-value{
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+    font-size:15px;
+    line-height:1.55;
+    word-break:break-all;
+    overflow-wrap:anywhere;
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-radius:8px;
+    padding:12px;
+    min-height:52px;
+    user-select:all;
+    -webkit-user-select:all;
+  }
+  .hash-value.empty{ color:var(--muted); user-select:none; font-family:inherit; font-size:16px; }
+  button, .file-button{
+    min-height:48px;
+    min-width:48px;
+    font:inherit;
+    cursor:pointer;
+  }
+  .copy-btn{
+    flex:0 0 auto;
+    border:2px solid var(--line);
+    background:var(--copy-bg);
+    color:var(--copy-fg);
+    border-radius:8px;
+    padding:8px 16px;
+    font-size:16px;
+    font-weight:600;
+    min-height:44px;
+  }
+  .copy-btn:active{ opacity:0.75; }
+  .copy-btn:focus-visible, .file-button:focus-visible{ outline:3px solid var(--focus); outline-offset:2px; }
+  .file-button{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width:100%;
+    background:var(--btn-bg);
+    color:var(--btn-fg);
+    border:2px solid var(--btn-bg);
+    border-radius:10px;
+    padding:16px;
+    font-size:19px;
+    font-weight:700;
+    text-align:center;
+  }
+  .file-button:active{ opacity:0.85; }
+  .visually-hidden{
+    position:absolute !important;
+    width:1px; height:1px;
+    padding:0; margin:-1px;
+    overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0;
+  }
+  .file-info{ margin-top:12px; font-size:17px; }
+  .file-info .fname{ font-weight:700; word-break:break-all; }
+  #verdict{
+    margin-top:16px;
+    border-radius:10px;
+    padding:20px 16px;
+    text-align:center;
+    display:none;
+  }
+  #verdict.show{ display:block; }
+  #verdict .word{ font-size:40px; font-weight:800; line-height:1.1; letter-spacing:0.01em; display:block; }
+  #verdict .detail{ font-size:16px; margin-top:6px; display:block; }
+  #verdict.match{ background:var(--match-bg); color:var(--match-fg); }
+  #verdict.mismatch{ background:var(--mismatch-bg); color:var(--mismatch-fg); }
+  #verdict.neutral{ background:var(--panel); color:var(--fg); border:1px solid var(--line); }
+  #verdict.neutral .word{ font-size:22px; }
+  .mode-note{ font-size:15px; color:var(--muted); margin-top:8px; }
+  .exercise ol{ margin:0 0 16px; padding-left:26px; }
+  .exercise li{ margin-bottom:10px; }
+  .exercise p{ margin:0 0 8px; }
+  .exercise .q{ font-weight:600; }
+  .sr-status{ position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Hash Check</h1>
+  <p class="ondevice">Everything is computed on this device. Nothing is uploaded.</p>
+
+  <section aria-labelledby="text-heading">
+    <h2 id="text-heading">1 &middot; Type text</h2>
+    <label class="field-label" for="textInput">Text</label>
+    <textarea id="textInput" placeholder="Type a sentence here" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea>
+    <div class="meta" id="textMeta">0 bytes (UTF-8)</div>
+
+    <div class="hash-block">
+      <div class="hash-head">
+        <span class="hash-name" id="textShaLabel">SHA-256</span>
+        <button type="button" class="copy-btn" data-copy-target="textSha">Copy</button>
+      </div>
+      <div class="hash-value" id="textSha" role="textbox" aria-readonly="true" aria-labelledby="textShaLabel" tabindex="0"></div>
+    </div>
+
+    <div class="hash-block">
+      <div class="hash-head">
+        <span class="hash-name" id="textMd5Label">MD5</span>
+        <button type="button" class="copy-btn" data-copy-target="textMd5">Copy</button>
+      </div>
+      <div class="hash-value" id="textMd5" role="textbox" aria-readonly="true" aria-labelledby="textMd5Label" tabindex="0"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="file-heading">
+    <h2 id="file-heading">2 &middot; Pick a file</h2>
+    <label class="file-button" for="fileInput">Choose a file</label>
+    <input class="visually-hidden" type="file" id="fileInput" />
+    <div class="file-info" id="fileInfo" aria-live="polite">No file chosen yet.</div>
+
+    <div class="hash-block">
+      <div class="hash-head">
+        <span class="hash-name" id="fileShaLabel">SHA-256</span>
+        <button type="button" class="copy-btn" data-copy-target="fileSha">Copy</button>
+      </div>
+      <div class="hash-value empty" id="fileSha">Pick a file to see its hash.</div>
+    </div>
+
+    <div class="hash-block">
+      <div class="hash-head">
+        <span class="hash-name" id="fileMd5Label">MD5</span>
+        <button type="button" class="copy-btn" data-copy-target="fileMd5">Copy</button>
+      </div>
+      <div class="hash-value empty" id="fileMd5">Pick a file to see its hash.</div>
+    </div>
+  </section>
+
+  <section aria-labelledby="compare-heading">
+    <h2 id="compare-heading">3 &middot; Compare</h2>
+    <label class="field-label" for="expectedInput">Expected hash (paste it here)</label>
+    <input type="text" id="expectedInput" placeholder="Paste a SHA-256 (64 characters) or MD5 (32 characters)" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" />
+    <div class="mode-note" id="modeNote">Comparing against: typed text</div>
+    <div id="verdict" role="status" aria-live="polite"></div>
+  </section>
+
+<section class="slkv" aria-labelledby="slkv-h-1">
+  <h2 id="slkv-h-1">Your KV — Stage 1: The Hash</h2>
+  <p class="slkv-adds">This stage adds the digest capability, and your first content stored by digest. This act begins your KV: its chain is born with this entry, in the construction the lessons teach, and the sentence you hashed above is its first stored piece. Your KV lives in this browser's storage, keyed under your Node ID — nothing is installed and nothing is uploaded.</p>
+  <p class="slkv-stands">It stands on nothing before it. It is the first stage of the build.</p>
+  <div data-slkv-stage="1"></div>
+</section>
+  <section class="exercise" aria-labelledby="exercise-heading">
+    <h2 id="exercise-heading">The exercise</h2>
+    <ol>
+      <li>Type a sentence. Note its SHA-256.</li>
+      <li>Change exactly one character. The whole hash changes. That is the point.</li>
+      <li>Hash a file. Then have someone send you a hash they computed. Compare.</li>
+    </ol>
+    <p>Two questions to answer in your own words:</p>
+    <p class="q">What does a matching hash prove?</p>
+    <p class="q">What does a matching hash NOT prove?</p>
+  </section>
+</main>
+<div class="sr-status" id="copyStatus" aria-live="polite"></div>
+
+<script>
+function md5hex(bytes) {
+  const S = [7,12,17,22, 7,12,17,22, 7,12,17,22, 7,12,17,22,
+             5,9,14,20, 5,9,14,20, 5,9,14,20, 5,9,14,20,
+             4,11,16,23, 4,11,16,23, 4,11,16,23, 4,11,16,23,
+             6,10,15,21, 6,10,15,21, 6,10,15,21, 6,10,15,21];
+  const K = new Array(64);
+  for (let i = 0; i < 64; i++) K[i] = Math.floor(Math.abs(Math.sin(i + 1)) * 4294967296);
+  const origLen = bytes.length;
+  const bitLen = origLen * 8;
+  let padded = origLen + 1;
+  while (padded % 64 !== 56) padded++;
+  const buf = new Uint8Array(padded + 8);
+  buf.set(bytes);
+  buf[origLen] = 0x80;
+  const dv = new DataView(buf.buffer);
+  dv.setUint32(padded, bitLen >>> 0, true);
+  dv.setUint32(padded + 4, Math.floor(bitLen / 4294967296), true);
+  let a0 = 0x67452301, b0 = 0xefcdab89, c0 = 0x98badcfe, d0 = 0x10325476;
+  const M = new Array(16);
+  const rotl = (x, s) => ((x << s) | (x >>> (32 - s))) >>> 0;
+  for (let off = 0; off < buf.length; off += 64) {
+    for (let j = 0; j < 16; j++) M[j] = dv.getUint32(off + j * 4, true);
+    let A = a0, B = b0, C = c0, D = d0;
+    for (let i = 0; i < 64; i++) {
+      let F, g;
+      if (i < 16)      { F = (B & C) | (~B & D); g = i; }
+      else if (i < 32) { F = (D & B) | (~D & C); g = (5 * i + 1) % 16; }
+      else if (i < 48) { F = B ^ C ^ D;          g = (3 * i + 5) % 16; }
+      else             { F = C ^ (B | ~D);       g = (7 * i) % 16; }
+      const tmp = D;
+      D = C;
+      C = B;
+      B = (B + rotl((A + F + K[i] + M[g]) >>> 0, S[i])) >>> 0;
+      A = tmp;
+    }
+    a0 = (a0 + A) >>> 0; b0 = (b0 + B) >>> 0; c0 = (c0 + C) >>> 0; d0 = (d0 + D) >>> 0;
+  }
+  const out = new Uint8Array(16);
+  const odv = new DataView(out.buffer);
+  odv.setUint32(0, a0, true); odv.setUint32(4, b0, true);
+  odv.setUint32(8, c0, true); odv.setUint32(12, d0, true);
+  return Array.from(out, b => b.toString(16).padStart(2, "0")).join("");
+}
+
+async function sha256hex(bytes) {
+  const digest = await crypto.subtle.digest("SHA-256", bytes);
+  return Array.from(new Uint8Array(digest), function (b) { return b.toString(16).padStart(2, "0"); }).join("");
+}
+
+var textHashes = { sha256: "", md5: "" };
+var fileHashes = { sha256: "", md5: "" };
+var lastMode = "text"; // "text" or "file"
+var fileName = "";
+
+var textInput = document.getElementById("textInput");
+var textMeta = document.getElementById("textMeta");
+var textShaEl = document.getElementById("textSha");
+var textMd5El = document.getElementById("textMd5");
+var fileInput = document.getElementById("fileInput");
+var fileInfo = document.getElementById("fileInfo");
+var fileShaEl = document.getElementById("fileSha");
+var fileMd5El = document.getElementById("fileMd5");
+var expectedInput = document.getElementById("expectedInput");
+var verdictEl = document.getElementById("verdict");
+var modeNote = document.getElementById("modeNote");
+var copyStatus = document.getElementById("copyStatus");
+
+var textSeq = 0;
+
+async function updateTextHashes() {
+  var seq = ++textSeq;
+  var text = textInput.value;
+  var bytes = new TextEncoder().encode(text);
+  textMeta.textContent = bytes.length + (bytes.length === 1 ? " byte" : " bytes") + " (UTF-8)";
+  var md5 = md5hex(bytes);
+  var sha = "";
+  try {
+    sha = await sha256hex(bytes);
+  } catch (e) {
+    sha = "";
+  }
+  if (seq !== textSeq) return;
+  textHashes = { sha256: sha, md5: md5 };
+  textShaEl.textContent = sha;
+  textMd5El.textContent = md5;
+  updateVerdict();
+}
+
+var fileSeq = 0;
+async function updateFileHashes(file) {
+  var seq = ++fileSeq;
+  fileName = file.name;
+  fileInfo.innerHTML = "";
+  var nameSpan = document.createElement("span");
+  nameSpan.className = "fname";
+  nameSpan.textContent = file.name;
+  fileInfo.appendChild(nameSpan);
+  fileInfo.appendChild(document.createTextNode(" — " + file.size + (file.size === 1 ? " byte" : " bytes")));
+  fileShaEl.textContent = "Computing…";
+  fileMd5El.textContent = "Computing…";
+  fileShaEl.classList.remove("empty");
+  fileMd5El.classList.remove("empty");
+  try {
+    var buf = await file.arrayBuffer();
+    var bytes = new Uint8Array(buf);
+    var md5 = md5hex(bytes);
+    var sha = await sha256hex(bytes);
+    if (seq !== fileSeq) return;
+    fileHashes = { sha256: sha, md5: md5 };
+    fileShaEl.textContent = sha;
+    fileMd5El.textContent = md5;
+  } catch (e) {
+    if (seq !== fileSeq) return;
+    fileHashes = { sha256: "", md5: "" };
+    fileShaEl.textContent = "Could not read that file.";
+    fileMd5El.textContent = "Could not read that file.";
+  }
+  updateVerdict();
+}
+
+function normalizeExpected(raw) {
+  var v = (raw || "").trim().toLowerCase();
+  if (v.indexOf("sha256:") === 0) v = v.slice("sha256:".length).trim();
+  // also tolerate spaces pasted inside the hash
+  v = v.replace(/\s+/g, "");
+  return v;
+}
+
+function isHex(s) { return /^[0-9a-f]+$/.test(s); }
+
+function updateVerdict() {
+  modeNote.textContent = lastMode === "file"
+    ? "Comparing against: " + (fileName ? "file — " + fileName : "picked file")
+    : "Comparing against: typed text";
+
+  var expected = normalizeExpected(expectedInput.value);
+  if (!expected) {
+    verdictEl.className = "";
+    verdictEl.style.display = "none";
+    verdictEl.innerHTML = "";
+    return;
+  }
+  var current = lastMode === "file" ? fileHashes : textHashes;
+
+  verdictEl.style.display = "block";
+
+  if (expected.length !== 32 && expected.length !== 64) {
+    verdictEl.className = "show neutral";
+    verdictEl.innerHTML = "";
+    var w = document.createElement("span"); w.className = "word"; w.textContent = "Keep pasting";
+    var d = document.createElement("span"); d.className = "detail";
+    d.textContent = "A SHA-256 is 64 characters. An MD5 is 32. You have pasted " + expected.length + ".";
+    verdictEl.appendChild(w); verdictEl.appendChild(d);
+    return;
+  }
+  if (!isHex(expected)) {
+    verdictEl.className = "show neutral";
+    verdictEl.innerHTML = "";
+    var w2 = document.createElement("span"); w2.className = "word"; w2.textContent = "Not a hash";
+    var d2 = document.createElement("span"); d2.className = "detail";
+    d2.textContent = "Hashes use only the characters 0–9 and a–f.";
+    verdictEl.appendChild(w2); verdictEl.appendChild(d2);
+    return;
+  }
+
+  var algo = expected.length === 64 ? "SHA-256" : "MD5";
+  var actual = expected.length === 64 ? current.sha256 : current.md5;
+
+  if (!actual) {
+    verdictEl.className = "show neutral";
+    verdictEl.innerHTML = "";
+    var w3 = document.createElement("span"); w3.className = "word"; w3.textContent = "Nothing to compare yet";
+    var d3 = document.createElement("span"); d3.className = "detail";
+    d3.textContent = lastMode === "file" ? "Pick a file first." : "Type some text first.";
+    verdictEl.appendChild(w3); verdictEl.appendChild(d3);
+    return;
+  }
+
+  var match = expected === actual.toLowerCase();
+  verdictEl.className = "show " + (match ? "match" : "mismatch");
+  verdictEl.innerHTML = "";
+  var word = document.createElement("span"); word.className = "word";
+  word.textContent = match ? "MATCH" : "MISMATCH";
+  var detail = document.createElement("span"); detail.className = "detail";
+  detail.textContent = match
+    ? "The " + algo + " you pasted is the same as the one computed here."
+    : "The " + algo + " you pasted is different from the one computed here.";
+  verdictEl.appendChild(word); verdictEl.appendChild(detail);
+}
+
+textInput.addEventListener("input", function () {
+  lastMode = "text";
+  updateTextHashes();
+});
+textInput.addEventListener("focus", function () {
+  if (lastMode !== "text") { lastMode = "text"; updateVerdict(); }
+});
+
+fileInput.addEventListener("change", function () {
+  var file = fileInput.files && fileInput.files[0];
+  if (!file) return;
+  lastMode = "file";
+  updateFileHashes(file);
+});
+
+expectedInput.addEventListener("input", updateVerdict);
+
+// Copy buttons
+document.querySelectorAll(".copy-btn").forEach(function (btn) {
+  btn.addEventListener("click", async function () {
+    var target = document.getElementById(btn.getAttribute("data-copy-target"));
+    var text = target ? target.textContent.trim() : "";
+    if (!text || target.classList.contains("empty") || text === "Computing…") {
+      copyStatus.textContent = "Nothing to copy yet.";
+      var old = btn.textContent;
+      btn.textContent = "Nothing yet";
+      setTimeout(function () { btn.textContent = old; }, 1200);
+      return;
+    }
+    var done = false;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      try { await navigator.clipboard.writeText(text); done = true; } catch (e) { done = false; }
+    }
+    if (!done) {
+      // Fallback: select the hash text so the student can copy it, and try execCommand.
+      try {
+        var range = document.createRange();
+        range.selectNodeContents(target);
+        var sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+        done = document.execCommand && document.execCommand("copy");
+        if (!done) {
+          // Leave the text selected for a manual copy.
+          copyStatus.textContent = "Hash selected. Use your copy command to copy it.";
+        }
+      } catch (e) { /* selection remains as fallback */ }
+    }
+    var original = btn.textContent;
+    btn.textContent = done ? "Copied" : "Selected";
+    copyStatus.textContent = done ? "Copied." : "Hash selected.";
+    setTimeout(function () { btn.textContent = original; }, 1500);
+  });
+});
+
+// Initial hashes for the empty text.
+updateTextHashes();
+updateVerdict();
+</script>
+<script>
+window.I18N_EXTRA = {
+  mr: {
+    strings: {
+      "Everything is computed on this device. Nothing is uploaded.": "Sagla ganana yach device var hote. Kahich upload hot nahi.",
+      "1 · Type text": "1 · Text type kara",
+      "Type a sentence here": "Ithe ek vakya type kara",
+      "2 · Pick a file": "2 · File nivda",
+      "Choose a file": "File nivda",
+      "No file chosen yet.": "Ajun file nivadleli nahi.",
+      "Pick a file to see its hash.": "Hash pahayla file nivda.",
+      "3 · Compare": "3 · Tulana kara",
+      "Expected hash (paste it here)": "Apekshit hash (ithe paste kara)",
+      "Paste a SHA-256 (64 characters) or MD5 (32 characters)": "SHA-256 (64 akshare) kinva MD5 (32 akshare) paste kara",
+      "Comparing against: typed text": "Tulana: type kelelya text sobat",
+      "Comparing against: picked file": "Tulana: nivadlelya file sobat",
+      "Computing…": "Ganana suru aahe…",
+      "Could not read that file.": "Ti file vachata ali nahi.",
+      "Keep pasting": "Paste karat raha",
+      "Not a hash": "Ha hash nahi",
+      "Hashes use only the characters 0–9 and a–f.": "Hash madhe fakt 0 te 9 ani a te f hi akshare astat.",
+      "Nothing to compare yet": "Tulana karayla ajun kahich nahi",
+      "Pick a file first.": "Adhi file nivda.",
+      "Type some text first.": "Adhi thoda text type kara.",
+      "The exercise": "Sarav",
+      "Type a sentence. Note its SHA-256.": "Ek vakya type kara. Tyacha SHA-256 lihoon theva.",
+      "Change exactly one character. The whole hash changes. That is the point.": "Fakt ek akshar badla. Sampurna hash badalto. Toch mudda aahe.",
+      "Hash a file. Then have someone send you a hash they computed. Compare.": "Ek file cha hash kadha. Mag konala tari tyani kadhlela hash pathvayla sanga. Tulana kara.",
+      "Two questions to answer in your own words:": "Don prashna, tumchya swatachya shabdat uttare dya:",
+      "What does a matching hash prove?": "Julnara hash kay siddha karto?",
+      "What does a matching hash NOT prove?": "Julnara hash kay siddha karat NAHI?"
+    },
+    patterns: [
+      [/^Comparing against: file — (.+)$/, "Tulana: file sobat — $1"],
+      [/^A SHA-256 is 64 characters\. An MD5 is 32\. You have pasted (\d+)\.$/, "SHA-256 mhanje 64 akshare. MD5 mhanje 32 akshare. Tumhi $1 paste kelit."],
+      [/^The (SHA-256|MD5) you pasted is the same as the one computed here\.$/, "Tumhi paste kelela $1 ithe kadhlelya hash sarkhach aahe."],
+      [/^The (SHA-256|MD5) you pasted is different from the one computed here\.$/, "Tumhi paste kelela $1 ithe kadhlelya hash peksha vegla aahe."]
+    ]
+  },
+  es: {
+    strings: {
+      "Everything is computed on this device. Nothing is uploaded.": "Todo se calcula en este dispositivo. No se sube nada.",
+      "Text": "Texto",
+      "1 · Type text": "1 · Escribe un texto",
+      "Type a sentence here": "Escribe una frase aquí",
+      "2 · Pick a file": "2 · Elige un archivo",
+      "Choose a file": "Elige un archivo",
+      "No file chosen yet.": "Todavía no has elegido ningún archivo.",
+      "Pick a file to see its hash.": "Elige un archivo para ver su hash.",
+      "3 · Compare": "3 · Compara",
+      "Expected hash (paste it here)": "Hash esperado (pégalo aquí)",
+      "Paste a SHA-256 (64 characters) or MD5 (32 characters)": "Pega un SHA-256 (64 caracteres) o un MD5 (32 caracteres)",
+      "Comparing against: typed text": "Comparando con: el texto escrito",
+      "Comparing against: picked file": "Comparando con: el archivo elegido",
+      "Computing…": "Calculando…",
+      "Could not read that file.": "No se pudo leer ese archivo.",
+      "Keep pasting": "Sigue pegando",
+      "Not a hash": "No es un hash",
+      "Hashes use only the characters 0–9 and a–f.": "Los hashes usan solo los caracteres 0–9 y a–f.",
+      "Nothing to compare yet": "Todavía no hay nada que comparar",
+      "Pick a file first.": "Primero elige un archivo.",
+      "Type some text first.": "Primero escribe algo de texto.",
+      "The exercise": "El ejercicio",
+      "Type a sentence. Note its SHA-256.": "Escribe una frase. Anota su SHA-256.",
+      "Change exactly one character. The whole hash changes. That is the point.": "Cambia exactamente un carácter. Todo el hash cambia. De eso se trata.",
+      "Hash a file. Then have someone send you a hash they computed. Compare.": "Calcula el hash de un archivo. Luego pide a alguien que te envíe un hash que haya calculado. Compara.",
+      "Two questions to answer in your own words:": "Dos preguntas para responder con tus propias palabras:",
+      "What does a matching hash prove?": "¿Qué demuestra un hash que coincide?",
+      "What does a matching hash NOT prove?": "¿Qué NO demuestra un hash que coincide?"
+    },
+    patterns: [
+      [/^Comparing against: file — (.+)$/, "Comparando con el archivo — $1"],
+      [/^A SHA-256 is 64 characters\. An MD5 is 32\. You have pasted (\d+)\.$/, "Un SHA-256 tiene 64 caracteres. Un MD5 tiene 32. Has pegado $1."],
+      [/^The (SHA-256|MD5) you pasted is the same as the one computed here\.$/, "El $1 que pegaste es el mismo que el calculado aquí."],
+      [/^The (SHA-256|MD5) you pasted is different from the one computed here\.$/, "El $1 que pegaste es diferente del calculado aquí."]
+    ]
+  },
+  fr: {
+    strings: {
+      "Everything is computed on this device. Nothing is uploaded.": "Tout est calculé sur cet appareil. Rien n’est envoyé.",
+      "Text": "Texte",
+      "1 · Type text": "1 · Saisis un texte",
+      "Type a sentence here": "Saisis une phrase ici",
+      "2 · Pick a file": "2 · Choisis un fichier",
+      "Choose a file": "Choisis un fichier",
+      "No file chosen yet.": "Aucun fichier choisi pour le moment.",
+      "Pick a file to see its hash.": "Choisis un fichier pour voir son hash.",
+      "3 · Compare": "3 · Compare",
+      "Expected hash (paste it here)": "Hash attendu (colle-le ici)",
+      "Paste a SHA-256 (64 characters) or MD5 (32 characters)": "Colle un SHA-256 (64 caractères) ou un MD5 (32 caractères)",
+      "Comparing against: typed text": "Comparaison avec : le texte saisi",
+      "Comparing against: picked file": "Comparaison avec : le fichier choisi",
+      "Computing…": "Calcul en cours…",
+      "Could not read that file.": "Impossible de lire ce fichier.",
+      "Keep pasting": "Continue de coller",
+      "Not a hash": "Ce n’est pas un hash",
+      "Hashes use only the characters 0–9 and a–f.": "Les hash n’utilisent que les caractères 0–9 et a–f.",
+      "Nothing to compare yet": "Rien à comparer pour le moment",
+      "Pick a file first.": "Choisis d’abord un fichier.",
+      "Type some text first.": "Saisis d’abord un peu de texte.",
+      "The exercise": "L’exercice",
+      "Type a sentence. Note its SHA-256.": "Saisis une phrase. Note son SHA-256.",
+      "Change exactly one character. The whole hash changes. That is the point.": "Change exactement un caractère. Le hash entier change. C’est bien le point.",
+      "Hash a file. Then have someone send you a hash they computed. Compare.": "Calcule le hash d’un fichier. Demande ensuite à quelqu’un de t’envoyer un hash qu’il a calculé. Compare.",
+      "Two questions to answer in your own words:": "Deux questions à répondre avec tes propres mots :",
+      "What does a matching hash prove?": "Que prouve un hash qui correspond ?",
+      "What does a matching hash NOT prove?": "Que ne prouve PAS un hash qui correspond ?"
+    },
+    patterns: [
+      [/^Comparing against: file — (.+)$/, "Comparaison avec le fichier — $1"],
+      [/^A SHA-256 is 64 characters\. An MD5 is 32\. You have pasted (\d+)\.$/, "Un SHA-256 fait 64 caractères. Un MD5 en fait 32. Tu en as collé $1."],
+      [/^The (SHA-256|MD5) you pasted is the same as the one computed here\.$/, "Le $1 que tu as collé est le même que celui calculé ici."],
+      [/^The (SHA-256|MD5) you pasted is different from the one computed here\.$/, "Le $1 que tu as collé est différent de celui calculé ici."]
+    ]
+  },
+  it: {
+    strings: {
+      "Everything is computed on this device. Nothing is uploaded.": "Tutto viene calcolato su questo dispositivo. Non viene caricato nulla.",
+      "Text": "Testo",
+      "1 · Type text": "1 · Scrivi un testo",
+      "Type a sentence here": "Scrivi una frase qui",
+      "2 · Pick a file": "2 · Scegli un file",
+      "Choose a file": "Scegli un file",
+      "No file chosen yet.": "Nessun file scelto ancora.",
+      "Pick a file to see its hash.": "Scegli un file per vedere il suo hash.",
+      "3 · Compare": "3 · Confronta",
+      "Expected hash (paste it here)": "Hash previsto (incollalo qui)",
+      "Paste a SHA-256 (64 characters) or MD5 (32 characters)": "Incolla uno SHA-256 (64 caratteri) o un MD5 (32 caratteri)",
+      "Comparing against: typed text": "Confronto con: il testo scritto",
+      "Comparing against: picked file": "Confronto con: il file scelto",
+      "Computing…": "Calcolo in corso…",
+      "Could not read that file.": "Impossibile leggere quel file.",
+      "Keep pasting": "Continua a incollare",
+      "Not a hash": "Non è un hash",
+      "Hashes use only the characters 0–9 and a–f.": "Gli hash usano solo i caratteri 0–9 e a–f.",
+      "Nothing to compare yet": "Ancora niente da confrontare",
+      "Pick a file first.": "Prima scegli un file.",
+      "Type some text first.": "Prima scrivi un po’ di testo.",
+      "The exercise": "L’esercizio",
+      "Type a sentence. Note its SHA-256.": "Scrivi una frase. Segnati il suo SHA-256.",
+      "Change exactly one character. The whole hash changes. That is the point.": "Cambia esattamente un carattere. L’intero hash cambia. È proprio questo il punto.",
+      "Hash a file. Then have someone send you a hash they computed. Compare.": "Calcola l’hash di un file. Poi fatti mandare da qualcuno un hash che ha calcolato lui. Confronta.",
+      "Two questions to answer in your own words:": "Due domande a cui rispondere con parole tue:",
+      "What does a matching hash prove?": "Che cosa dimostra un hash che corrisponde?",
+      "What does a matching hash NOT prove?": "Che cosa NON dimostra un hash che corrisponde?"
+    },
+    patterns: [
+      [/^Comparing against: file — (.+)$/, "Confronto con il file — $1"],
+      [/^A SHA-256 is 64 characters\. An MD5 is 32\. You have pasted (\d+)\.$/, "Uno SHA-256 ha 64 caratteri. Un MD5 ne ha 32. Ne hai incollati $1."],
+      [/^The (SHA-256|MD5) you pasted is the same as the one computed here\.$/, "$1 che hai incollato è uguale a quello calcolato qui."],
+      [/^The (SHA-256|MD5) you pasted is different from the one computed here\.$/, "$1 che hai incollato è diverso da quello calcolato qui."]
+    ]
+  },
+  nl: {
+    strings: {
+      "Everything is computed on this device. Nothing is uploaded.": "Alles wordt op dit apparaat berekend. Er wordt niets geüpload.",
+      "Text": "Tekst",
+      "1 · Type text": "1 · Typ tekst",
+      "Type a sentence here": "Typ hier een zin",
+      "2 · Pick a file": "2 · Kies een bestand",
+      "Choose a file": "Kies een bestand",
+      "No file chosen yet.": "Nog geen bestand gekozen.",
+      "Pick a file to see its hash.": "Kies een bestand om de hash ervan te zien.",
+      "3 · Compare": "3 · Vergelijk",
+      "Expected hash (paste it here)": "Verwachte hash (plak hem hier)",
+      "Paste a SHA-256 (64 characters) or MD5 (32 characters)": "Plak een SHA-256 (64 tekens) of een MD5 (32 tekens)",
+      "Comparing against: typed text": "Vergelijken met: getypte tekst",
+      "Comparing against: picked file": "Vergelijken met: gekozen bestand",
+      "Computing…": "Bezig met berekenen…",
+      "Could not read that file.": "Dat bestand kon niet worden gelezen.",
+      "Keep pasting": "Blijf plakken",
+      "Not a hash": "Geen hash",
+      "Hashes use only the characters 0–9 and a–f.": "Hashes gebruiken alleen de tekens 0–9 en a–f.",
+      "Nothing to compare yet": "Nog niets om te vergelijken",
+      "Pick a file first.": "Kies eerst een bestand.",
+      "Type some text first.": "Typ eerst wat tekst.",
+      "The exercise": "De oefening",
+      "Type a sentence. Note its SHA-256.": "Typ een zin. Noteer de SHA-256 ervan.",
+      "Change exactly one character. The whole hash changes. That is the point.": "Verander precies één teken. De hele hash verandert. Dat is precies de bedoeling.",
+      "Hash a file. Then have someone send you a hash they computed. Compare.": "Bereken de hash van een bestand. Laat daarna iemand je een hash sturen die hij heeft berekend. Vergelijk.",
+      "Two questions to answer in your own words:": "Twee vragen om in je eigen woorden te beantwoorden:",
+      "What does a matching hash prove?": "Wat bewijst een hash die overeenkomt?",
+      "What does a matching hash NOT prove?": "Wat bewijst een hash die overeenkomt NIET?"
+    },
+    patterns: [
+      [/^Comparing against: file — (.+)$/, "Vergelijken met bestand — $1"],
+      [/^A SHA-256 is 64 characters\. An MD5 is 32\. You have pasted (\d+)\.$/, "Een SHA-256 heeft 64 tekens. Een MD5 heeft er 32. Je hebt er $1 geplakt."],
+      [/^The (SHA-256|MD5) you pasted is the same as the one computed here\.$/, "De $1 die je hebt geplakt is dezelfde als de hier berekende."],
+      [/^The (SHA-256|MD5) you pasted is different from the one computed here\.$/, "De $1 die je hebt geplakt verschilt van de hier berekende."]
+    ]
+  },
+  ja: {
+    strings: {
+      "Everything is computed on this device. Nothing is uploaded.": "すべてこの端末で計算します。何もアップロードしません。",
+      "Text": "テキスト",
+      "1 · Type text": "1 · テキストを入力します",
+      "Type a sentence here": "ここに文を入力してください",
+      "2 · Pick a file": "2 · ファイルを選びます",
+      "Choose a file": "ファイルを選んでください",
+      "No file chosen yet.": "まだファイルが選ばれていません。",
+      "Pick a file to see its hash.": "ファイルを選ぶと、そのハッシュが見られます。",
+      "3 · Compare": "3 · 比べます",
+      "Expected hash (paste it here)": "予想するハッシュ（ここに貼り付けます）",
+      "Paste a SHA-256 (64 characters) or MD5 (32 characters)": "SHA-256（64文字）かMD5（32文字）を貼り付けてください",
+      "Comparing against: typed text": "比較の対象：入力したテキスト",
+      "Comparing against: picked file": "比較の対象：選んだファイル",
+      "Computing…": "計算中…",
+      "Could not read that file.": "そのファイルは読み込めませんでした。",
+      "Keep pasting": "そのまま貼り続けてください",
+      "Not a hash": "ハッシュではありません",
+      "Hashes use only the characters 0–9 and a–f.": "ハッシュに使える文字は0–9とa–fだけです。",
+      "Nothing to compare yet": "まだ比べるものがありません",
+      "Pick a file first.": "まずファイルを選んでください。",
+      "Type some text first.": "まずテキストを入力してください。",
+      "The exercise": "練習問題",
+      "Type a sentence. Note its SHA-256.": "文を入力してください。そのSHA-256をメモしておきましょう。",
+      "Change exactly one character. The whole hash changes. That is the point.": "1文字だけ変えてみてください。ハッシュ全体が変わります。それがポイントです。",
+      "Hash a file. Then have someone send you a hash they computed. Compare.": "ファイルのハッシュを計算してください。次に、誰かに計算したハッシュを送ってもらってください。比べてみましょう。",
+      "Two questions to answer in your own words:": "自分の言葉で答える質問が2つあります：",
+      "What does a matching hash prove?": "一致するハッシュは何を証明しますか？",
+      "What does a matching hash NOT prove?": "一致するハッシュが証明しないのは何ですか？"
+    },
+    patterns: [
+      [/^Comparing against: file — (.+)$/, "比較の対象：ファイル — $1"],
+      [/^A SHA-256 is 64 characters\. An MD5 is 32\. You have pasted (\d+)\.$/, "SHA-256は64文字です。MD5は32文字です。あなたは$1文字を貼り付けました。"],
+      [/^The (SHA-256|MD5) you pasted is the same as the one computed here\.$/, "貼り付けた$1は、ここで計算したものと同じです。"],
+      [/^The (SHA-256|MD5) you pasted is different from the one computed here\.$/, "貼り付けた$1は、ここで計算したものとは異なります。"]
+    ]
+  }
+};
+</script>
+<script src="/i18n.js?v=5"></script>
+<script src="/kv-build.js?v=1"></script>
+</body>
+</html>

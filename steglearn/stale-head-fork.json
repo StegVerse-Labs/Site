@@ -1,0 +1,133 @@
+{
+ "page": "stale-head-fork",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "The Stale-Head Fork",
+   "mr": "Stale-Head Fork",
+   "es": "La bifurcación de cabeza obsoleta",
+   "fr": "La fourche de tête périmée",
+   "it": "La biforcazione di testa obsoleta",
+   "nl": "De stale-head-vork",
+   "ja": "古いヘッドのフォーク"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "A receipt chain has one head: the last entry, from which the next entry's hash and index derive. A fork happens when two writers hold two different heads and both append. In December 2026 this chain forked exactly that way: a service instance was stopped and a stopped-service append landed the true head's last entries, while a socket-reborn resident instance still held the older cached head. Its next appends wrote a second branch, reusing the next pair id, anchored at the entry its stale head ended on.",
+   "mr": "Receipt chain la ek head asate: shevatchi entry, jichya varun pudhchya entry cha hash ani index yetat. Fork tevha hote jevha don lekhan don vegle heads thevtat ani donhi append karatat. December 2026 madhe hi chain nemki tyach prakare fork jhali: ek service instance thambavli ani thambavlelya service chya append ne kharya head chya shevatchya entries takalya, tarr dusya bajula socket ne punha janm ghetalela resident instance ajunahi juna cached head thevat hota. Tyachya pudhchya appends ni dusari shakha lihili, pudhcha pair id punha vaprun, jya entry var tyacha stale head sampala hota tya entry var anchored.",
+   "es": "Una cadena de recibos tiene una cabeza: la última entrada, de la cual derivan el hash y el índice de la siguiente entrada. Una bifurcación ocurre cuando dos escritores tienen dos cabezas diferentes y ambos añaden. En diciembre de 2026 esta cadena se bifurcó exactamente así: una instancia de servicio fue detenida y una adición de servicio detenido dejó caer las últimas entradas de la cabeza verdadera, mientras una instancia residente renacida por socket aún tenía la cabeza antigua en caché. Sus siguientes adiciones escribieron una segunda rama, reutilizando el siguiente id de par, anclada en la entrada en la que terminaba su cabeza obsoleta.",
+   "fr": "Une chaîne de reçus a une tête : la dernière entrée, dont dérivent le hachage et l'index de l'entrée suivante. Une fourche se produit lorsque deux écrivains détiennent deux têtes différentes et que tous deux ajoutent. En décembre 2026, cette chaîne a fourché exactement ainsi : une instance de service a été arrêtée et un ajout de service arrêté a déposé les dernières entrées de la vraie tête, tandis qu'une instance résidente renée par socket tenait encore l'ancienne tête en cache. Ses ajouts suivants ont écrit une seconde branche, réutilisant l'identifiant de paire suivant, ancrée à l'entrée sur laquelle sa tête périmée se terminait.",
+   "it": "Una catena di ricevute ha una testa: l'ultima voce, dalla quale derivano l'hash e l'indice della voce successiva. Una biforcazione accade quando due scrittori detengono due teste diverse ed entrambi aggiungono. Nel dicembre 2026 questa catena si è biforcata esattamente così: un'istanza di servizio è stata fermata e un'aggiunta di servizio fermato ha deposto le ultime voci della testa vera, mentre un'istanza residente rinata da socket deteneva ancora la vecchia testa in cache. Le sue aggiunte successive hanno scritto un secondo ramo, riutilizzando il successivo id di coppia, ancorato alla voce su cui la sua testa obsoleta terminava.",
+   "nl": "Een ontvangstketen heeft één kop: de laatste invoer, waaruit de hash en index van de volgende invoer voortkomen. Een vork gebeurt wanneer twee schrijvers twee verschillende koppen houden en beiden toevoegen. In december 2026 vorkte deze keten precies zo: een service-instantie werd gestopt en een toevoeging van een gestopte service landde de laatste invoeren van de ware kop, terwijl een via socket herboren residente instantie nog de oudere gecachete kop hield. Haar volgende toevoegingen schreven een tweede tak, het volgende paar-id hergebruikt, verankerd op de invoer waarop haar stale kop eindigde.",
+   "ja": "領収書チェーンにはヘッドが1つあります。最後のエントリであり、そこから次のエントリのハッシュとインデックスが導かれます。フォークは、2人の書き手が2つの異なるヘッドを持ち、両方が追加するときに起こります。2026年12月、このチェーンはまさにそのようにフォークしました。サービスインスタンスが停止され、停止されたサービスの追加が真のヘッドの最後のエントリを着地させた一方で、ソケットで生まれ変わった常駐インスタンスはまだ古いキャッシュされたヘッドを持っていました。その次の追加は2番目のブランチを書き、次のペアidを再利用し、その古いヘッドが終わったエントリに固定されました。"
+  },
+  {
+   "en": "The fork was governed, not hidden. A later pair, PAIR-000127, declared the branch on the record: its file entries, its base, its stored offset, and its internal consistency, so the verifier could account the branch as a branch rather than read the chain as corrupt. The remedy built from the incident is the head guard: before any append, the writer checks its cached head against the segment files. If the disk head is ahead, the writer re-syncs and appends on the true head. If the files have lost entries, or the tail is torn, the append refuses, fail closed. A writer may be stale; it may not write from staleness.",
+   "mr": "Fork shasit hota, lapavlela navhata. Nantarchya jodine, PAIR-000127, shakha record var ghoshit keli: tichya file entries, ticha base, ticha sathavlela offset, ani tichi antargat susangati, mhanun verifier shakhela bhrasht chain mhanun na vachata shakha mhanun hisaab deu shakla. Ghatanevarun bandhlela upay mhanje head guard: kontyahi append chya aadhi, lekhak tyacha cached head segment files viruddha tapasato. Disk head pudhe asel tar, lekhak punha sync karato ani kharya head var append karato. Files ni entries gamavlya asatil, kinva tail fatlela asel tar, append nakarate, fail closed. Lekhak stale asu shakato; to staleness varun lihu shakat nahi.",
+   "es": "La bifurcación fue gobernada, no oculta. Un par posterior, PAIR-000127, declaró la rama en el registro: sus entradas de archivo, su base, su desplazamiento almacenado, y su consistencia interna, para que el verificador pudiera contar la rama como rama en lugar de leer la cadena como corrupta. El remedio construido desde el incidente es la guarda de cabeza: antes de cualquier adición, el escritor comprueba su cabeza en caché contra los archivos de segmento. Si la cabeza de disco está adelante, el escritor se resincroniza y añade en la cabeza verdadera. Si los archivos han perdido entradas, o la cola está rasgada, la adición se niega, fail closed. Un escritor puede estar obsoleto; no puede escribir desde la obsolescencia.",
+   "fr": "La fourche a été gouvernée, non cachée. Une paire ultérieure, PAIR-000127, a déclaré la branche sur l'enregistrement : ses entrées de fichier, sa base, son décalage stocké, et sa cohérence interne, afin que le vérificateur puisse comptabiliser la branche comme une branche plutôt que de lire la chaîne comme corrompue. Le remède construit à partir de l'incident est le garde de tête : avant tout ajout, l'écrivain vérifie sa tête en cache par rapport aux fichiers de segment. Si la tête de disque est en avance, l'écrivain se resynchronise et ajoute sur la vraie tête. Si les fichiers ont perdu des entrées, ou si la queue est déchirée, l'ajout refuse, fail closed. Un écrivain peut être périmé ; il ne peut pas écrire depuis la périmation.",
+   "it": "La biforcazione è stata governata, non nascosta. Una coppia successiva, PAIR-000127, ha dichiarato il ramo sul record: le sue voci di file, la sua base, il suo offset memorizzato, e la sua coerenza interna, così il verificatore poteva contabilizzare il ramo come ramo invece di leggere la catena come corrotta. Il rimedio costruito dall'incidente è la guardia di testa: prima di qualsiasi aggiunta, lo scrittore controlla la sua testa in cache rispetto ai file di segmento. Se la testa del disco è avanti, lo scrittore si risincronizza e aggiunge sulla testa vera. Se i file hanno perso voci, o la coda è strappata, l'aggiunta rifiuta, fail closed. Uno scrittore può essere obsoleto; non può scrivere dall'obsolescenza.",
+   "nl": "De vork werd bestuurd, niet verborgen. Een later paar, PAIR-000127, verklaarde de tak op het record: haar bestandsinvoeren, haar basis, haar opgeslagen offset, en haar interne consistentie, zodat de verificateur de tak als tak kon verantwoorden in plaats van de keten als corrupt te lezen. De remedie die uit het incident is gebouwd is de kopwacht: vóór elke toevoeging controleert de schrijver zijn gecachete kop tegen de segmentbestanden. Als de schijfkop voorligt, hersynchroniseert de schrijver en voegt toe op de ware kop. Als de bestanden invoeren hebben verloren, of de staart is gescheurd, weigert de toevoeging, fail closed. Een schrijver mag stale zijn; hij mag niet vanuit staleness schrijven.",
+   "ja": "フォークは統治されており、隠されていませんでした。後のペアPAIR-000127は、そのブランチを記録上に宣言しました。そのファイルエントリ、そのベース、その保存されたオフセット、そしてその内部一貫性です。これにより、検証者はチェーンを破損していると読むのではなく、ブランチをブランチとして説明できました。この事件から構築された是正策はヘッドガードです。追加の前に、書き手はキャッシュされたヘッドをセグメントファイルに対して確認します。ディスクヘッドが進んでいる場合、書き手は再同期し、真のヘッドに追加します。ファイルがエントリを失っている場合、あるいは末尾が破れている場合、追加は拒否します。fail closedです。書き手は古くなっていることはあっても、古さから書くことはできません。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "The exhibit is the fork in miniature, the shape the endpoint's own accounting battery builds. Count the members of PAIR-000003, and name the two file entries where the branch's stored indices repeat the true head's.",
+   "mr": "Exhibit mhanje laghu swarupatil fork, endpoint chi swatachi hisaab battery bandhate to aakar. PAIR-000003 che sadasya moja, ani shakheche sathavlele indices kharya head che punha yetat tya don file entries na nav dya.",
+   "es": "La exhibición es la bifurcación en miniatura, la forma que la propia batería de contabilidad del endpoint construye. Cuenta los miembros de PAIR-000003, y nombra las dos entradas de archivo donde los índices almacenados de la rama repiten los de la cabeza verdadera.",
+   "fr": "L'exhibit est la fourche en miniature, la forme que la propre batterie de comptabilité de l'endpoint construit. Comptez les membres de PAIR-000003, et nommez les deux entrées de fichier où les indices stockés de la branche répètent ceux de la vraie tête.",
+   "it": "L'exhibit è la biforcazione in miniatura, la forma che la batteria di contabilità propria dell'endpoint costruisce. Conta i membri di PAIR-000003, e nomina le due voci di file dove gli indici memorizzati del ramo ripetono quelli della testa vera.",
+   "nl": "Het exhibit is de vork in miniatuur, de vorm die de eigen boekhoudbatterij van het endpoint bouwt. Tel de leden van PAIR-000003, en noem de twee bestandsinvoeren waar de opgeslagen indices van de tak die van de ware kop herhalen.",
+   "ja": "展示はミニチュアのフォークであり、エンドポイント自身の会計バッテリーが構築する形です。PAIR-000003のメンバーを数え、ブランチの保存されたインデックスが真のヘッドのものを繰り返す2つのファイルエントリを名指してください。"
+  },
+  {
+   "en": "True head: entries 1 to 6, stored 1 to 6, pairs PAIR-000001, PAIR-000002, PAIR-000003 (entries 5 and 6). The stale branch, appended from the head as of entry 4: entry 7, stored 5: PAIR-000003, first member, again entry 8, stored 6: PAIR-000003, second member, again entry 9, stored 7: PAIR-000004, first member entry 10, stored 8: PAIR-000004, second member",
+   "mr": "True head: entries 1 to 6, stored 1 to 6, pairs PAIR-000001, PAIR-000002, PAIR-000003 (entries 5 and 6). The stale branch, appended from the head as of entry 4: entry 7, stored 5: PAIR-000003, first member, again entry 8, stored 6: PAIR-000003, second member, again entry 9, stored 7: PAIR-000004, first member entry 10, stored 8: PAIR-000004, second member",
+   "es": "True head: entries 1 to 6, stored 1 to 6, pairs PAIR-000001, PAIR-000002, PAIR-000003 (entries 5 and 6). The stale branch, appended from the head as of entry 4: entry 7, stored 5: PAIR-000003, first member, again entry 8, stored 6: PAIR-000003, second member, again entry 9, stored 7: PAIR-000004, first member entry 10, stored 8: PAIR-000004, second member",
+   "fr": "True head: entries 1 to 6, stored 1 to 6, pairs PAIR-000001, PAIR-000002, PAIR-000003 (entries 5 and 6). The stale branch, appended from the head as of entry 4: entry 7, stored 5: PAIR-000003, first member, again entry 8, stored 6: PAIR-000003, second member, again entry 9, stored 7: PAIR-000004, first member entry 10, stored 8: PAIR-000004, second member",
+   "it": "True head: entries 1 to 6, stored 1 to 6, pairs PAIR-000001, PAIR-000002, PAIR-000003 (entries 5 and 6). The stale branch, appended from the head as of entry 4: entry 7, stored 5: PAIR-000003, first member, again entry 8, stored 6: PAIR-000003, second member, again entry 9, stored 7: PAIR-000004, first member entry 10, stored 8: PAIR-000004, second member",
+   "nl": "True head: entries 1 to 6, stored 1 to 6, pairs PAIR-000001, PAIR-000002, PAIR-000003 (entries 5 and 6). The stale branch, appended from the head as of entry 4: entry 7, stored 5: PAIR-000003, first member, again entry 8, stored 6: PAIR-000003, second member, again entry 9, stored 7: PAIR-000004, first member entry 10, stored 8: PAIR-000004, second member",
+   "ja": "True head: entries 1 to 6, stored 1 to 6, pairs PAIR-000001, PAIR-000002, PAIR-000003 (entries 5 and 6). The stale branch, appended from the head as of entry 4: entry 7, stored 5: PAIR-000003, first member, again entry 8, stored 6: PAIR-000003, second member, again entry 9, stored 7: PAIR-000004, first member entry 10, stored 8: PAIR-000004, second member"
+  },
+  {
+   "en": "PAIR-000003 has four members: two on the true head and two on the branch, which the replay reads as a pair unmatched. The repetition stands at entries 7 and 8, whose stored indices 5 and 6 are the true head's last two, written again from the stale cache. The pair id was not stolen; it was minted twice, by two heads that each believed they were the chain.",
+   "mr": "PAIR-000003 la chaar sadasya aahet: don kharya head var ani don shakhevar, je replay julanari jodi nahi mhanun vachate. Punaravrutti entries 7 ani 8 var ubhi aahe, jyanche sathavlele indices 5 ani 6 kharya head che shevatchi don aahet, stale cache varun punha lihilele. Pair id chorlela navhata; to donada mint kelela hota, don heads kadun jya pratyekala vatat hote ki te chain aahet.",
+   "es": "PAIR-000003 tiene cuatro miembros: dos en la cabeza verdadera y dos en la rama, que la reproducción lee como un par sin pareja. La repetición está en las entradas 7 y 8, cuyos índices almacenados 5 y 6 son los dos últimos de la cabeza verdadera, escritos de nuevo desde la caché obsoleta. El id del par no fue robado; fue acuñado dos veces, por dos cabezas que cada una creía ser la cadena.",
+   "fr": "PAIR-000003 a quatre membres : deux sur la vraie tête et deux sur la branche, que le rejeu lit comme une paire sans correspondance. La répétition se tient aux entrées 7 et 8, dont les indices stockés 5 et 6 sont les deux derniers de la vraie tête, écrits de nouveau depuis le cache périmé. L'identifiant de la paire n'a pas été volé ; il a été frappé deux fois, par deux têtes qui croyaient chacune être la chaîne.",
+   "it": "PAIR-000003 ha quattro membri: due sulla testa vera e due sul ramo, che il replay legge come una coppia senza corrispondenza. La ripetizione sta alle voci 7 e 8, i cui indici memorizzati 5 e 6 sono gli ultimi due della testa vera, scritti di nuovo dalla cache obsoleta. L'id della coppia non è stato rubato; è stato coniato due volte, da due teste che ciascuna credeva di essere la catena.",
+   "nl": "PAIR-000003 heeft vier leden: twee op de ware kop en twee op de tak, die de herspeling leest als een paar zonder match. De herhaling staat bij invoeren 7 en 8, waarvan de opgeslagen indices 5 en 6 de laatste twee van de ware kop zijn, opnieuw geschreven uit de stale cache. Het paar-id werd niet gestolen; het werd tweemaal gemunt, door twee koppen die elk geloofden dat zij de keten waren.",
+   "ja": "PAIR-000003には4つのメンバーがあります。真のヘッドに2つ、ブランチに2つであり、リプレイはこれを一致しないペアとして読みます。繰り返しはエントリ7と8に立っており、その保存されたインデックス5と6は真のヘッドの最後の2つであり、古いキャッシュから再び書かれたものです。ペアidは盗まれたのではありません。それは2回鋳造されました。それぞれが自分こそチェーンであると信じていた2つのヘッドによってです。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "At this integration the pair is the branch declaration and the verifier's accounting. The writer's side declares the branch's exact shape on the record; the verifier's side checks the declaration against the bytes and accounts only what the declaration names truly. A fork that is declared can be governed. A fork that is not declared is indistinguishable from corruption, and is treated as such.",
+   "mr": "Ya integration var jodi mhanje shakhechi ghoshana ani verifier cha hisaab. Lekhakachi bajoo shakhecha nemka aakar record var ghoshit karte; verifier chi bajoo ghoshana bytes viruddha tapasate ani ghoshana kharepane nav dete fakt tech hisaab karte. Ghoshit kelela fork shasit karata yeto. Ghoshit na kelela fork bhrashtachara pasun vegla karata yet nahi, ani tasech vagavala jato.",
+   "es": "En esta integración el par es la declaración de la rama y la contabilidad del verificador. El lado del escritor declara la forma exacta de la rama en el registro; el lado del verificador comprueba la declaración contra los bytes y contabiliza solo lo que la declaración nombra verdaderamente. Una bifurcación declarada puede gobernarse. Una bifurcación no declarada es indistinguible de la corrupción, y se trata como tal.",
+   "fr": "À cette intégration, la paire est la déclaration de la branche et la comptabilité du vérificateur. Le côté de l'écrivain déclare la forme exacte de la branche sur l'enregistrement ; le côté du vérificateur vérifie la déclaration par rapport aux octets et ne comptabilise que ce que la déclaration nomme véritablement. Une fourche déclarée peut être gouvernée. Une fourche non déclarée est indiscernable de la corruption, et est traitée comme telle.",
+   "it": "A questa integrazione la coppia è la dichiarazione del ramo e la contabilità del verificatore. Il lato dello scrittore dichiara la forma esatta del ramo sul record; il lato del verificatore controlla la dichiarazione rispetto ai byte e contabilizza solo ciò che la dichiarazione nomina veramente. Una biforcazione dichiarata può essere governata. Una biforcazione non dichiarata è indistinguibile dalla corruzione, e viene trattata come tale.",
+   "nl": "Bij deze integratie is het paar de verklaring van de tak en de boekhouding van de verificateur. De kant van de schrijver verklaart de exacte vorm van de tak op het record; de kant van de verificateur controleert de verklaring tegen de bytes en verantwoordt alleen wat de verklaring waarlijk noemt. Een verklaarde vork kan worden bestuurd. Een niet-verklaarde vork is niet te onderscheiden van corruptie, en wordt als zodanig behandeld.",
+   "ja": "この統合では、ペアはブランチの宣言と検証者の会計です。書き手側は、ブランチの正確な形を記録上に宣言します。検証者側は、その宣言をバイトに対して確認し、宣言が真に名指すものだけを説明します。宣言されたフォークは統治できます。宣言されていないフォークは破損と区別できず、そのように扱われます。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: that a chain can fork, declare its fork, and continue under a guard that makes the same fork impossible to write twice. What it does not prove: that the branch's contents were wrong. Both branches carried real acts; the fork was a defect of position, not of substance, and the record keeps both, accounted, rather than pretending one away.",
+   "mr": "Te kay siddha karta: ki chain fork hou shakate, ticha fork ghoshit karu shakate, ani asha guard khali pudhe jau shakate jo toch fork donada lihine ashakya karato. Te kay siddha karat nahi: ki shakhechi samagri chukichi hoti. Donhi shakha kharya kruti vahat hotya; fork sthiticha dosh hota, padarthacha nahi, ani record donhi hisaab kelele thevato, ekala nasalyache bhasavnya peksha.",
+   "es": "Lo que prueba: que una cadena puede bifurcarse, declarar su bifurcación, y continuar bajo una guarda que hace imposible escribir la misma bifurcación dos veces. Lo que no prueba: que el contenido de la rama fuera erróneo. Ambas ramas llevaron actos reales; la bifurcación fue un defecto de posición, no de sustancia, y el registro guarda ambas, contabilizadas, en lugar de fingir que una no existe.",
+   "fr": "Ce qu'elle prouve : qu'une chaîne peut fourcher, déclarer sa fourche, et continuer sous un garde qui rend la même fourche impossible à écrire deux fois. Ce qu'elle ne prouve pas : que le contenu de la branche était faux. Les deux branches portaient des actes réels ; la fourche était un défaut de position, pas de substance, et l'enregistrement garde les deux, comptabilisées, plutôt que de prétendre que l'une n'existe pas.",
+   "it": "Cosa prova: che una catena può biforcarsi, dichiarare la sua biforcazione, e continuare sotto una guardia che rende la stessa biforcazione impossibile da scrivere due volte. Cosa non prova: che il contenuto del ramo fosse sbagliato. Entrambi i rami portavano atti reali; la biforcazione era un difetto di posizione, non di sostanza, e il record tiene entrambi, contabilizzati, invece di fingere che uno non esista.",
+   "nl": "Wat het bewijst: dat een keten kan vorken, haar vork kan verklaren, en kan doorgaan onder een wacht die het onmogelijk maakt dezelfde vork tweemaal te schrijven. Wat het niet bewijst: dat de inhoud van de tak verkeerd was. Beide takken droegen echte handelingen; de vork was een defect van positie, niet van substantie, en het record houdt beide, verantwoord, in plaats van te doen alsof er één niet bestaat.",
+   "ja": "証明すること：チェーンはフォークし、そのフォークを宣言し、同じフォークを二度書くことを不可能にするガードの下で続くことができること。証明しないこと：ブランチの内容が間違っていたこと。両方のブランチが実際の行為を運んでいました。フォークは実体の欠陥ではなく位置の欠陥であり、記録は、片方を存在しないかのように装うのではなく、両方を説明されたものとして保持します。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

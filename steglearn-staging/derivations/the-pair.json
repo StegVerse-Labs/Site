@@ -1,0 +1,306 @@
+{
+ "page": "the-pair",
+ "title": "The Pair: StegLearn",
+ "form": "lesson",
+ "line": "derivations",
+ "derivation": 2,
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "Derivation 2: The Pair",
+   "mr": "Derivation 2: Pair",
+   "es": "Derivación 2: El par",
+   "fr": "Dérivation 2 : La paire",
+   "it": "Derivazione 2: La coppia",
+   "nl": "Afleiding 2: Het paar",
+   "ja": "導出 2: ペア"
+  },
+  {
+   "en": "A StegLearn lesson, from the StegVerse record",
+   "mr": "StegVerse record madhun ek StegLearn Paath",
+   "es": "Una lección de StegLearn, del registro de StegVerse",
+   "fr": "Une leçon StegLearn, tirée de l’enregistrement StegVerse",
+   "it": "Una lezione StegLearn, dal record di StegVerse",
+   "nl": "Een StegLearn-les, uit het StegVerse-record",
+   "ja": "StegVerse レコードからの StegLearn レッスン"
+  },
+  {
+   "en": "Two states within a vicinity can observe: one way, or both ways at once. That observation, carried on the hop between them, is where reflection is born. This lesson builds the pair: two perspectives on the same two states, which must agree, not as a check performed on the pair but because agreement is what makes it a pair at all. It then adds the witness, whose non-deterministic observation is what lets a binding mean anything outside the two states.",
+   "mr": "Ek vicinity madhil don state pahu shaktat: ek dishene, kinva donhi dishene ekach veli. Te observation, tyanchyamadhe asalelya hop var vahilele, mhanje jithe reflection janmala yete. Ha Paath pair bandhato: tyach don state var don drushtikon, je julalech pahijet, pair var keleli tapasani mhanun nahi tar julane mhanjech te pair banavate mhanun. Mag to sakshidar jodto, jyache non-deterministic observation don state chyabaher bandhanala kahi arth yeu dete.",
+   "es": "Dos estados dentro de una vecindad pueden observar: en un sentido, o en ambos sentidos a la vez. Esa observación, llevada en el salto entre ellos, es donde nace la reflexión. Esta lección construye el par: dos perspectivas sobre los mismos dos estados, que deben coincidir, no como una verificación realizada sobre el par, sino porque la coincidencia es lo que lo convierte en un par. Luego añade el testigo, cuya observación no determinista es lo que permite que una unión signifique algo fuera de los dos estados.",
+   "fr": "Deux états au sein d’un voisinage peuvent observer : dans un sens, ou dans les deux sens à la fois. Cette observation, portée sur le saut entre eux, est là où naît la réflexion. Cette leçon construit la paire : deux perspectives sur les deux mêmes états, qui doivent s’accorder, non comme une vérification effectuée sur la paire, mais parce que l’accord est ce qui en fait une paire. Elle ajoute ensuite le témoin, dont l’observation non déterministe est ce qui permet à une liaison de signifier quelque chose en dehors des deux états.",
+   "it": "Due stati all’interno di una vicinanza possono osservare: in un senso, o in entrambi i sensi contemporaneamente. Quell’osservazione, portata sul salto tra di loro, è dove nasce la riflessione. Questa lezione costruisce la coppia: due prospettive sugli stessi due stati, che devono coincidere, non come un controllo eseguito sulla coppia, ma perché la coincidenza è ciò che la rende una coppia. Aggiunge poi il testimone, la cui osservazione non deterministica è ciò che permette a un legame di significare qualcosa al di fuori dei due stati.",
+   "nl": "Twee toestanden binnen een nabijheid kunnen waarnemen: in één richting, of in beide richtingen tegelijk. Die waarneming, gedragen op de hop tussen hen, is waar reflectie wordt geboren. Deze les bouwt het paar: twee perspectieven op dezelfde twee toestanden, die moeten overeenkomen, niet als een controle die op het paar wordt uitgevoerd, maar omdat overeenstemming is wat het tot een paar maakt. Vervolgens voegt zij de getuige toe, wiens niet-deterministische waarneming is wat een binding iets laat betekenen buiten de twee toestanden.",
+   "ja": "近傍の中にある二つの状態は観察できます。一方向に、あるいは両方向に同時に。その観察は、それらの間のホップで運ばれ、内省が生まれる場所です。このレッスンはペアを構築します。同じ二つの状態に対する二つの視点であり、それらは一致しなければなりません。ペアに対して行われる確認としてではなく、一致こそがそれをペアにするからです。次に証人を加えます。その非決定的な観察こそが、結合が二つの状態の外部で何か意味を持つことを可能にします。"
+  },
+  {
+   "en": "Source of record: the elemental derivation recorded 2026-12-05 (the principal's derivation, worked in conversation from a single drawing made about two years earlier). The drawing is the principal's and is not reproduced here.",
+   "mr": "Record cha source: 2026-12-05 roji nondavleli elemental derivation (principal yanchi derivation, sumare don varshanpurvi kadhlelya ekach drawing varun sambhashanat kaam keleli). Drawing principal yanche aahe ani te ithe punha dilele nahi.",
+   "es": "Fuente de registro: la derivación elemental registrada el 2026-12-05 (la derivación del principal, trabajada en conversación a partir de un único dibujo realizado hace unos dos años). El dibujo es del principal y no se reproduce aquí.",
+   "fr": "Source de l’enregistrement : la dérivation élémentaire enregistrée le 2026-12-05 (la dérivation du principal, travaillée en conversation à partir d’un seul dessin réalisé il y a environ deux ans). Le dessin est celui du principal et n’est pas reproduit ici.",
+   "it": "Fonte del record: la derivazione elementare registrata il 2026-12-05 (la derivazione del principal, elaborata in conversazione a partire da un unico disegno realizzato circa due anni prima). Il disegno è del principal e non è riprodotto qui.",
+   "nl": "Bron van het record: de elementaire afleiding vastgelegd op 2026-12-05 (de afleiding van de principal, in gesprek uitgewerkt aan de hand van één tekening die ongeveer twee jaar eerder is gemaakt). De tekening is van de principal en wordt hier niet weergegeven.",
+   "ja": "レコードの出典: 2026-12-05 に記録された基本導出（principal の導出であり、約二年前に描かれた一枚の図から会話の中で展開されたもの）。その図は principal のものであり、ここには再掲しません。"
+  },
+  {
+   "en": "Vicinity and the hop",
+   "mr": "Vicinity ani hop",
+   "es": "Vecindad y el salto",
+   "fr": "Voisinage et le saut",
+   "it": "Vicinanza e il salto",
+   "nl": "Nabijheid en de hop",
+   "ja": "近傍とホップ"
+  },
+  {
+   "en": "Place A and B within one vicinity, near enough, in the gravity-like sense of the derivation, for each to be affected by the other. Observation travels on the hop: A observes B (the hop A to B), and B observes A (the hop B to A). A one-way observation is a reading. Two one-way observations, one in each direction, are the material of a pair, but they are not the pair yet.",
+   "mr": "A ani B ekach vicinity madhe theva, derivation chya gravity-sarkhya arthane, ekamekavar parinaam hoil itke jawal. Observation hop var pravas karte: A B la pahato (hop A pasun B kade), ani B A la pahato (hop B pasun A kade). Ek-disheche observation mhanje vachan. Don ek-dishechi observation, pratyek dishene ek, mhanje pair cha sahitya, pan te ajun pair nahi.",
+   "es": "Coloca A y B dentro de una misma vecindad, lo bastante cerca, en el sentido parecido a la gravedad de la derivación, para que cada uno se vea afectado por el otro. La observación viaja en el salto: A observa a B (el salto de A a B), y B observa a A (el salto de B a A). Una observación en un solo sentido es una lectura. Dos observaciones en un solo sentido, una en cada dirección, son el material de un par, pero todavía no son el par.",
+   "fr": "Place A et B au sein d’un même voisinage, assez près, au sens proche de la gravité de la dérivation, pour que chacun soit affecté par l’autre. L’observation voyage sur le saut : A observe B (le saut de A vers B), et B observe A (le saut de B vers A). Une observation à sens unique est une lecture. Deux observations à sens unique, une dans chaque direction, sont le matériau d’une paire, mais elles ne sont pas encore la paire.",
+   "it": "Colloca A e B all’interno di una stessa vicinanza, abbastanza vicini, nel senso simile alla gravità della derivazione, perché ciascuno sia influenzato dall’altro. L’osservazione viaggia sul salto: A osserva B (il salto da A a B), e B osserva A (il salto da B a A). Un’osservazione a senso unico è una lettura. Due osservazioni a senso unico, una in ciascuna direzione, sono il materiale di una coppia, ma non sono ancora la coppia.",
+   "nl": "Plaats A en B binnen één nabijheid, dicht genoeg bij elkaar, in de op zwaartekracht lijkende zin van de afleiding, zodat elk door de ander wordt beïnvloed. Waarneming reist op de hop: A neemt B waar (de hop van A naar B), en B neemt A waar (de hop van B naar A). Een waarneming in één richting is een aflezing. Twee waarnemingen in één richting, één in elke richting, zijn het materiaal van een paar, maar ze zijn nog niet het paar.",
+   "ja": "A と B を一つの近傍の中に置きます。導出における重力のような意味で、互いに影響し合うほど十分に近くに。観察はホップを移動します。A が B を観察し（A から B へのホップ）、B が A を観察します（B から A へのホップ）。一方向の観察は読み取りです。各方向に一つずつ、二つの一方向の観察はペアの材料ですが、まだペアではありません。"
+  },
+  {
+   "en": "Each observer derives the joint state from its own position: A derives {A PRESENT, B PRESENT}; B derives the same vector from the other side. THE PAIR is the state transitions and the observation, and the two perspectives must agree. Read that as constitutive, not procedural: if the two derived vectors differ, there is no pair, whatever either side recorded. Agreement is not a check run on a pair that already exists; it is the condition under which a pair exists.",
+   "mr": "Pratyek observer tyachya swatachya sthanavarun joint state derive karto: A {A PRESENT, B PRESENT} derive karto; B tech vector dusrya bajune derive karto. PAIR mhanje state transition ani observation, ani don drushtikon julalech pahijet. Te prakriyatmak nahi tar ghadanuk mhanun vacha: don derive kelele vector vegle asle tar, konatyahi bajune kahihi nondavle asle tari, pair naste. Julane mhanje aadhipasun astitvat asalelya pair var chalavaleli tapasani nahi; ti ti aut aahe jyakhali pair astitvat yete.",
+   "es": "Cada observador deriva el estado conjunto desde su propia posición: A deriva {A PRESENT, B PRESENT}; B deriva el mismo vector desde el otro lado. EL PAR son las transiciones de estado y la observación, y las dos perspectivas deben coincidir. Léelo como constitutivo, no procedimental: si los dos vectores derivados difieren, no hay par, sea lo que sea lo que cualquiera de los lados haya registrado. La coincidencia no es una verificación realizada sobre un par que ya existe; es la condición bajo la cual existe un par.",
+   "fr": "Chaque observateur dérive l’état conjoint depuis sa propre position : A dérive {A PRESENT, B PRESENT} ; B dérive le même vecteur depuis l’autre côté. LA PAIRE, ce sont les transitions d’état et l’observation, et les deux perspectives doivent s’accorder. Lis cela comme constitutif, non procédural : si les deux vecteurs dérivés diffèrent, il n’y a pas de paire, quoi que l’un ou l’autre côté ait enregistré. L’accord n’est pas une vérification effectuée sur une paire qui existe déjà ; c’est la condition sous laquelle une paire existe.",
+   "it": "Ogni osservatore deriva lo stato congiunto dalla propria posizione: A deriva {A PRESENT, B PRESENT}; B deriva lo stesso vettore dall’altro lato. LA COPPIA sono le transizioni di stato e l’osservazione, e le due prospettive devono coincidere. Leggilo come costitutivo, non procedurale: se i due vettori derivati differiscono, non c’è coppia, qualunque cosa ciascun lato abbia registrato. La coincidenza non è un controllo eseguito su una coppia che esiste già; è la condizione sotto la quale una coppia esiste.",
+   "nl": "Elke waarnemer leidt de gezamenlijke toestand af vanuit zijn eigen positie: A leidt {A PRESENT, B PRESENT} af; B leidt dezelfde vector af vanaf de andere kant. HET PAAR zijn de toestandsovergangen en de waarneming, en de twee perspectieven moeten overeenkomen. Lees dat als constitutief, niet procedureel: als de twee afgeleide vectoren verschillen, is er geen paar, wat beide kanten ook hebben vastgelegd. Overeenstemming is geen controle die wordt uitgevoerd op een paar dat al bestaat; het is de voorwaarde waaronder een paar bestaat.",
+   "ja": "各観察者は自分の位置から結合状態を導出します。A は {A PRESENT, B PRESENT} を導出し、B は反対側から同じベクトルを導出します。ペアとは状態遷移と観察であり、二つの視点は一致しなければなりません。これを手続き的ではなく構成的として読んでください。二つの導出されたベクトルが異なれば、どちらの側が何を記録していても、ペアは存在しません。一致は、すでに存在するペアに対して行われる確認ではありません。それはペアが存在する条件です。"
+  },
+  {
+   "en": "The witness, and why it must be non-deterministic",
+   "mr": "Sakshidar, ani to non-deterministic ka asayala hava",
+   "es": "El testigo, y por qué debe ser no determinista",
+   "fr": "Le témoin, et pourquoi il doit être non déterministe",
+   "it": "Il testimone, e perché deve essere non deterministico",
+   "nl": "De getuige, en waarom hij niet-deterministisch moet zijn",
+   "ja": "証人、そしてなぜそれが非決定的でなければならないのか"
+  },
+  {
+   "en": "A binding between A and B, recorded only by A and B, means nothing outside the two of them: any third party is asked to take the pair's word for the pair. The derivation therefore requires a witness whose observation is non-deterministic, not derivable from the pair's own records, a genuinely separate position from which the binding can be seen. Lesson 3 takes the next step and names what the witness is. Here the construction only shows the shape: the pair's identifier is derived from the two agreeing observations, and the witness's record stands outside that derivation, which is exactly why it can witness.",
+   "mr": "A ani B madhil bandhan, fakt A ani B ne nondavlele, tya donchyabaher kahich arth thevat nahi: konatyahi tisrya pakshala pair chya shabdavarch pair baddal vishvas thevayla sangitle jate. Mhanun derivation la asa sakshidar lagto jyache observation non-deterministic aahe, pair chya swatachya record varun derive karata yet nahi, kharokhar vegle sthan jithun bandhan pahata yeil. Paath 3 pudhche paul ghete ani sakshidar kay aahe te nav dete. Ithe construction fakt aakar dakhavte: pair cha identifier don julnarya observation varun derive hoto, ani sakshidar cha record tya derivation chyabaher ubha rahato, mhanunach to sakshidar banu shakto.",
+   "es": "Una unión entre A y B, registrada solo por A y B, no significa nada fuera de ellos dos: a cualquier tercero se le pide que crea al par sobre el par. La derivación requiere, por tanto, un testigo cuya observación sea no determinista, no derivable de los propios registros del par, una posición genuinamente separada desde la que se pueda ver la unión. La Lección 3 da el siguiente paso y nombra lo que es el testigo. Aquí la construcción solo muestra la forma: el identificador del par se deriva de las dos observaciones coincidentes, y el registro del testigo queda fuera de esa derivación, que es exactamente por lo que puede ser testigo.",
+   "fr": "Une liaison entre A et B, enregistrée seulement par A et B, ne signifie rien en dehors d’eux deux : on demande à tout tiers de croire la paire sur parole à propos de la paire. La dérivation exige donc un témoin dont l’observation est non déterministe, non dérivable des propres enregistrements de la paire, une position véritablement séparée depuis laquelle la liaison peut être vue. La Leçon 3 fait le pas suivant et nomme ce qu’est le témoin. Ici, la construction ne montre que la forme : l’identifiant de la paire est dérivé des deux observations concordantes, et l’enregistrement du témoin se tient en dehors de cette dérivation, ce qui est exactement pourquoi il peut témoigner.",
+   "it": "Un legame tra A e B, registrato solo da A e B, non significa nulla al di fuori di loro due: a qualsiasi terzo viene chiesto di credere alla coppia sulla parola della coppia. La derivazione richiede quindi un testimone la cui osservazione sia non deterministica, non derivabile dai record stessi della coppia, una posizione genuinamente separata da cui il legame possa essere visto. La Lezione 3 fa il passo successivo e nomina che cos’è il testimone. Qui la costruzione mostra solo la forma: l’identificatore della coppia è derivato dalle due osservazioni coincidenti, e il record del testimone sta al di fuori di quella derivazione, ed è esattamente per questo che può testimoniare.",
+   "nl": "Een binding tussen A en B, alleen vastgelegd door A en B, betekent niets buiten hen tweeën: elke derde partij wordt gevraagd het paar op zijn woord over het paar te geloven. De afleiding vereist daarom een getuige wiens waarneming niet-deterministisch is, niet af te leiden uit de eigen records van het paar, een echt afzonderlijke positie van waaruit de binding kan worden gezien. Les 3 zet de volgende stap en benoemt wat de getuige is. Hier toont de constructie alleen de vorm: de identificatie van het paar is afgeleid uit de twee overeenstemmende waarnemingen, en het record van de getuige staat buiten die afleiding, wat precies is waarom het kan getuigen.",
+   "ja": "A と B の間の結合が、A と B によってのみ記録されている場合、その二つの外部では何も意味しません。第三者は、ペアについてのペアの言葉を信じるよう求められます。したがって導出には、その観察が非決定的であり、ペア自身のレコードから導出できず、結合を見ることができる真に独立した位置である証人が必要です。レッスン3では次の段階に進み、証人とは何かを名指します。ここでは構築は形だけを示します。ペアの識別子は一致する二つの観察から導出され、証人のレコードはその導出の外部に立っており、まさにそのために証人となることができます。"
+  },
+  {
+   "en": "The construction",
+   "mr": "Construction",
+   "es": "La construcción",
+   "fr": "La construction",
+   "it": "La costruzione",
+   "nl": "De constructie",
+   "ja": "構築"
+  },
+  {
+   "en": "Construction and check form: Mechanically checked in this page: the page recomputes the pair identifier from the two observation records and tests the two derived vectors for equality. Worked in the open: the one-way case is tabulated by hand from the same records.",
+   "mr": "Construction ani tapasani cha prakar: Ya page var yantrik paddhatine tapaslele: page don observation record varun pair identifier punha mojto ani don derive kelele vector saman aahet ka te tapasto. Ughadpane kaam kelele: ek-dishecha prakar tyach record varun hatane taktyat mandla jato.",
+   "es": "Forma de construcción y verificación: Comprobado mecánicamente en esta página: la página recalcula el identificador del par a partir de los dos registros de observación y comprueba la igualdad de los dos vectores derivados. Trabajado en abierto: el caso de un solo sentido se tabula a mano a partir de los mismos registros.",
+   "fr": "Forme de construction et de vérification : Vérifié mécaniquement sur cette page : la page recalcule l’identifiant de la paire à partir des deux enregistrements d’observation et teste l’égalité des deux vecteurs dérivés. Travaillé au grand jour : le cas à sens unique est tabulé à la main à partir des mêmes enregistrements.",
+   "it": "Forma di costruzione e verifica: Verificato meccanicamente in questa pagina: la pagina ricalcola l’identificatore della coppia dai due record di osservazione e verifica l’uguaglianza dei due vettori derivati. Elaborato in chiaro: il caso a senso unico è tabulato a mano dagli stessi record.",
+   "nl": "Vorm van constructie en controle: Mechanisch gecontroleerd op deze pagina: de pagina berekent de identificatie van het paar opnieuw uit de twee waarnemingsrecords en test de twee afgeleide vectoren op gelijkheid. Openlijk uitgewerkt: het geval in één richting wordt met de hand getabelleerd uit dezelfde records.",
+   "ja": "構築と確認の形式: このページで機械的に確認済み: ページは二つの観察レコードからペア識別子を再計算し、二つの導出されたベクトルが等しいかをテストします。公開で作業: 一方向のケースは同じレコードから手作業で表にまとめられます。"
+  },
+  {
+   "en": "Write observation record A->B: observer A, observed B, and the joint state A derives, {A: PRESENT, B: PRESENT}.",
+   "mr": "Observation record A->B liha: observer A, observed B, ani A derive karato to joint state, {A: PRESENT, B: PRESENT}.",
+   "es": "Escribe el registro de observación A->B: observador A, observado B, y el estado conjunto que A deriva, {A: PRESENT, B: PRESENT}.",
+   "fr": "Écris l’enregistrement d’observation A->B : observateur A, observé B, et l’état conjoint que A dérive, {A : PRESENT, B : PRESENT}.",
+   "it": "Scrivi il record di osservazione A->B: osservatore A, osservato B, e lo stato congiunto che A deriva, {A: PRESENT, B: PRESENT}.",
+   "nl": "Schrijf waarnemingsrecord A->B: waarnemer A, waargenomen B, en de gezamenlijke toestand die A afleidt, {A: PRESENT, B: PRESENT}.",
+   "ja": "観察レコード A->B を書きます: 観察者 A、観察対象 B、そして A が導出する結合状態 {A: PRESENT, B: PRESENT}。"
+  },
+  {
+   "en": "Write observation record B->A from the other position, with the joint state B derives.",
+   "mr": "Dusrya sthanavarun observation record B->A liha, B derive karato tya joint state sah.",
+   "es": "Escribe el registro de observación B->A desde la otra posición, con el estado conjunto que B deriva.",
+   "fr": "Écris l’enregistrement d’observation B->A depuis l’autre position, avec l’état conjoint que B dérive.",
+   "it": "Scrivi il record di osservazione B->A dall’altra posizione, con lo stato congiunto che B deriva.",
+   "nl": "Schrijf waarnemingsrecord B->A vanuit de andere positie, met de gezamenlijke toestand die B afleidt.",
+   "ja": "もう一方の位置から観察レコード B->A を書き、B が導出する結合状態を添えます。"
+  },
+  {
+   "en": "Compare the two derived vectors. In this construction they are equal, so the pair exists; had they differed, the construction would stop here, with no pair, by definition.",
+   "mr": "Don derive kelelya vector chi tulana kara. Ya construction madhe te saman aahet, mhanun pair astitvat aahe; te vegle asle asate tar, construction ithech thambli asati, vyakhyenusar pair naste.",
+   "es": "Compara los dos vectores derivados. En esta construcción son iguales, así que el par existe; si hubieran diferido, la construcción se habría detenido aquí, sin par, por definición.",
+   "fr": "Compare les deux vecteurs dérivés. Dans cette construction, ils sont égaux, donc la paire existe ; s’ils avaient différé, la construction se serait arrêtée ici, sans paire, par définition.",
+   "it": "Confronta i due vettori derivati. In questa costruzione sono uguali, quindi la coppia esiste; se fossero stati diversi, la costruzione si sarebbe fermata qui, senza coppia, per definizione.",
+   "nl": "Vergelijk de twee afgeleide vectoren. In deze constructie zijn ze gelijk, dus het paar bestaat; als ze hadden verschild, zou de constructie hier zijn gestopt, zonder paar, per definitie.",
+   "ja": "二つの導出されたベクトルを比較します。この構築ではそれらは等しいため、ペアが存在します。異なっていた場合、構築はここで止まり、定義によりペアは存在しません。"
+  },
+  {
+   "en": "Derive the pair identifier: the first 16 hexadecimal characters of the SHA-256 of the canonical pair record holding both observations.",
+   "mr": "Pair identifier derive kara: donhi observation asalelya canonical pair record chya SHA-256 che pahile 16 hexadecimal akshar.",
+   "es": "Deriva el identificador del par: los primeros 16 caracteres hexadecimales del SHA-256 del registro canónico del par que contiene ambas observaciones.",
+   "fr": "Dérive l’identifiant de la paire : les 16 premiers caractères hexadécimaux du SHA-256 de l’enregistrement canonique de la paire contenant les deux observations.",
+   "it": "Deriva l’identificatore della coppia: i primi 16 caratteri esadecimali dello SHA-256 del record canonico della coppia che contiene entrambe le osservazioni.",
+   "nl": "Leid de identificatie van het paar af: de eerste 16 hexadecimale tekens van de SHA-256 van het canonieke paarrecord dat beide waarnemingen bevat.",
+   "ja": "ペア識別子を導出します: 両方の観察を含む正規ペアレコードの SHA-256 の最初の16文字（ヘキサデシマル）です。"
+  },
+  {
+   "en": "One-way case: remove the B->A hop. Count what remains: one reading, zero pairs. Observation one way is not a pair, however accurate the reading.",
+   "mr": "Ek-dishecha prakar: B->A hop kadha. Kay urte te moja: ek vachan, shunya pair. Ek dishene observation mhanje pair nahi, vachan kitihi achook asle tari.",
+   "es": "Caso de un solo sentido: elimina el salto B->A. Cuenta lo que queda: una lectura, cero pares. La observación en un sentido no es un par, por precisa que sea la lectura.",
+   "fr": "Cas à sens unique : retire le saut B->A. Compte ce qui reste : une lecture, zéro paire. L’observation à sens unique n’est pas une paire, aussi précise que soit la lecture.",
+   "it": "Caso a senso unico: rimuovi il salto B->A. Conta ciò che resta: una lettura, zero coppie. L’osservazione a senso unico non è una coppia, per quanto accurata sia la lettura.",
+   "nl": "Geval in één richting: verwijder de hop B->A. Tel wat overblijft: één aflezing, nul paren. Waarneming in één richting is geen paar, hoe nauwkeurig de aflezing ook is.",
+   "ja": "一方向のケース: B->A ホップを取り除きます。残るものを数えます。読み取り一つ、ペアゼロ。読み取りがどれほど正確でも、一方向の観察はペアではありません。"
+  },
+  {
+   "en": "A->B: {\"derived\":{\"A\":\"PRESENT\",\"B\":\"PRESENT\"},\"hop\":\"A->B\",\"observed\":\"B\",\"observer\":\"A\"}\nB->A: {\"derived\":{\"A\":\"PRESENT\",\"B\":\"PRESENT\"},\"hop\":\"B->A\",\"observed\":\"A\",\"observer\":\"B\"}\nDerived vectors equal: true\nPair identifier: a924e7180d2f5a1c\nHops both ways: 2, pair formed: yes. Hops one way: 1, pair formed: no.",
+   "mr": "A->B: {\"derived\":{\"A\":\"PRESENT\",\"B\":\"PRESENT\"},\"hop\":\"A->B\",\"observed\":\"B\",\"observer\":\"A\"}\nB->A: {\"derived\":{\"A\":\"PRESENT\",\"B\":\"PRESENT\"},\"hop\":\"B->A\",\"observed\":\"A\",\"observer\":\"B\"}\nDerived vectors saman: true\nPair identifier: a924e7180d2f5a1c\nDonhi dishanne hops: 2, pair banla: hoy. Ekach dishene hops: 1, pair banla: nahi.",
+   "es": "A->B: {\"derived\":{\"A\":\"PRESENT\",\"B\":\"PRESENT\"},\"hop\":\"A->B\",\"observed\":\"B\",\"observer\":\"A\"}\nB->A: {\"derived\":{\"A\":\"PRESENT\",\"B\":\"PRESENT\"},\"hop\":\"B->A\",\"observed\":\"A\",\"observer\":\"B\"}\nVectores derivados iguales: true\nIdentificador del par: a924e7180d2f5a1c\nSaltos en ambos sentidos: 2, par formado: sí. Saltos en un sentido: 1, par formado: no.",
+   "fr": "A->B: {\"derived\":{\"A\":\"PRESENT\",\"B\":\"PRESENT\"},\"hop\":\"A->B\",\"observed\":\"B\",\"observer\":\"A\"}\nB->A: {\"derived\":{\"A\":\"PRESENT\",\"B\":\"PRESENT\"},\"hop\":\"B->A\",\"observed\":\"A\",\"observer\":\"B\"}\nVecteurs dérivés égaux : true\nIdentifiant de la paire : a924e7180d2f5a1c\nSauts dans les deux sens : 2, paire formée : oui. Sauts dans un sens : 1, paire formée : non.",
+   "it": "A->B: {\"derived\":{\"A\":\"PRESENT\",\"B\":\"PRESENT\"},\"hop\":\"A->B\",\"observed\":\"B\",\"observer\":\"A\"}\nB->A: {\"derived\":{\"A\":\"PRESENT\",\"B\":\"PRESENT\"},\"hop\":\"B->A\",\"observed\":\"A\",\"observer\":\"B\"}\nVettori derivati uguali: true\nIdentificatore della coppia: a924e7180d2f5a1c\nSalti in entrambi i sensi: 2, coppia formata: sì. Salti in un senso: 1, coppia formata: no.",
+   "nl": "A->B: {\"derived\":{\"A\":\"PRESENT\",\"B\":\"PRESENT\"},\"hop\":\"A->B\",\"observed\":\"B\",\"observer\":\"A\"}\nB->A: {\"derived\":{\"A\":\"PRESENT\",\"B\":\"PRESENT\"},\"hop\":\"B->A\",\"observed\":\"A\",\"observer\":\"B\"}\nAfgeleide vectoren gelijk: true\nIdentificatie van het paar: a924e7180d2f5a1c\nHops in beide richtingen: 2, paar gevormd: ja. Hops in één richting: 1, paar gevormd: nee.",
+   "ja": "A->B: {\"derived\":{\"A\":\"PRESENT\",\"B\":\"PRESENT\"},\"hop\":\"A->B\",\"observed\":\"B\",\"observer\":\"A\"}\nB->A: {\"derived\":{\"A\":\"PRESENT\",\"B\":\"PRESENT\"},\"hop\":\"B->A\",\"observed\":\"A\",\"observer\":\"B\"}\n導出されたベクトルは等しい：true\nペアの識別子：a924e7180d2f5a1c\n双方向のホップ：2、ペア成立：はい。一方向のホップ：1、ペア成立：いいえ。"
+  },
+  {
+   "en": "Run the check",
+   "mr": "Tapasani chalva",
+   "es": "Ejecuta la verificación",
+   "fr": "Lance la vérification",
+   "it": "Esegui la verifica",
+   "nl": "Voer de controle uit",
+   "ja": "確認を実行"
+  },
+  {
+   "en": "If the recompute ever disagrees with the exhibit, the exhibit is wrong and the recompute is the finding: report the mismatch with the lesson number.",
+   "mr": "Punha mojlele kadhi exhibit sobat julale nahi tar, exhibit chukiche aahe ani punha mojlele hech shodh aahe: Paath kramankasah visangati kalva.",
+   "es": "Si el recálculo alguna vez no coincide con la exhibición, la exhibición está mal y el recálculo es el hallazgo: informa la discrepancia con el número de la lección.",
+   "fr": "Si le recalcul ne correspond jamais à la pièce présentée, c’est la pièce qui est fausse et le recalcul qui est le constat : signale l’écart avec le numéro de la leçon.",
+   "it": "Se il ricalcolo non coincide mai con l’esibizione, l’esibizione è sbagliata e il ricalcolo è il risultato: segnala la discrepanza con il numero della lezione.",
+   "nl": "Als de herberekening ooit niet overeenkomt met het exhibit, is het exhibit fout en is de herberekening de bevinding: meld de afwijking met het lesnummer.",
+   "ja": "再計算が展示と一致しないことがあれば、展示が誤りであり、再計算が所見です。レッスン番号とともに不一致を報告してください。"
+  },
+  {
+   "en": "What this lesson proves",
+   "mr": "Ha Paath kay siddha karto",
+   "es": "Lo que esta lección demuestra",
+   "fr": "Ce que cette leçon prouve",
+   "it": "Che cosa dimostra questa lezione",
+   "nl": "Wat deze les bewijst",
+   "ja": "このレッスンが証明すること"
+  },
+  {
+   "en": "That agreement of two independently derived perspectives can be constitutive: the construction forms a pair exactly when the vectors agree, and no pair otherwise.",
+   "mr": "Don swatantrapane derive kelelya drushtikonanche julane ghadanuk asu shakate: vector julatat tevach construction pair banavate, ani nahitar pair banat nahi.",
+   "es": "Que la coincidencia de dos perspectivas derivadas independientemente puede ser constitutiva: la construcción forma un par exactamente cuando los vectores coinciden, y ningún par en caso contrario.",
+   "fr": "Que l’accord de deux perspectives dérivées indépendamment peut être constitutif : la construction forme une paire exactement lorsque les vecteurs s’accordent, et aucune paire sinon.",
+   "it": "Che la coincidenza di due prospettive derivate indipendentemente può essere costitutiva: la costruzione forma una coppia esattamente quando i vettori coincidono, e nessuna coppia altrimenti.",
+   "nl": "Dat overeenstemming van twee onafhankelijk afgeleide perspectieven constitutief kan zijn: de constructie vormt een paar precies wanneer de vectoren overeenkomen, en anders geen paar.",
+   "ja": "独立に導出された二つの視点の一致が構成的であり得ること。構築はベクトルが一致するときにちょうどペアを形成し、そうでなければペアを形成しません。"
+  },
+  {
+   "en": "That a pair identifier can be derived from the two agreeing observations alone, while a witness record stands outside that derivation.",
+   "mr": "Pair identifier fakt don julnarya observation varun derive karata yeto, tarr sakshidar cha record tya derivation chyabaher ubha rahato.",
+   "es": "Que un identificador de par puede derivarse solo de las dos observaciones coincidentes, mientras un registro de testigo queda fuera de esa derivación.",
+   "fr": "Qu’un identifiant de paire peut être dérivé des deux seules observations concordantes, tandis qu’un enregistrement de témoin se tient en dehors de cette dérivation.",
+   "it": "Che un identificatore di coppia può essere derivato dalle due sole osservazioni coincidenti, mentre un record di testimone sta al di fuori di quella derivazione.",
+   "nl": "Dat een paaridentificatie alleen uit de twee overeenstemmende waarnemingen kan worden afgeleid, terwijl een getuigenrecord buiten die afleiding staat.",
+   "ja": "ペア識別子は一致する二つの観察のみから導出でき、証人のレコードはその導出の外部にあること。"
+  },
+  {
+   "en": "What this lesson does not prove",
+   "mr": "Ha Paath kay siddha karat nahi",
+   "es": "Lo que esta lección no demuestra",
+   "fr": "Ce que cette leçon ne prouve pas",
+   "it": "Che cosa questa lezione non dimostra",
+   "nl": "Wat deze les niet bewijst",
+   "ja": "このレッスンが証明しないこと"
+  },
+  {
+   "en": "That agreement makes misrepresentation impossible. The derivation's claim is narrower, that pairing makes misrepresentation unlikely, because a false record must now agree from two positions.",
+   "mr": "Julane mule chukiche sadarikaran ashakya hote. Derivation cha dava arund aahe, pair banavlyane chukiche sadarikaran ashakya nahi tar asambhavya hote, karan khotya record la aata don sthananvarun julave lagte.",
+   "es": "Que la coincidencia hace imposible la tergiversación. La afirmación de la derivación es más estrecha, que el emparejamiento hace improbable la tergiversación, porque un registro falso ahora debe coincidir desde dos posiciones.",
+   "fr": "Que l’accord rend la fausse représentation impossible. L’affirmation de la dérivation est plus étroite, que l’appariement rend la fausse représentation improbable, parce qu’un faux enregistrement doit désormais s’accorder depuis deux positions.",
+   "it": "Che la coincidenza renda impossibile la falsa rappresentazione. L’affermazione della derivazione è più ristretta, che l’accoppiamento renda improbabile la falsa rappresentazione, perché un record falso deve ora coincidere da due posizioni.",
+   "nl": "Dat overeenstemming verkeerde voorstelling onmogelijk maakt. De bewering van de afleiding is enger, dat paren verkeerde voorstelling onwaarschijnlijk maakt, omdat een vals record nu vanuit twee posities moet overeenkomen.",
+   "ja": "一致が虚偽表示を不可能にすること。導出の主張はより狭く、ペアリングは虚偽表示を起こりにくくするというものです。偽のレコードは今や二つの位置から一致しなければならないからです。"
+  },
+  {
+   "en": "Anything about a witness whose observation is deterministic or derived from the pair. Such a witness adds no outside position, and the binding still means nothing outside the two states.",
+   "mr": "Jyache observation deterministic aahe kinva pair varun derive kelele aahe asha sakshidar baddal kahihi. Asa sakshidar baherche sthan jodat nahi, ani bandhan don state chyabaher ajunhi kahich arth thevat nahi.",
+   "es": "Nada sobre un testigo cuya observación sea determinista o derivada del par. Tal testigo no añade ninguna posición exterior, y la unión sigue sin significar nada fuera de los dos estados.",
+   "fr": "Rien sur un témoin dont l’observation est déterministe ou dérivée de la paire. Un tel témoin n’ajoute aucune position extérieure, et la liaison ne signifie toujours rien en dehors des deux états.",
+   "it": "Nulla su un testimone la cui osservazione sia deterministica o derivata dalla coppia. Un tale testimone non aggiunge alcuna posizione esterna, e il legame continua a non significare nulla al di fuori dei due stati.",
+   "nl": "Niets over een getuige wiens waarneming deterministisch is of uit het paar is afgeleid. Zo’n getuige voegt geen buitenpositie toe, en de binding betekent nog steeds niets buiten de twee toestanden.",
+   "ja": "その観察が決定的であるか、ペアから導出された証人については何も。そうした証人は外部の位置を加えず、結合は二つの状態の外部では依然として何も意味しません。"
+  },
+  {
+   "en": "Assessment",
+   "mr": "Mulyankan",
+   "es": "Evaluación",
+   "fr": "Évaluation",
+   "it": "Valutazione",
+   "nl": "Beoordeling",
+   "ja": "評価"
+  },
+  {
+   "en": "Why is agreement constitutive rather than a check? State what exists, and what does not, in the case where the two derived vectors differ.",
+   "mr": "Julane tapasani nasun ghadanuk ka aahe? Don derive kelele vector vegle asalelya prakaranat kay astitvat aahe, ani kay nahi, te sanga.",
+   "es": "¿Por qué la coincidencia es constitutiva y no una verificación? Enuncia qué existe, y qué no, en el caso en que los dos vectores derivados difieren.",
+   "fr": "Pourquoi l’accord est-il constitutif plutôt qu’une vérification ? Énonce ce qui existe, et ce qui n’existe pas, dans le cas où les deux vecteurs dérivés diffèrent.",
+   "it": "Perché la coincidenza è costitutiva anziché un controllo? Enuncia che cosa esiste, e che cosa no, nel caso in cui i due vettori derivati differiscono.",
+   "nl": "Waarom is overeenstemming constitutief en geen controle? Vermeld wat er bestaat, en wat niet, in het geval waarin de twee afgeleide vectoren verschillen.",
+   "ja": "なぜ一致は確認ではなく構成的なのですか？ 二つの導出されたベクトルが異なる場合に、何が存在し、何が存在しないかを述べてください。"
+  },
+  {
+   "en": "Recompute the pair identifier from the two observation records as printed. Show the canonical record you hashed.",
+   "mr": "Chhaplelya don observation record varun pair identifier punha moja. Tumhi hash kelela canonical record dakhav.",
+   "es": "Recalcula el identificador del par a partir de los dos registros de observación tal como están impresos. Muestra el registro canónico al que le hiciste el hash.",
+   "fr": "Recalcule l’identifiant de la paire à partir des deux enregistrements d’observation tels qu’imprimés. Montre l’enregistrement canonique que tu as haché.",
+   "it": "Ricalcola l’identificatore della coppia dai due record di osservazione così come sono stampati. Mostra il record canonico di cui hai calcolato l’hash.",
+   "nl": "Bereken de identificatie van het paar opnieuw uit de twee waarnemingsrecords zoals afgedrukt. Laat het canonieke record zien dat je hebt gehasht.",
+   "ja": "印刷された二つの観察レコードからペア識別子を再計算してください。ハッシュした正規レコードを示してください。"
+  },
+  {
+   "en": "A third party reads only A's records and trusts them. In the derivation's terms, what is missing, and what does the witness supply that A cannot supply about itself?",
+   "mr": "Tisra paksh fakt A che record vachato ani tyanvar vishvas thevto. Derivation chya shabdat, kay kamtarata aahe, ani sakshidar kay puravto je A swatahbaddal puravu shakat nahi?",
+   "es": "Un tercero lee solo los registros de A y confía en ellos. En los términos de la derivación, ¿qué falta, y qué aporta el testigo que A no puede aportar sobre sí mismo?",
+   "fr": "Un tiers ne lit que les enregistrements de A et leur fait confiance. Dans les termes de la dérivation, qu’est-ce qui manque, et qu’apporte le témoin que A ne peut pas apporter sur lui-même ?",
+   "it": "Un terzo legge solo i record di A e si fida di essi. Nei termini della derivazione, che cosa manca, e che cosa fornisce il testimone che A non può fornire su se stesso?",
+   "nl": "Een derde partij leest alleen de records van A en vertrouwt ze. In de termen van de afleiding, wat ontbreekt er, en wat levert de getuige dat A niet over zichzelf kan leveren?",
+   "ja": "第三者は A のレコードだけを読み、それを信頼します。導出の言葉では、何が欠けており、証人は A が自分自身について提供できない何を提供しますか？"
+  },
+  {
+   "en": "Why must the witness's observation be non-deterministic? What collapses if it can be derived from the pair's own records?",
+   "mr": "Sakshidar che observation non-deterministic ka asayala have? Te pair chya swatachya record varun derive karata ale tar kay kolmadte?",
+   "es": "¿Por qué la observación del testigo debe ser no determinista? ¿Qué se derrumba si puede derivarse de los propios registros del par?",
+   "fr": "Pourquoi l’observation du témoin doit-elle être non déterministe ? Qu’est-ce qui s’effondre si elle peut être dérivée des propres enregistrements de la paire ?",
+   "it": "Perché l’osservazione del testimone deve essere non deterministica? Che cosa crolla se può essere derivata dai record stessi della coppia?",
+   "nl": "Waarom moet de waarneming van de getuige niet-deterministisch zijn? Wat stort in als zij uit de eigen records van het paar kan worden afgeleid?",
+   "ja": "なぜ証人の観察は非決定的でなければならないのですか？ それがペア自身のレコードから導出できる場合、何が崩壊しますか？"
+  },
+  {
+   "en": "One-way observation: name one thing it genuinely provides, and one thing it cannot provide, in this lesson's terms.",
+   "mr": "Ek-disheche observation: ya Paath chya shabdat, ti kharokhar kay puravate ashi ek gosht sanga, ani ti kay puravu shakat nahi ashi ek gosht sanga.",
+   "es": "Observación en un solo sentido: nombra una cosa que genuinamente proporciona, y una cosa que no puede proporcionar, en los términos de esta lección.",
+   "fr": "Observation à sens unique : nomme une chose qu’elle fournit véritablement, et une chose qu’elle ne peut pas fournir, dans les termes de cette leçon.",
+   "it": "Osservazione a senso unico: nomina una cosa che fornisce genuinamente, e una cosa che non può fornire, nei termini di questa lezione.",
+   "nl": "Waarneming in één richting: noem één ding dat zij echt biedt, en één ding dat zij niet kan bieden, in de termen van deze les.",
+   "ja": "一方向の観察: このレッスンの言葉で、それが真に提供するものを一つ、それが提供できないものを一つ挙げてください。"
+  },
+  {
+   "en": "Standing of this lesson: this is a performed lesson construction. Its hashes, counts, and figures are the lesson's own and are recomputable from the construction as stated; they are not a production chain and carry no production standing.",
+   "mr": "Ya Paath che sthan: hi ek keleli Paath construction aahe. Tiche hash, mojmap, ani aakde Paath che swatacha aahet ani sangitlelya construction varun punha mojta yetat; ti production saakhli nahi ani tila production sthan nahi.",
+   "es": "Posición de esta lección: esta es una construcción de lección realizada. Sus hashes, recuentos y cifras son propios de la lección y son recalculables a partir de la construcción tal como se enuncia; no son una cadena de producción y no tienen posición de producción.",
+   "fr": "Position de cette leçon : il s’agit d’une construction de leçon réalisée. Ses hashs, ses comptes et ses chiffres sont ceux de la leçon et sont recalculables à partir de la construction telle qu’énoncée ; ce n’est pas une chaîne de production et elle n’a aucune position de production.",
+   "it": "Posizione di questa lezione: questa è una costruzione di lezione eseguita. I suoi hash, conteggi e cifre sono propri della lezione e sono ricalcolabili dalla costruzione così come enunciata; non sono una catena di produzione e non hanno alcuna posizione di produzione.",
+   "nl": "Positie van deze les: dit is een uitgevoerde lesconstructie. De hashes, aantallen en cijfers ervan zijn van de les zelf en zijn opnieuw te berekenen uit de constructie zoals vermeld; het is geen productieketen en heeft geen productiestatus.",
+   "ja": "このレッスンの立場: これは実行されたレッスン構築です。そのハッシュ、数、数値はレッスン自体のものであり、述べられた構築から再計算可能です。本番チェーンではなく、本番としての立場はありません。"
+  }
+ ]
+}

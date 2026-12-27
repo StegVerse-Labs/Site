@@ -1,0 +1,169 @@
+{
+ "page": "failure-probe-admitted",
+ "title": "The Probe Admitted — StegLearn",
+ "form": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "The Probe Admitted",
+   "mr": "Aat Ghetleli Chachani",
+   "es": "La sonda admitida",
+   "fr": "La sonde admise",
+   "it": "La sonda ammessa",
+   "nl": "De binnengelaten sonde",
+   "ja": "認められてしまったプローブ"
+  },
+  {
+   "en": "A StegLearn lesson, from the Failure Series: Detection and Remediation — F-28. The specimens are anchor chain entries 9 and 11, on the public record.",
+   "mr": "StegLearn cha ek paath, Failure Series madhun: Detection and Remediation — F-28. Namune mhanje anchor chain entry 9 ani 11, sarvajanik record var.",
+   "es": "Una lección de StegLearn, de la Serie de Fallos: Detección y Remediación — F-28. Los especímenes son las entradas 9 y 11 de la cadena ancla, en el registro público.",
+   "fr": "Une leçon StegLearn, de la Série des défaillances : Détection et correction — F-28. Les spécimens sont les entrées 9 et 11 de la chaîne d'ancrage, dans le registre public.",
+   "it": "Una lezione StegLearn, dalla Serie dei guasti: Rilevamento e rimedio — F-28. Gli esemplari sono le voci 9 e 11 della catena di ancoraggio, nel registro pubblico.",
+   "nl": "Een StegLearn-les, uit de Foutenserie: Detectie en herstel — F-28. De specimens zijn invoer 9 en 11 van de ankerketen, in het openbare record.",
+   "ja": "StegLearnのレッスン、障害シリーズ「検出と修復」F-28。標本はアンカーチェーンのエントリ9と11で、公開記録にあります。"
+  },
+  {
+   "en": "An anchor entry binds a digest: the SHA-256 of some content, filed so the content can be proved against it later. The digest is the entry's whole claim — everything else in the entry is commentary on it. One digest is special: 64 zero characters, the null digest. It is the value a writer uses when there is nothing to write, and no content hashes to it. An entry carrying the null digest binds nothing. It occupies a position in the chain and proves nothing at all.",
+   "mr": "Anchor entry ek digest bandhte: ekhadya content cha SHA-256, jo nantar tya content la tyachya viruddha siddha karayla file kelela asto. Digest hech entry che sampurna sangne aahe — entry madhle bakiche sagle tyavarche bhashya aahe. Ek digest vishesh aahe: 64 shunya akshare, null digest. Jevha lihayla kahich naste tevha lekhak vaparto te mulya aahe, ani konatahi content tyala hash hot nahi. Null digest asnari entry kahich bandhat nahi. Ti chain madhe ek jaaga ghete ani kahich siddha karat nahi.",
+   "es": "Una entrada de anclaje vincula un resumen: el SHA-256 de un contenido, archivado para que el contenido pueda probarse contra él después. El resumen es toda la afirmación de la entrada: todo lo demás en la entrada es comentario sobre él. Un resumen es especial: 64 caracteres cero, el resumen nulo. Es el valor que un escritor usa cuando no hay nada que escribir, y ningún contenido produce ese resumen al aplicarle el hash. Una entrada que lleva el resumen nulo no vincula nada. Ocupa una posición en la cadena y no prueba nada en absoluto.",
+   "fr": "Une entrée d'ancrage lie un condensat : le SHA-256 d'un contenu, déposé pour que le contenu puisse être prouvé contre lui plus tard. Le condensat est toute l'affirmation de l'entrée — tout le reste dans l'entrée n'en est que le commentaire. Un condensat est spécial : 64 caractères zéro, le condensat nul. C'est la valeur qu'un auteur utilise quand il n'y a rien à écrire, et aucun contenu ne produit ce condensat. Une entrée portant le condensat nul ne lie rien. Elle occupe une position dans la chaîne et ne prouve rien du tout.",
+   "it": "Una voce di ancoraggio vincola un digest: lo SHA-256 di un contenuto, archiviato perché il contenuto possa essere provato contro di esso in seguito. Il digest è l'intera affermazione della voce — tutto il resto nella voce è commento su di esso. Un digest è speciale: 64 caratteri zero, il digest nullo. È il valore che uno scrittore usa quando non c'è niente da scrivere, e nessun contenuto produce quel digest. Una voce che porta il digest nullo non vincola niente. Occupa una posizione nella catena e non prova nulla.",
+   "nl": "Een ankerinvoer bindt een digest: de SHA-256 van een inhoud, gedeponeerd zodat de inhoud er later tegen bewezen kan worden. De digest is de hele bewering van de invoer — al het andere in de invoer is commentaar erop. Eén digest is bijzonder: 64 nultekens, de null-digest. Het is de waarde die een schrijver gebruikt wanneer er niets te schrijven is, en geen enkele inhoud hasht ernaartoe. Een invoer die de null-digest draagt, bindt niets. Ze bezet een positie in de keten en bewijst helemaal niets.",
+   "ja": "アンカーエントリはダイジェストを結びつけます。あるコンテンツのSHA-256であり、そのコンテンツが後でそれに対して証明できるようにファイルされたものです。ダイジェストはエントリの主張のすべてです。エントリ内の他のすべては、それについての注釈です。一つのダイジェストは特別です。0が64文字、ヌルダイジェストです。それは書き手が書くものがないときに使う値であり、どのコンテンツもそれにはハッシュされません。ヌルダイジェストを持つエントリは何も結びつけません。それはチェーンの中の位置を占めるだけで、何も証明しません。"
+  },
+  {
+   "en": "The specimen: on 2026-12-05, at 12:16:57Z, the anchor writer filed entry 9 carrying the null digest under the label \"route probe - invalid digest, must refuse\", with payment standing NONE. The label said what the door was supposed to do. The door admitted it anyway, because fail-closed input validation did not yet stand: nothing at the door tested what arrived before it entered the chain. A finding by CC-A caught it, and entry 11, filed at 12:30:12Z the same day, is the additive correction. Entry 9 stands as filed. The chain is append-only, and a correction does not reach back and edit — it appends.",
+   "mr": "Namuna: 2026-12-05 roji, 12:16:57Z la, anchor writer ne entry 9 file keli, jichyat null digest hota ani label hote 'route probe - invalid digest, must refuse', payment standing NONE asun. Darane kay karayche hote te label ne sangitle. Tarihi darane ti aat ghetli, karan fail-closed input validation tevha ubhe navhate: chain madhe janyapurvi aalele kay aahe he daravar kahich tapasat navhate. CC-A chya ek finding ne te pakadle, ani tyach divashi 12:30:12Z la file keleli entry 11 hi tyachi additive correction aahe. Entry 9 file kelyapramane ubhi aahe. Chain append-only aahe, ani correction mage jaun edit karat nahi — ti pudhe jodate.",
+   "es": "El espécimen: el 2026-12-05, a las 12:16:57Z, el escritor de anclajes archivó la entrada 9 llevando el resumen nulo bajo la etiqueta «route probe - invalid digest, must refuse», con el estado de pago NONE. La etiqueta decía lo que la puerta debía hacer. La puerta la admitió de todos modos, porque la validación de entrada con cierre ante fallos aún no estaba en pie: nada en la puerta probaba lo que llegaba antes de que entrara en la cadena. Un hallazgo de CC-A lo detectó, y la entrada 11, archivada a las 12:30:12Z del mismo día, es la corrección aditiva. La entrada 9 queda tal como fue archivada. La cadena es de solo adición, y una corrección no retrocede para editar: añade.",
+   "fr": "Le spécimen : le 2026-12-05, à 12:16:57Z, l'auteur d'ancrage a déposé l'entrée 9 portant le condensat nul sous l'étiquette « route probe - invalid digest, must refuse », avec un statut de paiement NONE. L'étiquette disait ce que la porte était censée faire. La porte l'a admise quand même, parce que la validation d'entrée à fermeture en cas d'échec n'était pas encore en place : rien à la porte ne testait ce qui arrivait avant son entrée dans la chaîne. Une constatation de CC-A l'a repérée, et l'entrée 11, déposée à 12:30:12Z le même jour, est la correction additive. L'entrée 9 demeure telle qu'elle a été déposée. La chaîne est en ajout seul, et une correction ne revient pas en arrière pour modifier — elle ajoute.",
+   "it": "L'esemplare: il 2026-12-05, alle 12:16:57Z, lo scrittore di ancoraggio ha archiviato la voce 9 portando il digest nullo sotto l'etichetta «route probe - invalid digest, must refuse», con lo stato di pagamento NONE. L'etichetta diceva ciò che la porta avrebbe dovuto fare. La porta l'ha ammessa comunque, perché la validazione in ingresso a chiusura in caso di fallimento non era ancora in piedi: niente alla porta verificava ciò che arrivava prima che entrasse nella catena. Un rilievo di CC-A l'ha individuata, e la voce 11, archiviata alle 12:30:12Z dello stesso giorno, è la correzione additiva. La voce 9 resta così com'è stata archiviata. La catena è a sola aggiunta, e una correzione non torna indietro a modificare — aggiunge.",
+   "nl": "Het specimen: op 2026-12-05, om 12:16:57Z, deponeerde de ankerschrijver invoer 9 met de null-digest onder het label 'route probe - invalid digest, must refuse', met betalingsstatus NONE. Het label zei wat de deur had moeten doen. De deur liet haar toch binnen, omdat fail-closed invoervalidatie nog niet stond: niets aan de deur toetste wat er arriveerde voordat het de keten inging. Een bevinding van CC-A ontdekte het, en invoer 11, gedeponeerd om 12:30:12Z op dezelfde dag, is de additieve correctie. Invoer 9 staat zoals gedeponeerd. De keten is append-only, en een correctie gaat niet terug om te bewerken — ze voegt toe.",
+   "ja": "標本：2026-12-05の12:16:57Z、アンカーの書き手は、支払いステータスNONEで、「route probe - invalid digest, must refuse」というラベルのもとにヌルダイジェストを持つエントリ9をファイルしました。ラベルは扉がすべきことを述べていました。しかし扉はそれを入れてしまいました。フェイルクローズドの入力検証がまだ立っていなかったからです。チェーンに入る前に、到着したものを扉でテストするものは何もありませんでした。CC-Aの指摘がそれを捉え、同日12:30:12Zにファイルされたエントリ11が加算的な訂正です。エントリ9はファイルされたまま立っています。チェーンは追記専用であり、訂正は後戻りして編集するのではなく、追加します。"
+  },
+  {
+   "en": "Detection",
+   "mr": "Shodh",
+   "es": "Detección",
+   "fr": "Détection",
+   "it": "Rilevamento",
+   "nl": "Detectie",
+   "ja": "検出"
+  },
+  {
+   "en": "The detection is a census, and it is a reader's act: scan the record for entries whose own terms condemn them. A digest that is the null digest. A label carrying a probe marker, or the entry's own refusal instruction. An empty referent standing where a value should be. None of this needs the writer's cooperation or anyone's trust: the entry condemns itself out of its own fields. Replay will not find it — replay verifies that each entry's hash follows from the entry before it, and entry 9's linkage is honestly computed. The defect is not in how the entry links. It is in the fact that it was admitted at all.",
+   "mr": "Shodh mhanje census, ani to vachakacha act aahe: jya entry che swata che niyam tyala doshi tharavtat asha entry record madhe shodha. Null digest asalela digest. Probe marker asnare label, kinva entry chi swata chi nakarachi soochana. Mulya asayala havya tya jaagi ubha asalela rikama referent. Ya saglyala lekhakache sahakarya kinva konacha vishwas lagat nahi: entry swata chya field madhun swata la doshi tharavte. Replay la te sapadnar nahi — replay pratyek entry cha hash aadhichya entry varun yeto ka he tapasto, ani entry 9 che linkage pramanikpane kadhlele aahe. Dosh entry kashi jodte tyat nahi. Ti aat ghetli geli yaat aahe.",
+   "es": "La detección es un censo, y es un acto del lector: recorre el registro buscando entradas cuyos propios términos las condenan. Un resumen que es el resumen nulo. Una etiqueta que lleva una marca de sonda, o la propia instrucción de rechazo de la entrada. Un referente vacío ocupando el lugar de un valor. Nada de esto necesita la cooperación del escritor ni la confianza de nadie: la entrada se condena a sí misma desde sus propios campos. La reproducción no lo encontrará: la reproducción verifica que el hash de cada entrada sigue de la entrada anterior, y el enlace de la entrada 9 está calculado honestamente. El defecto no está en cómo enlaza la entrada. Está en que fue admitida.",
+   "fr": "La détection est un recensement, et c'est un acte du lecteur : parcourez le registre à la recherche d'entrées que leurs propres termes condamnent. Un condensat qui est le condensat nul. Une étiquette portant une marque de sonde, ou la propre instruction de refus de l'entrée. Un référent vide tenant la place d'une valeur. Rien de tout cela n'exige la coopération de l'auteur ni la confiance de quiconque : l'entrée se condamne elle-même à partir de ses propres champs. Le rejeu ne le trouvera pas — le rejeu vérifie que le hash de chaque entrée suit de l'entrée précédente, et la liaison de l'entrée 9 est honnêtement calculée. Le défaut n'est pas dans la manière dont l'entrée se lie. Il est dans le fait qu'elle a été admise.",
+   "it": "Il rilevamento è un censimento, ed è un atto del lettore: scandisci il registro cercando voci che i loro stessi termini condannano. Un digest che è il digest nullo. Un'etichetta che porta un marcatore di sonda, o la stessa istruzione di rifiuto della voce. Un referente vuoto che occupa il posto di un valore. Niente di tutto ciò richiede la cooperazione dello scrittore o la fiducia di chiunque: la voce si condanna da sé dai propri campi. La riproduzione non lo troverà — la riproduzione verifica che l'hash di ogni voce segua dalla voce precedente, e il collegamento della voce 9 è calcolato onestamente. Il difetto non è nel modo in cui la voce si collega. È nel fatto che è stata ammessa.",
+   "nl": "De detectie is een census, en ze is een handeling van de lezer: doorzoek het record naar invoer waarvan de eigen termen haar veroordelen. Een digest die de null-digest is. Een label dat een sondemarkering draagt, of de eigen weigerinstructie van de invoer. Een lege referent die de plaats van een waarde bezet. Niets hiervan heeft de medewerking van de schrijver of iemands vertrouwen nodig: de invoer veroordeelt zichzelf uit haar eigen velden. Herberekening zal het niet vinden — herberekening verifieert dat de hash van elke invoer volgt uit de voorgaande invoer, en de koppeling van invoer 9 is eerlijk berekend. Het defect zit niet in hoe de invoer koppelt. Het zit in het feit dat ze werd binnengelaten.",
+   "ja": "検出はセンサスであり、読み手の行為です。自分自身の言葉で自分を有罪とするエントリを記録の中から探してください。ヌルダイジェストであるダイジェスト。プローブの印、あるいはエントリ自身の拒否の指示を持つラベル。値があるべき場所に立つ空の参照。これらのどれも、書き手の協力も誰の信頼も必要としません。エントリは自らのフィールドから自らを有罪とします。リプレイはそれを見つけません。リプレイは各エントリのハッシュが前のエントリから続くことを検証し、エントリ9の連結は正直に計算されているからです。欠陥はエントリの連結の仕方にはありません。それが入れられてしまったという事実にあります。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kriti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "Apply the detection to each value in the exhibit. For each one ask: could this value name real content? Is it the digest of nothing? Does the entry's own label condemn it? Then name the verdict a fail-closed door gives at the door: ADMIT, or REFUSE with the reason. Check your verdicts against the printed results.",
+   "mr": "Exhibit madhil pratyek mulyala shodh lava. Pratyekasathi vichara: he mulya khare content sangoo shakto ka? Te kashache tari digest aahe ka? Entry che swata che label tyala doshi tharavte ka? Mag fail-closed dar daravar kay nikal dete te sanga: ADMIT, kinva karanasah REFUSE. Tumche nikal chhaplelya parinamanshi tapasa.",
+   "es": "Aplica la detección a cada valor de la exhibición. Para cada uno pregunta: ¿podría este valor nombrar un contenido real? ¿Es el resumen de nada? ¿La propia etiqueta de la entrada lo condena? Luego nombra el veredicto que una puerta con cierre ante fallos da en la puerta: ADMIT, o REFUSE con la razón. Comprueba tus veredictos contra los resultados impresos.",
+   "fr": "Appliquez la détection à chaque valeur de la pièce. Pour chacune, demandez : cette valeur pourrait-elle nommer un contenu réel ? Est-elle le condensat de rien ? La propre étiquette de l'entrée la condamne-t-elle ? Puis nommez le verdict qu'une porte à fermeture en cas d'échec rend à la porte : ADMIT, ou REFUSE avec la raison. Vérifiez vos verdicts contre les résultats imprimés.",
+   "it": "Applica il rilevamento a ciascun valore dell'esposizione. Per ciascuno chiedi: questo valore potrebbe nominare un contenuto reale? È il digest di niente? La stessa etichetta della voce lo condanna? Poi nomina il verdetto che una porta a chiusura in caso di fallimento dà alla porta: ADMIT, oppure REFUSE con la ragione. Confronta i tuoi verdetti con i risultati stampati.",
+   "nl": "Pas de detectie toe op elke waarde in het exhibit. Vraag voor elk: kan deze waarde een echte inhoud noemen? Is het de digest van niets? Veroordeelt het eigen label van de invoer haar? Noem dan het oordeel dat een fail-closed deur aan de deur geeft: ADMIT, of REFUSE met de reden. Controleer je oordelen tegen de afgedrukte resultaten.",
+   "ja": "展示の各値に検出を適用してください。それぞれについて問いかけてください。この値は本物のコンテンツを指すことができるか。それは何ものダイジェストでもないのか。エントリ自身のラベルがそれを有罪とするか。次に、フェイルクローズドの扉が扉で下す判定を述べてください。ADMIT、または理由付きのREFUSE。その後、自分の判定を印刷された結果と照合してください。"
+  },
+  {
+   "en": "Field A is the harder lesson. It passes the form check of Lesson F-02 — 64 characters, all lowercase hex — and it must still be refused, because form is only one of the door's predicates and emptiness is another. A door that tests shape alone admits the null digest every time it is offered.",
+   "mr": "Field A ha kathin paath aahe. To F-02 chya form check madhe paas hoto — 64 akshare, sagle lowercase hex — ani tarihi tyala nakar dyayla hava, karan form he darachya predicate paiki fakt ek aahe ani rikamepana dusra aahe. Fakt aakar tapasnare dar null digest pratyek vela aat ghete jevha to samor yeto.",
+   "es": "El campo A es la lección más difícil. Pasa la comprobación de forma de la lección F-02 — 64 caracteres, todo hexadecimal en minúscula — y aun así debe ser rechazado, porque la forma es solo uno de los predicados de la puerta y el vacío es otro. Una puerta que solo prueba la forma admite el resumen nulo cada vez que se le ofrece.",
+   "fr": "Le champ A est la leçon la plus dure. Il passe le contrôle de forme de la leçon F-02 — 64 caractères, tout en hexadécimal minuscule — et il doit pourtant être refusé, parce que la forme n'est qu'un des prédicats de la porte et que le vide en est un autre. Une porte qui ne teste que la forme admet le condensat nul chaque fois qu'on le lui présente.",
+   "it": "Il campo A è la lezione più difficile. Supera il controllo di forma della lezione F-02 — 64 caratteri, tutti esadecimali minuscoli — e deve comunque essere rifiutato, perché la forma è solo uno dei predicati della porta e il vuoto è un altro. Una porta che verifica solo la forma ammette il digest nullo ogni volta che le viene offerto.",
+   "nl": "Veld A is de moeilijkere les. Het doorstaat de vormcontrole van les F-02 — 64 tekens, allemaal kleine hex — en moet toch geweigerd worden, omdat vorm slechts één van de predicaten van de deur is en leegte een andere. Een deur die alleen de vorm toetst, laat de null-digest binnen elke keer dat hij wordt aangeboden.",
+   "ja": "フィールドAは、より難しい教訓です。それはレッスンF-02の形のチェックを通過します。64文字、すべて小文字の16進数です。それでも拒否されなければなりません。形は扉の述語の一つにすぎず、空虚さはもう一つだからです。形だけをテストする扉は、ヌルダイジェストが差し出されるたびにそれを入れてしまいます。"
+  },
+  {
+   "en": "Remediation",
+   "mr": "Upaay",
+   "es": "Remediación",
+   "fr": "Correction",
+   "it": "Rimedio",
+   "nl": "Herstel",
+   "ja": "修復"
+  },
+  {
+   "en": "The remediation stands in two halves. The first is the door: validation at the point of entry, fail-closed, standing from the first entry a writer ever files — the writer tests what arrives for form and for emptiness, refuses what fails either, and receipts the refusal, so the record shows the attempt and its disposition. Had that door stood on 2026-12-05, entry 9 would be a refusal receipt instead of an entry. The second half is for the probe already admitted: it is corrected additively. Entry 11 names the defect in entry 9 and stands as its correction, and entry 9 itself is never edited out — a chain that can erase its mistakes can erase anything, and the correction is only worth trusting because the mistake remains beside it.",
+   "mr": "Upaay don ardhyat ubha aahe. Pahila ardha mhanje dar: entry chya binduvar validation, fail-closed, lekhak file karato tya pahilya entry pasun ubhe — lekhak aalele kay aahe te form sathi ani rikamepanasathi tapasto, je donhi paiki kahitari fail karte tyala nakar deto, ani nakar receipt karto, mhanje record prayatna ani tyacha nikal donhi dakhavto. Te dar 2026-12-05 la ubhe aste tar entry 9 hi entry eivaji nakarachi receipt aste. Dusra ardha aadhich aat ghetlelya chachani sathi aahe: ti additively durust keli jate. Entry 11 entry 9 madhil dosh naavane sangte ani tichi correction mhanoon ubhi rahate, ani entry 9 swatah kadhihi edit karun kadhli jat nahi — jya chain la swata chya chuka pusata yetat, tila kahihi pusata yete, ani correction var vishwas thevnyajoge aste karan chuk tichya shejari ubhi rahate.",
+   "es": "La remediación se sostiene en dos mitades. La primera es la puerta: validación en el punto de entrada, con cierre ante fallos, en pie desde la primera entrada que un escritor archiva: el escritor prueba lo que llega en cuanto a forma y en cuanto a vacío, rechaza lo que falla en cualquiera de las dos, y deja asentado el rechazo, de modo que el registro muestra el intento y su disposición. Si esa puerta hubiera estado en pie el 2026-12-05, la entrada 9 sería un recibo de rechazo en lugar de una entrada. La segunda mitad es para la sonda ya admitida: se corrige de forma aditiva. La entrada 11 nombra el defecto de la entrada 9 y queda como su corrección, y la entrada 9 misma nunca se edita para borrarla: una cadena que puede borrar sus errores puede borrar cualquier cosa, y la corrección solo merece confianza porque el error permanece a su lado.",
+   "fr": "La correction tient en deux moitiés. La première est la porte : une validation au point d'entrée, à fermeture en cas d'échec, en place dès la première entrée qu'un auteur dépose — l'auteur teste ce qui arrive quant à la forme et quant au vide, refuse ce qui échoue à l'un ou l'autre, et consigne le refus, si bien que le registre montre la tentative et sa disposition. Si cette porte avait été en place le 2026-12-05, l'entrée 9 serait un reçu de refus au lieu d'une entrée. La seconde moitié concerne la sonde déjà admise : elle est corrigée de manière additive. L'entrée 11 nomme le défaut de l'entrée 9 et demeure comme sa correction, et l'entrée 9 elle-même n'est jamais modifiée pour l'effacer — une chaîne qui peut effacer ses erreurs peut tout effacer, et la correction ne mérite confiance que parce que l'erreur demeure à côté d'elle.",
+   "it": "Il rimedio si regge in due metà. La prima è la porta: validazione al punto di ingresso, a chiusura in caso di fallimento, in piedi fin dalla prima voce che uno scrittore archivia — lo scrittore verifica ciò che arriva quanto a forma e quanto a vuoto, rifiuta ciò che fallisce l'una o l'altro, e registra il rifiuto, così il registro mostra il tentativo e la sua disposizione. Se quella porta fosse stata in piedi il 2026-12-05, la voce 9 sarebbe una ricevuta di rifiuto invece di una voce. La seconda metà riguarda la sonda già ammessa: viene corretta in modo additivo. La voce 11 nomina il difetto della voce 9 e resta come sua correzione, e la voce 9 stessa non viene mai modificata per cancellarla — una catena che può cancellare i propri errori può cancellare qualsiasi cosa, e la correzione merita fiducia solo perché l'errore le resta accanto.",
+   "nl": "Het herstel staat in twee helften. De eerste is de deur: validatie op het punt van invoer, fail-closed, staand vanaf de eerste invoer die een schrijver ooit deponeert — de schrijver toetst wat arriveert op vorm en op leegte, weigert wat op een van beide faalt, en registreert de weigering, zodat het record de poging en haar beschikking toont. Had die deur op 2026-12-05 gestaan, dan was invoer 9 een weigeringsbewijs in plaats van een invoer. De tweede helft is voor de sonde die al is binnengelaten: ze wordt additief gecorrigeerd. Invoer 11 noemt het defect in invoer 9 en staat als haar correctie, en invoer 9 zelf wordt nooit weggebewerkt — een keten die haar eigen fouten kan uitwissen, kan alles uitwissen, en de correctie is alleen vertrouwen waard omdat de fout ernaast blijft staan.",
+   "ja": "修復は二つの半分から成ります。第一は扉です。入口の地点での検証、フェイルクローズドであり、書き手がファイルする最初のエントリから立っています。書き手は到着したものを形と空虚さについてテストし、どちらかに失敗したものを拒否し、その拒否を記録します。そのため記録は試みとその処理の両方を示します。その扉が2026-12-05に立っていたなら、エントリ9はエントリではなく拒否の受領書になっていたでしょう。第二の半分は、すでに内部に入れられたプローブのためのものです。それは加算的に訂正されます。エントリ11はエントリ9の欠陥を名指してその訂正として立ち、エントリ9自体は決して編集されて消されることはありません。自分の誤りを消せるチェーンは何でも消すことができ、訂正が信頼に値するのは、誤りがその横に残っているからです。"
+  },
+  {
+   "en": "Assessment",
+   "mr": "Mulyankan",
+   "es": "Evaluación",
+   "fr": "Évaluation",
+   "it": "Valutazione",
+   "nl": "Beoordeling",
+   "ja": "評価"
+  },
+  {
+   "en": "1. What is the null digest, and why can it bind no content? 2. Why did replay not catch entry 9? 3. In the exhibit, which value passes the form check and must still be refused, and which value honestly states an absence in its proper place but is not a digest? 4. The remediation has two halves: what does each half do, and why is entry 9 left standing?",
+   "mr": "1. Null digest mhanje kay, ani to konatahi content ka bandhu shakat nahi? 2. Replay ne entry 9 ka pakadli nahi? 3. Exhibit madhe, konte mulya form check paas karte ani tarihi nakar dyayla hava, ani konte mulya tyachya yogya jaagi anupasthiti pramanikpane sangte pan digest nahi? 4. Upaayache don ardha aahet: pratyek ardha kay karto, ani entry 9 tashi ka thevli jate?",
+   "es": "1. ¿Qué es el resumen nulo, y por qué no puede vincular ningún contenido? 2. ¿Por qué la reproducción no detectó la entrada 9? 3. En la exhibición, ¿qué valor pasa la comprobación de forma y aun así debe ser rechazado, y qué valor declara honestamente una ausencia en su lugar propio pero no es un resumen? 4. La remediación tiene dos mitades: ¿qué hace cada mitad, y por qué la entrada 9 queda en pie?",
+   "fr": "1. Qu'est-ce que le condensat nul, et pourquoi ne peut-il lier aucun contenu ? 2. Pourquoi le rejeu n'a-t-il pas repéré l'entrée 9 ? 3. Dans la pièce, quelle valeur passe le contrôle de forme et doit pourtant être refusée, et quelle valeur énonce honnêtement une absence à sa place propre mais n'est pas un condensat ? 4. La correction a deux moitiés : que fait chaque moitié, et pourquoi l'entrée 9 demeure-t-elle en place ?",
+   "it": "1. Che cos'è il digest nullo, e perché non può vincolare alcun contenuto? 2. Perché la riproduzione non ha individuato la voce 9? 3. Nell'esposizione, quale valore supera il controllo di forma e deve comunque essere rifiutato, e quale valore dichiara onestamente un'assenza al suo posto proprio ma non è un digest? 4. Il rimedio ha due metà: cosa fa ciascuna metà, e perché la voce 9 resta in piedi?",
+   "nl": "1. Wat is de null-digest, en waarom kan hij geen inhoud binden? 2. Waarom ontdekte herberekening invoer 9 niet? 3. Welke waarde in het exhibit doorstaat de vormcontrole en moet toch geweigerd worden, en welke waarde vermeldt eerlijk een afwezigheid op haar eigen plaats maar is geen digest? 4. Het herstel heeft twee helften: wat doet elke helft, en waarom blijft invoer 9 staan?",
+   "ja": "1. ヌルダイジェストとは何か、そしてなぜそれはコンテンツを何も結びつけることができないのか。2. リプレイはなぜエントリ9を捉えなかったのか。3. 展示では、どの値が形のチェックを通過しながらも拒否されなければならず、どの値が自らの正しい場所では不在を正直に述べながらもダイジェストではないのか。4. 修復には二つの半分があります。各半分は何をし、エントリ9はなぜそのまま残されるのですか。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karte, ani kay siddha karat nahi",
+   "es": "Lo que demuestra, y lo que no demuestra",
+   "fr": "Ce que cela prouve, et ce que cela ne prouve pas",
+   "it": "Cosa dimostra, e cosa non dimostra",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "それが証明することと、証明しないこと"
+  },
+  {
+   "en": "What it proves: a record can be censused by any reader for entries that condemn themselves, and a door can refuse emptiness as well as malformation, with the refusals on the record. What it does not prove: that every admitted digest binds the content its label claims. A well-formed, non-null digest can still name the wrong thing; admission checks refuse what is empty or malformed, and they cannot certify what is true.",
+   "mr": "Te kay siddha karte: swata la doshi tharavnaarya entry sathi record konatyahi vachakala census karata yeto, ani dar rikamepana tasech vikrut form nakaru shakto, nakar record var asun. Te kay siddha karat nahi: pratyek aat ghetlela digest tyache label sangte to content bandhto. Yogya form cha, null nasalela digest tarihi chukichi goshta sangoo shakto; admission check rikame kinva vikrut asalelyala nakartat, ani je khare aahe te te pramanit karu shakat nahi.",
+   "es": "Lo que demuestra: cualquier lector puede censar un registro buscando entradas que se condenan a sí mismas, y una puerta puede rechazar el vacío tanto como la malformación, con los rechazos en el registro. Lo que no demuestra: que cada resumen admitido vincule el contenido que su etiqueta afirma. Un resumen bien formado y no nulo aún puede nombrar la cosa equivocada; las comprobaciones de admisión rechazan lo vacío o mal formado, y no pueden certificar lo que es verdadero.",
+   "fr": "Ce que cela prouve : tout lecteur peut recenser un registre à la recherche d'entrées qui se condamnent elles-mêmes, et une porte peut refuser le vide aussi bien que la malformation, les refus étant dans le registre. Ce que cela ne prouve pas : que chaque condensat admis lie le contenu que son étiquette affirme. Un condensat bien formé et non nul peut encore nommer la mauvaise chose ; les contrôles d'admission refusent ce qui est vide ou mal formé, et ils ne peuvent pas certifier ce qui est vrai.",
+   "it": "Cosa dimostra: qualsiasi lettore può censire un registro cercando voci che si condannano da sé, e una porta può rifiutare il vuoto tanto quanto la malformazione, con i rifiuti nel registro. Cosa non dimostra: che ogni digest ammesso vincoli il contenuto che la sua etichetta afferma. Un digest ben formato e non nullo può ancora nominare la cosa sbagliata; i controlli di ammissione rifiutano ciò che è vuoto o mal formato, e non possono certificare ciò che è vero.",
+   "nl": "Wat het bewijst: elke lezer kan een record doorzoeken op invoer die zichzelf veroordeelt, en een deur kan leegte net zo goed weigeren als misvorming, met de weigeringen in het record. Wat het niet bewijst: dat elke binnengelaten digest de inhoud bindt die zijn label beweert. Een goedgevormde, niet-nul digest kan nog steeds het verkeerde noemen; invoercontroles weigeren wat leeg of misvormd is, en ze kunnen niet certificeren wat waar is.",
+   "ja": "それが証明すること：どの読み手でも、自分自身を有罪とするエントリを求めて記録をセンサスでき、扉は奇形と同じように空虚さを拒否でき、その拒否は記録に残ります。それが証明しないこと：入れられたすべてのダイジェストが、そのラベルが主張するコンテンツを結びつけること。整った形の、ヌルでないダイジェストでも、間違ったものを指すことがあります。入口のチェックは空であるものや奇形のものを拒否しますが、真であるものを証明することはできません。"
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50.",
+   "mr": "Shikshan khule aahe. Padtalni ha gated act aahe, manjur $0.50 var.",
+   "es": "El aprendizaje es abierto. La validación es el acto controlado, al precio ratificado de $0.50.",
+   "fr": "L'apprentissage est ouvert. La validation est l'acte contrôlé, au tarif ratifié de 0,50 $.",
+   "it": "L'apprendimento è aperto. La convalida è l'atto controllato, alla tariffa ratificata di $0.50.",
+   "nl": "Leren is open. Validatie is de gecontroleerde handeling, tegen het bekrachtigde tarief van $0,50.",
+   "ja": "学習は開かれています。検証はゲートされた行為で、批准された$0.50です。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Vishay suchikade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retour à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

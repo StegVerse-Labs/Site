@@ -1,0 +1,133 @@
+{
+ "page": "evidence-conjunct",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "Payment Verified, Evaluation Refused",
+   "mr": "Payment Padtalle, Mulyankan Nakale",
+   "es": "Pago verificado, evaluación rechazada",
+   "fr": "Paiement vérifié, évaluation refusée",
+   "it": "Pagamento verificato, valutazione rifiutata",
+   "nl": "Betaling geverifieerd, evaluatie geweigerd",
+   "ja": "支払いは検証済み、評価は拒否"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "Payment is necessary for a crossing and it is not sufficient. A full evaluation is a determination, and a determination needs its evidence at the moment of commitment: the authority under which the act is presented, the delegation if any, the references the evaluation stands on, the exclusions that bound it, the policy in force, and a statement that the evidence was valid at commit time. These six are the evidence conjunct. If any one is absent, the crossing fails closed, even with its payment verified to the unit.",
+   "mr": "Payment crossing saathi aavashyak aahe ani te purese nahi. Purn mulyankan mhanje ek nirnay, ani nirnayala commitment chya kshani tyacha purava lagto: jya adhikara antargat kruti sadar keli jate, aslyas delegation, mulyankan jya sandarbhan var ubhe aahe te, tyala bandhanari exclusions, amalat asleli policy, ani ek nivedan ki purava commit chya veli vaidh hota. He sahaa mhanje evidence conjunct. Tyapaiki ekahi anupasthit asel tar, crossing fail closed hote, tyache payment ekaka paryant padtallele asle tari.",
+   "es": "El pago es necesario para un cruce y no es suficiente. Una evaluación completa es una determinación, y una determinación necesita su evidencia en el momento del compromiso: la autoridad bajo la cual se presenta el acto, la delegación si la hay, las referencias sobre las que se sostiene la evaluación, las exclusiones que la delimitan, la política en vigor, y una declaración de que la evidencia era válida en el momento del compromiso. Estos seis son el conjunto de evidencia. Si falta cualquiera de ellos, el cruce se cierra en fallo, incluso con su pago verificado hasta la unidad.",
+   "fr": "Le paiement est nécessaire pour un croisement et il n'est pas suffisant. Une évaluation complète est une détermination, et une détermination a besoin de ses preuves au moment de l'engagement : l'autorité sous laquelle l'acte est présenté, la délégation s'il y en a, les références sur lesquelles l'évaluation se tient, les exclusions qui la bornent, la politique en vigueur, et une déclaration que les preuves étaient valides au moment de l'engagement. Ces six sont le conjoint de preuves. Si l'un d'eux est absent, le croisement échoue fermé, même avec son paiement vérifié à l'unité près.",
+   "it": "Il pagamento è necessario per un attraversamento e non è sufficiente. Una valutazione completa è una determinazione, e una determinazione ha bisogno delle sue prove al momento dell'impegno: l'autorità sotto la quale l'atto è presentato, la delegazione se c'è, i riferimenti su cui la valutazione si regge, le esclusioni che la delimitano, la politica in vigore, e una dichiarazione che le prove erano valide al momento dell'impegno. Questi sei sono il congiunto di prove. Se uno qualsiasi è assente, l'attraversamento fallisce chiuso, anche con il suo pagamento verificato fino all'unità.",
+   "nl": "Betaling is noodzakelijk voor een crossing en zij is niet voldoende. Een volledige evaluatie is een bepaling, en een bepaling heeft haar bewijs nodig op het moment van verbintenis: de autoriteit waaronder de handeling wordt gepresenteerd, de delegatie indien aanwezig, de referenties waarop de evaluatie staat, de uitsluitingen die haar begrenzen, het geldende beleid, en een verklaring dat het bewijs geldig was op het moment van verbintenis. Deze zes zijn de bewijsconjunct. Als er één ontbreekt, faalt de crossing gesloten, zelfs met haar betaling tot op de eenheid geverifieerd.",
+   "ja": "支払いはクロッシングに必要ですが、十分ではありません。完全な評価は判定であり、判定にはコミットメントの瞬間にその証拠が必要です。その行為が提示される権限、もしあれば委任、評価が立つ参照、それを区切る除外、施行中のポリシー、そして証拠がコミット時に有効であったという声明です。この6つが証拠結合子です。そのうち1つでも欠けていれば、支払いが単位まで検証されていても、クロッシングは閉じて失敗します。"
+  },
+  {
+   "en": "This is not theory. The first presentation of the StegLearn specimen crossing, on 2026-12-13, carried a verified payment of exactly 16,408 micro-USDC and no evidence object. The rail refused it: disposition FAIL_CLOSED, failure code KNOWN_EVIDENCE_MISSING, and a repair instruction naming the six fields to present. The presentation was repaired from the instruction, the crossing was presented again, and it was allowed and settled as PAIR-000307. The refusal cost nothing but the presentation; a rail that had evaluated without evidence would have cost the determination its standing.",
+   "mr": "He siddhant nahi. StegLearn namuna crossing che pahile sadarikaran, 2026-12-13 roji, nemke 16,408 micro-USDC che padtallele payment gheun gele ani kontahi evidence object nahi. Rail ne te nakarle: disposition FAIL_CLOSED, failure code KNOWN_EVIDENCE_MISSING, ani sadar karnyachya sahaa fields nav denari durusti soochana. Sadarikaran soochane varun durust kele gele, crossing punha sadar kele gele, ani te paravanagi deun PAIR-000307 mhanun settled kele gele. Nakarala sadarikaran shivay kahihi kharcha aala nahi; puravyashivay mulyankan kelelya rail ne nirnayala tyache sthan kharch karave lagle aste.",
+   "es": "Esto no es teoría. La primera presentación del cruce espécimen de StegLearn, el 2026-12-13, llevaba un pago verificado de exactamente 16,408 micro-USDC y ningún objeto de evidencia. El riel lo rechazó: disposición FAIL_CLOSED, código de fallo KNOWN_EVIDENCE_MISSING, y una instrucción de reparación que nombraba los seis campos a presentar. La presentación fue reparada desde la instrucción, el cruce fue presentado de nuevo, y fue permitido y liquidado como PAIR-000307. El rechazo no costó nada más que la presentación; un riel que hubiera evaluado sin evidencia le habría costado a la determinación su posición.",
+   "fr": "Ce n'est pas de la théorie. La première présentation du croisement spécimen de StegLearn, le 2026-12-13, portait un paiement vérifié d'exactement 16,408 micro-USDC et aucun objet de preuve. Le rail l'a refusée : disposition FAIL_CLOSED, code d'échec KNOWN_EVIDENCE_MISSING, et une instruction de réparation nommant les six champs à présenter. La présentation a été réparée à partir de l'instruction, le croisement a été présenté à nouveau, et il a été autorisé et réglé comme PAIR-000307. Le refus n'a rien coûté d'autre que la présentation ; un rail qui aurait évalué sans preuves aurait coûté à la détermination sa position.",
+   "it": "Questa non è teoria. La prima presentazione dell'attraversamento campione di StegLearn, il 2026-12-13, portava un pagamento verificato di esattamente 16,408 micro-USDC e nessun oggetto di prova. Il binario l'ha rifiutata: disposizione FAIL_CLOSED, codice di fallimento KNOWN_EVIDENCE_MISSING, e un'istruzione di riparazione che nomina i sei campi da presentare. La presentazione è stata riparata dall'istruzione, l'attraversamento è stato presentato di nuovo, ed è stato consentito e liquidato come PAIR-000307. Il rifiuto non è costato altro che la presentazione; un binario che avesse valutato senza prove avrebbe costato alla determinazione la sua posizione.",
+   "nl": "Dit is geen theorie. De eerste presentatie van de StegLearn specimen-crossing, op 2026-12-13, droeg een geverifieerde betaling van exact 16,408 micro-USDC en geen bewijsobject. De rail weigerde haar: dispositie FAIL_CLOSED, foutcode KNOWN_EVIDENCE_MISSING, en een reparatie-instructie die de zes te presenteren velden noemde. De presentatie werd vanuit de instructie gerepareerd, de crossing werd opnieuw gepresenteerd, en zij werd toegestaan en afgewikkeld als PAIR-000307. De weigering kostte niets dan de presentatie; een rail die zonder bewijs had geëvalueerd, had de bepaling haar positie gekost.",
+   "ja": "これは理論ではありません。StegLearnの標本クロッシングの最初の提示は、2026-12-13に、正確に16,408 micro-USDCの検証済み支払いを伴い、証拠オブジェクトは伴いませんでした。レールはそれを拒否しました。処分はFAIL_CLOSED、失敗コードはKNOWN_EVIDENCE_MISSING、そして提示すべき6つのフィールドを名指す修復指示です。提示は指示から修復され、クロッシングは再び提示され、許可されてPAIR-000307として決済されました。拒否にかかったのは提示だけであり、証拠なしに評価したレールは、判定にその地位を犠牲にさせていたでしょう。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "From the exhibit, name what was missing, and what the rail did with the payment while the evidence was absent. Then name the field whose value is not a thing but a statement about time.",
+   "mr": "Exhibit varun, kay haravlele hote te sanga, ani purava anupasthit asatana rail ne payment sobat kay kele. Mag jya field che moolya gosht nasun velebaddal che nivedan aahe tya field che nav sanga.",
+   "es": "Desde la exhibición, nombra lo que faltaba, y lo que el riel hizo con el pago mientras la evidencia estaba ausente. Luego nombra el campo cuyo valor no es una cosa sino una declaración sobre el tiempo.",
+   "fr": "À partir de l'exhibit, nommez ce qui manquait, et ce que le rail a fait du paiement pendant que les preuves étaient absentes. Puis nommez le champ dont la valeur n'est pas une chose mais une déclaration sur le temps.",
+   "it": "Dall'exhibit, nomina cosa mancava, e cosa ha fatto il binario con il pagamento mentre le prove erano assenti. Poi nomina il campo il cui valore non è una cosa ma una dichiarazione sul tempo.",
+   "nl": "Noem vanuit het exhibit wat er ontbrak, en wat de rail met de betaling deed terwijl het bewijs afwezig was. Noem dan het veld waarvan de waarde geen ding is maar een verklaring over tijd.",
+   "ja": "展示から、欠けていたものを名指し、証拠が欠けている間レールが支払いに対して何をしたかを名指してください。次に、その値が物ではなく時間についての声明であるフィールドを名指してください。"
+  },
+  {
+   "en": "presentation: crossing with X-PAYMENT header, value 16,408 micro-USDC, verified. response: HTTP 422, disposition FAIL_CLOSED failure_code: KNOWN_EVIDENCE_MISSING failed_predicate: the commit-time record is presented for full evaluation repair: present the evidence object: authority, delegation, evidence_refs, exclusions, policy, validity_at_commit policy of record: ME-POLICY-01",
+   "mr": "presentation: crossing with X-PAYMENT header, value 16,408 micro-USDC, verified. response: HTTP 422, disposition FAIL_CLOSED failure_code: KNOWN_EVIDENCE_MISSING failed_predicate: the commit-time record is presented for full evaluation repair: present the evidence object: authority, delegation, evidence_refs, exclusions, policy, validity_at_commit policy of record: ME-POLICY-01",
+   "es": "presentation: crossing with X-PAYMENT header, value 16,408 micro-USDC, verified. response: HTTP 422, disposition FAIL_CLOSED failure_code: KNOWN_EVIDENCE_MISSING failed_predicate: the commit-time record is presented for full evaluation repair: present the evidence object: authority, delegation, evidence_refs, exclusions, policy, validity_at_commit policy of record: ME-POLICY-01",
+   "fr": "presentation: crossing with X-PAYMENT header, value 16,408 micro-USDC, verified. response: HTTP 422, disposition FAIL_CLOSED failure_code: KNOWN_EVIDENCE_MISSING failed_predicate: the commit-time record is presented for full evaluation repair: present the evidence object: authority, delegation, evidence_refs, exclusions, policy, validity_at_commit policy of record: ME-POLICY-01",
+   "it": "presentation: crossing with X-PAYMENT header, value 16,408 micro-USDC, verified. response: HTTP 422, disposition FAIL_CLOSED failure_code: KNOWN_EVIDENCE_MISSING failed_predicate: the commit-time record is presented for full evaluation repair: present the evidence object: authority, delegation, evidence_refs, exclusions, policy, validity_at_commit policy of record: ME-POLICY-01",
+   "nl": "presentation: crossing with X-PAYMENT header, value 16,408 micro-USDC, verified. response: HTTP 422, disposition FAIL_CLOSED failure_code: KNOWN_EVIDENCE_MISSING failed_predicate: the commit-time record is presented for full evaluation repair: present the evidence object: authority, delegation, evidence_refs, exclusions, policy, validity_at_commit policy of record: ME-POLICY-01",
+   "ja": "presentation: crossing with X-PAYMENT header, value 16,408 micro-USDC, verified. response: HTTP 422, disposition FAIL_CLOSED failure_code: KNOWN_EVIDENCE_MISSING failed_predicate: the commit-time record is presented for full evaluation repair: present the evidence object: authority, delegation, evidence_refs, exclusions, policy, validity_at_commit policy of record: ME-POLICY-01"
+  },
+  {
+   "en": "What was missing was the whole evidence object, all six fields at once. The payment was verified and not settled: verification reads the authorization; settlement waits for the act, and the act never stood. The time field is validity_at_commit: it states the evidence was valid at the moment of commitment, because evidence that was valid once and is not now cannot carry a determination made now.",
+   "mr": "Haravlele hote te sampurn evidence object, sagli sahaa fields ekach veli. Payment padtallele hote ani settled nahi: padtalni adhikarpatra vachate; settlement krutichi vaat pahate, ani kruti kadhich ubhi rahili nahi. Vel field mhanje validity_at_commit: te sangte ki purava commitment chya kshani vaidh hota, karan ekda vaidh asalela ani aata nasalela purava aata kelelya nirnayala gheun jau shakat nahi.",
+   "es": "Lo que faltaba era el objeto de evidencia completo, los seis campos a la vez. El pago fue verificado y no liquidado: la verificación lee la autorización; la liquidación espera el acto, y el acto nunca se puso en pie. El campo de tiempo es validity_at_commit: declara que la evidencia era válida en el momento del compromiso, porque una evidencia que fue válida una vez y no lo es ahora no puede sostener una determinación hecha ahora.",
+   "fr": "Ce qui manquait était l'objet de preuve entier, les six champs à la fois. Le paiement a été vérifié et non réglé : la vérification lit l'autorisation ; le règlement attend l'acte, et l'acte ne s'est jamais tenu. Le champ de temps est validity_at_commit : il déclare que les preuves étaient valides au moment de l'engagement, parce que des preuves qui furent valides une fois et ne le sont plus maintenant ne peuvent pas porter une détermination faite maintenant.",
+   "it": "Ciò che mancava era l'intero oggetto di prova, tutti e sei i campi insieme. Il pagamento è stato verificato e non liquidato: la verifica legge l'autorizzazione; la liquidazione aspetta l'atto, e l'atto non è mai stato in piedi. Il campo del tempo è validity_at_commit: dichiara che le prove erano valide al momento dell'impegno, perché prove che furono valide una volta e non lo sono ora non possono portare una determinazione fatta ora.",
+   "nl": "Wat ontbrak was het hele bewijsobject, alle zes velden tegelijk. De betaling werd geverifieerd en niet afgewikkeld: verificatie leest de autorisatie; afwikkeling wacht op de handeling, en de handeling stond nooit. Het tijdveld is validity_at_commit: het verklaart dat het bewijs geldig was op het moment van verbintenis, omdat bewijs dat ooit geldig was en nu niet meer, geen bepaling kan dragen die nu wordt gemaakt.",
+   "ja": "欠けていたのは証拠オブジェクト全体であり、6つのフィールドすべてが同時でした。支払いは検証されましたが決済されませんでした。検証は認可を読みます。決済は行為を待ち、その行為は決して立ちませんでした。時間フィールドはvalidity_at_commitです。それは、証拠がコミットメントの瞬間に有効であったことを述べます。なぜなら、かつて有効であったが今は有効でない証拠は、今なされる判定を保持することはできないからです。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "A refusal is also a pair. The endpoint side receipts the refusal with its predicate; the counterparty side receipts what was presented and found wanting. The pair is the proof that the refusal was governed rather than arbitrary: the same presentation, made again, would refuse again, and the repair instruction in the refusal is the exact shape of the presentation that would stand.",
+   "mr": "Nakar sudha ek jodi aahe. Endpoint bajoo nakar tyachya predicate sah receipt karte; counterparty bajoo sadar kelele ani apure sapadalele receipt karte. Jodi ha purava aahe ki nakar shasit hota, manmani nahi: tech sadarikaran, punha kelele, punha nakarle jail, ani nakaratil durusti soochana mhanje nemka toch aakar jo sadarikaran ubha rahila asata.",
+   "es": "Un rechazo también es un par. El lado del endpoint recibe el rechazo con su predicado; el lado de la contraparte recibe lo que fue presentado y hallado insuficiente. El par es la prueba de que el rechazo fue gobernado y no arbitrario: la misma presentación, hecha de nuevo, rechazaría de nuevo, y la instrucción de reparación en el rechazo es la forma exacta de la presentación que se sostendría.",
+   "fr": "Un refus est aussi une paire. Le côté endpoint reçoit le refus avec son prédicat ; le côté contrepartie reçoit ce qui a été présenté et trouvé insuffisant. La paire est la preuve que le refus était gouverné plutôt qu'arbitraire : la même présentation, faite à nouveau, refuserait à nouveau, et l'instruction de réparation dans le refus est la forme exacte de la présentation qui se tiendrait.",
+   "it": "Un rifiuto è anche una coppia. Il lato endpoint riceve il rifiuto con il suo predicato; il lato controparte riceve ciò che è stato presentato e trovato carente. La coppia è la prova che il rifiuto era governato piuttosto che arbitrario: la stessa presentazione, fatta di nuovo, rifiuterebbe di nuovo, e l'istruzione di riparazione nel rifiuto è la forma esatta della presentazione che starebbe in piedi.",
+   "nl": "Een weigering is ook een paar. De endpointkant ontvangt de weigering met haar predicaat; de tegenpartijkant ontvangt wat werd gepresenteerd en te kort bevonden. Het paar is het bewijs dat de weigering bestuurd was in plaats van willekeurig: dezelfde presentatie, opnieuw gemaakt, zou opnieuw weigeren, en de reparatie-instructie in de weigering is de exacte vorm van de presentatie die zou standhouden.",
+   "ja": "拒否もペアです。エンドポイント側は、その述語とともに拒否を領収します。相手方側は、提示され不十分と判明したものを領収します。このペアは、拒否が恣意的ではなく統治されていたことの証明です。同じ提示が再びなされれば再び拒否され、拒否の中の修復指示は、立つであろう提示の正確な形です。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: that the rail will not trade a determination for a payment, and that its refusals are reproducible from their predicates. What it does not prove: that a crossing carrying all six fields deserves to be allowed. The conjunct is a floor, not a verdict; the evaluation still has to evaluate.",
+   "mr": "Te kay siddha karta: ki rail payment chya badalyat nirnayacha vyapar karnar nahi, ani tyache nakar tyanchya predicates varun punha tayar karata yetat. Te kay siddha karat nahi: ki sagli sahaa fields gheun janara crossing paravanagi milavnyas layak aahe. Conjunct mhanje ek majala, nikal nahi; mulyankanala ajunahi mulyankan karayche aahe.",
+   "es": "Lo que prueba: que el riel no cambiará una determinación por un pago, y que sus rechazos son reproducibles desde sus predicados. Lo que no prueba: que un cruce que lleva los seis campos merezca ser permitido. El conjunto es un suelo, no un veredicto; la evaluación todavía tiene que evaluar.",
+   "fr": "Ce qu'elle prouve : que le rail ne troquera pas une détermination contre un paiement, et que ses refus sont reproductibles à partir de leurs prédicats. Ce qu'elle ne prouve pas : qu'un croisement portant les six champs mérite d'être autorisé. Le conjoint est un plancher, pas un verdict ; l'évaluation doit encore évaluer.",
+   "it": "Cosa prova: che il binario non scambierà una determinazione per un pagamento, e che i suoi rifiuti sono riproducibili dai loro predicati. Cosa non prova: che un attraversamento che porta tutti e sei i campi meriti di essere consentito. Il congiunto è un pavimento, non un verdetto; la valutazione deve ancora valutare.",
+   "nl": "Wat het bewijst: dat de rail geen bepaling voor een betaling zal ruilen, en dat haar weigeringen reproduceerbaar zijn vanuit hun predicaten. Wat het niet bewijst: dat een crossing die alle zes velden draagt het verdient te worden toegestaan. De conjunct is een vloer, geen vonnis; de evaluatie moet nog steeds evalueren.",
+   "ja": "証明すること：レールは支払いと引き換えに判定を取引することはなく、その拒否はその述語から再現可能であること。証明しないこと：6つのフィールドすべてを保持するクロッシングが許可されるに値すること。結合子は床であり、評決ではありません。評価は依然として評価しなければなりません。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

@@ -1,0 +1,412 @@
+{
+ "page": "replay-bench",
+ "title": "Replay Bench — StegLearn Lesson 3",
+ "form": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "Watch the act performed",
+   "mr": "Ha act karun dakhavlela bagha",
+   "es": "Mira el acto realizado",
+   "fr": "Regarde l'acte accompli",
+   "it": "Guarda l'atto eseguito",
+   "nl": "Bekijk de handeling uitgevoerd",
+   "ja": "行為が実行される様子を見る"
+  },
+  {
+   "en": "This is a recorded performance of the act on this page, made for the camera on the StegLearn origin: Record A replayed to MATCH, then Record B replayed to its first departure. It is receipted on the StegLearn record.",
+   "mr": "Ya panavaril act cha ha ek recorded performance aahe, StegLearn origin var camera sathi banavlela: Record A replay karun MATCH paryant, mag Record B tyachya pahilya departure paryant. Ha StegLearn record var receipted aahe.",
+   "es": "Esto es una grabación del acto de esta página, hecha ante la cámara en el origen de StegLearn: Record A reproducido hasta MATCH, y después Record B reproducido hasta su primera divergencia. Está asentado en el registro de StegLearn.",
+   "fr": "Ceci est un enregistrement de l'acte de cette page, accompli devant la caméra sur l'origine StegLearn : Record A rejoué jusqu'à MATCH, puis Record B rejoué jusqu'à sa première divergence. Il est consigné dans le registre StegLearn.",
+   "it": "Questa è una registrazione dell'atto di questa pagina, eseguito davanti alla camera all'origine StegLearn: Record A riverificato fino a MATCH, poi Record B riverificato fino alla sua prima divergenza. È registrata nel registro di StegLearn.",
+   "nl": "Dit is een opgenomen uitvoering van de handeling op deze pagina, voor de camera uitgevoerd op de StegLearn-oorsprong: Record A opnieuw afgespeeld tot MATCH, daarna Record B tot zijn eerste afwijking. Het is vastgelegd in het StegLearn-record.",
+   "ja": "これはこのページの行為を、StegLearnのオリジンでカメラの前で実行した記録です。Record AをMATCHまで再検証し、続いてRecord Bを最初の分岐まで再検証します。これはStegLearnの記録にreceiptedされています。"
+  },
+  {
+   "en": "SHA-256 of the video file:",
+   "mr": "Video file cha SHA-256:",
+   "es": "SHA-256 del archivo de video:",
+   "fr": "SHA-256 du fichier vidéo :",
+   "it": "SHA-256 del file video:",
+   "nl": "SHA-256 van het videobestand:",
+   "ja": "動画ファイルのSHA-256："
+  },
+  {
+   "en": "Hash the video file with Lesson 1's page and compare. The file you watched is the file the record names, or it is not.",
+   "mr": "Video file la Lesson 1 chya panane hash kara ani tulana kara. Tumhi baghitleli file hi record ne nav dileli file aahe, ki nahi.",
+   "es": "Calcula el hash del archivo de video con la página de la Lección 1 y compáralo. El archivo que viste es el archivo que el registro nombra, o no lo es.",
+   "fr": "Calcule le hash du fichier vidéo avec la page de la Leçon 1 et compare. Le fichier que tu as regardé est le fichier que le registre nomme, ou il ne l'est pas.",
+   "it": "Calcola l'hash del file video con la pagina della Lezione 1 e confrontalo. Il file che hai guardato è il file che il registro nomina, oppure non lo è.",
+   "nl": "Bereken de hash van het videobestand met de pagina van Les 1 en vergelijk. Het bestand dat je bekeek is het bestand dat het record noemt, of het is het niet.",
+   "ja": "レッスン1のページで動画ファイルのhashを計算し、比較してください。あなたが見たファイルは、記録が名指すファイルか、そうでないかのどちらかです。"
+  },
+  {
+   "en": "The experiment: point an LLM at this video and ask for its playback, segment by segment, with its comments. Its playback is a replay of a performance. Where it agrees with the record, and where it first departs, is the result. Playbacks stand attributed to the watcher who produced them, and the record they grade against is the anchor chain.",
+   "mr": "Prayog: ekhadya LLM la ya video kade dakhavun tyala tyache playback manga, segment by segment, tyachya comments sah. Tyache playback manje ek performance che replay aahe. Te record shi kuthe julte, ani pahilyanda kuthe vegle hote, hech parinam. Playbacks te banavnaaryachya navane ubhe rahatat, ani jya record var te tapasle jatat to anchor chain aahe.",
+   "es": "El experimento: apunta un LLM a este video y pídele su reproducción, segmento a segmento, con sus comentarios. Su reproducción es un replay de una actuación. Dónde coincide con el registro, y dónde se aparta por primera vez, es el resultado. Las reproducciones quedan atribuidas al observador que las produjo, y el registro contra el que se evalúan es la cadena ancla.",
+   "fr": "L'expérience : pointe un LLM vers cette vidéo et demande-lui sa relecture, segment par segment, avec ses commentaires. Sa relecture est un replay d'une exécution. Là où elle s'accorde avec le registre, et là où elle s'en écarte pour la première fois, voilà le résultat. Les relectures restent attribuées à l'observateur qui les a produites, et le registre auquel elles se mesurent est la chaîne d'ancrage.",
+   "it": "L'esperimento: punta un LLM a questo video e chiedigli la sua riproduzione, segmento per segmento, con i suoi commenti. La sua riproduzione è un replay di un'esecuzione. Dove concorda con il registro, e dove se ne allontana per la prima volta, è il risultato. Le riproduzioni restano attribuite all'osservatore che le ha prodotte, e il registro rispetto al quale si misurano è la catena di ancoraggio.",
+   "nl": "Het experiment: richt een LLM op deze video en vraag om zijn weergave, segment voor segment, met zijn commentaar. Zijn weergave is een replay van een uitvoering. Waar die overeenkomt met het record, en waar die er voor het eerst van afwijkt, is het resultaat. Weergaven blijven toegeschreven aan de kijker die ze maakte, en het record waartegen ze worden beoordeeld is de ankerketen.",
+   "ja": "実験：LLMにこの動画を向け、区間ごとの再生とコメントを求めてください。その再生は、実行のreplayです。記録と一致する箇所、そして最初に離れる箇所が結果です。再生はそれを作った観察者のものとして帰属し、それらが照らされる記録はアンカーチェーンです。"
+  },
+  {
+   "en": "StegLearn — Lesson 3: Replay",
+   "mr": "StegLearn — Paath 3: Punha Padtalni",
+   "es": "StegLearn — Lección 3: Reproducción",
+   "fr": "StegLearn — Leçon 3 : Rejeu",
+   "it": "StegLearn — Lezione 3: Riproduzione",
+   "nl": "StegLearn — Les 3: Opnieuw afspelen",
+   "ja": "StegLearn — レッスン3：リプレイ"
+  },
+  {
+   "en": "Everything is computed on this device. Nothing is uploaded.",
+   "mr": "Sagla ganana yach device var hote. Kahich upload hot nahi.",
+   "es": "Todo se calcula en este dispositivo. No se sube nada.",
+   "fr": "Tout est calculé sur cet appareil. Rien n'est envoyé.",
+   "it": "Tutto viene calcolato su questo dispositivo. Non viene caricato niente.",
+   "nl": "Alles wordt op dit apparaat berekend. Er wordt niets geüpload.",
+   "ja": "すべてこの端末で計算します。何もアップロードしません。"
+  },
+  {
+   "en": "A finished record arrives from outside. This page trusts nothing in it. Replay means: recompute every link from the very start, using only the record's texts, and compare the recomputation against what the record claims — link by link, ending at the record's stated terminal anchor. The verdict is one word.",
+   "mr": "Ek tayar record baherun yeto. He page tyatlya kashavarhi vishwas thevat nahi. Replay mhanje: fakt record che texts vaprun, pratyek link agadi survati pasun punha kadha, ani ti ganana record je sangto tyashi tulana kara — link mage link, shevti record chya sangitlelya terminal anchor paryant. Nikal fakt ekach shabdat yeto.",
+   "es": "Un registro terminado llega desde fuera. Esta página no confía en nada de lo que contiene. Reproducir significa: volver a calcular cada enlace desde el principio, usando solo los textos del registro, y comparar ese cálculo con lo que el registro afirma, enlace por enlace, hasta llegar al ancla terminal indicada en el registro. El veredicto es una sola palabra.",
+   "fr": "Un enregistrement terminé arrive de l'extérieur. Cette page ne fait confiance à rien de ce qu'il contient. Rejouer veut dire : recalculer chaque lien depuis le tout début, en utilisant uniquement les textes de l'enregistrement, et comparer ce recalcul à ce que l'enregistrement prétend — lien par lien, jusqu'à l'ancre terminale indiquée dans l'enregistrement. Le verdict tient en un seul mot.",
+   "it": "Un record completo arriva dall'esterno. Questa pagina non si fida di niente di ciò che contiene. Riprodurre significa: ricalcolare ogni collegamento dall'inizio, usando solo i testi del record, e confrontare il ricalcolo con ciò che il record dichiara — collegamento per collegamento, fino all'ancora terminale dichiarata nel record. Il verdetto è una sola parola.",
+   "nl": "Een afgerond record komt van buitenaf binnen. Deze pagina vertrouwt niets ervan. Opnieuw afspelen betekent: bereken elke schakel opnieuw vanaf het allereerste begin, met alleen de teksten uit het record, en vergelijk die herberekening met wat het record beweert — schakel voor schakel, tot aan het opgegeven eindanker van het record. Het oordeel is één woord.",
+   "ja": "完成したレコードが外から届きます。このページは、その中の何も信用しません。リプレイとは、レコードのテキストだけを使って、すべてのリンクを最初から計算し直し、その結果をレコードの主張と比べることです。リンクを一つずつ、最後はレコードに書かれた終端アンカーまで比べます。判定は一言です。"
+  },
+  {
+   "en": "How a link is made",
+   "mr": "Link kasa tayar hoto",
+   "es": "Cómo se crea un enlace",
+   "fr": "Comment un lien est fabriqué",
+   "it": "Come viene creato un collegamento",
+   "nl": "Hoe een schakel wordt gemaakt",
+   "ja": "リンクの作り方"
+  },
+  {
+   "en": "Each entry's hash is the SHA-256 of the previous hash, a new line, and the entry's text. The chain starts from a first link of 64 zeros:",
+   "mr": "Pratyek entry cha hash mhanje aadhichya hash cha, eka navi line cha, ani entry chya text cha SHA-256. Saakhli 64 shunyancha pahila link pasun suru hote:",
+   "es": "El hash de cada entrada es el SHA-256 del hash anterior, un salto de línea y el texto de la entrada. La cadena empieza con un primer enlace de 64 ceros:",
+   "fr": "Le hash de chaque entrée est le SHA-256 du hash précédent, d'un saut de ligne et du texte de l'entrée. La chaîne commence par un premier lien de 64 zéros :",
+   "it": "L'hash di ogni voce è lo SHA-256 dell'hash precedente, di un a capo e del testo della voce. La catena inizia da un primo collegamento di 64 zeri:",
+   "nl": "De hash van elke invoer is de SHA-256 van de vorige hash, een nieuwe regel en de tekst van de invoer. De keten begint met een eerste schakel van 64 nullen:",
+   "ja": "各エントリのハッシュは、前のハッシュ、改行、そのエントリのテキストを合わせたものの SHA-256 です。チェーンは、64 個の 0 からなる最初のリンクから始まります："
+  },
+  {
+   "en": "So anyone holding the texts can rebuild every hash from the beginning, without asking the record to be honest about any of them.",
+   "mr": "Tyamule jyanchyakade he texts aahet, te survati pasun pratyek hash punha banvu shaktat — record tya hash vishayi pramanik aahe ka, he vicharaychi garaj nahi.",
+   "es": "Así, cualquiera que tenga los textos puede reconstruir cada hash desde el principio, sin tener que pedirle al registro que sea honesto con ninguno de ellos.",
+   "fr": "Ainsi, quiconque détient les textes peut reconstruire chaque hash depuis le début, sans avoir à demander à l'enregistrement d'être honnête sur l'un d'eux.",
+   "it": "Così chiunque abbia i testi può ricostruire ogni hash dall'inizio, senza dover chiedere al record di essere onesto su nessuno di essi.",
+   "nl": "Dus iedereen die de teksten heeft, kan elke hash vanaf het begin opnieuw opbouwen, zonder het record te hoeven vragen om over ook maar één ervan eerlijk te zijn.",
+   "ja": "だから、テキストを持っている人なら誰でも、レコードに正直さを求めることなく、すべてのハッシュを最初から作り直せます。"
+  },
+  {
+   "en": "The record format",
+   "mr": "Record cha format",
+   "es": "El formato del registro",
+   "fr": "Le format de l'enregistrement",
+   "it": "Il formato del record",
+   "nl": "Het formaat van het record",
+   "ja": "レコードの形式"
+  },
+  {
+   "en": "A record is plain text, in this shape:",
+   "mr": "Record mhanje plain text, ya swarupat:",
+   "es": "Un registro es texto plano, con esta forma:",
+   "fr": "Un enregistrement est du texte brut, sous cette forme :",
+   "it": "Un record è testo semplice, in questa forma:",
+   "nl": "Een record is gewone tekst, in deze vorm:",
+   "ja": "レコードはプレーンテキストで、この形です："
+  },
+  {
+   "en": "First line:",
+   "mr": "Pahili line:",
+   "es": "Primera línea:",
+   "fr": "Première ligne :",
+   "it": "Prima riga:",
+   "nl": "Eerste regel:",
+   "ja": "1 行目："
+  },
+  {
+   "en": "followed by the record's stated terminal hash — 64 hex characters.",
+   "mr": "tyanantar record cha sangitlela terminal hash — 64 hex akshare.",
+   "es": "seguida del hash terminal indicado en el registro: 64 caracteres hexadecimales.",
+   "fr": "suivie du hash terminal indiqué dans l'enregistrement — 64 caractères hexadécimaux.",
+   "it": "seguita dall'hash terminale dichiarato nel record — 64 caratteri esadecimali.",
+   "nl": "gevolgd door de opgegeven eindhash van het record — 64 hexadecimale tekens.",
+   "ja": "の後に、レコードに書かれた終端ハッシュ（16 進数 64 文字）が続きます。"
+  },
+  {
+   "en": "Then one line per entry: the entry number, then",
+   "mr": "Mag pratyek entry sathi ek line: entry number, mag",
+   "es": "Después, una línea por entrada: el número de la entrada, luego",
+   "fr": "Ensuite, une ligne par entrée : le numéro de l'entrée, puis",
+   "it": "Poi una riga per ogni voce: il numero della voce, poi",
+   "nl": "Daarna één regel per invoer: het invoernummer, dan",
+   "ja": "その後、エントリごとに 1 行：エントリ番号、次に"
+  },
+  {
+   "en": ", then the entry's stated hash, then",
+   "mr": ", mag entry cha sangitlela hash, mag",
+   "es": ", luego el hash indicado de la entrada, luego",
+   "fr": ", puis le hash indiqué de l'entrée, puis",
+   "it": ", poi l'hash dichiarato della voce, poi",
+   "nl": ", dan de opgegeven hash van de invoer, dan",
+   "ja": "、次にエントリに書かれたハッシュ、次に"
+  },
+  {
+   "en": ", then the entry's text.",
+   "mr": ", mag entry cha text.",
+   "es": ", luego el texto de la entrada.",
+   "fr": ", puis le texte de l'entrée.",
+   "it": ", poi il testo della voce.",
+   "nl": ", dan de tekst van de invoer.",
+   "ja": "、次にエントリのテキスト。"
+  },
+  {
+   "en": "Spaces around the",
+   "mr": "Separator",
+   "es": "Los espacios alrededor de los",
+   "fr": "Les espaces autour des",
+   "it": "Gli spazi intorno ai",
+   "nl": "Spaties rond de",
+   "ja": "区切り文字の前後の"
+  },
+  {
+   "en": "separators may vary and blank lines are ignored. If a line cannot be read, the page says so and stops. It never guesses.",
+   "mr": "chya bhovtalche spaces vegvegle asu shakatat ani rikamya lines sodun dilya jatat. Ek line vachata ali nahi, tar page tase sangto ani thambto. Te kadhich andaj lavat nahi.",
+   "es": "separadores pueden variar y las líneas en blanco se ignoran. Si una línea no se puede leer, la página lo dice y se detiene. Nunca adivina.",
+   "fr": "séparateurs peuvent varier et les lignes vides sont ignorées. Si une ligne ne peut pas être lue, la page le dit et s'arrête. Elle ne devine jamais.",
+   "it": "separatori possono variare e le righe vuote vengono ignorate. Se una riga non può essere letta, la pagina lo dice e si ferma. Non tira mai a indovinare.",
+   "nl": "scheidingstekens kunnen verschillen en lege regels worden genegeerd. Als een regel niet gelezen kan worden, zegt de pagina dat en stopt. Ze raadt nooit.",
+   "ja": "スペースは変わってもよく、空行は無視されます。読めない行があれば、ページはそう言って止まります。推測は決してしません。"
+  },
+  {
+   "en": "Load a record",
+   "mr": "Record load kara",
+   "es": "Cargar un registro",
+   "fr": "Charger un enregistrement",
+   "it": "Carica un record",
+   "nl": "Laad een record",
+   "ja": "レコードを読み込む"
+  },
+  {
+   "en": "Or paste a record of your own, in the same format:",
+   "mr": "Kinva tumcha swatacha record tyach format madhe paste kara:",
+   "es": "O pega un registro tuyo, en el mismo formato:",
+   "fr": "Ou collez un enregistrement à vous, dans le même format :",
+   "it": "Oppure incolla un record tuo, nello stesso formato:",
+   "nl": "Of plak een eigen record, in hetzelfde formaat:",
+   "ja": "または、同じ形式で自分のレコードを貼り付けてください："
+  },
+  {
+   "en": "Paste a record here",
+   "mr": "Ithe record paste kara",
+   "es": "Pega un registro aquí",
+   "fr": "Collez un enregistrement ici",
+   "it": "Incolla un record qui",
+   "nl": "Plak hier een record",
+   "ja": "ここにレコードを貼り付け"
+  },
+  {
+   "en": "Load pasted record",
+   "mr": "Paste kelela record load kara",
+   "es": "Cargar el registro pegado",
+   "fr": "Charger l'enregistrement collé",
+   "it": "Carica il record incollato",
+   "nl": "Geplakt record laden",
+   "ja": "貼り付けたレコードを読み込む"
+  },
+  {
+   "en": "Replay",
+   "mr": "Punha Padtalni",
+   "es": "Reproducir",
+   "fr": "Rejouer",
+   "it": "Riproduci",
+   "nl": "Opnieuw afspelen",
+   "ja": "リプレイ"
+  },
+  {
+   "en": "Replay recomputes every link from the genesis link of 64 zeros, using only the texts in the loaded record.",
+   "mr": "Replay fakt load kelelya record madhle texts vaprun, 64 shunyancha genesis link pasun pratyek link punha kadhto.",
+   "es": "Reproducir vuelve a calcular cada enlace desde el enlace génesis de 64 ceros, usando solo los textos del registro cargado.",
+   "fr": "Rejouer recalcule chaque lien depuis le lien genèse de 64 zéros, en utilisant uniquement les textes de l'enregistrement chargé.",
+   "it": "Riproduci ricalcola ogni collegamento dal collegamento genesi di 64 zeri, usando solo i testi del record caricato.",
+   "nl": "Opnieuw afspelen berekent elke schakel opnieuw vanaf de genesis-schakel van 64 nullen, met alleen de teksten in het geladen record.",
+   "ja": "リプレイは、読み込んだレコードのテキストだけを使って、64 個の 0 のジェネシスリンクからすべてのリンクを計算し直します。"
+  },
+  {
+   "en": "Recomputed terminal hash",
+   "mr": "Punha kadhlela terminal hash",
+   "es": "Hash terminal recalculado",
+   "fr": "Hash terminal recalculé",
+   "it": "Hash terminale ricalcolato",
+   "nl": "Opnieuw berekende eindhash",
+   "ja": "再計算した終端ハッシュ"
+  },
+  {
+   "en": "Record's stated anchor",
+   "mr": "Record cha sangitlela anchor",
+   "es": "Ancla indicada en el registro",
+   "fr": "Ancre indiquée dans l'enregistrement",
+   "it": "Ancora dichiarata nel record",
+   "nl": "Opgegeven anker van het record",
+   "ja": "レコードに書かれたアンカー"
+  },
+  {
+   "en": "Record's stated hash",
+   "mr": "Record cha sangitlela hash",
+   "es": "Hash indicado en el registro",
+   "fr": "Hash indiqué dans l'enregistrement",
+   "it": "Hash dichiarato nel record",
+   "nl": "Opgegeven hash van het record",
+   "ja": "レコードに書かれたハッシュ"
+  },
+  {
+   "en": "Recomputed hash",
+   "mr": "Punha kadhlela hash",
+   "es": "Hash recalculado",
+   "fr": "Hash recalculé",
+   "it": "Hash ricalcolato",
+   "nl": "Opnieuw berekende hash",
+   "ja": "再計算したハッシュ"
+  },
+  {
+   "en": "The exercise",
+   "mr": "Sarav",
+   "es": "El ejercicio",
+   "fr": "L'exercice",
+   "it": "L'esercizio",
+   "nl": "De oefening",
+   "ja": "練習"
+  },
+  {
+   "en": "Load Record A and replay it. Take the verdict.",
+   "mr": "Record A load kara ani replay kara. Nikal lihoon theva.",
+   "es": "Carga Record A y reprodúcelo. Anota el veredicto.",
+   "fr": "Chargez Record A et rejouez-le. Notez le verdict.",
+   "it": "Carica Record A e riproducilo. Prendi nota del verdetto.",
+   "nl": "Laad Record A en speel het opnieuw af. Noteer het oordeel.",
+   "ja": "Record A を読み込んでリプレイしてください。判定を書き留めてください。"
+  },
+  {
+   "en": "Load Record B and replay it. Take the verdict.",
+   "mr": "Record B load kara ani replay kara. Nikal lihoon theva.",
+   "es": "Carga Record B y reprodúcelo. Anota el veredicto.",
+   "fr": "Chargez Record B et rejouez-le. Notez le verdict.",
+   "it": "Carica Record B e riproducilo. Prendi nota del verdetto.",
+   "nl": "Laad Record B en speel het opnieuw af. Noteer het oordeel.",
+   "ja": "Record B を読み込んでリプレイしてください。判定を書き留めてください。"
+  },
+  {
+   "en": "The two records look almost the same. Your replay, and nothing else, told them apart. No one had to be trusted for that.",
+   "mr": "Donhi records jawaljawal sarkhech distat. Tumchya replay ne — ani fakt tyanach — te vegle sangitle. Tyasathi konavarhi vishwas thevava lagla nahi.",
+   "es": "Los dos registros se ven casi iguales. Tu reproducción, y nada más, los distinguió. No hizo falta confiar en nadie para eso.",
+   "fr": "Les deux enregistrements se ressemblent presque. Votre rejeu, et rien d'autre, les a distingués. Il n'a fallu faire confiance à personne pour cela.",
+   "it": "I due record sembrano quasi uguali. La tua riproduzione, e nient'altro, li ha distinti. Non è stato necessario fidarsi di nessuno per questo.",
+   "nl": "De twee records lijken bijna hetzelfde. Jouw herberekening, en niets anders, heeft ze uit elkaar gehouden. Daar hoefde niemand voor vertrouwd te worden.",
+   "ja": "2 つのレコードはほとんど同じに見えます。あなたのリプレイだけが、その 2 つを見分けました。そのために誰かを信用する必要はありませんでした。"
+  },
+  {
+   "en": "Two questions to answer in your own words:",
+   "mr": "Don prashna, tumchya swatachya shabdat uttare dya:",
+   "es": "Dos preguntas para responder con tus propias palabras:",
+   "fr": "Deux questions auxquelles répondre avec vos propres mots :",
+   "it": "Due domande a cui rispondere con parole tue:",
+   "nl": "Twee vragen om in je eigen woorden te beantwoorden:",
+   "ja": "自分の言葉で答える 2 つの質問："
+  },
+  {
+   "en": "What does a matching replay prove?",
+   "mr": "Julnara replay kay siddha karto?",
+   "es": "¿Qué demuestra una reproducción que coincide?",
+   "fr": "Qu'est-ce qu'un rejeu qui correspond prouve ?",
+   "it": "Cosa dimostra una riproduzione che corrisponde?",
+   "nl": "Wat bewijst een overeenkomende herberekening?",
+   "ja": "一致するリプレイは何を証明しますか？"
+  },
+  {
+   "en": "What does a matching replay",
+   "mr": "Julnara replay kay siddha karat",
+   "es": "¿Qué es lo que una reproducción que coincide",
+   "fr": "Qu'est-ce qu'un rejeu qui correspond",
+   "it": "Cosa una riproduzione corrispondente",
+   "nl": "Wat bewijst een overeenkomende herberekening",
+   "ja": "一致するリプレイが"
+  },
+  {
+   "en": "NOT",
+   "mr": "NAHI",
+   "es": "NO",
+   "fr": "ne prouve",
+   "it": "NON",
+   "nl": "NIET",
+   "ja": "証明しない"
+  },
+  {
+   "en": "prove?",
+   "mr": "?",
+   "es": "demuestra?",
+   "fr": "PAS ?",
+   "it": "dimostra?",
+   "nl": "?",
+   "ja": "のは何ですか？"
+  },
+  {
+   "en": "The first line could not be read. It must be \"anchor: \" followed by the terminal hash (64 hex characters). Nothing was replayed.",
+   "mr": "Pahili line vachata ali nahi. Ti \"anchor: \" asavi lagte, tyanantar terminal hash (64 hex akshare) asava lagto. Kahich replay zale nahi.",
+   "es": "No se pudo leer la primera línea. Debe ser \"anchor: \" seguida del hash terminal (64 caracteres hexadecimales). No se reprodujo nada.",
+   "fr": "La première ligne n'a pas pu être lue. Elle doit être \"anchor: \" suivie du hash terminal (64 caractères hexadécimaux). Rien n'a été rejoué.",
+   "it": "La prima riga non ha potuto essere letta. Deve essere \"anchor: \" seguita dall'hash terminale (64 caratteri esadecimali). Non è stato riprodotto niente.",
+   "nl": "De eerste regel kon niet worden gelezen. Die moet \"anchor: \" zijn, gevolgd door de eindhash (64 hexadecimale tekens). Er is niets opnieuw afgespeeld.",
+   "ja": "1 行目が読めませんでした。\"anchor: \" の後に終端ハッシュ（16 進数 64 文字）が続く形でなければなりません。何もリプレイされませんでした。"
+  },
+  {
+   "en": "The anchor on the first line is not 64 hex characters. Nothing was replayed.",
+   "mr": "Pahilya line varcha anchor 64 hex akshare nahi. Kahich replay zale nahi.",
+   "es": "El ancla de la primera línea no tiene 64 caracteres hexadecimales. No se reprodujo nada.",
+   "fr": "L'ancre de la première ligne ne fait pas 64 caractères hexadécimaux. Rien n'a été rejoué.",
+   "it": "L'ancora sulla prima riga non è di 64 caratteri esadecimali. Non è stato riprodotto niente.",
+   "nl": "Het anker op de eerste regel is geen 64 hexadecimale tekens. Er is niets opnieuw afgespeeld.",
+   "ja": "1 行目のアンカーは 16 進数 64 文字ではありません。何もリプレイされませんでした。"
+  },
+  {
+   "en": "The record is empty. Nothing was replayed.",
+   "mr": "Record rikama aahe. Kahich replay zale nahi.",
+   "es": "El registro está vacío. No se reprodujo nada.",
+   "fr": "L'enregistrement est vide. Rien n'a été rejoué.",
+   "it": "Il record è vuoto. Non è stato riprodotto niente.",
+   "nl": "Het record is leeg. Er is niets opnieuw afgespeeld.",
+   "ja": "レコードが空です。何もリプレイされませんでした。"
+  },
+  {
+   "en": "The record has an anchor but no entries. Nothing was replayed.",
+   "mr": "Record madhe anchor aahe, pan ekahi entry nahi. Kahich replay zale nahi.",
+   "es": "El registro tiene un ancla pero ninguna entrada. No se reprodujo nada.",
+   "fr": "L'enregistrement a une ancre mais aucune entrée. Rien n'a été rejoué.",
+   "it": "Il record ha un'ancora ma nessuna voce. Non è stato riprodotto niente.",
+   "nl": "Het record heeft een anker maar geen invoer. Er is niets opnieuw afgespeeld.",
+   "ja": "レコードにはアンカーはありますが、エントリがありません。何もリプレイされませんでした。"
+  },
+  {
+   "en": "Copy failed — select the hash and copy it by hand.",
+   "mr": "Copy zala nahi — hash nivdun hatane copy kara.",
+   "es": "La copia falló: selecciona el hash y cópialo a mano.",
+   "fr": "La copie a échoué — sélectionnez le hash et copiez-le à la main.",
+   "it": "Copia non riuscita — seleziona l'hash e copialo a mano.",
+   "nl": "Kopiëren mislukt — selecteer de hash en kopieer hem met de hand.",
+   "ja": "コピーに失敗しました — ハッシュを選択して手でコピーしてください。"
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "page": "stegneuro-path",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "The Path and the Crossing — StegLearn",
+   "mr": "Marg ani Crossing — StegLearn",
+   "es": "El camino y el cruce — StegLearn",
+   "fr": "Le chemin et la traversée — StegLearn",
+   "it": "Il percorso e l'attraversamento — StegLearn",
+   "nl": "Het pad en de oversteek — StegLearn",
+   "ja": "経路と横断 — StegLearn"
+  },
+  {
+   "en": "The Path and the Crossing",
+   "mr": "Marg ani Crossing",
+   "es": "El camino y el cruce",
+   "fr": "Le chemin et la traversée",
+   "it": "Il percorso e l'attraversamento",
+   "nl": "Het pad en de oversteek",
+   "ja": "経路と横断"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "A path is an ordered sequence of named segments. A crossing enters segment one from outside, then segment two from segment one, and so on to the end of the path. Each segment is physical or logical: a device, a WiFi hop, a cellular network, a host, or a surface, a registry, a queue, a store. Each carries a plain-words label in the terms the path's owner uses for their own path: your phone, your WiFi, the cellular network, the host, the task registry. Segment names are unique in a path, and a path that tries to reuse a name is refused at construction, because a diagnosis that cannot name its segment exactly cannot be checked.",
+   "mr": "Marg mhanje nav dilelya segment chi kramane lavleli malika. Crossing baherun pahilya segment madhe pravesh karte, mag pahilya segment madhun dusrya segment madhe, ani asach margachya shevatparyant. Pratyek segment physical kiwa logical asato: ek device, ek WiFi hop, ek cellular network, ek host, kiwa ek surface, ek registry, ek queue, ek store. Pratyekavar margachya malkane swatachya margasathi vaparlelya shabdanmadhye sadhya shabdatil label asate: tumcha phone, tumcha WiFi, cellular network, host, task registry. Segment chi nave eka margat unique astat, ani nav punha vaparnyacha prayatna karnara marg construction velich nakarla jato, karan jya diagnosis la ticha segment nemkepanane sangta yet nahi, ti tapasta yet nahi.",
+   "es": "Un camino es una secuencia ordenada de segmentos con nombre. Un cruce entra en el segmento uno desde fuera, luego en el segmento dos desde el segmento uno, y así sucesivamente hasta el final del camino. Cada segmento es físico o lógico: un dispositivo, un salto WiFi, una red celular, un host, o una superficie, un registro, una cola, un almacén. Cada uno lleva una etiqueta en palabras sencillas en los términos que el propietario del camino usa para su propio camino: tu teléfono, tu WiFi, la red celular, el host, el registro de tareas. Los nombres de los segmentos son únicos en un camino, y un camino que intenta reutilizar un nombre es rechazado en la construcción, porque un diagnóstico que no puede nombrar su segmento exactamente no puede ser comprobado.",
+   "fr": "Un chemin est une séquence ordonnée de segments nommés. Une traversée entre dans le segment un depuis l'extérieur, puis dans le segment deux depuis le segment un, et ainsi de suite jusqu'à la fin du chemin. Chaque segment est physique ou logique : un appareil, un saut WiFi, un réseau cellulaire, un hôte, ou une surface, un registre, une file, un magasin. Chacun porte une étiquette en mots simples dans les termes que le propriétaire du chemin utilise pour son propre chemin : votre téléphone, votre WiFi, le réseau cellulaire, l'hôte, le registre des tâches. Les noms des segments sont uniques dans un chemin, et un chemin qui essaie de réutiliser un nom est refusé à la construction, parce qu'un diagnostic qui ne peut pas nommer son segment exactement ne peut pas être vérifié.",
+   "it": "Un percorso è una sequenza ordinata di segmenti con nome. Un attraversamento entra nel segmento uno dall'esterno, poi nel segmento due dal segmento uno, e così via fino alla fine del percorso. Ogni segmento è fisico o logico: un dispositivo, un salto WiFi, una rete cellulare, un host, oppure una superficie, un registro, una coda, un archivio. Ciascuno porta un'etichetta in parole semplici nei termini che il proprietario del percorso usa per il proprio percorso: il tuo telefono, il tuo WiFi, la rete cellulare, l'host, il registro delle attività. I nomi dei segmenti sono unici in un percorso, e un percorso che cerca di riutilizzare un nome viene rifiutato alla costruzione, perché una diagnosi che non riesce a nominare il suo segmento esattamente non può essere verificata.",
+   "nl": "Een pad is een geordende reeks van benoemde segmenten. Een oversteek komt van buitenaf segment één binnen, dan segment twee vanuit segment één, en zo verder tot het einde van het pad. Elk segment is fysiek of logisch: een apparaat, een WiFi-hop, een cellulair netwerk, een host, of een oppervlak, een register, een wachtrij, een opslag. Elk draagt een label in gewone woorden in de termen die de eigenaar van het pad voor zijn eigen pad gebruikt: je telefoon, je WiFi, het cellulaire netwerk, de host, het takenregister. Segmentnamen zijn uniek in een pad, en een pad dat een naam probeert te hergebruiken wordt bij de constructie geweigerd, omdat een diagnose die haar segment niet exact kan benoemen niet kan worden gecontroleerd.",
+   "ja": "経路とは、名前付きセグメントの順序付けられた列です。横断は外部からセグメント1に入り、次にセグメント1からセグメント2に入り、経路の終わりまで同様に続きます。各セグメントは物理的または論理的です。すなわち、端末、WiFiホップ、携帯電話ネットワーク、ホスト、あるいは表面、レジストリ、キュー、ストアです。各セグメントには、経路の所有者が自分の経路に使う言葉で、平易な言葉のラベルが付けられます。あなたの電話、あなたのWiFi、携帯電話ネットワーク、ホスト、タスクレジストリです。セグメント名は経路の中で一意であり、名前を再利用しようとする経路は構築時に拒否されます。なぜなら、自分のセグメントを正確に名指せない診断は検証できないからです。"
+  },
+  {
+   "en": "The path is the node the channel constructs. Setting a path means naming its segment set, their order, their kinds, and the observers whose observations the record will admit. Nothing else about the carrier enters the form. The transition a crossing is, a packet traversing a network segment, a frame crossing a service boundary, a pulse propagating along a channel, is the modality's own business, stated per medium when the form is set for that medium.",
+   "mr": "Marg ha channel bandhato to node ahe. Marg set karne mhanje tyacha segment set, tyancha kram, tyanche prakar, ani jya observeranchya observation na record admit karel te observers sangne. Carrier baddal dusre kahich form madhe yet nahi. Crossing jya transition ne hote, network segment madhun janare packet, service boundary olandnari frame, channel var pudhe janara pulse, ha tya modality cha swatacha vyavhar ahe, jevha form tya medium sathi set kele jate tevha pratyek medium nusar sangitla jato.",
+   "es": "El camino es el nodo que el canal construye. Establecer un camino significa nombrar su conjunto de segmentos, su orden, sus tipos, y los observadores cuyas observaciones admitirá el registro. Nada más sobre el portador entra en la forma. La transición que es un cruce, un paquete que atraviesa un segmento de red, una trama que cruza un límite de servicio, un pulso que se propaga por un canal, es asunto propio de la modalidad, declarado por medio cuando la forma se establece para ese medio.",
+   "fr": "Le chemin est le nœud que le canal construit. Définir un chemin signifie nommer son ensemble de segments, leur ordre, leurs types, et les observateurs dont le registre admettra les observations. Rien d'autre sur le porteur n'entre dans la forme. La transition qu'est une traversée, un paquet traversant un segment de réseau, une trame franchissant une frontière de service, une impulsion se propageant le long d'un canal, est l'affaire propre de la modalité, énoncée par support lorsque la forme est définie pour ce support.",
+   "it": "Il percorso è il nodo che il canale costruisce. Impostare un percorso significa nominare il suo insieme di segmenti, il loro ordine, i loro tipi, e gli osservatori le cui osservazioni il record ammetterà. Nient'altro sul vettore entra nella forma. La transizione che è un attraversamento, un pacchetto che attraversa un segmento di rete, un frame che attraversa un confine di servizio, un impulso che si propaga lungo un canale, è affare proprio della modalità, dichiarato per mezzo quando la forma viene impostata per quel mezzo.",
+   "nl": "Het pad is het knooppunt dat het kanaal construeert. Een pad instellen betekent de segmentverzameling, hun volgorde, hun soorten, en de waarnemers wier waarnemingen het record zal toelaten, benoemen. Niets anders over de drager komt in de vorm. De overgang die een oversteek is, een pakket dat een netwerksegment doorkruist, een frame dat een servicegrens oversteekt, een puls die zich langs een kanaal voortplant, is de eigen zaak van de modaliteit, per medium vermeld wanneer de vorm voor dat medium wordt ingesteld.",
+   "ja": "経路は、チャネルが構築するノードです。経路を設定するとは、そのセグメント集合、その順序、その種類、そして記録が認める観測を行う観測者を名指すことです。担体については、それ以外は何も形式に入りません。横断である遷移、すなわちネットワークセグメントを通過するパケット、サービスの境界を越えるフレーム、チャネルに沿って伝播するパルスは、そのモダリティ自身の事柄であり、その媒体向けに形式が設定されるときに媒体ごとに述べられます。"
+  },
+  {
+   "en": "That is the load-bearing move of the whole protocol: the modality is a variable of the form, never an element of it. The form is stated over crossings, segments, and observations, and it holds for any carrier that admits them: electrical conduction, radio frequency, optical, acoustic, chemical, mechanical, neural. Change the carrier and the variables change; the form does not. A lesson set that taught a separate protocol per medium would be teaching the variables and calling them the mathematics.",
+   "mr": "Tech sampurna protocol chi bhar vahenari chaal ahe: modality ha form cha variable ahe, kadhich tyacha element nahi. Form crossing, segment ani observation var sangitli jate, ani ti tyanna admit karnarya konatyahi carrier sathi tikte: electrical conduction, radio frequency, optical, acoustic, chemical, mechanical, neural. Carrier badla ani variable badaltat; form badlat nahi. Pratyek medium sathi vegla protocol shikavnara paath sanch variable shikavat asel ani tyannach ganit mhanat asel.",
+   "es": "Ese es el movimiento que sostiene todo el protocolo: la modalidad es una variable de la forma, nunca un elemento de ella. La forma se enuncia sobre cruces, segmentos y observaciones, y vale para cualquier portador que los admita: conducción eléctrica, radiofrecuencia, óptico, acústico, químico, mecánico, neuronal. Cambia el portador y las variables cambian; la forma no. Un conjunto de lecciones que enseñara un protocolo separado por medio estaría enseñando las variables y llamándolas las matemáticas.",
+   "fr": "C'est le geste porteur de tout le protocole : la modalité est une variable de la forme, jamais un élément d'elle. La forme s'énonce sur les traversées, les segments et les observations, et elle vaut pour tout porteur qui les admet : conduction électrique, radiofréquence, optique, acoustique, chimique, mécanique, neuronal. Changez le porteur et les variables changent ; la forme ne change pas. Un ensemble de leçons qui enseignerait un protocole séparé par support enseignerait les variables et les appellerait les mathématiques.",
+   "it": "È questa la mossa portante dell'intero protocollo: la modalità è una variabile della forma, mai un elemento di essa. La forma è enunciata su attraversamenti, segmenti e osservazioni, e vale per qualsiasi vettore che li ammetta: conduzione elettrica, radiofrequenza, ottico, acustico, chimico, meccanico, neurale. Cambia il vettore e le variabili cambiano; la forma no. Un insieme di lezioni che insegnasse un protocollo separato per mezzo starebbe insegnando le variabili e chiamandole la matematica.",
+   "nl": "Dat is de dragende zet van het hele protocol: de modaliteit is een variabele van de vorm, nooit een element ervan. De vorm wordt geformuleerd over oversteken, segmenten en waarnemingen, en zij geldt voor elke drager die ze toelaat: elektrische geleiding, radiofrequentie, optisch, akoestisch, chemisch, mechanisch, neuraal. Verander de drager en de variabelen veranderen; de vorm niet. Een lessenset die per medium een apart protocol zou onderwijzen, zou de variabelen onderwijzen en ze de wiskunde noemen.",
+   "ja": "それがプロトコル全体の要となる動きです。モダリティは形式の変数であり、決してその要素ではありません。形式は横断、セグメント、観測について述べられ、それらを認めるあらゆる担体に対して成り立ちます。電気伝導、無線周波数、光学、音響、化学、機械、神経です。担体を変えれば変数は変わりますが、形式は変わりません。媒体ごとに別々のプロトコルを教えるレッスン集は、変数を教えてそれを数学と呼ぶことになるでしょう。"
+  },
+  {
+   "en": "The instantiations, at their grades",
+   "mr": "Tyanche instantiation, tyanchya grade nusar",
+   "es": "Las instanciaciones, en sus grados",
+   "fr": "Les instanciations, à leurs grades",
+   "it": "Le istanziazioni, ai loro gradi",
+   "nl": "De instantiaties, in hun graden",
+   "ja": "インスタンス化を、そのグレードで"
+  },
+  {
+   "en": "Data-network paths stand Demonstrated: the operating form, live across the fleet's paths since December 2026, with pair-level crossing fidelity demonstrated over the standing pair record. Logical service topologies stand Demonstrated: paths of surfaces, registries, queues, and stores, whose standing specimen is work read on the wrong surface. Radio-frequency and energy media stand Provisional, instantiated by variable from demonstrated media, with no dedicated corpus of their own yet. Neural channels stand at the grades their own lesson states: the data legs at specimen grade, the crossing itself Not Demonstrated. Any other carrier takes the form with its variables set for the medium, and asserts nothing beyond the form.",
+   "mr": "Data-network marg Demonstrated ahet: karyarat form, December 2026 pasun fleet chya marganvar live, standing pair record var pair-level crossing fidelity demonstrated sahit. Logical service topology Demonstrated ahet: surface, registry, queue ani store yanche marg, jyacha standing specimen mhanje chukichya surface var vachlele kaam. Radio-frequency ani energy media Provisional ahet, demonstrated media madhun variable ne instantiated, swatacha vegla corpus ajun naslela. Neural channel tyanchya swatachya paathane sangitlelya grade var ahet: data leg specimen grade var, crossing swata Not Demonstrated. Dusra konatahi carrier form gheto, tyache variable tya medium sathi set karun, ani form chya palikade kahich dawa karat nahi.",
+   "es": "Las rutas de red de datos están Demonstrated: la forma operativa, en vivo en las rutas de la flota desde diciembre de 2026, con fidelidad de cruce a nivel de par demostrada sobre el registro de pares permanente. Las topologías lógicas de servicios están Demonstrated: rutas de superficies, registros, colas y almacenes, cuyo espécimen permanente es trabajo leído en la superficie equivocada. Los medios de radiofrecuencia y energía están Provisional, instanciados por variable desde medios demostrados, sin un corpus propio dedicado todavía. Los canales neuronales están en los grados que enuncia su propia lección: las patas de datos en grado de espécimen, el cruce mismo Not Demonstrated. Cualquier otro portador toma la forma con sus variables establecidas para el medio, y no afirma nada más allá de la forma.",
+   "fr": "Les chemins de réseau de données sont Demonstrated : la forme opérante, en service sur les chemins de la flotte depuis décembre 2026, avec une fidélité de traversée au niveau du pair démontrée sur le registre de paires permanent. Les topologies logiques de services sont Demonstrated : des chemins de surfaces, registres, files et magasins, dont le spécimen permanent est du travail lu sur la mauvaise surface. Les supports de radiofréquence et d'énergie sont Provisional, instanciés par variable à partir de supports démontrés, sans corpus propre dédié pour l'instant. Les canaux neuronaux sont aux grades qu'énonce leur propre leçon : les jambes de données au grade de spécimen, la traversée elle-même Not Demonstrated. Tout autre porteur prend la forme avec ses variables définies pour le support, et n'affirme rien au-delà de la forme.",
+   "it": "Le rotte di rete dati sono Demonstrated: la forma operativa, attiva sulle rotte della flotta da dicembre 2026, con fedeltà di attraversamento a livello di coppia dimostrata sul record permanente delle coppie. Le topologie logiche di servizi sono Demonstrated: percorsi di superfici, registri, code e archivi, il cui specimen permanente è lavoro letto sulla superficie sbagliata. I mezzi a radiofrequenza ed energetici sono Provisional, istanziati per variabile da mezzi dimostrati, senza ancora un corpus proprio dedicato. I canali neurali sono ai gradi che la loro stessa lezione enuncia: le gambe dati a grado di specimen, l'attraversamento stesso Not Demonstrated. Qualsiasi altro vettore prende la forma con le sue variabili impostate per il mezzo, e non afferma nulla oltre la forma.",
+   "nl": "Dat netwerkpaden zijn Demonstrated: de werkende vorm, live over de paden van de vloot sinds december 2026, met oversteektrouw op paarniveau aangetoond over het staande paarrecord. Logische servicetopologieën zijn Demonstrated: paden van oppervlakken, registers, wachtrijen en opslagen, waarvan het staande specimen werk is dat op het verkeerde oppervlak is gelezen. Radiofrequentie- en energiemedia zijn Provisional, per variabele geïnstantieerd uit aangetoonde media, nog zonder eigen toegewijd corpus. Neurale kanalen staan op de graden die hun eigen les vermeldt: de datapoten op specimengraad, de oversteek zelf Not Demonstrated. Elke andere drager neemt de vorm met zijn variabelen ingesteld voor het medium, en beweert niets voorbij de vorm.",
+   "ja": "データネットワーク経路はDemonstratedです。運用形式であり、2026年12月以来フリートの経路で稼働し、常設のペア記録に対してペアレベルの横断忠実度が実証されています。論理的サービストポロジーはDemonstratedです。表面、レジストリ、キュー、ストアの経路であり、その常設の標本は、誤った表面で読み取られた作業です。無線周波数媒体とエネルギー媒体はProvisionalであり、実証済みの媒体から変数によってインスタンス化され、まだ独自の専用コーパスはありません。神経チャネルは、それ自身のレッスンが述べるグレードにあります。データレグは標本グレード、横断自体はNot Demonstratedです。その他の担体は、その媒体向けに変数を設定して形式を取り、形式を超えることは何も主張しません。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "Take a failure you have actually met, a page that would not load, a message that never arrived, work that vanished between two surfaces, and write its path: the segments in crossing order, each with the plain-words label you yourself use for it. Then mark which segments anyone observed, and which were only assumed. Most paths people carry in their heads have two segments, here and there, and the whole middle unobserved. The exercise is the middle: a path is only as diagnosable as its segments are named.",
+   "mr": "Tumhi kharokhar bhetlela ek apayash ghya, load na honare page, kadhich na pohoclela sandesh, done surface chya darmyan haravlele kaam, ani tyacha marg liha: crossing chya kramane segment, pratyekavar tumhi swata vaparat aslele sadhya shabdatil label. Mag konate segment koni pahile, ani konate fakt gruheet dharle te chinhankit kara. Bahutek lokanchya dokyat aslelya margat done segment astat, ikde ani tikde, ani sampurna madhla bhag na pahilela. Sarav mhanje to madhla bhag: marg titkach diagnosable asto jitkya tyachya segment na nave astat.",
+   "es": "Toma un fallo que hayas encontrado de verdad, una página que no cargaba, un mensaje que nunca llegó, trabajo que desapareció entre dos superficies, y escribe su camino: los segmentos en orden de cruce, cada uno con la etiqueta en palabras sencillas que tú mismo usas para él. Luego marca qué segmentos observó alguien, y cuáles fueron solo supuestos. La mayoría de los caminos que la gente lleva en la cabeza tienen dos segmentos, aquí y allí, y todo el medio sin observar. El ejercicio es el medio: un camino solo es tan diagnosticable como nombrados estén sus segmentos.",
+   "fr": "Prenez un échec que vous avez réellement rencontré, une page qui ne voulait pas se charger, un message qui n'est jamais arrivé, du travail qui a disparu entre deux surfaces, et écrivez son chemin : les segments en ordre de traversée, chacun avec l'étiquette en mots simples que vous utilisez vous-même pour lui. Puis marquez quels segments quelqu'un a observés, et lesquels ont seulement été supposés. La plupart des chemins que les gens portent dans leur tête ont deux segments, ici et là, et tout le milieu non observé. L’exercice est le milieu : un chemin n'est diagnosticable qu'autant que ses segments sont nommés.",
+   "it": "Prendi un fallimento che hai davvero incontrato, una pagina che non si caricava, un messaggio che non è mai arrivato, lavoro sparito tra due superfici, e scrivi il suo percorso: i segmenti in ordine di attraversamento, ciascuno con l'etichetta in parole semplici che tu stesso usi per lui. Poi segna quali segmenti qualcuno ha osservato, e quali sono stati solo supposti. La maggior parte dei percorsi che le persone portano in testa ha due segmenti, qui e là, e tutto il mezzo non osservato. L’esercizio è il mezzo: un percorso è diagnosticabile solo quanto i suoi segmenti sono nominati.",
+   "nl": "Neem een mislukking die je echt bent tegengekomen, een pagina die niet wilde laden, een bericht dat nooit aankwam, werk dat tussen twee oppervlakken verdween, en schrijf zijn pad: de segmenten in oversteekvolgorde, elk met het label in gewone woorden dat je er zelf voor gebruikt. Markeer dan welke segmenten iemand heeft waargenomen, en welke alleen werden aangenomen. De meeste paden die mensen in hun hoofd dragen hebben twee segmenten, hier en daar, en het hele midden onwaargenomen. De oefening is het midden: een pad is alleen zo diagnosticeerbaar als zijn segmenten benoemd zijn.",
+   "ja": "実際に遭遇した失敗を取り上げてください。読み込めなかったページ、決して届かなかったメッセージ、二つの表面の間で消えた作業です。その経路を書いてください。横断順のセグメントで、それぞれにあなた自身が使う平易な言葉のラベルを付けてください。次に、どのセグメントを誰かが観測したか、どのセグメントが単に想定されただけかを印してください。ほとんどの人が頭の中に持つ経路は、ここ、と、あそこ、の二つのセグメントで、真ん中全体が観測されていません。練習問題はその真ん中です。経路は、そのセグメントが名指されている程度にしか診断できません。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "The pair at this integration is the path definition and the corpus's first observation of it. The definition stands recorded with the first observation, so the path a derivation grades is the path that was declared, not a path reconstructed afterward to fit the outcome.",
+   "mr": "Ya integration var jodi mhanje margachi vyakhya ani corpus che tiche pahile observation. Vyakhya pahilya observation sobat record keleli ahe, tyamule derivation jya margala grade karte to marg ghoshit kelela marg ahe, nikalala julaavnyasathi nantar punha bandhlela marg nahi.",
+   "es": "El par en esta integración es la definición del camino y la primera observación que el corpus hace de él. La definición queda registrada con la primera observación, de modo que el camino que una derivación califica es el camino que fue declarado, no un camino reconstruido después para ajustarse al resultado.",
+   "fr": "La paire à cette intégration est la définition du chemin et la première observation que le corpus en fait. La définition est enregistrée avec la première observation, de sorte que le chemin qu'une dérivation note est le chemin qui a été déclaré, non un chemin reconstruit après coup pour correspondre au résultat.",
+   "it": "La coppia a questa integrazione è la definizione del percorso e la prima osservazione che il corpus ne fa. La definizione è registrata con la prima osservazione, così che il percorso che una derivazione valuta è il percorso che è stato dichiarato, non un percorso ricostruito dopo per adattarsi all'esito.",
+   "nl": "Het paar bij deze integratie is de paddefinitie en de eerste waarneming ervan door het corpus. De definitie staat geregistreerd met de eerste waarneming, zodat het pad dat een afleiding beoordeelt het pad is dat werd verklaard, niet een pad dat achteraf is gereconstrueerd om bij de uitkomst te passen.",
+   "ja": "この統合におけるペアは、経路の定義と、それに対するコーパスの最初の観測です。定義は最初の観測と共に記録されるため、導出がグレード付けする経路は宣言された経路であり、結果に合わせるために後から再構築された経路ではありません。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: any signal path, in any carrier, can be described once, in the owner's own words, in a form every later mechanism of this set can grade. What it does not prove: that the description is complete. A segment nobody named is a segment no observation can grade, and the derivation will say so, as UNOBSERVED or as a loss it cannot localize, rather than papering over the gap.",
+   "mr": "Te kay siddha karta: konatyahi carrier madhil konatahi signal marg ekdach, malkachya swatachya shabdat, asha form madhe varnan karta yeto jyala ya sanchacha pratyek pudhcha mechanism grade karu shakto. Te kay siddha karat nahi: varnan purna ahe. Jya segment la konich nav dile nahi to segment konatehi observation grade karu shakat nahi, ani derivation tech sangel, UNOBSERVED mhanun kiwa sthan nishchit karu na shaknari loss mhanun, antar lapavnya peksha.",
+   "es": "Lo que prueba: cualquier ruta de señal, en cualquier portador, puede describirse una vez, en las propias palabras del propietario, en una forma que cada mecanismo posterior de este conjunto puede calificar. Lo que no prueba: que la descripción sea completa. Un segmento que nadie nombró es un segmento que ninguna observación puede calificar, y la derivación lo dirá así, como UNOBSERVED o como una pérdida que no puede localizar, en lugar de disimular la brecha.",
+   "fr": "Ce qu'elle prouve : tout chemin de signal, dans tout porteur, peut être décrit une fois, dans les propres mots du propriétaire, dans une forme que chaque mécanisme ultérieur de cet ensemble peut noter. Ce qu'elle ne prouve pas : que la description soit complète. Un segment que personne n'a nommé est un segment qu'aucune observation ne peut noter, et la dérivation le dira ainsi, comme UNOBSERVED ou comme une perte qu'elle ne peut pas localiser, plutôt que de masquer l'écart.",
+   "it": "Cosa prova: qualsiasi percorso di segnale, in qualsiasi vettore, può essere descritto una volta, nelle parole proprie del proprietario, in una forma che ogni meccanismo successivo di questo insieme può valutare. Cosa non prova: che la descrizione sia completa. Un segmento che nessuno ha nominato è un segmento che nessuna osservazione può valutare, e la derivazione lo dirà così, come UNOBSERVED o come una perdita che non riesce a localizzare, invece di coprire il vuoto.",
+   "nl": "Wat het bewijst: elk signaalpad, in elke drager, kan eenmaal worden beschreven, in de eigen woorden van de eigenaar, in een vorm die elk later mechanisme van deze set kan beoordelen. Wat het niet bewijst: dat de beschrijving volledig is. Een segment dat niemand heeft benoemd is een segment dat geen waarneming kan beoordelen, en de afleiding zal dat zo zeggen, als UNOBSERVED of als een verlies dat zij niet kan lokaliseren, in plaats van de kloof te bedekken.",
+   "ja": "何を証明するか。あらゆる担体におけるあらゆる信号経路は、所有者自身の言葉で一度だけ記述でき、このセットの後のあらゆる仕組みがグレード付けできる形式で記述できます。何を証明しないか。その記述が完全であることは証明しません。誰も名指さなかったセグメントは、どの観測もグレード付けできないセグメントであり、導出はそのことを、隙間を覆い隠すのではなく、UNOBSERVED として、あるいは局所化できない損失として、そのように述べるでしょう。"
+  },
+  {
+   "en": "Back to StegNeuro",
+   "mr": "StegNeuro kade parat",
+   "es": "Volver a StegNeuro",
+   "fr": "Retour à StegNeuro",
+   "it": "Torna a StegNeuro",
+   "nl": "Terug naar StegNeuro",
+   "ja": "StegNeuroに戻る"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}
