@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Name Is Not the Node — StegLearn</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1a1a1a; --dim: #5a5a5a; --line: #c9c9c9; --bg: #ffffff; --card: #f4f4f2; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ececec; --dim: #a8a8a8; --line: #3d3d3d; --bg: #161616; --card: #202020; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px 48px; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 24px 0 6px; }
+  p { margin: 0 0 14px; }
+  .byline { color: var(--dim); font-size: 16px; margin-bottom: 18px; }
+  .note { color: var(--dim); font-size: 15px; }
+  .exhibit { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; white-space: pre-line; overflow-wrap: anywhere; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>The Name Is Not the Node</h1>
+  <p class="byline">A StegLearn lesson in security. The specimens stand on the public record: the reference node SV-NODE-9fdb116d9520079e71a7f82b, and entries 286 to 288 of the StegLearn chain, where the live verification surface receipted a segment under a form-valid marker and refused a close presented under a different identifier.</p>
+  <p>A NodeID is not a string a device carries. It is an anchored act: a node's standing is recomputed from the anchor chain, and a device is registered exactly when its genesis chain carries Receipt #1. The device itself is transport and translation only; the genesis chain is the same whatever host serves it, and standing is derived from that chain, not conferred by whichever server a reader happens to reach. Anyone may read the derivation. There are no hidden factors in it: the form of the identifier, the rule that derives it, and the record it derives from are all published.</p>
+  <p>The published form is short: the letters SV-NODE-, then 24 lowercase hexadecimal characters. That is the whole of the form, and it is why copying a NodeID is trivial. Anyone can read the reference node's identifier off the public record and type it anywhere, character for character, in a second. The question this lesson answers is what that copy buys. The answer is: the form, and nothing else. The string is not the identity. The derivation is.</p>
+  <h2>Two checks, two grades</h2>
+  <p>Two different checks can be run over a presented NodeID, and they answer at two different grades. The form check asks only whether the string matches the published form. The derivation check asks the anchor chain: recompute this node's genesis, and say whether Receipt #1 stands in it. The first check is cheap and sees nothing but shape. The second is the identity question, and it can only be answered from the record.</p>
+  <p>The StegLearn verification surface runs the first check and says so on its face. A verification entry on the StegLearn chain records the NodeID exactly as presented, and its detail reads: form: verified. presence: not established at this surface. That is not a gap being hidden; it is the grade being named. No per-NodeID public read exists at the surfaces this one can reach, so the surface does not perform the derivation and does not claim it. What the surface does bind is pairing: a segment of verifications closes only under the same NodeID that opened it, so a receipt and its assessment cannot be split apart or reattributed to another identifier.</p>
+  <h2>The act</h2>
+  <p>Three identifiers, presented to the checks by hand. Run the form check over each. Then state what the verification surface would do with each, and what the derivation check answers for each. Then check your verdicts against the printed results. The derivation answers are this lesson's miniature of the live act: in the world, the derivation is a recomputation over the published anchor chain, which any reader can run.</p>
+  <p class="exhibit">Record A — a presented identifier:
+SV-NODE-9fdb116d9520079e71a7f82b
+(the reference node, copied character for character from the public record)
+
+Record B — a presented identifier:
+SV-NODE-111111111111111111111111
+(invented for the build's own test; the close presented under it was refused, and nothing was appended)
+
+Record C — a presented identifier:
+SV-NODE-9FDB116D9520079E71A7F82B
+(the reference identifier with its case changed)
+
+Printed results: Form check — A PASS, B PASS, C FAIL: A and B both match the published form; C does not, because the form is lowercase. The surface — A and B are each receipted exactly as presented, presence not established for either; C is refused before any entry is made. The derivation — A derives: its genesis stands anchored, Receipt #1 stands in it, and its standing was reported HEALTHY on 2026-12-22. B derives nothing: no genesis, no Receipt #1, no node; the form is the whole of it. C derives nothing, and is not an identifier under the rule at all.</p>
+  <p>Record B is the quieter lesson. It passes every check the surface runs, and it is nothing: a shape with no history behind it. That is not the surface failing. The surface claimed the form grade and the pairing, and delivered exactly that grade. The failure would be a reader's: mistaking a form-grade receipt for a derivation-grade standing. The two grades are kept apart on the face of every entry, so that mistake is the reader's own, never the record's.</p>
+  <h2>What spoofing would take</h2>
+  <p>To spoof the reference node is not to type its identifier. It is to make the derivation itself answer falsely: to present a genesis history for that identifier that recomputes into the anchor chain, carrying a Receipt #1, without the public replay noticing the substitution. That means defeating the hash chain and the published record together, in public, against every reader who replays it. Nothing in the attempt is helped by secrecy, because the design keeps none: the form is published, the derivation rule is published, the anchor chain is published, and this lesson is published. The security is the derivation, not obscurity.</p>
+  <p>The pairing rule shows the same boundary from the other side. On the StegLearn chain, the operator's own specimen segment stands under SV-NODE-000000000000000000000000, a form-valid marker that is no one's node, and its entries say so on their face. A close presented under Record B's identifier was refused and appended nothing, because no segment stood open under it. A copied identifier can open a segment of its own and close it; what it cannot do is close, reopen, or claim the segment of the identifier it copied. The receipts accrue to the string presented; the standing accrues only to the history derived.</p>
+  <h2>The honest limits</h2>
+  <p>The strength of the derivation rests on two things, and neither is a secret. The record must survive: an anchor chain that cannot be read cannot be recomputed, and custody of the published record is load-bearing. And the record must stay replayable: the derivation rule is stated independently of any one implementation, so a reader holding the record and the rule can recompute a node's standing without asking any StegVerse surface. Where those two hold, a NodeID's standing is as strong as the replay. Where they fail, no identifier scheme would stand either, and this one does not pretend otherwise.</p>
+  <h2>Assessment</h2>
+  <p>1. State the published form of a NodeID, and what a form check over it can and cannot see. 2. A stranger copies the reference node's identifier character for character and presents it at the verification surface. What is receipted, what is claimed, and what has the stranger not obtained? 3. Why can the copied identifier not close the reference node's open segment? 4. What would an actual spoof have to defeat, and why does the design's having no secrets not weaken it?</p>
+  <h2>What it proves, and what it does not prove</h2>
+  <p>What it proves: a NodeID's standing is a derivation any reader can recompute from the published anchor chain; copying the identifier string obtains the form and nothing else; and the surfaces that receipt a presented identifier name the grade of their check on the face of the entry. What it does not prove: that a form-valid identifier presented at the verification surface belongs to the node it names. At that surface it does not, and cannot, establish presence; presence is the derivation grade, answered from the anchor chain, and a reader who needs that grade must run or consult the derivation, not the receipt.</p>
+  <p>Learning is open. Validation is the gated act, at the ratified $0.50.</p>
+  <p class="note"><a href="/">Return to the table of contents</a></p>
+</main>
+<script src="/i18n.js?v=5"></script>
+</body>
+</html>
