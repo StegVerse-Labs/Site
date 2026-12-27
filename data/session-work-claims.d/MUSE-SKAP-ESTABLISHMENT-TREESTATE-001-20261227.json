@@ -10,7 +10,7 @@
       "repository": "StegVerse-Labs/Site",
       "branch": "skap-tree-state-projection-001",
       "role": "IMPLEMENTATION",
-      "state": "CLAIMED_FOR_IMPLEMENTATION",
+      "state": "RELEASED_COMPLETE",
       "normalized_work_key": "skap-tree-state-reads-001-tree-state-projection",
       "dependency_surface_keys": [
         "site:skap-custody-establishment"
@@ -40,7 +40,11 @@
       "github_token_runtime_authority": "NONE",
       "non_tv_tvc_secret_or_token_used": false,
       "authority_effect": false,
-      "activation_effect": false
+      "activation_effect": false,
+      "pull_request": 1851,
+      "release_commit": "6e59745da21b7c1ef8795419b574f2d235796336",
+      "claim_released_at": "2026-12-27T03:57:38.615427+00:00",
+      "archive_eligible": true
     }
   ]
 }
