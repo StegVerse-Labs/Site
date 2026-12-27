@@ -1368,8 +1368,45 @@
     </a></li>
     </ol>
   </details>
-  <p class="foot">Practice pages work entirely on your device, and you keep your own record of your work. Three acts leave the device, and each says so on its own page before you act: validation receives your record, keeps a receipt, and discards the record; a lesson you submit is kept for evaluation and, if placed, stands publicly under your name; a language request records the language and the time.</p>
+  <p class="foot">Practice pages work entirely on your device, and you keep your own record of your work. Four acts leave the device, and each says so before you act: validation receives your record, keeps a receipt, and discards the record; a lesson you submit is kept for evaluation and, if placed, stands publicly under your name; a language request records the language and the time; a verification of the chain records the head you verified, the verdict, and your NodeID on the record, and a segment you close under that same NodeID adds your findings and your assessment to it.</p>
   <p class="foot">Adding lessons, changes, everything on this site is receipted on <a href="/record">the StegLearn record</a>.</p>
+
+  <section id="verify-chain" style="border-top:1px solid var(--line); margin-top:28px; padding-top:20px;">
+    <h2 style="font-size:24px; line-height:1.2; margin:0 0 8px;">Verify the chain, and let the record carry it</h2>
+    <p>Anyone may replay this chain; the replay itself can stand on the record. Verify the chain here and the act is receipted: an entry on the StegLearn record carrying the head you verified, the verdict the recomputation derived, and your NodeID. Verifications under one NodeID accrue to that NodeID&#x27;s open segment. When you are done, close the segment with your findings and your assessment, in your own words, receipted verbatim under the same NodeID; a segment closes only under the NodeID that opened it, and the closed segment is the unit that anchors.</p>
+    <p>A receipted act requires a NodeID (SV-NODE- followed by 24 lowercase hex characters), recorded exactly as you present it. Without one, the unreceipted answers stand open: <a href="/chain-health">the chain health</a> and <a href="/recompute">the recompute page</a>.</p>
+    <p><label>Your NodeID<br><input id="vc-node" type="text" size="36" autocomplete="off" placeholder="SV-NODE-&#x2026;"></label></p>
+    <p><button id="vc-verify" type="button">Verify the chain and record my verification</button></p>
+    <pre id="vc-out" style="white-space:pre-wrap; background:var(--panel); padding:12px; display:none;"></pre>
+    <p><label>Your findings<br><textarea id="vc-findings" rows="4" cols="48"></textarea></label></p>
+    <p><label>Your assessment<br><textarea id="vc-assessment" rows="3" cols="48"></textarea></label></p>
+    <p><button id="vc-close" type="button">Close my segment with my findings and assessment</button></p>
+    <pre id="vc-close-out" style="white-space:pre-wrap; background:var(--panel); padding:12px; display:none;"></pre>
+    <script>
+    (function(){
+      function show(id, text){ var el = document.getElementById(id); el.style.display = "block"; el.textContent = text; }
+      function nodeId(){ return document.getElementById("vc-node").value.trim(); }
+      function post(path, payload, outId){
+        show(outId, "&#x2026;");
+        fetch(path, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) })
+          .then(function(r){ return r.json().then(function(j){ return { ok: r.ok, j: j }; }); })
+          .then(function(res){
+            if (res.ok && res.j.receipt) show(outId, res.j.receipt);
+            else show(outId, (res.j && res.j.error) ? res.j.error : "the act could not be completed");
+          })
+          .catch(function(e){ show(outId, "the act could not be completed: " + e); });
+      }
+      document.getElementById("vc-verify").addEventListener("click", function(){
+        post("/verify-chain", { node_id: nodeId() }, "vc-out");
+      });
+      document.getElementById("vc-close").addEventListener("click", function(){
+        post("/close-segment", { node_id: nodeId(),
+          findings: document.getElementById("vc-findings").value,
+          assessment: document.getElementById("vc-assessment").value }, "vc-close-out");
+      });
+    })();
+    </script>
+  </section>
 </main>
 <script>
 window.I18N_EXTRA = {

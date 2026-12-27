@@ -32,6 +32,11 @@
 //   - JSON numbers that are integral are canonicalized as integers
 //     (Python distinguishes 1 and 1.0; a bundle arriving as JSON text
 //     through a browser does not preserve that distinction either).
+//   - the receipted verification segment acts (/verify-chain and
+//     /close-segment, added 2026-12-27) have no serve.py counterpart:
+//     the local face stands demoted to a localhost mirror and the
+//     public surface is this Worker. Their form is specified in the
+//     code block that carries them below.
 
 const ORIGIN = "https://stegverse.org/steglearn";
 const DOOR = "https://8374.stegverse.org";
@@ -1521,6 +1526,177 @@ async function validateRailed(env, request) {
     overall: result.overall, record_hash: result.record_hash });
 }
 
+// ---------- receipted chain verification: segments ----------
+// A verification of this chain, presented under a NodeID, is itself
+// an act on the record. POST /verify-chain recomputes the chain from
+// its held state, derives the verdict, and appends an entry carrying
+// the head it verified, the entry count, the verdict, and the
+// NodeID. Verification entries under one NodeID accrue to that
+// NodeID's open segment (the segment state is the fold: a NodeID's
+// verification entries since its last close entry). POST
+// /close-segment, under the same NodeID that opened and accrued the
+// segment, closes it: the closing entry carries the verifier's
+// findings and assessment verbatim (this surface receipts them; it
+// does not grade the grader), the span the segment covers, and the
+// segment digest — SHA-256 over the canonical form of the segment's
+// entries. The closed segment is the anchorable unit; its placement
+// follows the standing segment-close and anchor carriage. A close
+// under a different NodeID finds no open segment and is refused
+// NON-ALLOW with nothing appended, so a receipt and its assessment
+// cannot be split or reattributed. A verification whose
+// recomputation does not match is receipted with its derived
+// verdict named, like any other: a failed verification is also a
+// receipted act.
+//
+// A NodeID is an anchored act, recomputed from the anchor chain,
+// the device standing as transport only. This surface verifies the
+// presented identifier's form (SV-NODE- followed by 24 lowercase
+// hex characters) and records the NodeID exactly as presented. It
+// performs no presence or health derivation: no public read this
+// surface can make resolves a NodeID's standing in the published
+// node/anchor record, and the entries say so on their face.
+const NODEID_RE = /^SV-NODE-[0-9a-f]{24}$/;
+
+function nodeIdGate(body) {
+  const raw = (body && typeof body === "object" && !Array.isArray(body))
+    ? (body.node_id || body.node) : null;
+  if (raw === null || raw === undefined || (typeof raw === "string" && !raw.trim())) {
+    return { error: "a NodeID is required for a receipted act, and none was presented. " +
+      "The unreceipted answers stand open: the chain health at /chain-health and a recompute at /recompute-check." };
+  }
+  if (typeof raw !== "string" || !NODEID_RE.test(raw.trim())) {
+    return { error: "the presented identifier is not of NodeID form (SV-NODE- followed by 24 lowercase hex characters). " +
+      "A receipted act pairs to a NodeID, exactly as presented, and to nothing else." };
+  }
+  return { nodeId: raw.trim() };
+}
+
+// appendChainEntry with act-specific fields carried beside the
+// standing fields; the hash form is unchanged (SHA-256 over prev +
+// "\n" + the canonical whole body).
+async function appendChainEntryX(env, act, detail, extra, fileNames) {
+  const entries = await chainEntries(env);
+  const prev = entries.length ? entries[entries.length - 1].hash : GENESIS;
+  const files = {};
+  for (const name of fileNames) files[name] = MACHINERY_HASHES[name];
+  const entry = { seq: entries.length + 1, ts: utcTs(), act, detail, files, prev };
+  for (const k of Object.keys(extra || {})) entry[k] = extra[k];
+  entry.hash = await sha256HexStr(prev + "\n" + pyCanonical(entry));
+  const tail = (await env.SLSTATE.get("chain:tail")) || "";
+  await env.SLSTATE.put("chain:tail", tail + pyDumps(entry) + "\n");
+  return entry;
+}
+
+function openSegment(entries, nodeId) {
+  let seg = [];
+  for (const e of entries) {
+    if (e.node_id !== nodeId) continue;
+    if (e.act === "Chain verification recorded") seg.push(e);
+    else if (e.act === "Verification segment closed") seg = [];
+  }
+  return seg;
+}
+
+async function segmentDigest(segEntries) {
+  return sha256HexStr(pyCanonical(segEntries));
+}
+
+async function verifyChain(env, request) {
+  const body = await readJsonBody(request);
+  if (body === null || typeof body !== "object" || Array.isArray(body)) {
+    return jsonResponse({ error: "the request could not be read as JSON" }, 400);
+  }
+  const gate = nodeIdGate(body);
+  if (gate.error) return jsonResponse({ error: gate.error }, 400);
+  const nodeId = gate.nodeId;
+  const entries = await chainEntries(env);
+  const health = await replayChainEntries(entries);
+  const head = entries.length ? entries[entries.length - 1].hash : GENESIS;
+  const segBefore = openSegment(entries, nodeId);
+  const segmentFirst = segBefore.length ? segBefore[0].seq : entries.length + 1;
+  const verdictText = health.verdict === "MATCH" ? "MATCH"
+    : "MISMATCH (first departure at entry " + health.breakAt + "; " +
+      health.count + " entries replayed clean)";
+  const detail = "Chain verification. node: " + nodeId +
+    ". form: verified. presence: not established at this surface" +
+    ". head: " + head + ". entries: " + entries.length +
+    ". verdict: " + verdictText + ". segment: opens at entry " + segmentFirst + ".";
+  const entry = await appendChainEntryX(env, "Chain verification recorded", detail,
+    { node_id: nodeId, verified_head: head, chain_entries: entries.length,
+      replayed_entries: health.count, verdict: health.verdict,
+      break_at: health.breakAt, segment_first: segmentFirst }, ["serve.py"]);
+  const lines = ["StegLearn chain verification",
+    "issued: " + entry.ts,
+    "node: " + nodeId,
+    "verified head: " + head,
+    "verified entries: " + entries.length,
+    "verdict: " + verdictText,
+    "This verification stands on the StegLearn record as entry " + entry.seq +
+      ", in the segment under this NodeID opening at entry " + segmentFirst + ".",
+    "key: " + entry.hash,
+    "recompute: https://steglearn.stegverse.org/recompute",
+    "chain health: https://steglearn.stegverse.org/chain-health"];
+  const seal = await sha256HexStr(lines.join("\n"));
+  const receiptText = lines.join("\n") + "\nseal: " + seal;
+  await appendKvLine(env, "receipts:tail", pyDumps({ ts: entry.ts, form: "verify-chain",
+    node: nodeId, verified_head: head, verified_entries: entries.length,
+    verdict: health.verdict, segment_seq: entry.seq, segment_first: segmentFirst,
+    key: entry.hash, seal }) + "\n");
+  return jsonResponse({ receipt: receiptText, key: entry.hash, segment_seq: entry.seq,
+    node: nodeId, verified_head: head, verified_entries: entries.length,
+    verdict: health.verdict, segment_first: segmentFirst,
+    segment_entries: segBefore.length + 1 });
+}
+
+async function closeSegment(env, request) {
+  const body = await readJsonBody(request);
+  if (body === null || typeof body !== "object" || Array.isArray(body)) {
+    return jsonResponse({ error: "the request could not be read as JSON" }, 400);
+  }
+  const gate = nodeIdGate(body);
+  if (gate.error) return jsonResponse({ error: gate.error }, 400);
+  const nodeId = gate.nodeId;
+  if (typeof body.findings !== "string" || typeof body.assessment !== "string") {
+    return jsonResponse({ error: "a segment closes on its findings and its assessment: present both as text. " +
+      "They are receipted verbatim, in your terms; this surface does not grade the grader." }, 400);
+  }
+  const entries = await chainEntries(env);
+  const seg = openSegment(entries, nodeId);
+  if (!seg.length) {
+    return jsonResponse({ error: "NON-ALLOW: no open segment stands under NodeID " + nodeId +
+      ". A segment closes only under the NodeID that opened and accrued it, so a receipt and its assessment " +
+      "cannot be split or reattributed. Nothing was appended." }, 403);
+  }
+  const digest = await segmentDigest(seg);
+  const spanFirst = seg[0].seq, spanLast = seg[seg.length - 1].seq;
+  const detail = "Verification segment closed. node: " + nodeId +
+    ". span: entries " + spanFirst + "-" + spanLast + " (" + seg.length + " verification entries)" +
+    ". segment digest: " + digest +
+    ". The closed segment is the anchorable unit; its placement follows the standing segment-close and anchor carriage.";
+  const entry = await appendChainEntryX(env, "Verification segment closed", detail,
+    { node_id: nodeId, span_first: spanFirst, span_last: spanLast,
+      segment_entries: seg.length, segment_digest: digest,
+      findings: body.findings, assessment: body.assessment }, ["serve.py"]);
+  const lines = ["StegLearn verification segment closed",
+    "issued: " + entry.ts,
+    "node: " + nodeId,
+    "span: entries " + spanFirst + "-" + spanLast + " (" + seg.length + " verification entries)",
+    "segment digest: " + digest,
+    "Your findings and your assessment stand verbatim on the StegLearn record as entry " + entry.seq + ".",
+    "key: " + entry.hash,
+    "recompute: https://steglearn.stegverse.org/recompute",
+    "chain health: https://steglearn.stegverse.org/chain-health"];
+  const seal = await sha256HexStr(lines.join("\n"));
+  const receiptText = lines.join("\n") + "\nseal: " + seal;
+  await appendKvLine(env, "receipts:tail", pyDumps({ ts: entry.ts, form: "close-segment",
+    node: nodeId, span_first: spanFirst, span_last: spanLast,
+    segment_entries: seg.length, segment_digest: digest, segment_seq: entry.seq,
+    key: entry.hash, seal }) + "\n");
+  return jsonResponse({ receipt: receiptText, key: entry.hash, segment_seq: entry.seq,
+    node: nodeId, span_first: spanFirst, span_last: spanLast,
+    segment_entries: seg.length, segment_digest: digest });
+}
+
 async function recomputeCheckHandler(env, request) {
   const body = await readJsonBody(request);
   if (body === null || typeof body !== "object" || Array.isArray(body)) {
@@ -1658,6 +1834,8 @@ async function doPost(env, request, url) {
   if (path === "/validate-completion") return validateCompletion(env, request);
   if (path === "/validate-railed") return validateRailed(env, request);
   if (path === "/recompute-check") return recomputeCheckHandler(env, request);
+  if (path === "/verify-chain") return verifyChain(env, request);
+  if (path === "/close-segment") return closeSegment(env, request);
   if (path === "/language-request") return languageRequest(env, request);
   return notFound();
 }
