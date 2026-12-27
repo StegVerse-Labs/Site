@@ -1,0 +1,450 @@
+{
+ "page": "operating-system-basics",
+ "title": "Operating System Basics: StegLearn",
+ "form": "lesson",
+ "series": "pay-as-you-go",
+ "phase": "Path A Phase 0",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "Operating System Basics",
+   "mr": "Operating System Basics",
+   "es": "Fundamentos del sistema operativo",
+   "fr": "Fondements du système d'exploitation",
+   "it": "Fondamenti del sistema operativo",
+   "nl": "Grondbeginselen van het besturingssysteem",
+   "ja": "オペレーティングシステムの基礎"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "StegVerse cha ek path, StegVerse record madhun",
+   "es": "Una lección de StegVerse, a partir del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスンです。"
+  },
+  {
+   "en": "Path A, Phase 0, Lesson 02 of the StegLearn pay-as-you-go series. Lesson 01 taught the command line you stand at; this lesson teaches what stands around you while you stand there: the roadmap's operating-system basics. An operating system is the layer that decides what a file is, what a process may do, whose memory is whose, and which programs answer to which names. Files, folders, processes, memory, permissions, environment variables, PATH, services and logs.",
+   "mr": "Path A, Phase 0, StegLearn pay-as-you-go series cha Lesson 02. Lesson 01 ne tumhi jithe ubhe ahat ti command line shikavli; ha path tumhi tithe ubhe astana tumchya bhovati kay ubhe ahe te shikavto: roadmap che operating-system basics. Operating system mhanje to layer jo tharavto file mhanje kay, process kay karu shakto, konachi memory konachi ahe, ani konate programs konatya navnna uttar detat. Files, folders, processes, memory, permissions, environment variables, PATH, services ani logs.",
+   "es": "Path A, Fase 0, Lección 02 de la serie de pago por uso de StegLearn. La Lección 01 enseñó la línea de comandos en la que te encuentras; esta lección enseña lo que hay a tu alrededor mientras estás allí: los fundamentos del sistema operativo de la hoja de ruta. Un sistema operativo es la capa que decide qué es un archivo, qué puede hacer un proceso, de quién es cada memoria y qué programas responden a qué nombres. Archivos, carpetas, procesos, memoria, permisos, variables de entorno, PATH, servicios y registros.",
+   "fr": "Path A, Phase 0, Leçon 02 de la série StegLearn au paiement à l'usage. La Leçon 01 a enseigné la ligne de commande à laquelle vous vous tenez ; cette leçon enseigne ce qui se tient autour de vous pendant que vous y êtes : les fondements du système d'exploitation de la feuille de route. Un système d'exploitation est la couche qui décide ce qu'est un fichier, ce qu'un processus peut faire, à qui appartient la mémoire, et quels programmes répondent à quels noms. Fichiers, dossiers, processus, mémoire, permissions, variables d'environnement, PATH, services et journaux.",
+   "it": "Path A, Fase 0, Lezione 02 della serie pay-as-you-go di StegLearn. La Lezione 01 ha insegnato la riga di comando a cui ti trovi; questa lezione insegna cosa ti sta intorno mentre sei lì: i fondamenti del sistema operativo della roadmap. Un sistema operativo è lo strato che decide cosa è un file, cosa può fare un processo, di chi è la memoria, e quali programmi rispondono a quali nomi. File, cartelle, processi, memoria, permessi, variabili d'ambiente, PATH, servizi e log.",
+   "nl": "Path A, Fase 0, Les 02 van de StegLearn pay-as-you-go reeks. Les 01 leerde de opdrachtregel waar je bij staat; deze les leert wat er om je heen staat terwijl je daar staat: de basis van besturingssystemen uit de roadmap. Een besturingssysteem is de laag die beslist wat een bestand is, wat een proces mag doen, wiens geheugen van wie is, en welke programma's op welke namen reageren. Bestanden, mappen, processen, geheugen, machtigingen, omgevingsvariabelen, PATH, services en logs.",
+   "ja": "Path A、Phase 0、StegLearnの従量課金シリーズのLesson 02です。Lesson 01ではあなたが立つコマンドラインを教えました。このレッスンでは、あなたがそこに立っている間に周りに何があるかを教えます。ロードマップのオペレーティングシステムの基礎です。オペレーティングシステムとは、ファイルとは何か、プロセスが何をできるか、誰のメモリが誰のものか、そしてどのプログラムがどの名前に応答するかを決定する層です。ファイル、フォルダ、プロセス、メモリ、権限、環境変数、PATH、サービス、ログです。"
+  },
+  {
+   "en": "The layer underneath the command line",
+   "mr": "Command line chya khalcha layer",
+   "es": "La capa debajo de la línea de comandos",
+   "fr": "La couche sous la ligne de commande",
+   "it": "Lo strato sotto la riga di comando",
+   "nl": "De laag onder de opdrachtregel",
+   "ja": "コマンドラインの下の層"
+  },
+  {
+   "en": "Every idea in this lesson is taught in two columns, under the series' authoring principle: the StegArchitecture form, and the traditional-runtime counterpart it answers to, with the mapping stated. A discipline keeps its own terms; the mapping is what lets two disciplines talk about the same machinery on named ground. Where no counterpart exists, the column records the absence and says so: ABSENT_NAMED. Nothing is forced into a mapping it does not have.",
+   "mr": "Ya pathatil pratyek kalpana don column madhe shikavli jate, series chya authoring principle nusar: StegArchitecture form, ani tyala uttar denara traditional-runtime counterpart, mapping sangun. Ek discipline swatachya terms thevte; mapping mulech don discipline ekach machinery baddal namankit jagevar bolu shaktat. Jithe counterpart astitvat nahi, tithe column tya absence chi nond karte ani tase sangte: ABSENT_NAMED. Kahich tyala naslelya mapping madhe baljabari kele jat nahi.",
+   "es": "Cada idea de esta lección se enseña en dos columnas, bajo el principio de autoría de la serie: la forma StegArchitecture y la contraparte de tiempo de ejecución tradicional a la que responde, con la correspondencia indicada. Una disciplina mantiene sus propios términos; la correspondencia es lo que permite a dos disciplinas hablar de la misma maquinaria en un terreno nombrado. Donde no existe contraparte, la columna registra la ausencia y lo dice: ABSENT_NAMED. Nada se fuerza a una correspondencia que no tiene.",
+   "fr": "Chaque idée de cette leçon est enseignée en deux colonnes, selon le principe d'écriture de la série : la forme StegArchitecture, et la contrepartie en temps d'exécution traditionnel à laquelle elle répond, avec la correspondance énoncée. Une discipline garde ses propres termes ; la correspondance est ce qui permet à deux disciplines de parler de la même machinerie sur un terrain nommé. Là où aucune contrepartie n'existe, la colonne consigne l'absence et le dit : ABSENT_NAMED. Rien n'est forcé dans une correspondance qu'il n'a pas.",
+   "it": "Ogni idea in questa lezione è insegnata in due colonne, secondo il principio di redazione della serie: la forma StegArchitecture e la controparte tradizionale di runtime a cui risponde, con la mappatura dichiarata. Una disciplina mantiene i propri termini; la mappatura è ciò che permette a due discipline di parlare della stessa macchina su un terreno nominato. Dove non esiste una controparte, la colonna registra l'assenza e lo dice: ABSENT_NAMED. Nulla viene forzato in una mappatura che non ha.",
+   "nl": "Elk idee in deze les wordt in twee kolommen onderwezen, volgens het auteursprincipe van de reeks: de StegArchitecture-vorm en de traditionele-runtime tegenhanger waarop zij antwoordt, met de mapping vermeld. Een discipline houdt haar eigen termen; de mapping is wat twee disciplines in staat stelt over dezelfde machinerie te spreken op benoemde grond. Waar geen tegenhanger bestaat, registreert de kolom de afwezigheid en zegt dat: ABSENT_NAMED. Niets wordt gedwongen in een mapping die het niet heeft.",
+   "ja": "このレッスンのすべての考えは、シリーズの作成原則のもとで、2つの列で教えられます。StegArchitecture形式と、それが対応する従来型ランタイムの対応物で、対応関係が述べられます。ある専門分野は独自の用語を保持します。対応関係があるからこそ、2つの専門分野が名付けられた土台の上で同じ仕組みについて語ることができます。対応物が存在しない場合、その列は不在を記録し、そのように述べます：ABSENT_NAMED。持っていない対応関係に何かを無理に入れることはありません。"
+  },
+  {
+   "en": "Idea",
+   "mr": "Idea",
+   "es": "Idea",
+   "fr": "Idée",
+   "it": "Idea",
+   "nl": "Idee",
+   "ja": "考え"
+  },
+  {
+   "en": "Traditional-runtime form",
+   "mr": "Traditional-runtime form",
+   "es": "Forma de tiempo de ejecución tradicional",
+   "fr": "Forme en temps d'exécution traditionnel",
+   "it": "Forma tradizionale di runtime",
+   "nl": "Traditionele-runtime vorm",
+   "ja": "従来型ランタイム形式"
+  },
+  {
+   "en": "StegArchitecture form",
+   "mr": "StegArchitecture form",
+   "es": "Forma StegArchitecture",
+   "fr": "Forme StegArchitecture",
+   "it": "Forma StegArchitecture",
+   "nl": "StegArchitecture-vorm",
+   "ja": "StegArchitecture形式"
+  },
+  {
+   "en": "Files and folders",
+   "mr": "Files ani folders",
+   "es": "Archivos y carpetas",
+   "fr": "Fichiers et dossiers",
+   "it": "File e cartelle",
+   "nl": "Bestanden en mappen",
+   "ja": "ファイルとフォルダ"
+  },
+  {
+   "en": "A mutable tree on a disk, changed in place. What a folder held yesterday is gone unless something copied it.",
+   "mr": "Disk var mutable tree, jagevar badallela. Kal folder madhe kay hote te gele, jo paryant kahitari tyachi copy keli nahi.",
+   "es": "Un árbol mutable en un disco, cambiado en el lugar. Lo que una carpeta contenía ayer desaparece a menos que algo lo haya copiado.",
+   "fr": "Un arbre mutable sur un disque, modifié sur place. Ce qu'un dossier contenait hier a disparu, sauf si quelque chose l'a copié.",
+   "it": "Un albero mutabile su un disco, modificato sul posto. Ciò che una cartella conteneva ieri è sparito, a meno che qualcosa non lo abbia copiato.",
+   "nl": "Een veranderlijke boom op een schijf, ter plaatse gewijzigd. Wat een map gisteren bevatte, is weg, tenzij iets het heeft gekopieerd.",
+   "ja": "ディスク上の変更可能なツリーで、その場で変更されます。何かがコピーしていない限り、昨日フォルダに入っていたものは消えてしまいます。"
+  },
+  {
+   "en": "Contents are named by their hash. The tree standing now is a fold of the acts that built it, and any earlier state the receipts name can be materialized again.",
+   "mr": "Contents tyanchya hash ne namankit ahet. Sadhya ubha asalela tree mhanje tyala banavnarya acts cha fold ahe, ani receipts jya aadhi chya state la nav detat ti state punha materialize karata yete.",
+   "es": "Los contenidos se nombran por su hash. El árbol que está ahora es un pliegue de los actos que lo construyeron, y cualquier estado anterior que los recibos nombren puede materializarse de nuevo.",
+   "fr": "Les contenus sont nommés par leur hash. L'arbre qui se tient maintenant est un pli des actes qui l'ont construit, et tout état antérieur que les reçus nomment peut être matérialisé à nouveau.",
+   "it": "I contenuti sono nominati dal loro hash. L'albero che sta ora è una piega degli atti che lo hanno costruito, e qualsiasi stato precedente nominato dalle ricevute può essere materializzato di nuovo.",
+   "nl": "Inhoud wordt benoemd door haar hash. De boom die nu staat is een vouw van de handelingen die haar hebben gebouwd, en elke eerdere toestand die de ontvangstbewijzen benoemen, kan opnieuw worden gematerialiseerd.",
+   "ja": "内容はそのハッシュによって名付けられます。現在立っているツリーは、それを構築した行為の折り重なりであり、領収書が名付ける以前の状態はどれも再び具体化できます。"
+  },
+  {
+   "en": "Processes",
+   "mr": "Processes",
+   "es": "Procesos",
+   "fr": "Processus",
+   "it": "Processi",
+   "nl": "Processen",
+   "ja": "プロセス"
+  },
+  {
+   "en": "A process is a running program: it holds state in its own memory, answers or waits, and lives until it exits or is killed.",
+   "mr": "Process mhanje chalata program: to swatachya memory madhe state dharato, uttar deto kinva vaat pahto, ani to baher pade paryant kinva marla jaiparyant jagto.",
+   "es": "Un proceso es un programa en ejecución: guarda estado en su propia memoria, responde o espera, y vive hasta que sale o es terminado.",
+   "fr": "Un processus est un programme en cours d'exécution : il garde l'état dans sa propre mémoire, répond ou attend, et vit jusqu'à ce qu'il se termine ou soit tué.",
+   "it": "Un processo è un programma in esecuzione: conserva lo stato nella propria memoria, risponde o attende, e vive finché non esce o viene ucciso.",
+   "nl": "Een proces is een draaiend programma: het houdt staat vast in zijn eigen geheugen, antwoordt of wacht, en leeft totdat het afsluit of wordt gedood.",
+   "ja": "プロセスとは実行中のプログラムです。自身のメモリに状態を保持し、応答したり待機したりし、終了するか終了させられるまで存続します。"
+  },
+  {
+   "en": "An act is performed by an instance born for it. Between acts no process stands; what a process would have held in memory stands in the record instead, and the next instance folds it back.",
+   "mr": "Ek act tyasathi janmalelya instance ne kele jate. Acts chya darmyan konatahi process ubha nasto; process ne memory madhe je thevle aste te tya aivaji record madhe ubhe rahate, ani pudhil instance te parat fold karte.",
+   "es": "Un acto es realizado por una instancia nacida para él. Entre actos no permanece ningún proceso; lo que un proceso habría guardado en memoria permanece en el registro en su lugar, y la siguiente instancia lo repliega.",
+   "fr": "Un acte est effectué par une instance née pour lui. Entre les actes, aucun processus ne se tient ; ce qu'un processus aurait gardé en mémoire se tient dans le registre à la place, et l'instance suivante le replie.",
+   "it": "Un atto è eseguito da un'istanza nata per esso. Tra gli atti non sta nessun processo; ciò che un processo avrebbe conservato in memoria sta invece nel registro, e l'istanza successiva lo ripiega.",
+   "nl": "Een handeling wordt uitgevoerd door een instantie die ervoor geboren is. Tussen handelingen staat geen proces; wat een proces in het geheugen zou hebben gehouden, staat in plaats daarvan in het record, en de volgende instantie vouwt het terug.",
+   "ja": "行為は、そのために生まれたインスタンスによって実行されます。行為の間にはプロセスは存在しません。プロセスがメモリに保持していたであろうものは、代わりに記録の中に存在し、次のインスタンスがそれを折り戻します。"
+  },
+  {
+   "en": "Memory",
+   "mr": "Memory",
+   "es": "Memoria",
+   "fr": "Mémoire",
+   "it": "Memoria",
+   "nl": "Geheugen",
+   "ja": "メモリ"
+  },
+  {
+   "en": "RAM a process owns privately while it runs. When the process exits, its memory is freed and what it knew is gone.",
+   "mr": "RAM je process chalatana khajgi ritine tyachya malakiche ahe. Jevha process baher padto, tyachi memory mukta hote ani tyala je mahit hote te gele.",
+   "es": "RAM que un proceso posee en privado mientras se ejecuta. Cuando el proceso sale, su memoria se libera y lo que sabía desaparece.",
+   "fr": "La RAM qu'un processus possède en privé pendant qu'il s'exécute. Lorsque le processus se termine, sa mémoire est libérée et ce qu'il savait a disparu.",
+   "it": "RAM che un processo possiede privatamente mentre è in esecuzione. Quando il processo esce, la sua memoria viene liberata e ciò che sapeva è sparito.",
+   "nl": "RAM die een proces privé bezit terwijl het draait. Wanneer het proces afsluit, wordt zijn geheugen vrijgegeven en is wat het wist weg.",
+   "ja": "プロセスが実行中に私有するRAMです。プロセスが終了すると、そのメモリは解放され、知っていたことは消えてしまいます。"
+  },
+  {
+   "en": "The record is the memory that persists. An instance's own memory is scratch, used during an act and released with it; nothing the work needs may live only there.",
+   "mr": "Record mhanje tiknari memory ahe. Instance chi swatachi memory mhanje scratch, act darmyan vaparli jate ani tya sobat sodli jate; kamala je have ahe te fakt tithe jagu shakat nahi.",
+   "es": "El registro es la memoria que persiste. La memoria propia de una instancia es temporal, usada durante un acto y liberada con él; nada que el trabajo necesite puede vivir solo allí.",
+   "fr": "Le registre est la mémoire qui persiste. La mémoire propre d'une instance est un espace temporaire, utilisé pendant un acte et libéré avec lui ; rien dont le travail a besoin ne peut vivre seulement là.",
+   "it": "Il registro è la memoria che persiste. La memoria propria di un'istanza è temporanea, usata durante un atto e rilasciata con esso; nulla di cui il lavoro ha bisogno può vivere solo lì.",
+   "nl": "Het record is het geheugen dat blijft bestaan. Het eigen geheugen van een instantie is kladruimte, gebruikt tijdens een handeling en ermee vrijgegeven; niets wat het werk nodig heeft mag alleen daar leven.",
+   "ja": "記録は存続するメモリです。インスタンス自身のメモリは一時的なもので、行為の間に使われ、それと共に解放されます。作業が必要とするものは何も、そこだけに存在してはなりません。"
+  },
+  {
+   "en": "Permissions",
+   "mr": "Permissions",
+   "es": "Permisos",
+   "fr": "Permissions",
+   "it": "Permessi",
+   "nl": "Machtigingen",
+   "ja": "権限"
+  },
+  {
+   "en": "Mode bits on a file, checked by the kernel at the moment of access. A change takes effect silently and is invisible afterward unless someone kept an audit log.",
+   "mr": "File varil mode bits, access chya kshani kernel ne tapaslele. Badal shantpane lagu hoto ani nantar adrushya asto, jo paryant konitari audit log thevla nahi.",
+   "es": "Bits de modo en un archivo, comprobados por el kernel en el momento del acceso. Un cambio surte efecto en silencio y es invisible después, a menos que alguien haya guardado un registro de auditoría.",
+   "fr": "Des bits de mode sur un fichier, vérifiés par le noyau au moment de l'accès. Un changement prend effet silencieusement et est invisible ensuite, sauf si quelqu'un a gardé un journal d'audit.",
+   "it": "Bit di modalità su un file, controllati dal kernel al momento dell'accesso. Una modifica ha effetto in silenzio ed è invisibile in seguito, a meno che qualcuno non abbia conservato un registro di audit.",
+   "nl": "Modusbits op een bestand, gecontroleerd door de kernel op het moment van toegang. Een wijziging treedt stil in werking en is daarna onzichtbaar, tenzij iemand een auditlogboek heeft bijgehouden.",
+   "ja": "ファイル上のモードビットで、アクセスの瞬間にカーネルによって確認されます。変更は静かに有効になり、その後は誰かが監査ログを保持していない限り見えなくなります。"
+  },
+  {
+   "en": "A permission change is an act with a receipt. The mode standing now is the fold of the permission acts, and a downstream act grades against the receipted mode, not against a hope about how the file was left.",
+   "mr": "Permission badal mhanje receipt asalela act ahe. Sadhya ubhi asaleli mode mhanje permission acts cha fold ahe, ani pudhil act receipted mode viruddha grade karte, file kashi sodli geli asel ya aashe viruddha nahi.",
+   "es": "Un cambio de permiso es un acto con un recibo. El modo que está ahora es el pliegue de los actos de permiso, y un acto posterior califica contra el modo con recibo, no contra una esperanza sobre cómo se dejó el archivo.",
+   "fr": "Un changement de permission est un acte avec un reçu. Le mode qui se tient maintenant est le pli des actes de permission, et un acte en aval note par rapport au mode avec reçu, non par rapport à un espoir sur la façon dont le fichier a été laissé.",
+   "it": "Una modifica di permesso è un atto con una ricevuta. La modalità che sta ora è la piega degli atti di permesso, e un atto a valle valuta rispetto alla modalità con ricevuta, non rispetto a una speranza su come il file è stato lasciato.",
+   "nl": "Een machtigingswijziging is een handeling met een ontvangstbewijs. De modus die nu staat is de vouw van de machtigingshandelingen, en een latere handeling beoordeelt tegen de modus met ontvangstbewijs, niet tegen een hoop over hoe het bestand is achtergelaten.",
+   "ja": "権限の変更は領収書を持つ行為です。現在立っているモードは権限行為の折り重なりであり、下流の行為は、ファイルがどのように残されたかという希望に対してではなく、領収書付きモードに対して評価します。"
+  },
+  {
+   "en": "Environment variables",
+   "mr": "Environment variables",
+   "es": "Variables de entorno",
+   "fr": "Variables d'environnement",
+   "it": "Variabili d'ambiente",
+   "nl": "Omgevingsvariabelen",
+   "ja": "環境変数"
+  },
+  {
+   "en": "Settings inherited from whatever launched the process: ambient, different on every machine, and invisible in the work itself.",
+   "mr": "Process launch karnarya kashakadhun hi inherited settings: sabhovtalchi, pratyek machine var vegli, ani kamat adrushya.",
+   "es": "Configuraciones heredadas de lo que lanzó el proceso: ambientales, diferentes en cada máquina e invisibles en el trabajo mismo.",
+   "fr": "Des réglages hérités de ce qui a lancé le processus : ambiants, différents sur chaque machine, et invisibles dans le travail lui-même.",
+   "it": "Impostazioni ereditate da ciò che ha lanciato il processo: ambientali, diverse su ogni macchina e invisibili nel lavoro stesso.",
+   "nl": "Instellingen geërfd van wat het proces heeft gestart: omgevingsgebonden, verschillend op elke machine, en onzichtbaar in het werk zelf.",
+   "ja": "プロセスを起動したものから継承された設定です。周囲に依存し、機械ごとに異なり、作業自体の中では見えません。"
+  },
+  {
+   "en": "The instance's environment is pinned at spin-up and named. A variable an act sets is receipted with the act, and a variable that stands in no receipt does not survive the act that set it. This lesson's workstation demonstrates exactly that.",
+   "mr": "Instance che environment spin-up var pinned ani namankit ahe. Act ne set kelela variable act sobat receipted ahe, ani jo variable konatyahi receipt madhe ubha nahi to tyala set karnarya act nantar tikat nahi. Ya pathache workstation nemke tech dakhavte.",
+   "es": "El entorno de la instancia está fijado al inicio y nombrado. Una variable que un acto establece se registra con el acto, y una variable que no está en ningún recibo no sobrevive al acto que la estableció. La estación de trabajo de esta lección demuestra exactamente eso.",
+   "fr": "L'environnement de l'instance est épinglé au lancement et nommé. Une variable qu'un acte définit est consignée avec l'acte, et une variable qui ne figure dans aucun reçu ne survit pas à l'acte qui l'a définie. Le poste de travail de cette leçon démontre exactement cela.",
+   "it": "L'ambiente dell'istanza è fissato all'avvio e nominato. Una variabile impostata da un atto viene registrata con l'atto, e una variabile che non sta in nessuna ricevuta non sopravvive all'atto che l'ha impostata. La workstation di questa lezione dimostra esattamente questo.",
+   "nl": "De omgeving van de instantie is bij het opstarten vastgezet en benoemd. Een variabele die een handeling instelt, wordt met de handeling vastgelegd, en een variabele die in geen ontvangstbewijs staat, overleeft de handeling die haar instelde niet. Het werkstation van deze les demonstreert precies dat.",
+   "ja": "インスタンスの環境は起動時に固定され、名付けられます。行為が設定する変数はその行為と共に領収書が発行され、どの領収書にも存在しない変数は、それを設定した行為を生き延びません。このレッスンのワークステーションはまさにそれを示します。"
+  },
+  {
+   "en": "PATH",
+   "mr": "PATH",
+   "es": "PATH",
+   "fr": "PATH",
+   "it": "PATH",
+   "nl": "PATH",
+   "ja": "PATH"
+  },
+  {
+   "en": "A search list of directories the shell consults silently when you name a program. Which program actually runs depends on ambient state you may never have seen.",
+   "mr": "Directories chi search list je shell tumhi program la nav deta tevha shantpane vicharte. Nemka konata program chalto te tumhi kadhich pahile nasel asha sabhovtalchya state var avalambun ahe.",
+   "es": "Una lista de búsqueda de directorios que el shell consulta en silencio cuando nombras un programa. Qué programa se ejecuta realmente depende de un estado ambiental que quizá nunca hayas visto.",
+   "fr": "Une liste de recherche de répertoires que le shell consulte silencieusement lorsque vous nommez un programme. Quel programme s'exécute réellement dépend d'un état ambiant que vous n'avez peut-être jamais vu.",
+   "it": "Un elenco di ricerca di directory che la shell consulta in silenzio quando nomini un programma. Quale programma viene effettivamente eseguito dipende da uno stato ambientale che potresti non aver mai visto.",
+   "nl": "Een zoeklijst van directories die de shell stil raadpleegt wanneer je een programma benoemt. Welk programma werkelijk draait, hangt af van een omgevingstoestand die je misschien nooit hebt gezien.",
+   "ja": "あなたがプログラムを指定したときにシェルが静かに参照するディレクトリの検索リストです。実際にどのプログラムが実行されるかは、あなたが見たことがないかもしれない周囲の状態に依存します。"
+  },
+  {
+   "en": "PATH is part of the pinned environment named at spin-up, so which program an act ran is determinable from the record of the session, not from the habits of the machine it happened to run on.",
+   "mr": "PATH ha spin-up var namankit pinned environment cha bhag ahe, tyamule act ne konata program chalavla te session chya record varun tharavta yete, ti jya machine var chalali tichya savayin varun nahi.",
+   "es": "PATH es parte del entorno fijado nombrado al inicio, por lo que qué programa ejecutó un acto puede determinarse a partir del registro de la sesión, no de los hábitos de la máquina en la que casualmente se ejecutó.",
+   "fr": "PATH fait partie de l'environnement épinglé nommé au lancement, donc quel programme un acte a exécuté peut être déterminé à partir du registre de la session, non des habitudes de la machine sur laquelle il s'est trouvé à s'exécuter.",
+   "it": "PATH è parte dell'ambiente fissato nominato all'avvio, quindi quale programma un atto ha eseguito può essere determinato dal registro della sessione, non dalle abitudini della macchina su cui è capitato di essere eseguito.",
+   "nl": "PATH is deel van de vastgezette omgeving die bij het opstarten wordt benoemd, dus welk programma een handeling heeft uitgevoerd kan worden bepaald uit het record van de sessie, niet uit de gewoonten van de machine waarop zij toevallig draaide.",
+   "ja": "PATHは起動時に名付けられる固定された環境の一部であるため、行為がどのプログラムを実行したかは、セッションの記録から判断でき、それがたまたま実行された機械の習慣からではありません。"
+  },
+  {
+   "en": "A service between acts",
+   "mr": "Acts chya darmyan ek service",
+   "es": "Un servicio entre actos",
+   "fr": "Un service entre les actes",
+   "it": "Un servizio tra gli atti",
+   "nl": "Een service tussen handelingen",
+   "ja": "行為の間のサービス"
+  },
+  {
+   "en": "Normal: daemons and services run continuously, holding ports, keeping logs, waiting to be asked. The system's memory of itself lives in those standing processes and their log files.",
+   "mr": "Samanya: daemons ani services satat chalatat, ports dharun, logs thevun, vicharnyachi vaat pahat. System chi swata baddalchi memory tya ubhya processes madhe ani tyanchya log files madhe rahate.",
+   "es": "Normal: los demonios y servicios se ejecutan continuamente, manteniendo puertos, guardando registros, esperando ser solicitados. La memoria que el sistema tiene de sí mismo vive en esos procesos permanentes y sus archivos de registro.",
+   "fr": "Normal : les démons et les services s'exécutent en continu, gardant des ports, tenant des journaux, attendant qu'on les sollicite. La mémoire que le système a de lui-même vit dans ces processus permanents et leurs fichiers journaux.",
+   "it": "Normale: demoni e servizi funzionano continuamente, mantenendo porte, conservando log, in attesa di essere richiesti. La memoria che il sistema ha di sé vive in quei processi permanenti e nei loro file di log.",
+   "nl": "Normaal: daemons en services draaien continu, houden poorten vast, houden logs bij, wachten om gevraagd te worden. Het geheugen dat het systeem van zichzelf heeft, leeft in die staande processen en hun logbestanden.",
+   "ja": "通常：デーモンやサービスは継続的に実行され、ポートを保持し、ログを保持し、求められるのを待ちます。システム自身の記憶は、それらの常駐プロセスとそのログファイルの中に存在します。"
+  },
+  {
+   "en": "ABSENT_NAMED. No standing service keeps anything between acts. The chain is the log: every act already stands receipted, so nothing needs a resident process to remember it. An instance is summoned by the act that needs it and dismissed when the act stands. The absence is the form, recorded here rather than mapped.",
+   "mr": "ABSENT_NAMED. Acts chya darmyan konatihi ubhi service kahich thevat nahi. Chain hech log ahe: pratyek act aadhich receipted ubha ahe, tyamule kahila lakshat thevnyasathi resident process chi garaj nahi. Instance la jyala tyachi garaj ahe tya act ne bolavle jate ani act ubha rahila ki barkhast kele jate. Absence hech form ahe, ithe nondavlele, mapping karnya aivaji.",
+   "es": "ABSENT_NAMED. Ningún servicio permanente guarda nada entre actos. La cadena es el registro: cada acto ya está registrado con recibos, por lo que nada necesita un proceso residente para recordarlo. Una instancia es convocada por el acto que la necesita y despedida cuando el acto está. La ausencia es la forma, registrada aquí en lugar de asignarse.",
+   "fr": "ABSENT_NAMED. Aucun service permanent ne garde quoi que ce soit entre les actes. La chaîne est le journal : chaque acte est déjà consigné avec des reçus, donc rien n'a besoin d'un processus résident pour s'en souvenir. Une instance est convoquée par l'acte qui en a besoin et congédiée lorsque l'acte se tient. L'absence est la forme, consignée ici plutôt que rattachée.",
+   "it": "ABSENT_NAMED. Nessun servizio permanente conserva nulla tra gli atti. La catena è il log: ogni atto sta già con ricevute, quindi nulla ha bisogno di un processo residente per ricordarlo. Un'istanza è convocata dall'atto che ne ha bisogno e congedata quando l'atto sta. L'assenza è la forma, registrata qui anziché mappata.",
+   "nl": "ABSENT_NAMED. Geen staande service bewaart iets tussen handelingen. De keten is het logboek: elke handeling staat al met ontvangstbewijzen, dus niets heeft een resident proces nodig om haar te onthouden. Een instantie wordt opgeroepen door de handeling die haar nodig heeft en weggestuurd wanneer de handeling staat. De afwezigheid is de vorm, hier vastgelegd in plaats van gemapt.",
+   "ja": "ABSENT_NAMED。行為の間には、何も保持する常駐サービスはありません。チェーンがログです。すべての行為はすでに領収書付きで存在するため、それを記憶するために常駐プロセスは必要ありません。インスタンスは、それを必要とする行為によって呼び出され、行為が成立すると退場します。不在こそが形式であり、対応させるのではなく、ここに記録されます。"
+  },
+  {
+   "en": "The pieces, in words",
+   "mr": "Tukade, shabdat",
+   "es": "Las piezas, en palabras",
+   "fr": "Les pièces, en mots",
+   "it": "I pezzi, a parole",
+   "nl": "De stukken, in woorden",
+   "ja": "言葉で表す構成要素"
+  },
+  {
+   "en": "Files and folders form a tree: every path you used in Lesson 01 is an address in that tree. A process is a program in the act of running; ps shows the ones standing now, each with an identifier (its PID), a parent that launched it, and memory it holds privately. Memory is finite and shared by contention: free shows how much stands, how much is used, and how much is available. Permissions are stated in a file's mode: who may read, write, or execute, for the owner, the group, and everyone else; chmod changes the statement, and stat and ls -l read it back. Environment variables are name and value pairs a process inherits at launch: HOME, where your tree begins, and PATH, where programs are searched for; export sets one for the life of that shell, and no longer. Services are processes the system itself keeps standing, holding ports and writing logs; logs are the system's diary, in /var/log on many systems and the journal on others.",
+   "mr": "Files ani folders tree banavtat: Lesson 01 madhe tumhi vaparlela pratyek path mhanje tya tree madhil address ahe. Process mhanje chalnarya act madhil program; ps sadhya ubhe aslele dakhavte, pratyek tyacha identifier (tyacha PID), tyala launch karnara parent, ani khajgi ritine dharleli memory sobat. Memory maryadit ahe ani contention ne vatoon ghetli jate: free dakhavte kitiki ubhi ahe, kiti vaparli jate, ani kiti upalabdha ahe. Permissions file chya mode madhe sangitle jatat: kon vachu, lihu, kinva execute karu shakto, malaka sathi, group sathi, ani itar saglyan sathi; chmod te statement badalte, ani stat ani ls -l te parat vachatat. Environment variables mhanje launch chya veli process la inherited milanari nav ani value jodi: HOME, jithe tumcha tree suru hoto, ani PATH, jithe programs shodhale jatat; export ek shell chya ayushya sathi ek set karte, ani tya peksha jast nahi. Services mhanje system swatah ubhe thevat asalale processes, ports dharun ani logs lihat; logs mhanje system chi diary, anek system var /var/log madhe ani itaran var journal madhe.",
+   "es": "Los archivos y carpetas forman un árbol: cada ruta que usaste en la Lección 01 es una dirección en ese árbol. Un proceso es un programa en el acto de ejecutarse; ps muestra los que están ahora, cada uno con un identificador (su PID), un padre que lo lanzó y memoria que guarda en privado. La memoria es finita y compartida por contención: free muestra cuánto hay, cuánto se usa y cuánto está disponible. Los permisos se enuncian en el modo de un archivo: quién puede leer, escribir o ejecutar, para el propietario, el grupo y todos los demás; chmod cambia la declaración, y stat y ls -l la leen de vuelta. Las variables de entorno son pares de nombre y valor que un proceso hereda al lanzarse: HOME, donde comienza tu árbol, y PATH, donde se buscan los programas; export establece una por la vida de ese shell, y no más. Los servicios son procesos que el propio sistema mantiene en pie, manteniendo puertos y escribiendo registros; los registros son el diario del sistema, en /var/log en muchos sistemas y el journal en otros.",
+   "fr": "Les fichiers et les dossiers forment un arbre : chaque chemin que vous avez utilisé dans la Leçon 01 est une adresse dans cet arbre. Un processus est un programme en train de s'exécuter ; ps montre ceux qui se tiennent maintenant, chacun avec un identifiant (son PID), un parent qui l'a lancé, et la mémoire qu'il garde en privé. La mémoire est finie et partagée par contention : free montre combien il y en a, combien est utilisée et combien est disponible. Les permissions sont énoncées dans le mode d'un fichier : qui peut lire, écrire ou exécuter, pour le propriétaire, le groupe et tout le monde ; chmod change l'énoncé, et stat et ls -l le relisent. Les variables d'environnement sont des paires nom et valeur dont un processus hérite au lancement : HOME, où votre arbre commence, et PATH, où les programmes sont cherchés ; export en définit une pour la durée de ce shell, et pas plus. Les services sont des processus que le système lui-même garde debout, tenant des ports et écrivant des journaux ; les journaux sont le journal intime du système, dans /var/log sur de nombreux systèmes et le journal sur d'autres.",
+   "it": "File e cartelle formano un albero: ogni percorso che hai usato nella Lezione 01 è un indirizzo in quell'albero. Un processo è un programma nell'atto di funzionare; ps mostra quelli attivi ora, ciascuno con un identificatore (il suo PID), un genitore che lo ha lanciato e memoria che conserva privatamente. La memoria è finita e condivisa per contesa: free mostra quanta ce n'è, quanta è usata e quanta è disponibile. I permessi sono dichiarati nella modalità di un file: chi può leggere, scrivere o eseguire, per il proprietario, il gruppo e tutti gli altri; chmod cambia la dichiarazione, e stat e ls -l la rileggono. Le variabili d'ambiente sono coppie nome e valore che un processo eredita al lancio: HOME, dove inizia il tuo albero, e PATH, dove vengono cercati i programmi; export ne imposta una per la vita di quella shell, e non oltre. I servizi sono processi che il sistema stesso mantiene attivi, mantenendo porte e scrivendo log; i log sono il diario del sistema, in /var/log su molti sistemi e il journal su altri.",
+   "nl": "Bestanden en mappen vormen een boom: elk pad dat je in Les 01 gebruikte, is een adres in die boom. Een proces is een programma in de handeling van draaien; ps toont de processen die nu staan, elk met een identificatie (zijn PID), een ouder die het heeft gestart, en geheugen dat het privé vasthoudt. Geheugen is eindig en gedeeld door concurrentie: free toont hoeveel er staat, hoeveel wordt gebruikt en hoeveel beschikbaar is. Machtigingen worden vermeld in de modus van een bestand: wie mag lezen, schrijven of uitvoeren, voor de eigenaar, de groep en iedereen anders; chmod wijzigt de vermelding, en stat en ls -l lezen haar terug. Omgevingsvariabelen zijn naam- en waardeparen die een proces erft bij het starten: HOME, waar je boom begint, en PATH, waar programma's worden gezocht; export stelt er een in voor de levensduur van die shell, en niet langer. Services zijn processen die het systeem zelf staande houdt, poorten vasthoudend en logs schrijvend; logs zijn het dagboek van het systeem, in /var/log op veel systemen en het journal op andere.",
+   "ja": "ファイルとフォルダはツリーを形成します。Lesson 01で使ったすべてのパスは、そのツリー内のアドレスです。プロセスとは実行中にあるプログラムです。psは現在存在するものを表示し、それぞれに識別子（そのPID）、それを起動した親、そして私有するメモリがあります。メモリは有限であり、競合によって共有されます。freeはどれだけ存在し、どれだけ使われ、どれだけ利用可能かを示します。権限はファイルのモードに示されます。所有者、グループ、その他全員について、誰が読んだり、書いたり、実行したりできるかです。chmodはその記述を変更し、statとls -lはそれを読み返します。環境変数は、プロセスが起動時に継承する名前と値のペアです。HOMEはあなたのツリーが始まる場所であり、PATHはプログラムが検索される場所です。exportはそのシェルの存続期間について1つを設定し、それ以上ではありません。サービスはシステム自体が常駐させるプロセスであり、ポートを保持し、ログを書きます。ログはシステムの日記であり、多くのシステムでは/var/logに、他のシステムではジャーナルにあります。"
+  },
+  {
+   "en": "Practice on your own device (free)",
+   "mr": "Swatachya device var practice (free)",
+   "es": "Práctica en tu propio dispositivo (gratis)",
+   "fr": "Pratique sur votre propre appareil (gratuit)",
+   "it": "Pratica sul tuo dispositivo (gratuita)",
+   "nl": "Oefenen op je eigen apparaat (gratis)",
+   "ja": "自分のデバイスで練習する（無料）"
+  },
+  {
+   "en": "These five acts run on any machine you already hold: a laptop, a school machine, or Termux on a phone. Nothing additional is presented, so under the series' boundary rule they are free, and they are the same acts the workstation part receipts. 1. Count what stands: ps aux | head, then ps aux | wc -l; name three processes you recognize and state what a process is. 2. Read your environment: env | sort | head -20; find PATH and HOME, and state what PATH decides when you type a program's name. 3. Govern a file: write any file, chmod 600 it, read the mode back with ls -l; then chmod 644 and read it back again; state what changed, and for whom. 4. Look at memory: free -m where it exists, or the first lines of /proc/meminfo; state how much memory your machine has and how much stands available. 5. Find the diary: look where your system keeps its logs (ls /var/log, or journalctl -n 5 where the journal exists; on Termux, your shell's own history | tail is the diary you hold); state what a log is for.",
+   "mr": "He pach acts tumchyakade aadhich aslelya konatyahi machine var chalatat: laptop, school machine, kinva phone var Termux. Kahich atirikt sadar kele jat nahi, tyamule series chya boundary rule nusar te free ahet, ani te tech acts ahet je workstation bhag receipts karte. 1. Kay ubhe ahe te moza: ps aux | head, mag ps aux | wc -l; tumhi olakhat asalelya teen processes chi nave sanga ani process mhanje kay te sanga. 2. Tumche environment vacha: env | sort | head -20; PATH ani HOME shodha, ani tumhi program che nav type karta tevha PATH kay tharavte te sanga. 3. File var rajya kara: konatihi file liha, chmod 600 kara, ls -l ne mode parat vacha; mag chmod 644 kara ani punha vacha; kay badalle, ani kona sathi, te sanga. 4. Memory paha: jithe astitvat ahe tithe free -m, kinva /proc/meminfo chya pahilya ola; tumchya machine madhe kiti memory ahe ani kiti upalabdha ubhi ahe te sanga. 5. Diary shodha: tumchi system logs kuthe thevte te paha (ls /var/log, kinva journal jethe astitvat ahe tithe journalctl -n 5; Termux var, tumchya shell cha swatacha history | tail mhanje tumchyakade asaleli diary ahe); log kasha sathi ahe te sanga.",
+   "es": "Estos cinco actos se ejecutan en cualquier máquina que ya tengas: un portátil, una máquina escolar o Termux en un teléfono. No se presenta nada adicional, por lo que bajo la regla de límite de la serie son gratuitos, y son los mismos actos que la parte de la estación de trabajo registra con recibos. 1. Cuenta lo que hay: ps aux | head, luego ps aux | wc -l; nombra tres procesos que reconozcas y di qué es un proceso. 2. Lee tu entorno: env | sort | head -20; encuentra PATH y HOME, y di qué decide PATH cuando escribes el nombre de un programa. 3. Gobierna un archivo: escribe cualquier archivo, chmod 600, lee el modo de vuelta con ls -l; luego chmod 644 y léelo de nuevo; di qué cambió, y para quién. 4. Mira la memoria: free -m donde exista, o las primeras líneas de /proc/meminfo; di cuánta memoria tiene tu máquina y cuánta está disponible. 5. Encuentra el diario: mira dónde guarda tu sistema sus registros (ls /var/log, o journalctl -n 5 donde exista el diario; en Termux, el propio history | tail de tu shell es el diario que tienes); di para qué sirve un registro.",
+   "fr": "Ces cinq actes s'exécutent sur n'importe quelle machine que vous détenez déjà : un ordinateur portable, une machine d'école, ou Termux sur un téléphone. Rien de supplémentaire n'est présenté, donc selon la règle de limite de la série ils sont gratuits, et ce sont les mêmes actes que la partie poste de travail consigne avec des reçus. 1. Comptez ce qui se tient : ps aux | head, puis ps aux | wc -l ; nommez trois processus que vous reconnaissez et dites ce qu'est un processus. 2. Lisez votre environnement : env | sort | head -20 ; trouvez PATH et HOME, et dites ce que PATH décide lorsque vous tapez le nom d'un programme. 3. Gouvernez un fichier : écrivez n'importe quel fichier, chmod 600, relisez le mode avec ls -l ; puis chmod 644 et relisez-le ; dites ce qui a changé, et pour qui. 4. Regardez la mémoire : free -m là où il existe, ou les premières lignes de /proc/meminfo ; dites combien de mémoire votre machine a et combien est disponible. 5. Trouvez le journal : regardez où votre système garde ses journaux (ls /var/log, ou journalctl -n 5 là où le journal existe ; sur Termux, le history | tail de votre propre shell est le journal que vous détenez) ; dites à quoi sert un journal.",
+   "it": "Questi cinque atti si eseguono su qualsiasi macchina tu abbia già: un laptop, una macchina scolastica o Termux su un telefono. Non viene presentato nulla di aggiuntivo, quindi secondo la regola di confine della serie sono gratuiti, e sono gli stessi atti che la parte workstation registra con ricevute. 1. Conta ciò che sta: ps aux | head, poi ps aux | wc -l; nomina tre processi che riconosci e dichiara cosa è un processo. 2. Leggi il tuo ambiente: env | sort | head -20; trova PATH e HOME, e dichiara cosa decide PATH quando digiti il nome di un programma. 3. Governa un file: scrivi qualsiasi file, chmod 600, rileggi la modalità con ls -l; poi chmod 644 e rileggila; dichiara cosa è cambiato, e per chi. 4. Guarda la memoria: free -m dove esiste, o le prime righe di /proc/meminfo; dichiara quanta memoria ha la tua macchina e quanta sta disponibile. 5. Trova il diario: guarda dove il tuo sistema conserva i suoi log (ls /var/log, o journalctl -n 5 dove esiste il journal; su Termux, lo history | tail della tua shell è il diario che possiedi); dichiara a cosa serve un log.",
+   "nl": "Deze vijf handelingen draaien op elke machine die je al bezit: een laptop, een schoolmachine of Termux op een telefoon. Er wordt niets extra gepresenteerd, dus volgens de grensregel van de reeks zijn ze gratis, en het zijn dezelfde handelingen die het werkstationdeel met ontvangstbewijzen vastlegt. 1. Tel wat er staat: ps aux | head, dan ps aux | wc -l; benoem drie processen die je herkent en vermeld wat een proces is. 2. Lees je omgeving: env | sort | head -20; vind PATH en HOME, en vermeld wat PATH beslist wanneer je de naam van een programma typt. 3. Bestuur een bestand: schrijf een willekeurig bestand, chmod 600 het, lees de modus terug met ls -l; chmod 644 dan en lees haar opnieuw terug; vermeld wat er veranderde, en voor wie. 4. Kijk naar geheugen: free -m waar het bestaat, of de eerste regels van /proc/meminfo; vermeld hoeveel geheugen je machine heeft en hoeveel beschikbaar staat. 5. Vind het dagboek: kijk waar je systeem zijn logs bewaart (ls /var/log, of journalctl -n 5 waar het journal bestaat; op Termux is het eigen history | tail van je shell het dagboek dat je bezit); vermeld waar een log voor is.",
+   "ja": "これら5つの行為は、すでに持っているどの機械でも実行できます。ノートパソコン、学校の機械、または電話のTermuxです。追加のものは何も提示されないため、シリーズの境界規則のもとでは無料であり、ワークステーション部分が領収書を発行するのと同じ行為です。1. 存在するものを数えてください：ps aux | head、次にps aux | wc -l、認識できる3つのプロセスを挙げ、プロセスとは何かを述べてください。2. 自分の環境を読んでください：env | sort | head -20、PATHとHOMEを見つけ、プログラム名を入力したときにPATHが何を決定するかを述べてください。3. ファイルを統治してください：任意のファイルを書き、chmod 600し、ls -lでモードを読み返してください。次にchmod 644して再び読み返してください。何が変わったか、誰のために変わったかを述べてください。4. メモリを見てください：存在する場所ではfree -m、または/proc/meminfoの最初の行です。あなたの機械にどれだけのメモリがあり、どれだけ利用可能であるかを述べてください。5. 日記を見つけてください：システムがログを保持する場所を見てください（ls /var/log、またはジャーナルが存在する場所ではjournalctl -n 5、Termuxでは、あなたのシェル自身のhistory | tailがあなたが持つ日記です）。ログが何のためであるかを述べてください。"
+  },
+  {
+   "en": "The resource gate",
+   "mr": "The resource gate",
+   "es": "La puerta de recursos",
+   "fr": "La porte de ressources",
+   "it": "Il cancello delle risorse",
+   "nl": "De resource gate",
+   "ja": "リソースゲート"
+  },
+  {
+   "en": "Here the lesson changes kind. Everything above ran on a machine you already hold. The workstation part provisions a StegVM for your Node ID: an additional resource, presented for this lesson. Under the boundary rule, as free as it can be up to the point where additional resources must be presented for the lesson, the payment stands here, inside the lesson, at the act that needs the resource, with its cost stack on the face.",
+   "mr": "Ithe path prakar badalto. Varche sagle tumchyakade aadhich aslelya machine var chalale. Workstation bhag tumchya Node ID sathi StegVM provision karto: ek atirikt resource, ya patha sathi sadar kelele. Boundary rule nusar, atirikt resources patha sathi sadar karavich lagtil tya bindu paryant shakya titke free, payment ithe ubhe ahe, pathachya aat, jya act la resource chi garaj ahe tya act var, tyachya cost stack sobat face var.",
+   "es": "Aquí la lección cambia de tipo. Todo lo anterior se ejecutó en una máquina que ya tienes. La parte de la estación de trabajo aprovisiona un StegVM para tu Node ID: un recurso adicional, presentado para esta lección. Bajo la regla de límite, tan gratuita como puede ser hasta el punto en que deben presentarse recursos adicionales para la lección, el pago se encuentra aquí, dentro de la lección, en el acto que necesita el recurso, con su pila de costos a la vista.",
+   "fr": "Ici, la leçon change de nature. Tout ce qui précède s'est exécuté sur une machine que vous détenez déjà. La partie poste de travail provisionne un StegVM pour votre Node ID : une ressource supplémentaire, présentée pour cette leçon. Selon la règle de limite, aussi gratuite qu'elle peut l'être jusqu'au point où des ressources supplémentaires doivent être présentées pour la leçon, le paiement se trouve ici, dans la leçon, à l'acte qui a besoin de la ressource, avec sa pile de coûts affichée.",
+   "it": "Qui la lezione cambia tipo. Tutto quanto sopra è stato eseguito su una macchina che già possiedi. La parte workstation fornisce un StegVM per il tuo Node ID: una risorsa aggiuntiva, presentata per questa lezione. Secondo la regola di confine, gratuita quanto può esserlo fino al punto in cui devono essere presentate risorse aggiuntive per la lezione, il pagamento sta qui, dentro la lezione, all'atto che ha bisogno della risorsa, con la sua pila di costi in vista.",
+   "nl": "Hier verandert de les van soort. Alles hierboven draaide op een machine die je al bezit. Het werkstationdeel richt een StegVM in voor je Node ID: een extra resource, gepresenteerd voor deze les. Volgens de grensregel, zo gratis als het kan zijn tot het punt waarop extra resources voor de les moeten worden gepresenteerd, staat de betaling hier, in de les, bij de handeling die de resource nodig heeft, met haar kostenstapel op de voorkant.",
+   "ja": "ここでレッスンの種類が変わります。上記のすべては、すでに持っている機械で実行されました。ワークステーション部分は、あなたのNode IDのためにStegVMをプロビジョニングします。これはこのレッスンのために提示される追加のリソースです。境界規則のもとで、レッスンのために追加のリソースを提示しなければならない時点までは可能な限り無料であり、支払いはここにあります。レッスンの中、リソースを必要とする行為のところに、そのコストスタックを表面に示してあります。"
+  },
+  {
+   "en": "Receipted actions, each at its ratified rung, on the 8374 rail in USDC, mirrored from the USDT rungs on 4LPH4: workstation acts receipted (spin-up, twelve command acts, teardown), 14 receipt crossings at 0.0005 = 0.0070; completion evaluation, 1 full evaluation at 0.015 = 0.0150. Receipted actions total: 0.0220.",
+   "mr": "Receipted actions, pratyek tyachya ratified rung var, 8374 rail var USDC madhe, 4LPH4 varil USDT rungs varun mirrored: workstation acts receipted (spin-up, bara command acts, teardown), 14 receipt crossings 0.0005 var = 0.0070; completion evaluation, 1 full evaluation 0.015 var = 0.0150. Receipted actions ekun: 0.0220.",
+   "es": "Acciones con recibos, cada una en su peldaño ratificado, en el riel 8374 en USDC, reflejadas desde los peldaños USDT en 4LPH4: actos de la estación de trabajo con recibos (inicio, doce actos de comando, desmantelamiento), 14 cruces de recibos a 0.0005 = 0.0070; evaluación de finalización, 1 evaluación completa a 0.015 = 0.0150. Total de acciones con recibos: 0.0220.",
+   "fr": "Actions avec reçus, chacune à son échelon ratifié, sur le rail 8374 en USDC, reflétées depuis les échelons USDT sur 4LPH4 : actes du poste de travail avec reçus (lancement, douze actes de commande, démontage), 14 croisements de reçus à 0.0005 = 0.0070 ; évaluation d'achèvement, 1 évaluation complète à 0.015 = 0.0150. Total des actions avec reçus : 0.0220.",
+   "it": "Azioni con ricevute, ciascuna al suo gradino ratificato, sulla rotaia 8374 in USDC, specchiate dai gradini USDT su 4LPH4: atti della workstation con ricevute (avvio, dodici atti di comando, smantellamento), 14 attraversamenti di ricevute a 0.0005 = 0.0070; valutazione di completamento, 1 valutazione completa a 0.015 = 0.0150. Totale azioni con ricevute: 0.0220.",
+   "nl": "Handelingen met ontvangstbewijzen, elk op haar geratificeerde trede, op de 8374 rail in USDC, gespiegeld van de USDT-treden op 4LPH4: werkstationhandelingen met ontvangstbewijzen (opstarten, twaalf commandohandelingen, afbraak), 14 ontvangstbewijs-crossings tegen 0.0005 = 0.0070; voltooiingsevaluatie, 1 volledige evaluatie tegen 0.015 = 0.0150. Totaal handelingen met ontvangstbewijzen: 0.0220.",
+   "ja": "領収書付きのアクションは、それぞれ承認された段階で、8374レール上でUSDCで、4LPH4上のUSDTの段階からミラーリングされます。ワークステーションの行為に領収書が発行されます（起動、12のコマンド行為、解体）、14回の領収書交差が0.0005で = 0.0070、完了評価、1回の完全評価が0.015で = 0.0150。領収書付きアクションの合計：0.0220。"
+  },
+  {
+   "en": "Computing power (the UI and the hosted lesson, and the provisioned workstation): MEASURED, not estimated. On the staging host this workstation's spin-up with full replay at this lesson's chain length (14 receipts standing) measured 105 to 207 ms of wall time across three trials, and a full teardown and spin-up cycle 0.24 to 0.41 s (stegvm/BUNDLE__MEASUREMENTS.md, measured 2026-12-16). The production term converts measured machine time at the provisioner's metered rate when the production provisioner stands; in this staging bundle the term is carried as measured, with its measurement named, and is not priced.",
+   "mr": "Computing power (UI ani hosted lesson, ani provisioned workstation): MEASURED, andajit nahi. Staging host var ya workstation chya spin-up ne full replay sobat ya pathachya chain length var (14 receipts ubhe) teen trials madhe 105 te 207 ms wall time mojle, ani full teardown ani spin-up cycle 0.24 te 0.41 s (stegvm/BUNDLE__MEASUREMENTS.md, mojlele 2026-12-16). Production term mojlelya machine time la production provisioner ubha asel tevha provisioner chya metered rate ne rupantar karte; ya staging bundle madhe term mojlele mhanoon vahile jate, tyache measurement namankit karun, ani kimmat lavli jat nahi.",
+   "es": "Potencia de cálculo (la interfaz y la lección alojada, y la estación de trabajo aprovisionada): MEASURED, no estimada. En el host de staging, el inicio de esta estación de trabajo con reproducción completa a la longitud de cadena de esta lección (14 recibos presentes) midió de 105 a 207 ms de tiempo real en tres pruebas, y un ciclo completo de desmantelamiento e inicio de 0.24 a 0.41 s (stegvm/BUNDLE__MEASUREMENTS.md, medido el 2026-12-16). El término de producción convierte el tiempo de máquina medido a la tarifa medida del aprovisionador cuando el aprovisionador de producción esté activo; en este paquete de staging el término se presenta como medido, con su medición nombrada, y no tiene precio.",
+   "fr": "Puissance de calcul (l'interface et la leçon hébergée, et le poste de travail provisionné) : MEASURED, non estimée. Sur l'hôte de staging, le lancement de ce poste de travail avec rejeu complet à la longueur de chaîne de cette leçon (14 reçus présents) a mesuré de 105 à 207 ms de temps réel sur trois essais, et un cycle complet de démontage et de lancement de 0.24 à 0.41 s (stegvm/BUNDLE__MEASUREMENTS.md, mesuré le 2026-12-16). Le terme de production convertit le temps machine mesuré au tarif mesuré du provisionneur lorsque le provisionneur de production sera en place ; dans ce paquet de staging, le terme est porté comme mesuré, avec sa mesure nommée, et n'est pas tarifé.",
+   "it": "Potenza di calcolo (l'interfaccia utente e la lezione ospitata, e la workstation fornita): MEASURED, non stimata. Sull'host di staging l'avvio di questa workstation con riproduzione completa alla lunghezza di catena di questa lezione (14 ricevute presenti) ha misurato da 105 a 207 ms di tempo reale in tre prove, e un ciclo completo di smantellamento e avvio da 0.24 a 0.41 s (stegvm/BUNDLE__MEASUREMENTS.md, misurato il 2026-12-16). Il termine di produzione converte il tempo macchina misurato alla tariffa misurata del fornitore quando il fornitore di produzione sarà attivo; in questo pacchetto di staging il termine è riportato come misurato, con la sua misurazione nominata, e non è prezzato.",
+   "nl": "Rekenkracht (de UI en de gehoste les, en het ingerichte werkstation): MEASURED, niet geschat. Op de staging-host mat het opstarten van dit werkstation met volledige replay bij de ketenlengte van deze les (14 ontvangstbewijzen staand) 105 tot 207 ms wall time over drie proeven, en een volledige afbraak- en opstartcyclus 0.24 tot 0.41 s (stegvm/BUNDLE__MEASUREMENTS.md, gemeten 2026-12-16). De productieterm zet gemeten machinetijd om tegen het gemeten tarief van de inrichter wanneer de productie-inrichter staat; in deze staging-bundel wordt de term als gemeten gedragen, met haar meting benoemd, en is zij niet geprijsd.",
+   "ja": "計算能力（UIとホストされたレッスン、およびプロビジョニングされたワークステーション）：MEASUREDであり、推定ではありません。ステージングホストでは、このレッスンのチェーン長（14の領収書が存在）で完全再生を伴うこのワークステーションの起動は、3回の試行にわたって105から207 msの実時間を測定し、完全な解体と起動のサイクルは0.24から0.41 sでした（stegvm/BUNDLE__MEASUREMENTS.md、2026-12-16に測定）。運用項は、運用プロビジョナーが存在するときに、測定された機械時間をプロビジョナーの計量料金で換算します。このステージングバンドルでは、その項は測定されたものとして扱われ、その測定が名付けられ、価格は付けられていません。"
+  },
+  {
+   "en": "Margin: MARGIN_TERM. The form of the margin is determined: a percentage of the derived cost stack (the receipted actions plus the measured compute), always collected on every sale to cover the company payables. Its value, the percentage itself, is the owner's to state and is not stated in this bundle; the term is carried as the parameter MARGIN_TERM, never as an invented number.",
+   "mr": "Margin: MARGIN_TERM. Margin cha prakar nishchit ahe: derived cost stack (receipted actions adhik measured compute) chya takkevari, company payables cover karnyasathi pratyek sale var nehmi gola keli jate. Tyache mulya, takkevari swatah, malakane sangaychi ahe ani ya bundle madhe sangitleli nahi; term MARGIN_TERM ha parameter mhanoon vahila jato, kadhihi shodhlela number mhanoon nahi.",
+   "es": "Margen: MARGIN_TERM. La forma del margen está determinada: un porcentaje de la pila de costos derivada (las acciones con recibos más el cálculo medido), cobrado siempre en cada venta para cubrir las cuentas por pagar de la empresa. Su valor, el porcentaje en sí, debe indicarlo el propietario y no se indica en este paquete; el término se presenta como el parámetro MARGIN_TERM, nunca como un número inventado.",
+   "fr": "Marge : MARGIN_TERM. La forme de la marge est déterminée : un pourcentage de la pile de coûts dérivée (les actions avec reçus plus le calcul mesuré), toujours prélevé sur chaque vente pour couvrir les dettes de l'entreprise. Sa valeur, le pourcentage lui-même, doit être énoncée par le propriétaire et n'est pas énoncée dans ce paquet ; le terme est porté comme le paramètre MARGIN_TERM, jamais comme un nombre inventé.",
+   "it": "Margine: MARGIN_TERM. La forma del margine è determinata: una percentuale della pila di costi derivata (le azioni con ricevute più il calcolo misurato), sempre riscossa su ogni vendita per coprire i debiti dell'azienda. Il suo valore, la percentuale stessa, deve essere dichiarato dal proprietario e non è dichiarato in questo pacchetto; il termine è riportato come il parametro MARGIN_TERM, mai come un numero inventato.",
+   "nl": "Marge: MARGIN_TERM. De vorm van de marge is bepaald: een percentage van de afgeleide kostenstapel (de handelingen met ontvangstbewijzen plus de gemeten rekenkracht), altijd geïnd bij elke verkoop om de bedrijfsschulden te dekken. Haar waarde, het percentage zelf, moet door de eigenaar worden vermeld en wordt in deze bundel niet vermeld; de term wordt gedragen als de parameter MARGIN_TERM, nooit als een verzonnen getal.",
+   "ja": "マージン：MARGIN_TERM。マージンの形式は決定されています。導出されたコストスタック（領収書付きアクションに測定された計算を加えたもの）の割合であり、会社の支払債務を賄うためにすべての販売で常に徴収されます。その値、割合自体は、所有者が述べるものであり、このバンドルでは述べられていません。その項はパラメータMARGIN_TERMとして扱われ、作り出された数値としては決して扱われません。"
+  },
+  {
+   "en": "Price = 0.0220 (receipted actions) + measured compute, with MARGIN_TERM, its percentage, applied to that derived stack. Separately, and only when a learner seeks it, the standing StegLearn validation act, graded validation of the lesson's receipts, is priced at $0.50, as it is across StegLearn; it is not part of this gate and is named here so the stack hides nothing. In this staging bundle the gate is shown, not wired: no payment is taken.",
+   "mr": "Price = 0.0220 (receipted actions) + measured compute, MARGIN_TERM, tyachi takkevari, tya derived stack var lagu karun. Veglepane, ani fakt jevha shiknara te shodhto tevha, ubha StegLearn validation act, pathachya receipts che graded validation, $0.50 var kimmat ahe, jase te sampurn StegLearn madhe ahe; te ya gate cha bhag nahi ani stack kahich lapavat nahi mhanoon ithe namankit ahe. Ya staging bundle madhe gate dakhavle ahe, wired nahi: konatehi payment ghetle jat nahi.",
+   "es": "Price = 0.0220 (acciones con recibos) + cálculo medido, con MARGIN_TERM, su porcentaje, aplicado a esa pila derivada. Por separado, y solo cuando un estudiante lo busca, el acto permanente de validación de StegLearn, la validación calificada de los recibos de la lección, tiene un precio de $0.50, como en todo StegLearn; no forma parte de esta puerta y se nombra aquí para que la pila no oculte nada. En este paquete de staging la puerta se muestra, no está conectada: no se cobra ningún pago.",
+   "fr": "Price = 0.0220 (actions avec reçus) + calcul mesuré, avec MARGIN_TERM, son pourcentage, appliqué à cette pile dérivée. Séparément, et seulement lorsqu'un apprenant le cherche, l'acte permanent de validation StegLearn, la validation notée des reçus de la leçon, est tarifé à $0.50, comme dans tout StegLearn ; il ne fait pas partie de cette porte et est nommé ici pour que la pile ne cache rien. Dans ce paquet de staging, la porte est montrée, non câblée : aucun paiement n'est prélevé.",
+   "it": "Price = 0.0220 (azioni con ricevute) + calcolo misurato, con MARGIN_TERM, la sua percentuale, applicata a quella pila derivata. Separatamente, e solo quando uno studente lo cerca, l'atto permanente di convalida StegLearn, la convalida valutata delle ricevute della lezione, è prezzato a $0.50, come in tutto StegLearn; non fa parte di questo cancello ed è nominato qui affinché la pila non nasconda nulla. In questo pacchetto di staging il cancello è mostrato, non cablato: non viene preso alcun pagamento.",
+   "nl": "Price = 0.0220 (handelingen met ontvangstbewijzen) + gemeten rekenkracht, met MARGIN_TERM, haar percentage, toegepast op die afgeleide stapel. Afzonderlijk, en alleen wanneer een leerling het zoekt, is de staande StegLearn-validatiehandeling, beoordeelde validatie van de ontvangstbewijzen van de les, geprijsd op $0.50, zoals in heel StegLearn; zij maakt geen deel uit van deze gate en wordt hier benoemd zodat de stapel niets verbergt. In deze staging-bundel wordt de gate getoond, niet aangesloten: er wordt geen betaling genomen.",
+   "ja": "Price = 0.0220（領収書付きアクション）+ 測定された計算で、MARGIN_TERM、その割合が、その導出されたスタックに適用されます。別に、学習者が求める場合にのみ、常設のStegLearn検証行為、レッスンの領収書の段階的検証は、StegLearn全体と同様に$0.50で価格設定されています。これはこのゲートの一部ではなく、スタックが何も隠さないようにここで名付けられています。このステージングバンドルでは、ゲートは示されていますが接続されていません。支払いは行われません。"
+  },
+  {
+   "en": "The workstation",
+   "mr": "Workstation",
+   "es": "La estación de trabajo",
+   "fr": "Le poste de travail",
+   "it": "La workstation",
+   "nl": "Het werkstation",
+   "ja": "ワークステーション"
+  },
+  {
+   "en": "The payment provisions a StegVM under your Node ID. Its form is the determined one: the instance is ephemeral; every act in it is receipted by Node ID into a hash-chained log; spinning a new instance up replays the receipts to the last available receipt, so the instance is stateless and the record is the state; teardown destroys the instance and loses nothing, because nothing lived only in the instance.",
+   "mr": "Payment tumchya Node ID khali StegVM provision karte. Tyacha prakar nishchit kelela ahe: instance ephemeral ahe; tyatil pratyek act Node ID ne hash-chained log madhe receipted ahe; navin instance spin up karne receipts shevatchya upalabdha receipt paryant replay karte, tyamule instance stateless ahe ani record hech state ahe; teardown instance nashta karte ani kahich gamavat nahi, karan kahich fakt instance madhe jagle navhte.",
+   "es": "El pago aprovisiona un StegVM bajo tu Node ID. Su forma es la determinada: la instancia es efímera; cada acto en ella se registra con recibos por Node ID en un registro encadenado por hash; iniciar una nueva instancia reproduce los recibos hasta el último recibo disponible, por lo que la instancia no tiene estado y el registro es el estado; el desmantelamiento destruye la instancia y no pierde nada, porque nada vivía solo en la instancia.",
+   "fr": "Le paiement provisionne un StegVM sous votre Node ID. Sa forme est celle déterminée : l'instance est éphémère ; chaque acte en elle est consigné par Node ID dans un journal chaîné par hash ; lancer une nouvelle instance rejoue les reçus jusqu'au dernier reçu disponible, donc l'instance est sans état et le registre est l'état ; le démontage détruit l'instance et ne perd rien, car rien ne vivait seulement dans l'instance.",
+   "it": "Il pagamento fornisce un StegVM sotto il tuo Node ID. La sua forma è quella determinata: l'istanza è effimera; ogni atto in essa è registrato con ricevute per Node ID in un registro concatenato tramite hash; avviare una nuova istanza riproduce le ricevute fino all'ultima ricevuta disponibile, quindi l'istanza è senza stato e il registro è lo stato; lo smantellamento distrugge l'istanza e non perde nulla, perché nulla viveva solo nell'istanza.",
+   "nl": "De betaling richt een StegVM in onder je Node ID. Haar vorm is de bepaalde: de instantie is vluchtig; elke handeling erin wordt met ontvangstbewijzen per Node ID vastgelegd in een hash-geketend logboek; een nieuwe instantie opstarten speelt de ontvangstbewijzen opnieuw af tot het laatste beschikbare ontvangstbewijs, dus de instantie is stateloos en het record is de staat; afbraak vernietigt de instantie en verliest niets, omdat niets alleen in de instantie leefde.",
+   "ja": "支払いにより、あなたのNode IDのもとでStegVMがプロビジョニングされます。その形式は決定されたものです。インスタンスは一時的であり、その中のすべての行為はNode IDによってハッシュチェーンされたログに領収書が発行されます。新しいインスタンスを起動すると、利用可能な最後の領収書まで領収書が再生されるため、インスタンスはステートレスであり、記録が状態です。解体はインスタンスを破壊しますが、何も失われません。何もインスタンスの中だけに存在していなかったからです。"
+  },
+  {
+   "en": "The twelve receipted command acts: name the system (uname, and the first lines of /etc/os-release); make the lab tree (mkdir -p os-lab/homework, and list what stands); watch processes (the first lines of ps aux); read memory (free -m, or /proc/meminfo where free is absent); write and govern (a note file written, chmod 600, the mode listed); govern again (chmod 644, the mode read back exactly with stat); read the pinned environment (PATH, HOME, and the Node ID the instance was spun up under); set a variable for one act (LAB_GREETING set and echoed); read it in the next act (LAB_GREETING stands unset, because each act runs in a fresh shell and only what the record carries persists: this act is the table's environment row, demonstrated); resolve names (which python3, which git, command -v sha256sum, against the pinned PATH); the diary and the disk (the first names in /var/log, the filesystem's standing, the workspace's size); and services standing (the running services listed where the service manager answers, or the process list where it does not).",
+   "mr": "Bara receipted command acts: system la nav dya (uname, ani /etc/os-release chya pahilya ola); lab tree banva (mkdir -p os-lab/homework, ani kay ubhe ahe te suchi kara); processes paha (ps aux chya pahilya ola); memory vacha (free -m, kinva jithe free anupalabdha ahe tithe /proc/meminfo); liha ani rajya kara (note file lihili, chmod 600, mode suchi kele); punha rajya kara (chmod 644, mode stat ne nemke parat vachle); pinned environment vacha (PATH, HOME, ani instance jya Node ID khali spin up kele hote te); ek act sathi variable set kara (LAB_GREETING set ani echoed); pudhchya act madhe te vacha (LAB_GREETING unset ubhe ahe, karan pratyek act fresh shell madhe chalto ani fakt record je vahate tech tikte: ha act mhanje table chi environment ola, dakhavleli); nave sodhava (which python3, which git, command -v sha256sum, pinned PATH viruddha); diary ani disk ( /var/log madhil pahili nave, filesystem chi standing, workspace cha akar); ani ubhya services (service manager uttar deto tithe chalnarya services suchi, kinva jethe det nahi tithe process list).",
+   "es": "Los doce actos de comando con recibos: nombrar el sistema (uname, y las primeras líneas de /etc/os-release); crear el árbol de laboratorio (mkdir -p os-lab/homework, y enumerar lo que hay); observar procesos (las primeras líneas de ps aux); leer la memoria (free -m, o /proc/meminfo donde free esté ausente); escribir y gobernar (un archivo de notas escrito, chmod 600, el modo enumerado); gobernar de nuevo (chmod 644, el modo leído de vuelta exactamente con stat); leer el entorno fijado (PATH, HOME, y el Node ID bajo el cual se inició la instancia); establecer una variable para un acto (LAB_GREETING establecido y repetido); leerla en el siguiente acto (LAB_GREETING permanece sin establecer, porque cada acto se ejecuta en un shell nuevo y solo persiste lo que lleva el registro: este acto es la fila de entorno de la tabla, demostrada); resolver nombres (which python3, which git, command -v sha256sum, contra el PATH fijado); el diario y el disco (los primeros nombres en /var/log, el estado del sistema de archivos, el tamaño del espacio de trabajo); y los servicios en pie (los servicios en ejecución enumerados donde responde el gestor de servicios, o la lista de procesos donde no).",
+   "fr": "Les douze actes de commande avec reçus : nommer le système (uname, et les premières lignes de /etc/os-release) ; créer l'arbre de laboratoire (mkdir -p os-lab/homework, et énumérer ce qui s'y trouve) ; observer les processus (les premières lignes de ps aux) ; lire la mémoire (free -m, ou /proc/meminfo là où free est absent) ; écrire et gouverner (un fichier de notes écrit, chmod 600, le mode énuméré) ; gouverner à nouveau (chmod 644, le mode relu exactement avec stat) ; lire l'environnement épinglé (PATH, HOME, et le Node ID sous lequel l'instance a été lancée) ; définir une variable pour un acte (LAB_GREETING défini et répété) ; la lire dans l'acte suivant (LAB_GREETING reste non défini, car chaque acte s'exécute dans un shell frais et seul ce que le registre porte persiste : cet acte est la ligne environnement du tableau, démontrée) ; résoudre les noms (which python3, which git, command -v sha256sum, par rapport au PATH épinglé) ; le journal et le disque (les premiers noms dans /var/log, l'état du système de fichiers, la taille de l'espace de travail) ; et les services debout (les services en cours énumérés là où le gestionnaire de services répond, ou la liste des processus là où il ne répond pas).",
+   "it": "I dodici atti di comando con ricevute: nominare il sistema (uname, e le prime righe di /etc/os-release); creare l'albero di laboratorio (mkdir -p os-lab/homework, ed elencare ciò che si trova); osservare i processi (le prime righe di ps aux); leggere la memoria (free -m, o /proc/meminfo dove free è assente); scrivere e governare (un file di note scritto, chmod 600, la modalità elencata); governare di nuovo (chmod 644, la modalità riletta esattamente con stat); leggere l'ambiente fissato (PATH, HOME, e il Node ID sotto cui l'istanza è stata avviata); impostare una variabile per un atto (LAB_GREETING impostato ed echeggiato); leggerla nell'atto successivo (LAB_GREETING sta non impostato, perché ogni atto si esegue in una shell nuova e persiste solo ciò che il registro trasporta: questo atto è la riga ambiente della tabella, dimostrata); risolvere i nomi (which python3, which git, command -v sha256sum, rispetto al PATH fissato); il diario e il disco (i primi nomi in /var/log, lo stato del filesystem, la dimensione del workspace); e i servizi attivi (i servizi in esecuzione elencati dove il gestore dei servizi risponde, o l'elenco dei processi dove non risponde).",
+   "nl": "De twaalf commandohandelingen met ontvangstbewijzen: benoem het systeem (uname, en de eerste regels van /etc/os-release); maak de labboom (mkdir -p os-lab/homework, en som op wat er staat); bekijk processen (de eerste regels van ps aux); lees geheugen (free -m, of /proc/meminfo waar free afwezig is); schrijf en bestuur (een notitiebestand geschreven, chmod 600, de modus opgesomd); bestuur opnieuw (chmod 644, de modus exact teruggelezen met stat); lees de vastgezette omgeving (PATH, HOME, en het Node ID waaronder de instantie werd opgestart); stel een variabele in voor één handeling (LAB_GREETING ingesteld en geëchood); lees haar in de volgende handeling (LAB_GREETING staat oningesteld, omdat elke handeling in een nieuwe shell draait en alleen wat het record draagt blijft bestaan: deze handeling is de omgevingsrij van de tabel, gedemonstreerd); los namen op (which python3, which git, command -v sha256sum, tegen het vastgezette PATH); het dagboek en de schijf (de eerste namen in /var/log, de staat van het bestandssysteem, de grootte van de werkruimte); en staande services (de draaiende services opgesomd waar de servicebeheerder antwoordt, of de proceslijst waar hij dat niet doet).",
+   "ja": "12の領収書付きコマンド行為：システムを名付けること（uname、および/etc/os-releaseの最初の行）、ラボツリーを作成すること（mkdir -p os-lab/homework、そして存在するものを一覧表示すること）、プロセスを見ること（ps auxの最初の行）、メモリを読むこと（free -m、またはfreeがない場所では/proc/meminfo）、書いて統治すること（ノートファイルが書かれ、chmod 600され、モードが一覧表示される）、再び統治すること（chmod 644、モードがstatで正確に読み返される）、固定された環境を読むこと（PATH、HOME、およびインスタンスが起動されたNode ID）、1つの行為のために変数を設定すること（LAB_GREETINGが設定され、エコーされる）、次の行為でそれを読むこと（LAB_GREETINGは未設定のままです。各行為は新しいシェルで実行され、記録が運ぶものだけが存続するからです。この行為は表の環境行であり、実証されています）、名前を解決すること（which python3、which git、command -v sha256sum、固定されたPATHに対して）、日記とディスク（/var/logの最初の名前、ファイルシステムの状態、ワークスペースのサイズ）、そして存在するサービス（サービスマネージャが応答する場所では実行中のサービスが一覧表示され、応答しない場所ではプロセスリスト）です。"
+  },
+  {
+   "en": "When the acts stand, the completion evaluation grades them and the lesson issues its completion receipt, bound to your Node ID and to the head of your workstation chain. The catalog badge for this lesson turns to Completed for your Node ID on that receipt, the same rule the core lessons' badges already follow. Then the instance is torn down. What you keep is the record: your receipts, which any later instance replays, and which a grader can recompute without trusting the instance, this page, or this lesson. ",
+   "mr": "Jevha acts ubhe rahatat, tevha completion evaluation tyanna grade karte ani path tyache completion receipt issue karte, tumchya Node ID la ani tumchya workstation chain chya head la bandhlele. Ya patha sathi catalog badge tya receipt var tumchya Node ID sathi Completed hote, toch niyam jo core lessons che badges aadhich palatat. Mag instance tear down kele jate. Tumhi je thevta te record ahe: tumche receipts, je konatehi nantarche instance replay karte, ani je grader instance, he page, kinva ya pathavar vishwas na thevta punha ganu shakto.",
+   "es": "Cuando los actos están, la evaluación de finalización los califica y la lección emite su recibo de finalización, vinculado a tu Node ID y a la cabeza de tu cadena de estación de trabajo. La insignia del catálogo para esta lección pasa a Completed para tu Node ID en ese recibo, la misma regla que ya siguen las insignias de las lecciones principales. Luego la instancia se desmantela. Lo que conservas es el registro: tus recibos, que cualquier instancia posterior reproduce, y que un evaluador puede recalcular sin confiar en la instancia, esta página o esta lección.",
+   "fr": "Lorsque les actes se tiennent, l'évaluation d'achèvement les note et la leçon émet son reçu d'achèvement, lié à votre Node ID et à la tête de votre chaîne de poste de travail. Le badge du catalogue pour cette leçon passe à Completed pour votre Node ID sur ce reçu, la même règle que les badges des leçons principales suivent déjà. Puis l'instance est démontée. Ce que vous gardez, c'est le registre : vos reçus, que toute instance ultérieure rejoue, et qu'un évaluateur peut recalculer sans faire confiance à l'instance, à cette page ou à cette leçon.",
+   "it": "Quando gli atti stanno, la valutazione di completamento li valuta e la lezione emette la sua ricevuta di completamento, vincolata al tuo Node ID e alla testa della tua catena workstation. Il badge del catalogo per questa lezione passa a Completed per il tuo Node ID su quella ricevuta, la stessa regola che i badge delle lezioni principali già seguono. Poi l'istanza viene smantellata. Ciò che conservi è il registro: le tue ricevute, che qualsiasi istanza successiva riproduce, e che un valutatore può ricalcolare senza fidarsi dell'istanza, di questa pagina o di questa lezione.",
+   "nl": "Wanneer de handelingen staan, beoordeelt de voltooiingsevaluatie ze en geeft de les haar voltooiingsbewijs af, gebonden aan je Node ID en aan de kop van je werkstationketen. De catalogusbadge voor deze les wordt Completed voor je Node ID op dat ontvangstbewijs, dezelfde regel die de badges van de kernlessen al volgen. Dan wordt de instantie afgebroken. Wat je behoudt is het record: je ontvangstbewijzen, die elke latere instantie opnieuw afspeelt, en die een beoordelaar opnieuw kan berekenen zonder de instantie, deze pagina of deze les te vertrouwen.",
+   "ja": "行為が揃うと、完了評価がそれらを評価し、レッスンは完了領収書を発行します。これはあなたのNode IDとワークステーションチェーンの先頭に結び付けられます。このレッスンのカタログバッジは、その領収書によってあなたのNode IDについてCompletedに変わります。これはコアレッスンのバッジがすでに従っているのと同じ規則です。その後、インスタンスは解体されます。あなたが保持するのは記録です。あなたの領収書は、後のどのインスタンスでも再生でき、評価者はインスタンス、このページ、またはこのレッスンを信頼することなく再計算できます。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karte, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa dimostra, e cosa non dimostra",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "それが証明することと、証明しないこと"
+  },
+  {
+   "en": "What it proves: that the acts on the completion receipt are exactly the acts performed, under the named Node ID, with the exits and output hashes shown; that the workstation's state at any point is the fold of those receipts, reproducible by replay on a fresh instance; and that the price of the gated part is the sum of the stack shown at the gate. What it does not prove: that the learner understands the operating system. The receipts prove performance, not comprehension; the assessment below is where comprehension is presented, and graded validation of it is the separate $0.50 act. It does not prove the staging prototype is the production workstation: the prototype's instance is an isolated directory on one host, and the production provisioning is a named remainder.",
+   "mr": "Te kay siddha karte: completion receipt varil acts nemke tech acts ahet je kelele, namankit Node ID khali, dakhavlele exits ani output hashes sobat; workstation chi konatyahi binduvaril state mhanje tya receipts cha fold ahe, fresh instance var replay ne punha nirman karnyayogya; ani gated bhagachi kimmat mhanje gate var dakhavlelya stack chi berij ahe. Te kay siddha karat nahi: shiknara operating system samajto. Receipts performance siddha karatat, comprehension nahi; khalche assessment mhanje jithe comprehension sadar kele jate, ani tyache graded validation mhanje vegle $0.50 act ahe. Te he siddha karat nahi ki staging prototype mhanje production workstation ahe: prototype chi instance mhanje ek host var isolated directory ahe, ani production provisioning mhanje namankit remainder ahe.",
+   "es": "Lo que prueba: que los actos del recibo de finalización son exactamente los actos realizados, bajo el Node ID nombrado, con las salidas y los hashes de salida mostrados; que el estado de la estación de trabajo en cualquier punto es el pliegue de esos recibos, reproducible mediante reproducción en una instancia nueva; y que el precio de la parte cerrada es la suma de la pila mostrada en la puerta. Lo que no prueba: que el estudiante entiende el sistema operativo. Los recibos prueban la ejecución, no la comprensión; la evaluación siguiente es donde se presenta la comprensión, y la validación calificada de ella es el acto separado de $0.50. No prueba que el prototipo de staging sea la estación de trabajo de producción: la instancia del prototipo es un directorio aislado en un host, y el aprovisionamiento de producción es un resto nombrado.",
+   "fr": "Ce qu'elle prouve : que les actes du reçu d'achèvement sont exactement les actes effectués, sous le Node ID nommé, avec les sorties et les hashes de sortie montrés ; que l'état du poste de travail à tout moment est le pli de ces reçus, reproductible par rejeu sur une instance fraîche ; et que le prix de la partie fermée est la somme de la pile montrée à la porte. Ce qu'elle ne prouve pas : que l'apprenant comprend le système d'exploitation. Les reçus prouvent l'exécution, non la compréhension ; l'évaluation ci-dessous est l'endroit où la compréhension est présentée, et sa validation notée est l'acte séparé de $0.50. Elle ne prouve pas que le prototype de staging est le poste de travail de production : l'instance du prototype est un répertoire isolé sur un hôte, et le provisionnement de production est un reste nommé.",
+   "it": "Cosa dimostra: che gli atti sulla ricevuta di completamento sono esattamente gli atti eseguiti, sotto il Node ID nominato, con le uscite e gli hash di output mostrati; che lo stato della workstation in qualsiasi punto è la piega di quelle ricevute, riproducibile tramite riproduzione su un'istanza nuova; e che il prezzo della parte con cancello è la somma della pila mostrata al cancello. Cosa non dimostra: che lo studente comprenda il sistema operativo. Le ricevute dimostrano l'esecuzione, non la comprensione; la valutazione seguente è dove viene presentata la comprensione, e la sua convalida valutata è l'atto separato da $0.50. Non dimostra che il prototipo di staging sia la workstation di produzione: l'istanza del prototipo è una directory isolata su un host, e il provisioning di produzione è un resto nominato.",
+   "nl": "Wat het bewijst: dat de handelingen op het voltooiingsbewijs precies de uitgevoerde handelingen zijn, onder het benoemde Node ID, met de getoonde exits en uitvoerhashes; dat de staat van het werkstation op elk punt de vouw is van die ontvangstbewijzen, reproduceerbaar door replay op een nieuwe instantie; en dat de prijs van het afgeschermde deel de som is van de stapel die bij de gate wordt getoond. Wat het niet bewijst: dat de leerling het besturingssysteem begrijpt. De ontvangstbewijzen bewijzen uitvoering, geen begrip; de beoordeling hieronder is waar begrip wordt gepresenteerd, en beoordeelde validatie daarvan is de afzonderlijke handeling van $0.50. Het bewijst niet dat het staging-prototype het productiewerkstation is: de instantie van het prototype is een geïsoleerde directory op één host, en de productie-inrichting is een benoemd restant.",
+   "ja": "それが証明すること：完了領収書上の行為が、名付けられたNode IDのもとで、示された終了と出力ハッシュと共に、実行された行為と正確に一致すること。ワークステーションの任意の時点での状態がそれらの領収書の折り重なりであり、新しいインスタンスでの再生によって再現できること。そしてゲートされた部分の価格が、ゲートで示されたスタックの合計であること。それが証明しないこと：学習者がオペレーティングシステムを理解していること。領収書は実行を証明し、理解を証明しません。以下の評価は理解が提示される場所であり、その段階的検証は別途$0.50の行為です。ステージングのプロトタイプが運用ワークステーションであることは証明しません。プロトタイプのインスタンスは1つのホスト上の隔離されたディレクトリであり、運用プロビジョニングは名付けられた残余です。"
+  },
+  {
+   "en": "Assessment",
+   "mr": "Assessment",
+   "es": "Evaluación",
+   "fr": "Évaluation",
+   "it": "Valutazione",
+   "nl": "Beoordeling",
+   "ja": "評価"
+  },
+  {
+   "en": "1. State the mapping for memory: what holds a program's state between one command and the next in the traditional form, and what holds it in the StegArchitecture form? 2. Which row of the table records an absence instead of a mapping, and what stands in the record where the absent thing would have stood? 3. In the workstation, one act sets a variable and the next finds it unset. From the form, why? What would an act have to do for a setting to persist to the next act? 4. At the gate: which single act in the lesson first requires an additional resource, and what are the three terms of the price, with the value or standing of each? 5. From the record: a learner's workstation chain stands at 16 receipts. The second chmod act stands among them. How does a grader establish the note file's mode standing now, and under whose Node ID do the acts stand attributed? 6. A learner tears down the workstation mid-lesson and spins up a new instance. State, from the form, where they resume and what, if anything, was lost.",
+   "mr": "1. Memory sathi mapping sanga: traditional form madhe ek command te pudhchya command darmyan program chi state kay dharte, ani StegArchitecture form madhe kay dharte? 2. Table chi konati ola mapping aivaji absence nondavate, ani absent gosht jithe ubhi asati tithe record madhe kay ubhe ahe? 3. Workstation madhe, ek act variable set karte ani pudhil tyala unset shodhte. Form varun, ka? Setting pudhchya act paryant tiknyasathi act la kay karave lagel? 4. Gate var: pathatil konata ek act pratham atirikt resource chi garaj bhasavto, ani kimmatiche teen terms kay ahet, pratyekache mulya kinva standing sobat? 5. Record varun: shiknaryachi workstation chain 16 receipts var ubhi ahe. Dusra chmod act tyanchyat ubha ahe. Grader sadhya note file chi mode standing kashi sthapit karto, ani acts konachya Node ID khali attributed ubhe ahet? 6. Ek shiknara pathachya madhyat workstation tear down karto ani navin instance spin up karto. Form varun sanga, te kuthe punha suru kartat ani kay, kahitari, gamavle gele ka.",
+   "es": "1. Indica la correspondencia para la memoria: ¿qué guarda el estado de un programa entre un comando y el siguiente en la forma tradicional, y qué lo guarda en la forma StegArchitecture? 2. ¿Qué fila de la tabla registra una ausencia en lugar de una correspondencia, y qué permanece en el registro donde habría estado la cosa ausente? 3. En la estación de trabajo, un acto establece una variable y el siguiente la encuentra sin establecer. A partir de la forma, ¿por qué? ¿Qué tendría que hacer un acto para que una configuración persista hasta el siguiente acto? 4. En la puerta: ¿qué acto único de la lección requiere primero un recurso adicional, y cuáles son los tres términos del precio, con el valor o la situación de cada uno? 5. A partir del registro: la cadena de estación de trabajo de un estudiante se encuentra en 16 recibos. El segundo acto chmod está entre ellos. ¿Cómo establece un evaluador el modo actual del archivo de notas, y bajo qué Node ID se atribuyen los actos? 6. Un estudiante desmantela la estación de trabajo a mitad de la lección e inicia una nueva instancia. Indica, a partir de la forma, dónde reanuda y qué, si algo, se perdió.",
+   "fr": "1. Énoncez la correspondance pour la mémoire : qu'est-ce qui garde l'état d'un programme entre une commande et la suivante dans la forme traditionnelle, et qu'est-ce qui le garde dans la forme StegArchitecture ? 2. Quelle ligne du tableau consigne une absence au lieu d'une correspondance, et qu'est-ce qui se tient dans le registre là où la chose absente se serait tenue ? 3. Dans le poste de travail, un acte définit une variable et le suivant la trouve non définie. D'après la forme, pourquoi ? Que devrait faire un acte pour qu'un réglage persiste jusqu'à l'acte suivant ? 4. À la porte : quel acte unique de la leçon nécessite d'abord une ressource supplémentaire, et quels sont les trois termes du prix, avec la valeur ou le statut de chacun ? 5. D'après le registre : la chaîne de poste de travail d'un apprenant se tient à 16 reçus. Le deuxième acte chmod se tient parmi eux. Comment un évaluateur établit-il le mode actuel du fichier de notes, et sous quel Node ID les actes sont-ils attribués ? 6. Un apprenant démonte le poste de travail au milieu de la leçon et lance une nouvelle instance. Énoncez, d'après la forme, où il reprend et ce qui, le cas échéant, a été perdu.",
+   "it": "1. Dichiara la mappatura per la memoria: cosa conserva lo stato di un programma tra un comando e il successivo nella forma tradizionale, e cosa lo conserva nella forma StegArchitecture? 2. Quale riga della tabella registra un'assenza invece di una mappatura, e cosa sta nel registro dove sarebbe stata la cosa assente? 3. Nella workstation, un atto imposta una variabile e il successivo la trova non impostata. Dalla forma, perché? Cosa dovrebbe fare un atto affinché un'impostazione persista fino all'atto successivo? 4. Al cancello: quale singolo atto nella lezione richiede per primo una risorsa aggiuntiva, e quali sono i tre termini del prezzo, con il valore o lo stato di ciascuno? 5. Dal registro: la catena workstation di uno studente sta a 16 ricevute. Il secondo atto chmod sta tra esse. Come stabilisce un valutatore la modalità attuale del file di note, e sotto quale Node ID stanno attribuiti gli atti? 6. Uno studente smantella la workstation a metà lezione e avvia una nuova istanza. Dichiara, dalla forma, dove riprende e cosa, se qualcosa, è stato perso.",
+   "nl": "1. Vermeld de mapping voor geheugen: wat bewaart de staat van een programma tussen het ene commando en het volgende in de traditionele vorm, en wat bewaart haar in de StegArchitecture-vorm? 2. Welke rij van de tabel registreert een afwezigheid in plaats van een mapping, en wat staat er in het record waar het afwezige ding zou hebben gestaan? 3. In het werkstation stelt een handeling een variabele in en de volgende vindt haar oningesteld. Uit de vorm, waarom? Wat zou een handeling moeten doen om een instelling te laten voortbestaan tot de volgende handeling? 4. Bij de gate: welke enkele handeling in de les vereist eerst een extra resource, en wat zijn de drie termen van de prijs, met de waarde of status van elk? 5. Uit het record: de werkstationketen van een leerling staat op 16 ontvangstbewijzen. De tweede chmod-handeling staat daaronder. Hoe stelt een beoordelaar de huidige modus van het notitiebestand vast, en onder wiens Node ID staan de handelingen toegeschreven? 6. Een leerling breekt het werkstation midden in de les af en start een nieuwe instantie. Vermeld, uit de vorm, waar zij hervatten en wat, indien iets, verloren ging.",
+   "ja": "1. メモリの対応関係を述べてください：従来形式では、あるコマンドから次のコマンドまでの間にプログラムの状態を何が保持し、StegArchitecture形式では何がそれを保持しますか？2. 表のどの行が対応関係ではなく不在を記録していますか、そして不在のものが立っていたはずの場所には、記録の中で何が立っていますか？3. ワークステーションでは、ある行為が変数を設定し、次の行為ではそれが未設定であることが分かります。形式から、なぜですか？設定が次の行為まで存続するために、行為は何をしなければならないでしょうか？4. ゲートで：レッスンの中で最初に追加のリソースを必要とする単一の行為はどれですか、そして価格の3つの項は何ですか、それぞれの値または状態と共に述べてください。5. 記録から：学習者のワークステーションチェーンは16の領収書に立っています。2番目のchmod行為がその中にあります。評価者はノートファイルの現在のモードをどのように確立しますか、そして行為は誰のNode IDのもとで帰属していますか？6. 学習者がレッスンの途中でワークステーションを解体し、新しいインスタンスを起動します。形式から、どこで再開するか、そして何か失われたものがある場合はそれを述べてください。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Table of contents kade parat ya",
+   "es": "Volver al índice",
+   "fr": "Retour à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}
