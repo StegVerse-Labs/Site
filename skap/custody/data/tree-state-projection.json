@@ -1,0 +1,1137 @@
+{
+ "built_against": {
+  "custody_head": "9a68abc6364fa56f941e4c207e27487a7a991d9b13edf2e4d3ad59c1b054fcc6",
+  "custody_receipts": 817,
+  "state_seq": 775
+ },
+ "envelopes": {
+  "4LPH4-TRON-PAYER-01": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "O7F3Ri7mNuvFVlylTFFL079OtykvIqq+l0xFMQENENs=",
+    "nonce": "8snZIXZUZqqXLEQe",
+    "tag": "zgQu7UMn2Wd6od3xx0Xz7A=="
+   },
+   "specimen_id": "4LPH4-TRON-PAYER-01",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "ZICXcdyNNlitPerWJzOz/xtNgAAw9tHjyguoFgNsxy4=",
+    "nonce": "MzIzDkfqv+sO7NGM",
+    "tag": "+a85a4nkZnqBdZRLC2G52A=="
+   }
+  },
+  "4LPH4-TRON-RECEPTOR-01": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "DrWxHOa3d3Ewxoqjw+DtcCBF/+zCXV9Hpde/5lxx5OA=",
+    "nonce": "ZpAC8ORxohhDP4ta",
+    "tag": "fU+Kq1b5OjmtzmF4EsRY8A=="
+   },
+   "specimen_id": "4LPH4-TRON-RECEPTOR-01",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "mmwW5j53BjPZNVwxbPlz/GyyhOXnoaLT9CYDKLApo4E=",
+    "nonce": "g+UU3qiJdoMo8AVM",
+    "tag": "FFQs70h1u74I85WwrCQEVA=="
+   }
+  },
+  "8374-GOVERNED-ENTRY-01": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "hMdtgFRd9AXlu3ekotfcis/93R3a+D5K8/RowzxY6a0=",
+    "nonce": "qWEXGmfeuBgRYJ6T",
+    "tag": "RqQANGcsN1vJ+rvWCBk1TQ=="
+   },
+   "specimen_id": "8374-GOVERNED-ENTRY-01",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "diwol2Ymq5/tnFMACTnZgQuzb4Zp66Y+h69HKwIvW6Y=",
+    "nonce": "YGgnGyDkDFcG/ryw",
+    "tag": "ZEDy9fFJSTGi9LP5kWKvwQ=="
+   }
+  },
+  "GODADDY-REGISTRAR-01": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "yLudfA1B2uDcZc3KGgBf7C5zPbfdClVzx1vDPB8ksHk=",
+    "nonce": "9c912SFBn76z75Sx",
+    "tag": "T1hiHKkf9XiEQSHuyNJYaA=="
+   },
+   "specimen_id": "GODADDY-REGISTRAR-01",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "FDAY0jRIKfvh4CDJ0dnkLbARSdSv9zmZcAquafbRny8=",
+    "nonce": "Qv7dN0jHutb1LpHb",
+    "tag": "AfnPhE7BbyUzg1FSQ16QFw=="
+   }
+  },
+  "HEAD-ATTESTATION-01": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "1ecD1vNfQCxWuOlPCzs21kpFzHaWaepFrVdj7Ko7OC0=",
+    "nonce": "rbPsfC5b1AT1btdi",
+    "tag": "3NAiEyw0ZCAy8CHrKEVPVQ=="
+   },
+   "specimen_id": "HEAD-ATTESTATION-01",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "qy9az/xb3O9I4Ig7hrlFV5GjW/z59HypwNyD5aox7N8=",
+    "nonce": "0QI8VXiaBzB2NTPB",
+    "tag": "KNEvGDTki8kEF1QasWXInA=="
+   }
+  },
+  "PQ-SUCCESSOR-4LPH4-TRON-PAYER-01": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "QJjD255J25Y/KXH7FDGHqbDTV5yupDihyX1pjoEg4adFPHU7pXDszeFkn5qKA2F7nO1no++bIXIs62b0o8JiUap0mIcu/twwKLY9+6+27is9q1/3jPSdnUeWBUWHMiWd",
+    "nonce": "k8A6kGz+qWVvB/ac",
+    "tag": "GFPLLeaZ0PhsdVtwrrnhoQ=="
+   },
+   "specimen_id": "PQ-SUCCESSOR-4LPH4-TRON-PAYER-01",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "Qxftt94DJJ9Lx2srXzt8Ih5rOzJwa1B4QWHTiG5g9fI=",
+    "nonce": "2e8Q2JZpn6mL4ygo",
+    "tag": "Q5gvGM5zrcedGkFnz58ZQw=="
+   }
+  },
+  "PQ-SUCCESSOR-4LPH4-TRON-RECEPTOR-01": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "NrRjtiTq46JQhk4B2yCcjDhclnFPYno8vQ3C26Tom6RLo9vxrX455NLOn7ypHbG9seIqt1ms8gS6msXpxoQz3V6bCm/ZHsiFjRU457qkx1zMgDIAf9JtJdmj2HNcIWR2",
+    "nonce": "ZisKlwO1uup4XP46",
+    "tag": "n2PA2/SIurGLsFC3AioEpw=="
+   },
+   "specimen_id": "PQ-SUCCESSOR-4LPH4-TRON-RECEPTOR-01",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "TJvkNtiGhXfb+Kq4IZyrp3XNuyF4/LCjsvr3rZpLG1U=",
+    "nonce": "FITkdHkIo0waklz5",
+    "tag": "PptUXqoxOMMZtwxXQT3dFQ=="
+   }
+  },
+  "PQ-SUCCESSOR-8374-POT-SIGNING-KEY-01": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "YtHN022Y51mSs8zJRnZn54Aa6PWPXGeuZWADycU3SBKAzKTTrf+XNqQ60K9EhY8IZlWTjHXUrNy71VWrTGRbPtNEDV1BITjwsc8WI/+iw5Avt92UXmwPhih6u2FhH2tn",
+    "nonce": "I2A8YsffFzHAkyaP",
+    "tag": "u5DA9bB+Ue67FkjwXUfe0A=="
+   },
+   "specimen_id": "PQ-SUCCESSOR-8374-POT-SIGNING-KEY-01",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "LVl3UitkiWNx4qr0q7ryinwc4Z0CNzlgLJ9XjhM05MM=",
+    "nonce": "4Xj2pOC+FHG6WgQS",
+    "tag": "XnAPcM6Kf8zG1QN5ZSLdyw=="
+   }
+  },
+  "PQ-SUCCESSOR-8374-RELAYER-01": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "sAnFLPudsUYVdj2kCH6/P/vm3WN4hnD4pGQ7pweyd9HBYqoG357IIn0CbJbcvatwXAeb/r52bbVo6QjwK20gWMuTL4oew/g/laloExC3iKgkPkXY+zvJjWuF5eUHINn1",
+    "nonce": "bivJlMdRbL2EbpMP",
+    "tag": "eH988m3bhEj2tM0WjUWcGw=="
+   },
+   "specimen_id": "PQ-SUCCESSOR-8374-RELAYER-01",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "yQdB92qXXIvba8jdnBfPBgx292NatlLl4Ybx2dxmcC8=",
+    "nonce": "8MYHzFoFwsfu/lug",
+    "tag": "V01XUtpxmyaLhHQIPWrzGw=="
+   }
+  },
+  "PQ-SUCCESSOR-HEAD-ATTESTATION-01": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "ozVepBxZk4smlG68tGZIKX9WiBPBwkNiDMpQB8g+zeBQjaRBPAs6LrGNkLvOA+mXKYAdONh59PXH21BHGOlCzB2mYiOSqd1P8a9jJ/5B3jBorO65KVLHyMXFWT5x+YYr",
+    "nonce": "MbkfskZu5VoHDGV2",
+    "tag": "lwM8AgIxaT7wjXJXZuFaWg=="
+   },
+   "specimen_id": "PQ-SUCCESSOR-HEAD-ATTESTATION-01",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "J3318hFv7mcLHfVKwrTzpNH4X3y27gbpi9B7cmF3o1s=",
+    "nonce": "dj72mysEzZlamepd",
+    "tag": "Jh0NmQ56IzyhMOaVer16JQ=="
+   }
+  },
+  "PQ-SUCCESSOR-RAILS-ARBITRUM-PAYER-02": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "x5F5yuOwE/QqlXkxAYLV3GhwOJ5ysknCLLiNLuXxyYai3ejDAuwn0AUGGczrTJkOJC0hZkKhDqMRzrqU8jSvV1b0KjaKw6dzyZzmkQa2zRuXb31ZM7kntGkFqbSIY+eY",
+    "nonce": "LGlZOtnwh4M49cBY",
+    "tag": "xGnH9ZxWlLc6INeDv0KiEA=="
+   },
+   "specimen_id": "PQ-SUCCESSOR-RAILS-ARBITRUM-PAYER-02",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "+1C9Bjv8OWK4E81K1BZ+zHqnmxKHdPy0rsiU1Vp7dL4=",
+    "nonce": "evuZi8jWkZ2cyJXH",
+    "tag": "5z/vpdZd2KVEcfXIJK4uLg=="
+   }
+  },
+  "PQ-SUCCESSOR-RAILS-ARBITRUM-RECEPTOR-02": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "EnmgaBYFHWz35sEu+bZnGpAQ1DSs0NwB6vTavNS8L0X6eiwa+VbryCJaIcDhM0SQDMVJTTiWEhORc1BLu0ZyXloY7rvSyo6nWtNtIVmTd2372fxiAIaFKs03AQQH5rEo",
+    "nonce": "nyyVSmOsf9miYugq",
+    "tag": "rYHIMRyBSGZMr4Y5a23YbA=="
+   },
+   "specimen_id": "PQ-SUCCESSOR-RAILS-ARBITRUM-RECEPTOR-02",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "1FjZb4zW3JCXaXrt6G3NYP6MhJ8DGDmkyi7R2LtvuHM=",
+    "nonce": "/jrgOfnClMoFqYH0",
+    "tag": "dxOg62mCRSDnP7aA34OxVQ=="
+   }
+  },
+  "PQ-SUCCESSOR-RAILS-BSC-PAYER-02": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "dSgze36RsVRwGQgSYZll2R9mYCjJW/fn4b/VnbBrDZd8agCGbOE7C0H53xi7nI8L6Nb2vMA6aZUf5Uz9Nc4EH6+V65PWE0S1EQRKYH9sp2+ieFElZwpo9NQ+LoI4c37f",
+    "nonce": "xtt8hX/FQmQ+Zmoc",
+    "tag": "whGlMsUrUw8U/0ziBRKbjw=="
+   },
+   "specimen_id": "PQ-SUCCESSOR-RAILS-BSC-PAYER-02",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "lWWKW7Sqye09UimRQ6cn7DEdF7TBUGnCngkj24UtfXA=",
+    "nonce": "wrTrd5Nsa9yhbzte",
+    "tag": "sr3QonF7o9sjjmtu/+9qzw=="
+   }
+  },
+  "PQ-SUCCESSOR-RAILS-BSC-RECEPTOR-02": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "RmxQh5boty0rMoyUV7j/RRxZ7OE5qEinYuh/xl5HN1c3eE9kM6Z+qqb+Lcz+hgImElJRzCbgIxUEyeCwiMfadqBahyJsSNqDWV9l2CC3mpQxEhqj9Txe0ja8RcfKzdYZ",
+    "nonce": "+Ic9Y4y16b8SQX+D",
+    "tag": "+XexKWNkX2afSVvY4XTloA=="
+   },
+   "specimen_id": "PQ-SUCCESSOR-RAILS-BSC-RECEPTOR-02",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "2KG31JjXiouXE01zLzVU36gQKB3bx5M6VNj0AiBSdaA=",
+    "nonce": "1X1sRfyUslQl+H8v",
+    "tag": "BHoa+Sbgk+sA3sVrP67j7w=="
+   }
+  },
+  "PQ-SUCCESSOR-RAILS-ETHEREUM-PAYER-02": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "6IIk0A21T+ZPv9Q/Fz7R0XogwwtvQdhqA9luMXYU7fdEe+qXyefHGUM64zxzFVBeRfc6sjYGDGjPgiOgLapxd0BWJS5KO5JhmFGSwgUp35qpit6o9g/wIoxrMtG7RWqo",
+    "nonce": "oBM5bq7HkhsQmPpA",
+    "tag": "AaFwcD4pIjVAx3u3Co/gHg=="
+   },
+   "specimen_id": "PQ-SUCCESSOR-RAILS-ETHEREUM-PAYER-02",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "CbISw+eRdSZnjHGHxGk2lGZU2ZzWMM6SDhhMg1rTdio=",
+    "nonce": "Apu2e5lAGbvr3xTo",
+    "tag": "FmJxggGU1EOgSvVo2b8STQ=="
+   }
+  },
+  "PQ-SUCCESSOR-RAILS-ETHEREUM-RECEPTOR-02": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "OEhI3PYA4AsagozyFw/Xflvr/9DvirA+fAHxrB35WBh8Iu3cB/2LHcitSFCgsVRKxem99vWueHs9K5tof3KGEOlNHNZg6vIpVpNIzu3y+ulVxxJjYiY/rvrlwQTVHWV8",
+    "nonce": "cthgvwYoNUYnEA68",
+    "tag": "RXBAlDL0drlWHiuYlkEPLg=="
+   },
+   "specimen_id": "PQ-SUCCESSOR-RAILS-ETHEREUM-RECEPTOR-02",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "Nk95r6mLoT9+IAi5DRpL+aSjTEoegyvmAsjXgKopu+g=",
+    "nonce": "GWeOQfQlY1SJ7BrS",
+    "tag": "MQFLZBJDGJw7YIVrZjanYg=="
+   }
+  },
+  "PQ-SUCCESSOR-RAILS-EVM-PAYER-01": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "0yOK2U0H64ANTK0romh2CYcZAZd0s8Eok0nUklft2CIB/f91oFf8ynPd3jfMBZKsB3wFdDqz0cW4fOTXsRUQCcGEJzhchyzNgIAMeHyO8fVEP3b8UQGexNxn9R1y+2bz",
+    "nonce": "gvAFQ8ovcy+ex7rE",
+    "tag": "Ymqf6aag6qkeIBg0Idmmaw=="
+   },
+   "specimen_id": "PQ-SUCCESSOR-RAILS-EVM-PAYER-01",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "iQf5UvDPlFu7iG6TjPWM1ga0wSAMGzvRVU7Jf3xnAV8=",
+    "nonce": "ZKrV6gby/Ihc/hYl",
+    "tag": "vejxifrax27FKA97GRYskg=="
+   }
+  },
+  "PQ-SUCCESSOR-RAILS-EVM-RECEPTOR-01": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "Tuf61TKivOZPE2f1YOeacfqpL2hy7BRRKEPjgYt4SHwUAyW+P7OPPCp0MC0cmfZUsAytOooWW7rrEc3/6Y2HTGcMcnAnDHv8z4W+wtIBx0Li7lNgQIrzYTqURoG1AteX",
+    "nonce": "8IJu67TW2i2GDgLQ",
+    "tag": "cGDCToJpHEDY1p8qUH1TAg=="
+   },
+   "specimen_id": "PQ-SUCCESSOR-RAILS-EVM-RECEPTOR-01",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "Nn0rv6ye3nQgRQKXKXUrDOAyH1YUkcH3pC+kz8s5rj0=",
+    "nonce": "fvfoVdtIEVgTRfJa",
+    "tag": "m/tCR3rn6XR/ofBv/blUPg=="
+   }
+  },
+  "PQ-SUCCESSOR-RAILS-POLYGON-PAYER-02": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "QjSsb4SS5uAp4MqnuGIiXhgRJ9KbhmA8xD6C/mXzX6wbtNVXgdJIJIi/nBOFVoom4BBmaMnCic1g7MUTOQ3jCVovmxsMaZmuHqj/4L+r74HdpjGV6/IgX5BW+kCE001+",
+    "nonce": "P3McterkpnXWJZFn",
+    "tag": "XiRh18SJ2c8b1RMjChXNEg=="
+   },
+   "specimen_id": "PQ-SUCCESSOR-RAILS-POLYGON-PAYER-02",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "tJUc/M4dRwTtCHxd77XMUTtn2iqCMrcFUBlPLT8irLo=",
+    "nonce": "lahoSs+CYti3lC4T",
+    "tag": "VPl+dF7M5Io88uLG0X3VNw=="
+   }
+  },
+  "PQ-SUCCESSOR-RAILS-POLYGON-RECEPTOR-02": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "x60t/5FDX2s1UaXr14mvTd/eXkSUBWosc6d2r/vLt/pzgxwfQadY5OfvqbDOf+HV44cXBkzm4Mjw8O3Cym5rjtXP1k/2tAQ3zUJPSFPQEj4zPzMdqcyRE0D/UGKlwHc+",
+    "nonce": "ih4krZ34aPSPtKtP",
+    "tag": "ABjqT8BLvOmSIhY/M4F3CQ=="
+   },
+   "specimen_id": "PQ-SUCCESSOR-RAILS-POLYGON-RECEPTOR-02",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "Snm6liVnnpH43eipnquXYu9W9x2zWsmd1vfiatT8uYo=",
+    "nonce": "5oWDRtrh0QS3VzPE",
+    "tag": "VNoy6N2HFhbzbqVnZ8ykQg=="
+   }
+  },
+  "PQ-SUCCESSOR-RAILS-SOL-PAYER-01": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "4So/gftjLuOhQW/WS1R4EpZ6WqD7Je8XyLLcrqC+RykPab8dN8cpfu93Q+ZfTgwflY49QIoD3z/vTbggA6RsWDzTxA0/rg3MxANp6MjQKYMwP3Lw3t46yb95bvwU9ai3",
+    "nonce": "sAX4IFxRu9G9xA8U",
+    "tag": "FEH8oGFkXCbJCplWHw4yPQ=="
+   },
+   "specimen_id": "PQ-SUCCESSOR-RAILS-SOL-PAYER-01",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "w+CcA7DYwuWBo1zafsJrUfx9QfoBnta5XYxyp4SSH4o=",
+    "nonce": "Uuo+p3yxVQMp16SW",
+    "tag": "FIrT5hL081uKFHAqXMd7wg=="
+   }
+  },
+  "PQ-SUCCESSOR-RAILS-SOL-RECEPTOR-01": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "kiaKM71l4XYVTbRhgQ5IC8QNeWlO26FXQ5GGQ1+5PHpPgH8E0JTkhqKjUuPcVuUEpT+TxTIU+udrC8eXy2ptV8iF8eFCyE7Si8zSdNLaCB0TCm3rQKK35/ZZZ/fv2D3x",
+    "nonce": "rKfzUaVN+cTjmGAK",
+    "tag": "c6tbUpgsVX2RtIkTxwED+w=="
+   },
+   "specimen_id": "PQ-SUCCESSOR-RAILS-SOL-RECEPTOR-01",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "P2gIoJykxQ2KO137F313cwDiKE9oQGbtyh0hbDaQFbI=",
+    "nonce": "8VFFsaAT4j8o8FA+",
+    "tag": "AFhfWhVBTudTwPZeh7/A4Q=="
+   }
+  },
+  "PQ-SUCCESSOR-SPECIMENS-AUTHORITY-01": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "UMRZ/gheTuDptczcZbKCA1MWH004XJBiGqJ/+MwVA5BheRh5ipWh8+JQSzqVDvfxPR5VurvjtQ/zSX0sbxWo2D6ABm3tQyRoR1HQCFVeA+M32283wbSjvqdUXrUl3d2m",
+    "nonce": "gAPVKLjQzZTldUFT",
+    "tag": "+81xSXrnp6QZlWpTEJIAOg=="
+   },
+   "specimen_id": "PQ-SUCCESSOR-SPECIMENS-AUTHORITY-01",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "JmtRiJZlLZDqEju8e7tEB6aqpko5nPcMy3o6+n3beGg=",
+    "nonce": "5gCGvU1voXE3qmke",
+    "tag": "EzdwMVKBbx1fxxewGwRwkA=="
+   }
+  },
+  "PQ-SUCCESSOR-SPECIMENS-AUTHORITY-02": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "9cqIDetKfmSkcaVhdaOAgPZ4QH4nOPEq8sg8SHGNj9Z9ZD9q+8i5S/X5x8ZYwXYIk/tQuRtywkVsLWHhtsC7k7MXuDK1r47jPKD2J/EMRxGoptdS6c/jzd54wf//sVN3",
+    "nonce": "PtMfPNdK0ECFt7Ni",
+    "tag": "ed/XKU1nJOkWBSljS+s+oQ=="
+   },
+   "specimen_id": "PQ-SUCCESSOR-SPECIMENS-AUTHORITY-02",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "411D3RfvfeE7lYPsDvXbxESGVEOmnxsemPXD2LBokjA=",
+    "nonce": "tHEwD41pXuMlINNU",
+    "tag": "hpWaqQheug1gTSJKyqnB0Q=="
+   }
+  },
+  "PROJECTION-SURFACE-SPECIMEN-MINT-01": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "/byRwycATzR+t9JccdS5+/B6oQMjuB7zGKLu2u3ajCw=",
+    "nonce": "r3DDn513UMfiPvR3",
+    "tag": "2q3TUOhALf1ZXOtYMHuPNQ=="
+   },
+   "specimen_id": "PROJECTION-SURFACE-SPECIMEN-MINT-01",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "3tSmmXk7xX/BXRE2ZjtLqkyxS6U3E0825OKMeMYL2eI=",
+    "nonce": "I4/5IQqwBB4G52bn",
+    "tag": "Lw0taWU1EClCdGrFkHMStA=="
+   }
+  },
+  "RAILS-ARBITRUM-PAYER-02": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "EbLjoP0iJxbdjWrX4TfGXGTMiJxpiXUenFVzyByvWsY=",
+    "nonce": "+PQIUYXamiMkn10i",
+    "tag": "qkHu8ZUODgiVHoCQPC5l7g=="
+   },
+   "specimen_id": "RAILS-ARBITRUM-PAYER-02",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "NyClgnde4GnUGmQpt/HxGgiXFTrH28Z4OTl8xFCMw3o=",
+    "nonce": "0keXaUeOyJkc/VNO",
+    "tag": "9bLkcNPoAIrhQrtSmIwnDQ=="
+   }
+  },
+  "RAILS-ARBITRUM-RECEPTOR-02": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "8PqF6hgCet8Taoc3Y/bASpNkkcYBS8yZV+K2EgJ+aqE=",
+    "nonce": "28g47rTP9fUKOjN6",
+    "tag": "ylaIJ0JBTjnSsTfIFfGiNg=="
+   },
+   "specimen_id": "RAILS-ARBITRUM-RECEPTOR-02",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "NWuf+EmAH5K2eELsxfm/+Dufn1vx7dGE4R5Gymw/7kM=",
+    "nonce": "f1Td/764SDlczjlE",
+    "tag": "jr5v3eOoZoc3k5fm1pTRXQ=="
+   }
+  },
+  "RAILS-BSC-PAYER-02": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "4Bol2rY+w6DZm2B8TTU7h2iyRfBcm7M10Tl36DRZo20=",
+    "nonce": "wMffFVwINIadh4wN",
+    "tag": "GLw61NvbY82H7fk+IaSePA=="
+   },
+   "specimen_id": "RAILS-BSC-PAYER-02",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "0imBI7Bj14+SKTarNHpQtnW99Hg/Yu/HCqQnRMrqcGQ=",
+    "nonce": "IUFSzcYT6YcfTUHt",
+    "tag": "KCu9njjueZJfVtZaQNTyYA=="
+   }
+  },
+  "RAILS-BSC-RECEPTOR-02": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "gF488+aOYFKXruxSBgHFp7vpsYKmqZ5hG920CjVXKUM=",
+    "nonce": "o3gi52p0UBAt4w/q",
+    "tag": "5OeI/emC8TKoepVtl8HIxg=="
+   },
+   "specimen_id": "RAILS-BSC-RECEPTOR-02",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "/DInQEQ9K5h0w2lLpFExvGJ7LX2B9e6UcHdS57xg1sU=",
+    "nonce": "n5kUt3FmHzPybxMS",
+    "tag": "pMO4wetrKhZfQ7Ig/HPATA=="
+   }
+  },
+  "RAILS-ETHEREUM-PAYER-02": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "TYHumuRUfZqsbseMkC9ASXYsRS6QPl0zLPjzeLVLiQk=",
+    "nonce": "tLh0iOCojhEIRkvy",
+    "tag": "r9CeCdpiLnW9vMws9Vc9LQ=="
+   },
+   "specimen_id": "RAILS-ETHEREUM-PAYER-02",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "351/0ZDYp3nkStuByKImDe7FC//kFFLj129h0McAmkY=",
+    "nonce": "C7tRp/G+XQSt/Pf2",
+    "tag": "WB5961HLErwwUv2WOrq9/g=="
+   }
+  },
+  "RAILS-ETHEREUM-RECEPTOR-02": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "1PpK2vUf3DA6OBCWM+l9Ts6fDyD4gr+PtWvlCNOcOAU=",
+    "nonce": "NsVia1A/OXMMz8V3",
+    "tag": "5Mph5MD6M4aCt+S72BXOvg=="
+   },
+   "specimen_id": "RAILS-ETHEREUM-RECEPTOR-02",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "35uAojAU7HTAneaP3t9A2JN+OHoyoIb/Y8mMn2xCaH0=",
+    "nonce": "l3JLZYzZ804Rk1qC",
+    "tag": "it1BDcoH8LFecXsjF9vOPQ=="
+   }
+  },
+  "RAILS-EVM-PAYER-01": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "pIgDO5U8uJYlywZF1Tv3O5UNoVDeK4/BoKqUlfN0VI0=",
+    "nonce": "WaA7u1eIL39Bud2X",
+    "tag": "XDonZLYirTbfyQNdcM3dNw=="
+   },
+   "specimen_id": "RAILS-EVM-PAYER-01",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "mTL1FUpZscprmYSbPSMykxm0nYEknJSYplTE+nZx6XA=",
+    "nonce": "vKWDu5npVl3EoPBj",
+    "tag": "51xSPi0YpiVbIqyOSwWZTQ=="
+   }
+  },
+  "RAILS-EVM-RECEPTOR-01": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "hkMyTHBCzEgVFLYCt8xKzp96xOfkAcgAwRtQLKRUErg=",
+    "nonce": "4e+v4dJXMX2xRSuw",
+    "tag": "3/OohA1/oiIUr94R9jgAmw=="
+   },
+   "specimen_id": "RAILS-EVM-RECEPTOR-01",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "O2FUg6gxGmhA82bRLJcU3IA5CzlExts+C+t8/HTZqug=",
+    "nonce": "DtkhOntpYQkKbZ7/",
+    "tag": "fZrScHAIKIDuiqSQRKGyIQ=="
+   }
+  },
+  "RAILS-POLYGON-PAYER-02": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "AT6vCkwyjSsn4CfpqWfuiiiS40WQIZ+GQq7XfR/bUBQ=",
+    "nonce": "TuLUpcEDOspyGOE/",
+    "tag": "s+h7LoBeBXonQvUdVYsvkw=="
+   },
+   "specimen_id": "RAILS-POLYGON-PAYER-02",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "7RTmRqizIE2bjy0nOEY+CWBz03Ecx3txKF/rX1BHB1s=",
+    "nonce": "wiypCQcRMeJBTwNF",
+    "tag": "mFKnzNgK7sBqT8ii8QRZ4w=="
+   }
+  },
+  "RAILS-POLYGON-RECEPTOR-02": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "IUba3ckBV9XUvNazVYL7Dtq5y1TMs77lGcB4/Sqw8tE=",
+    "nonce": "hbQpxM/e+po7he7t",
+    "tag": "rhSOVB6fiUCF29vVnQjbFw=="
+   },
+   "specimen_id": "RAILS-POLYGON-RECEPTOR-02",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "6J+OtzwnIxJT/0e5ux5sfRoUhlwfkq1NsSAPNqqyTW0=",
+    "nonce": "AT7eibNOB74Rm1PP",
+    "tag": "pwE9Lq0gEyi52oCCQR9wtw=="
+   }
+  },
+  "RAILS-SOL-PAYER-01": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "jH8ZmxrP5bosiIcWaZchD1xF3y22u//nzxWajPA3OlE=",
+    "nonce": "VuoSXubyQhJmAOUi",
+    "tag": "EE1w/5MH7GL20TcFWY297g=="
+   },
+   "specimen_id": "RAILS-SOL-PAYER-01",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "OR7RU8J8zDPtR10igPHq7ym3cxKXScxW4hFyFYz6djI=",
+    "nonce": "IoBXF+NeuZQzvb+c",
+    "tag": "fDascDVDuk3KHaPKGWFWhw=="
+   }
+  },
+  "RAILS-SOL-RECEPTOR-01": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "QxZgApT9YCXSc1yF3IEUB9xU645VktI6Cl6HCZcJzEc=",
+    "nonce": "uIFjCX8Anh/Mm1Wi",
+    "tag": "lNlYrxVoLs4oEBQas6wckg=="
+   },
+   "specimen_id": "RAILS-SOL-RECEPTOR-01",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "6E4Guq8Hj0mr4SIa883hAwT9zqtgi4W5QsB+rqdEwvY=",
+    "nonce": "4+/AfQ7jzoF2oEG1",
+    "tag": "lVY0Z+7l4vTfVSoL9d92hw=="
+   }
+  },
+  "SKI-API_KEY-52a5bc5f": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "zqB9RBXOoaQAzDRlxKPpkczFozWMek3GZxc87XdvPg1LyslqsCTvAXBeC8A9yRpnXt+0",
+    "nonce": "JUI/pqW/TSBEdbQa",
+    "tag": "pNimKnbAVRLrc/LJJPtsBg=="
+   },
+   "specimen_id": "SKI-API_KEY-52a5bc5f",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "GKAp6SiC7vyGarGvcqSVxHMuXin3+C6LQg9dHMHk2Rw=",
+    "nonce": "ifaPq9Dn8dYmN0TU",
+    "tag": "HhBfWNZbacWaQHXJI9Hvsg=="
+   }
+  },
+  "SKI-API_KEY-9f518322": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "tZ0sLdFfpDl92SOkjnzvgOs03zTlcMIsu4Y2Gs4TtuqvgE+Yfo0GaU5fdJ+ibR5KTRUj",
+    "nonce": "b0swrXOE/dqf8goF",
+    "tag": "FgNuYLcyzfJR5c7fd+YwRg=="
+   },
+   "specimen_id": "SKI-API_KEY-9f518322",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "Vo4IRVDVlJGtzP+JafBktvzD9o+87u9GWx/vCY+/Bfk=",
+    "nonce": "vL+DgOAx5sdKdXgH",
+    "tag": "VBH2ClY6n6ZIsn++LgL9/w=="
+   }
+  },
+  "SKI-KV_ROOT_KEY-422a2654": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "NbQKyr14fT/YFqBtTqaB9p2lVMEHWY2krtpE2JPsFKFHdTivzETvzG6NlxYUkYAmWJkV/HLn",
+    "nonce": "BPw8KXgpmtzf2hAO",
+    "tag": "Ic0vEbsFjJHP971HBZo4+w=="
+   },
+   "specimen_id": "SKI-KV_ROOT_KEY-422a2654",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "gLWPfZyTvqypQ0DL3plrOgjk83mNZWH4hgRzMiU15lI=",
+    "nonce": "B1lAij+E+HGLY5Pg",
+    "tag": "XhrJq8AFDQbGlfQVvPcx4A=="
+   }
+  },
+  "SKI-RELAYER_KEY-89a1871a": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "8IHzHC+w1ybXGpGKaQSg09tIuxPv0TgHTnwBylCFkw8=",
+    "nonce": "b9tLOVWCLjdAK4Yi",
+    "tag": "3CiLXMX1BRSH/zcDjPPjMA=="
+   },
+   "specimen_id": "SKI-RELAYER_KEY-89a1871a",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "0pH9oLYDBTQSk09R5hZ56UTgE4nGB9Ab9T06IkO3GZU=",
+    "nonce": "sGfpTX+6HlFUDcdc",
+    "tag": "8RS4pcWF3U1YgPkmEPe52g=="
+   }
+  },
+  "SKI-SIGNING_KEY-31c77c60": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "Z4g1phMfQZ8XXCtfhi0bC0m9DStPrqCiIvJTMx5LDms=",
+    "nonce": "EKU2vhl3Hah0reYu",
+    "tag": "gkhetM4UJaVolVkzJxvb4A=="
+   },
+   "specimen_id": "SKI-SIGNING_KEY-31c77c60",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "z9aoUODj9m+txZB13Vx5wnjRePgxOsXWEIW3h64m5VM=",
+    "nonce": "ALt/eL8hKEAje77D",
+    "tag": "azERKi5t6jDy+7LqUhg8sg=="
+   }
+  },
+  "SPECIMENS-DEPLOYER-01": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "EGHOhzNpC7YtRwmseQOoQHh8cHxOfsa4Yuz7O+IolKw=",
+    "nonce": "r0Z3IEeNMrKJ1gzf",
+    "tag": "gTHWAPYfd4fdxYCjOt0fag=="
+   },
+   "specimen_id": "SPECIMENS-DEPLOYER-01",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "3W93G2mVSUrCQivvLUrj7JNSeqmf3z7Zb/OaMWFRAt8=",
+    "nonce": "jlYrB/hpfTaKcRpy",
+    "tag": "8Zn1csiR70vv62XrK6KhjQ=="
+   }
+  },
+  "SPECIMENS-MIGRATION-SECRET-V3-01": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "MybnrKPZz6wDGVKhklVefpYXbUiebGo/VuNCYDIdWjs=",
+    "nonce": "tl5k+we9HvEng/7d",
+    "tag": "Z93DINYACGO6rytwQLXk5Q=="
+   },
+   "specimen_id": "SPECIMENS-MIGRATION-SECRET-V3-01",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "o3Bp4D53TkEOFoD1upDg2V93DRj1CO5E5NGIm5FqlUo=",
+    "nonce": "zSdA3VmB9vJqd4HL",
+    "tag": "jd6cob2s7rQKbAggspcNYQ=="
+   }
+  },
+  "SPECIMENS-SOL-PROGRAM-V3": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "3w5N0I2veF1Kt1dPQkXJgciUn5m7BcKphnqkBLriLMDkW4bcUbteVVLv+ZF4Nk2sH9Ta/LHNzks51AcVaJDdFg==",
+    "nonce": "lsiodeAOIeHzKTIb",
+    "tag": "xyM9mjUc/pH7erFcVfQeSw=="
+   },
+   "specimen_id": "SPECIMENS-SOL-PROGRAM-V3",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "9vIAIYy2kGHTCw+VF6Rl45m9jcMHKzs+IE229fZ61pg=",
+    "nonce": "/BML38cnLD2GAxw5",
+    "tag": "V+sJjmfl2U/btVt5wV/p9A=="
+   }
+  },
+  "STEGKEY-GEN01-ISSUER-ATTESTATION-01": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "q6mI20lM9NSomQJNxTW0seYSw5tvEmUvYZQ3OKewMqU=",
+    "nonce": "IcIahKR0a111hqOT",
+    "tag": "deuJ9p+xGPfJARx3XTDy5Q=="
+   },
+   "specimen_id": "STEGKEY-GEN01-ISSUER-ATTESTATION-01",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "NWcB+hZHkeMQ4vyD0BM6HfOw5r+2RbOCr3eYF6yRLKU=",
+    "nonce": "grYVw6Y5TrVd7A3i",
+    "tag": "iDsvAJ2n38w+r/U8MqlZyw=="
+   }
+  },
+  "STEGKEY-ISSUER-ATTESTATION-01": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "wOMSmr9Tou2Dz+ySIyQmJp3+miCbs/xmKAoGyGdPOY4=",
+    "nonce": "LTlv+1eMPTnbRjNr",
+    "tag": "+XFVaGWHVKzkW6dT/1KXsw=="
+   },
+   "specimen_id": "STEGKEY-ISSUER-ATTESTATION-01",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "MJsP+6f/+FW8+5VE6QGHuoAQOxr5GeBV2c4hYUc92wM=",
+    "nonce": "ToeJ2DGk2EfYQMSF",
+    "tag": "zJW0dBBfcl0dUBXNRfjxtQ=="
+   }
+  },
+  "steglearn-wallet-base": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "iZnyGg1/bNIfP0PX50MaKc4CnFuXoEtlOnv09/P5QKQ=",
+    "nonce": "pXNzwCLrDGs4KhJy",
+    "tag": "njLchU/meiRjuFj1Ihnvig=="
+   },
+   "specimen_id": "steglearn-wallet-base",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "NUV9stX0tkncsv4fzmPuHlAoen3K+RtrN2Wbsj8TU4g=",
+    "nonce": "gHgRWsZSfId5pChv",
+    "tag": "973l9ICnuycdOGFKdAiCZw=="
+   }
+  }
+ },
+ "form": "SKAP-TREE-STATE-READS-001 (DOOR__CONVERSION__08 Sub-leg B P1 successor): the SKAP tree state (registry, revocations, sealed envelopes) as a published projection. Registry and revocation state are a pure fold of the published custody chain and are verified against it at every act; envelopes travel in sealed form only, each hash-bound to the envelope_sha256 its DEPOSIT receipt carries. No key material in the clear: the registry carries identity and hashes; the envelopes are sealed under their DEKs, the DEKs wrapped by the Authority.",
+ "kind": "TREE_STATE_PROJECTION",
+ "projection_sha256": "0e9952f75577f092d80ce35e077fb57f980444a32e2b9db8801d900c600a36be",
+ "registry": {
+  "specimens": [
+   {
+    "deposit_seq": 1,
+    "envelope_sha256": "34d257982eb86b3431f4f8a727eab0a82c597e2fd9bdb183eb527c1cd22b8f38",
+    "label": "StegKey production issuer attestation key (Ecosystem KV registry)",
+    "specimen_id": "STEGKEY-ISSUER-ATTESTATION-01",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 6,
+    "envelope_sha256": "eef2269e80a87b81af3c9d079c07409edbebfe60cebfc64b736205c6a7e9dfdf",
+    "label": "Ecosystem KV root key \u2014 stegkey.kv_root_key",
+    "specimen_id": "SKI-KV_ROOT_KEY-422a2654",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 11,
+    "envelope_sha256": "1ec47ee841880cc7ba7f89699e9d06524684ce90398a39a65cce68a98aeb85f2",
+    "label": "GoDaddy registrar password \u2014 StegVerse domains (rotation 2026-11-14, custody migration 01)",
+    "specimen_id": "GODADDY-REGISTRAR-01",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 19,
+    "envelope_sha256": "3edfd9833a104c3a59673c8275bce6034f7e39d4cf0528186be1e513204328ef",
+    "label": "HELLO-CYCLE-01 short-lived api_key (SDK Demo full cycle, run 1)",
+    "specimen_id": "SKI-API_KEY-9f518322",
+    "status": "REVOKED"
+   },
+   {
+    "deposit_seq": 28,
+    "envelope_sha256": "1f3a648915c5a63427500179c01fd1734885340f21c2a3aa57ed18b080165048",
+    "label": "HELLO-CYCLE-02 short-lived api_key (SDK Demo full cycle, run 02)",
+    "specimen_id": "SKI-API_KEY-52a5bc5f",
+    "status": "REVOKED"
+   },
+   {
+    "deposit_seq": 42,
+    "envelope_sha256": "6e6fcea3a20d8ee1657342d9848a5aa38e6d0f0601e7240f55043b1baea9db61",
+    "label": "Machine-economy signing key \u2014 identity 8374 (secp256k1; BUILD-Q-14)",
+    "specimen_id": "SKI-SIGNING_KEY-31c77c60",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 74,
+    "envelope_sha256": "27ecf1efc8b29d9eaeef2f446d12590d663c01a5d806e2087256a043dfc9091e",
+    "label": "StegKey GEN 01 registry issuer attestation key (pre-production registry; distinct from production STEGKEY-ISSUER-ATTESTATION-01)",
+    "specimen_id": "STEGKEY-GEN01-ISSUER-ATTESTATION-01",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 79,
+    "envelope_sha256": "836983ed93198b80bbd5908bef57a8de975167a000ecb190159e9298f7a90851",
+    "label": "Projection-surface specimen mint key (specimen_state; specimen-grade, no production value)",
+    "specimen_id": "PROJECTION-SURFACE-SPECIMEN-MINT-01",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 84,
+    "envelope_sha256": "28334134167efeb508a7e350bce0114cc1293c0e6a14424370cb2649fc474c55",
+    "label": "4LPH4 Tron/USDT settlement receptor signing key (Q-63 native binding; generated in-process and deposited same-process 2026-11-20; address receipt precedes any funding)",
+    "specimen_id": "4LPH4-TRON-RECEPTOR-01",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 95,
+    "envelope_sha256": "0b892917bc75860d377d5f66513e0fe10a9bd524800901d3bc341823bdc65631",
+    "label": "4LPH4 Tron/USDT specimen payer signing key (insider specimen for governed crossings on the Tron rail; generated in-process and deposited same-process 2026-11-21; its crossings are labeled specimen, never customer crossings)",
+    "specimen_id": "4LPH4-TRON-PAYER-01",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 115,
+    "envelope_sha256": "3011fbe78140bb170fe6dad34fb5652440bce7c58e568794f4a355a7a58474a9",
+    "label": "Governed-entry payTo keypair for the 8374 dual-entry challenge (accepts[1] governed option; receipt-only receptor for governed crossings; specimen-grade)",
+    "specimen_id": "8374-GOVERNED-ENTRY-01",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 132,
+    "envelope_sha256": "8ee17e829942632bb4e9a11874e7857510c0ceb058b576d0963578834c0e1d47",
+    "label": "StegLearn wallet (Base) - pays StegLearn's crossings and anchor acts; receives validation prices",
+    "specimen_id": "steglearn-wallet-base",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 229,
+    "envelope_sha256": "05430f9ab16b18a1131b38fcaee817eb8fb72ac57ce2aeb596c8ac6f35ef2953",
+    "label": "All-rails EVM specimen payer signing key (Ethereum, Polygon, Arbitrum, BNB Chain; insider specimen for the governed minimal validation crossings; generated in-process and deposited same-process 2026-12-23; crossings labeled specimen, never customer crossings)",
+    "specimen_id": "RAILS-EVM-PAYER-01",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 234,
+    "envelope_sha256": "18ba3f9fb85de38d9fdde27e9060e5d5023c6da8e5dc628e5350e48da20f9fa4",
+    "label": "All-rails EVM specimen receptor signing key (Ethereum, Polygon, Arbitrum, BNB Chain; insider specimen for the governed minimal validation crossings; generated in-process and deposited same-process 2026-12-23; crossings labeled specimen, never customer crossings)",
+    "specimen_id": "RAILS-EVM-RECEPTOR-01",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 239,
+    "envelope_sha256": "1347eabb7a56f85ac96728ebd49f1e675d7057b836b72ba174acd3abfe93d4e7",
+    "label": "All-rails Solana specimen payer signing key (insider specimen for the governed minimal validation crossing; generated in-process and deposited same-process 2026-12-23; crossings labeled specimen, never customer crossings)",
+    "specimen_id": "RAILS-SOL-PAYER-01",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 244,
+    "envelope_sha256": "a811199d09eae04c1c2a4ec602b1c3ae377e5d31719b3ed1dd16615ceec4a71c",
+    "label": "All-rails Solana specimen receptor signing key (insider specimen for the governed minimal validation crossing; generated in-process and deposited same-process 2026-12-23; crossings labeled specimen, never customer crossings)",
+    "specimen_id": "RAILS-SOL-RECEPTOR-01",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 291,
+    "envelope_sha256": "ad08d66d93281a107d4838774bb463beff8d8e8841cb613070b1748293fbf7f7",
+    "label": "PQ successor (SLH-DSA-SHA2-128s) for 8374-relayer \u2014 legacy 0xB4a019cfd17DE2E6B00Aa2DAB159e24d9235Fb17 (settlement relayer key (endpoint-held, settlement_relayer.json)); generated in-process and deposited same-process 2026-12-23; the public half's hash is anchored in the StegVerse anchor chain as this key's successor commitment",
+    "specimen_id": "PQ-SUCCESSOR-8374-RELAYER-01",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 296,
+    "envelope_sha256": "f8daaf9f337d7118b940aca10ae799949ac8f9ad64f3cffbcb9097207fccdcb1",
+    "label": "PQ successor (SLH-DSA-SHA2-128s) for 8374-pot-signing-key \u2014 legacy 0x7721aB66161e60fCcA59CCe2A86817cbdd9b16Be (SKI-SIGNING_KEY-31c77c60); generated in-process and deposited same-process 2026-12-23; the public half's hash is anchored in the StegVerse anchor chain as this key's successor commitment",
+    "specimen_id": "PQ-SUCCESSOR-8374-POT-SIGNING-KEY-01",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 301,
+    "envelope_sha256": "dea4a703ebe3fabd25f6206e1978170f6a60a3f625ee17f033f9b18ba2ee8748",
+    "label": "PQ successor (SLH-DSA-SHA2-128s) for rails-evm-payer \u2014 legacy 0x4144fc302F3675723Dae798352BBb703213254d0 (RAILS-EVM-PAYER-01); generated in-process and deposited same-process 2026-12-23; the public half's hash is anchored in the StegVerse anchor chain as this key's successor commitment",
+    "specimen_id": "PQ-SUCCESSOR-RAILS-EVM-PAYER-01",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 306,
+    "envelope_sha256": "f771544eabb0c68d2f91ab5837448a6250602faef56bc065c5fc3a8980c4bbfd",
+    "label": "PQ successor (SLH-DSA-SHA2-128s) for rails-evm-receptor \u2014 legacy 0x10a99eB7C609bCf037451BEDAA37572f434EDa3c (RAILS-EVM-RECEPTOR-01); generated in-process and deposited same-process 2026-12-23; the public half's hash is anchored in the StegVerse anchor chain as this key's successor commitment",
+    "specimen_id": "PQ-SUCCESSOR-RAILS-EVM-RECEPTOR-01",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 311,
+    "envelope_sha256": "fe601f4ccf9cae9607a12987ccc828d8a0a9ea095ee9b32b61f015e06f2fe3f1",
+    "label": "PQ successor (SLH-DSA-SHA2-128s) for rails-sol-payer \u2014 legacy GrMQoqKxzDZV4pAc7NAkT3NrqAV5UkE2Aput635KrKgV (RAILS-SOL-PAYER-01); generated in-process and deposited same-process 2026-12-23; the public half's hash is anchored in the StegVerse anchor chain as this key's successor commitment",
+    "specimen_id": "PQ-SUCCESSOR-RAILS-SOL-PAYER-01",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 316,
+    "envelope_sha256": "5b16d9958be50c7cfc8d62dea6f338a6ad0376dc84f394478913be17a119877b",
+    "label": "PQ successor (SLH-DSA-SHA2-128s) for rails-sol-receptor \u2014 legacy GhLEDas2f8naDnZ89rfnVxGNkVRMP2C7k2TBiuJPzbvc (RAILS-SOL-RECEPTOR-01); generated in-process and deposited same-process 2026-12-23; the public half's hash is anchored in the StegVerse anchor chain as this key's successor commitment",
+    "specimen_id": "PQ-SUCCESSOR-RAILS-SOL-RECEPTOR-01",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 321,
+    "envelope_sha256": "bc03f4a9207bedb89e46fbd343174216a6064cf37a3cf3d2ab57dfbc4c972c36",
+    "label": "PQ successor (SLH-DSA-SHA2-128s) for 4lph4-tron-payer \u2014 legacy TUBXyi6HNrDYJmoM3r9hNmc8mDTWwpfzhU (4LPH4-TRON-PAYER-01); generated in-process and deposited same-process 2026-12-23; the public half's hash is anchored in the StegVerse anchor chain as this key's successor commitment",
+    "specimen_id": "PQ-SUCCESSOR-4LPH4-TRON-PAYER-01",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 326,
+    "envelope_sha256": "a4494b5880d8c766beb974289d521fc688f897dd31b1276e178e8c672943b849",
+    "label": "PQ successor (SLH-DSA-SHA2-128s) for 4lph4-tron-receptor \u2014 legacy TAfcR4NLCgBFWUC4AjY4kEZShWJWRrmPWv (4LPH4-TRON-RECEPTOR-01); generated in-process and deposited same-process 2026-12-23; the public half's hash is anchored in the StegVerse anchor chain as this key's successor commitment",
+    "specimen_id": "PQ-SUCCESSOR-4LPH4-TRON-RECEPTOR-01",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 379,
+    "envelope_sha256": "460ec2e096cf6b3289bdbe0d50cfee6793b3bc0a6b1e2b841ba323c0bb1946fd",
+    "label": "Per-rail ethereum payer signing key (insider specimen; wave-2 cure separating the value keys per rail, 2026-12-23; generated in-process and deposited same-process; the 2026-12-23 minimal crossing on this rail ran under the shared RAILS-EVM keys, which this designation supersedes for future acts)",
+    "specimen_id": "RAILS-ETHEREUM-PAYER-02",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 387,
+    "envelope_sha256": "bcd1c34896000f48d92c3467d722b568277eaac8cfb8223c221460e146aa5682",
+    "label": "Per-rail ethereum receptor signing key (insider specimen; wave-2 cure separating the value keys per rail, 2026-12-23; generated in-process and deposited same-process; the 2026-12-23 minimal crossing on this rail ran under the shared RAILS-EVM keys, which this designation supersedes for future acts)",
+    "specimen_id": "RAILS-ETHEREUM-RECEPTOR-02",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 398,
+    "envelope_sha256": "a8409f84ff89497d948e2ca176f4ed5db63f7347be5bf335ee13d496a634c70a",
+    "label": "PQ successor (SLH-DSA-SHA2-128s) for rails-ethereum-payer - legacy 0x197f22C02aA85661b417Fc38d7fA2388B950ea6e (RAILS-ETHEREUM-PAYER-02); generated in-process and deposited same-process 2026-12-23; the public half's hash is anchored in the StegVerse anchor chain as this key's successor commitment",
+    "specimen_id": "PQ-SUCCESSOR-RAILS-ETHEREUM-PAYER-02",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 415,
+    "envelope_sha256": "aca0f1576de2dd15889f459c3839c7ea08198450b142c24cf392fd38a7ff7f9a",
+    "label": "PQ successor (SLH-DSA-SHA2-128s) for rails-ethereum-receptor - legacy 0xc6dFf860ff95dF2f3aE7cE86BE6016d9fD76E370 (RAILS-ETHEREUM-RECEPTOR-02); generated in-process and deposited same-process 2026-12-23; the public half's hash is anchored in the StegVerse anchor chain as this key's successor commitment",
+    "specimen_id": "PQ-SUCCESSOR-RAILS-ETHEREUM-RECEPTOR-02",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 447,
+    "envelope_sha256": "b182728823027d04c32d906a53bcd43eb86eff2b612395555522170bdae081b9",
+    "label": "Per-rail polygon payer signing key (insider specimen; wave-2 cure separating the value keys per rail, 2026-12-23; generated in-process and deposited same-process; the 2026-12-23 minimal crossing on this rail ran under the shared RAILS-EVM keys, which this designation supersedes for future acts)",
+    "specimen_id": "RAILS-POLYGON-PAYER-02",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 452,
+    "envelope_sha256": "7f769f49171dfc1827f000d292055ea1bf15cd8b6eb54199aa91404cdeb75e88",
+    "label": "Per-rail polygon receptor signing key (insider specimen; wave-2 cure separating the value keys per rail, 2026-12-23; generated in-process and deposited same-process; the 2026-12-23 minimal crossing on this rail ran under the shared RAILS-EVM keys, which this designation supersedes for future acts)",
+    "specimen_id": "RAILS-POLYGON-RECEPTOR-02",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 457,
+    "envelope_sha256": "41c17318a24b13070cb8773b943b40376cbfdebf58ae81c804bc58143c605fe6",
+    "label": "PQ successor (SLH-DSA-SHA2-128s) for rails-polygon-payer - legacy 0xb419D53E843c722B4aa389469a0fEdF35B2Df0A3 (RAILS-POLYGON-PAYER-02); generated in-process and deposited same-process 2026-12-23; the public half's hash is anchored in the StegVerse anchor chain as this key's successor commitment",
+    "specimen_id": "PQ-SUCCESSOR-RAILS-POLYGON-PAYER-02",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 465,
+    "envelope_sha256": "288bbe55f11d8b4c76e3eb9ff0460d653327d1100318204bead3160fe6119853",
+    "label": "PQ successor (SLH-DSA-SHA2-128s) for rails-polygon-receptor - legacy 0xA6DccD43028eAEbdd2681bf6e88EBA8Dcea76c61 (RAILS-POLYGON-RECEPTOR-02); generated in-process and deposited same-process 2026-12-23; the public half's hash is anchored in the StegVerse anchor chain as this key's successor commitment",
+    "specimen_id": "PQ-SUCCESSOR-RAILS-POLYGON-RECEPTOR-02",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 473,
+    "envelope_sha256": "72a29aa7a020897438eaa86a8c3e78b1a6c02cabfd5583890dce1744d2275c6f",
+    "label": "Per-rail arbitrum payer signing key (insider specimen; wave-2 cure separating the value keys per rail, 2026-12-23; generated in-process and deposited same-process; the 2026-12-23 minimal crossing on this rail ran under the shared RAILS-EVM keys, which this designation supersedes for future acts)",
+    "specimen_id": "RAILS-ARBITRUM-PAYER-02",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 478,
+    "envelope_sha256": "a90094a376d15bd423ede3f9b5ac5c7b68a2161f58e15e7949412fbcc03bfb59",
+    "label": "Per-rail arbitrum receptor signing key (insider specimen; wave-2 cure separating the value keys per rail, 2026-12-23; generated in-process and deposited same-process; the 2026-12-23 minimal crossing on this rail ran under the shared RAILS-EVM keys, which this designation supersedes for future acts)",
+    "specimen_id": "RAILS-ARBITRUM-RECEPTOR-02",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 483,
+    "envelope_sha256": "2b407b1ec3a315c640c397cee87eacb3cfd9e5681204c48d4f11a9b7adf8573a",
+    "label": "PQ successor (SLH-DSA-SHA2-128s) for rails-arbitrum-payer - legacy 0x5cdE7EC253c8C17E2Abc6fFc35267256271664AA (RAILS-ARBITRUM-PAYER-02); generated in-process and deposited same-process 2026-12-23; the public half's hash is anchored in the StegVerse anchor chain as this key's successor commitment",
+    "specimen_id": "PQ-SUCCESSOR-RAILS-ARBITRUM-PAYER-02",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 491,
+    "envelope_sha256": "4d0ef6382ffb80a4d5f34281f838545064c7c94dbca6d9f356734ca1068a17ed",
+    "label": "PQ successor (SLH-DSA-SHA2-128s) for rails-arbitrum-receptor - legacy 0xdCd7AA6a50313659f98F6724D691D12eA443D937 (RAILS-ARBITRUM-RECEPTOR-02); generated in-process and deposited same-process 2026-12-23; the public half's hash is anchored in the StegVerse anchor chain as this key's successor commitment",
+    "specimen_id": "PQ-SUCCESSOR-RAILS-ARBITRUM-RECEPTOR-02",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 499,
+    "envelope_sha256": "e2ac1038085a43b10c346dfe63a9a3e80ee88a436b973c31814ba27d81f22db3",
+    "label": "Per-rail bsc payer signing key (insider specimen; wave-2 cure separating the value keys per rail, 2026-12-23; generated in-process and deposited same-process; the 2026-12-23 minimal crossing on this rail ran under the shared RAILS-EVM keys, which this designation supersedes for future acts)",
+    "specimen_id": "RAILS-BSC-PAYER-02",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 504,
+    "envelope_sha256": "0e811c25e1dea0f20028938622474a5073d160ae1029638568d41af719bdd859",
+    "label": "Per-rail bsc receptor signing key (insider specimen; wave-2 cure separating the value keys per rail, 2026-12-23; generated in-process and deposited same-process; the 2026-12-23 minimal crossing on this rail ran under the shared RAILS-EVM keys, which this designation supersedes for future acts)",
+    "specimen_id": "RAILS-BSC-RECEPTOR-02",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 509,
+    "envelope_sha256": "a019610cb84fb708727e126cbec3c857f2c15f270ee82ceb8dfb094a49715c4f",
+    "label": "PQ successor (SLH-DSA-SHA2-128s) for rails-bsc-payer - legacy 0x63Ea62474999DF86f24b6c1Fa5C479cc86AabA61 (RAILS-BSC-PAYER-02); generated in-process and deposited same-process 2026-12-23; the public half's hash is anchored in the StegVerse anchor chain as this key's successor commitment",
+    "specimen_id": "PQ-SUCCESSOR-RAILS-BSC-PAYER-02",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 517,
+    "envelope_sha256": "56655099dc14c702eefcc849483cff56754ffde6df4065b9c6731cd6e2101d75",
+    "label": "PQ successor (SLH-DSA-SHA2-128s) for rails-bsc-receptor - legacy 0xFD87A70245702d0B348e97cAd8771416b7A5b150 (RAILS-BSC-RECEPTOR-02); generated in-process and deposited same-process 2026-12-23; the public half's hash is anchored in the StegVerse anchor chain as this key's successor commitment",
+    "specimen_id": "PQ-SUCCESSOR-RAILS-BSC-RECEPTOR-02",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 525,
+    "envelope_sha256": "3dbb0885d3fc15f3e3238fe80f397c31e5d0b777a70348d8ddd82ed9c73fa019",
+    "label": "Head attestation key (Ed25519; signs statements of the anchor chain and DCAC heads; no value moves on it; generated in-process and deposited same-process 2026-12-23)",
+    "specimen_id": "HEAD-ATTESTATION-01",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 530,
+    "envelope_sha256": "78ae3637571c6f147c21ae421dd0ddb1fc6beafcf9cc3afccdb7cf03bcaf21c3",
+    "label": "PQ successor (SLH-DSA-SHA2-128s) for HEAD-ATTESTATION-01 (ABDKYPo2susUuMfLPM5AqESyFmKvDRoUgDtJZu3jz1JS); generated in-process and deposited same-process 2026-12-23",
+    "specimen_id": "PQ-SUCCESSOR-HEAD-ATTESTATION-01",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 535,
+    "envelope_sha256": "0a0b644ca4e51aa96d1ba88155cf8295145209ea182029632003583114a2c3fa",
+    "label": "PQ successor (SLH-DSA-SHA2-128s) for the anchor specimens' authority; generated in-process and deposited same-process 2026-12-23; its public half's SHA-256 is the successor commitment bound in the v2 specimen constructors",
+    "specimen_id": "PQ-SUCCESSOR-SPECIMENS-AUTHORITY-01",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 542,
+    "envelope_sha256": "ca53c1be4810d53913f12bb528af0bf99d2f545965777d85ba751506adf27016",
+    "label": "Specimens deployer/authority key (EVM form) for the wave-3 testnet deployments; generated in-process and deposited same-process 2026-12-23; holds no mainnet value",
+    "specimen_id": "SPECIMENS-DEPLOYER-01",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 699,
+    "envelope_sha256": "3a2ac951eab2f383cb8a8b755d3b8087dbf0ca3db0474b09a7f30e837e75e56c",
+    "label": "SLH-DSA-SHA2-128s successor for the chain-native anchor specimens, v3 (cure round 2, 2026-12-24); the v2 successor (-01) is burned for preimage gating; only this keypair's public hash is published, as the v3 successor commitment",
+    "specimen_id": "PQ-SUCCESSOR-SPECIMENS-AUTHORITY-02",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 704,
+    "envelope_sha256": "624a1ce8fadbb539b8b25b1dce77594891f6edc229945831e300918c565f9f81",
+    "label": "One-time migration secret for the specimen v3 commit-reveal gate (cure round 2, 2026-12-24); only sha256(secret) is published, as the contracts' migrationKeyHash; the secret itself is revealed exactly once, at a migration, and the hash rotates on use",
+    "specimen_id": "SPECIMENS-MIGRATION-SECRET-V3-01",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 709,
+    "envelope_sha256": "e10186be33ffbfcdf15ae35d93e353389466725bb34d13f1d6704ccf2a47b115",
+    "label": "Fixed program keypair for the v3 Solana anchor specimen (cure round 2, R2-20); the program id is published and stable across builds; the keypair controls no value",
+    "specimen_id": "SPECIMENS-SOL-PROGRAM-V3",
+    "status": "SEALED"
+   },
+   {
+    "deposit_seq": 775,
+    "envelope_sha256": "b715d4705c3242f4c30bad8388cb1f6f1a16aa25f391530e79c3b19974068db6",
+    "label": "machine-economy-endpoint settlement relayer key (Base, eip155:8453): gas broadcaster and specimen payer; deposited under DOOR__CONVERSION__09 step 2, Rigel's determination 2026-12-26 04:27 CST",
+    "specimen_id": "SKI-RELAYER_KEY-89a1871a",
+    "status": "SEALED"
+   }
+  ]
+ },
+ "revocations": {
+  "SKI-API_KEY-52a5bc5f": {
+   "actor": "hello-cycle-driver",
+   "reason": "HELLO-CYCLE-02 close: short-lived key's term is the segment",
+   "receipt_seq": 32,
+   "revoked_at": "2026-11-15T03:02:01.931145+00:00",
+   "specimen_id": "SKI-API_KEY-52a5bc5f"
+  },
+  "SKI-API_KEY-9f518322": {
+   "actor": "hello-cycle-driver",
+   "reason": "HELLO-CYCLE-01 close: short-lived key's term is the segment",
+   "receipt_seq": 23,
+   "revoked_at": "2026-11-15T03:01:09.086666+00:00",
+   "specimen_id": "SKI-API_KEY-9f518322"
+  }
+ },
+ "schema": "skap-custody/tree-state-projection/v1"
+}
