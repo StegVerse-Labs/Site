@@ -85,7 +85,11 @@
         "<div class=\"sl-note\">Badges read the StegLearn record. A lesson shows Completed when a validation " +
         "segment under your Node ID stands on the chain with that lesson recomputed clean. Opened lessons show " +
         "In Progress from this device's own record. The ID and the opened marks stay on this device; the ID " +
-        "crosses only when you present it with a record for validation, which is what puts it on the chain.</div>";
+        "crosses only when you present it with a record for validation, which is what puts it on the chain.</div>" +
+        "<div class=\"sl-note\">Your device's Node ID and its status are shown on the StegOS Node page: " +
+        "<a href=\"https://stegverse.org/stegos-node/\">stegverse.org/stegos-node/</a>. The node itself is taught in " +
+        "<a href=\"/stegarchitecture\">The StegArchitecture</a> and <a href=\"/device\">Device Continuity</a>, " +
+        "and its name is examined in <a href=\"/name-is-not-the-node\">The Name Is Not the Node</a>.</div>";
       var main = document.querySelector("main");
       var firstCat = main ? main.querySelector("details.cat") : null;
       if (main && firstCat) main.insertBefore(bar, firstCat); else if (main) main.appendChild(bar);
