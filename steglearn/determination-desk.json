@@ -1,0 +1,616 @@
+{
+ "page": "determination-desk",
+ "title": "StegLearn — Lesson 8: The Determination",
+ "form": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "In Lesson 3 you replayed a record and read a verdict from the record itself. In Lesson 6 a second check reached outside the record, to an anchor placed where the record's holder could not rewrite it. This lesson takes the last step. A determination runs the facts of a case under a named set of rules, called a governance, and issues a disposition: ALLOW or NON-ALLOW. The facts do not change from one governance to the next. The disposition can. Neither disposition is a verdict on what is true. Each is an outcome under the governance that produced it, and each is receipted with the rule that decided it, so the outcome can be evaluated under any other governance, including one that reverses it.",
+   "mr": "Paath 3 madhe tumhi ek record punha chalavla ani record madhunach tyacha nikal vachla. Paath 6 madhe dusri tapasani record chya baher geli, asha anchor kade jo asha thikani thevla hota jithe record thevnara to punha lihu shakat nahi. Ha paath shevatchi payri gheto. Nirnay mhanje case chi tathye ek nav asalelya niyamanchya sanchakhali chalavne, jyala governance mhanatat, ani ek nirnay dene: ALLOW kinva NON-ALLOW. Tathye ek governance kadun dusrya kadhe badalt nahit. Nirnay badlu shakto. Ekahi nirnay mhanje kay khare aahe yavar cha nikal nahi. Pratyek nirnay mhanje to jya governance ne dila tyakhali alela parinam, ani pratyek nirnayasobat to tharavnara niyam pavati mhanun jodla jato, jenekarun to parinam dusrya kuthlya hi governance khali tapasta yeil, agdi to ulatnarya governance khali suddha.",
+   "es": "En la Lección 3 reprodujiste un registro y leíste un veredicto del propio registro. En la Lección 6, una segunda comprobación llegó fuera del registro, hasta un anchor colocado donde quien guarda el registro no podía reescribirlo. Esta lección da el último paso. Una determinación somete los hechos de un caso a un conjunto de reglas con nombre, llamado governance, y emite una disposición: ALLOW o NON-ALLOW. Los hechos no cambian de una governance a la siguiente. La disposición sí puede. Ninguna disposición es un veredicto sobre lo que es verdad. Cada una es un resultado bajo la governance que la produjo, y cada una se acompaña de un recibo con la regla que la decidió, para que el resultado pueda evaluarse bajo cualquier otra governance, incluso una que lo revierta.",
+   "fr": "Dans la Leçon 3, tu as rejoué un enregistrement et lu un verdict tiré de l'enregistrement lui-même. Dans la Leçon 6, une deuxième vérification est allée chercher en dehors de l'enregistrement, jusqu'à un anchor placé là où le détenteur de l'enregistrement ne pouvait pas le réécrire. Cette leçon fait le dernier pas. Une détermination soumet les faits d'un cas à un ensemble de règles nommé, appelé governance, et rend une disposition : ALLOW ou NON-ALLOW. Les faits ne changent pas d'une governance à l'autre. La disposition, elle, peut changer. Aucune disposition n'est un verdict sur ce qui est vrai. Chacune est un résultat sous la governance qui l'a produite, et chacune est accompagnée d'un reçu portant la règle qui l'a décidée, afin que le résultat puisse être évalué sous n'importe quelle autre governance, y compris une qui le renverse.",
+   "it": "Nella Lezione 3 hai riprodotto un record e hai letto un verdetto dal record stesso. Nella Lezione 6 un secondo controllo è arrivato fuori dal record, fino a un anchor collocato dove chi detiene il record non poteva riscriverlo. Questa lezione compie l'ultimo passo. Una determinazione sottopone i fatti di un caso a un insieme di regole con un nome, chiamato governance, ed emette una disposizione: ALLOW o NON-ALLOW. I fatti non cambiano da una governance all'altra. La disposizione può cambiare. Nessuna disposizione è un verdetto su ciò che è vero. Ciascuna è un risultato sotto la governance che l'ha prodotta, e ciascuna è accompagnata da una ricevuta con la regola che l'ha decisa, così che il risultato possa essere valutato sotto qualsiasi altra governance, anche una che lo ribalta.",
+   "nl": "In Les 3 heb je een record opnieuw afgespeeld en een oordeel uit het record zelf gelezen. In Les 6 reikte een tweede controle buiten het record, naar een anchor die was geplaatst waar de houder van het record hem niet kon herschrijven. Deze les zet de laatste stap. Een bepaling laat de feiten van een zaak lopen onder een benoemde verzameling regels, governance genoemd, en geeft een beslissing: ALLOW of NON-ALLOW. De feiten veranderen niet van de ene governance naar de volgende. De beslissing kan dat wel. Geen van beide beslissingen is een oordeel over wat waar is. Elk is een uitkomst onder de governance die haar heeft voortgebracht, en bij elk hoort een ontvangstbewijs met de regel die haar besliste, zodat de uitkomst onder elke andere governance kan worden beoordeeld, ook een die haar omkeert.",
+   "ja": "レッスン3では、レコードをリプレイし、レコード自体から判定を読み取りました。レッスン6では、2つ目のチェックがレコードの外にまで届き、レコードの保持者が書き換えられない場所に置かれたアンカーに届きました。このレッスンは最後の一歩を進みます。判定とは、ケースの事実を、governanceと呼ばれる名前付きのルール集合の下で実行し、判定結果を出すことです：ALLOWまたはNON-ALLOW。事実は、どのgovernanceでも変わりません。判定結果は変わることがあります。どちらの判定結果も、何が真実かについての評決ではありません。それぞれは、それを生んだgovernanceの下での結果であり、それぞれには、それを決めたルールとともにレシートが付けられます。だから、その結果は、別のどのgovernanceの下でも評価できます。それを覆すgovernanceの下でもです。"
+  },
+  {
+   "en": "Everything on this page is computed on your own device. Nothing is uploaded, no account is needed, nothing is stored, and the page makes no external requests. Closing the page clears everything on it.",
+   "mr": "Ya panavarche sagle tumchya swatachya device var mojun kadhle jate. Kahich upload hot nahi, account chi garaj nahi, kahich sathavle jat nahi, ani he pan baher kuthlihi vinanti karat nahi. Pan band kele ki tyavarche sagle nighun jate.",
+   "es": "Todo en esta página se calcula en tu propio dispositivo. No se sube nada, no se necesita ninguna cuenta, no se guarda nada, y la página no hace ninguna petición externa. Al cerrar la página se borra todo lo que hay en ella.",
+   "fr": "Tout sur cette page est calculé sur ton propre appareil. Rien n'est envoyé, aucun compte n'est nécessaire, rien n'est conservé, et la page ne fait aucune requête externe. Fermer la page efface tout ce qu'elle contient.",
+   "it": "Tutto in questa pagina viene calcolato sul tuo dispositivo. Non viene caricato nulla, non serve alcun account, non viene conservato nulla, e la pagina non fa richieste esterne. Chiudendo la pagina si cancella tutto ciò che contiene.",
+   "nl": "Alles op deze pagina wordt op je eigen apparaat berekend. Er wordt niets geüpload, er is geen account nodig, er wordt niets bewaard, en de pagina doet geen externe verzoeken. De pagina sluiten wist alles wat erop staat.",
+   "ja": "このページのすべては、あなた自身のデバイス上で計算されます。何もアップロードされず、アカウントは不要で、何も保存されず、このページは外部へのリクエストを一切行いません。ページを閉じると、その上のすべてが消えます。"
+  },
+  {
+   "en": "The chain recipe, as in Lessons 2 to 4 and 6",
+   "mr": "Saakhli chi paddhat, Paath 2 te 4 ani 6 madhe asalelya sarkhich",
+   "es": "La receta de la cadena, como en las Lecciones 2 a 4 y 6",
+   "fr": "La recette de la chaîne, comme dans les Leçons 2 à 4 et 6",
+   "it": "La ricetta della catena, come nelle Lezioni da 2 a 4 e 6",
+   "nl": "Het recept van de keten, zoals in Les 2 tot en met 4 en 6",
+   "ja": "チェーンの作り方。レッスン2から4と6と同じです"
+  },
+  {
+   "en": "The genesis link is 64 zero characters. Each entry hash is the SHA-256 of the previous hash, a newline, and the entry text, encoded as UTF-8 and written as lowercase hex. A record is plain text: the first line gives the anchor, and each entry follows on its own line.",
+   "mr": "Genesis link mhanje 64 shunya akshare. Pratyek entry cha hash mhanje magcha hash, ek navi ol, ani entry cha text yancha SHA-256, UTF-8 madhe encode kelela ani lowercase hex madhe lihilela. Record mhanje sadha text: pahili ol anchor dete, ani pratyek entry tyachya swatachya oli var yete.",
+   "es": "El enlace génesis son 64 caracteres cero. El hash de cada entrada es el SHA-256 del hash anterior, un salto de línea y el texto de la entrada, codificado en UTF-8 y escrito en hexadecimal en minúsculas. Un registro es texto plano: la primera línea da el anchor, y cada entrada sigue en su propia línea.",
+   "fr": "Le lien genesis est composé de 64 caractères zéro. Le hash de chaque entrée est le SHA-256 du hash précédent, d'un saut de ligne et du texte de l'entrée, encodé en UTF-8 et écrit en hexadécimal minuscule. Un enregistrement est du texte brut : la première ligne donne l'anchor, et chaque entrée suit sur sa propre ligne.",
+   "it": "Il collegamento genesis è composto da 64 caratteri zero. L'hash di ogni voce è lo SHA-256 dell'hash precedente, di un a capo e del testo della voce, codificato in UTF-8 e scritto in esadecimale minuscolo. Un record è testo semplice: la prima riga dà l'anchor, e ogni voce segue sulla propria riga.",
+   "nl": "De genesis-link bestaat uit 64 nultekens. De hash van elke vermelding is de SHA-256 van de vorige hash, een nieuwe regel en de tekst van de vermelding, gecodeerd als UTF-8 en geschreven als kleine hex. Een record is gewone tekst: de eerste regel geeft de anchor, en elke vermelding volgt op zijn eigen regel.",
+   "ja": "ジェネシスリンクは、0が64文字並んだものです。各エントリのハッシュは、前のハッシュ、改行、エントリのテキストをUTF-8でエンコードし、小文字の16進数で書いたもののSHA-256です。レコードはプレーンテキストです：最初の行がアンカーを示し、各エントリがそれぞれの行に続きます。"
+  },
+  {
+   "en": "Part 1",
+   "mr": "Bhag 1",
+   "es": "Parte 1",
+   "fr": "Partie 1",
+   "it": "Parte 1",
+   "nl": "Deel 1",
+   "ja": "パート1"
+  },
+  {
+   "en": "Part 2",
+   "mr": "Bhag 2",
+   "es": "Parte 2",
+   "fr": "Partie 2",
+   "it": "Parte 2",
+   "nl": "Deel 2",
+   "ja": "パート2"
+  },
+  {
+   "en": "Part 3",
+   "mr": "Bhag 3",
+   "es": "Parte 3",
+   "fr": "Partie 3",
+   "it": "Parte 3",
+   "nl": "Deel 3",
+   "ja": "パート3"
+  },
+  {
+   "en": "Part 4",
+   "mr": "Bhag 4",
+   "es": "Parte 4",
+   "fr": "Partie 4",
+   "it": "Parte 4",
+   "nl": "Deel 4",
+   "ja": "パート4"
+  },
+  {
+   "en": "The case",
+   "mr": "Case",
+   "es": "El caso",
+   "fr": "Le cas",
+   "it": "Il caso",
+   "nl": "De zaak",
+   "ja": "ケース"
+  },
+  {
+   "en": "A claim is made about a record. Before any governance runs, the page computes the facts of the case from the record standing in the field, and the facts stand on their own.",
+   "mr": "Eka record baddal ek dava kela jato. Kuthlehi governance chalnya adhi, he pan field madhe ubhya asalelya record varun case chi tathye mojun kadhte, ani tathye swatachya payavar ubhi rahatat.",
+   "es": "Se hace una afirmación sobre un registro. Antes de que se ejecute cualquier governance, la página calcula los hechos del caso a partir del registro que está en el campo, y los hechos se sostienen por sí solos.",
+   "fr": "Une affirmation est faite au sujet d'un enregistrement. Avant qu'une governance ne s'exécute, la page calcule les faits du cas à partir de l'enregistrement qui se trouve dans le champ, et les faits tiennent d'eux-mêmes.",
+   "it": "Viene fatta un'affermazione su un record. Prima che qualsiasi governance venga eseguita, la pagina calcola i fatti del caso dal record presente nel campo, e i fatti stanno in piedi da soli.",
+   "nl": "Er wordt een bewering gedaan over een record. Voordat er een governance loopt, berekent de pagina de feiten van de zaak uit het record dat in het veld staat, en de feiten staan op zichzelf.",
+   "ja": "あるレコードについて主張がなされます。どのgovernanceも実行される前に、このページはフィールドにあるレコードからケースの事実を計算します。そして事実は、それ自体で成り立ちます。"
+  },
+  {
+   "en": "The claim",
+   "mr": "Dava",
+   "es": "La afirmación",
+   "fr": "L'affirmation",
+   "it": "L'affermazione",
+   "nl": "De bewering",
+   "ja": "主張"
+  },
+  {
+   "en": "\"This record is the record that was anchored on December 10.\"",
+   "mr": "\"Ha record toch record aahe jo December 10 la anchor kela gela hota.\"",
+   "es": "\"Este registro es el registro que fue anclado el December 10.\"",
+   "fr": "\"Cet enregistrement est celui qui a été ancré le December 10.\"",
+   "it": "\"Questo record è il record che è stato ancorato il December 10.\"",
+   "nl": "\"Dit record is het record waaraan op December 10 een anchor werd geplaatst.\"",
+   "ja": "「このレコードは、December 10にアンカーが置かれたレコードです。」"
+  },
+  {
+   "en": "The record under the claim is Record B. Record A stands below it as a second case. One piece of evidence stands outside both records: the placed anchor, copied from a public post dated 2026-12-10. It does not live in either record, so neither record's holder can rewrite it.",
+   "mr": "Davyakhali asalela record mhanje Record B. Record A dusra case mhanun tyachya khali ubha aahe. Ek purava donhi record chya baher ubha aahe: thevlela anchor, jo 2026-12-10 chya ek sarvajanik post madhun copy kela aahe. To donhi paiki kuthlya hi record madhe rahat nahi, mhanun donhi paiki kuthlya hi record thevnara to punha lihu shakat nahi.",
+   "es": "El registro bajo la afirmación es Record B. Record A está debajo de él como un segundo caso. Una pieza de evidencia está fuera de ambos registros: el anchor colocado, copiado de una publicación pública del 2026-12-10. No vive en ninguno de los dos registros, así que quien guarda cualquiera de ellos no puede reescribirlo.",
+   "fr": "L'enregistrement sous l'affirmation est Record B. Record A se tient en dessous de lui comme un deuxième cas. Un élément de preuve se tient en dehors des deux enregistrements : l'anchor placé, copié d'une publication publique datée du 2026-12-10. Il ne vit dans aucun des deux enregistrements, donc le détenteur d'aucun des deux ne peut le réécrire.",
+   "it": "Il record sotto l'affermazione è Record B. Record A sta sotto di lui come secondo caso. Un elemento di prova sta fuori da entrambi i record: l'anchor collocato, copiato da un post pubblico datato 2026-12-10. Non vive in nessuno dei due record, quindi chi detiene l'uno o l'altro non può riscriverlo.",
+   "nl": "Het record onder de bewering is Record B. Record A staat eronder als een tweede zaak. Eén stuk bewijs staat buiten beide records: de geplaatste anchor, gekopieerd uit een openbaar bericht van 2026-12-10. Hij leeft in geen van beide records, dus de houder van geen van beide kan hem herschrijven.",
+   "ja": "主張の下にあるレコードはRecord Bです。Record Aは、その下に第2のケースとしてあります。証拠が1つ、両方のレコードの外にあります：配置されたアンカーです。2026-12-10の日付の公開投稿からコピーされたものです。どちらのレコードの中にも存在しないので、どちらのレコードの保持者も書き換えることはできません。"
+  },
+  {
+   "en": "The evidence standing outside the record: the placed anchor",
+   "mr": "Record chya baher ubha asalela purava: thevlela anchor",
+   "es": "La evidencia que está fuera del registro: el anchor colocado",
+   "fr": "La preuve qui se tient en dehors de l'enregistrement : l'anchor placé",
+   "it": "La prova che sta fuori dal record: l'anchor collocato",
+   "nl": "Het bewijs dat buiten het record staat: de geplaatste anchor",
+   "ja": "レコードの外にある証拠：配置されたアンカー"
+  },
+  {
+   "en": "Record B, the record under the claim",
+   "mr": "Record B, davyakhali asalela record",
+   "es": "Record B, el registro bajo la afirmación",
+   "fr": "Record B, l'enregistrement sous l'affirmation",
+   "it": "Record B, il record sotto l'affermazione",
+   "nl": "Record B, het record onder de bewering",
+   "ja": "Record B、主張の下にあるレコード"
+  },
+  {
+   "en": "Load Record B",
+   "mr": "Record B load kara",
+   "es": "Cargar Record B",
+   "fr": "Charger Record B",
+   "it": "Carica Record B",
+   "nl": "Laad Record B",
+   "ja": "Record Bを読み込む"
+  },
+  {
+   "en": "Copy Record B",
+   "mr": "Record B copy kara",
+   "es": "Copiar Record B",
+   "fr": "Copier Record B",
+   "it": "Copia Record B",
+   "nl": "Kopieer Record B",
+   "ja": "Record Bをコピー"
+  },
+  {
+   "en": "Record B is the chain from Lessons 2 and 6: one character differs in entry 2, and the chain was re-sealed over the change, so every hash in it recomputes and its terminal equals the anchor it carries.",
+   "mr": "Record B mhanje Paath 2 ani 6 madhil saakhli: entry 2 madhe ek akshar vegla aahe, ani tya badalavar saakhli punha seal keli aahe, mhanun tyatil pratyek hash punha mojun yeto ani ticha shevatcha hash tichya sobat asalelya anchor shi julto.",
+   "es": "Record B es la cadena de las Lecciones 2 y 6: un carácter difiere en la entrada 2, y la cadena se volvió a sellar sobre el cambio, así que cada hash en ella se recalcula y su terminal coincide con el anchor que lleva.",
+   "fr": "Record B est la chaîne des Leçons 2 et 6 : un caractère diffère dans l'entrée 2, et la chaîne a été rescellée par-dessus le changement, donc chaque hash qu'elle contient se recalcule et son terminal est égal à l'anchor qu'elle porte.",
+   "it": "Record B è la catena delle Lezioni 2 e 6: un carattere differisce nella voce 2, e la catena è stata risigillata sopra il cambiamento, quindi ogni hash in essa si ricalcola e il suo terminale è uguale all'anchor che porta con sé.",
+   "nl": "Record B is de keten uit Les 2 en 6: één teken verschilt in vermelding 2, en de keten is over de verandering heen opnieuw verzegeld, dus elke hash erin rekent opnieuw en zijn eindhash is gelijk aan de anchor die hij met zich meedraagt.",
+   "ja": "Record Bはレッスン2と6のチェーンです：エントリ2で1文字が異なり、その変更の上からチェーンが再び封をされたので、その中のすべてのハッシュは再計算され、その最終ハッシュは、それが持つアンカーと一致します。"
+  },
+  {
+   "en": "Record A, the second case",
+   "mr": "Record A, dusra case",
+   "es": "Record A, el segundo caso",
+   "fr": "Record A, le deuxième cas",
+   "it": "Record A, il secondo caso",
+   "nl": "Record A, de tweede zaak",
+   "ja": "Record A、第2のケース"
+  },
+  {
+   "en": "Load Record A as the second case",
+   "mr": "Record A dusra case mhanun load kara",
+   "es": "Cargar Record A como el segundo caso",
+   "fr": "Charger Record A comme deuxième cas",
+   "it": "Carica Record A come secondo caso",
+   "nl": "Laad Record A als de tweede zaak",
+   "ja": "Record Aを第2のケースとして読み込む"
+  },
+  {
+   "en": "Copy Record A",
+   "mr": "Record A copy kara",
+   "es": "Copiar Record A",
+   "fr": "Copier Record A",
+   "it": "Copia Record A",
+   "nl": "Kopieer Record A",
+   "ja": "Record Aをコピー"
+  },
+  {
+   "en": "The record under examination",
+   "mr": "Tapasani khali asalela record",
+   "es": "El registro bajo examen",
+   "fr": "L'enregistrement en cours d'examen",
+   "it": "Il record sotto esame",
+   "nl": "Het record dat wordt onderzocht",
+   "ja": "審査中のレコード"
+  },
+  {
+   "en": "Load a record, paste one, or edit the one standing here. The facts below recompute as the record changes.",
+   "mr": "Ek record load kara, ek paste kara, kinva ithe ubha asalela badla. Record badalla ki khalchi tathye punha mojun kadhli jatat.",
+   "es": "Carga un registro, pega uno, o edita el que está aquí. Los hechos de abajo se recalculan a medida que el registro cambia.",
+   "fr": "Charge un enregistrement, colles-en un, ou modifie celui qui se trouve ici. Les faits ci-dessous se recalculent à mesure que l'enregistrement change.",
+   "it": "Carica un record, incollane uno, o modifica quello che sta qui. I fatti qui sotto si ricalcolano man mano che il record cambia.",
+   "nl": "Laad een record, plak er een, of bewerk het record dat hier staat. De feiten hieronder rekenen opnieuw naarmate het record verandert.",
+   "ja": "レコードを読み込むか、貼り付けるか、ここにあるものを編集してください。レコードが変わると、下の事実は再計算されます。"
+  },
+  {
+   "en": "The facts of the case",
+   "mr": "Case chi tathye",
+   "es": "Los hechos del caso",
+   "fr": "Les faits du cas",
+   "it": "I fatti del caso",
+   "nl": "De feiten van de zaak",
+   "ja": "ケースの事実"
+  },
+  {
+   "en": "Replay verdict against the record's own stated anchor (Lesson 3)",
+   "mr": "Record ne swata sangitlelya anchor viruddha replay cha nikal (Paath 3)",
+   "es": "Veredicto de la repetición frente al anchor que el propio registro declara (Lección 3)",
+   "fr": "Verdict de la relecture par rapport à l'anchor que l'enregistrement déclare lui-même (Leçon 3)",
+   "it": "Verdetto della riproduzione rispetto all'anchor dichiarato dal record stesso (Lezione 3)",
+   "nl": "Oordeel van het opnieuw afspelen tegen de door het record zelf opgegeven anchor (Les 3)",
+   "ja": "レコード自身が述べたアンカーに対するリプレイの判定（レッスン3）"
+  },
+  {
+   "en": "Recomputed terminal hash",
+   "mr": "Punha mojun kadhlela shevatcha hash",
+   "es": "Hash terminal recalculado",
+   "fr": "Hash terminal recalculé",
+   "it": "Hash terminale ricalcolato",
+   "nl": "Opnieuw berekende eindhash",
+   "ja": "再計算された最終ハッシュ"
+  },
+  {
+   "en": "The record's stated anchor",
+   "mr": "Record ne sangitlela anchor",
+   "es": "El anchor declarado por el registro",
+   "fr": "L'anchor déclaré par l'enregistrement",
+   "it": "L'anchor dichiarato dal record",
+   "nl": "De door het record opgegeven anchor",
+   "ja": "レコードが述べたアンカー"
+  },
+  {
+   "en": "Recomputed terminal equals the placed anchor",
+   "mr": "Punha mojun kadhlela shevatcha hash thevlelya anchor shi julto",
+   "es": "El terminal recalculado coincide con el anchor colocado",
+   "fr": "Le terminal recalculé est égal à l'anchor placé",
+   "it": "Il terminale ricalcolato è uguale all'anchor collocato",
+   "nl": "De opnieuw berekende eindhash is gelijk aan de geplaatste anchor",
+   "ja": "再計算された最終ハッシュが、配置されたアンカーと一致する"
+  },
+  {
+   "en": "These are the facts of the case. They are the same under every governance. What differs is what each rule set does with them.",
+   "mr": "Hi case chi tathye aahet. Ti pratyek governance khali sarkhich astat. Vegla asta te pratyek niyam sanch tyanche kay karto.",
+   "es": "Estos son los hechos del caso. Son los mismos bajo cada governance. Lo que difiere es lo que cada conjunto de reglas hace con ellos.",
+   "fr": "Voici les faits du cas. Ils sont les mêmes sous chaque governance. Ce qui diffère, c'est ce que chaque ensemble de règles en fait.",
+   "it": "Questi sono i fatti del caso. Sono gli stessi sotto ogni governance. Ciò che differisce è ciò che ogni insieme di regole fa con essi.",
+   "nl": "Dit zijn de feiten van de zaak. Ze zijn onder elke governance hetzelfde. Wat verschilt, is wat elke regelverzameling ermee doet.",
+   "ja": "これがケースの事実です。どのgovernanceの下でも同じです。異なるのは、各ルール集合がそれらをどう扱うかです。"
+  },
+  {
+   "en": "The first governance asks only whether the record agrees with itself. Nothing outside the record is consulted.",
+   "mr": "Pahile governance fakt he vicharte ki record swatashi julto ka. Record chya baher che kahich pahile jat nahi.",
+   "es": "La primera governance solo pregunta si el registro coincide consigo mismo. No se consulta nada fuera del registro.",
+   "fr": "La première governance demande seulement si l'enregistrement est d'accord avec lui-même. Rien en dehors de l'enregistrement n'est consulté.",
+   "it": "La prima governance chiede soltanto se il record è d'accordo con sé stesso. Non viene consultato nulla fuori dal record.",
+   "nl": "De eerste governance vraagt alleen of het record met zichzelf overeenstemt. Niets buiten het record wordt geraadpleegd.",
+   "ja": "最初のgovernanceは、レコードがそれ自身と一致しているかどうかだけを尋ねます。レコードの外のものは何も参照されません。"
+  },
+  {
+   "en": "Rule 1:",
+   "mr": "Niyam 1:",
+   "es": "Regla 1:",
+   "fr": "Règle 1 :",
+   "it": "Regola 1:",
+   "nl": "Regel 1:",
+   "ja": "ルール1："
+  },
+  {
+   "en": "Rule 2:",
+   "mr": "Niyam 2:",
+   "es": "Regla 2:",
+   "fr": "Règle 2 :",
+   "it": "Regola 2:",
+   "nl": "Regel 2:",
+   "ja": "ルール2："
+  },
+  {
+   "en": "Rule 3:",
+   "mr": "Niyam 3:",
+   "es": "Regla 3:",
+   "fr": "Règle 3 :",
+   "it": "Regola 3:",
+   "nl": "Regel 3:",
+   "ja": "ルール3："
+  },
+  {
+   "en": "Disposition:",
+   "mr": "Nirnay:",
+   "es": "Disposición:",
+   "fr": "Disposition :",
+   "it": "Disposizione:",
+   "nl": "Beslissing:",
+   "ja": "判定結果："
+  },
+  {
+   "en": "Every entry hash in the record must recompute from the genesis link.",
+   "mr": "Record madhil pratyek entry cha hash genesis link pasun punha mojun yavayla hava.",
+   "es": "El hash de cada entrada del registro debe recalcularse desde el enlace génesis.",
+   "fr": "Le hash de chaque entrée de l'enregistrement doit se recalculer à partir du lien genesis.",
+   "it": "L'hash di ogni voce del record deve ricalcolarsi dal collegamento genesis.",
+   "nl": "De hash van elke vermelding in het record moet opnieuw worden berekend vanaf de genesis-link.",
+   "ja": "レコード内の各エントリのハッシュは、ジェネシスリンクから再計算されなければなりません。"
+  },
+  {
+   "en": "The recomputed terminal must equal the record's stated anchor.",
+   "mr": "Punha mojun kadhlela shevatcha hash record ne sangitlelya anchor shi julayla hava.",
+   "es": "El terminal recalculado debe coincidir con el anchor declarado por el registro.",
+   "fr": "Le terminal recalculé doit être égal à l'anchor déclaré par l'enregistrement.",
+   "it": "Il terminale ricalcolato deve essere uguale all'anchor dichiarato dal record.",
+   "nl": "De opnieuw berekende eindhash moet gelijk zijn aan de door het record opgegeven anchor.",
+   "ja": "再計算された最終ハッシュは、レコードが述べたアンカーと一致しなければなりません。"
+  },
+  {
+   "en": "The recomputed terminal must equal the placed anchor standing outside the record.",
+   "mr": "Punha mojun kadhlela shevatcha hash record chya baher ubhya asalelya thevlelya anchor shi julayla hava.",
+   "es": "El terminal recalculado debe coincidir con el anchor colocado que está fuera del registro.",
+   "fr": "Le terminal recalculé doit être égal à l'anchor placé qui se tient en dehors de l'enregistrement.",
+   "it": "Il terminale ricalcolato deve essere uguale all'anchor collocato che sta fuori dal record.",
+   "nl": "De opnieuw berekende eindhash moet gelijk zijn aan de geplaatste anchor die buiten het record staat.",
+   "ja": "再計算された最終ハッシュは、レコードの外に置かれたアンカーと一致しなければなりません。"
+  },
+  {
+   "en": "ALLOW if both rules pass, NON-ALLOW if any rule fails. The deciding rule is the first rule that fails, or \"no rule failed\" if all pass.",
+   "mr": "Donhi niyam pass zale tar ALLOW, kuthla hi niyam apayshi zala tar NON-ALLOW. Nirnayak niyam mhanje apayshi honara pahila niyam, kinva sagle pass zale tar \"ekhi niyam apayshi zala nahi\".",
+   "es": "ALLOW si ambas reglas pasan, NON-ALLOW si alguna regla falla. La regla decisiva es la primera regla que falla, o \"ninguna regla falló\" si todas pasan.",
+   "fr": "ALLOW si les deux règles passent, NON-ALLOW si une règle échoue. La règle décisive est la première règle qui échoue, ou « aucune règle n'a échoué » si toutes passent.",
+   "it": "ALLOW se entrambe le regole passano, NON-ALLOW se una qualsiasi regola fallisce. La regola decisiva è la prima regola che fallisce, oppure \"nessuna regola è fallita\" se passano tutte.",
+   "nl": "ALLOW als beide regels slagen, NON-ALLOW als een regel faalt. De beslissende regel is de eerste regel die faalt, of \"geen regel gefaald\" als ze allemaal slagen.",
+   "ja": "両方のルールが合格すればALLOW、どれか1つでも失敗すればNON-ALLOW。決定ルールは、失敗した最初のルールです。すべて合格した場合は「失敗したルールはない」です。"
+  },
+  {
+   "en": "ALLOW if all rules pass, NON-ALLOW if any rule fails. The deciding rule is the first rule that fails, or \"no rule failed\" if all pass.",
+   "mr": "Sagle niyam pass zale tar ALLOW, kuthla hi niyam apayshi zala tar NON-ALLOW. Nirnayak niyam mhanje apayshi honara pahila niyam, kinva sagle pass zale tar \"ekhi niyam apayshi zala nahi\".",
+   "es": "ALLOW si todas las reglas pasan, NON-ALLOW si alguna regla falla. La regla decisiva es la primera regla que falla, o \"ninguna regla falló\" si todas pasan.",
+   "fr": "ALLOW si toutes les règles passent, NON-ALLOW si une règle échoue. La règle décisive est la première règle qui échoue, ou « aucune règle n'a échoué » si toutes passent.",
+   "it": "ALLOW se tutte le regole passano, NON-ALLOW se una qualsiasi regola fallisce. La regola decisiva è la prima regola che fallisce, oppure \"nessuna regola è fallita\" se passano tutte.",
+   "nl": "ALLOW als alle regels slagen, NON-ALLOW als een regel faalt. De beslissende regel is de eerste regel die faalt, of \"geen regel gefaald\" als ze allemaal slagen.",
+   "ja": "すべてのルールが合格すればALLOW、どれか1つでも失敗すればNON-ALLOW。決定ルールは、失敗した最初のルールです。すべて合格した場合は「失敗したルールはない」です。"
+  },
+  {
+   "en": "Run Governance One",
+   "mr": "Governance One chalva",
+   "es": "Ejecutar Governance One",
+   "fr": "Exécuter Governance One",
+   "it": "Esegui Governance One",
+   "nl": "Voer Governance One uit",
+   "ja": "Governance Oneを実行"
+  },
+  {
+   "en": "Run Governance Two",
+   "mr": "Governance Two chalva",
+   "es": "Ejecutar Governance Two",
+   "fr": "Exécuter Governance Two",
+   "it": "Esegui Governance Two",
+   "nl": "Voer Governance Two uit",
+   "ja": "Governance Twoを実行"
+  },
+  {
+   "en": "Disposition receipt",
+   "mr": "Nirnay pavti",
+   "es": "Recibo de la disposición",
+   "fr": "Reçu de la disposition",
+   "it": "Ricevuta della disposizione",
+   "nl": "Ontvangstbewijs van de beslissing",
+   "ja": "判定結果のレシート"
+  },
+  {
+   "en": "Copy the receipt",
+   "mr": "Pavti copy kara",
+   "es": "Copiar el recibo",
+   "fr": "Copier le reçu",
+   "it": "Copia la ricevuta",
+   "nl": "Kopieer het ontvangstbewijs",
+   "ja": "レシートをコピー"
+  },
+  {
+   "en": "The seal is the SHA-256 of every line above it. Change any line and the seal no longer matches, which is how a receipt shows it has not been altered since it was issued (Lesson 1).",
+   "mr": "Seal mhanje tyachya varchya pratyek oli cha SHA-256. Kuthli hi ol badla ani seal mag julat nahi; pavati dili gelya pasun tyat badal kela gela nahi he pavati asha prakare dakhavte (Paath 1).",
+   "es": "El sello es el SHA-256 de cada línea que está encima de él. Cambia cualquier línea y el sello ya no coincide, que es como un recibo muestra que no ha sido alterado desde que fue emitido (Lección 1).",
+   "fr": "Le sceau est le SHA-256 de chaque ligne au-dessus de lui. Change n'importe quelle ligne et le sceau ne correspond plus, ce qui permet à un reçu de montrer qu'il n'a pas été modifié depuis son émission (Leçon 1).",
+   "it": "Il sigillo è lo SHA-256 di ogni riga sopra di esso. Cambia una riga qualsiasi e il sigillo non corrisponde più, ed è così che una ricevuta mostra di non essere stata alterata da quando è stata emessa (Lezione 1).",
+   "nl": "Het zegel is de SHA-256 van elke regel erboven. Verander een willekeurige regel en het zegel klopt niet meer, en zo laat een ontvangstbewijs zien dat het niet is gewijzigd sinds het werd uitgegeven (Les 1).",
+   "ja": "封印は、その上にあるすべての行のSHA-256です。どれか1行でも変えると、封印はもう一致しません。レシートが発行されてから改ざんされていないことを示すのは、この仕組みです（レッスン1）。"
+  },
+  {
+   "en": "The second governance asks the same two questions, and one more: whether the record agrees with the anchor placed outside it on December 10.",
+   "mr": "Dusre governance tech don prashna vicharte, ani ankhi ek: record tyachya baher December 10 la thevlelya anchor shi julto ka.",
+   "es": "La segunda governance hace las mismas dos preguntas, y una más: si el registro coincide con el anchor colocado fuera de él el December 10.",
+   "fr": "La deuxième governance pose les deux mêmes questions, et une de plus : si l'enregistrement est d'accord avec l'anchor placé en dehors de lui le December 10.",
+   "it": "La seconda governance pone le stesse due domande, e una in più: se il record è d'accordo con l'anchor collocato fuori da esso il December 10.",
+   "nl": "De tweede governance stelt dezelfde twee vragen, en nog één: of het record overeenstemt met de anchor die op December 10 buiten het record werd geplaatst.",
+   "ja": "2番目のgovernanceは、同じ2つの質問ともう1つを尋ねます：レコードが、その外にDecember 10に置かれたアンカーと一致しているかどうかです。"
+  },
+  {
+   "en": "Both dispositions on one record",
+   "mr": "Eka record var don nirnay",
+   "es": "Ambas disposiciones en un solo registro",
+   "fr": "Les deux dispositions sur un seul enregistrement",
+   "it": "Entrambe le disposizioni su un solo record",
+   "nl": "Beide beslissingen op één record",
+   "ja": "1つのレコードに対する2つの判定結果"
+  },
+  {
+   "en": "Run both governances on the same record, and the two disposition receipts will stand here together.",
+   "mr": "Donhi governance ekach record var chalva, ani don nirnayanchya pavatya ithe ekatra ubhya rahtil.",
+   "es": "Ejecuta ambas governances sobre el mismo registro, y los dos recibos de disposición quedarán aquí juntos.",
+   "fr": "Exécute les deux governances sur le même enregistrement, et les deux reçus de disposition se tiendront ici ensemble.",
+   "it": "Esegui entrambe le governance sullo stesso record, e le due ricevute di disposizione staranno qui insieme.",
+   "nl": "Voer beide governances uit op hetzelfde record, en de twee ontvangstbewijzen van de beslissingen staan hier samen.",
+   "ja": "同じレコードに対して両方のgovernanceを実行すると、2つの判定結果のレシートがここに一緒に並びます。"
+  },
+  {
+   "en": "The two governances were last run on different records. Load one record, run both governances on it, and the pair will stand here.",
+   "mr": "Don governance shevatche veglya record var chalavle gele. Ek record load kara, donhi governance tyavar chalva, ani jodi ithe ubhi rahil.",
+   "es": "Las dos governances se ejecutaron por última vez en registros diferentes. Carga un registro, ejecuta ambas governances en él, y la pareja quedará aquí.",
+   "fr": "Les deux governances ont été exécutées pour la dernière fois sur des enregistrements différents. Charge un enregistrement, exécute les deux governances dessus, et la paire se tiendra ici.",
+   "it": "Le due governance sono state eseguite l'ultima volta su record diversi. Carica un record, esegui entrambe le governance su di esso, e la coppia starà qui.",
+   "nl": "De twee governances zijn de laatste keer op verschillende records uitgevoerd. Laad één record, voer beide governances erop uit, en het paar staat hier.",
+   "ja": "2つのgovernanceは、最後に異なるレコードに対して実行されました。1つのレコードを読み込み、その上で両方のgovernanceを実行すると、ペアがここに並びます。"
+  },
+  {
+   "en": "The record holds both dispositions. They do not contradict each other. Each names the governance that produced it, and the deciding rule under that governance. Anyone can run the same case under a third rule set, and the record will hold that outcome too.",
+   "mr": "Record donhi nirnay thevto. Te ekamekanna virodh karat nahit. Pratyek nirnay to jya governance ne dila tyache nav sangto, ani tya governance khalcha nirnayak niyam sangto. Konihi toch case tisrya niyam sanchakhali chalavu shakto, ani record to parinam suddha thevil.",
+   "es": "El registro guarda ambas disposiciones. No se contradicen entre sí. Cada una nombra la governance que la produjo, y la regla decisiva bajo esa governance. Cualquiera puede ejecutar el mismo caso bajo un tercer conjunto de reglas, y el registro guardará también ese resultado.",
+   "fr": "L'enregistrement conserve les deux dispositions. Elles ne se contredisent pas. Chacune nomme la governance qui l'a produite, et la règle décisive sous cette governance. N'importe qui peut exécuter le même cas sous un troisième ensemble de règles, et l'enregistrement conservera aussi ce résultat.",
+   "it": "Il record conserva entrambe le disposizioni. Non si contraddicono. Ciascuna nomina la governance che l'ha prodotta, e la regola decisiva sotto quella governance. Chiunque può eseguire lo stesso caso sotto un terzo insieme di regole, e il record conserverà anche quel risultato.",
+   "nl": "Het record bewaart beide beslissingen. Ze spreken elkaar niet tegen. Elk noemt de governance die haar heeft voortgebracht, en de beslissende regel onder die governance. Iedereen kan dezelfde zaak onder een derde regelverzameling uitvoeren, en het record bewaart ook die uitkomst.",
+   "ja": "レコードは両方の判定結果を保持します。それらは互いに矛盾しません。それぞれが、それを生んだgovernanceの名前と、そのgovernanceの下での決定ルールを述べます。誰でも同じケースを第3のルール集合の下で実行でき、レコードはその結果も保持します。"
+  },
+  {
+   "en": "The exercise",
+   "mr": "Sarav",
+   "es": "El ejercicio",
+   "fr": "L'exercice",
+   "it": "L'esercizio",
+   "nl": "De oefening",
+   "ja": "練習"
+  },
+  {
+   "en": "Run the same case under both governances. Write down both outcomes, and the rule in each set that decided it.",
+   "mr": "Toch case donhi governance khali chalva. Donhi parinam lihoon theva, ani pratyek sanchatil to niyam lihun theva jyane tyacha nirnay tharavla.",
+   "es": "Ejecuta el mismo caso bajo ambas governances. Anota ambos resultados, y la regla de cada conjunto que lo decidió.",
+   "fr": "Exécute le même cas sous les deux governances. Note les deux résultats, et la règle de chaque ensemble qui l'a décidé.",
+   "it": "Esegui lo stesso caso sotto entrambe le governance. Scrivi entrambi i risultati, e la regola di ciascun insieme che l'ha deciso.",
+   "nl": "Voer dezelfde zaak uit onder beide governances. Schrijf beide uitkomsten op, en de regel in elke verzameling die haar besliste.",
+   "ja": "同じケースを両方のgovernanceの下で実行してください。両方の結果と、それぞれの集合でそれを決めたルールを書き留めてください。"
+  },
+  {
+   "en": "1. What does a determination prove?",
+   "mr": "1. Nirnay kay siddha karto?",
+   "es": "1. ¿Qué prueba una determinación?",
+   "fr": "1. Que prouve une détermination ?",
+   "it": "1. Che cosa prova una determinazione?",
+   "nl": "1. Wat bewijst een bepaling?",
+   "ja": "1. 判定は何を証明しますか？"
+  },
+  {
+   "en": "2. What does it NOT prove?",
+   "mr": "2. To kay siddha karat NAHI?",
+   "es": "2. ¿Qué NO prueba?",
+   "fr": "2. Que ne prouve-t-elle PAS ?",
+   "it": "2. Che cosa NON prova?",
+   "nl": "2. Wat bewijst zij NIET?",
+   "ja": "2. それが証明しないことは何ですか？"
+  },
+  {
+   "en": "This lesson's second answer is the whole curriculum in one line.",
+   "mr": "Ya paathache dusre uttar mhanje sampurna abhyaskram ekach olit.",
+   "es": "La segunda respuesta de esta lección es todo el plan de estudios en una sola línea.",
+   "fr": "La deuxième réponse de cette leçon est tout le programme en une seule ligne.",
+   "it": "La seconda risposta di questa lezione è l'intero programma in una sola riga.",
+   "nl": "Het tweede antwoord van deze les is het hele leerplan in één regel.",
+   "ja": "このレッスンの2番目の答えが、カリキュラム全体を1行で表したものです。"
+  },
+  {
+   "en": "Send back: both dispositions, the deciding rule in each, and your two answers in your own words.",
+   "mr": "Parat pathva: donhi nirnay, pratyekatil nirnayak niyam, ani tumchi don uttare tumchya swatachya shabdat.",
+   "es": "Envía de vuelta: ambas disposiciones, la regla decisiva en cada una, y tus dos respuestas con tus propias palabras.",
+   "fr": "Renvoie : les deux dispositions, la règle décisive dans chacune, et tes deux réponses dans tes propres mots.",
+   "it": "Rimanda indietro: entrambe le disposizioni, la regola decisiva in ciascuna, e le tue due risposte con parole tue.",
+   "nl": "Stuur terug: beide beslissingen, de beslissende regel in elk, en je twee antwoorden in je eigen woorden.",
+   "ja": "送り返してください：両方の判定結果、それぞれの決定ルール、そしてあなた自身の言葉での2つの答え。"
+  },
+  {
+   "en": "The record field is empty. Load Record B or Record A first.",
+   "mr": "Record che field rikame aahe. Adhi Record B kinva Record A load kara.",
+   "es": "El campo del registro está vacío. Carga primero Record B o Record A.",
+   "fr": "Le champ de l'enregistrement est vide. Charge d'abord Record B ou Record A.",
+   "it": "Il campo del record è vuoto. Carica prima Record B o Record A.",
+   "nl": "Het recordveld is leeg. Laad eerst Record B of Record A.",
+   "ja": "レコードのフィールドが空です。まずRecord BかRecord Aを読み込んでください。"
+  },
+  {
+   "en": "The first line of the record could not be read. A record begins with the line: anchor: followed by the 64 character anchor hash. No facts were computed and no verdict was given.",
+   "mr": "Record chi pahili ol vachata ali nahi. Record chi suruvat asha oli ne hote: anchor: ani tyanantar 64 aksharancha anchor hash. Kuthlihi tathye mojun kadhli nahi ani kuthla hi nikal dila gela nahi.",
+   "es": "No se pudo leer la primera línea del registro. Un registro comienza con la línea: anchor: seguida del hash del anchor de 64 caracteres. No se calculó ningún hecho y no se dio ningún veredicto.",
+   "fr": "La première ligne de l'enregistrement n'a pas pu être lue. Un enregistrement commence par la ligne : anchor: suivie du hash d'anchor de 64 caractères. Aucun fait n'a été calculé et aucun verdict n'a été donné.",
+   "it": "La prima riga del record non ha potuto essere letta. Un record inizia con la riga: anchor: seguita dall'hash dell'anchor di 64 caratteri. Non è stato calcolato alcun fatto e non è stato dato alcun veredicto.",
+   "nl": "De eerste regel van het record kon niet worden gelezen. Een record begint met de regel: anchor: gevolgd door de anchor-hash van 64 tekens. Er zijn geen feiten berekend en er is geen oordeel gegeven.",
+   "ja": "レコードの最初の行を読めませんでした。レコードは次の行で始まります：anchor: の後に64文字のアンカーハッシュが続きます。事実は計算されず、判定も出されませんでした。"
+  },
+  {
+   "en": "The record carries an anchor but no entries. No facts were computed and no verdict was given.",
+   "mr": "Record madhe anchor aahe pan entries nahit. Kuthlihi tathye mojun kadhli nahi ani kuthla hi nikal dila gela nahi.",
+   "es": "El registro lleva un anchor pero ninguna entrada. No se calculó ningún hecho y no se dio ningún veredicto.",
+   "fr": "L'enregistrement porte un anchor mais aucune entrée. Aucun fait n'a été calculé et aucun verdict n'a été donné.",
+   "it": "Il record porta un anchor ma nessuna voce. Non è stato calcolato alcun fatto e non è stato dato alcun verdetto.",
+   "nl": "Het record draagt een anchor maar geen vermeldingen. Er zijn geen feiten berekend en er is geen oordeel gegeven.",
+   "ja": "レコードにはアンカーはありますが、エントリがありません。事実は計算されず、判定も出されませんでした。"
+  },
+  {
+   "en": "This browser cannot compute SHA-256 here, so no facts were computed. No verdict was given.",
+   "mr": "Ha browser ithe SHA-256 moju shakat nahi, mhanun kuthlihi tathye mojun kadhli nahi. Kuthla hi nikal dila gela nahi.",
+   "es": "Este navegador no puede calcular SHA-256 aquí, así que no se calculó ningún hecho. No se dio ningún veredicto.",
+   "fr": "Ce navigateur ne peut pas calculer SHA-256 ici, donc aucun fait n'a été calculé. Aucun verdict n'a été donné.",
+   "it": "Questo browser non può calcolare SHA-256 qui, quindi non è stato calcolato alcun fatto. Non è stato dato alcun verdetto.",
+   "nl": "Deze browser kan hier geen SHA-256 berekenen, dus er zijn geen feiten berekend. Er is geen oordeel gegeven.",
+   "ja": "このブラウザはここでSHA-256を計算できないため、事実は計算されませんでした。判定は出されませんでした。"
+  },
+  {
+   "en": "This browser cannot compute SHA-256 here, so the governance was not run. No disposition was issued.",
+   "mr": "Ha browser ithe SHA-256 moju shakat nahi, mhanun governance chalavta ale nahi. Kuthla hi nirnay dila gela nahi.",
+   "es": "Este navegador no puede calcular SHA-256 aquí, así que la governance no se ejecutó. No se emitió ninguna disposición.",
+   "fr": "Ce navigateur ne peut pas calculer SHA-256 ici, donc la governance n'a pas été exécutée. Aucune disposition n'a été rendue.",
+   "it": "Questo browser non può calcolare SHA-256 qui, quindi la governance non è stata eseguita. Non è stata emessa alcuna disposizione.",
+   "nl": "Deze browser kan hier geen SHA-256 berekenen, dus de governance is niet uitgevoerd. Er is geen beslissing uitgegeven.",
+   "ja": "このブラウザはここでSHA-256を計算できないため、governanceは実行されませんでした。判定結果は出されませんでした。"
+  },
+  {
+   "en": "Every entry hash recomputes from the genesis link, and the recomputed terminal equals the anchor the record states at its head.",
+   "mr": "Pratyek entry cha hash genesis link pasun punha mojun yeto, ani punha mojun kadhlela shevatcha hash record ne tyachya pahilya olit sangitlelya anchor shi julto.",
+   "es": "El hash de cada entrada se recalcula desde el enlace génesis, y el terminal recalculado coincide con el anchor que el registro declara en su cabecera.",
+   "fr": "Le hash de chaque entrée se recalcule à partir du lien genesis, et le terminal recalculé est égal à l'anchor que l'enregistrement déclare en tête.",
+   "it": "L'hash di ogni voce si ricalcola dal collegamento genesis, e il terminale ricalcolato è uguale all'anchor che il record dichiara in testa.",
+   "nl": "De hash van elke vermelding rekent opnieuw vanaf de genesis-link, en de opnieuw berekende eindhash is gelijk aan de anchor die het record aan zijn kop opgeeft.",
+   "ja": "各エントリのハッシュはジェネシスリンクから再計算され、再計算された最終ハッシュは、レコードが先頭で述べたアンカーと一致します。"
+  },
+  {
+   "en": "Every entry hash recomputes, but the recomputed terminal does not equal the anchor the record states at its head.",
+   "mr": "Pratyek entry cha hash punha mojun yeto, pan punha mojun kadhlela shevatcha hash record ne tyachya pahilya olit sangitlelya anchor shi julat nahi.",
+   "es": "El hash de cada entrada se recalcula, pero el terminal recalculado no coincide con el anchor que el registro declara en su cabecera.",
+   "fr": "Le hash de chaque entrée se recalcule, mais le terminal recalculé n'est pas égal à l'anchor que l'enregistrement déclare en tête.",
+   "it": "L'hash di ogni voce si ricalcola, ma il terminale ricalcolato non è uguale all'anchor che il record dichiara in testa.",
+   "nl": "De hash van elke vermelding rekent opnieuw, maar de opnieuw berekende eindhash is niet gelijk aan de anchor die het record aan zijn kop opgeeft.",
+   "ja": "各エントリのハッシュは再計算されますが、再計算された最終ハッシュは、レコードが先頭で述べたアンカーと一致しません。"
+  },
+  {
+   "en": "Deciding rule: no rule failed. Every rule in this set passed.",
+   "mr": "Nirnayak niyam: ekhi niyam apayshi zala nahi. Ya sanchatil pratyek niyam pass zala.",
+   "es": "Regla decisiva: ninguna regla falló. Cada regla de este conjunto pasó.",
+   "fr": "Règle décisive : aucune règle n'a échoué. Chaque règle de cet ensemble a réussi.",
+   "it": "Regola decisiva: nessuna regola è fallita. Ogni regola di questo insieme è passata.",
+   "nl": "Beslissende regel: geen regel gefaald. Elke regel in deze verzameling is geslaagd.",
+   "ja": "決定ルール：失敗したルールはありません。この集合のすべてのルールが合格しました。"
+  },
+  {
+   "en": "Part 5"
+  },
+  {
+   "en": "The Diathesis form"
+  },
+  {
+   "en": "Parts 2 and 3 ran this case in the page's form: facts computed, rules checked, a receipt issued. This part runs the same case in the form of the ecosystem's own language, the six-disposition language StegOS is being converted into. Nothing here is standing and waiting: no engine runs on this page. The act itself calls the form into being, transition by transition, and when the act ends, only its receipts stand."
+  },
+  {
+   "en": "The form has four beats, and they are the language's own. First, the rules are established, before anything is proposed; the language authors no rules of its own. Second, each fact of the case is proposed as a transition, one at a time. Third, every proposal receives exactly one disposition, returned as a value, never thrown as an error: ALLOW when the proposed rule holds, NON-ALLOW when it does not, and FAIL_CLOSED when the proposal is made against a rule the governance never established, a refusal the act records and continues past, because a refusal is a value. Fourth, every disposition is receipted into a segment as it lands, and the disposition of the case is the fold of the segment: ALLOW when every proposal against an established rule stands ALLOW, otherwise NON-ALLOW, decided by the first established rule whose proposal did not. The segment then closes, and its terminal hash is its anchor."
+  },
+  {
+   "en": "Run the act under each governance. Under Internal Consistency, watch the third proposal: Rule 3 was never established in that set, so the language does not evaluate it and does not stop. It returns FAIL_CLOSED, receipts the refusal, and the fold decides the case on the established rules alone."
+  },
+  {
+   "en": "Run the act: Internal Consistency"
+  },
+  {
+   "en": "Run the act: Anchored Continuity"
+  },
+  {
+   "en": "Segment: Internal Consistency"
+  },
+  {
+   "en": "Segment: Anchored Continuity"
+  },
+  {
+   "en": "Copy the segment"
+  },
+  {
+   "en": "The two closed segments are this act's dual receipt: two records of one case, folded under two governances, each checkable by recomputing its chain from the genesis link. What this proves: a determination can be born as transitions in the language's form and folded to its disposition, with every refusal standing as a receipted value. What it does not prove: that StegOS runs on this language. The conversion of StegOS stands at spec and tables, as The Language lesson states; this act is the language's first form at lesson scale, and it is determined here as a proof of concept, the standing pattern for every new integration."
+  }
+ ]
+}

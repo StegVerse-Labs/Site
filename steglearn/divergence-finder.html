@@ -1,0 +1,893 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Divergence Finder — StegLearn Lesson 4</title>
+<link rel="alternate" type="application/json" href="/divergence-finder.json">
+    <style>
+      :root {
+        --bg: #ffffff;
+        --ink: #111111;
+        --muted: #4d4d4d;
+        --line: #111111;
+        --soft-line: #b9b9b9;
+        --panel: #f4f4f4;
+        --agree: #0a5c1e;
+        --differ: #a11212;
+        --shadow: #7a4d00;
+        --btn-bg: #111111;
+        --btn-ink: #ffffff;
+        --field-bg: #ffffff;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #101010;
+          --ink: #f2f2f2;
+          --muted: #bdbdbd;
+          --line: #f2f2f2;
+          --soft-line: #555555;
+          --panel: #1b1b1b;
+          --agree: #7ed492;
+          --differ: #ff9a9a;
+          --shadow: #f0c169;
+          --btn-bg: #f2f2f2;
+          --btn-ink: #101010;
+          --field-bg: #181818;
+        }
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 18px;
+        line-height: 1.5;
+        padding: 20px 16px max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      main { max-width: 720px; margin: 0 auto; }
+      h1 { font-size: 1.55rem; line-height: 1.25; margin: 0 0 6px; font-weight: 700; }
+      h2 { font-size: 1.2rem; margin: 0 0 10px; font-weight: 700; }
+      p { margin: 0 0 12px; }
+      .device-line { font-weight: 600; }
+      .muted { color: var(--muted); }
+      section { border-top: 2px solid var(--line); padding: 20px 0 8px; margin-top: 20px; }
+      section:first-of-type { margin-top: 14px; }
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+        font-size: 0.82rem;
+        overflow-wrap: anywhere;
+        word-break: break-all;
+      }
+      .record-text {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+        font-size: 0.8rem;
+        overflow-wrap: anywhere;
+        white-space: pre-wrap;
+        background: var(--panel);
+        border: 1px solid var(--soft-line);
+        padding: 12px;
+        margin: 0 0 12px;
+      }
+      .limit-line {
+        border: 2px solid var(--line);
+        padding: 14px 12px;
+        font-weight: 700;
+        font-size: 1.05rem;
+        margin: 0 0 16px;
+      }
+      button {
+        font: inherit;
+        min-height: 48px;
+        padding: 10px 18px;
+        border: 2px solid var(--line);
+        background: var(--bg);
+        color: var(--ink);
+        cursor: pointer;
+        border-radius: 4px;
+      }
+      button:active { opacity: 0.75; }
+      .btn-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 14px; }
+      .btn-primary {
+        background: var(--btn-bg);
+        color: var(--btn-ink);
+        font-weight: 700;
+      }
+      #comparePasteBtn { width: 100%; font-size: 1.15rem; min-height: 56px; margin: 4px 0 14px; }
+      label.paste-label { display: block; font-weight: 700; margin: 14px 0 6px; }
+      label.paste-label:first-of-type { margin-top: 0; }
+      textarea {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+        font-size: 0.85rem;
+        width: 100%;
+        min-height: 170px;
+        padding: 12px;
+        border: 1px solid var(--line);
+        border-radius: 4px;
+        background: var(--field-bg);
+        color: var(--ink);
+        margin: 0 0 6px;
+      }
+      .status { font-weight: 600; min-height: 1.5em; }
+      .error { color: var(--differ); font-weight: 600; }
+      #verdict {
+        font-size: 2rem;
+        font-weight: 800;
+        letter-spacing: 0.01em;
+        text-align: center;
+        margin: 10px 0 6px;
+        line-height: 1.2;
+        overflow-wrap: anywhere;
+      }
+      #verdict.none { color: var(--agree); }
+      #verdict.found { color: var(--differ); }
+      #verdictDetail { text-align: center; font-weight: 600; margin: 0 0 14px; }
+      .position {
+        border: 1px solid var(--soft-line);
+        padding: 12px;
+        margin: 0 0 12px;
+      }
+      .position.first { border: 2px solid var(--line); }
+      .position-head {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 6px 12px;
+        margin: 0 0 10px;
+      }
+      .entry-head { font-weight: 700; margin: 0; }
+      .mark { font-weight: 800; font-size: 1rem; margin: 0; }
+      .mark.agree { color: var(--agree); }
+      .mark.first { color: var(--differ); }
+      .mark.shadow { color: var(--shadow); }
+      .copy-block { border-top: 1px solid var(--soft-line); padding-top: 10px; margin-top: 10px; }
+      .copy-block:first-of-type { border-top: none; padding-top: 0; margin-top: 0; }
+      .copy-name { font-weight: 700; font-size: 0.95rem; margin: 0 0 4px; }
+      .entry-text { margin: 0 0 6px; }
+      .entry-text.missing { color: var(--muted); font-style: italic; }
+      .hash-label { font-size: 0.85rem; font-weight: 700; margin: 6px 0 2px; color: var(--muted); }
+      .reason { font-weight: 600; margin: 10px 0 0; }
+      .anchors {
+        border: 2px solid var(--line);
+        padding: 14px 12px;
+        margin: 0 0 14px;
+      }
+      .anchors-verdict { font-size: 1.35rem; font-weight: 800; text-align: center; margin: 0 0 10px; }
+      .anchors-verdict.same { color: var(--agree); }
+      .anchors-verdict.differ { color: var(--differ); }
+      .anchors .hash-label { margin-top: 12px; }
+      .anchors .hash-label:first-of-type { margin-top: 0; }
+      .copy-btn { min-height: 44px; margin-top: 8px; font-size: 0.95rem; }
+      .copy-note { font-size: 0.9rem; color: var(--muted); margin-left: 8px; }
+      ol.exercise { margin: 0 0 12px; padding-left: 1.4em; }
+      ol.exercise li { margin-bottom: 8px; }
+      .questions p { margin-bottom: 8px; }
+      [hidden] { display: none !important; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>StegLearn — Lesson 4: The Pair</h1>
+      <p class="device-line">Everything is computed on this device. Nothing is uploaded.</p>
+      <p>Two copies of one record stand side by side. This page walks them entry by entry and finds the first point where they differ. Everything before that point is agreement. Everything after it stands in the shadow of the difference, because once two copies part, their later entries are no longer known to be about the same history.</p>
+
+      <section aria-labelledby="format-h">
+        <h2 id="format-h">The record format</h2>
+        <p>A record is plain text, in this shape:</p>
+        <p>First line: <span class="mono">anchor:&nbsp;</span> followed by the record's stated terminal hash — 64 hex characters.</p>
+        <p>Then one line per entry: the entry number, then <span class="mono"> | </span>, then the entry's stated hash, then <span class="mono"> | </span>, then the entry's text.</p>
+        <p class="record-text">anchor: &lt;terminal hash&gt;
+1 | &lt;hash of entry 1&gt; | &lt;text of entry 1&gt;
+2 | &lt;hash of entry 2&gt; | &lt;text of entry 2&gt;</p>
+        <p>Spaces around the <span class="mono">|</span> separators may vary and blank lines are ignored. Hashes may be in capitals; they are read as lowercase. If a line cannot be read, the page says so and stops. It never guesses.</p>
+        <p>At each entry position the page compares both the text and the stated hash of Copy A against Copy B. The copies differ at a position if the texts differ, or the texts agree but the hashes differ, or one copy has an entry there and the other has ended. The two anchors are compared as well.</p>
+      </section>
+
+      <section aria-labelledby="compare-h">
+        <h2 id="compare-h">Compare two copies</h2>
+        <p class="limit-line">This page can show you where two copies part. It cannot tell you which copy is right.</p>
+
+        <p>Load a pair:</p>
+        <div class="btn-row">
+          <button type="button" id="loadPair1">Pair 1</button>
+          <button type="button" id="loadPair2">Pair 2</button>
+        </div>
+
+        <p>Or paste two records of your own, in the same format, one in each field:</p>
+        <label class="paste-label" for="pasteA">Copy A</label>
+        <textarea id="pasteA" spellcheck="false" autocomplete="off" autocapitalize="off"></textarea>
+        <label class="paste-label" for="pasteB">Copy B</label>
+        <textarea id="pasteB" spellcheck="false" autocomplete="off" autocapitalize="off"></textarea>
+        <button type="button" id="comparePasteBtn" class="btn-primary">Compare pasted records</button>
+
+        <p id="loadStatus" class="status" role="status"></p>
+        <p id="loadError" class="error" role="alert"></p>
+
+        <div id="results" hidden>
+          <p id="verdict"></p>
+          <p id="verdictDetail"></p>
+          <div id="positionsOut"></div>
+          <div class="anchors">
+            <p class="anchors-verdict" id="anchorsVerdict"></p>
+            <p class="hash-label">Copy A — anchor</p>
+            <p class="mono" id="anchorA"></p>
+            <button type="button" class="copy-btn" id="copyAnchorA">Copy</button><span class="copy-note" id="noteAnchorA"></span>
+            <p class="hash-label">Copy B — anchor</p>
+            <p class="mono" id="anchorB"></p>
+            <button type="button" class="copy-btn" id="copyAnchorB">Copy</button><span class="copy-note" id="noteAnchorB"></span>
+          </div>
+        </div>
+      </section>
+
+<section class="slkv" aria-labelledby="slkv-h-4">
+  <h2 id="slkv-h-4">Your KV — Stage 4: The Pair</h2>
+  <p class="slkv-adds">This stage adds the divergence check. Two copies of your KV's record — the chain as stored and the chain as recomputed from its own fields — are walked entry by entry, and the first point where they part is named in the record, or their agreement is.</p>
+  <p class="slkv-stands">It stands on Stage 3 — Replay: the recomputed copy is the replay's own fold.</p>
+  <div data-slkv-stage="4"></div>
+</section>
+      <section aria-labelledby="exercise-h">
+        <h2 id="exercise-h">The exercise</h2>
+        <ol class="exercise">
+          <li>Load Pair 1 and compare. Name the entry where the copies part.</li>
+          <li>Load Pair 2 and compare.</li>
+          <li>Notice what the finder never told you: which copy is right. Locating a disagreement and settling it are two different acts.</li>
+        </ol>
+        <div class="questions">
+          <p><strong>Two questions to answer in your own words:</strong></p>
+          <p>What does comparing two records prove?</p>
+          <p>What does comparing two records <strong>NOT</strong> prove?</p>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      "use strict";
+
+      var PAIR1_A = [
+        "anchor: af9d26225bfa1282688a32de557236931b83da243bba22bc0252a67c09cb7f8f",
+        "1 | f67eca4b06c3c8fa37b1ec5cb0b92e5aa3866baf9d4440ae652fb3041f5637ff | The door was opened.",
+        "2 | fd6f1a37fcff5cbe3b999abc84bccd3970565f83ea6d9d6b65757f1c6dc3da49 | A box was placed on the table.",
+        "3 | 47eaffbcb21cb5147f783e6957d6e126cf65a6cb19fb417f41b02c61d1a9ccaf | The box held three keys.",
+        "4 | 5499661c4ee4f8ac24296ae4865c9007fbd7fae1474fa3e8cd7509b2b7ff96a9 | One key was taken out.",
+        "5 | af9d26225bfa1282688a32de557236931b83da243bba22bc0252a67c09cb7f8f | The door was closed."
+      ].join("\n");
+
+      var PAIR1_B = [
+        "anchor: 26bb0961695e43c164c4c6470b33a39674871355ad7dc29b637c7740f95325ce",
+        "1 | f67eca4b06c3c8fa37b1ec5cb0b92e5aa3866baf9d4440ae652fb3041f5637ff | The door was opened.",
+        "2 | fd6f1a37fcff5cbe3b999abc84bccd3970565f83ea6d9d6b65757f1c6dc3da49 | A box was placed on the table.",
+        "3 | 138ead05a54ffd9da1f576167fa3c8f1300a335bb16b182424aff936a807ae96 | The box held four keys.",
+        "4 | a3f7151dcc154e492d8151905c355533e96a6e8b3fab56b042763184e2d4d829 | One key was taken out.",
+        "5 | 26bb0961695e43c164c4c6470b33a39674871355ad7dc29b637c7740f95325ce | The door was closed."
+      ].join("\n");
+
+      var PAIR2_A = PAIR1_A;
+      var PAIR2_B = PAIR1_A;
+
+      var el = {
+        loadPair1: document.getElementById("loadPair1"),
+        loadPair2: document.getElementById("loadPair2"),
+        pasteA: document.getElementById("pasteA"),
+        pasteB: document.getElementById("pasteB"),
+        comparePasteBtn: document.getElementById("comparePasteBtn"),
+        loadStatus: document.getElementById("loadStatus"),
+        loadError: document.getElementById("loadError"),
+        results: document.getElementById("results"),
+        verdict: document.getElementById("verdict"),
+        verdictDetail: document.getElementById("verdictDetail"),
+        positionsOut: document.getElementById("positionsOut"),
+        anchorsVerdict: document.getElementById("anchorsVerdict"),
+        anchorA: document.getElementById("anchorA"),
+        anchorB: document.getElementById("anchorB"),
+        copyAnchorA: document.getElementById("copyAnchorA"),
+        copyAnchorB: document.getElementById("copyAnchorB"),
+        noteAnchorA: document.getElementById("noteAnchorA"),
+        noteAnchorB: document.getElementById("noteAnchorB")
+      };
+
+      function isHex64(s) {
+        return /^[0-9a-f]{64}$/.test(s);
+      }
+
+      // Parse a record. Returns {anchor, entries} or {error: "..."}.
+      // Forgiving: blank lines ignored, spaces around "|" trimmed, hashes lowercased.
+      function parseRecord(raw) {
+        var lines = raw.split(/\r?\n/);
+        var anchor = null;
+        var entries = [];
+        for (var i = 0; i < lines.length; i++) {
+          var line = lines[i].trim();
+          if (line === "") continue;
+          if (anchor === null) {
+            var m = /^anchor\s*:\s*(\S+)\s*$/i.exec(line);
+            if (!m) {
+              return { error: "The first line could not be read. It must be \"anchor: \" followed by the terminal hash (64 hex characters). Nothing was compared." };
+            }
+            var a = m[1].toLowerCase();
+            if (!isHex64(a)) {
+              return { error: "The anchor on the first line is not 64 hex characters. Nothing was compared." };
+            }
+            anchor = a;
+          } else {
+            var firstPipe = line.indexOf("|");
+            var secondPipe = firstPipe === -1 ? -1 : line.indexOf("|", firstPipe + 1);
+            if (firstPipe === -1 || secondPipe === -1) {
+              return { error: "This line could not be read: \"" + line + "\". Each entry line must be: entry number, \" | \", the entry's hash, \" | \", the entry's text. Nothing was compared." };
+            }
+            var numStr = line.slice(0, firstPipe).trim();
+            var hashStr = line.slice(firstPipe + 1, secondPipe).trim().toLowerCase();
+            var text = line.slice(secondPipe + 1).trim();
+            if (!/^\d+$/.test(numStr)) {
+              return { error: "This line could not be read: \"" + line + "\". It does not start with an entry number. Nothing was compared." };
+            }
+            if (!isHex64(hashStr)) {
+              return { error: "Entry " + numStr + ": the stated hash is not 64 hex characters. Nothing was compared." };
+            }
+            if (text === "") {
+              return { error: "Entry " + numStr + " has no text. Nothing was compared." };
+            }
+            entries.push({ n: parseInt(numStr, 10), hash: hashStr, text: text });
+          }
+        }
+        if (anchor === null) {
+          return { error: "The record is empty. Nothing was compared." };
+        }
+        if (entries.length === 0) {
+          return { error: "The record has an anchor but no entries. Nothing was compared." };
+        }
+        return { anchor: anchor, entries: entries };
+      }
+
+      // Compare two parsed records position by position.
+      // Returns { firstDivergence (1-based position or null), missingSide ("A"/"B"/null),
+      //           reason (string or null), positions: [{a, b, state}] }
+      function compareRecords(recA, recB) {
+        var len = Math.max(recA.entries.length, recB.entries.length);
+        var first = null;
+        var missingSide = null;
+        var reason = null;
+        var positions = [];
+        for (var i = 0; i < len; i++) {
+          var a = i < recA.entries.length ? recA.entries[i] : null;
+          var b = i < recB.entries.length ? recB.entries[i] : null;
+          var state;
+          if (first !== null) {
+            state = "shadow";
+          } else if (a === null || b === null) {
+            first = i + 1;
+            missingSide = a === null ? "A" : "B";
+            reason = a === null
+              ? "Copy A has ended — there is no entry at this position in Copy A."
+              : "Copy B has ended — there is no entry at this position in Copy B.";
+            state = "first";
+          } else if (a.text !== b.text) {
+            first = i + 1;
+            reason = "The texts differ at this entry.";
+            state = "first";
+          } else if (a.hash !== b.hash) {
+            first = i + 1;
+            reason = "The texts agree at this entry, but the stated hashes differ.";
+            state = "first";
+          } else {
+            state = "agree";
+          }
+          positions.push({ a: a, b: b, state: state, reason: state === "first" ? reason : null });
+        }
+        return { firstDivergence: first, missingSide: missingSide, positions: positions };
+      }
+
+      function makeCopyBlock(name, entry, missingLabel) {
+        var block = document.createElement("div");
+        block.className = "copy-block";
+        var nm = document.createElement("p");
+        nm.className = "copy-name";
+        nm.textContent = name;
+        block.appendChild(nm);
+        if (entry === null) {
+          var t = document.createElement("p");
+          t.className = "entry-text missing";
+          t.textContent = missingLabel;
+          block.appendChild(t);
+          return block;
+        }
+        var text = document.createElement("p");
+        text.className = "entry-text";
+        text.textContent = entry.text;
+        block.appendChild(text);
+        var lab = document.createElement("p");
+        lab.className = "hash-label";
+        lab.textContent = "Stated hash";
+        block.appendChild(lab);
+        var v = document.createElement("p");
+        v.className = "mono";
+        v.textContent = entry.hash;
+        block.appendChild(v);
+        return block;
+      }
+
+      function runCompare(label, rawA, rawB) {
+        el.results.hidden = true;
+        el.noteAnchorA.textContent = "";
+        el.noteAnchorB.textContent = "";
+        var parsedA = parseRecord(rawA);
+        if (parsedA.error) {
+          el.loadStatus.textContent = "";
+          el.loadError.textContent = "Copy A — " + parsedA.error;
+          return;
+        }
+        var parsedB = parseRecord(rawB);
+        if (parsedB.error) {
+          el.loadStatus.textContent = "";
+          el.loadError.textContent = "Copy B — " + parsedB.error;
+          return;
+        }
+        el.loadError.textContent = "";
+        el.loadStatus.textContent = label + " compared — Copy A: " + parsedA.entries.length +
+          (parsedA.entries.length === 1 ? " entry" : " entries") + ", Copy B: " + parsedB.entries.length +
+          (parsedB.entries.length === 1 ? " entry" : " entries") + ".";
+
+        var cmp = compareRecords(parsedA, parsedB);
+
+        // Verdict
+        if (cmp.firstDivergence === null) {
+          el.verdict.textContent = "NO DIVERGENCE";
+          el.verdict.className = "none";
+          el.verdictDetail.textContent = "The two copies agree at every entry — same texts, same stated hashes, same length.";
+        } else {
+          var v = "FIRST DIVERGENCE: ENTRY " + cmp.firstDivergence;
+          if (cmp.missingSide === "A") v += " — Copy A has ended";
+          if (cmp.missingSide === "B") v += " — Copy B has ended";
+          el.verdict.textContent = v;
+          el.verdict.className = "found";
+          if (cmp.firstDivergence === 1) {
+            el.verdictDetail.textContent = "The copies part at the very first entry. Nothing before it is shared, because there is nothing before it.";
+          } else {
+            el.verdictDetail.textContent = "Entries 1 to " + (cmp.firstDivergence - 1) +
+              " agree. Entry " + cmp.firstDivergence + " is where the copies part; every entry after it stands in the shadow of the difference.";
+          }
+        }
+        el.verdict.id = "verdict";
+
+        // Positions
+        el.positionsOut.innerHTML = "";
+        cmp.positions.forEach(function (pos, idx) {
+          var div = document.createElement("div");
+          div.className = "position" + (pos.state === "first" ? " first" : "");
+
+          var headWrap = document.createElement("div");
+          headWrap.className = "position-head";
+          var head = document.createElement("p");
+          head.className = "entry-head";
+          head.textContent = "Entry " + (idx + 1);
+          headWrap.appendChild(head);
+          var mark = document.createElement("p");
+          if (pos.state === "agree") {
+            mark.className = "mark agree";
+            mark.textContent = "AGREES";
+          } else if (pos.state === "first") {
+            mark.className = "mark first";
+            mark.textContent = "FIRST DIVERGENCE";
+          } else {
+            mark.className = "mark shadow";
+            mark.textContent = "IN THE SHADOW";
+          }
+          headWrap.appendChild(mark);
+          div.appendChild(headWrap);
+
+          div.appendChild(makeCopyBlock("Copy A", pos.a, "No entry here — Copy A has ended."));
+          div.appendChild(makeCopyBlock("Copy B", pos.b, "No entry here — Copy B has ended."));
+
+          if (pos.state === "first" && pos.reason) {
+            var r = document.createElement("p");
+            r.className = "reason";
+            r.textContent = pos.reason;
+            div.appendChild(r);
+          }
+          if (pos.state === "shadow") {
+            var s = document.createElement("p");
+            s.className = "reason";
+            s.textContent = "This position stands after the first divergence, so it is not known to be about the same history.";
+            div.appendChild(s);
+          }
+
+          el.positionsOut.appendChild(div);
+        });
+
+        // Anchors
+        var same = parsedA.anchor === parsedB.anchor;
+        el.anchorsVerdict.textContent = same ? "Anchors: SAME" : "Anchors: DIFFER";
+        el.anchorsVerdict.className = "anchors-verdict " + (same ? "same" : "differ");
+        el.anchorA.textContent = parsedA.anchor;
+        el.anchorB.textContent = parsedB.anchor;
+
+        el.results.hidden = false;
+        el.verdict.scrollIntoView({ block: "center" });
+      }
+
+      function copyText(text, noteEl) {
+        function done() { noteEl.textContent = "Copied."; }
+        function failed() { noteEl.textContent = "Copy failed — select the hash and copy it by hand."; }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done, failed);
+        } else {
+          var ta = document.createElement("textarea");
+          ta.value = text;
+          ta.style.position = "fixed";
+          ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.select();
+          try {
+            document.execCommand("copy");
+            done();
+          } catch (e) {
+            failed();
+          }
+          document.body.removeChild(ta);
+        }
+      }
+
+      el.loadPair1.addEventListener("click", function () { runCompare("Pair 1", PAIR1_A, PAIR1_B); });
+      el.loadPair2.addEventListener("click", function () { runCompare("Pair 2", PAIR2_A, PAIR2_B); });
+      el.comparePasteBtn.addEventListener("click", function () { runCompare("Pasted records", el.pasteA.value, el.pasteB.value); });
+      el.copyAnchorA.addEventListener("click", function () {
+        copyText(el.anchorA.textContent, el.noteAnchorA);
+      });
+      el.copyAnchorB.addEventListener("click", function () {
+        copyText(el.anchorB.textContent, el.noteAnchorB);
+      });
+    </script>
+    <script>
+      window.I18N_EXTRA = {
+        mr: {
+          strings: {
+            "Everything is computed on this device. Nothing is uploaded.": "Sagla ganana yach device var hote. Kahich upload hot nahi.",
+            "Two copies of one record stand side by side. This page walks them entry by entry and finds the first point where they differ. Everything before that point is agreement. Everything after it stands in the shadow of the difference, because once two copies part, their later entries are no longer known to be about the same history.": "Ek record chya don copies bajula bajula ubhya astat. He page tya entry-entry ne chalate ani tya veglya honacha pahila bindu shodhate. Tya bindu chya adhi sagla jullela aste. Tya nantar che sagla tya farkachya savalit ubhe aste, karan ekda don copies veglya zalya ki tyanchya pudhchya entries ekach itihasa baddal aahet ki nahi he mahit rahat nahi.",
+            "The record format": "Record cha format",
+            "A record is plain text, in this shape:": "Record mhanje sadha text, ya aakarat:",
+            "First line:": "Pahili ol:",
+            "followed by the record's stated terminal hash — 64 hex characters.": "tya pudhe record cha sangitlela shevatcha hash — 64 hex akshare.",
+            "Then one line per entry: the entry number, then": "Mag pratyek entry sathi ek ol: entry cha number, mag",
+            ", then the entry's stated hash, then": ", mag entry cha sangitlela hash, mag",
+            ", then the entry's text.": ", mag entry cha text.",
+            "Spaces around the": "Separator",
+            "separators may vary and blank lines are ignored. Hashes may be in capitals; they are read as lowercase. If a line cannot be read, the page says so and stops. It never guesses.": "chya bhovtalchya jaga badlu shaktat, ani rikamya oli sodun dilya jatat. Hash mothya aksharat asu shaktat; te lahan aksharat vachle jatat. Ekadi ol vachata ali nahi tar page tase sangte ani thambte. Te kadhich andaj lavat nahi.",
+            "At each entry position the page compares both the text and the stated hash of Copy A against Copy B. The copies differ at a position if the texts differ, or the texts agree but the hashes differ, or one copy has an entry there and the other has ended. The two anchors are compared as well.": "Pratyek entry chya sthanavar page Copy A chya text chi ani sangitlelya hash chi Copy B sobat tulana karte. Ekhadya sthanavar copies veglya astat — jar texts vegle astil, kinva texts julat astil pan hashes vegle astil, kinva eka copy madhe tithe entry asel ani dusri sampaleli asel. Donhi anchors chi sudha tulana hote.",
+            "Compare two copies": "Don copies chi tulana kara",
+            "This page can show you where two copies part. It cannot tell you which copy is right.": "He page tumhala don copies kuthe veglya hotat te dakhavu shakte. Konti copy barobar aahe, he te sangu shakat nahi.",
+            "Load a pair:": "Ek jodi load kara:",
+            "Pair 1": "Jodi 1",
+            "Pair 2": "Jodi 2",
+            "Or paste two records of your own, in the same format, one in each field:": "Kinva tumche swatache don records tyach format madhe paste kara, pratyek field madhe ek:",
+            "Compare pasted records": "Paste kelelya records chi tulana kara",
+            "The exercise": "Sarav",
+            "Load Pair 1 and compare. Name the entry where the copies part.": "Jodi 1 load kara ani tulana kara. Copies kuthe veglya hotat ti entry sanga.",
+            "Load Pair 2 and compare.": "Jodi 2 load kara ani tulana kara.",
+            "Notice what the finder never told you: which copy is right. Locating a disagreement and settling it are two different acts.": "Finder ne tumhala kadhich kay sangitle nahi te lakshat ghya: konti copy barobar aahe. Matbhed shodhne ani to mitavne hi don vegli kama aahet.",
+            "Two questions to answer in your own words:": "Don prashna, tumchya swatachya shabdat uttare dya:",
+            "What does comparing two records prove?": "Don records chi tulana kelyane kay siddha hote?",
+            "What does comparing two records": "Don records chi tulana kelyane kay siddha hot",
+            "NOT": "NAHI?",
+            "prove?": "",
+            "Stated hash": "Sangitlela hash",
+            "No entry here — Copy A has ended.": "Ithe entry nahi — Copy A sampali aahe.",
+            "No entry here — Copy B has ended.": "Ithe entry nahi — Copy B sampali aahe.",
+            "Copy A has ended — there is no entry at this position in Copy A.": "Copy A sampali aahe — ya sthanavar Copy A madhe entry ch nahi.",
+            "Copy B has ended — there is no entry at this position in Copy B.": "Copy B sampali aahe — ya sthanavar Copy B madhe entry ch nahi.",
+            "The texts differ at this entry.": "Ya entry var texts vegle aahet.",
+            "The texts agree at this entry, but the stated hashes differ.": "Ya entry var texts julatat, pan sangitlele hashes vegle aahet.",
+            "This position stands after the first divergence, so it is not known to be about the same history.": "He sthan pahilya farkachya nantar yete, mhanun te tyach itihasa baddal aahe ki nahi he mahit nahi.",
+            "The two copies agree at every entry — same texts, same stated hashes, same length.": "Donhi copies pratyek entry var julatat — tech texts, tech sangitlele hashes, ani tich lambi.",
+            "The copies part at the very first entry. Nothing before it is shared, because there is nothing before it.": "Copies pahilya ch entry var veglya hotat. Tyachya adhi kahich samayik nahi, karan tyachya adhi kahich nahi.",
+            "Copy failed — select the hash and copy it by hand.": "Copy zala nahi — hash nivda ani hatane copy kara."
+          },
+          patterns: [
+            [/^Pair 1 compared — Copy A: (\d+) entr(?:y|ies), Copy B: (\d+) entr(?:y|ies)\.$/, "Jodi 1 chi tulana zali — Copy A: $1 entries, Copy B: $2 entries."],
+            [/^Pair 2 compared — Copy A: (\d+) entr(?:y|ies), Copy B: (\d+) entr(?:y|ies)\.$/, "Jodi 2 chi tulana zali — Copy A: $1 entries, Copy B: $2 entries."],
+            [/^Pasted records compared — Copy A: (\d+) entr(?:y|ies), Copy B: (\d+) entr(?:y|ies)\.$/, "Paste kelelya records chi tulana zali — Copy A: $1 entries, Copy B: $2 entries."],
+            [/^Entries 1 to (\d+) agree\. Entry (\d+) is where the copies part; every entry after it stands in the shadow of the difference\.$/, "Entries 1 te $1 julatat. Entry $2 var copies veglya hotat; tya nantar chi pratyek entry tya farkachya savalit ubhi aste."],
+            [/^Copy (A|B) — The first line could not be read\. It must be "anchor: " followed by the terminal hash \(64 hex characters\)\. Nothing was compared\.$/, "Copy $1 — Pahili ol vachata ali nahi. Ti \"anchor: \" asavi lagte, tya pudhe shevatcha hash (64 hex akshare). Kahichi tulana zali nahi."],
+            [/^Copy (A|B) — The anchor on the first line is not 64 hex characters\. Nothing was compared\.$/, "Copy $1 — Pahilya olivar cha anchor 64 hex akshare nahi. Kahichi tulana zali nahi."],
+            [/^Copy (A|B) — This line could not be read: "(.*)"\. Each entry line must be: entry number, " \| ", the entry's hash, " \| ", the entry's text\. Nothing was compared\.$/, "Copy $1 — Hi ol vachata ali nahi: \"$2\". Pratyek entry chi ol ashi asavi lagte: entry number, \" | \", entry cha hash, \" | \", entry cha text. Kahichi tulana zali nahi."],
+            [/^Copy (A|B) — This line could not be read: "(.*)"\. It does not start with an entry number\. Nothing was compared\.$/, "Copy $1 — Hi ol vachata ali nahi: \"$2\". Ti entry number ne suru hot nahi. Kahichi tulana zali nahi."],
+            [/^Copy (A|B) — Entry (\d+): the stated hash is not 64 hex characters\. Nothing was compared\.$/, "Copy $1 — Entry $2: sangitlela hash 64 hex akshare nahi. Kahichi tulana zali nahi."],
+            [/^Copy (A|B) — Entry (\d+) has no text\. Nothing was compared\.$/, "Copy $1 — Entry $2 madhe text ch nahi. Kahichi tulana zali nahi."],
+            [/^Copy (A|B) — The record is empty\. Nothing was compared\.$/, "Copy $1 — Record rikama aahe. Kahichi tulana zali nahi."],
+            [/^Copy (A|B) — The record has an anchor but no entries\. Nothing was compared\.$/, "Copy $1 — Record madhe anchor aahe pan entries nahit. Kahichi tulana zali nahi."]
+          ]
+        },
+        es: {
+          strings: {
+            "Everything is computed on this device. Nothing is uploaded.": "Todo se calcula en este dispositivo. No se sube nada.",
+            "Two copies of one record stand side by side. This page walks them entry by entry and finds the first point where they differ. Everything before that point is agreement. Everything after it stands in the shadow of the difference, because once two copies part, their later entries are no longer known to be about the same history.": "Dos copias de un mismo registro están una junto a la otra. Esta página las recorre entrada por entrada y encuentra el primer punto en el que difieren. Todo lo anterior a ese punto es acuerdo. Todo lo posterior queda a la sombra de la diferencia, porque una vez que dos copias se separan, ya no se sabe si sus entradas posteriores hablan de la misma historia.",
+            "The record format": "El formato del registro",
+            "A record is plain text, in this shape:": "Un registro es texto plano, con esta forma:",
+            "First line:": "Primera línea:",
+            "followed by the record's stated terminal hash — 64 hex characters.": "seguido del hash terminal declarado del registro: 64 caracteres hexadecimales.",
+            "Then one line per entry: the entry number, then": "Después, una línea por entrada: el número de entrada, luego",
+            ", then the entry's stated hash, then": ", luego el hash declarado de la entrada, luego",
+            ", then the entry's text.": ", luego el texto de la entrada.",
+            "Spaces around the": "Los espacios alrededor de los",
+            "separators may vary and blank lines are ignored. Hashes may be in capitals; they are read as lowercase. If a line cannot be read, the page says so and stops. It never guesses.": "separadores pueden variar y las líneas en blanco se ignoran. Los hashes pueden estar en mayúsculas; se leen en minúsculas. Si una línea no se puede leer, la página lo dice y se detiene. Nunca adivina.",
+            "At each entry position the page compares both the text and the stated hash of Copy A against Copy B. The copies differ at a position if the texts differ, or the texts agree but the hashes differ, or one copy has an entry there and the other has ended. The two anchors are compared as well.": "En cada posición, la página compara el texto y el hash declarado de Copy A con Copy B. Las copias difieren en una posición si los textos difieren, o si los textos coinciden pero los hashes difieren, o si una copia tiene una entrada ahí y la otra ha terminado. Las dos anclas también se comparan.",
+            "Compare two copies": "Comparar dos copias",
+            "This page can show you where two copies part. It cannot tell you which copy is right.": "Esta página puede mostrarte dónde se separan dos copias. No puede decirte qué copia es la correcta.",
+            "Load a pair:": "Carga un par:",
+            "Pair 1": "Par 1",
+            "Pair 2": "Par 2",
+            "Or paste two records of your own, in the same format, one in each field:": "O pega dos registros tuyos, en el mismo formato, uno en cada campo:",
+            "Compare pasted records": "Comparar los registros pegados",
+            "The exercise": "El ejercicio",
+            "Load Pair 1 and compare. Name the entry where the copies part.": "Carga el Par 1 y compara. Nombra la entrada en la que las copias se separan.",
+            "Load Pair 2 and compare.": "Carga el Par 2 y compara.",
+            "Notice what the finder never told you: which copy is right. Locating a disagreement and settling it are two different acts.": "Fíjate en lo que el buscador nunca te dijo: qué copia es la correcta. Localizar un desacuerdo y resolverlo son dos actos distintos.",
+            "Two questions to answer in your own words:": "Dos preguntas para responder con tus propias palabras:",
+            "What does comparing two records prove?": "¿Qué prueba comparar dos registros?",
+            "What does comparing two records": "¿Qué",
+            "NOT": "NO",
+            "prove?": "prueba comparar dos registros?",
+            "Stated hash": "Hash declarado",
+            "No entry here — Copy A has ended.": "Aquí no hay entrada: Copy A ha terminado.",
+            "No entry here — Copy B has ended.": "Aquí no hay entrada: Copy B ha terminado.",
+            "Copy A has ended — there is no entry at this position in Copy A.": "Copy A ha terminado: no hay ninguna entrada en esta posición en Copy A.",
+            "Copy B has ended — there is no entry at this position in Copy B.": "Copy B ha terminado: no hay ninguna entrada en esta posición en Copy B.",
+            "The texts differ at this entry.": "Los textos difieren en esta entrada.",
+            "The texts agree at this entry, but the stated hashes differ.": "Los textos coinciden en esta entrada, pero los hashes declarados difieren.",
+            "This position stands after the first divergence, so it is not known to be about the same history.": "Esta posición está después de la primera divergencia, así que no se sabe si habla de la misma historia.",
+            "The two copies agree at every entry — same texts, same stated hashes, same length.": "Las dos copias coinciden en cada entrada: mismos textos, mismos hashes declarados, misma longitud.",
+            "The copies part at the very first entry. Nothing before it is shared, because there is nothing before it.": "Las copias se separan en la primera entrada. Nada antes de ella es compartido, porque no hay nada antes de ella.",
+            "Copy failed — select the hash and copy it by hand.": "No se pudo copiar: selecciona el hash y cópialo a mano."
+          },
+          patterns: [
+            [/^Pair 1 compared — Copy A: (\d+) entr(?:y|ies), Copy B: (\d+) entr(?:y|ies)\.$/, "Par 1 comparado — Copy A: $1 entradas, Copy B: $2 entradas."],
+            [/^Pair 2 compared — Copy A: (\d+) entr(?:y|ies), Copy B: (\d+) entr(?:y|ies)\.$/, "Par 2 comparado — Copy A: $1 entradas, Copy B: $2 entradas."],
+            [/^Pasted records compared — Copy A: (\d+) entr(?:y|ies), Copy B: (\d+) entr(?:y|ies)\.$/, "Registros pegados comparados — Copy A: $1 entradas, Copy B: $2 entradas."],
+            [/^Entries 1 to (\d+) agree\. Entry (\d+) is where the copies part; every entry after it stands in the shadow of the difference\.$/, "Las entradas 1 a $1 coinciden. La entrada $2 es donde las copias se separan; cada entrada posterior queda a la sombra de la diferencia."],
+            [/^Copy (A|B) — The first line could not be read\. It must be "anchor: " followed by the terminal hash \(64 hex characters\)\. Nothing was compared\.$/, "Copy $1 — La primera línea no se pudo leer. Debe ser \"anchor: \" seguido del hash terminal (64 caracteres hexadecimales). No se comparó nada."],
+            [/^Copy (A|B) — The anchor on the first line is not 64 hex characters\. Nothing was compared\.$/, "Copy $1 — El ancla de la primera línea no tiene 64 caracteres hexadecimales. No se comparó nada."],
+            [/^Copy (A|B) — This line could not be read: "(.*)"\. Each entry line must be: entry number, " \| ", the entry's hash, " \| ", the entry's text\. Nothing was compared\.$/, "Copy $1 — Esta línea no se pudo leer: \"$2\". Cada línea de entrada debe ser: número de entrada, \" | \", el hash de la entrada, \" | \", el texto de la entrada. No se comparó nada."],
+            [/^Copy (A|B) — This line could not be read: "(.*)"\. It does not start with an entry number\. Nothing was compared\.$/, "Copy $1 — Esta línea no se pudo leer: \"$2\". No empieza con un número de entrada. No se comparó nada."],
+            [/^Copy (A|B) — Entry (\d+): the stated hash is not 64 hex characters\. Nothing was compared\.$/, "Copy $1 — Entrada $2: el hash declarado no tiene 64 caracteres hexadecimales. No se comparó nada."],
+            [/^Copy (A|B) — Entry (\d+) has no text\. Nothing was compared\.$/, "Copy $1 — La entrada $2 no tiene texto. No se comparó nada."],
+            [/^Copy (A|B) — The record is empty\. Nothing was compared\.$/, "Copy $1 — El registro está vacío. No se comparó nada."],
+            [/^Copy (A|B) — The record has an anchor but no entries\. Nothing was compared\.$/, "Copy $1 — El registro tiene un ancla pero no tiene entradas. No se comparó nada."]
+          ]
+        },
+        fr: {
+          strings: {
+            "Everything is computed on this device. Nothing is uploaded.": "Tout est calculé sur cet appareil. Rien n'est envoyé.",
+            "Two copies of one record stand side by side. This page walks them entry by entry and finds the first point where they differ. Everything before that point is agreement. Everything after it stands in the shadow of the difference, because once two copies part, their later entries are no longer known to be about the same history.": "Deux copies d'un même enregistrement se tiennent côte à côte. Cette page les parcourt entrée par entrée et trouve le premier point où elles diffèrent. Tout ce qui précède ce point est un accord. Tout ce qui suit se tient dans l'ombre de la différence, car une fois que deux copies se séparent, on ne sait plus si leurs entrées suivantes parlent de la même histoire.",
+            "The record format": "Le format de l'enregistrement",
+            "A record is plain text, in this shape:": "Un enregistrement est du texte brut, sous cette forme :",
+            "First line:": "Première ligne :",
+            "followed by the record's stated terminal hash — 64 hex characters.": "suivi du hachage terminal déclaré de l'enregistrement — 64 caractères hexadécimaux.",
+            "Then one line per entry: the entry number, then": "Puis une ligne par entrée : le numéro de l'entrée, puis",
+            ", then the entry's stated hash, then": ", puis le hachage déclaré de l'entrée, puis",
+            ", then the entry's text.": ", puis le texte de l'entrée.",
+            "Spaces around the": "Les espaces autour des",
+            "separators may vary and blank lines are ignored. Hashes may be in capitals; they are read as lowercase. If a line cannot be read, the page says so and stops. It never guesses.": "séparateurs peuvent varier et les lignes vides sont ignorées. Les hachages peuvent être en majuscules ; ils sont lus en minuscules. Si une ligne ne peut pas être lue, la page le dit et s'arrête. Elle ne devine jamais.",
+            "At each entry position the page compares both the text and the stated hash of Copy A against Copy B. The copies differ at a position if the texts differ, or the texts agree but the hashes differ, or one copy has an entry there and the other has ended. The two anchors are compared as well.": "À chaque position, la page compare le texte et le hachage déclaré de Copy A avec ceux de Copy B. Les copies diffèrent à une position si les textes diffèrent, ou si les textes concordent mais que les hachages diffèrent, ou si une copie a une entrée là où l'autre s'est terminée. Les deux ancres sont aussi comparées.",
+            "Compare two copies": "Comparer deux copies",
+            "This page can show you where two copies part. It cannot tell you which copy is right.": "Cette page peut vous montrer où deux copies se séparent. Elle ne peut pas vous dire quelle copie est la bonne.",
+            "Load a pair:": "Chargez une paire :",
+            "Pair 1": "Paire 1",
+            "Pair 2": "Paire 2",
+            "Or paste two records of your own, in the same format, one in each field:": "Ou collez deux enregistrements à vous, dans le même format, un dans chaque champ :",
+            "Compare pasted records": "Comparer les enregistrements collés",
+            "The exercise": "L'exercice",
+            "Load Pair 1 and compare. Name the entry where the copies part.": "Chargez la Paire 1 et comparez. Nommez l'entrée où les copies se séparent.",
+            "Load Pair 2 and compare.": "Chargez la Paire 2 et comparez.",
+            "Notice what the finder never told you: which copy is right. Locating a disagreement and settling it are two different acts.": "Remarquez ce que l'outil ne vous a jamais dit : quelle copie est la bonne. Repérer un désaccord et le régler sont deux actes différents.",
+            "Two questions to answer in your own words:": "Deux questions auxquelles répondre avec vos propres mots :",
+            "What does comparing two records prove?": "Que prouve la comparaison de deux enregistrements ?",
+            "What does comparing two records": "Qu'est-ce que comparer deux enregistrements ne prouve",
+            "NOT": "PAS",
+            "prove?": "?",
+            "Stated hash": "Hachage déclaré",
+            "No entry here — Copy A has ended.": "Aucune entrée ici — Copy A s'est terminée.",
+            "No entry here — Copy B has ended.": "Aucune entrée ici — Copy B s'est terminée.",
+            "Copy A has ended — there is no entry at this position in Copy A.": "Copy A s'est terminée — il n'y a aucune entrée à cette position dans Copy A.",
+            "Copy B has ended — there is no entry at this position in Copy B.": "Copy B s'est terminée — il n'y a aucune entrée à cette position dans Copy B.",
+            "The texts differ at this entry.": "Les textes diffèrent à cette entrée.",
+            "The texts agree at this entry, but the stated hashes differ.": "Les textes concordent à cette entrée, mais les hachages déclarés diffèrent.",
+            "This position stands after the first divergence, so it is not known to be about the same history.": "Cette position se tient après la première divergence, donc on ne sait pas si elle parle de la même histoire.",
+            "The two copies agree at every entry — same texts, same stated hashes, same length.": "Les deux copies concordent à chaque entrée — mêmes textes, mêmes hachages déclarés, même longueur.",
+            "The copies part at the very first entry. Nothing before it is shared, because there is nothing before it.": "Les copies se séparent dès la toute première entrée. Rien avant elle n'est partagé, car il n'y a rien avant elle.",
+            "Copy failed — select the hash and copy it by hand.": "La copie a échoué — sélectionnez le hachage et copiez-le à la main."
+          },
+          patterns: [
+            [/^Pair 1 compared — Copy A: (\d+) entr(?:y|ies), Copy B: (\d+) entr(?:y|ies)\.$/, "Paire 1 comparée — Copy A : $1 entrées, Copy B : $2 entrées."],
+            [/^Pair 2 compared — Copy A: (\d+) entr(?:y|ies), Copy B: (\d+) entr(?:y|ies)\.$/, "Paire 2 comparée — Copy A : $1 entrées, Copy B : $2 entrées."],
+            [/^Pasted records compared — Copy A: (\d+) entr(?:y|ies), Copy B: (\d+) entr(?:y|ies)\.$/, "Enregistrements collés comparés — Copy A : $1 entrées, Copy B : $2 entrées."],
+            [/^Entries 1 to (\d+) agree\. Entry (\d+) is where the copies part; every entry after it stands in the shadow of the difference\.$/, "Les entrées 1 à $1 concordent. L'entrée $2 est là où les copies se séparent ; chaque entrée après elle se tient dans l'ombre de la différence."],
+            [/^Copy (A|B) — The first line could not be read\. It must be "anchor: " followed by the terminal hash \(64 hex characters\)\. Nothing was compared\.$/, "Copy $1 — La première ligne n'a pas pu être lue. Elle doit être \"anchor: \" suivi du hachage terminal (64 caractères hexadécimaux). Rien n'a été comparé."],
+            [/^Copy (A|B) — The anchor on the first line is not 64 hex characters\. Nothing was compared\.$/, "Copy $1 — L'ancre de la première ligne n'a pas 64 caractères hexadécimaux. Rien n'a été comparé."],
+            [/^Copy (A|B) — This line could not be read: "(.*)"\. Each entry line must be: entry number, " \| ", the entry's hash, " \| ", the entry's text\. Nothing was compared\.$/, "Copy $1 — Cette ligne n'a pas pu être lue : \"$2\". Chaque ligne d'entrée doit être : numéro d'entrée, \" | \", le hachage de l'entrée, \" | \", le texte de l'entrée. Rien n'a été comparé."],
+            [/^Copy (A|B) — This line could not be read: "(.*)"\. It does not start with an entry number\. Nothing was compared\.$/, "Copy $1 — Cette ligne n'a pas pu être lue : \"$2\". Elle ne commence pas par un numéro d'entrée. Rien n'a été comparé."],
+            [/^Copy (A|B) — Entry (\d+): the stated hash is not 64 hex characters\. Nothing was compared\.$/, "Copy $1 — Entrée $2 : le hachage déclaré n'a pas 64 caractères hexadécimaux. Rien n'a été comparé."],
+            [/^Copy (A|B) — Entry (\d+) has no text\. Nothing was compared\.$/, "Copy $1 — L'entrée $2 n'a pas de texte. Rien n'a été comparé."],
+            [/^Copy (A|B) — The record is empty\. Nothing was compared\.$/, "Copy $1 — L'enregistrement est vide. Rien n'a été comparé."],
+            [/^Copy (A|B) — The record has an anchor but no entries\. Nothing was compared\.$/, "Copy $1 — L'enregistrement a une ancre mais aucune entrée. Rien n'a été comparé."]
+          ]
+        },
+        it: {
+          strings: {
+            "Everything is computed on this device. Nothing is uploaded.": "Tutto viene calcolato su questo dispositivo. Non viene caricato nulla.",
+            "Two copies of one record stand side by side. This page walks them entry by entry and finds the first point where they differ. Everything before that point is agreement. Everything after it stands in the shadow of the difference, because once two copies part, their later entries are no longer known to be about the same history.": "Due copie di uno stesso record stanno una accanto all'altra. Questa pagina le percorre voce per voce e trova il primo punto in cui differiscono. Tutto ciò che sta prima di quel punto è accordo. Tutto ciò che segue sta all'ombra della differenza, perché una volta che due copie si separano, non si sa più se le loro voci successive riguardano la stessa storia.",
+            "The record format": "Il formato del record",
+            "A record is plain text, in this shape:": "Un record è testo semplice, in questa forma:",
+            "First line:": "Prima riga:",
+            "followed by the record's stated terminal hash — 64 hex characters.": "seguito dall'hash terminale dichiarato del record — 64 caratteri esadecimali.",
+            "Then one line per entry: the entry number, then": "Poi una riga per voce: il numero della voce, poi",
+            ", then the entry's stated hash, then": ", poi l'hash dichiarato della voce, poi",
+            ", then the entry's text.": ", poi il testo della voce.",
+            "Spaces around the": "Gli spazi intorno ai",
+            "separators may vary and blank lines are ignored. Hashes may be in capitals; they are read as lowercase. If a line cannot be read, the page says so and stops. It never guesses.": "separatori possono variare e le righe vuote vengono ignorate. Gli hash possono essere in maiuscolo; vengono letti in minuscolo. Se una riga non può essere letta, la pagina lo dice e si ferma. Non indovina mai.",
+            "At each entry position the page compares both the text and the stated hash of Copy A against Copy B. The copies differ at a position if the texts differ, or the texts agree but the hashes differ, or one copy has an entry there and the other has ended. The two anchors are compared as well.": "In ogni posizione la pagina confronta il testo e l'hash dichiarato di Copy A con Copy B. Le copie differiscono in una posizione se i testi differiscono, o se i testi concordano ma gli hash differiscono, o se una copia ha una voce lì e l'altra è terminata. Anche le due ancore vengono confrontate.",
+            "Compare two copies": "Confronta due copie",
+            "This page can show you where two copies part. It cannot tell you which copy is right.": "Questa pagina può mostrarti dove due copie si separano. Non può dirti quale copia è quella giusta.",
+            "Load a pair:": "Carica una coppia:",
+            "Pair 1": "Coppia 1",
+            "Pair 2": "Coppia 2",
+            "Or paste two records of your own, in the same format, one in each field:": "Oppure incolla due record tuoi, nello stesso formato, uno in ciascun campo:",
+            "Compare pasted records": "Confronta i record incollati",
+            "The exercise": "L'esercizio",
+            "Load Pair 1 and compare. Name the entry where the copies part.": "Carica la Coppia 1 e confronta. Nomina la voce in cui le copie si separano.",
+            "Load Pair 2 and compare.": "Carica la Coppia 2 e confronta.",
+            "Notice what the finder never told you: which copy is right. Locating a disagreement and settling it are two different acts.": "Nota ciò che lo strumento non ti ha mai detto: quale copia è quella giusta. Individuare un disaccordo e risolverlo sono due atti diversi.",
+            "Two questions to answer in your own words:": "Due domande a cui rispondere con parole tue:",
+            "What does comparing two records prove?": "Che cosa dimostra il confronto di due record?",
+            "What does comparing two records": "Che cosa",
+            "NOT": "NON",
+            "prove?": "dimostra il confronto di due record?",
+            "Stated hash": "Hash dichiarato",
+            "No entry here — Copy A has ended.": "Nessuna voce qui — Copy A è terminata.",
+            "No entry here — Copy B has ended.": "Nessuna voce qui — Copy B è terminata.",
+            "Copy A has ended — there is no entry at this position in Copy A.": "Copy A è terminata — in questa posizione non c'è nessuna voce in Copy A.",
+            "Copy B has ended — there is no entry at this position in Copy B.": "Copy B è terminata — in questa posizione non c'è nessuna voce in Copy B.",
+            "The texts differ at this entry.": "I testi differiscono in questa voce.",
+            "The texts agree at this entry, but the stated hashes differ.": "I testi concordano in questa voce, ma gli hash dichiarati differiscono.",
+            "This position stands after the first divergence, so it is not known to be about the same history.": "Questa posizione sta dopo la prima divergenza, quindi non si sa se riguarda la stessa storia.",
+            "The two copies agree at every entry — same texts, same stated hashes, same length.": "Le due copie concordano in ogni voce — stessi testi, stessi hash dichiarati, stessa lunghezza.",
+            "The copies part at the very first entry. Nothing before it is shared, because there is nothing before it.": "Le copie si separano già alla prima voce. Niente prima di essa è condiviso, perché prima di essa non c'è niente.",
+            "Copy failed — select the hash and copy it by hand.": "Copia non riuscita — seleziona l'hash e copialo a mano."
+          },
+          patterns: [
+            [/^Pair 1 compared — Copy A: (\d+) entr(?:y|ies), Copy B: (\d+) entr(?:y|ies)\.$/, "Coppia 1 confrontata — Copy A: $1 voci, Copy B: $2 voci."],
+            [/^Pair 2 compared — Copy A: (\d+) entr(?:y|ies), Copy B: (\d+) entr(?:y|ies)\.$/, "Coppia 2 confrontata — Copy A: $1 voci, Copy B: $2 voci."],
+            [/^Pasted records compared — Copy A: (\d+) entr(?:y|ies), Copy B: (\d+) entr(?:y|ies)\.$/, "Record incollati confrontati — Copy A: $1 voci, Copy B: $2 voci."],
+            [/^Entries 1 to (\d+) agree\. Entry (\d+) is where the copies part; every entry after it stands in the shadow of the difference\.$/, "Le voci da 1 a $1 concordano. La voce $2 è dove le copie si separano; ogni voce successiva sta all'ombra della differenza."],
+            [/^Copy (A|B) — The first line could not be read\. It must be "anchor: " followed by the terminal hash \(64 hex characters\)\. Nothing was compared\.$/, "Copy $1 — La prima riga non ha potuto essere letta. Deve essere \"anchor: \" seguito dall'hash terminale (64 caratteri esadecimali). Non è stato confrontato nulla."],
+            [/^Copy (A|B) — The anchor on the first line is not 64 hex characters\. Nothing was compared\.$/, "Copy $1 — L'ancora sulla prima riga non ha 64 caratteri esadecimali. Non è stato confrontato nulla."],
+            [/^Copy (A|B) — This line could not be read: "(.*)"\. Each entry line must be: entry number, " \| ", the entry's hash, " \| ", the entry's text\. Nothing was compared\.$/, "Copy $1 — Questa riga non ha potuto essere letta: \"$2\". Ogni riga di voce deve essere: numero della voce, \" | \", l'hash della voce, \" | \", il testo della voce. Non è stato confrontato nulla."],
+            [/^Copy (A|B) — This line could not be read: "(.*)"\. It does not start with an entry number\. Nothing was compared\.$/, "Copy $1 — Questa riga non ha potuto essere letta: \"$2\". Non inizia con un numero di voce. Non è stato confrontato nulla."],
+            [/^Copy (A|B) — Entry (\d+): the stated hash is not 64 hex characters\. Nothing was compared\.$/, "Copy $1 — Voce $2: l'hash dichiarato non ha 64 caratteri esadecimali. Non è stato confrontato nulla."],
+            [/^Copy (A|B) — Entry (\d+) has no text\. Nothing was compared\.$/, "Copy $1 — La voce $2 non ha testo. Non è stato confrontato nulla."],
+            [/^Copy (A|B) — The record is empty\. Nothing was compared\.$/, "Copy $1 — Il record è vuoto. Non è stato confrontato nulla."],
+            [/^Copy (A|B) — The record has an anchor but no entries\. Nothing was compared\.$/, "Copy $1 — Il record ha un'ancora ma nessuna voce. Non è stato confrontato nulla."]
+          ]
+        },
+        nl: {
+          strings: {
+            "Everything is computed on this device. Nothing is uploaded.": "Alles wordt op dit apparaat berekend. Er wordt niets geüpload.",
+            "Two copies of one record stand side by side. This page walks them entry by entry and finds the first point where they differ. Everything before that point is agreement. Everything after it stands in the shadow of the difference, because once two copies part, their later entries are no longer known to be about the same history.": "Twee kopieën van één record staan naast elkaar. Deze pagina loopt ze item voor item door en vindt het eerste punt waarop ze verschillen. Alles vóór dat punt is overeenstemming. Alles erna staat in de schaduw van het verschil, want zodra twee kopieën uiteengaan, is niet meer bekend of hun latere items over dezelfde geschiedenis gaan.",
+            "The record format": "Het recordformaat",
+            "A record is plain text, in this shape:": "Een record is gewone tekst, in deze vorm:",
+            "First line:": "Eerste regel:",
+            "followed by the record's stated terminal hash — 64 hex characters.": "gevolgd door de opgegeven eindhash van het record — 64 hexadecimale tekens.",
+            "Then one line per entry: the entry number, then": "Daarna één regel per item: het itemnummer, dan",
+            ", then the entry's stated hash, then": ", dan de opgegeven hash van het item, dan",
+            ", then the entry's text.": ", dan de tekst van het item.",
+            "Spaces around the": "De spaties rond de",
+            "separators may vary and blank lines are ignored. Hashes may be in capitals; they are read as lowercase. If a line cannot be read, the page says so and stops. It never guesses.": "scheidingstekens kunnen verschillen en lege regels worden genegeerd. Hashes kunnen in hoofdletters staan; ze worden als kleine letters gelezen. Als een regel niet gelezen kan worden, zegt de pagina dat en stopt. Ze raadt nooit.",
+            "At each entry position the page compares both the text and the stated hash of Copy A against Copy B. The copies differ at a position if the texts differ, or the texts agree but the hashes differ, or one copy has an entry there and the other has ended. The two anchors are compared as well.": "Op elke positie vergelijkt de pagina zowel de tekst als de opgegeven hash van Copy A met Copy B. De kopieën verschillen op een positie als de teksten verschillen, of als de teksten overeenkomen maar de hashes verschillen, of als de ene kopie daar een item heeft en de andere is geëindigd. Ook de twee ankers worden vergeleken.",
+            "Compare two copies": "Vergelijk twee kopieën",
+            "This page can show you where two copies part. It cannot tell you which copy is right.": "Deze pagina kan je laten zien waar twee kopieën uiteengaan. Ze kan je niet vertellen welke kopie de juiste is.",
+            "Load a pair:": "Laad een paar:",
+            "Pair 1": "Paar 1",
+            "Pair 2": "Paar 2",
+            "Or paste two records of your own, in the same format, one in each field:": "Of plak twee records van jezelf, in hetzelfde formaat, één in elk veld:",
+            "Compare pasted records": "Vergelijk geplakte records",
+            "The exercise": "De oefening",
+            "Load Pair 1 and compare. Name the entry where the copies part.": "Laad Paar 1 en vergelijk. Noem het item waar de kopieën uiteengaan.",
+            "Load Pair 2 and compare.": "Laad Paar 2 en vergelijk.",
+            "Notice what the finder never told you: which copy is right. Locating a disagreement and settling it are two different acts.": "Let op wat de zoeker je nooit heeft verteld: welke kopie de juiste is. Een meningsverschil vinden en het oplossen zijn twee verschillende handelingen.",
+            "Two questions to answer in your own words:": "Twee vragen om in je eigen woorden te beantwoorden:",
+            "What does comparing two records prove?": "Wat bewijst het vergelijken van twee records?",
+            "What does comparing two records": "Wat bewijst het vergelijken van twee records",
+            "NOT": "NIET",
+            "prove?": "?",
+            "Stated hash": "Opgegeven hash",
+            "No entry here — Copy A has ended.": "Hier geen item — Copy A is geëindigd.",
+            "No entry here — Copy B has ended.": "Hier geen item — Copy B is geëindigd.",
+            "Copy A has ended — there is no entry at this position in Copy A.": "Copy A is geëindigd — er is geen item op deze positie in Copy A.",
+            "Copy B has ended — there is no entry at this position in Copy B.": "Copy B is geëindigd — er is geen item op deze positie in Copy B.",
+            "The texts differ at this entry.": "De teksten verschillen bij dit item.",
+            "The texts agree at this entry, but the stated hashes differ.": "De teksten komen overeen bij dit item, maar de opgegeven hashes verschillen.",
+            "This position stands after the first divergence, so it is not known to be about the same history.": "Deze positie staat na het eerste verschil, dus het is niet bekend of ze over dezelfde geschiedenis gaat.",
+            "The two copies agree at every entry — same texts, same stated hashes, same length.": "De twee kopieën komen bij elk item overeen — dezelfde teksten, dezelfde opgegeven hashes, dezelfde lengte.",
+            "The copies part at the very first entry. Nothing before it is shared, because there is nothing before it.": "De kopieën gaan uiteen bij het allereerste item. Niets ervoor wordt gedeeld, omdat er niets voor is.",
+            "Copy failed — select the hash and copy it by hand.": "Kopiëren mislukt — selecteer de hash en kopieer hem met de hand."
+          },
+          patterns: [
+            [/^Pair 1 compared — Copy A: (\d+) entr(?:y|ies), Copy B: (\d+) entr(?:y|ies)\.$/, "Paar 1 vergeleken — Copy A: $1 items, Copy B: $2 items."],
+            [/^Pair 2 compared — Copy A: (\d+) entr(?:y|ies), Copy B: (\d+) entr(?:y|ies)\.$/, "Paar 2 vergeleken — Copy A: $1 items, Copy B: $2 items."],
+            [/^Pasted records compared — Copy A: (\d+) entr(?:y|ies), Copy B: (\d+) entr(?:y|ies)\.$/, "Geplakte records vergeleken — Copy A: $1 items, Copy B: $2 items."],
+            [/^Entries 1 to (\d+) agree\. Entry (\d+) is where the copies part; every entry after it stands in the shadow of the difference\.$/, "Items 1 tot $1 komen overeen. Item $2 is waar de kopieën uiteengaan; elk item daarna staat in de schaduw van het verschil."],
+            [/^Copy (A|B) — The first line could not be read\. It must be "anchor: " followed by the terminal hash \(64 hex characters\)\. Nothing was compared\.$/, "Copy $1 — De eerste regel kon niet worden gelezen. Die moet \"anchor: \" zijn, gevolgd door de eindhash (64 hexadecimale tekens). Er is niets vergeleken."],
+            [/^Copy (A|B) — The anchor on the first line is not 64 hex characters\. Nothing was compared\.$/, "Copy $1 — Het anker op de eerste regel is geen 64 hexadecimale tekens. Er is niets vergeleken."],
+            [/^Copy (A|B) — This line could not be read: "(.*)"\. Each entry line must be: entry number, " \| ", the entry's hash, " \| ", the entry's text\. Nothing was compared\.$/, "Copy $1 — Deze regel kon niet worden gelezen: \"$2\". Elke itemregel moet zijn: itemnummer, \" | \", de hash van het item, \" | \", de tekst van het item. Er is niets vergeleken."],
+            [/^Copy (A|B) — This line could not be read: "(.*)"\. It does not start with an entry number\. Nothing was compared\.$/, "Copy $1 — Deze regel kon niet worden gelezen: \"$2\". Ze begint niet met een itemnummer. Er is niets vergeleken."],
+            [/^Copy (A|B) — Entry (\d+): the stated hash is not 64 hex characters\. Nothing was compared\.$/, "Copy $1 — Item $2: de opgegeven hash is geen 64 hexadecimale tekens. Er is niets vergeleken."],
+            [/^Copy (A|B) — Entry (\d+) has no text\. Nothing was compared\.$/, "Copy $1 — Item $2 heeft geen tekst. Er is niets vergeleken."],
+            [/^Copy (A|B) — The record is empty\. Nothing was compared\.$/, "Copy $1 — Het record is leeg. Er is niets vergeleken."],
+            [/^Copy (A|B) — The record has an anchor but no entries\. Nothing was compared\.$/, "Copy $1 — Het record heeft een anker maar geen items. Er is niets vergeleken."]
+          ]
+        },
+        ja: {
+          strings: {
+            "Everything is computed on this device. Nothing is uploaded.": "すべてこのデバイス上で計算されます。何もアップロードされません。",
+            "Two copies of one record stand side by side. This page walks them entry by entry and finds the first point where they differ. Everything before that point is agreement. Everything after it stands in the shadow of the difference, because once two copies part, their later entries are no longer known to be about the same history.": "1つの記録の2つのコピーが並んでいます。このページはそれらをエントリごとにたどり、最初に食い違う地点を見つけます。その地点より前はすべて一致です。その地点より後は違いの影の中にあります。2つのコピーが分かれてしまうと、それ以降のエントリが同じ履歴についてのものかどうか分からなくなるからです。",
+            "The record format": "記録の形式",
+            "A record is plain text, in this shape:": "記録はプレーンテキストで、次の形をしています：",
+            "First line:": "1行目：",
+            "followed by the record's stated terminal hash — 64 hex characters.": "その後に記録の記載された末端ハッシュ（16進数64文字）が続きます。",
+            "Then one line per entry: the entry number, then": "次に、エントリごとに1行：エントリ番号、続いて",
+            ", then the entry's stated hash, then": "、続いてエントリの記載されたハッシュ、続いて",
+            ", then the entry's text.": "、続いてエントリのテキスト。",
+            "Spaces around the": "記号の前後の空白は",
+            "separators may vary and blank lines are ignored. Hashes may be in capitals; they are read as lowercase. If a line cannot be read, the page says so and stops. It never guesses.": "変わってもよく、空行は無視されます。ハッシュは大文字でもよく、小文字として読み取られます。読めない行があると、ページはそう伝えて停止します。推測は決してしません。",
+            "At each entry position the page compares both the text and the stated hash of Copy A against Copy B. The copies differ at a position if the texts differ, or the texts agree but the hashes differ, or one copy has an entry there and the other has ended. The two anchors are compared as well.": "各エントリの位置で、ページは Copy A のテキストと記載されたハッシュの両方を Copy B と比べます。テキストが違う場合、テキストは一致してもハッシュが違う場合、または一方のコピーにはそこにエントリがあり、もう一方が終わっている場合、その位置でコピーは食い違います。2つのアンカーも比べられます。",
+            "Compare two copies": "2つのコピーを比べる",
+            "This page can show you where two copies part. It cannot tell you which copy is right.": "このページは2つのコピーがどこで分かれるかを示すことができます。どちらのコピーが正しいかは教えてくれません。",
+            "Load a pair:": "ペアを読み込む：",
+            "Pair 1": "ペア 1",
+            "Pair 2": "ペア 2",
+            "Or paste two records of your own, in the same format, one in each field:": "または、自分の記録を2つ、同じ形式で、各フィールドに1つずつ貼り付けてください：",
+            "Compare pasted records": "貼り付けた記録を比べる",
+            "The exercise": "演習",
+            "Load Pair 1 and compare. Name the entry where the copies part.": "ペア 1 を読み込んで比べてください。コピーが分かれるエントリを挙げてください。",
+            "Load Pair 2 and compare.": "ペア 2 を読み込んで比べてください。",
+            "Notice what the finder never told you: which copy is right. Locating a disagreement and settling it are two different acts.": "この探索ツールが決して教えてくれなかったことに気づいてください：どちらのコピーが正しいかです。食い違いを見つけることと、それを解決することは、別の行為です。",
+            "Two questions to answer in your own words:": "自分の言葉で答える2つの質問：",
+            "What does comparing two records prove?": "2つの記録を比べることで何が証明されますか？",
+            "What does comparing two records": "2つの記録を比べることで",
+            "NOT": "証明できない",
+            "prove?": "ことは何ですか？",
+            "Stated hash": "記載されたハッシュ",
+            "No entry here — Copy A has ended.": "ここにエントリはありません — Copy A は終わっています。",
+            "No entry here — Copy B has ended.": "ここにエントリはありません — Copy B は終わっています。",
+            "Copy A has ended — there is no entry at this position in Copy A.": "Copy A は終わっています — この位置に Copy A のエントリはありません。",
+            "Copy B has ended — there is no entry at this position in Copy B.": "Copy B は終わっています — この位置に Copy B のエントリはありません。",
+            "The texts differ at this entry.": "このエントリではテキストが違います。",
+            "The texts agree at this entry, but the stated hashes differ.": "このエントリではテキストは一致していますが、記載されたハッシュが違います。",
+            "This position stands after the first divergence, so it is not known to be about the same history.": "この位置は最初の食い違いの後にあるため、同じ履歴についてのものかどうか分かりません。",
+            "The two copies agree at every entry — same texts, same stated hashes, same length.": "2つのコピーはすべてのエントリで一致しています — 同じテキスト、同じ記載されたハッシュ、同じ長さです。",
+            "The copies part at the very first entry. Nothing before it is shared, because there is nothing before it.": "コピーは最初のエントリで分かれます。その前には共有されるものは何もありません。その前には何も存在しないからです。",
+            "Copy failed — select the hash and copy it by hand.": "コピーに失敗しました — ハッシュを選択して手動でコピーしてください。"
+          },
+          patterns: [
+            [/^Pair 1 compared — Copy A: (\d+) entr(?:y|ies), Copy B: (\d+) entr(?:y|ies)\.$/, "ペア 1 を比べました — Copy A：$1 件のエントリ、Copy B：$2 件のエントリ。"],
+            [/^Pair 2 compared — Copy A: (\d+) entr(?:y|ies), Copy B: (\d+) entr(?:y|ies)\.$/, "ペア 2 を比べました — Copy A：$1 件のエントリ、Copy B：$2 件のエントリ。"],
+            [/^Pasted records compared — Copy A: (\d+) entr(?:y|ies), Copy B: (\d+) entr(?:y|ies)\.$/, "貼り付けた記録を比べました — Copy A：$1 件のエントリ、Copy B：$2 件のエントリ。"],
+            [/^Entries 1 to (\d+) agree\. Entry (\d+) is where the copies part; every entry after it stands in the shadow of the difference\.$/, "エントリ 1 から $1 までは一致しています。エントリ $2 でコピーが分かれます；それ以降のすべてのエントリは違いの影の中にあります。"],
+            [/^Copy (A|B) — The first line could not be read\. It must be "anchor: " followed by the terminal hash \(64 hex characters\)\. Nothing was compared\.$/, "Copy $1 — 1行目を読めませんでした。\"anchor: \" の後に末端ハッシュ（16進数64文字）が続く形でなければなりません。何も比べられませんでした。"],
+            [/^Copy (A|B) — The anchor on the first line is not 64 hex characters\. Nothing was compared\.$/, "Copy $1 — 1行目のアンカーは16進数64文字ではありません。何も比べられませんでした。"],
+            [/^Copy (A|B) — This line could not be read: "(.*)"\. Each entry line must be: entry number, " \| ", the entry's hash, " \| ", the entry's text\. Nothing was compared\.$/, "Copy $1 — この行を読めませんでした：\"$2\"。各エントリ行は、エントリ番号、\" | \"、エントリのハッシュ、\" | \"、エントリのテキスト、の形でなければなりません。何も比べられませんでした。"],
+            [/^Copy (A|B) — This line could not be read: "(.*)"\. It does not start with an entry number\. Nothing was compared\.$/, "Copy $1 — この行を読めませんでした：\"$2\"。エントリ番号で始まっていません。何も比べられませんでした。"],
+            [/^Copy (A|B) — Entry (\d+): the stated hash is not 64 hex characters\. Nothing was compared\.$/, "Copy $1 — エントリ $2：記載されたハッシュは16進数64文字ではありません。何も比べられませんでした。"],
+            [/^Copy (A|B) — Entry (\d+) has no text\. Nothing was compared\.$/, "Copy $1 — エントリ $2 にはテキストがありません。何も比べられませんでした。"],
+            [/^Copy (A|B) — The record is empty\. Nothing was compared\.$/, "Copy $1 — 記録は空です。何も比べられませんでした。"],
+            [/^Copy (A|B) — The record has an anchor but no entries\. Nothing was compared\.$/, "Copy $1 — 記録にはアンカーはありますが、エントリがありません。何も比べられませんでした。"]
+          ]
+        }
+      };
+    </script>
+    <script src="/i18n.js?v=5"></script>
+  <script src="/kv-build.js?v=1"></script>
+</body>
+</html>

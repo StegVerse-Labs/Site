@@ -1,0 +1,253 @@
+{
+ "page": "stegarchitecture",
+ "title": "The StegArchitecture",
+ "form": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "1. What does it prove?",
+   "mr": "1. Te kay siddha karate?",
+   "es": "1. ¿Qué demuestra?",
+   "fr": "1. Qu'est-ce que cela prouve ?",
+   "it": "1. Cosa dimostra?",
+   "nl": "1. Wat bewijst het?",
+   "ja": "1. それは何を証明しますか？"
+  },
+  {
+   "en": "2. What does it not prove?",
+   "mr": "2. Te kay siddha karat NAHI?",
+   "es": "2. ¿Qué no demuestra?",
+   "fr": "2. Qu'est-ce que cela ne prouve pas ?",
+   "it": "2. Cosa non dimostra?",
+   "nl": "2. Wat bewijst het niet?",
+   "ja": "2. それは何を証明しませんか？"
+  },
+  {
+   "en": "A StegApp is the application instance: the face an act needs, in the form the act needs it. The page you are reading is one. An app is not a program sitting installed somewhere; it is the shape a crossing takes when a person or a machine arrives to perform it, and it is gone when they leave. Its record of the act remains; the face does not have to.",
+   "mr": "StegApp mhanje application instance: ekhadya krutila have asalele chehra, krutila have asalelya roopat. Tumhi vachat asalela ha pan tyapaiki ek aahe. App mhanje kuthetari install karun baslela program nahi; to mhanje ekhadi vyakti kinva machine kruti karayla yete tevha ti crossing jo aakar gheto to aakar aahe, ani te gelayavar tohi jaato. Kruticha tyacha record rahato; chehryala rahaychi garaj nahi.",
+   "es": "Una StegApp es la instancia de aplicación: la cara que un acto necesita, en la forma en que el acto la necesita. La página que estás leyendo es una. Una app no es un programa instalado en algún lugar; es la forma que toma un cruce cuando una persona o una máquina llega a realizarlo, y desaparece cuando se va. Su registro del acto permanece; la cara no tiene por qué hacerlo.",
+   "fr": "Une StegApp est l'instance d'application : le visage dont un acte a besoin, sous la forme dont l'acte a besoin. La page que tu lis en est une. Une application n'est pas un programme installé quelque part ; c'est la forme que prend un croisement quand une personne ou une machine arrive pour l'accomplir, et elle a disparu quand ils repartent. Son registre de l'acte demeure ; le visage, lui, n'a pas à demeurer.",
+   "it": "Una StegApp è l'istanza applicazione: la faccia di cui un atto ha bisogno, nella forma in cui l'atto ne ha bisogno. La pagina che stai leggendo è una di queste. Un'app non è un programma seduto installato da qualche parte; è la forma che un attraversamento assume quando una persona o una macchina arriva per compierlo, ed è sparita quando se ne vanno. La sua registrazione dell'atto resta; la faccia non è tenuta a restare.",
+   "nl": "Een StegApp is de applicatie-instantie: het gezicht dat een handeling nodig heeft, in de vorm waarin de handeling het nodig heeft. De pagina die je nu leest is er een. Een app is geen programma dat ergens geïnstalleerd staat; het is de vorm die een oversteek aanneemt wanneer een persoon of een machine arriveert om hem uit te voeren, en hij is weg zodra ze vertrekken. Zijn record van de handeling blijft; het gezicht hoeft dat niet.",
+   "ja": "StegAppはアプリケーションのインスタンスです。ある行為が必要とする顔を、その行為が必要とする形式で提供します。あなたが今読んでいるこのページが、その一つです。アプリとは、どこかにインストールされて座っているプログラムではありません。それは、人またはマシンがそれを実行するために到着したときに、一つの crossing（渡り）が取る形であり、彼らが去れば消えます。その行為の記録は残ります。顔が残る必要はありません。"
+  },
+  {
+   "en": "A StegBrowser is the browser instance: the presenting face of the record. A browser presents records; it holds none. It is born when an act opens it, and it is gone when the act closes it, but its tabs are state that survives the closing, because the tab record persists while the browser does not. A navigation is a governed crossing, asked unconditionally and admitted or held at the door. And a browser stands only as what it presents stands: when the record it shows replays clean, it stands; when the record breaks, so does it.",
+   "mr": "StegBrowser mhanje browser instance: record sadar karnara chehra. Browser records sadar karato; to kahihi dharun thevat nahi. Ekhadi kruti tyala ughadate tevha to janmala yeto ani kruti tyala band karte tevha to jaato, pan tyache tabs mhanje band zalyavarhi tikanari sthiti aahe, karan tab record tikate, browser tikat nahi. Navigation mhanje ek governed crossing aahe, bina-at vicharlele ani daravar swikarlele kinva thambavlele. Ani browser ubha rahato fakt to je sadar karato te ubhe asel tarach: to dakhavato to record swachha replay hoto tevha to ubha rahato; record modala tevha tohi modto.",
+   "es": "Un StegBrowser es la instancia de navegador: la cara que presenta el registro. Un navegador presenta registros; no guarda ninguno. Nace cuando un acto lo abre, y desaparece cuando el acto lo cierra, pero sus pestañas son un estado que sobrevive al cierre, porque el registro de la pestaña persiste mientras el navegador no. Una navegación es un cruce gobernado, pedido sin condiciones y admitido o retenido en la puerta. Y un navegador se sostiene solo en la medida en que se sostiene lo que presenta: cuando el registro que muestra se reproduce limpio, se sostiene; cuando el registro se rompe, él también se rompe.",
+   "fr": "Un StegBrowser est l'instance de navigateur : le visage qui présente le registre. Un navigateur présente des registres ; il n'en détient aucun. Il naît quand un acte l'ouvre, et il a disparu quand l'acte le ferme, mais ses onglets sont un état qui survit à la fermeture, parce que le registre de l'onglet persiste alors que le navigateur, lui, ne persiste pas. Une navigation est un croisement gouverné, demandé sans condition et admis ou retenu à la porte. Et un navigateur ne tient que dans la mesure où tient ce qu'il présente : quand le registre qu'il montre se rejoue sans faute, il tient ; quand le registre se brise, il se brise aussi.",
+   "it": "Uno StegBrowser è l'istanza browser: la faccia che presenta il registro. Un browser presenta registri; non ne detiene nessuno. Nasce quando un atto lo apre, ed è sparito quando l'atto lo chiude, ma le sue schede sono uno stato che sopravvive alla chiusura, perché il registro della scheda persiste mentre il browser no. Una navigazione è un attraversamento governato, chiesto senza condizioni e ammesso o trattenuto alla porta. E un browser resta in piedi solo quanto resta in piedi ciò che presenta: quando il registro che mostra si riproduce pulito, resta in piedi; quando il registro si rompe, si rompe anche lui.",
+   "nl": "Een StegBrowser is de browser-instantie: het gezicht dat het record presenteert. Een browser presenteert records; hij bewaart er geen. Hij wordt geboren wanneer een handeling hem opent, en hij is weg wanneer de handeling hem sluit, maar zijn tabbladen zijn een staat die het sluiten overleeft, omdat het tabblad-record blijft bestaan terwijl de browser dat niet doet. Een navigatie is een bestuurde oversteek, onvoorwaardelijk gevraagd en aan de deur toegelaten of tegengehouden. En een browser blijft alleen staan voor zover staat wat hij presenteert: wanneer het record dat hij toont schoon herspeelt, blijft hij staan; wanneer het record breekt, breekt hij ook.",
+   "ja": "StegBrowserはブラウザのインスタンスです。記録を提示する顔です。ブラウザは記録を提示しますが、何も保持しません。それは、ある行為がそれを開いたときに生まれ、その行為がそれを閉じれば消えます。しかし、そのタブは閉じた後も存続する状態です。タブの記録は存続しますが、ブラウザそのものは存続しないからです。ナビゲーションは統治されたcrossing（渡り）であり、無条件に求められ、扉のところで認められるか、留め置かれます。そしてブラウザは、それが提示するものが存続する限りにおいてのみ存続します。それが示す記録がきれいに再生されれば存続し、記録が壊れれば、ブラウザも壊れます。"
+  },
+  {
+   "en": "A StegCloud is the cloud instance: capacity across the network when one act needs more than one node, or more reach than a single point of presence holds. It is not a place the system lives. It is the network's own depth, called into an act and released when the act completes. The record of what the capacity did is what persists.",
+   "mr": "StegCloud mhanje cloud instance: jevha ekhadya krutila ek node peksha jaast, kinva ekach upasthiti bindu kade asel tyapeksha jaast pohach lagate tevha network varchi kshamata. Ti mhanje system jithe rahate ashi jaga nahi. Ti mhanje network chi swatachi kholi, ekhadya krutimadhye bolavleli ani kruti purn zalyavar sodun dileli. Tya kshamatene je kele tyacha record hech tikate.",
+   "es": "Una StegCloud es la instancia de nube: capacidad a través de la red cuando un acto necesita más de un nodo, o más alcance del que tiene un solo punto de presencia. No es un lugar donde vive el sistema. Es la profundidad de la propia red, llamada a un acto y liberada cuando el acto se completa. El registro de lo que hizo la capacidad es lo que persiste.",
+   "fr": "Un StegCloud est l'instance de nuage : de la capacité à travers le réseau quand un acte a besoin de plus d'un nœud, ou de plus de portée qu'un seul point de présence ne détient. Ce n'est pas un endroit où le système vit. C'est la profondeur propre du réseau, appelée dans un acte et relâchée quand l'acte s'achève. Le registre de ce que la capacité a fait est ce qui persiste.",
+   "it": "Uno StegCloud è l'istanza cloud: capacità attraverso la rete quando un atto ha bisogno di più di un nodo, o di più portata di quanta ne detenga un singolo punto di presenza. Non è un luogo in cui il sistema vive. È la profondità stessa della rete, chiamata dentro un atto e rilasciata quando l'atto si completa. Il registro di ciò che la capacità ha fatto è ciò che persiste.",
+   "nl": "Een StegCloud is de cloud-instantie: capaciteit over het netwerk wanneer één handeling meer nodig heeft dan één node, of meer bereik dan één enkel aanwezigheidspunt heeft. Het is geen plek waar het systeem woont. Het is de eigen diepte van het netwerk, in een handeling geroepen en weer losgelaten zodra de handeling voltooid is. Het record van wat de capaciteit deed, is wat blijft bestaan.",
+   "ja": "StegCloudはクラウドのインスタンスです。一つの行為が複数のノードを必要とするとき、あるいは一つの存在点が持つ到達範囲を超える広がりを必要とするときに、ネットワーク全体にわたって提供される容量です。それはシステムが住む場所ではありません。それはネットワーク自体の奥行きであり、一つの行為へと呼び込まれ、行為が完了すると解放されます。存続するのは、その容量が行ったことの記録です。"
+  },
+  {
+   "en": "A StegNode is the node instance: a point of presence on the network that stands up to hold an act, receive what crosses to it, and bind the act to the record. A visit, a submission, a validation, each is received by a node. When no act calls, no node needs to stand for it. The node is the enablement of state transitions by vicinity: what is near the act, at the moment of the act.",
+   "mr": "StegNode mhanje node instance: network varil upasthiticha ek bindu, jo ekhadi kruti dharun thevayla, tyachyakade yenare swikarayla, ani krutila record shi jodayla ubha rahato. Ek bhet, ek sadarikaran, ek padtalni, pratyek ekhadya node kadun swikarle jate. Jevha konatihi kruti bolvat nahi, tevha konatyahi node la tyasathi ubhe rahaychi garaj nasate. Node mhanje javalikyane state transitions shakya karane: krutichya kshani, krutichya javal je asate te.",
+   "es": "Un StegNode es la instancia de nodo: un punto de presencia en la red que se levanta para sostener un acto, recibir lo que cruza hacia él y vincular el acto al registro. Una visita, un envío, una validación, cada uno lo recibe un nodo. Cuando ningún acto llama, ningún nodo necesita estar presente para él. El nodo es lo que hace posibles las transiciones de estado por cercanía: lo que está cerca del acto, en el momento del acto.",
+   "fr": "Un StegNode est l'instance de nœud : un point de présence sur le réseau qui se lève pour tenir un acte, recevoir ce qui le traverse, et lier l'acte au registre. Une visite, une soumission, une validation, chacune est reçue par un nœud. Quand aucun acte n'appelle, aucun nœud n'a besoin de se tenir pour lui. Le nœud rend possibles les transitions d'état par la proximité : ce qui est près de l'acte, au moment de l'acte.",
+   "it": "Uno StegNode è l'istanza nodo: un punto di presenza sulla rete che si alza per ospitare un atto, ricevere ciò che lo attraversa e legare l'atto al registro. Una visita, un invio, una validazione: ognuno viene ricevuto da un nodo. Quando nessun atto chiama, nessun nodo deve restare in piedi per lui. Il nodo è l'abilitazione delle transizioni di stato per vicinanza: ciò che è vicino all'atto, nel momento dell'atto.",
+   "nl": "Een StegNode is de node-instantie: een aanwezigheidspunt op het netwerk dat opstaat om een handeling vast te houden, te ontvangen wat er naartoe oversteekt, en de handeling aan het record te binden. Een bezoek, een inzending, een validatie, elk wordt ontvangen door een node. Wanneer er geen handeling roept, hoeft er ook geen node voor te staan. De node is het mogelijk maken van staatsovergangen door nabijheid: wat dicht bij de handeling is, op het moment van de handeling.",
+   "ja": "StegNodeはノードのインスタンスです。ネットワーク上の存在点であり、立ち上がって一つの行為を受け止め、そこへ渡ってくるものを受け取り、その行為を記録に結びつけます。訪問、提出、検証は、いずれもノードが受け取ります。どの行為も呼んでいなければ、そのためにノードが立っている必要はありません。ノードとは、近さによって状態遷移を可能にするものです。行為の瞬間に、行為の近くにあるものです。"
+  },
+  {
+   "en": "A StegNetwork is the network instance: the one intended dependency, the thing that connects the nodes, and still not a residence. A path is born for a crossing and dies at its receipt; no path persists between crossings. Path state, including degradation, is a derivation at query time, never a state the network holds: a loss is localized on a named segment, work downstream of it reads SHADOWED, and the shadow lifts only for work after the segment replays clean. Transit is a governed crossing. And the network stands only as the records of what it carried stand.",
+   "mr": "StegNetwork mhanje network instance: ekmev hetupurvak avalambitva, nodes na jodnari gosht, ani tarihi nivas nahi. Ek path ekhadya crossing sathi janmala yeto ani tyachya receipt var marto; crossings chya darmyan konatahi path tikat nahi. Path sthiti, degradation sahit, mhanje vicharlyachya veli keleli derivation aahe, network ne dharun thevleli sthiti kadhich nahi: ek loss ekhadya navachya segment var localized hoto, tyachya khalchya bajukadil kaam SHADOWED vachale jate, ani segment swachha replay zalyavar honarya kamasathich savli uthate. Transit mhanje ek governed crossing aahe. Ani network ubha rahato fakt tyane je vahile tyache records ubhe astil tarach.",
+   "es": "Una StegNetwork es la instancia de red: la única dependencia buscada, lo que conecta los nodos, y aun así no es una residencia. Un camino nace para un cruce y muere en su recibo; ningún camino persiste entre un cruce y otro. El estado del camino, incluida la degradación, es una derivación en el momento de consultar, nunca un estado que la red guarde: una pérdida se localiza en un segmento nombrado, el trabajo aguas abajo de ella se lee SHADOWED, y la sombra se levanta solo para el trabajo que viene después de que el segmento se reproduzca limpio. El tránsito es un cruce gobernado. Y la red se sostiene solo en la medida en que se sostienen los registros de lo que transportó.",
+   "fr": "Un StegNetwork est l'instance de réseau : la seule dépendance visée, ce qui relie les nœuds, et pourtant pas une résidence. Un chemin naît pour un croisement et meurt à son reçu ; aucun chemin ne persiste entre les croisements. L'état du chemin, y compris la dégradation, est une dérivation au moment de la requête, jamais un état que le réseau détient : une perte se localise sur un segment nommé, le travail en aval d'elle se lit SHADOWED, et l'ombre ne se lève que pour le travail qui vient après que le segment se rejoue sans faute. Le transit est un croisement gouverné. Et le réseau ne tient que dans la mesure où tiennent les registres de ce qu'il a transporté.",
+   "it": "Uno StegNetwork è l'istanza rete: l'unica dipendenza voluta, ciò che collega i nodi, e tuttavia non una residenza. Un percorso nasce per un attraversamento e muore alla sua ricevuta; nessun percorso persiste tra un attraversamento e l'altro. Lo stato del percorso, degrado incluso, è una derivazione al momento della richiesta, mai uno stato che la rete detiene: una perdita si localizza su un segmento nominato, il lavoro a valle di essa si legge SHADOWED, e l'ombra si solleva solo per il lavoro che viene dopo che il segmento si è riprodotto pulito. Il transito è un attraversamento governato. E la rete resta in piedi solo quanto restano in piedi i registri di ciò che ha trasportato.",
+   "nl": "Een StegNetwork is de netwerkinstantie: de enige bedoelde afhankelijkheid, dat wat de nodes verbindt, en toch geen verblijfplaats. Een pad wordt geboren voor een crossing en sterft bij zijn receipt; geen pad blijft bestaan tussen crossings in. De staat van het pad, degradatie inbegrepen, is een afleiding op het moment van bevragen, nooit een staat die het netwerk vasthoudt: een verlies wordt gelokaliseerd op een benoemd segment, werk stroomafwaarts daarvan leest SHADOWED, en de schaduw heft alleen op voor werk nadat het segment schoon heeft herspeeld. Transit is een governed crossing. En het netwerk blijft alleen staan voor zover de records van wat het heeft vervoerd blijven staan.",
+   "ja": "StegNetworkはネットワークのインスタンスです。意図された唯一の依存であり、ノード同士を結ぶものでありながら、住処ではありません。パスは一つのcrossingのために生まれ、そのレシートで消えます。crossingとcrossingのあいだに存続するパスはありません。劣化を含むパスの状態は、問い合わせ時の導出であり、ネットワークが保持する状態ではありません。損失は名前のあるセグメント上に局所化され、その下流の作業はSHADOWEDと読まれ、その影が解けるのは、そのセグメントがクリーンにリプレイされた後の作業についてだけです。transitはgovernanceの下にあるcrossingです。そしてネットワークが存続するのは、それが運んだものの記録が存続する限りにおいてだけです。"
+  },
+  {
+   "en": "A StegVM is the machine instance: compute, projected where the act requires it. Work that needs a machine gets one for exactly the work's duration, a full machine in behavior, whose acts are receipted like any other party's. The machine is a projection; the receipts are not. What the VM did stands in the record after the VM itself is gone.",
+   "mr": "StegVM mhanje machine instance: compute, jithe krutila garaj asel tithe project kelele. Jyala machine chi garaj aahe asha kamala, kamachya kalavadhisathi nemke ek machine milate, vartanat purn machine, jichya kruti itar konatyahi pakshachya krutipramanech receipted asatat. Machine he ek projection aahe; pavatya nahi. VM ne je kele te, VM swatah gelayavarhi, record madhe ubhe asate.",
+   "es": "Una StegVM es la instancia de máquina: cómputo, proyectado donde el acto lo requiere. El trabajo que necesita una máquina recibe una por exactamente la duración del trabajo, una máquina completa en su comportamiento, cuyos actos quedan registrados con recibo como los de cualquier otra parte. La máquina es una proyección; los recibos no. Lo que hizo la VM permanece en el registro después de que la VM misma ya no está.",
+   "fr": "Un StegVM est l'instance de machine : du calcul, projeté là où l'acte l'exige. Un travail qui a besoin d'une machine en reçoit une pour exactement la durée du travail, une machine complète dans son comportement, dont les actes donnent lieu à des reçus comme ceux de toute autre partie. La machine est une projection ; les reçus ne le sont pas. Ce que la VM a fait se tient dans le registre après que la VM elle-même a disparu.",
+   "it": "Una StegVM è l'istanza macchina: potenza di calcolo, proiettata dove l'atto la richiede. Un lavoro che ha bisogno di una macchina ne ottiene una per l'esatta durata del lavoro, una macchina completa nel comportamento, i cui atti ricevono una ricevuta come quelli di qualsiasi altra parte. La macchina è una proiezione; le ricevute no. Ciò che la VM ha fatto resta nel registro dopo che la VM stessa è sparita.",
+   "nl": "Een StegVM is de machine-instantie: rekenkracht, geprojecteerd waar de handeling die vereist. Werk dat een machine nodig heeft, krijgt er een voor precies de duur van het werk, een volledige machine in gedrag, waarvan de handelingen worden vastgelegd zoals die van elke andere partij. De machine is een projectie; de receipts zijn dat niet. Wat de VM deed, blijft in het record staan nadat de VM zelf weg is.",
+   "ja": "StegVMはマシンのインスタンスです。行為がそれを必要とする場所に投影される計算能力です。マシンを必要とする作業は、その作業の期間ちょうどだけマシンを得ます。振る舞いにおいて完全な一台のマシンであり、その行為は他のどの当事者のものとも同じようにレシートに記録されます。マシンは投影ですが、レシートは投影ではありません。VMが行ったことは、VMそのものが消えた後も記録の中に残ります。"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "Every form obeys the same law. Born by the act that needs it, no traditional runtime. State recognized by relative change, read at query time. Governance on transitions, after input, never on input. Standing by evidence and receipts, never by anyone's say-so. Between acts, nothing needs to exist except the record and the names. That is the whole architecture: a record that stands, names that stand, and forms that exist exactly when called.",
+   "mr": "Pratyek roop ekach kaydyache palan karate. Garaj asalelya krutinich janmala alele, paramparik runtime nahi. Sthiti sapeksh badalane olakhleli, vicharlyavar vachleli. Governance transitions var, input nanatar, input var kadhich nahi. Purava ani pavatyanchya aadharane ubhe, konachya sangnyavar kadhich nahi. Krutinchya darmyan, record ani navanshivay kashalachi astitvat asaychi garaj nahi. Hech sampurn architecture aahe: ubha rahanara record, ubhi rahanari nave, ani nemke bolavlyavar astitvat yenari roope.",
+   "es": "Toda forma obedece la misma ley. Nacida del acto que la necesita, sin entorno de ejecución tradicional. El estado se reconoce por el cambio relativo, leído en el momento de consultar. Gobernanza sobre las transiciones, después de la entrada, nunca sobre la entrada. La permanencia se sostiene con evidencia y recibos, nunca con la palabra de nadie. Entre un acto y otro, nada necesita existir excepto el registro y los nombres. Esa es toda la arquitectura: un registro que permanece, nombres que permanecen, y formas que existen exactamente cuando se las llama.",
+   "fr": "Chaque forme obéit à la même loi. Née de l'acte qui en a besoin, aucun environnement d'exécution traditionnel. L'état reconnu par le changement relatif, lu au moment de la requête. La gouvernance sur les transitions, après l'entrée, jamais sur l'entrée. Ce qui tient, c'est par les preuves et les reçus, jamais par la parole de qui que ce soit. Entre les actes, rien n'a besoin d'exister, sauf le registre et les noms. C'est toute l'architecture : un registre qui tient, des noms qui tiennent, et des formes qui existent exactement quand on les appelle.",
+   "it": "Ogni forma obbedisce alla stessa legge. Nata dall'atto che ne ha bisogno, nessun runtime tradizionale. Stato riconosciuto dal cambiamento relativo, letto al momento della richiesta. Governance sulle transizioni, dopo l'input, mai sull'input. In piedi per prove e ricevute, mai per la parola di qualcuno. Tra un atto e l'altro, non deve esistere nient'altro che il registro e i nomi. Questa è l'intera architettura: un registro che resta, nomi che restano, e forme che esistono esattamente quando vengono chiamate.",
+   "nl": "Elke vorm gehoorzaamt aan dezelfde wet. Geboren door de handeling die hem nodig heeft, geen traditionele runtime. Staat herkend door relatieve verandering, gelezen op het moment van bevragen. Governance op overgangen, na input, nooit op input. Staande op bewijs en receipts, nooit op iemands woord alleen. Tussen handelingen in hoeft er niets te bestaan behalve het record en de namen. Dat is de hele architectuur: een record dat blijft staan, namen die blijven staan, en vormen die precies bestaan wanneer ze worden geroepen.",
+   "ja": "すべての形式は同じ法に従います。それを必要とする行為によって生まれ、従来型のランタイムはありません。状態は相対的な変化によって認識され、問い合わせ時に読まれます。governanceは遷移に対して働き、入力の後であり、入力そのものに対しては決して働きません。存続は証拠とレシートによって決まり、誰かの言い分によっては決して決まりません。行為と行為のあいだには、記録と名前以外、何も存在する必要はありません。それがこのアーキテクチャのすべてです。存続する記録、存続する名前、そして、呼ばれたときにちょうど存在する形式です。"
+  },
+  {
+   "en": "One thing your visit cannot show you from outside is which of the deeper forms, a VM, the cloud, stood behind your act, or whether any did. The outside of the architecture shows the name resolving and the record standing. The inside is graded from the record, not from the visit. Hold both halves of that honestly.",
+   "mr": "Ek gosht tumchi bhet baherun tumhala dakhavoo shakat nahi: tumchya krutichya mage khol roopanpaiki konte, VM, cloud, ubhe hote ka, kinva kontech hote ka. Architecture cha bahercha bhag naav resolve hotana ani record ubha asatana dakhavto. Aatla bhag record varun graded hoto, bhetivarun nahi. Donhi ardhe pramanikpane dharun theva.",
+   "es": "Una cosa que tu visita no puede mostrarte desde afuera es cuál de las formas más profundas, una VM, la nube, estuvo detrás de tu acto, o si hubo alguna. El exterior de la arquitectura muestra el nombre resolviéndose y el registro permaneciendo. El interior se evalúa desde el registro, no desde la visita. Mantén ambas mitades con honestidad.",
+   "fr": "Une chose que ta visite ne peut pas te montrer de l'extérieur, c'est laquelle des formes plus profondes, une VM, le nuage, s'est tenue derrière ton acte, ou si l'une d'elles l'a fait. L'extérieur de l'architecture montre le nom qui se résout et le registre qui tient. L'intérieur s'évalue à partir du registre, non à partir de la visite. Tiens les deux moitiés de cela avec honnêteté.",
+   "it": "Una cosa che la tua visita non può mostrarti dall'esterno è quale delle forme più profonde, una VM, il cloud, sia stata dietro il tuo atto, o se ce ne sia stata una. L'esterno dell'architettura mostra il nome che si risolve e il registro che resta in piedi. L'interno viene valutato dal registro, non dalla visita. Tieni entrambe le metà con onestà.",
+   "nl": "Eén ding dat je bezoek je van buitenaf niet kan laten zien, is welke van de diepere vormen, een VM, de cloud, achter je handeling stond, of dat er überhaupt een stond. De buitenkant van de architectuur toont de naam die oplost en het record dat blijft staan. De binnenkant wordt beoordeeld vanuit het record, niet vanuit het bezoek. Houd beide helften daar eerlijk van vast.",
+   "ja": "あなたの訪問が外側から見せてくれないことが一つあります。より深い形式のうち、VMやクラウドのどれがあなたの行為の背後に立っていたのか、あるいは何も立っていなかったのか、ということです。このアーキテクチャの外側は、名前が解決されることと、記録が存続していることを示します。内側は、訪問からではなく、記録から評価されます。その両半分を、正直に持ち続けてください。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  },
+  {
+   "en": "StegDNS is the naming instance, and it is the inversion that makes the rest legible. In the traditional shape, a name points at a machine that must already be running. Here the name is what stands. A StegVerse name, steglearn.stegverse.org is one, resolves at the moment of the act to the instance the act calls into being. The name is standing; the thing it names is born on demand. That is why a StegVerse name must serve from StegVerse infrastructure: the name and the instance it resolves to are one surface, and a name that merely forwards somewhere else has broken the architecture at its first step.",
+   "mr": "StegDNS mhanje naming instance, ani to mhanje to inversion jyamule bakki sagale vachaniy hote. Paramparik aakarat, ek naav asha machine kade bot dakhavate ji aadhich chalu asalich pahije. Ithe naav hech ubhe asate. Ek StegVerse naav, steglearn.stegverse.org he tyapaiki ek, krutichya kshani tya instance kade resolve hote jyala kruti astitvat bolavate. Naav ubhe asate; te jya goshtiche naav gheto ti maganinusar janmala yete. Mhanunch ekhadya StegVerse navane StegVerse infrastructure madhunach serve kele pahije: naav ani te jya instance kade resolve hote te ekach surface aahe, ani je naav fakt ithe kuthetari pudhe pathavate tyane architecture tyachya pahilya payrilach modle aahe.",
+   "es": "StegDNS es la instancia de nombres, y es la inversión que hace legible todo lo demás. En la forma tradicional, un nombre apunta a una máquina que ya tiene que estar corriendo. Aquí el nombre es lo que permanece. Un nombre de StegVerse, steglearn.stegverse.org es uno, se resuelve en el momento del acto hacia la instancia que el acto trae a la existencia. El nombre permanece; lo que nombra nace bajo demanda. Por eso un nombre de StegVerse tiene que servirse desde la infraestructura de StegVerse: el nombre y la instancia a la que se resuelve son una sola superficie, y un nombre que simplemente redirige a otro lugar ha roto la arquitectura en su primer paso.",
+   "fr": "StegDNS est l'instance de nommage, et c'est l'inversion qui rend le reste lisible. Dans la forme traditionnelle, un nom pointe vers une machine qui doit déjà tourner. Ici, le nom est ce qui tient. Un nom StegVerse, steglearn.stegverse.org en est un, se résout au moment de l'acte en l'instance que l'acte appelle à l'existence. Le nom tient ; la chose qu'il nomme naît à la demande. C'est pourquoi un nom StegVerse doit servir depuis l'infrastructure StegVerse : le nom et l'instance en laquelle il se résout sont une seule surface, et un nom qui ne fait que rediriger ailleurs a brisé l'architecture dès sa première étape.",
+   "it": "StegDNS è l'istanza dei nomi, ed è l'inversione che rende leggibile tutto il resto. Nella forma tradizionale, un nome punta a una macchina che deve essere già in funzione. Qui è il nome ciò che resta. Un nome StegVerse, steglearn.stegverse.org è uno di questi, si risolve nel momento dell'atto nell'istanza che l'atto chiama in essere. Il nome resta in piedi; la cosa che nomina nasce su richiesta. Ecco perché un nome StegVerse deve servire da infrastruttura StegVerse: il nome e l'istanza a cui si risolve sono un'unica superficie, e un nome che si limita a inoltrare da qualche altra parte ha rotto l'architettura al suo primo passo.",
+   "nl": "StegDNS is de naamgevingsinstantie, en het is de omkering die de rest leesbaar maakt. In de traditionele vorm wijst een naam naar een machine die al moet draaien. Hier is de naam wat blijft staan. Een StegVerse-naam, steglearn.stegverse.org is er een, lost op het moment van de handeling op naar de instantie die de handeling in het leven roept. De naam blijft staan; wat hij noemt, wordt op verzoek geboren. Daarom moet een StegVerse-naam vanaf StegVerse-infrastructuur serveren: de naam en de instantie waarnaar hij oplost zijn één oppervlak, en een naam die slechts ergens anders heen doorverwijst, heeft de architectuur bij de eerste stap gebroken.",
+   "ja": "StegDNSは名前付けのインスタンスであり、残りのすべてを読み解けるものにする逆転です。従来の形では、名前は、すでに動いていなければならないマシンを指します。ここでは、名前こそが存続します。StegVerseの名前（steglearn.stegverse.orgはその一つです）は、行為の瞬間に、その行為が呼び起こすインスタンスへと解決されます。名前は存続し、それが名指すものは要求に応じて生まれます。だからこそ、StegVerseの名前はStegVerseのインフラから提供されなければなりません。名前と、それが解決されるインスタンスは一つの面であり、単にどこか別の場所へ転送するだけの名前は、最初の一歩でこのアーキテクチャを壊しています。"
+  },
+  {
+   "en": "StegOS is the host instance: the form that hosts acts. It is booted by an act that needs a host and shuts down when the act completes; no process outlives its act, and what persists is the record, never the OS. An OS here is not a residence. Its process table is a derivation from its chain at query time, not a structure it holds. The dispatch of a hosted act is a governed crossing, and the host stands only as the records of the acts it hosted stand.",
+   "mr": "StegOS mhanje host instance: kruti host karnare roop. Jyala host chi garaj aahe asha krutine te boot hote ani kruti purn zalyavar te band hote; konatahi process tyachya kruti peksha jaast jagat nahi, ani je tikate te mhanje record, OS kadhich nahi. Ithe OS mhanje nivas nahi. Tyachi process table mhanje vicharlyachya veli tyachya chain madhun keleli derivation aahe, ti dharun thevleli rachana nahi. Host kelelya krutiche dispatch mhanje ek governed crossing aahe, ani host ubha rahato fakt tyane host kelelya krutinche records ubhe astil tarach.",
+   "es": "StegOS es la instancia anfitriona: la forma que hospeda actos. Lo arranca un acto que necesita un anfitrión y se apaga cuando el acto se completa; ningún proceso sobrevive a su acto, y lo que persiste es el registro, nunca el OS. Un OS aquí no es una residencia. Su tabla de procesos es una derivación de su cadena en el momento de consultar, no una estructura que guarda. El despacho de un acto hospedado es un cruce gobernado, y el anfitrión se sostiene solo en la medida en que se sostienen los registros de los actos que hospedó.",
+   "fr": "StegOS est l'instance hôte : la forme qui héberge les actes. Il est démarré par un acte qui a besoin d'un hôte et s'arrête quand l'acte s'achève ; aucun processus ne survit à son acte, et ce qui persiste est le registre, jamais l'OS. Un OS ici n'est pas une résidence. Sa table des processus est une dérivation de sa chaîne au moment de la requête, non une structure qu'il détient. L'envoi d'un acte hébergé est un croisement gouverné, et l'hôte ne tient que dans la mesure où tiennent les registres des actes qu'il a hébergés.",
+   "it": "StegOS è l'istanza ospite: la forma che ospita gli atti. Viene avviato da un atto che ha bisogno di un ospite e si spegne quando l'atto si completa; nessun processo sopravvive al suo atto, e ciò che persiste è il registro, mai l'OS. Un OS qui non è una residenza. La sua tabella dei processi è una derivazione dalla sua catena al momento della richiesta, non una struttura che detiene. L'invio di un atto ospitato è un attraversamento governato, e l'ospite resta in piedi solo quanto restano in piedi i registri degli atti che ha ospitato.",
+   "nl": "StegOS is de host-instantie: de vorm die handelingen host. Hij wordt opgestart door een handeling die een host nodig heeft en sluit af wanneer de handeling voltooid is; geen enkel proces overleeft zijn handeling, en wat blijft bestaan is het record, nooit het OS. Een OS is hier geen verblijfplaats. Zijn procestabel is een afleiding uit zijn chain op het moment van bevragen, geen structuur die hij vasthoudt. Het uitzenden van een gehoste handeling is een bestuurde oversteek, en de host blijft alleen staan voor zover de records van de handelingen die hij hostte, blijven staan.",
+   "ja": "StegOSはホストのインスタンスです。行為をホストする形式です。それは、ホストを必要とする行為によって起動され、その行為が完了すると停止します。どのプロセスも自らの行為より長く生きることはなく、存続するのは記録であり、OSそのものではありません。ここでのOSは住まいではありません。そのプロセステーブルは、それが保持する構造ではなく、問い合わせ時にそのチェーンから導かれる導出です。ホストされた行為のディスパッチは統治されたcrossing（渡り）であり、ホストは、それがホストした行為の記録が存続する限りにおいてのみ存続します。"
+  },
+  {
+   "en": "The StegArchitecture: StegNode through StegDNS",
+   "mr": "StegArchitecture: StegNode pasun StegDNS paryant",
+   "es": "La StegArchitecture: de StegNode a StegDNS",
+   "fr": "La StegArchitecture : de StegNode à StegDNS",
+   "it": "La StegArchitecture: da StegNode a StegDNS",
+   "nl": "De StegArchitecture: StegNode tot en met StegDNS",
+   "ja": "StegArchitecture：StegNodeからStegDNSまで"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "The common shape",
+   "mr": "Samanya aakar",
+   "es": "La forma común",
+   "fr": "La forme commune",
+   "it": "La forma comune",
+   "nl": "De gemeenschappelijke vorm",
+   "ja": "共通の形"
+  },
+  {
+   "en": "The standing thing",
+   "mr": "Ubhi asaleli gosht",
+   "es": "Lo que permanece",
+   "fr": "Ce qui tient",
+   "it": "Ciò che resta",
+   "nl": "Wat blijft staan",
+   "ja": "存続するもの"
+  },
+  {
+   "en": "Then answer in your own words:",
+   "mr": "Mag tumchya swatachya shabdat uttare dya:",
+   "es": "Después responde con tus propias palabras:",
+   "fr": "Puis réponds avec tes propres mots :",
+   "it": "Poi rispondi con parole tue:",
+   "nl": "Beantwoord daarna in je eigen woorden:",
+   "ja": "そして、自分の言葉で答えてください："
+  },
+  {
+   "en": "Traditional software is installed on a machine and runs there, whether or not anyone needs it. StegOS is not built that way. StegOS exists on the network. The network is its residence, and the only dependency it intends is the network itself, the connection between the parties to an act.",
+   "mr": "Paramparik software ekhadya machine var install kelele asate ani tithech chalate, konala tyachi garaj aso kinva naso. StegOS tase bandhlele nahi. StegOS network var astitvat asato. Network hech tyache nivas aahe, ani to jo ekmev avalambitva manato to mhanje network swatah, ekhadya krutitil pakshanmadhil jodani.",
+   "es": "El software tradicional se instala en una máquina y corre ahí, lo necesite alguien o no. StegOS no está construido así. StegOS existe en la red. La red es su residencia, y la única dependencia que busca es la red misma, la conexión entre las partes de un acto.",
+   "fr": "Un logiciel traditionnel s'installe sur une machine et y tourne, que quelqu'un en ait besoin ou non. StegOS n'est pas construit ainsi. StegOS existe sur le réseau. Le réseau est sa résidence, et la seule dépendance qu'il vise est le réseau lui-même, la connexion entre les parties d'un acte.",
+   "it": "Il software tradizionale si installa su una macchina e gira lì, che qualcuno ne abbia bisogno o no. StegOS non è costruito così. StegOS esiste sulla rete. La rete è la sua residenza, e l'unica dipendenza che intende è la rete stessa, la connessione tra le parti di un atto.",
+   "nl": "Traditionele software wordt op een machine geïnstalleerd en draait daar, of iemand het nu nodig heeft of niet. StegOS is niet zo gebouwd. StegOS bestaat op het netwerk. Het netwerk is zijn verblijfplaats, en de enige afhankelijkheid die het beoogt is het netwerk zelf, de verbinding tussen de partijen bij een handeling.",
+   "ja": "従来のソフトウェアはマシンにインストールされ、誰かが必要としているかどうかに関わらず、そこで動き続けます。StegOSはそのようには作られていません。StegOSはネットワーク上に存在します。ネットワークがその住まいであり、それが意図する唯一の依存はネットワークそのもの、すなわち、ある行為の当事者同士の接続です。"
+  },
+  {
+   "en": "What stands, between acts, is the record: the receipt chains, the determinations, the state any party can read at query time. Everything else in the architecture is a form StegOS takes when an act needs it, born by the act that needs it and gone when the act is done. There is no traditional runtime waiting in between. The eight forms below are those forms, from the node through the name.",
+   "mr": "Je krutinchya darmyan ubhe asate te mhanje record: pavati saakhlya, nirnay, ani ji sthiti konatahi paksh vicharlyavar vachoo shakato. Architecture madhil bakki sagale mhanje StegOS je roop ekhadya krutila garaj asel tevha gheto, tya krutinich janmala alele ani kruti sampalyavar gelele. Tyanchya darmyan konatahi paramparik runtime vaat pahat basat nahi. Khali dileli aath roope mhanje toch roope aahet, node pasun navaparyant.",
+   "es": "Lo que permanece, entre un acto y otro, es el registro: las cadenas de recibos, las determinaciones, el estado que cualquier parte puede leer en el momento de consultar. Todo lo demás en la arquitectura es una forma que StegOS toma cuando un acto la necesita, nacida del acto que la necesita y desaparecida cuando el acto termina. No hay ningún entorno de ejecución tradicional esperando en el medio. Las ocho formas de abajo son esas formas, desde el nodo hasta el nombre.",
+   "fr": "Ce qui tient, entre les actes, c'est le registre : les chaînes de reçus, les déterminations, l'état que toute partie peut lire au moment de la requête. Tout le reste dans l'architecture est une forme que StegOS prend quand un acte en a besoin, née de l'acte qui en a besoin et disparue quand l'acte est terminé. Il n'y a aucun environnement d'exécution traditionnel qui attend entre les deux. Les huit formes ci-dessous sont ces formes, du nœud jusqu'au nom.",
+   "it": "Ciò che resta, tra un atto e l'altro, è il registro: le catene di ricevute, le determinazioni, lo stato che qualsiasi parte può leggere al momento della richiesta. Tutto il resto nell'architettura è una forma che StegOS assume quando un atto ne ha bisogno, nata dall'atto che ne ha bisogno e sparita quando l'atto è concluso. Non c'è nessun runtime tradizionale in attesa nel mezzo. Le otto forme qui sotto sono quelle forme, dal nodo al nome.",
+   "nl": "Wat tussen handelingen in blijft staan, is het record: de receipt chains, de bepalingen, de staat die elke partij op het moment van bevragen kan lezen. Al het andere in de architectuur is een vorm die StegOS aanneemt wanneer een handeling die nodig heeft, geboren door de handeling die hem nodig heeft en weg zodra de handeling klaar is. Er wacht geen traditionele runtime tussenin. De acht vormen hieronder zijn die vormen, van de node tot en met de naam.",
+   "ja": "行為と行為のあいだに存続するのは、記録です。レシートのチェーン、判定、そして、どの当事者も問い合わせ時に読むことのできる状態です。このアーキテクチャにおけるそれ以外のすべては、ある行為がそれを必要とするときにStegOSが取る形式であり、それを必要とする行為によって生まれ、行為が終われば消えます。そのあいだに待機する従来型のランタイムは存在しません。以下に挙げる八つの形式が、その形式です。ノードから名前まで。"
+  },
+  {
+   "en": "You have already performed it. To read this page, your device spoke a name, the name resolved, a node received you, and an application instance stood up as this page, all for the act of your visit, none of it installed on your device and none of it required to exist one minute before you arrived. Now open",
+   "mr": "Tumhi ti aadhich kelit aahe. Ha pan vachayla, tumchya device ne ek naav uchcharle, naav resolve zale, ekhadya node ne tumhala swikarle, ani ek application instance ha pan mhanoon ubha rahila, he sagale tumchya bhetichya krutisathi, tyapaiki kahihi tumchya device var install kelele navhate ani tumhi yenyachya ek minute aadhi tyapaiki kashalahi astitvat asaychi garaj navhati. Ata ughda",
+   "es": "Ya lo realizaste. Para leer esta página, tu dispositivo pronunció un nombre, el nombre se resolvió, un nodo te recibió y una instancia de aplicación se levantó como esta página, todo por el acto de tu visita, sin que nada de eso estuviera instalado en tu dispositivo y sin que nada tuviera que existir un minuto antes de que llegaras. Ahora abre",
+   "fr": "Tu l'as déjà accompli. Pour lire cette page, ton appareil a prononcé un nom, le nom s'est résolu, un nœud t'a reçu, et une instance d'application s'est levée sous la forme de cette page, le tout pour l'acte de ta visite, rien de tout cela installé sur ton appareil et rien de tout cela tenu d'exister une minute avant ton arrivée. Ouvre maintenant",
+   "it": "Lo hai già compiuto. Per leggere questa pagina, il tuo dispositivo ha pronunciato un nome, il nome si è risolto, un nodo ti ha ricevuto, e un'istanza applicazione si è alzata come questa pagina, tutto per l'atto della tua visita, niente di tutto ciò installato sul tuo dispositivo e niente di tutto ciò tenuto a esistere un minuto prima del tuo arrivo. Ora apri",
+   "nl": "Je hebt hem al uitgevoerd. Om deze pagina te lezen, sprak je apparaat een naam, de naam loste op, een node ontving je, en een applicatie-instantie stond op als deze pagina, allemaal voor de handeling van je bezoek, niets ervan geïnstalleerd op je apparaat en niets ervan hoefde één minuut voordat je arriveerde te bestaan. Open nu",
+   "ja": "あなたはすでにそれを実行しました。このページを読むために、あなたのデバイスは名前を口にし、その名前が解決され、ノードがあなたを受け取り、アプリケーションのインスタンスがこのページとして立ち上がりました。そのすべてがあなたの訪問という行為のためであり、そのどれもあなたのデバイスにインストールされておらず、そのどれも、あなたが到着する1分前に存在する必要はありませんでした。では、今、"
+  },
+  {
+   "en": "and read the entry that receipts this lesson's release. The page that shows it to you was born for your visit in the same way.",
+   "mr": "ani ya paathachya release la pavati denari entry vacha. Jo pan tumhala ti dakhavato tohi tumchya bhetisathi tyach prakare janmala ala hota.",
+   "es": "y lee la entrada que registra con recibo la publicación de esta lección. La página que te la muestra nació para tu visita de la misma manera.",
+   "fr": "et lis l'entrée qui porte le reçu de la parution de cette leçon. La page qui te la montre est née pour ta visite de la même façon.",
+   "it": "e leggi la voce che registra con ricevuta il rilascio di questa lezione. La pagina che te la mostra è nata per la tua visita allo stesso modo.",
+   "nl": "en lees de entry die de release van deze les vastlegt. De pagina die hem aan je toont, is op dezelfde manier voor jouw bezoek geboren.",
+   "ja": "を開いて、このレッスンの公開を記録したエントリを読んでください。それをあなたに見せているページも、あなたの訪問のために同じように生まれたものです。"
+  },
+  {
+   "en": "the StegLearn record",
+   "mr": "StegLearn record",
+   "es": "el registro de StegLearn",
+   "fr": "le registre StegLearn",
+   "it": "il registro di StegLearn",
+   "nl": "het StegLearn-record",
+   "ja": "StegLearnの記録"
+  },
+  {
+   "en": "StegNeuro: the signal map over the paths"
+  },
+  {
+   "en": "Every act in this architecture crosses a path: a name resolving to a node, a node standing up an application, an application calling a machine, work traveling between surfaces, registries, and stores. Those paths are ordered segments, and their integrity is not assumed. StegNeuro is the architecture's nervous function: the signal map over the paths between its components, derived from the receipted observation corpus at query time. It has no daemon and no clock, for the same reason nothing else here does: a wall-clock probe can catch a demand-instantiated form between acts and report a death that never happened, and the protocol classifies that report as an artifact of the watching, not a state of the architecture."
+  },
+  {
+   "en": "Where it sits is between the components, not inside any one of them. Each segment of a path derives one of five states from the record: STANDING, DEGRADED, LOSS, UNOBSERVED, or SHADOWED, under evidence that ranks a replay of the segment's own record above a receipt pair, a close record, and a probe, in that order. A failure localizes to the first segment where the signal died, and is classified as a failure of the path or a failure of the watching. The map is taught in full at"
+  },
+  {
+   "en": "the StegNeuro lessons"
+  },
+  {
+   "en": "Its conjunction is with the Knowledge Chamber's ratings. A performance row, the receipted record of a lane's discharged work, carries the signal measure of the path the work traveled, so work performed downstream of a loss stands in the fold marked shadowed: visible, and not graded against the lane that performed it. Routing can avoid a degraded segment instead of condemning a good lane for a dying path. The fold itself is taught at"
+  },
+  {
+   "en": "the Ratings lesson"
+  },
+  {
+   "en": "; the join is architectural: the same record that receipts the work receipts the state of the path the work crossed, and the two are read together or the grades lie."
+  }
+ ]
+}

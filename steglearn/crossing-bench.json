@@ -1,0 +1,673 @@
+{
+ "page": "crossing-bench",
+ "title": "StegLearn — Lesson 7: The Receipt",
+ "form": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "StegLearn — Lesson 7: The Receipt",
+   "mr": "StegLearn — Dhada 7: Pavati",
+   "es": "StegLearn — Lección 7: El recibo",
+   "fr": "StegLearn — Leçon 7 : Le reçu",
+   "it": "StegLearn — Lezione 7: La ricevuta",
+   "nl": "StegLearn — Les 7: Het ontvangstbewijs",
+   "ja": "StegLearn — レッスン7：領収書"
+  },
+  {
+   "en": "In Lesson 5 a signature bound words to one key. In Lesson 6 an anchor fixed a record in time. This lesson puts two signatures on the same crossing. Two parties agree on one text, each signs it with a key of their own, and each leaves holding the same receipt. When a third party, a witness, also binds to the same crossing, the crossing is called something different. The receipt does not change shape. What it is called changes with the bindings it carries.",
+   "mr": "Dhada 5 madhe sahi shabdana eka key sobat bandhat hoti. Dhada 6 madhe anchor ne record velesobat pakka kela. Ya dhadyat ekach crossing var don sahi yetat. Don paksha eka text var sahmat hotat, pratyek swatachya key ne sahi karto, ani pratyek toch pavati gheun jato. Jevha tisra paksha, sakshidar, suddha tyach crossing sobat bandhala jato, tevha tya crossing la veglech nav milte. Pavati cha aakar badlat nahi. Tila milnare nav tichyavaril bandhanan varun badalte.",
+   "es": "En la Lección 5, una firma vinculaba unas palabras a una sola clave. En la Lección 6, un ancla fijaba un registro en el tiempo. En esta lección se ponen dos firmas sobre el mismo cruce. Dos partes se ponen de acuerdo en un mismo texto, cada una lo firma con una clave propia, y cada una se va con el mismo recibo en la mano. Cuando una tercera parte, un testigo, también se vincula al mismo cruce, el cruce pasa a llamarse de otra manera. El recibo no cambia de forma. Lo que cambia es cómo se llama, según los vínculos que lleva.",
+   "fr": "Dans la Leçon 5, une signature liait des mots à une seule clé. Dans la Leçon 6, une ancre fixait un enregistrement dans le temps. Cette leçon met deux signatures sur le même croisement. Deux parties se mettent d'accord sur un même texte, chacune le signe avec sa propre clé, et chacune repart avec le même reçu. Quand une troisième partie, un témoin, se lie elle aussi au même croisement, le croisement prend un autre nom. Le reçu ne change pas de forme. Ce qui change, c'est le nom qu'il porte, selon les liens qu'il contient.",
+   "it": "Nella Lezione 5 una firma legava delle parole a una sola chiave. Nella Lezione 6 un'ancora fissava un record nel tempo. In questa lezione si mettono due firme sullo stesso incrocio. Due parti si accordano su un unico testo, ciascuna lo firma con una propria chiave, e ciascuna se ne va con la stessa ricevuta in mano. Quando una terza parte, un testimone, si lega anch'essa allo stesso incrocio, l'incrocio viene chiamato in un altro modo. La ricevuta non cambia forma. Cambia il nome che porta, a seconda dei vincoli che contiene.",
+   "nl": "In Les 5 bond een handtekening woorden aan één sleutel. In Les 6 zette een anker een record vast in de tijd. In deze les komen er twee handtekeningen op dezelfde kruising. Twee partijen worden het eens over één tekst, ieder ondertekent hem met een eigen sleutel, en ieder vertrekt met hetzelfde ontvangstbewijs. Wanneer een derde partij, een getuige, zich ook aan dezelfde kruising bindt, krijgt de kruising een andere naam. Het ontvangstbewijs verandert niet van vorm. Wat verandert, is hoe het heet, afhankelijk van de bindingen die het draagt.",
+   "ja": "レッスン5では、署名が言葉を1つの鍵に結びつけました。レッスン6では、アンカーが記録を時間の中に固定しました。このレッスンでは、同じクロッシングに2つの署名を置きます。2人の当事者が1つのテキストに合意し、それぞれ自分の鍵で署名し、それぞれが同じ領収書を持って離れます。第三者である証人も同じクロッシングに結びつくと、そのクロッシングは違う名前で呼ばれます。領収書の形は変わりません。変わるのは呼び名で、それは領収書が持つバインディングによって決まります。"
+  },
+  {
+   "en": "Everything on this page is computed on your own device. Nothing is uploaded, no account is needed, nothing is stored, and the page makes no external requests. Closing the page clears everything on it.",
+   "mr": "Ya page varil sagle ganana tumchya swatachya device var hote. Kahich upload hot nahi, account chi garaj nahi, kahich save hot nahi, ani page baher kontyach request karat nahi. Page band kele ki tyavaril sagle nighun jate.",
+   "es": "Todo lo de esta página se calcula en tu propio dispositivo. No se sube nada, no hace falta ninguna cuenta, no se guarda nada, y la página no hace ninguna petición externa. Al cerrar la página se borra todo lo que hay en ella.",
+   "fr": "Tout sur cette page est calculé sur ton propre appareil. Rien n'est envoyé, aucun compte n'est nécessaire, rien n'est conservé, et la page ne fait aucune requête externe. Fermer la page efface tout ce qu'elle contient.",
+   "it": "Tutto in questa pagina viene calcolato sul tuo dispositivo. Non viene caricato niente, non serve un account, non viene salvato niente, e la pagina non fa nessuna richiesta esterna. Chiudendo la pagina si cancella tutto quello che contiene.",
+   "nl": "Alles op deze pagina wordt op je eigen apparaat berekend. Er wordt niets geüpload, er is geen account nodig, er wordt niets opgeslagen, en de pagina doet geen externe verzoeken. Als je de pagina sluit, verdwijnt alles wat erop staat.",
+   "ja": "このページの計算はすべて自分のデバイス上で行われます。何もアップロードされず、アカウントは不要で、何も保存されず、ページは外部へのリクエストを一切行いません。ページを閉じると、その上のすべてが消えます。"
+  },
+  {
+   "en": "The receipt format",
+   "mr": "Pavati cha format",
+   "es": "El formato del recibo",
+   "fr": "Le format du reçu",
+   "it": "Il formato della ricevuta",
+   "nl": "Het formaat van het ontvangstbewijs",
+   "ja": "領収書のフォーマット"
+  },
+  {
+   "en": "A receipt is plain text, one field per line, in the form",
+   "mr": "Pavati mhanje sadha text, pratyek olivar ek field, ya swarupat",
+   "es": "Un recibo es texto simple, un campo por línea, en la forma",
+   "fr": "Un reçu est du texte simple, un champ par ligne, sous la forme",
+   "it": "Una ricevuta è testo semplice, un campo per riga, nella forma",
+   "nl": "Een ontvangstbewijs is gewone tekst, één veld per regel, in de vorm",
+   "ja": "領収書はプレーンテキストで、1行に1つのフィールド、次の形式です"
+  },
+  {
+   "en": ", in this order:",
+   "mr": ", ya kramane:",
+   "es": ", en este orden:",
+   "fr": ", dans cet ordre :",
+   "it": ", in questo ordine:",
+   "nl": ", in deze volgorde:",
+   "ja": "、この順番で："
+  },
+  {
+   "en": "Then either the single line",
+   "mr": "Mag ektar hi ekach ol",
+   "es": "Después, o bien la única línea",
+   "fr": "Ensuite, soit la ligne unique",
+   "it": "Poi o la singola riga",
+   "nl": "Daarna ofwel de ene regel",
+   "ja": "次に、どちらか一方です。1行だけの"
+  },
+  {
+   "en": ", or four more lines:",
+   "mr": ", kinva ajun char oli:",
+   "es": ", o bien cuatro líneas más:",
+   "fr": ", soit quatre lignes de plus :",
+   "it": ", oppure altre quattro righe:",
+   "nl": ", of nog vier regels:",
+   "ja": "、あるいは、さらに4行："
+  },
+  {
+   "en": "The signed content",
+   "mr": "Sahi kelela content",
+   "es": "El contenido firmado",
+   "fr": "Le contenu signé",
+   "it": "Il contenuto firmato",
+   "nl": "De ondertekende inhoud",
+   "ja": "署名されるコンテンツ"
+  },
+  {
+   "en": "The signed content is three lines joined by newlines: the agreed text, party A's name, party B's name. The hash field is the SHA-256 hex of those exact bytes. Every signature is ECDSA P-256 with SHA-256 (Web Crypto, as in Lesson 5) over those same bytes; signatures are the raw P1363 form, written in base64url. A fingerprint is the SHA-256 hex of the raw public key bytes, as in Lesson 5. The witness signs the same content as the parties: the witness binds to the same crossing, and adding the witness does not change the parties' signatures.",
+   "mr": "Sahi kelela content mhanje newline ne jodlelya teen oli: sahmat text, paksha A che nav, paksha B che nav. Hash field mhanje tyach bytes cha SHA-256 hex. Pratyek sahi tyach bytes var ECDSA P-256 ani SHA-256 ne keli jate (Web Crypto, Dhada 5 pramane); sahi raw P1363 swarupat aste, base64url madhe lihileli. Fingerprint mhanje raw public key bytes cha SHA-256 hex, Dhada 5 pramanech. Sakshidar pakshan pramane toch content sahi karto: sakshidar tyach crossing sobat bandhala jato, ani sakshidar jodlyane pakshanchya sahi badlat nahit.",
+   "es": "El contenido firmado son tres líneas unidas por saltos de línea: el texto acordado, el nombre de la parte A y el nombre de la parte B. El campo hash es el SHA-256 en hexadecimal de esos bytes exactos. Cada firma es ECDSA P-256 con SHA-256 (Web Crypto, como en la Lección 5) sobre esos mismos bytes; las firmas van en la forma cruda P1363, escritas en base64url. Una huella es el SHA-256 en hexadecimal de los bytes crudos de la clave pública, como en la Lección 5. El testigo firma el mismo contenido que las partes: el testigo se vincula al mismo cruce, y añadir al testigo no cambia las firmas de las partes.",
+   "fr": "Le contenu signé, ce sont trois lignes jointes par des retours à la ligne : le texte convenu, le nom de la partie A et le nom de la partie B. Le champ hash est le SHA-256 en hexadécimal de ces octets exacts. Chaque signature est ECDSA P-256 avec SHA-256 (Web Crypto, comme dans la Leçon 5) sur ces mêmes octets ; les signatures sont sous la forme brute P1363, écrites en base64url. Une empreinte est le SHA-256 en hexadécimal des octets bruts de la clé publique, comme dans la Leçon 5. Le témoin signe le même contenu que les parties : le témoin se lie au même croisement, et ajouter le témoin ne change pas les signatures des parties.",
+   "it": "Il contenuto firmato sono tre righe unite da ritorni a capo: il testo concordato, il nome della parte A e il nome della parte B. Il campo hash è lo SHA-256 in esadecimale di quei byte esatti. Ogni firma è ECDSA P-256 con SHA-256 (Web Crypto, come nella Lezione 5) su quegli stessi byte; le firme sono nella forma grezza P1363, scritte in base64url. Un'impronta è lo SHA-256 in esadecimale dei byte grezzi della chiave pubblica, come nella Lezione 5. Il testimone firma lo stesso contenuto delle parti: il testimone si lega allo stesso incrocio, e aggiungere il testimone non cambia le firme delle parti.",
+   "nl": "De ondertekende inhoud is drie regels, verbonden door regeleinden: de afgesproken tekst, de naam van partij A en de naam van partij B. Het hash-veld is de SHA-256 in hex van precies die bytes. Elke handtekening is ECDSA P-256 met SHA-256 (Web Crypto, zoals in Les 5) over dezelfde bytes; handtekeningen zijn de ruwe P1363-vorm, geschreven in base64url. Een vingerafdruk is de SHA-256 in hex van de ruwe bytes van de publieke sleutel, zoals in Les 5. De getuige ondertekent dezelfde inhoud als de partijen: de getuige bindt zich aan dezelfde kruising, en het toevoegen van de getuige verandert de handtekeningen van de partijen niet.",
+   "ja": "署名されるコンテンツは、改行でつながれた3行です：合意したテキスト、当事者Aの名前、当事者Bの名前。hashフィールドは、その正確なバイト列のSHA-256の16進数です。各署名は、それら同じバイトに対するECDSA P-256とSHA-256（レッスン5と同じくWeb Crypto）であり、署名は生のP1363形式で、base64urlで書かれます。フィンガープリントは、レッスン5と同じく、生の公開鍵バイトのSHA-256の16進数です。証人は当事者と同じコンテンツに署名します：証人は同じクロッシングに結びつき、証人を加えても当事者の署名は変わりません。"
+  },
+  {
+   "en": "Part 1",
+   "mr": "Bhag 1",
+   "es": "Parte 1",
+   "fr": "Partie 1",
+   "it": "Parte 1",
+   "nl": "Deel 1",
+   "ja": "パート1"
+  },
+  {
+   "en": "Perform a crossing",
+   "mr": "Ek crossing kara",
+   "es": "Realizar un cruce",
+   "fr": "Réaliser un croisement",
+   "it": "Eseguire un incrocio",
+   "nl": "Een kruising uitvoeren",
+   "ja": "クロッシングを実行する"
+  },
+  {
+   "en": "Fill in the two parties, the witness, the agreed text, and a short label for the crossing. Press Perform and the page generates a fresh ECDSA P-256 key pair for each role on this device, signs the signed content with each private key, and writes the receipt. The private keys are non-extractable, they are never shown, and they die with the page.",
+   "mr": "Don paksha, sakshidar, sahmat text, ani crossing sathi ek lahan label bhara. Perform daba; mag page ya device var pratyek bhoomikesathi navin ECDSA P-256 key pair banavto, pratyek private key ne sahi kelela content var sahi karto, ani pavati lihito. Private keys kadhta yet nahit, tya kadhich dakhavlya jat nahit, ani page sobat tya sampatat.",
+   "es": "Rellena las dos partes, el testigo, el texto acordado y una etiqueta corta para el cruce. Pulsa Realizar y la página genera un par de claves ECDSA P-256 nuevo para cada rol en este dispositivo, firma el contenido firmado con cada clave privada y escribe el recibo. Las claves privadas no se pueden extraer, nunca se muestran, y mueren con la página.",
+   "fr": "Remplis les deux parties, le témoin, le texte convenu et une courte étiquette pour le croisement. Appuie sur Réaliser et la page génère une nouvelle paire de clés ECDSA P-256 pour chaque rôle sur cet appareil, signe le contenu signé avec chaque clé privée, et écrit le reçu. Les clés privées sont non extractibles, elles ne sont jamais montrées, et elles disparaissent avec la page.",
+   "it": "Compila le due parti, il testimone, il testo concordato e una breve etichetta per l'incrocio. Premi Esegui e la pagina genera una nuova coppia di chiavi ECDSA P-256 per ogni ruolo su questo dispositivo, firma il contenuto firmato con ciascuna chiave privata e scrive la ricevuta. Le chiavi private non sono estraibili, non vengono mai mostrate, e muoiono con la pagina.",
+   "nl": "Vul de twee partijen, de getuige, de afgesproken tekst en een kort label voor de kruising in. Druk op Uitvoeren en de pagina maakt voor elke rol op dit apparaat een nieuw ECDSA P-256-sleutelpaar, ondertekent de ondertekende inhoud met elke privésleutel en schrijft het ontvangstbewijs. De privésleutels zijn niet te exporteren, worden nooit getoond, en verdwijnen met de pagina.",
+   "ja": "2人の当事者、証人、合意したテキスト、そしてクロッシングの短いラベルを入力してください。「実行」を押すと、ページはこのデバイス上で各役割のために新しいECDSA P-256の鍵ペアを生成し、各秘密鍵で署名されるコンテンツに署名し、領収書を書きます。秘密鍵は取り出すことができず、決して表示されず、ページとともに消えます。"
+  },
+  {
+   "en": "On this bench every key lives on this one page, so one student can perform all the parts. In the world, each private key stays with its own party, and no one can sign for another.",
+   "mr": "Ya bench var pratyek key yach ek page var rahte, mhanun ek vidyarthi saglya bhoomika karu shakto. Kharya jagat pratyek private key tichyach paksha kade rahte, ani dusryasathi konihi sahi karu shakat nahi.",
+   "es": "En este banco todas las claves viven en esta única página, así que un solo estudiante puede hacer todos los papeles. En el mundo real, cada clave privada se queda con su propia parte, y nadie puede firmar por otro.",
+   "fr": "Sur ce banc, toutes les clés vivent sur cette seule page, donc un seul élève peut jouer tous les rôles. Dans le monde réel, chaque clé privée reste chez sa propre partie, et personne ne peut signer pour un autre.",
+   "it": "Su questo banco ogni chiave vive su questa unica pagina, così uno studente può fare tutte le parti. Nel mondo reale, ogni chiave privata resta alla sua parte, e nessuno può firmare per un altro.",
+   "nl": "Op deze werkbank leeft elke sleutel op deze ene pagina, dus één leerling kan alle rollen spelen. In de echte wereld blijft elke privésleutel bij zijn eigen partij, en niemand kan voor een ander ondertekenen.",
+   "ja": "このベンチでは、すべての鍵がこの1つのページの上にあるため、1人の生徒がすべての役割を演じられます。現実の世界では、各秘密鍵はその当事者のもとにあり、誰も他人のために署名することはできません。"
+  },
+  {
+   "en": "Two bindings make a crossing attested. Three, including the witness, make it executed.",
+   "mr": "Don bandhanan mule crossing attested hote. Teen bandhane, sakshidarasah, aslyavar te executed hote.",
+   "es": "Dos vínculos hacen que un cruce quede attested. Tres, incluido el testigo, lo hacen executed.",
+   "fr": "Deux liens font qu'un croisement est attested. Trois, témoin compris, le rendent executed.",
+   "it": "Due vincoli rendono un incrocio attested. Tre, testimone incluso, lo rendono executed.",
+   "nl": "Twee bindingen maken een kruising attested. Drie, inclusief de getuige, maken haar executed.",
+   "ja": "2つのバインディングでクロッシングはattestedになります。証人を含む3つで、executedになります。"
+  },
+  {
+   "en": "Party A name",
+   "mr": "Paksha A che nav",
+   "es": "Nombre de la parte A",
+   "fr": "Nom de la partie A",
+   "it": "Nome della parte A",
+   "nl": "Naam van partij A",
+   "ja": "当事者Aの名前"
+  },
+  {
+   "en": "Party B name",
+   "mr": "Paksha B che nav",
+   "es": "Nombre de la parte B",
+   "fr": "Nom de la partie B",
+   "it": "Nome della parte B",
+   "nl": "Naam van partij B",
+   "ja": "当事者Bの名前"
+  },
+  {
+   "en": "Witness name",
+   "mr": "Sakshidar che nav",
+   "es": "Nombre del testigo",
+   "fr": "Nom du témoin",
+   "it": "Nome del testimone",
+   "nl": "Naam van de getuige",
+   "ja": "証人の名前"
+  },
+  {
+   "en": "Crossing label",
+   "mr": "Crossing che label",
+   "es": "Etiqueta del cruce",
+   "fr": "Étiquette du croisement",
+   "it": "Etichetta dell'incrocio",
+   "nl": "Label van de kruising",
+   "ja": "クロッシングのラベル"
+  },
+  {
+   "en": "The agreed text",
+   "mr": "Sahmat text",
+   "es": "El texto acordado",
+   "fr": "Le texte convenu",
+   "it": "Il testo concordato",
+   "nl": "De afgesproken tekst",
+   "ja": "合意したテキスト"
+  },
+  {
+   "en": "The witness binds to this crossing",
+   "mr": "Sakshidar ya crossing sobat bandhala jato",
+   "es": "El testigo se vincula a este cruce",
+   "fr": "Le témoin se lie à ce croisement",
+   "it": "Il testimone si lega a questo incrocio",
+   "nl": "De getuige bindt zich aan deze kruising",
+   "ja": "証人はこのクロッシングに結びつきます"
+  },
+  {
+   "en": "Perform the crossing",
+   "mr": "Crossing kara",
+   "es": "Realizar el cruce",
+   "fr": "Réaliser le croisement",
+   "it": "Esegui l'incrocio",
+   "nl": "Voer de kruising uit",
+   "ja": "クロッシングを実行"
+  },
+  {
+   "en": "The two copies are the same receipt, character for character. Each party leaves holding one.",
+   "mr": "Donhi copy mhanje ekach pavati, akshar-na-akshar ek sarkhi. Pratyek paksha ek copy gheun jato.",
+   "es": "Las dos copias son el mismo recibo, carácter por carácter. Cada parte se va con una en la mano.",
+   "fr": "Les deux copies sont le même reçu, caractère pour caractère. Chaque partie repart avec l'une d'elles.",
+   "it": "Le due copie sono la stessa ricevuta, carattere per carattere. Ogni parte se ne va con una in mano.",
+   "nl": "De twee kopieën zijn hetzelfde ontvangstbewijs, teken voor teken. Elke partij vertrekt met één ervan.",
+   "ja": "2つのコピーは同じ領収書で、文字単位で同一です。各当事者はその1つを持って離れます。"
+  },
+  {
+   "en": "Part 2",
+   "mr": "Bhag 2",
+   "es": "Parte 2",
+   "fr": "Partie 2",
+   "it": "Parte 2",
+   "nl": "Deel 2",
+   "ja": "パート2"
+  },
+  {
+   "en": "Compare the pair",
+   "mr": "Jodichi tulana kara",
+   "es": "Comparar el par",
+   "fr": "Comparer la paire",
+   "it": "Confrontare la coppia",
+   "nl": "Het paar vergelijken",
+   "ja": "ペアを比べる"
+  },
+  {
+   "en": "Paste two receipts, or load a pair. Compare reads both receipts field by field in the format's field order and reports each field as AGREES or DIFFERS.",
+   "mr": "Don pavati paste kara, kinva ek jodi load kara. Compare donhi pavati format chya field kramane field-b-field vachto, ani pratyek field AGREES kinva DIFFERS mhanun sangto.",
+   "es": "Pega dos recibos, o carga un par. Comparar lee ambos recibos campo por campo, en el orden de campos del formato, y dice de cada campo si es AGREES o DIFFERS.",
+   "fr": "Colle deux reçus, ou charge une paire. Comparer lit les deux reçus champ par champ, dans l'ordre des champs du format, et indique pour chaque champ AGREES ou DIFFERS.",
+   "it": "Incolla due ricevute, o carica una coppia. Confronta legge entrambe le ricevute campo per campo, nell'ordine dei campi del formato, e riporta ogni campo come AGREES o DIFFERS.",
+   "nl": "Plak twee ontvangstbewijzen, of laad een paar. Vergelijken leest beide ontvangstbewijzen veld voor veld, in de veldvolgorde van het formaat, en meldt elk veld als AGREES of DIFFERS.",
+   "ja": "2つの領収書を貼り付けるか、ペアを読み込んでください。「比べる」は、フォーマットのフィールド順に、両方の領収書をフィールドごとに読み、各フィールドをAGREESまたはDIFFERSとして報告します。"
+  },
+  {
+   "en": "First receipt",
+   "mr": "Pahili pavati",
+   "es": "Primer recibo",
+   "fr": "Premier reçu",
+   "it": "Prima ricevuta",
+   "nl": "Eerste ontvangstbewijs",
+   "ja": "1つ目の領収書"
+  },
+  {
+   "en": "Second receipt",
+   "mr": "Dusri pavati",
+   "es": "Segundo recibo",
+   "fr": "Deuxième reçu",
+   "it": "Seconda ricevuta",
+   "nl": "Tweede ontvangstbewijs",
+   "ja": "2つ目の領収書"
+  },
+  {
+   "en": "Load the pair from Part 1",
+   "mr": "Bhag 1 madhil jodi load kara",
+   "es": "Cargar el par de la Parte 1",
+   "fr": "Charger la paire de la Partie 1",
+   "it": "Carica la coppia dalla Parte 1",
+   "nl": "Laad het paar uit Deel 1",
+   "ja": "パート1のペアを読み込む"
+  },
+  {
+   "en": "Load Exhibit 1 and its attested variant",
+   "mr": "Exhibit 1 ani ticha attested prakar load kara",
+   "es": "Cargar el Exhibit 1 y su variante attested",
+   "fr": "Charger l'Exhibit 1 et sa variante attested",
+   "it": "Carica l'Exhibit 1 e la sua variante attested",
+   "nl": "Laad Exhibit 1 en zijn attested variant",
+   "ja": "Exhibit 1とそのattested版を読み込む"
+  },
+  {
+   "en": "Compare",
+   "mr": "Tulana kara",
+   "es": "Comparar",
+   "fr": "Comparer",
+   "it": "Confronta",
+   "nl": "Vergelijken",
+   "ja": "比べる"
+  },
+  {
+   "en": "This compares the two copies field by field. It cannot say whether the crossing itself verifies; that is Part 3.",
+   "mr": "He don copy chi field-b-field tulana karte. Crossing swataha verify hote ki nahi he te sangu shakat nahi; te Bhag 3 aahe.",
+   "es": "Esto compara las dos copias campo por campo. No puede decir si el cruce en sí se verifica; eso es la Parte 3.",
+   "fr": "Ceci compare les deux copies champ par champ. Cela ne peut pas dire si le croisement lui-même se vérifie ; c'est la Partie 3.",
+   "it": "Questo confronta le due copie campo per campo. Non può dire se l'incrocio stesso si verifica; quello è la Parte 3.",
+   "nl": "Dit vergelijkt de twee kopieën veld voor veld. Het kan niet zeggen of de kruising zelf verifieert; dat is Deel 3.",
+   "ja": "これは2つのコピーをフィールドごとに比べます。クロッシング自体が検証できるかどうかは言えません。それはパート3です。"
+  },
+  {
+   "en": "Part 3",
+   "mr": "Bhag 3",
+   "es": "Parte 3",
+   "fr": "Partie 3",
+   "it": "Parte 3",
+   "nl": "Deel 3",
+   "ja": "パート3"
+  },
+  {
+   "en": "Verify an exhibit",
+   "mr": "Exhibit verify kara",
+   "es": "Verificar un Exhibit",
+   "fr": "Vérifier un Exhibit",
+   "it": "Verificare un Exhibit",
+   "nl": "Een Exhibit verifiëren",
+   "ja": "Exhibitを検証する"
+  },
+  {
+   "en": "Paste a receipt, or load an exhibit. Verifying recomputes everything and trusts nothing on the receipt's face: the signed content is rebuilt from the text, a_name and b_name fields, the hash field is checked against its SHA-256, each fingerprint is checked against its public key, and each signature present is verified. Failures are named specifically.",
+   "mr": "Ek pavati paste kara, kinva ek exhibit load kara. Verify karne mhanje sagle punha ganana karne ani pavati var dista tyavar vishvas na thevne: sahi kelela content text, a_name ani b_name fields varun punha banavla jato, hash field tyachya SHA-256 sobat tapasle jate, pratyek fingerprint tichya public key sobat tapasli jate, ani asaleli pratyek sahi verify keli jate. Chuka navane sangitle jate.",
+   "es": "Pega un recibo, o carga un Exhibit. Verificar vuelve a calcularlo todo y no se fía de nada de lo que el recibo muestra: el contenido firmado se reconstruye a partir de los campos text, a_name y b_name, el campo hash se comprueba contra su SHA-256, cada huella se comprueba contra su clave pública, y cada firma presente se verifica. Los fallos se nombran de forma concreta.",
+   "fr": "Colle un reçu, ou charge un Exhibit. Vérifier recalcule tout et ne fait confiance à rien de ce que le reçu affiche : le contenu signé est reconstruit à partir des champs text, a_name et b_name, le champ hash est contrôlé contre son SHA-256, chaque empreinte est contrôlée contre sa clé publique, et chaque signature présente est vérifiée. Les échecs sont nommés précisément.",
+   "it": "Incolla una ricevuta, o carica un Exhibit. Verificare ricalcola tutto e non si fida di niente di ciò che la ricevuta mostra: il contenuto firmato viene ricostruito dai campi text, a_name e b_name, il campo hash viene controllato contro il suo SHA-256, ogni impronta viene controllata contro la sua chiave pubblica, e ogni firma presente viene verificata. I fallimenti vengono nominati in modo preciso.",
+   "nl": "Plak een ontvangstbewijs, of laad een Exhibit. Verifiëren rekent alles opnieuw uit en vertrouwt niets van wat het ontvangstbewijs toont: de ondertekende inhoud wordt opnieuw opgebouwd uit de velden text, a_name en b_name, het hash-veld wordt gecontroleerd tegen zijn SHA-256, elke vingerafdruk wordt gecontroleerd tegen zijn publieke sleutel, en elke aanwezige handtekening wordt geverifieerd. Fouten worden bij naam genoemd.",
+   "ja": "領収書を貼り付けるか、Exhibitを読み込んでください。検証はすべてを再計算し、領収書の表面に書かれたことは何も信用しません：署名されるコンテンツはtext、a_name、b_nameの各フィールドから再構築され、hashフィールドはそのSHA-256と照合され、各フィンガープリントはその公開鍵と照合され、存在する各署名が検証されます。失敗は具体的に名前を挙げて示されます。"
+  },
+  {
+   "en": "The exhibits use throwaway bench keys made for this lesson.",
+   "mr": "Exhibits ya dhadyasathich banavlelya bench keys vapartat.",
+   "es": "Los Exhibit usan claves de banco desechables hechas para esta lección.",
+   "fr": "Les Exhibit utilisent des clés de banc jetables, faites pour cette leçon.",
+   "it": "Gli Exhibit usano chiavi da banco usa e getta, fatte per questa lezione.",
+   "nl": "De Exhibits gebruiken wegwerp-werkbanksleutels, gemaakt voor deze les.",
+   "ja": "Exhibitはこのレッスンのために作られた使い捨てのベンチ鍵を使います。"
+  },
+  {
+   "en": "Receipt",
+   "mr": "Pavati",
+   "es": "Recibo",
+   "fr": "Reçu",
+   "it": "Ricevuta",
+   "nl": "Ontvangstbewijs",
+   "ja": "領収書"
+  },
+  {
+   "en": "Verify",
+   "mr": "Verify kara",
+   "es": "Verificar",
+   "fr": "Vérifier",
+   "it": "Verifica",
+   "nl": "Verifiëren",
+   "ja": "検証"
+  },
+  {
+   "en": "Hash check",
+   "mr": "Hash tapasni",
+   "es": "Comprobación del hash",
+   "fr": "Contrôle du hash",
+   "it": "Controllo dell'hash",
+   "nl": "Hash-controle",
+   "ja": "ハッシュの確認"
+  },
+  {
+   "en": "Recomputed hash",
+   "mr": "Punha kadhlela hash",
+   "es": "Hash recalculado",
+   "fr": "Hash recalculé",
+   "it": "Hash ricalcolato",
+   "nl": "Opnieuw berekende hash",
+   "ja": "再計算したハッシュ"
+  },
+  {
+   "en": "The receipt's hash field",
+   "mr": "Pavati che hash field",
+   "es": "El campo hash del recibo",
+   "fr": "Le champ hash du reçu",
+   "it": "Il campo hash della ricevuta",
+   "nl": "Het hash-veld van het ontvangstbewijs",
+   "ja": "領収書のhashフィールド"
+  },
+  {
+   "en": "Bindings",
+   "mr": "Bandhane",
+   "es": "Vínculos",
+   "fr": "Liens",
+   "it": "Vincoli",
+   "nl": "Bindingen",
+   "ja": "バインディング"
+  },
+  {
+   "en": "The exercise",
+   "mr": "Sarav",
+   "es": "El ejercicio",
+   "fr": "L'exercice",
+   "it": "L'esercizio",
+   "nl": "De oefening",
+   "ja": "演習"
+  },
+  {
+   "en": "Complete a crossing and hold both receipts. Compare them field by field. Then complete one where only two of the three bindings are present, and read what it is called.",
+   "mr": "Ek crossing purn kara ani donhi pavati theva. Tyanchi field-b-field tulana kara. Mag ek crossing ase purn kara jyat teen paiki fakt don bandhane astat, ani tyala kay mhantat te vacha.",
+   "es": "Completa un cruce y quédate con los dos recibos. Compáralos campo por campo. Después completa uno en el que solo estén dos de los tres vínculos, y lee cómo se llama.",
+   "fr": "Termine un croisement et garde les deux reçus. Compare-les champ par champ. Ensuite, termine-en un où seuls deux des trois liens sont présents, et lis comment il s'appelle.",
+   "it": "Completa un incrocio e tieni entrambe le ricevute. Confrontale campo per campo. Poi completane uno in cui sono presenti solo due dei tre vincoli, e leggi come viene chiamato.",
+   "nl": "Voltooi een kruising en houd beide ontvangstbewijzen. Vergelijk ze veld voor veld. Voltooi er daarna een waar maar twee van de drie bindingen aanwezig zijn, en lees hoe die heet.",
+   "ja": "クロッシングを1つ完了し、両方の領収書を持ってください。フィールドごとに比べてください。次に、3つのバインディングのうち2つだけがあるクロッシングを完了し、それが何と呼ばれるかを読んでください。"
+  },
+  {
+   "en": "1. What does a receipt pair prove?",
+   "mr": "1. Pavati chi jodi kay siddha karte?",
+   "es": "1. ¿Qué prueba un par de recibos?",
+   "fr": "1. Que prouve une paire de reçus ?",
+   "it": "1. Che cosa prova una coppia di ricevute?",
+   "nl": "1. Wat bewijst een paar ontvangstbewijzen?",
+   "ja": "1. 領収書のペアは何を証明しますか？"
+  },
+  {
+   "en": "2. What does it NOT prove?",
+   "mr": "2. Ti kay siddha karat NAHI?",
+   "es": "2. ¿Qué NO prueba?",
+   "fr": "2. Que ne prouve-t-elle PAS ?",
+   "it": "2. Che cosa NON prova?",
+   "nl": "2. Wat bewijst het NIET?",
+   "ja": "2. それは何を証明しませんか？"
+  },
+  {
+   "en": "Send back: the receipt pair, the fields that match, and your two answers in your own words.",
+   "mr": "Parat pathva: pavati chi jodi, julnari fields, ani tumchi don uttare tumchya swatachya shabdat.",
+   "es": "Envía de vuelta: el par de recibos, los campos que coinciden, y tus dos respuestas con tus propias palabras.",
+   "fr": "Renvoie : la paire de reçus, les champs qui concordent, et tes deux réponses avec tes propres mots.",
+   "it": "Rimanda indietro: la coppia di ricevute, i campi che coincidono, e le tue due risposte con parole tue.",
+   "nl": "Stuur terug: het paar ontvangstbewijzen, de velden die overeenkomen, en je twee antwoorden in je eigen woorden.",
+   "ja": "送り返してください：領収書のペア、一致するフィールド、そして自分の言葉での2つの答え。"
+  },
+  {
+   "en": "StegLearn, Lesson 7 of the hash chain series. Earlier lessons: Hash Check, Chain Builder, Replay Bench, Divergence Finder, Signing Bench, Anchor Desk.",
+   "mr": "StegLearn, hash chain series madhil Dhada 7. Adhiche dhade: Hash Check, Chain Builder, Replay Bench, Divergence Finder, Signing Bench, Anchor Desk.",
+   "es": "StegLearn, Lección 7 de la serie de la cadena de hashes. Lecciones anteriores: Hash Check, Chain Builder, Replay Bench, Divergence Finder, Signing Bench, Anchor Desk.",
+   "fr": "StegLearn, Leçon 7 de la série sur la chaîne de hashes. Leçons précédentes : Hash Check, Chain Builder, Replay Bench, Divergence Finder, Signing Bench, Anchor Desk.",
+   "it": "StegLearn, Lezione 7 della serie sulla catena di hash. Lezioni precedenti: Hash Check, Chain Builder, Replay Bench, Divergence Finder, Signing Bench, Anchor Desk.",
+   "nl": "StegLearn, Les 7 van de hashketen-reeks. Eerdere lessen: Hash Check, Chain Builder, Replay Bench, Divergence Finder, Signing Bench, Anchor Desk.",
+   "ja": "StegLearn、ハッシュチェーンシリーズのレッスン7。これまでのレッスン：Hash Check、Chain Builder、Replay Bench、Divergence Finder、Signing Bench、Anchor Desk。"
+  },
+  {
+   "en": "This browser cannot make keys or signatures here, so no crossing was performed.",
+   "mr": "Ha browser ithe keys kinva sahi banavu shakat nahi, mhanun ekhi crossing jhale nahi.",
+   "es": "Este navegador no puede crear claves ni firmas aquí, así que no se realizó ningún cruce.",
+   "fr": "Ce navigateur ne peut pas créer de clés ni de signatures ici, donc aucun croisement n'a été réalisé.",
+   "it": "Questo browser non può creare chiavi o firme qui, quindi non è stato eseguito nessun incrocio.",
+   "nl": "Deze browser kan hier geen sleutels of handtekeningen maken, dus er is geen kruising uitgevoerd.",
+   "ja": "このブラウザではここで鍵や署名を作れないため、クロッシングは実行されませんでした。"
+  },
+  {
+   "en": "Every field needs a value before the crossing can be performed: both party names, the crossing label, the agreed text, and the witness name when the witness binds. Nothing was signed.",
+   "mr": "Crossing karnyapurvi pratyek field madhe value have: donhi pakshanchi nave, crossing che label, sahmat text, ani sakshidar bandhala jat asel tar sakshidar che nav. Kashavarhi sahi jhali nahi.",
+   "es": "Cada campo necesita un valor antes de poder realizar el cruce: los dos nombres de las partes, la etiqueta del cruce, el texto acordado, y el nombre del testigo cuando el testigo se vincula. No se firmó nada.",
+   "fr": "Chaque champ a besoin d'une valeur avant que le croisement puisse être réalisé : les deux noms des parties, l'étiquette du croisement, le texte convenu, et le nom du témoin quand le témoin se lie. Rien n'a été signé.",
+   "it": "Ogni campo ha bisogno di un valore prima che l'incrocio possa essere eseguito: i due nomi delle parti, l'etichetta dell'incrocio, il testo concordato, e il nome del testimone quando il testimone si lega. Non è stato firmato niente.",
+   "nl": "Elk veld heeft een waarde nodig voordat de kruising kan worden uitgevoerd: beide partijnamen, het label van de kruising, de afgesproken tekst, en de naam van de getuige wanneer de getuige zich bindt. Er is niets ondertekend.",
+   "ja": "クロッシングを実行する前に、すべてのフィールドに値が必要です：両当事者の名前、クロッシングのラベル、合意したテキスト、そして証人が結びつく場合は証人の名前。何も署名されませんでした。"
+  },
+  {
+   "en": "Names, the label, and the agreed text each stay on one line, because the signed content is built line by line. Nothing was signed.",
+   "mr": "Nave, label, ani sahmat text pratyek ekach olivar rahte, karan sahi kelela content ol-b-ol banavla jato. Kashavarhi sahi jhali nahi.",
+   "es": "Los nombres, la etiqueta y el texto acordado quedan cada uno en una sola línea, porque el contenido firmado se construye línea por línea. No se firmó nada.",
+   "fr": "Les noms, l'étiquette et le texte convenu restent chacun sur une seule ligne, parce que le contenu signé se construit ligne par ligne. Rien n'a été signé.",
+   "it": "I nomi, l'etichetta e il testo concordato stanno ciascuno su una sola riga, perché il contenuto firmato si costruisce riga per riga. Non è stato firmato niente.",
+   "nl": "Namen, het label en de afgesproken tekst blijven elk op één regel, omdat de ondertekende inhoud regel voor regel wordt opgebouwd. Er is niets ondertekend.",
+   "ja": "名前、ラベル、合意したテキストは、それぞれ1行に収まります。署名されるコンテンツが行ごとに作られるためです。何も署名されませんでした。"
+  },
+  {
+   "en": "The crossing could not be performed in this browser. Nothing was signed.",
+   "mr": "Ya browser madhe crossing purn karta ale nahi. Kashavarhi sahi jhali nahi.",
+   "es": "El cruce no se pudo realizar en este navegador. No se firmó nada.",
+   "fr": "Le croisement n'a pas pu être réalisé dans ce navigateur. Rien n'a été signé.",
+   "it": "L'incrocio non ha potuto essere eseguito in questo browser. Non è stato firmato niente.",
+   "nl": "De kruising kon in deze browser niet worden uitgevoerd. Er is niets ondertekend.",
+   "ja": "このブラウザではクロッシングを完了できませんでした。何も署名されませんでした。"
+  },
+  {
+   "en": "There is no pair from Part 1 yet. Perform a crossing in Part 1 first, and its two copies can be loaded here.",
+   "mr": "Bhag 1 madhil jodi ajun tayar nahi. Adhi Bhag 1 madhe crossing kara, mag tyachya don copy ithe load karta yetil.",
+   "es": "Todavía no hay ningún par de la Parte 1. Realiza primero un cruce en la Parte 1, y sus dos copias se podrán cargar aquí.",
+   "fr": "Il n'y a pas encore de paire de la Partie 1. Réalise d'abord un croisement dans la Partie 1, et ses deux copies pourront être chargées ici.",
+   "it": "Non c'è ancora nessuna coppia dalla Parte 1. Prima esegui un incrocio nella Parte 1, e le sue due copie potranno essere caricate qui.",
+   "nl": "Er is nog geen paar uit Deel 1. Voer eerst een kruising uit in Deel 1, en dan kunnen de twee kopieën hier worden geladen.",
+   "ja": "パート1のペアはまだありません。まずパート1でクロッシングを実行してください。その2つのコピーをここに読み込めます。"
+  },
+  {
+   "en": "Every field in the format's order agrees between the two copies. The pair is one receipt held twice.",
+   "mr": "Format chya kramatil pratyek field don copy madhe julte. Hi jodi mhanje ekach pavati, don jagi thevleli.",
+   "es": "Cada campo, en el orden del formato, coincide entre las dos copias. El par es un solo recibo guardado dos veces.",
+   "fr": "Chaque champ, dans l'ordre du format, concorde entre les deux copies. La paire est un seul reçu, conservé deux fois.",
+   "it": "Ogni campo, nell'ordine del formato, coincide tra le due copie. La coppia è una sola ricevuta, conservata due volte.",
+   "nl": "Elk veld, in de volgorde van het formaat, komt overeen tussen de twee kopieën. Het paar is één ontvangstbewijs, twee keer bewaard.",
+   "ja": "フォーマットの順番のすべてのフィールドが、2つのコピーの間で一致します。このペアは、2回持たれた1つの領収書です。"
+  },
+  {
+   "en": "The recomputed hash equals the receipt's hash field, character for character.",
+   "mr": "Punha kadhlela hash pavati chya hash field shi akshar-na-akshar julato.",
+   "es": "El hash recalculado es igual al campo hash del recibo, carácter por carácter.",
+   "fr": "Le hash recalculé est égal au champ hash du reçu, caractère pour caractère.",
+   "it": "L'hash ricalcolato è uguale al campo hash della ricevuta, carattere per carattere.",
+   "nl": "De opnieuw berekende hash is gelijk aan het hash-veld van het ontvangstbewijs, teken voor teken.",
+   "ja": "再計算したハッシュは、領収書のhashフィールドと文字単位で一致します。"
+  },
+  {
+   "en": "The recomputed hash does not match the hash field. The signed content rebuilt from this receipt is not the content the hash field was taken from.",
+   "mr": "Punha kadhlela hash hash field shi julat nahi. Ya pavati varun punha banavlela sahi kelela content ha to content nahi jyavarun hash field ghetla gela hota.",
+   "es": "El hash recalculado no coincide con el campo hash. El contenido firmado reconstruido desde este recibo no es el contenido del que se tomó el campo hash.",
+   "fr": "Le hash recalculé ne correspond pas au champ hash. Le contenu signé reconstruit à partir de ce reçu n'est pas le contenu dont le champ hash a été tiré.",
+   "it": "L'hash ricalcolato non coincide con il campo hash. Il contenuto firmato ricostruito da questa ricevuta non è il contenuto da cui è stato preso il campo hash.",
+   "nl": "De opnieuw berekende hash komt niet overeen met het hash-veld. De ondertekende inhoud die uit dit ontvangstbewijs is opgebouwd, is niet de inhoud waar het hash-veld van is genomen.",
+   "ja": "再計算したハッシュはhashフィールドと一致しません。この領収書から再構築された署名されるコンテンツは、hashフィールドが取られたコンテンツではありません。"
+  },
+  {
+   "en": "The public key could not be read as a 65 byte raw P-256 key, so the fingerprint and the signature could not be checked against it.",
+   "mr": "Public key 65 byte raw P-256 key mhanun vachata ali nahi, mhanun fingerprint ani sahi tichyashi tapasta ali nahi.",
+   "es": "La clave pública no se pudo leer como una clave P-256 cruda de 65 bytes, así que la huella y la firma no se pudieron comprobar contra ella.",
+   "fr": "La clé publique n'a pas pu être lue comme une clé P-256 brute de 65 octets, donc l'empreinte et la signature n'ont pas pu être contrôlées contre elle.",
+   "it": "La chiave pubblica non ha potuto essere letta come una chiave P-256 grezza da 65 byte, quindi l'impronta e la firma non hanno potuto essere controllate contro di essa.",
+   "nl": "De publieke sleutel kon niet worden gelezen als een ruwe P-256-sleutel van 65 bytes, dus de vingerafdruk en de handtekening konden niet tegen haar worden gecontroleerd.",
+   "ja": "公開鍵を65バイトの生のP-256鍵として読めなかったため、フィンガープリントと署名をそれと照合できませんでした。"
+  },
+  {
+   "en": "The fingerprint matches the public key. The signature verifies over the signed content.",
+   "mr": "Fingerprint public key shi julte. Sahi kelelya content var sahi verify hote.",
+   "es": "La huella coincide con la clave pública. La firma se verifica sobre el contenido firmado.",
+   "fr": "L'empreinte correspond à la clé publique. La signature se vérifie sur le contenu signé.",
+   "it": "L'impronta coincide con la chiave pubblica. La firma si verifica sul contenuto firmato.",
+   "nl": "De vingerafdruk komt overeen met de publieke sleutel. De handtekening verifieert over de ondertekende inhoud.",
+   "ja": "フィンガープリントは公開鍵と一致します。署名は署名されるコンテンツに対して検証できます。"
+  },
+  {
+   "en": "The fingerprint matches the public key. The signature does not verify over the signed content.",
+   "mr": "Fingerprint public key shi julte. Sahi kelelya content var sahi verify hot nahi.",
+   "es": "La huella coincide con la clave pública. La firma no se verifica sobre el contenido firmado.",
+   "fr": "L'empreinte correspond à la clé publique. La signature ne se vérifie pas sur le contenu signé.",
+   "it": "L'impronta coincide con la chiave pubblica. La firma non si verifica sul contenuto firmato.",
+   "nl": "De vingerafdruk komt overeen met de publieke sleutel. De handtekening verifieert niet over de ondertekende inhoud.",
+   "ja": "フィンガープリントは公開鍵と一致します。署名は署名されるコンテンツに対して検証できません。"
+  },
+  {
+   "en": "The fingerprint does not match its key. The signature verifies over the signed content.",
+   "mr": "Fingerprint tichya key shi julat nahi. Sahi kelelya content var sahi verify hote.",
+   "es": "La huella no coincide con su clave. La firma se verifica sobre el contenido firmado.",
+   "fr": "L'empreinte ne correspond pas à sa clé. La signature se vérifie sur le contenu signé.",
+   "it": "L'impronta non coincide con la sua chiave. La firma si verifica sul contenuto firmato.",
+   "nl": "De vingerafdruk komt niet overeen met zijn sleutel. De handtekening verifieert over de ondertekende inhoud.",
+   "ja": "フィンガープリントはその鍵と一致しません。署名は署名されるコンテンツに対して検証できます。"
+  },
+  {
+   "en": "The fingerprint does not match its key. The signature does not verify over the signed content.",
+   "mr": "Fingerprint tichya key shi julat nahi. Sahi kelelya content var sahi verify hot nahi.",
+   "es": "La huella no coincide con su clave. La firma no se verifica sobre el contenido firmado.",
+   "fr": "L'empreinte ne correspond pas à sa clé. La signature ne se vérifie pas sur le contenu signé.",
+   "it": "L'impronta non coincide con la sua chiave. La firma non si verifica sul contenuto firmato.",
+   "nl": "De vingerafdruk komt niet overeen met zijn sleutel. De handtekening verifieert niet over de ondertekende inhoud.",
+   "ja": "フィンガープリントはその鍵と一致しません。署名は署名されるコンテンツに対して検証できません。"
+  },
+  {
+   "en": "This browser cannot compute SHA-256 or verify signatures here, so no verification was run. No verdict was given.",
+   "mr": "Ha browser ithe SHA-256 ganana karu shakat nahi kinva sahi verify karu shakat nahi, mhanun verification jhale nahi. Kontach verdict dila gela nahi.",
+   "es": "Este navegador no puede calcular SHA-256 ni verificar firmas aquí, así que no se hizo ninguna verificación. No se dio ningún veredicto.",
+   "fr": "Ce navigateur ne peut pas calculer de SHA-256 ni vérifier de signatures ici, donc aucune vérification n'a été faite. Aucun verdict n'a été donné.",
+   "it": "Questo browser non può calcolare SHA-256 né verificare firme qui, quindi non è stata fatta nessuna verifica. Non è stato dato nessun verdetto.",
+   "nl": "Deze browser kan hier geen SHA-256 berekenen of handtekeningen verifiëren, dus er is geen verificatie uitgevoerd. Er is geen oordeel gegeven.",
+   "ja": "このブラウザではここでSHA-256を計算したり署名を検証したりできないため、検証は実行されませんでした。判定は出されませんでした。"
+  },
+  {
+   "en": "The hash matches the content, both parties' bindings verify, and a witness binding is present and verifies. This crossing is executed.",
+   "mr": "Hash content shi julato, donhi pakshanchi bandhane verify hotat, ani sakshidarache bandhan aahe ani te verify hote. He crossing executed aahe.",
+   "es": "El hash coincide con el contenido, los vínculos de las dos partes se verifican, y hay un vínculo de testigo presente que también se verifica. Este cruce es executed.",
+   "fr": "Le hash correspond au contenu, les liens des deux parties se vérifient, et un lien de témoin est présent et se vérifie. Ce croisement est executed.",
+   "it": "L'hash coincide con il contenuto, i vincoli di entrambe le parti si verificano, ed è presente un vincolo del testimone che si verifica. Questo incrocio è executed.",
+   "nl": "De hash komt overeen met de inhoud, de bindingen van beide partijen verifiëren, en er is een getuigenbinding aanwezig die verifieert. Deze kruising is executed.",
+   "ja": "ハッシュはコンテンツと一致し、両当事者のバインディングが検証でき、証人のバインディングが存在して検証できます。このクロッシングはexecutedです。"
+  },
+  {
+   "en": "The hash matches the content and both parties' bindings verify, and there is no witness. This crossing is attested.",
+   "mr": "Hash content shi julato ani donhi pakshanchi bandhane verify hotat, ani sakshidar nahi. He crossing attested aahe.",
+   "es": "El hash coincide con el contenido y los vínculos de las dos partes se verifican, y no hay testigo. Este cruce es attested.",
+   "fr": "Le hash correspond au contenu et les liens des deux parties se vérifient, et il n'y a pas de témoin. Ce croisement est attested.",
+   "it": "L'hash coincide con il contenuto e i vincoli di entrambe le parti si verificano, e non c'è nessun testimone. Questo incrocio è attested.",
+   "nl": "De hash komt overeen met de inhoud en de bindingen van beide partijen verifiëren, en er is geen getuige. Deze kruising is attested.",
+   "ja": "ハッシュはコンテンツと一致し、両当事者のバインディングが検証でき、証人はいません。このクロッシングはattestedです。"
+  },
+  {
+   "en": "The receipt field is empty. Paste a receipt first, or load an exhibit.",
+   "mr": "Pavati che field rikame aahe. Adhi pavati paste kara, kinva exhibit load kara.",
+   "es": "El campo del recibo está vacío. Pega primero un recibo, o carga un Exhibit.",
+   "fr": "Le champ du reçu est vide. Colle d'abord un reçu, ou charge un Exhibit.",
+   "it": "Il campo della ricevuta è vuoto. Prima incolla una ricevuta, o carica un Exhibit.",
+   "nl": "Het veld van het ontvangstbewijs is leeg. Plak eerst een ontvangstbewijs, of laad een Exhibit.",
+   "ja": "領収書のフィールドが空です。まず領収書を貼り付けるか、Exhibitを読み込んでください。"
+  },
+  {
+   "en": "The receipt does not end as the format requires. After b_signature it carries either the single line \"witness: none\" or the four w_ lines, in order. No verdict was given.",
+   "mr": "Pavati format la havee tashi sampat nahi. b_signature nanter ektar ekach ol \"witness: none\" yete kinva char w_ oli, kramane. Kontach verdict dila gela nahi.",
+   "es": "El recibo no termina como exige el formato. Después de b_signature lleva o bien la única línea \"witness: none\" o bien las cuatro líneas w_, en orden. No se dio ningún veredicto.",
+   "fr": "Le reçu ne se termine pas comme le format l'exige. Après b_signature, il porte soit la ligne unique \"witness: none\", soit les quatre lignes w_, dans l'ordre. Aucun verdict n'a été donné.",
+   "it": "La ricevuta non finisce come richiede il formato. Dopo b_signature porta o la singola riga \"witness: none\" o le quattro righe w_, in ordine. Non è stato dato nessun verdetto.",
+   "nl": "Het ontvangstbewijs eindigt niet zoals het formaat vereist. Na b_signature draagt het ofwel de ene regel \"witness: none\" ofwel de vier w_-regels, in volgorde. Er is geen oordeel gegeven.",
+   "ja": "領収書が、フォーマットが要求する形で終わっていません。b_signatureの後には、1行だけの「witness: none」か、順番通りの4つのw_行のどちらかが来ます。判定は出されませんでした。"
+  },
+  {
+   "en": "The hash field could not be read as a 64 character hash. No verdict was given.",
+   "mr": "Hash field 64 aksharancha hash mhanun vachata aala nahi. Kontach verdict dila gela nahi.",
+   "es": "El campo hash no se pudo leer como un hash de 64 caracteres. No se dio ningún veredicto.",
+   "fr": "Le champ hash n'a pas pu être lu comme un hash de 64 caractères. Aucun verdict n'a été donné.",
+   "it": "Il campo hash non ha potuto essere letto come un hash di 64 caratteri. Non è stato dato nessun verdetto.",
+   "nl": "Het hash-veld kon niet worden gelezen als een hash van 64 tekens. Er is geen oordeel gegeven.",
+   "ja": "hashフィールドを64文字のハッシュとして読めませんでした。判定は出されませんでした。"
+  },
+  {
+   "en": "The first receipt could not be read. The receipt field is empty. Paste a receipt first, or load an exhibit.",
+   "mr": "Pahili pavati vachata ali nahi. Pavati che field rikame aahe. Adhi pavati paste kara, kinva exhibit load kara.",
+   "es": "El primer recibo no se pudo leer. El campo del recibo está vacío. Pega primero un recibo, o carga un Exhibit.",
+   "fr": "Le premier reçu n'a pas pu être lu. Le champ du reçu est vide. Colle d'abord un reçu, ou charge un Exhibit.",
+   "it": "La prima ricevuta non ha potuto essere letta. Il campo della ricevuta è vuoto. Prima incolla una ricevuta, o carica un Exhibit.",
+   "nl": "Het eerste ontvangstbewijs kon niet worden gelezen. Het veld van het ontvangstbewijs is leeg. Plak eerst een ontvangstbewijs, of laad een Exhibit.",
+   "ja": "1つ目の領収書を読めませんでした。領収書のフィールドが空です。まず領収書を貼り付けるか、Exhibitを読み込んでください。"
+  },
+  {
+   "en": "The second receipt could not be read. The receipt field is empty. Paste a receipt first, or load an exhibit.",
+   "mr": "Dusri pavati vachata ali nahi. Pavati che field rikame aahe. Adhi pavati paste kara, kinva exhibit load kara.",
+   "es": "El segundo recibo no se pudo leer. El campo del recibo está vacío. Pega primero un recibo, o carga un Exhibit.",
+   "fr": "Le deuxième reçu n'a pas pu être lu. Le champ du reçu est vide. Colle d'abord un reçu, ou charge un Exhibit.",
+   "it": "La seconda ricevuta non ha potuto essere letta. Il campo della ricevuta è vuoto. Prima incolla una ricevuta, o carica un Exhibit.",
+   "nl": "Het tweede ontvangstbewijs kon niet worden gelezen. Het veld van het ontvangstbewijs is leeg. Plak eerst een ontvangstbewijs, of laad een Exhibit.",
+   "ja": "2つ目の領収書を読めませんでした。領収書のフィールドが空です。まず領収書を貼り付けるか、Exhibitを読み込んでください。"
+  },
+  {
+   "en": "The first receipt could not be read. The receipt does not end as the format requires. After b_signature it carries either the single line \"witness: none\" or the four w_ lines, in order. No verdict was given.",
+   "mr": "Pahili pavati vachata ali nahi. Pavati format la havee tashi sampat nahi. b_signature nanter ektar ekach ol \"witness: none\" yete kinva char w_ oli, kramane. Kontach verdict dila gela nahi.",
+   "es": "El primer recibo no se pudo leer. El recibo no termina como exige el formato. Después de b_signature lleva o bien la única línea \"witness: none\" o bien las cuatro líneas w_, en orden. No se dio ningún veredicto.",
+   "fr": "Le premier reçu n'a pas pu être lu. Le reçu ne se termine pas comme le format l'exige. Après b_signature, il porte soit la ligne unique \"witness: none\", soit les quatre lignes w_, dans l'ordre. Aucun verdict n'a été donné.",
+   "it": "La prima ricevuta non ha potuto essere letta. La ricevuta non finisce come richiede il formato. Dopo b_signature porta o la singola riga \"witness: none\" o le quattro righe w_, in ordine. Non è stato dato nessun verdetto.",
+   "nl": "Het eerste ontvangstbewijs kon niet worden gelezen. Het ontvangstbewijs eindigt niet zoals het formaat vereist. Na b_signature draagt het ofwel de ene regel \"witness: none\" ofwel de vier w_-regels, in volgorde. Er is geen oordeel gegeven.",
+   "ja": "1つ目の領収書を読めませんでした。領収書が、フォーマットが要求する形で終わっていません。b_signatureの後には、1行だけの「witness: none」か、順番通りの4つのw_行のどちらかが来ます。判定は出されませんでした。"
+  },
+  {
+   "en": "The second receipt could not be read. The receipt does not end as the format requires. After b_signature it carries either the single line \"witness: none\" or the four w_ lines, in order. No verdict was given.",
+   "mr": "Dusri pavati vachata ali nahi. Pavati format la havee tashi sampat nahi. b_signature nanter ektar ekach ol \"witness: none\" yete kinva char w_ oli, kramane. Kontach verdict dila gela nahi.",
+   "es": "El segundo recibo no se pudo leer. El recibo no termina como exige el formato. Después de b_signature lleva o bien la única línea \"witness: none\" o bien las cuatro líneas w_, en orden. No se dio ningún veredicto.",
+   "fr": "Le deuxième reçu n'a pas pu être lu. Le reçu ne se termine pas comme le format l'exige. Après b_signature, il porte soit la ligne unique \"witness: none\", soit les quatre lignes w_, dans l'ordre. Aucun verdict n'a été donné.",
+   "it": "La seconda ricevuta non ha potuto essere letta. La ricevuta non finisce come richiede il formato. Dopo b_signature porta o la singola riga \"witness: none\" o le quattro righe w_, in ordine. Non è stato dato nessun verdetto.",
+   "nl": "Het tweede ontvangstbewijs kon niet worden gelezen. Het ontvangstbewijs eindigt niet zoals het formaat vereist. Na b_signature draagt het ofwel de ene regel \"witness: none\" ofwel de vier w_-regels, in volgorde. Er is geen oordeel gegeven.",
+   "ja": "2つ目の領収書を読めませんでした。領収書が、フォーマットが要求する形で終わっていません。b_signatureの後には、1行だけの「witness: none」か、順番通りの4つのw_行のどちらかが来ます。判定は出されませんでした。"
+  },
+  {
+   "en": "The first receipt could not be read. The hash field could not be read as a 64 character hash. No verdict was given.",
+   "mr": "Pahili pavati vachata ali nahi. Hash field 64 aksharancha hash mhanun vachata aala nahi. Kontach verdict dila gela nahi.",
+   "es": "El primer recibo no se pudo leer. El campo hash no se pudo leer como un hash de 64 caracteres. No se dio ningún veredicto.",
+   "fr": "Le premier reçu n'a pas pu être lu. Le champ hash n'a pas pu être lu comme un hash de 64 caractères. Aucun verdict n'a été donné.",
+   "it": "La prima ricevuta non ha potuto essere letta. Il campo hash non ha potuto essere letto come un hash di 64 caratteri. Non è stato dato nessun verdetto.",
+   "nl": "Het eerste ontvangstbewijs kon niet worden gelezen. Het hash-veld kon niet worden gelezen als een hash van 64 tekens. Er is geen oordeel gegeven.",
+   "ja": "1つ目の領収書を読めませんでした。hashフィールドを64文字のハッシュとして読めませんでした。判定は出されませんでした。"
+  },
+  {
+   "en": "The second receipt could not be read. The hash field could not be read as a 64 character hash. No verdict was given.",
+   "mr": "Dusri pavati vachata ali nahi. Hash field 64 aksharancha hash mhanun vachata aala nahi. Kontach verdict dila gela nahi.",
+   "es": "El segundo recibo no se pudo leer. El campo hash no se pudo leer como un hash de 64 caracteres. No se dio ningún veredicto.",
+   "fr": "Le deuxième reçu n'a pas pu être lu. Le champ hash n'a pas pu être lu comme un hash de 64 caractères. Aucun verdict n'a été donné.",
+   "it": "La seconda ricevuta non ha potuto essere letta. Il campo hash non ha potuto essere letto come un hash di 64 caratteri. Non è stato dato nessun verdetto.",
+   "nl": "Het tweede ontvangstbewijs kon niet worden gelezen. Het hash-veld kon niet worden gelezen als een hash van 64 tekens. Er is geen oordeel gegeven.",
+   "ja": "2つ目の領収書を読めませんでした。hashフィールドを64文字のハッシュとして読めませんでした。判定は出されませんでした。"
+  }
+ ]
+}

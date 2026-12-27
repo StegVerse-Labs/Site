@@ -1,0 +1,1059 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>The Assistant, Rebuilt</title>
+<style>
+  :root{
+    --bg:#ffffff; --fg:#111111; --muted:#555555; --line:#c8c8c8;
+    --panel:#f4f4f4; --field:#ffffff; --btn-bg:#111111; --btn-fg:#ffffff;
+    --chip-bg:#e8e8e8; --chip-fg:#111111; --good:#0b6e2f; --warn:#8a5a00;
+    --flash:#fff3b0; --focus:#005fcc; --human:#eef4ff;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#121212; --fg:#f2f2f2; --muted:#aaaaaa; --line:#3a3a3a;
+      --panel:#1c1c1c; --field:#1a1a1a; --btn-bg:#f2f2f2; --btn-fg:#111111;
+      --chip-bg:#2c2c2c; --chip-fg:#f2f2f2; --good:#4cc38a; --warn:#e0a63f;
+      --flash:#4a3f00; --focus:#66aaff; --human:#16233d;
+    }
+  }
+  *{ box-sizing:border-box; }
+  body{
+    margin:0; background:var(--bg); color:var(--fg);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size:17px; line-height:1.5; padding:20px 16px 40px;
+  }
+  main{ max-width:1080px; margin:0 auto; }
+  h1{ font-size:32px; line-height:1.15; margin:0 0 6px; font-weight:700; }
+  h2{ font-size:20px; margin:0 0 10px; }
+  .sub{ color:var(--muted); margin:0 0 16px; }
+  .intro{ border:1px solid var(--line); border-radius:10px; background:var(--panel); padding:14px 16px; margin:0 0 16px; }
+  .intro p{ margin:0 0 10px; } .intro p:last-child{ margin:0; }
+  .callbar{ display:flex; flex-wrap:wrap; gap:10px 22px; align-items:center; border:1px solid var(--line); border-radius:10px; padding:10px 14px; margin:0 0 16px; }
+  .callbar .stat b{ font-variant-numeric:tabular-nums; }
+  .grid{ display:grid; grid-template-columns: 1.15fr 1fr; gap:16px; align-items:start; }
+  @media (max-width: 860px){ .grid{ grid-template-columns: 1fr; } }
+  .pane{ border:1px solid var(--line); border-radius:10px; padding:14px 16px; background:var(--bg); }
+  .pane h2{ display:flex; justify-content:space-between; align-items:baseline; }
+  .pane h2 .tag{ font-size:12px; color:var(--muted); font-weight:400; }
+  #messages{ display:flex; flex-direction:column; gap:10px; min-height:260px; margin-bottom:12px; }
+  .msg{ max-width:92%; padding:9px 12px; border-radius:12px; white-space:pre-wrap; }
+  .msg.assistant{ background:var(--panel); align-self:flex-start; border-bottom-left-radius:2px; }
+  .msg.caller{ background:var(--btn-bg); color:var(--btn-fg); align-self:flex-end; border-bottom-right-radius:2px; }
+  .msg .who{ display:block; font-size:12px; opacity:.75; margin-bottom:2px; }
+  #actions{ display:flex; flex-wrap:wrap; gap:8px; margin:0 0 12px; }
+  button{
+    font:inherit; font-size:15px; border-radius:999px; border:1px solid var(--line);
+    background:var(--chip-bg); color:var(--chip-fg); padding:8px 14px; cursor:pointer;
+  }
+  button.primary{ background:var(--btn-bg); color:var(--btn-fg); border-color:var(--btn-bg); }
+  button:focus-visible, input:focus-visible{ outline:2px solid var(--focus); outline-offset:2px; }
+  .inputrow{ display:flex; gap:8px; }
+  .inputrow input{
+    flex:1; font:inherit; padding:9px 12px; border-radius:10px;
+    border:1px solid var(--line); background:var(--field); color:var(--fg);
+  }
+  dl{ margin:0; display:grid; grid-template-columns: 128px 1fr; row-gap:7px; column-gap:10px; }
+  dt{ color:var(--muted); font-size:14px; padding-top:1px; }
+  dd{ margin:0; min-height:1.4em; border-radius:6px; padding:0 4px; }
+  dd.flash{ animation: flash 1.2s ease-out; }
+  @keyframes flash{ 0%{ background:var(--flash); } 100%{ background:transparent; } }
+  dd .empty{ color:var(--muted); }
+  .appts{ margin:12px 0 0; padding:0; list-style:none; display:flex; flex-direction:column; gap:8px; }
+  .appts li{ border:1px solid var(--line); border-radius:8px; padding:8px 10px; background:var(--panel); }
+  .appts .st{ font-weight:700; } .appts .cancelled{ opacity:.65; }
+  .acts{ margin:12px 0 0; padding-left:18px; }
+  .acts li{ margin-bottom:4px; }
+  .policy{ border:1px solid var(--warn); border-radius:8px; padding:10px 12px; margin:10px 0; }
+  .policy b{ color:var(--warn); }
+  #humanPane{ background:var(--human); }
+  #humanPane table{ border-collapse:collapse; width:100%; margin:8px 0; }
+  #humanPane td, #humanPane th{ border:1px solid var(--line); padding:6px 9px; text-align:left; font-size:15px; vertical-align:top; }
+  .receiptpair{ display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:12px 0; }
+  @media (max-width: 700px){ .receiptpair{ grid-template-columns:1fr; } }
+  .receipt{ border:1px dashed var(--line); border-radius:8px; padding:10px 12px; font-size:14px; }
+  .receipt h3{ margin:0 0 6px; font-size:15px; }
+  .receipt .hash{ font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:11.5px; word-break:break-all; }
+  .receipt dl{ grid-template-columns: 96px 1fr; row-gap:3px; }
+  .note{ color:var(--muted); font-size:14px; }
+  .routes details{ border:1px solid var(--line); border-radius:10px; padding:12px 16px; margin:0 0 12px; background:var(--bg); }
+  .routes summary{ font-weight:700; cursor:pointer; font-size:18px; }
+  .routes details details{ background:var(--panel); margin-top:10px; }
+  .routes details details summary{ font-size:16px; }
+  .routes table{ border-collapse:collapse; width:100%; margin:8px 0; }
+  .routes td, .routes th{ border:1px solid var(--line); padding:6px 9px; text-align:left; font-size:15px; vertical-align:top; }
+  .routes ol, .routes ul{ margin:8px 0; padding-left:22px; }
+  .routes li{ margin-bottom:4px; }
+  #deptPane{ background:var(--human); }
+  #deptPane table{ border-collapse:collapse; width:100%; margin:8px 0; }
+  #deptPane td, #deptPane th{ border:1px solid var(--line); padding:6px 9px; text-align:left; font-size:15px; vertical-align:top; }
+  #recipientPane{ background:var(--human); }
+  #recipientPane table{ border-collapse:collapse; width:100%; margin:8px 0; }
+  #recipientPane td, #recipientPane th{ border:1px solid var(--line); padding:6px 9px; text-align:left; font-size:15px; vertical-align:top; white-space:pre-wrap; }
+  .notif{ border:1px solid var(--good); border-radius:8px; padding:10px 12px; margin:10px 0; }
+  .notif b{ color:var(--good); }
+  #liveTranscript{ font-size:18px; min-height:1.6em; }
+  footer{ margin-top:22px; color:var(--muted); font-size:14px; }
+  [hidden]{ display:none !important; }
+</style>
+</head>
+<body>
+<main>
+  <h1>The Assistant, Rebuilt</h1>
+  <p class="sub">A working demo from StegLearn. You are the caller. The office, its patients, its appointments, and its policy are all fictional, invented for this demo.</p>
+
+  <section class="intro">
+    <p>This demo exists because of a real call. An office assistant spent about five minutes collecting a caller's information, then sent the caller to a person anyway. The person collected all of the same information a second time. Cancelling one appointment took twenty three minutes, and the fee policy turned out to be something the person answering the phone could not state.</p>
+    <p>Here is the same assistant, rebuilt. Everything you say is written to the record on the right exactly once, while you watch. The record stays on screen for the whole call. If a person picks up, they read the same record, and nothing is asked again. And before any cancellation is final, the fee policy is stated in plain words, with what it means for your appointment, before you confirm.</p>
+  </section>
+
+  <div class="callbar">
+    <span class="stat">Call time: <b id="timer">0:00</b></span>
+    <span class="stat">Times you were asked to repeat yourself: <b id="repeatCount">0</b></span>
+    <span class="stat">Items collected once, on the record: <b id="collectCount">0</b></span>
+    <button id="resetBtn" type="button">Start the call over</button>
+  </div>
+
+  <div class="grid">
+    <section class="pane" aria-label="Conversation">
+      <h2>Conversation <span class="tag">you are the caller</span></h2>
+      <div id="messages"></div>
+      <div id="actions"></div>
+      <form class="inputrow" id="inputForm">
+        <input id="textInput" type="text" autocomplete="off" placeholder="Type your answer here" aria-label="Type your answer here" />
+        <button class="primary" type="submit">Send</button>
+      </form>
+      <p class="note">Tip: the buttons always work. You can also type, including the words human, cancel, reschedule, or book.</p>
+    </section>
+
+    <aside class="pane" aria-label="Live record">
+      <h2>Live record <span class="tag">one record, written once</span></h2>
+      <dl>
+        <dt>Status</dt><dd id="fStatus"><span class="empty">Not identified yet</span></dd>
+        <dt>Caller name</dt><dd id="fName"><span class="empty">Waiting</span></dd>
+        <dt>Date of birth</dt><dd id="fDob"><span class="empty">Waiting</span></dd>
+        <dt>Record ID</dt><dd id="fId"><span class="empty">Waiting</span></dd>
+        <dt>Phone on file</dt><dd id="fPhone"><span class="empty">Waiting</span></dd>
+        <dt>Reason for call</dt><dd id="fReason"><span class="empty">Waiting</span></dd>
+      </dl>
+      <h2 style="margin-top:16px;">Appointments</h2>
+      <ul class="appts" id="apptList"><li class="note">None on screen yet. They appear here the moment your record opens, and they change here the moment anything is booked, moved, or cancelled.</li></ul>
+      <h2 style="margin-top:16px;">Completed acts</h2>
+      <ul class="acts" id="actList"><li class="note">Nothing completed yet.</li></ul>
+      <h2 style="margin-top:16px;">Messages on the record</h2>
+      <ul class="acts" id="msgList"><li class="note">No messages left yet. A message you leave is written here once, attached to your record.</li></ul>
+    </aside>
+  </div>
+
+  <section class="pane" id="humanPane" hidden style="margin-top:16px;">
+    <h2>Front desk <span class="tag">a person has picked up</span></h2>
+    <p id="humanGreeting"></p>
+    <p><b>What the front desk sees:</b> the same record you see, complete. Nothing about this call starts over.</p>
+    <table id="humanTable"></table>
+    <p class="note">In the call that inspired this demo, this is the moment where everything was asked a second time. Here, the count of repeated questions stays at zero, because the record carried across.</p>
+  </section>
+
+  <section class="pane" id="deptPane" hidden style="margin-top:16px;">
+    <h2>Department <span class="tag">your call has been routed</span></h2>
+    <p id="deptGreeting"></p>
+    <p><b>What the department sees:</b> the record you built on this call traveled with the transfer. Nothing starts over, and nothing is asked again.</p>
+    <table id="deptTable"></table>
+    <p class="note">The transfer itself is receipted below, in the same pair form as every other act on this page.</p>
+  </section>
+
+  <section class="pane" id="recipientPane" hidden style="margin-top:16px;">
+    <h2>Recipient's record <span class="tag">the transcript, delivered</span></h2>
+    <p><b>Live transcription:</b> as the caller speaks, the words are written here, as they are spoken.</p>
+    <p id="liveTranscript">Nothing yet.</p>
+    <div class="notif" id="notifBox" hidden></div>
+    <p id="recipientGreeting"></p>
+    <table id="recipientTable"></table>
+    <p class="note">No audio waits in a shared voicemail box. The transcript itself is the message, and it sits in the recipient's own record until they read it.</p>
+  </section>
+
+  <section class="routes" style="margin-top:22px;" aria-label="Call types">
+    <h2>Make a call as a customer:</h2>
+    <p class="sub">Every kind of call routes the same way here: identity is established exactly once, everything said is written to the one record exactly once, and every act that changes something closes with a paired receipt. Open a call type to see exactly how it routes, then try it in the conversation above.</p>
+
+    <details>
+      <summary>A customer who is not in the system</summary>
+      <p>How this call routes, step by step:</p>
+      <ol>
+        <li>The assistant asks for your name and checks the record system for it.</li>
+        <li>There is no match. The assistant says so plainly. No record is invented, no appointment is shown, and nothing about any other customer is disclosed, because there is nothing of yours on file to open.</li>
+        <li>What the assistant can still do: answer general information that belongs to no one, such as the office hours, the location, and the office phone number.</li>
+        <li>What it cannot do: book, confirm, move, or cancel an appointment, or take a message for a provider, because each of those acts has to attach to a record, and a new record is created by a person, through the new patient intake path, not by the assistant inventing one.</li>
+        <li>If you want to become a patient, the assistant routes you to the front desk for intake. The only things that travel are the name you gave and the fact that you are new. The routing is receipted, so the crossing leaves a record: a paired receipt whose act is the new caller routing, with no patient record attached.</li>
+      </ol>
+      <button type="button" class="trybtn" data-try="new">Try it: call as someone new</button>
+    </details>
+
+    <details>
+      <summary>A customer who is in the system</summary>
+      <p>These are the demo customers in the system. Use either the date of birth or the record ID to open the record. You will be asked for it once, and never again on the call.</p>
+      <table>
+        <tr><th>Customer</th><th>Date of birth</th><th>Record ID</th><th>Phone on file</th><th>Appointments on the record</th></tr>
+        <tr><td>Alex Rivera</td><td>1990-03-14</td><td>DEMO-1001</td><td>(555) 014-1001</td><td>Annual checkup with Dr. Ellis, about 30 hours from when you open this page. Lab results review with Dr. Romero, about 10 hours out.</td></tr>
+        <tr><td>Sam Okafor</td><td>1985-07-02</td><td>DEMO-1002</td><td>(555) 014-1002</td><td>Follow-up visit with Dr. Ellis, about 52 hours out.</td></tr>
+        <tr><td>Priya Nair</td><td>1978-11-25</td><td>DEMO-1003</td><td>(555) 014-1003</td><td>New patient visit with Dr. Romero, about 76 hours out.</td></tr>
+      </table>
+
+      <details>
+        <summary>Confirming an appointment</summary>
+        <p>Routing: identity once, then pick the appointment. The assistant marks it CONFIRMED on the record, in view, and the act closes with a paired receipt. Confirming a second time is refused, because the record already shows it confirmed. A confirmed appointment can still be rescheduled or cancelled later, under the same rules as a booked one.</p>
+        <button type="button" class="trybtn" data-try="confirm">Try it: confirm an appointment</button>
+      </details>
+
+      <details>
+        <summary>Making an appointment</summary>
+        <p>Routing: identity once, then pick from the open times the office actually has. The new appointment is written to the record the moment you pick, and the act closes with a paired receipt.</p>
+        <button type="button" class="trybtn" data-try="make">Try it: make an appointment</button>
+      </details>
+
+      <details>
+        <summary>Rescheduling an appointment</summary>
+        <p>Routing: identity once, pick the appointment to move, pick the new time. The record changes in view, the old time is gone, and the act closes with a paired receipt. Nothing about you is asked again at any step.</p>
+        <button type="button" class="trybtn" data-try="reschedule">Try it: reschedule an appointment</button>
+      </details>
+
+      <details>
+        <summary>Canceling an appointment</summary>
+        <p>Routing: identity once, pick the appointment. Before anything is final, the assistant states the fee policy in plain words and exactly what it means for that appointment: a $25 fee if it starts less than 24 hours from now, no fee at 24 hours or more. Only after you confirm does the cancellation happen, and it closes with a paired receipt showing the fee that applied.</p>
+        <button type="button" class="trybtn" data-try="cancel">Try it: cancel an appointment</button>
+      </details>
+
+      <details>
+        <summary>Hours and location</summary>
+        <p>Routing: answered straight from the office record, whether or not you have identified yourself, because hours and location belong to no one. No identity information is needed, none is asked, and nothing personal is disclosed. This act changes nothing on any record, so it leaves no receipt.</p>
+        <button type="button" class="trybtn" data-try="info">Try it: ask for hours and location</button>
+      </details>
+
+      <details>
+        <summary>Leave a message for the provider</summary>
+        <p>Routing: identity once, pick the provider, say the message once. The message is written to your record exactly once, attached to it where the provider will find it, and the act closes with a paired receipt. If you are transferred afterwards, the message travels with the record. It is never asked for again, and you never have to repeat it to anyone.</p>
+        <button type="button" class="trybtn" data-try="message">Try it: leave a message for the provider</button>
+      </details>
+
+      <details>
+        <summary>More call types</summary>
+        <p>New call types slot into this same form: establish identity once, act on the one record, state any policy before the act it governs, and close with a paired receipt. A call type that cannot follow that form does not belong on this assistant.</p>
+      </details>
+    </details>
+
+    <details>
+      <summary>Customer service and department routing</summary>
+      <p>How this call routes, step by step:</p>
+      <ol>
+        <li>You ask for a department: billing, referrals, or the office of one of the providers.</li>
+        <li>The assistant does not start a new conversation. It packages the record gathered so far on this call: who you are, your record ID, your appointments, anything already completed, and any message you left.</li>
+        <li>The transfer carries that package. The department opens it and sees the whole call so far, as the department pane above shows when you try it.</li>
+        <li>You repeat nothing. The count of repeated questions stays at zero, because the record crossed with you.</li>
+        <li>The transfer itself is an act, and it is receipted in the same paired form as every other act on this page.</li>
+      </ol>
+      <button type="button" class="trybtn" data-try="dept">Try it: route me to a department</button>
+    </details>
+
+    <details>
+      <summary>If the office or department does not answer</summary>
+      <p>How this call routes, step by step:</p>
+      <ol>
+        <li>You ask for a department or a provider's office, and it does not answer. The assistant says so plainly. The call does not end in a voicemail box.</li>
+        <li>The assistant invites you to speak your message instead. You say it once, exactly as you would have said it to the person.</li>
+        <li>As you speak, the call is transcribed. On this page you can watch the transcript being written, word by word, in the recipient pane below the conversation.</li>
+        <li>The finished transcript is delivered to the intended recipient's own record, the record they work from, and the recipient is notified that a transcribed message is waiting for them there.</li>
+        <li>The crossing closes with a paired receipt, like every other act on this page. Nothing is left as audio in a shared box for someone to check later, and you are never asked to say any of it again.</li>
+      </ol>
+      <button type="button" class="trybtn" data-try="unanswered">Try it: call a department that does not answer</button>
+    </details>
+  </section>
+
+  <section id="receipts" style="margin-top:16px;"></section>
+
+  <section style="margin-top:16px;">
+    <h2>Operating where the situation is already uncomfortable</h2>
+    <p>A caller cancelling an appointment is rarely calling from a comfortable place: they may be in pain, short of money, or already braced for a fee. In that environment, satisfaction cannot be a mood the office asks about afterward, and it cannot be the office's own report of how the call went. It has to be determinable from the record the call leaves. So this assistant is graded the way its callers are protected: from the record, by a party who does not hold it.</p>
+    <p>The mechanism is the one this page already runs on, stated as a grading rule. The ground truth of the call, what the caller asked for, what the assistant promised, what fee was stated and when, stands frozen in the paired receipts as the call happens, outside the assistant's power to revise afterward. The evaluation is then a reconstruction from that record alone: was the fee stated before the act it attached to, was anything collected twice, did the handoff carry the whole record, did the promised act stand as promised. An assistant that shapes a call to grade well has to shape the record, and the record is the one thing it cannot shape without the shaping itself standing on the record.</p>
+    <p>That is the operating requirement for an assistant answering calls for a business in an uncomfortable situation: every act receipted as it happens, the fee stated before the act, nothing asked twice, and the grading done from the frozen record by someone other than the assistant or the office that runs it. Satisfaction, in this environment, is the name for what that reconstruction finds.</p>
+  </section>
+
+  <footer>
+    <p>Demo only. This page runs entirely in your browser. No information you type is sent anywhere or stored. The patients, the office, and the policy are fictional. The hashes on the receipts are real SHA-256, computed on this page as each act completes, and both copies of a receipt carry the same hash, so either copy can be checked against the other.</p>
+    <p><a href="/">Return to the table of contents</a></p>
+  </footer>
+</main>
+<script>
+"use strict";
+// === DEMO CORE START ===
+// Pure call logic for the demo. No page elements are touched in this
+// section, so the staging validator can lift it out and run the whole
+// call, including a cancellation, on its own.
+const OFFICE = "Harborview Demo Clinic";
+const POLICY = {
+  fee: 25,
+  hours: 24,
+  text: "Cancelling an appointment less than 24 hours before it starts carries a $25 fee. Cancelling 24 hours or more before it starts carries no fee."
+};
+const OFFICE_INFO = {
+  hours: "Monday to Friday, 8:00 AM to 5:00 PM; Saturday, 9:00 AM to 1:00 PM; closed Sunday",
+  address: "1200 Harborview Lane, Suite 200",
+  phone: "(555) 014-0900"
+};
+const DEPARTMENTS = [
+  { id: "billing", name: "Billing" },
+  { id: "referrals", name: "Referrals" },
+  { id: "dr-ellis", name: "Dr. Ellis's office" },
+  { id: "dr-romero", name: "Dr. Romero's office" },
+  { id: "front-desk", name: "Front desk" }
+];
+function officeInfoText() {
+  return OFFICE + " is at " + OFFICE_INFO.address + ". Hours: " + OFFICE_INFO.hours + ". The office phone number is " + OFFICE_INFO.phone + ".";
+}
+function demoPatients(now) {
+  const H = 3600 * 1000;
+  const list = [
+    { id: "DEMO-1001", name: "Alex Rivera", dob: "1990-03-14", phone: "(555) 014-1001",
+      appointments: [
+        { id: "A-201", type: "Annual checkup", provider: "Dr. Ellis", start: now + 30 * H, status: "BOOKED" },
+        { id: "A-202", type: "Lab results review", provider: "Dr. Romero", start: now + 10 * H, status: "BOOKED" }
+      ] },
+    { id: "DEMO-1002", name: "Sam Okafor", dob: "1985-07-02", phone: "(555) 014-1002",
+      appointments: [
+        { id: "A-203", type: "Follow-up visit", provider: "Dr. Ellis", start: now + 52 * H, status: "BOOKED" }
+      ] },
+    { id: "DEMO-1003", name: "Priya Nair", dob: "1978-11-25", phone: "(555) 014-1003",
+      appointments: [
+        { id: "A-204", type: "New patient visit", provider: "Dr. Romero", start: now + 76 * H, status: "BOOKED" }
+      ] }
+  ];
+  list.forEach(p => { p.messages = []; });
+  return list;
+}
+function demoSlots(now) {
+  const H = 3600 * 1000;
+  return [
+    { start: now + 28 * H, provider: "Dr. Ellis", type: "Checkup" },
+    { start: now + 49 * H, provider: "Dr. Romero", type: "Follow-up" },
+    { start: now + 96 * H, provider: "Dr. Ellis", type: "New visit" }
+  ];
+}
+function findPatientByName(patients, name) {
+  const n = String(name || "").trim().toLowerCase();
+  if (!n) return null;
+  const hits = patients.filter(p => p.name.toLowerCase().includes(n) || n.includes(p.name.toLowerCase()));
+  return hits.length === 1 ? hits[0] : null;
+}
+function verifyIdentity(patient, answer) {
+  const a = String(answer || "").trim().toUpperCase();
+  return a === patient.dob || a === patient.id.toUpperCase();
+}
+function feeFor(appt, now) {
+  const hoursUntil = (appt.start - now) / 3600000;
+  const within = hoursUntil < POLICY.hours;
+  return { fee: within ? POLICY.fee : 0, within: within, hoursUntil: Math.round(hoursUntil * 10) / 10 };
+}
+function getAppt(patient, apptId) {
+  return patient.appointments.find(a => a.id === apptId) || null;
+}
+function isActive(appt) {
+  return !!appt && (appt.status === "BOOKED" || appt.status === "CONFIRMED");
+}
+function lookupAccess(patients, name, answer) {
+  const p = findPatientByName(patients, name);
+  if (!p) return null;
+  return verifyIdentity(p, answer) ? p : null;
+}
+function routeNewCaller(patients, name) {
+  const p = findPatientByName(patients, name);
+  if (p) return { found: true, patientId: p.id };
+  return {
+    found: false, name: String(name || "").trim(), recordFabricated: false,
+    canDo: ["General information: the office hours, the location, and the office phone number"],
+    cannotDo: ["Book, confirm, reschedule, or cancel an appointment", "Leave a message for a provider"],
+    route: "Front desk intake, where a person creates the record through the new patient intake path",
+    receiptAct: "NEW-CALLER-ROUTE"
+  };
+}
+function applyConfirm(patient, apptId) {
+  const appt = getAppt(patient, apptId);
+  if (!appt || appt.status !== "BOOKED") return null;
+  appt.status = "CONFIRMED";
+  return { act: "CONFIRM", appointmentId: appt.id, disposition: "CONFIRMED", fee: 0 };
+}
+function applyMessage(patient, provider, text, seqNum) {
+  const t = String(text || "").trim();
+  if (!t || !provider) return null;
+  if (!Array.isArray(patient.messages)) patient.messages = [];
+  const msg = { id: "M-" + seqNum, provider: provider, text: t, attachedTo: patient.id };
+  patient.messages.push(msg);
+  return { act: "MESSAGE", appointmentId: "none", disposition: "MESSAGE-LEFT", fee: 0, messageId: msg.id, provider: provider };
+}
+function applyTransfer(patient, deptId, carriedActs, reason) {
+  const dept = DEPARTMENTS.find(d => d.id === deptId) || null;
+  if (!dept) return null;
+  const carried = patient ? {
+    caller: patient.name, recordId: patient.id, phone: patient.phone,
+    appointments: patient.appointments.map(a => a.type + " (" + a.status + ")"),
+    messages: (patient.messages || []).map(m => "For " + m.provider + ": " + m.text),
+    completedActs: (carriedActs || []).slice(), reason: reason || "",
+    identityEstablished: true
+  } : {
+    caller: "Not identified", recordId: "none", phone: "not collected",
+    appointments: [], messages: [], completedActs: (carriedActs || []).slice(),
+    reason: reason || "", identityEstablished: false
+  };
+  return { act: "TRANSFER", appointmentId: "none", disposition: "TRANSFERRED", fee: 0, department: dept.name, carried: carried, repeatsRequired: 0 };
+}
+function demoRecipientInboxes() {
+  const boxes = {};
+  DEPARTMENTS.forEach(d => { boxes[d.id] = []; });
+  return boxes;
+}
+function applyUnansweredCall(patient, recipientId, text, seqNum, inboxes) {
+  if (!patient) return null;
+  const dept = DEPARTMENTS.find(d => d.id === recipientId) || null;
+  const t = String(text || "").trim();
+  if (!dept || !t) return null;
+  if (!inboxes || typeof inboxes !== "object") return null;
+  if (!Array.isArray(inboxes[recipientId])) inboxes[recipientId] = [];
+  const entry = { id: "T-" + seqNum, from: patient.name, fromId: patient.id, recipient: dept.name, transcript: t };
+  inboxes[recipientId].push(entry);
+  const notification = {
+    recipient: dept.name, caller: patient.name,
+    text: patient.name + " left a transcribed message for " + dept.name + ". It is waiting in the " + dept.name + " record."
+  };
+  return {
+    act: "UNANSWERED-TRANSCRIPT", appointmentId: "none", disposition: "TRANSCRIBED-DELIVERED", fee: 0,
+    recipient: dept.name, transcriptId: entry.id, transcript: t, notification: notification, repeatsRequired: 0
+  };
+}
+function applyCancel(patient, apptId, now) {
+  const appt = getAppt(patient, apptId);
+  if (!appt || !isActive(appt)) return null;
+  const f = feeFor(appt, now);
+  appt.status = "CANCELLED";
+  return { act: "CANCEL", appointmentId: appt.id, disposition: "CANCELLED", fee: f.fee, within: f.within, hoursUntil: f.hoursUntil };
+}
+function applyReschedule(patient, apptId, slot) {
+  const appt = getAppt(patient, apptId);
+  if (!appt || !isActive(appt)) return null;
+  appt.start = slot.start; appt.provider = slot.provider;
+  return { act: "RESCHEDULE", appointmentId: appt.id, disposition: "RESCHEDULED", fee: 0 };
+}
+function applyBook(patient, slot, nextNum) {
+  const appt = { id: "A-" + nextNum, type: slot.type, provider: slot.provider, start: slot.start, status: "BOOKED" };
+  patient.appointments.push(appt);
+  return { act: "BOOK", appointmentId: appt.id, disposition: "BOOKED", fee: 0 };
+}
+function canonicalReceipt(r) {
+  const keys = Object.keys(r).sort();
+  const parts = keys.map(k => JSON.stringify(k) + ":" + JSON.stringify(r[k]));
+  return "{" + parts.join(",") + "}";
+}
+// === DEMO CORE END ===
+
+// ---- Page wiring ----
+const $ = id => document.getElementById(id);
+const now0 = Date.now();
+const patients = demoPatients(now0);
+const slots = demoSlots(now0);
+const S = { stage: "askName", patient: null, apptId: null, slot: null, acts: [], receiptSeq: 0, nextApptNum: 205, collected: 0, startedAt: null, msgSeq: 0, msgProvider: null, newName: null, inboxes: demoRecipientInboxes(), transcriptSeq: 0, unansweredRecipient: null };
+
+function fmtTime(ms) {
+  return new Date(ms).toLocaleString("en-US", { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+}
+function fmtDob(iso) {
+  const p = iso.split("-");
+  return ["January","February","March","April","May","June","July","August","September","October","November","December"][Number(p[1]) - 1] + " " + Number(p[2]) + ", " + p[0];
+}
+function startTimer() {
+  if (S.startedAt) return;
+  S.startedAt = Date.now();
+  setInterval(() => {
+    const s = Math.floor((Date.now() - S.startedAt) / 1000);
+    $("timer").textContent = Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+  }, 500);
+}
+function addMsg(who, text) {
+  const d = document.createElement("div");
+  d.className = "msg " + (who === "Assistant" ? "assistant" : "caller");
+  const w = document.createElement("span"); w.className = "who"; w.textContent = who;
+  d.appendChild(w); d.appendChild(document.createTextNode(text));
+  $("messages").appendChild(d);
+  d.scrollIntoView({ block: "nearest", behavior: "smooth" });
+}
+function setActions(list) {
+  const box = $("actions"); box.innerHTML = "";
+  list.forEach(item => {
+    const b = document.createElement("button");
+    b.type = "button"; b.textContent = item.label;
+    if (item.primary) b.className = "primary";
+    b.addEventListener("click", () => { startTimer(); item.fn(); });
+    box.appendChild(b);
+  });
+}
+function setField(id, text) {
+  const dd = $(id);
+  dd.textContent = text;
+  dd.classList.remove("flash"); void dd.offsetWidth; dd.classList.add("flash");
+  S.collected += 1; $("collectCount").textContent = S.collected;
+}
+function renderAppts() {
+  const ul = $("apptList"); ul.innerHTML = "";
+  if (!S.patient) return;
+  S.patient.appointments.forEach(a => {
+    const li = document.createElement("li");
+    if (a.status === "CANCELLED") li.className = "cancelled";
+    li.innerHTML = "";
+    const top = document.createElement("div");
+    top.innerHTML = "<b></b> · <span></span>";
+    top.querySelector("b").textContent = a.type;
+    top.querySelector("span").textContent = a.provider;
+    const when = document.createElement("div"); when.textContent = fmtTime(a.start);
+    const st = document.createElement("div"); st.className = "st";
+    st.textContent = "Status: " + a.status + " · Ref " + a.id;
+    li.append(top, when, st); ul.appendChild(li);
+  });
+}
+function renderActs() {
+  const ul = $("actList"); ul.innerHTML = "";
+  if (!S.acts.length) { ul.innerHTML = "<li class=\"note\">Nothing completed yet.</li>"; return; }
+  S.acts.forEach(a => {
+    const li = document.createElement("li"); li.textContent = a; ul.appendChild(li);
+  });
+}
+function renderMessages() {
+  const ul = $("msgList"); ul.innerHTML = "";
+  const msgs = S.patient ? (S.patient.messages || []) : [];
+  if (!msgs.length) { ul.innerHTML = "<li class=\"note\">No messages left yet. A message you leave is written here once, attached to your record.</li>"; return; }
+  msgs.forEach(m => {
+    const li = document.createElement("li");
+    li.textContent = "For " + m.provider + ": " + m.text + " · Ref " + m.id + " · attached to record " + m.attachedTo;
+    ul.appendChild(li);
+  });
+}
+async function sha256hex(text) {
+  if (window.crypto && crypto.subtle) {
+    const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+    return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, "0")).join("");
+  }
+  return sha256sync(text);
+}
+function sha256sync(ascii) {
+  function rr(v, a) { return (v >>> a) | (v << (32 - a)); }
+  const K = [0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];
+  let H = [0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];
+  const bytes = unescape(encodeURIComponent(ascii));
+  const l = bytes.length;
+  const bitLen = l * 8;
+  const withOne = bytes + "\x80";
+  const padLen = (56 - (withOne.length % 64) + 64) % 64;
+  let padded = withOne + "\x00".repeat(padLen);
+  const hi = Math.floor(bitLen / 4294967296), lo = bitLen >>> 0;
+  for (let i = 3; i >= 0; i--) padded += String.fromCharCode((hi >>> (i * 8)) & 0xff);
+  for (let i = 3; i >= 0; i--) padded += String.fromCharCode((lo >>> (i * 8)) & 0xff);
+  for (let c = 0; c < padded.length; c += 64) {
+    const w = new Array(64);
+    for (let t = 0; t < 16; t++) w[t] = (padded.charCodeAt(c + t * 4) << 24) | (padded.charCodeAt(c + t * 4 + 1) << 16) | (padded.charCodeAt(c + t * 4 + 2) << 8) | padded.charCodeAt(c + t * 4 + 3);
+    for (let t = 16; t < 64; t++) {
+      const s0 = rr(w[t-15], 7) ^ rr(w[t-15], 18) ^ (w[t-15] >>> 3);
+      const s1 = rr(w[t-2], 17) ^ rr(w[t-2], 19) ^ (w[t-2] >>> 10);
+      w[t] = (w[t-16] + s0 + w[t-7] + s1) | 0;
+    }
+    let [a,b,cc,d,e,f,g,h] = H;
+    for (let t = 0; t < 64; t++) {
+      const S1 = rr(e, 6) ^ rr(e, 11) ^ rr(e, 25);
+      const ch = (e & f) ^ (~e & g);
+      const t1 = (h + S1 + ch + K[t] + w[t]) | 0;
+      const S0 = rr(a, 2) ^ rr(a, 13) ^ rr(a, 22);
+      const mj = (a & b) ^ (a & cc) ^ (b & cc);
+      const t2 = (S0 + mj) | 0;
+      h = g; g = f; f = e; e = (d + t1) | 0; d = cc; cc = b; b = a; a = (t1 + t2) | 0;
+    }
+    H = [(H[0]+a)|0,(H[1]+b)|0,(H[2]+cc)|0,(H[3]+d)|0,(H[4]+e)|0,(H[5]+f)|0,(H[6]+g)|0,(H[7]+h)|0];
+  }
+  return H.map(x => ("00000000" + (x >>> 0).toString(16)).slice(-8)).join("");
+}
+async function issueReceipt(result, appt, extra) {
+  extra = extra || {};
+  S.receiptSeq += 1;
+  const pair = "PAIR-DEMO-" + String(S.receiptSeq).padStart(4, "0");
+  const receipt = {
+    act: result.act, appointment: appt ? result.appointmentId : (extra.apptLabel || "none"),
+    appointment_type: appt ? appt.type : (extra.typeLabel || result.act),
+    disposition: result.disposition, fee_usd: result.fee, office: OFFICE,
+    pair: pair, patient: extra.subject || (S.patient ? S.patient.id : "UNREGISTERED"), when: new Date().toISOString()
+  };
+  const canon = canonicalReceipt(receipt);
+  const hash = await sha256hex(canon);
+  const anchor = hash.slice(0, 16);
+  const wrap = document.createElement("section");
+  wrap.className = "pane"; wrap.style.marginTop = "16px";
+  const title = document.createElement("h2");
+  title.textContent = "Receipt " + pair + " · pair anchor " + anchor;
+  wrap.appendChild(title);
+  const grid = document.createElement("div"); grid.className = "receiptpair";
+  ["Your copy", "Office copy"].forEach(label => {
+    const card = document.createElement("div"); card.className = "receipt";
+    const h3 = document.createElement("h3"); h3.textContent = label; card.appendChild(h3);
+    const dl = document.createElement("dl");
+    const rows = [["Act", result.act], ["Item", appt ? (appt.type + " · " + fmtTime(appt.start)) : (extra.typeLabel || result.act)], ["Disposition", result.disposition], ["Fee", "$" + result.fee.toFixed(2)], ["Pair", pair]];
+    rows.forEach(([k, v]) => {
+      const dt = document.createElement("dt"); dt.textContent = k;
+      const dd = document.createElement("dd"); dd.textContent = v;
+      dl.append(dt, dd);
+    });
+    card.appendChild(dl);
+    const hp = document.createElement("p"); hp.className = "hash"; hp.textContent = "SHA-256 " + hash;
+    card.appendChild(hp);
+    grid.appendChild(card);
+  });
+  wrap.appendChild(grid);
+  const det = document.createElement("details");
+  const sum = document.createElement("summary"); sum.textContent = "The exact text both copies hash, so anyone can recompute it";
+  const pre = document.createElement("pre"); pre.className = "hash"; pre.textContent = canon;
+  det.append(sum, pre); wrap.appendChild(det);
+  const note = document.createElement("p"); note.className = "note";
+  note.textContent = "Two copies, one hash. If either copy is ever changed, its hash will no longer match the other copy, and the change will show.";
+  wrap.appendChild(note);
+  $("receipts").appendChild(wrap);
+  return { pair, hash };
+}
+
+function greet() {
+  addMsg("Assistant", "Hello, and thank you for calling " + OFFICE + ". I can look up your record, book, move, or cancel an appointment, and everything you tell me goes onto the record on the right, once. May I have your full name?");
+  S.stage = "askName";
+  const acts = patients.map(p => ({ label: "I am " + p.name + " (demo)", fn: () => { addMsg("Caller", p.name); acceptName(p); } }));
+  acts.push({ label: "I am not in the system (new caller)", fn: doNewCaller });
+  acts.push({ label: "Hours and location", fn: doInfo });
+  setActions(acts);
+}
+function acceptName(patient) {
+  S.patient = patient;
+  setField("fName", patient.name);
+  setField("fStatus", "Identifying");
+  addMsg("Assistant", "Thank you, " + patient.name.split(" ")[0] + ". To open your record, may I have your date of birth, or your record ID? Either one works, and I will only ask once.");
+  S.stage = "askDob";
+  setActions([
+    { label: "Date of birth: " + patient.dob, fn: () => { addMsg("Caller", patient.dob); acceptIdentity(patient.dob); } },
+    { label: "Record ID: " + patient.id, fn: () => { addMsg("Caller", patient.id); acceptIdentity(patient.id); } }
+  ]);
+}
+function acceptIdentity(answer) {
+  if (!verifyIdentity(S.patient, answer)) {
+    addMsg("Assistant", "That does not match what I have for " + S.patient.name + ". Please try the other one, your date of birth or your record ID. Nothing has been written down wrong; the record only takes what checks out.");
+    return;
+  }
+  const p = S.patient;
+  setField("fDob", fmtDob(p.dob));
+  setField("fId", p.id);
+  setField("fPhone", p.phone);
+  setField("fStatus", "Record open");
+  renderAppts(); renderMessages();
+  addMsg("Assistant", "Your record is open, and it is on the right of your screen. I can see " + p.appointments.filter(a => isActive(a)).length + " appointment" + (p.appointments.length === 1 ? "" : "s") + " coming up. What would you like to do today?");
+  menu();
+}
+function setReason(text) { setField("fReason", text); }
+function menu() {
+  S.stage = "menu";
+  setActions([
+    { label: "See my appointments", fn: doSee },
+    { label: "Confirm an appointment", fn: doConfirm },
+    { label: "Make an appointment", fn: doMake },
+    { label: "Reschedule an appointment", fn: doReschedule },
+    { label: "Cancel an appointment", fn: doCancel },
+    { label: "Hours and location", fn: doInfo },
+    { label: "Leave a message for my provider", fn: doMessage },
+    { label: "Reach a department", fn: doDept },
+    { label: "Call a department that does not answer", fn: doUnanswered },
+    { label: "Speak to a human", fn: doHuman }
+  ]);
+}
+function bookedAppts() { return S.patient.appointments.filter(a => isActive(a)); }
+function doSee() {
+  setReason("See appointments");
+  const list = bookedAppts().map(a => a.type + " with " + a.provider + ", " + fmtTime(a.start)).join("\n");
+  addMsg("Assistant", list ? "Here is what is on your record:\n" + list + "\nThey are on the right as well. Anything else?" : "You have no appointments booked right now. Anything else?");
+  menu();
+}
+function slotActions(fn) {
+  return slots.map((s, i) => ({ label: s.type + " · " + s.provider + " · " + fmtTime(s.start), fn: () => fn(s, i) }));
+}
+function doMake() {
+  setReason("Make an appointment");
+  addMsg("Assistant", "Of course. Here are the open times I can offer. Pick one and it is booked, with a receipt.");
+  S.stage = "makeSlot";
+  setActions(slotActions(s => {
+    const r = applyBook(S.patient, s, S.nextApptNum++);
+    const appt = getAppt(S.patient, r.appointmentId);
+    renderAppts();
+    S.acts.push("Booked " + appt.type + " · " + fmtTime(appt.start) + " · Ref " + appt.id);
+    renderActs();
+    issueReceipt(r, appt).then(({ pair }) => {
+      addMsg("Assistant", "Booked. " + appt.type + " with " + appt.provider + " on " + fmtTime(appt.start) + ". Your receipt is below, pair " + pair + ", and the appointment is on your record. Anything else?");
+      menu();
+    });
+  }));
+}
+function doReschedule() {
+  setReason("Reschedule an appointment");
+  const list = bookedAppts();
+  if (!list.length) { addMsg("Assistant", "There is no booked appointment to move right now. Anything else?"); menu(); return; }
+  addMsg("Assistant", "Which appointment would you like to move?");
+  S.stage = "reschedAppt";
+  setActions(list.map(a => ({ label: a.type + " · " + fmtTime(a.start), fn: () => {
+    S.apptId = a.id;
+    addMsg("Assistant", "And which new time suits you?");
+    S.stage = "reschedSlot";
+    setActions(slotActions(s => {
+      const r = applyReschedule(S.patient, S.apptId, s);
+      const appt = getAppt(S.patient, r.appointmentId);
+      renderAppts();
+      S.acts.push("Rescheduled " + appt.type + " to " + fmtTime(appt.start) + " · Ref " + appt.id);
+      renderActs();
+      issueReceipt(r, appt).then(({ pair }) => {
+        addMsg("Assistant", "Moved. " + appt.type + " is now " + fmtTime(appt.start) + " with " + appt.provider + ". Receipt below, pair " + pair + ". Anything else?");
+        menu();
+      });
+    }));
+  } })));
+}
+function doCancel() {
+  setReason("Cancel an appointment");
+  const list = bookedAppts();
+  if (!list.length) { addMsg("Assistant", "There is no booked appointment to cancel right now. Anything else?"); menu(); return; }
+  addMsg("Assistant", "Which appointment would you like to cancel? Before anything is final, I will state the fee policy and exactly what it means for that appointment.");
+  S.stage = "cancelAppt";
+  setActions(list.map(a => ({ label: a.type + " · " + fmtTime(a.start), fn: () => policyStep(a.id) })));
+}
+function policyStep(apptId) {
+  const appt = getAppt(S.patient, apptId);
+  const f = feeFor(appt, Date.now());
+  S.apptId = apptId;
+  addMsg("Assistant", "Here is the policy, before you decide.\n" + OFFICE + " policy: " + POLICY.text + "\nYour appointment, " + appt.type + " with " + appt.provider + ", starts " + fmtTime(appt.start) + ", about " + f.hoursUntil + " hours from now. Cancelling it now carries " + (f.fee ? "a fee of $" + f.fee.toFixed(2) : "no fee") + ". Nothing is cancelled yet. Would you like to go ahead?");
+  S.stage = "cancelConfirm";
+  setActions([
+    { label: "Yes, cancel it", primary: true, fn: confirmCancel },
+    { label: "Keep my appointment", fn: () => { addMsg("Assistant", "Kept, exactly as it was. Nothing was changed and no fee applies. Anything else?"); menu(); } }
+  ]);
+}
+function confirmCancel() {
+  const r = applyCancel(S.patient, S.apptId, Date.now());
+  const appt = getAppt(S.patient, r.appointmentId);
+  renderAppts();
+  S.acts.push("Cancelled " + appt.type + " · " + fmtTime(appt.start) + " · Fee $" + r.fee.toFixed(2) + " · Ref " + appt.id);
+  renderActs();
+  issueReceipt(r, appt).then(({ pair }) => {
+    let elapsed = "";
+    if (S.startedAt) {
+      const s = Math.floor((Date.now() - S.startedAt) / 1000);
+      elapsed = " This whole cancellation took " + Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0") + " on this call. The real call that inspired this demo took twenty three minutes, and everything was asked twice.";
+    }
+    addMsg("Assistant", "Cancelled. Disposition: CANCELLED. Fee: $" + r.fee.toFixed(2) + (r.fee ? ", as the policy above states, because the appointment was less than 24 hours away." : ", because the appointment was 24 hours or more away.") + " Your receipt is below, pair " + pair + ". One copy is yours, one is the office copy, and both carry the same hash." + elapsed + " Anything else?");
+    menu();
+  });
+}
+function doHuman() {
+  setReason(S.patient ? ($("fReason").textContent === "Waiting" ? "Speak to a human" : $("fReason").textContent) : "Speak to a human");
+  const pane = $("humanPane");
+  const tbl = $("humanTable");
+  const rows = [];
+  if (S.patient) {
+    rows.push(["Caller", S.patient.name], ["Date of birth", fmtDob(S.patient.dob)], ["Record ID", S.patient.id], ["Phone on file", S.patient.phone],
+      ["Appointments", S.patient.appointments.map(a => a.type + ", " + fmtTime(a.start) + " (" + a.status + ")").join("; ")],
+      ["Completed on this call", S.acts.length ? S.acts.join("; ") : "Nothing yet"]);
+  } else {
+    rows.push(["Caller", "Not identified yet"], ["Collected so far", "Nothing yet"]);
+  }
+  tbl.innerHTML = "";
+  rows.forEach(([k, v]) => {
+    const tr = document.createElement("tr");
+    const th = document.createElement("th"); th.textContent = k;
+    const td = document.createElement("td"); td.textContent = v;
+    tr.append(th, td); tbl.appendChild(tr);
+  });
+  $("humanGreeting").textContent = S.patient
+    ? "Hello " + S.patient.name.split(" ")[0] + ", this is the front desk at " + OFFICE + ". I have your record in front of me, including everything you just told the assistant, so please do not repeat any of it. I can see your appointments and anything already done on this call, and I can pick up right where the assistant left off."
+    : "Hello, this is the front desk at " + OFFICE + ". The assistant has passed me the call. Whatever you tell me goes onto the same record.";
+  pane.hidden = false;
+  pane.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  addMsg("Assistant", "Of course. I am passing you to the front desk now, with your record. They can see everything on the right of your screen, exactly as you see it.");
+  if (S.patient) menu(); else { S.stage = "askName"; greet(); }
+}
+function doConfirm() {
+  setReason("Confirm an appointment");
+  const list = S.patient.appointments.filter(a => a.status === "BOOKED");
+  if (!list.length) {
+    const already = S.patient.appointments.filter(a => a.status === "CONFIRMED");
+    addMsg("Assistant", already.length ? "Your upcoming appointment is already confirmed on the record, so there is nothing to confirm again. Anything else?" : "There is no booked appointment to confirm right now. Anything else?");
+    menu(); return;
+  }
+  addMsg("Assistant", "Which appointment would you like to confirm?");
+  S.stage = "confirmAppt";
+  setActions(list.map(a => ({ label: a.type + " · " + fmtTime(a.start), fn: () => {
+    const r = applyConfirm(S.patient, a.id);
+    const appt = getAppt(S.patient, r.appointmentId);
+    renderAppts();
+    S.acts.push("Confirmed " + appt.type + " · " + fmtTime(appt.start) + " · Ref " + appt.id);
+    renderActs();
+    issueReceipt(r, appt).then(({ pair }) => {
+      addMsg("Assistant", "Confirmed. " + appt.type + " with " + appt.provider + " on " + fmtTime(appt.start) + " now reads CONFIRMED on your record, and your receipt is below, pair " + pair + ". Anything else?");
+      menu();
+    });
+  } })));
+}
+function doInfo() {
+  if (S.patient) setReason("Hours and location");
+  addMsg("Assistant", officeInfoText() + " Hours and location belong to no one, so this answer needs nothing from your record, and nothing on any record changes. " + (S.patient ? "Anything else?" : "If you are a patient, give me your name and I can open your record. If you are new, I can route you to the front desk for intake."));
+  if (S.patient) menu();
+}
+function doMessage() {
+  setReason("Leave a message for the provider");
+  const providers = [...new Set(S.patient.appointments.map(a => a.provider))];
+  addMsg("Assistant", "Of course. Which provider is the message for? Say it once and it goes onto your record, attached where they will find it.");
+  S.stage = "msgProvider";
+  setActions(providers.map(pr => ({ label: pr, fn: () => {
+    S.msgProvider = pr;
+    addMsg("Assistant", "And the message for " + pr + "? Type it in the box below, or pick one of these. I will write it down exactly once.");
+    S.stage = "msgText";
+    setActions([
+      { label: "Please call me when you can.", fn: () => { addMsg("Caller", "Please call me when you can."); captureMessage("Please call me when you can."); } },
+      { label: "I have a question about my appointment.", fn: () => { addMsg("Caller", "I have a question about my appointment."); captureMessage("I have a question about my appointment."); } }
+    ]);
+  } })));
+}
+function captureMessage(text) {
+  const r = applyMessage(S.patient, S.msgProvider, text, ++S.msgSeq);
+  if (!r) { addMsg("Assistant", "That message was empty, so nothing was written down. Tell me the message and I will record it once."); return; }
+  renderMessages();
+  S.acts.push("Left a message for " + r.provider + " · Ref " + r.messageId);
+  renderActs();
+  issueReceipt(r, null, { typeLabel: "Message for " + r.provider, apptLabel: "none" }).then(({ pair }) => {
+    addMsg("Assistant", "Recorded, once, and attached to your record for " + r.provider + ". It travels with your record from here, including to any department, so you will never be asked to repeat it. Your receipt is below, pair " + pair + ". Anything else?");
+    menu();
+  });
+}
+function doDept() {
+  if (S.patient) setReason("Reach a department");
+  addMsg("Assistant", "Which department? Your record travels with the transfer, and the department sees it whole, so nothing you have said on this call will be asked again.");
+  S.stage = "deptPick";
+  setActions(DEPARTMENTS.map(d => ({ label: d.name, fn: () => completeTransfer(d.id) })));
+}
+function completeTransfer(deptId) {
+  const reason = S.patient ? $("fReason").textContent : "Department routing";
+  const packet = applyTransfer(S.patient, deptId, S.acts, reason === "Waiting" ? "Department routing" : reason);
+  if (!packet) { addMsg("Assistant", "That department is not on the list I can route to. The departments are Billing, Referrals, the providers' offices, and the front desk."); if (S.patient) menu(); return; }
+  const c = packet.carried;
+  const pane = $("deptPane");
+  const tbl = $("deptTable");
+  const rows = [
+    ["Department", packet.department],
+    ["Caller", c.caller], ["Record ID", c.recordId], ["Phone", c.phone],
+    ["Appointments carried", c.appointments.length ? c.appointments.join("; ") : "None"],
+    ["Messages carried", c.messages.length ? c.messages.join("; ") : "None"],
+    ["Completed on this call", c.completedActs.length ? c.completedActs.join("; ") : "Nothing yet"],
+    ["Questions you will be asked again", "None"]
+  ];
+  tbl.innerHTML = "";
+  rows.forEach(([k, v]) => {
+    const tr = document.createElement("tr");
+    const th = document.createElement("th"); th.textContent = k;
+    const td = document.createElement("td"); td.textContent = v;
+    tr.append(th, td); tbl.appendChild(tr);
+  });
+  $("deptGreeting").textContent = "You are through to " + packet.department + " at " + OFFICE + ". The record from this call is in front of them now, including everything already done and any message you left.";
+  pane.hidden = false;
+  pane.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  S.acts.push("Transferred to " + packet.department + " with the full record");
+  renderActs();
+  issueReceipt({ act: "TRANSFER", appointmentId: "none", disposition: "TRANSFERRED", fee: 0 }, null, { typeLabel: "Department routing: " + packet.department, apptLabel: "none" }).then(({ pair }) => {
+    addMsg("Assistant", "Transferred to " + packet.department + ". Your record crossed with you, so please do not repeat any of it; they can see it all. The transfer itself is receipted below, pair " + pair + "." + (S.patient ? " Anything else I can do before you go?" : ""));
+    if (S.patient) menu(); else greet();
+  });
+}
+function doUnanswered() {
+  setReason("Call a department that does not answer");
+  addMsg("Assistant", "In this scenario, the office you call does not pick up. Pick who you are calling, and I will show you what happens instead of voicemail.");
+  S.stage = "unansweredPick";
+  setActions(DEPARTMENTS.map(d => ({ label: d.name, fn: () => startUnanswered(d.id) })));
+}
+function startUnanswered(deptId) {
+  const dept = DEPARTMENTS.find(d => d.id === deptId);
+  S.unansweredRecipient = deptId;
+  addMsg("Assistant", "Calling " + dept.name + " now. It is ringing, and " + dept.name + " is not answering on this call. Here is what happens instead: speak your message once, and I will transcribe it as you speak. The transcript goes to the " + dept.name + " record, in the pane below, and they are notified it is waiting. Type your message in the box, or pick one of these.");
+  S.stage = "unansweredText";
+  setActions([
+    { label: "I am calling about a charge on my last statement.", fn: () => { addMsg("Caller", "I am calling about a charge on my last statement."); captureUnanswered("I am calling about a charge on my last statement."); } },
+    { label: "Please call me back about my appointment.", fn: () => { addMsg("Caller", "Please call me back about my appointment."); captureUnanswered("Please call me back about my appointment."); } }
+  ]);
+}
+function captureUnanswered(text) {
+  const res = applyUnansweredCall(S.patient, S.unansweredRecipient, text, ++S.transcriptSeq, S.inboxes);
+  if (!res) { addMsg("Assistant", "That message was empty, so nothing was transcribed and nothing was delivered. Say the message and I will write it down as you speak."); S.stage = "unansweredText"; return; }
+  const pane = $("recipientPane");
+  pane.hidden = false;
+  $("recipientGreeting").textContent = "";
+  $("recipientTable").innerHTML = "";
+  $("notifBox").hidden = true;
+  const live = $("liveTranscript");
+  live.textContent = "";
+  pane.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  addMsg("Assistant", "Speaking now. Watch the recipient pane: your words are being transcribed as you say them.");
+  setActions([]);
+  S.stage = "transcribing";
+  const words = res.transcript.split(" ");
+  let i = 0;
+  const tick = () => {
+    i += 1;
+    live.textContent = words.slice(0, i).join(" ") + (i < words.length ? " ..." : "");
+    if (i < words.length) { setTimeout(tick, 180); return; }
+    finishUnanswered(res);
+  };
+  setTimeout(tick, 250);
+}
+function finishUnanswered(res) {
+  const entries = S.inboxes[S.unansweredRecipient] || [];
+  const tbl = $("recipientTable");
+  const rows = [
+    ["Recipient", res.recipient + ", their own record"],
+    ["From", res.notification.caller + " · Record " + S.patient.id],
+    ["Transcripts waiting here", entries.map(e => e.id + ": " + e.transcript).join("\n")],
+    ["Questions you will be asked again", "None"]
+  ];
+  tbl.innerHTML = "";
+  rows.forEach(([k, v]) => {
+    const tr = document.createElement("tr");
+    const th = document.createElement("th"); th.textContent = k;
+    const td = document.createElement("td"); td.textContent = v;
+    tr.append(th, td); tbl.appendChild(tr);
+  });
+  $("recipientGreeting").textContent = "The transcription is complete. The transcript now sits in the " + res.recipient + " record, where they work, and this is what they see when they open it.";
+  const nb = $("notifBox");
+  nb.innerHTML = "";
+  const b = document.createElement("b"); b.textContent = "Notification sent to " + res.recipient + ": ";
+  nb.append(b, document.createTextNode(res.notification.text));
+  nb.hidden = false;
+  $("recipientPane").scrollIntoView({ block: "nearest", behavior: "smooth" });
+  S.acts.push("Unanswered call to " + res.recipient + ": message transcribed and delivered to their record · Ref " + res.transcriptId);
+  renderActs();
+  issueReceipt(res, null, { typeLabel: "Transcribed message for " + res.recipient, apptLabel: "none" }).then(({ pair }) => {
+    addMsg("Assistant", "Done. " + res.recipient + " did not answer, and nothing was lost: your message was transcribed as you spoke it, delivered to their own record, and they have been notified. No audio sits in a shared voicemail box. Your receipt is below, pair " + pair + ". Anything else?");
+    menu();
+  });
+}
+function doNewCaller() {
+  addMsg("Assistant", "Welcome. If you have never been seen at " + OFFICE + ", you will not be in the record system yet, and I will not invent a record for you. May I have your name, so I can check?");
+  S.stage = "newName";
+  setActions([
+    { label: "Jordan Lee (demo new caller)", fn: () => { addMsg("Caller", "Jordan Lee"); acceptNewName("Jordan Lee"); } },
+    { label: "Hours and location", fn: doInfo }
+  ]);
+}
+function acceptNewName(name) {
+  const route = routeNewCaller(patients, name);
+  if (route.found) {
+    const p = patients.find(x => x.id === route.patientId);
+    addMsg("Assistant", "Good news: that name is in the system after all. Let me open the record the usual way.");
+    acceptName(p);
+    return;
+  }
+  S.newName = route.name;
+  setField("fName", route.name);
+  setField("fStatus", "Not in the system");
+  addMsg("Assistant", "I have checked, and there is no record under " + route.name + " in this system. No record has been created, and I cannot book, confirm, move, or cancel appointments, or take a message for a provider, because those acts have to attach to a record. I can give you the office hours and location, which belong to no one. And if you would like to become a patient, I can route you to the front desk, where a person creates your record through the new patient intake path. Only your name and the fact that you are new travel with that routing.");
+  S.stage = "newOptions";
+  setActions([
+    { label: "Hours and location", fn: doInfo },
+    { label: "Route me to the front desk for intake", primary: true, fn: doIntakeRoute },
+    { label: "Use a demo caller instead", fn: () => { S.newName = null; greet(); } }
+  ]);
+}
+function doIntakeRoute() {
+  const name = S.newName || "New caller";
+  const pane = $("humanPane");
+  const tbl = $("humanTable");
+  const rows = [
+    ["Caller", name], ["Status", "Not in the system"], ["Collected so far", "Name only, given once"],
+    ["Routing", "Front desk, new patient intake"], ["Record created by the assistant", "No. A person creates it at intake."]
+  ];
+  tbl.innerHTML = "";
+  rows.forEach(([k, v]) => {
+    const tr = document.createElement("tr");
+    const th = document.createElement("th"); th.textContent = k;
+    const td = document.createElement("td"); td.textContent = v;
+    tr.append(th, td); tbl.appendChild(tr);
+  });
+  $("humanGreeting").textContent = "Hello " + name + ", this is the front desk at " + OFFICE + ". The assistant has routed you to us for new patient intake, with your name and nothing else, because nothing else exists yet. We will create your record here, together.";
+  pane.hidden = false;
+  pane.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  S.acts.push("New caller routed to front desk intake; no record created by the assistant");
+  renderActs();
+  issueReceipt({ act: "NEW-CALLER-ROUTE", appointmentId: "none", disposition: "ROUTED-TO-INTAKE", fee: 0 }, null, { typeLabel: "New caller intake routing", apptLabel: "none", subject: "UNREGISTERED" }).then(({ pair }) => {
+    addMsg("Assistant", "You are routed to the front desk for intake. That crossing leaves a receipt, pair " + pair + ", recording the routing itself, with no patient record attached, because there is not one yet. That is the whole of it.");
+    greet();
+  });
+}
+function tryFlow(kind) {
+  $("messages").scrollIntoView({ block: "nearest", behavior: "smooth" });
+  if (kind === "new") { doNewCaller(); return; }
+  if (kind === "info") { doInfo(); return; }
+  if (!S.patient) {
+    const p = patients[0];
+    addMsg("Caller", p.name); acceptName(p);
+    addMsg("Caller", p.dob); acceptIdentity(p.dob);
+    if (!S.patient || S.stage !== "menu") return;
+  }
+  if (kind === "confirm") doConfirm();
+  else if (kind === "make") doMake();
+  else if (kind === "reschedule") doReschedule();
+  else if (kind === "cancel") doCancel();
+  else if (kind === "message") doMessage();
+  else if (kind === "dept") doDept();
+  else if (kind === "unanswered") doUnanswered();
+}
+function handleText(text) {
+  const t = text.trim();
+  if (!t) return;
+  addMsg("Caller", t);
+  const low = t.toLowerCase();
+  if (low.includes("human") || low.includes("person") || low.includes("real person") || low.includes("agent")) { doHuman(); return; }
+  if (S.stage === "askName") {
+    const p = findPatientByName(patients, t);
+    if (p) acceptName(p);
+    else acceptNewName(t);
+    return;
+  }
+  if (S.stage === "newName") { acceptNewName(t); return; }
+  if (S.stage === "msgText") { captureMessage(t); return; }
+  if (S.stage === "unansweredText") { captureUnanswered(t); return; }
+  if (S.stage === "askDob") { acceptIdentity(t); return; }
+  if (S.stage === "menu") {
+    if (low.includes("cancel")) doCancel();
+    else if (low.includes("confirm")) doConfirm();
+    else if (low.includes("resched") || low.includes("move")) doReschedule();
+    else if (low.includes("book") || low.includes("make") || low.includes("new")) doMake();
+    else if (low.includes("message")) doMessage();
+    else if (low.includes("voicemail") || low.includes("not answer") || low.includes("no answer") || low.includes("does not answer")) doUnanswered();
+    else if (low.includes("billing") || low.includes("department") || low.includes("referral")) doDept();
+    else if (low.includes("hour") || low.includes("location") || low.includes("address") || low.includes("where")) doInfo();
+    else if (low.includes("see") || low.includes("show") || low.includes("list") || low.includes("my appointment")) doSee();
+    else addMsg("Assistant", "I can see your appointments, confirm one, make one, move one, cancel one, take a message for your provider, route you to a department, or pass you to a person. The buttons above will take you straight there.");
+    return;
+  }
+  addMsg("Assistant", "The buttons above will carry us through this step. Or type human at any time and a person will pick up with your record in front of them.");
+}
+$("inputForm").addEventListener("submit", e => {
+  e.preventDefault(); startTimer();
+  const v = $("textInput").value; $("textInput").value = "";
+  handleText(v);
+});
+$("resetBtn").addEventListener("click", () => location.reload());
+document.querySelectorAll(".trybtn").forEach(b => b.addEventListener("click", () => { startTimer(); tryFlow(b.getAttribute("data-try")); }));
+greet();
+</script>
+<script src="/kv-build.js?v=1"></script>
+</body>
+</html>
