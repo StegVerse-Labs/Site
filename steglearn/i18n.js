@@ -127,6 +127,20 @@
     }
   };
 
+  /* Derived languages. The standing languages above carry reviewed
+   * dictionaries in the corpus. A visitor may also select a language
+   * the page does not serve: the edge surface derives its dictionary
+   * at selection time (a house-absorbed act, free to the requester),
+   * receipts the derivation, and holds it as state; later selections
+   * read the held dictionary. A derived language is labeled derived
+   * wherever it appears — its selector option and the bar's status
+   * line — and never presents as reviewed. The derivable set and the
+   * derivation records are read from the surface at load. */
+  var DERIVABLE = {};
+  var DERIVED = {};
+  var langSel = null;
+  var deriveStatusEl = null;
+
   function pageDict() {
     var extra = window.I18N_EXTRA || {};
     var out = {};
@@ -205,9 +219,12 @@
 
   function apply(lang) {
     var dicts = pageDict();
+    if (lang === "en" || !dicts[lang]) { carryLang(lang); return; }
+    applyDict(lang, dicts[lang]);
+  }
+
+  function applyDict(lang, dict) {
     carryLang(lang);
-    if (lang === "en" || !dicts[lang]) return;
-    var dict = dicts[lang];
     applying = true;
     document.documentElement.lang = lang;
     if (dict.strings[document.title]) document.title = dict.strings[document.title];
@@ -262,42 +279,157 @@
         window.location.href = window.location.pathname + "?lang=" + sel.value;
       }
     });
+    langSel = sel;
     bar.appendChild(sel);
+    deriveStatusEl = document.createElement("span");
+    deriveStatusEl.style.cssText = "font-size:14px;opacity:0.85;";
+    bar.appendChild(deriveStatusEl);
     document.body.insertBefore(bar, document.body.firstChild);
   }
 
+  function installObserver(dict) {
+    var obs = new MutationObserver(function (muts) {
+      if (applying) return;
+      applying = true;
+      for (var i = 0; i < muts.length; i++) {
+        for (var j = 0; j < muts[i].addedNodes.length; j++) {
+          var node = muts[i].addedNodes[j];
+          if (node.nodeType === 3) {
+            var v = translateText(node.nodeValue, dict);
+            if (v !== node.nodeValue) node.nodeValue = v;
+          } else if (node.nodeType === 1) {
+            translateTree(node, dict);
+          }
+        }
+        if (muts[i].type === "characterData") {
+          var t = muts[i].target;
+          var nv = translateText(t.nodeValue, dict);
+          if (nv !== t.nodeValue) t.nodeValue = nv;
+        }
+      }
+      applying = false;
+    });
+    obs.observe(document.body, { childList: true, subtree: true, characterData: true });
+  }
+
+  function requestedLang() {
+    var m = /[?&]lang=([a-z]{2})/.exec(window.location.search || "");
+    return m ? m[1] : "en";
+  }
+
+  function isStanding(code) {
+    for (var i = 0; i < LANGS.length; i++) if (LANGS[i].code === code) return true;
+    return false;
+  }
+
+  function fetchJson(url, opts) {
+    return fetch(url, opts).then(function (r) { return r.json(); });
+  }
+
+  function setDeriveStatus(text) {
+    if (deriveStatusEl) deriveStatusEl.textContent = text;
+  }
+
+  function populateDerivedOptions() {
+    if (!langSel) return;
+    var anchor = null;
+    for (var i = 0; i < langSel.options.length; i++) {
+      if (langSel.options[i].value === "__new") { anchor = langSel.options[i]; break; }
+    }
+    function place(node) {
+      if (anchor) langSel.insertBefore(node, anchor);
+      else langSel.appendChild(node);
+    }
+    for (var code in DERIVED) {
+      if (DERIVED[code].status !== "complete") continue;
+      var o = document.createElement("option");
+      o.value = code;
+      o.textContent = DERIVED[code].language + " (derived)";
+      place(o);
+    }
+    var group = document.createElement("optgroup");
+    group.label = "More languages";
+    var any = false;
+    for (var c in DERIVABLE) {
+      if (DERIVED[c] && DERIVED[c].status === "complete") continue;
+      var o2 = document.createElement("option");
+      o2.value = c;
+      o2.textContent = DERIVABLE[c] + (DERIVED[c] ? " (deriving)" : "");
+      group.appendChild(o2);
+      any = true;
+    }
+    if (any) place(group);
+  }
+
+  function applyDerived(code, dict, label) {
+    if (langSel) {
+      for (var i = 0; i < langSel.options.length; i++) {
+        if (langSel.options[i].value === code) { langSel.selectedIndex = i; break; }
+      }
+    }
+    applyDict(code, dict);
+    installObserver(dict);
+    setDeriveStatus(label + " (derived)");
+  }
+
+  function deriveLoop(code, label) {
+    fetchJson("/i18n-derived?lang=" + code).then(function (res) {
+      if (res.status === "complete" && res.dict) { applyDerived(code, res.dict, label); return; }
+      if (res.status === "standing") {
+        window.location.href = window.location.pathname + "?lang=" + code;
+        return;
+      }
+      if (res.status === "unsupported") {
+        setDeriveStatus("That language cannot be derived yet.");
+        return;
+      }
+      if (res.error) { setDeriveStatus("Derivation stopped: " + res.error); return; }
+      setDeriveStatus("Deriving " + label + "… " + (res.done || 0) + "/" + (res.total || 0));
+      step();
+      function step() {
+        fetchJson("/i18n-derive-step?lang=" + code, { method: "POST" }).then(function (s) {
+          if (s.error) { setDeriveStatus("Derivation stopped: " + s.error); return; }
+          if (s.status === "complete") {
+            fetchJson("/i18n-derived?lang=" + code).then(function (res2) {
+              if (res2.status === "complete" && res2.dict) applyDerived(code, res2.dict, label);
+              else setDeriveStatus("Derivation finished, but its dictionary could not be read back.");
+            }).catch(function () {
+              setDeriveStatus("Derivation finished, but its dictionary could not be read back.");
+            });
+            return;
+          }
+          setDeriveStatus("Deriving " + label + "… " + (s.done || 0) + "/" + (s.total || 0));
+          step();
+        }).catch(function () { setDeriveStatus("Derivation stopped: the surface did not answer."); });
+      }
+    }).catch(function () { setDeriveStatus("The derivation surface did not answer."); });
+  }
+
+  function loadDerivedLists(requested) {
+    fetchJson("/i18n-languages").then(function (res) {
+      DERIVABLE = res.derivable || {};
+      DERIVED = {};
+      var list = res.derived || [];
+      for (var i = 0; i < list.length; i++) DERIVED[list[i].code] = list[i];
+      populateDerivedOptions();
+      if (requested !== "en" && !isStanding(requested)) {
+        var rec = DERIVED[requested];
+        var label = (rec && rec.language) || DERIVABLE[requested] || requested;
+        deriveLoop(requested, label);
+      }
+    }).catch(function () {});
+  }
+
   function init() {
+    var requested = requestedLang();
     var lang = currentLang();
     buildBar(lang);
     apply(lang);
     if (lang !== "en") {
       var dicts = pageDict();
-      if (dicts[lang]) {
-        var dict = dicts[lang];
-        var obs = new MutationObserver(function (muts) {
-          if (applying) return;
-          applying = true;
-          for (var i = 0; i < muts.length; i++) {
-            for (var j = 0; j < muts[i].addedNodes.length; j++) {
-              var node = muts[i].addedNodes[j];
-              if (node.nodeType === 3) {
-                var v = translateText(node.nodeValue, dict);
-                if (v !== node.nodeValue) node.nodeValue = v;
-              } else if (node.nodeType === 1) {
-                translateTree(node, dict);
-              }
-            }
-            if (muts[i].type === "characterData") {
-              var t = muts[i].target;
-              var nv = translateText(t.nodeValue, dict);
-              if (nv !== t.nodeValue) t.nodeValue = nv;
-            }
-          }
-          applying = false;
-        });
-        obs.observe(document.body, { childList: true, subtree: true, characterData: true });
-      }
+      if (dicts[lang]) installObserver(dicts[lang]);
     }
+    loadDerivedLists(requested);
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);

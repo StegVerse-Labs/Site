@@ -1697,6 +1697,271 @@ async function closeSegment(env, request) {
     segment_entries: seg.length, segment_digest: digest });
 }
 
+// ---------- derived languages: derivation at selection time ----------
+// The landing page serves eight languages from reviewed dictionaries
+// carried in the corpus (en + mr/es/fr/it/nl/ja/ko, in steglearn/
+// i18n.js and the page's I18N_EXTRA). A visitor may also select a
+// further language from the derivable set below — the languages the
+// standing translation model (@cf/meta/m2m100-1.2b, reached through
+// the Worker's AI binding) supports. On first selection the page
+// asks this surface; the surface derives the full landing dictionary
+// (the 226 I18N_EXTRA keys + the 9 BASE strings, extracted from the
+// origin files at act time, so the derivation's source is the served
+// corpus itself), and the derivation is receipted and becomes state
+// in SLSTATE:
+//   i18n:dict:<code>   the derived dictionary {strings, patterns: []}
+//   i18n:derive:<code> the derivation record: language, code, grade
+//     ("derived"), model, source_hash (SHA-256 over the canonical
+//     form of the English source key set), source_entries,
+//     entries_done, fallbacks, status, started, updated, completed,
+//     dict_hash (SHA-256 over the canonical form of the completed
+//     dictionary).
+// Later selections read the cached dictionary; derivation runs again
+// only when the source key set has changed (the record's source_hash
+// no longer matches the keys the origin files now carry). Derivation
+// proceeds in steps (POST /i18n-derive-step) so no single act carries
+// the whole dictionary; progress is the fold of the held dictionary,
+// so repeated or concurrent steps cannot lose entries. The standing
+// names (StegVerse, StegLearn, StegApps, StegNode, StegOS, StegDNS,
+// SDK, KV) and any URL are placeholder-protected before translation
+// and restored after; an entry whose placeholders do not survive
+// translation falls back to its English source and is counted in the
+// record's fallbacks. A derived dictionary is labeled derived
+// everywhere it appears — the record, the /i18n-languages answer,
+// and the selector option the page builds from it. Nothing derived
+// presents as reviewed; promotion to a served language is a separate
+// governed act, not part of this surface. Derivation is a
+// house-absorbed act, free to the requester (the principal's
+// determination, 2026-12-27: a trust-building act — StegVerse
+// absorbs the cost and gains an audience that speaks the language).
+// No StegLearn chain entry is appended by a derivation; the record
+// lives in KV. No StegLex bound form exists for an unserved language
+// and none is claimed: proper-name protection is this specimen's
+// binding layer, and framework terms derive with everything else at
+// the derived grade.
+const AI_MODEL = "@cf/meta/m2m100-1.2b";
+const STANDING_LANGS = ["en", "mr", "es", "fr", "it", "nl", "ja", "ko"];
+const DERIVABLE_LANGS = {
+  "af": "Afrikaans", "am": "አማርኛ", "ar": "العربية", "ast": "Asturianu",
+  "az": "Azərbaycan", "ba": "Башҡорт", "be": "Беларуская", "bg": "Български",
+  "bn": "বাংলা", "br": "Brezhoneg", "bs": "Bosanski", "ca": "Català",
+  "ceb": "Cebuano", "cs": "Čeština", "cy": "Cymraeg", "da": "Dansk",
+  "de": "Deutsch", "el": "Ελληνικά", "et": "Eesti", "fa": "فارسی",
+  "ff": "Fulfulde", "fi": "Suomi", "fy": "Frysk", "ga": "Gaeilge",
+  "gd": "Gàidhlig", "gl": "Galego", "gu": "ગુજરાતી", "ha": "Hausa",
+  "he": "עברית", "hi": "हिन्दी", "hr": "Hrvatski", "ht": "Kreyòl",
+  "hu": "Magyar", "hy": "Հայերեն", "id": "Bahasa Indonesia", "ig": "Igbo",
+  "ilo": "Ilokano", "is": "Íslenska", "ka": "ქართული", "kk": "Қазақша",
+  "km": "ខ្មែរ", "lb": "Lëtzebuergesch", "lg": "Luganda", "ln": "Lingála",
+  "lo": "ລາວ", "lt": "Lietuvių", "lv": "Latviešu", "mg": "Malagasy",
+  "mk": "Македонски", "ml": "മലയാളം", "mn": "Монгол", "ms": "Bahasa Melayu",
+  "my": "မြန်မာ", "ne": "नेपाली", "no": "Norsk", "ns": "Northern Sotho",
+  "oc": "Occitan", "or": "ଓଡ଼ିଆ", "pa": "ਪੰਜਾਬੀ", "pl": "Polski",
+  "ps": "پښتو", "pt": "Português", "qu": "Runasimi", "ro": "Română",
+  "ru": "Русский", "rw": "Kinyarwanda", "sd": "سنڌي", "si": "සිංහල",
+  "sk": "Slovenčina", "sl": "Slovenščina", "so": "Soomaali", "sq": "Shqip",
+  "sr": "Српски", "ss": "siSwati", "st": "Sesotho", "sv": "Svenska",
+  "sw": "Kiswahili", "ta": "தமிழ்", "th": "ไทย", "tl": "Tagalog",
+  "tn": "Setswana", "tr": "Türkçe", "uk": "Українська", "ur": "اردو",
+  "uz": "Oʻzbek", "vi": "Tiếng Việt", "wo": "Wolof", "xh": "isiXhosa",
+  "yi": "ייִדיש", "yo": "Yorùbá", "zh": "中文", "zu": "isiZulu"
+};
+const PROTECTED_NAMES = ["StegVerse", "StegLearn", "StegApps", "StegNode",
+  "StegOS", "StegDNS", "SDK", "KV"];
+const DERIVE_CHUNK = 15;
+
+function scanJsonString(text, i) {
+  let out = "";
+  i++;
+  while (i < text.length) {
+    const c = text[i];
+    if (c === "\\") {
+      const n = text[i + 1];
+      if (n === "n") out += "\n";
+      else if (n === "t") out += "\t";
+      else if (n === "r") out += "\r";
+      else if (n === "b") out += "\b";
+      else if (n === "f") out += "\f";
+      else if (n === "u") { out += String.fromCharCode(parseInt(text.substr(i + 2, 4), 16)); i += 4; }
+      else out += n;
+      i += 2;
+    } else if (c === '"') { return [out, i + 1]; }
+    else { out += c; i++; }
+  }
+  throw new Error("unterminated string in dictionary source");
+}
+
+// The keys of the first "strings" block after marker, in order. The
+// corpus dictionaries are keyed by their English source strings, so
+// the first language's key set is the English source key set (every
+// standing language carries the identical set, verified at the
+// Korean build, 2026-12-27).
+function extractStringKeys(text, marker) {
+  let i = text.indexOf(marker);
+  if (i === -1) throw new Error("marker not found: " + marker);
+  i = text.indexOf("strings", i);
+  if (i === -1) throw new Error("no strings block after " + marker);
+  i = text.indexOf("{", i);
+  i++;
+  const keys = [];
+  while (true) {
+    while (i < text.length && /[\s,]/.test(text[i])) i++;
+    if (text[i] === "}") break;
+    if (text[i] !== '"') throw new Error("expected key string at offset " + i);
+    const k = scanJsonString(text, i);
+    const key = k[0]; i = k[1];
+    while (i < text.length && /[\s:]/.test(text[i])) i++;
+    if (text[i] !== '"') throw new Error("expected value string at offset " + i);
+    const v = scanJsonString(text, i);
+    i = v[1];
+    keys.push(key);
+  }
+  return keys;
+}
+
+async function sourceDictionary() {
+  const idx = await fetchOrigin("index.html");
+  const i18n = await fetchOrigin("i18n.js");
+  if (idx === null || i18n === null) return null;
+  let extraKeys, baseKeys;
+  try {
+    extraKeys = extractStringKeys(DEC.decode(idx), "window.I18N_EXTRA");
+    baseKeys = extractStringKeys(DEC.decode(i18n), "var BASE =");
+  } catch (e) { return null; }
+  if (extraKeys.length === 0 || baseKeys.length === 0) return null;
+  const keys = baseKeys.concat(extraKeys);
+  const sourceHash = await sha256HexStr(pyCanonical(keys));
+  return { keys, sourceHash };
+}
+
+function protectTerms(text) {
+  const saved = [];
+  let out = text.replace(/https?:\/\/[^\s)"]+/g, (m) => {
+    saved.push(m);
+    return "ZXQW" + (saved.length - 1) + "QXZ";
+  });
+  for (const name of PROTECTED_NAMES) {
+    const re = new RegExp("\\b" + name + "\\b", "g");
+    out = out.replace(re, (m) => {
+      saved.push(m);
+      return "ZXQW" + (saved.length - 1) + "QXZ";
+    });
+  }
+  return { text: out, saved };
+}
+
+function restoreTerms(text, saved) {
+  let out = text;
+  for (let i = 0; i < saved.length; i++) {
+    const tok = "ZXQW" + i + "QXZ";
+    if (!out.includes(tok)) return null;
+    out = out.split(tok).join(saved[i]);
+  }
+  return out;
+}
+
+async function deriveOne(env, text, code) {
+  const p = protectTerms(text);
+  const out = await env.AI.run(AI_MODEL, { text: p.text, source_lang: "en", target_lang: code });
+  const translated = out && out.translated_text;
+  if (typeof translated !== "string" || !translated) return null;
+  if (p.saved.length === 0) return translated;
+  return restoreTerms(translated, p.saved);
+}
+
+function derivableGate(code) {
+  if (!/^[a-z]{2}$/.test(code)) return "bad";
+  if (STANDING_LANGS.includes(code)) return "standing";
+  if (!Object.hasOwn(DERIVABLE_LANGS, code)) return "unsupported";
+  return "ok";
+}
+
+async function i18nLanguages(env) {
+  const derived = [];
+  const listed = await env.SLSTATE.list({ prefix: "i18n:derive:" });
+  for (const k of listed.keys) {
+    const rec = await env.SLSTATE.get(k.name, "json");
+    if (rec) derived.push(rec);
+  }
+  return jsonResponse({ standing: STANDING_LANGS, derivable: DERIVABLE_LANGS, derived });
+}
+
+async function i18nDerived(env, url) {
+  const code = (url.searchParams.get("lang") || "").trim().toLowerCase();
+  const gate = derivableGate(code);
+  if (gate === "bad") return jsonResponse({ error: "a two-letter language code is required" }, 400);
+  if (gate === "standing") return jsonResponse({ status: "standing", code });
+  if (gate === "unsupported") return jsonResponse({ status: "unsupported", code });
+  const src = await sourceDictionary();
+  if (src === null) return jsonResponse({ error: "the source dictionary could not be read from the origin" }, 502);
+  const rec = await env.SLSTATE.get("i18n:derive:" + code, "json");
+  if (rec && rec.source_hash === src.sourceHash && rec.status === "complete") {
+    const dict = await env.SLSTATE.get("i18n:dict:" + code, "json");
+    if (dict) return jsonResponse({ status: "complete", code, grade: "derived", record: rec, dict });
+  }
+  if (rec && rec.source_hash === src.sourceHash && rec.status === "deriving") {
+    return jsonResponse({ status: "deriving", code, grade: "derived", record: rec,
+      done: rec.entries_done, total: src.keys.length });
+  }
+  return jsonResponse({ status: "underived", code, grade: "derived",
+    total: src.keys.length, source_hash: src.sourceHash });
+}
+
+async function i18nDeriveStep(env, url) {
+  const code = (url.searchParams.get("lang") || "").trim().toLowerCase();
+  const gate = derivableGate(code);
+  if (gate === "bad") return jsonResponse({ error: "a two-letter language code is required" }, 400);
+  if (gate === "standing") return jsonResponse({ status: "standing", code });
+  if (gate === "unsupported") return jsonResponse({ status: "unsupported", code });
+  if (!env.AI || typeof env.AI.run !== "function") {
+    return jsonResponse({ error: "the derivation binding is not present on this surface" }, 503);
+  }
+  const src = await sourceDictionary();
+  if (src === null) return jsonResponse({ error: "the source dictionary could not be read from the origin" }, 502);
+  let rec = await env.SLSTATE.get("i18n:derive:" + code, "json");
+  let dict = await env.SLSTATE.get("i18n:dict:" + code, "json");
+  if (!rec || rec.source_hash !== src.sourceHash || !dict) {
+    rec = { language: DERIVABLE_LANGS[code], code, grade: "derived", model: AI_MODEL,
+      source_hash: src.sourceHash, source_entries: src.keys.length, entries_done: 0,
+      fallbacks: 0, status: "deriving", started: utcTs(), updated: utcTs(),
+      completed: null, dict_hash: null };
+    dict = { strings: {}, patterns: [] };
+  }
+  if (rec.status === "complete") {
+    return jsonResponse({ status: "complete", code, grade: "derived",
+      done: rec.entries_done, total: src.keys.length, record: rec });
+  }
+  const pending = src.keys.filter(k => !Object.hasOwn(dict.strings, k));
+  const chunk = pending.slice(0, DERIVE_CHUNK);
+  let firstError = null;
+  for (let idx = 0; idx < chunk.length; idx++) {
+    const key = chunk[idx];
+    let value = null;
+    try { value = await deriveOne(env, key, code); }
+    catch (e) {
+      if (idx === 0) { firstError = e; break; }
+      value = null;
+    }
+    if (value === null) { value = key; rec.fallbacks++; }
+    dict.strings[key] = value;
+  }
+  if (firstError !== null) {
+    return jsonResponse({ error: "the derivation model did not answer: " +
+      String((firstError && firstError.message) || firstError) }, 502);
+  }
+  rec.entries_done = Object.keys(dict.strings).length;
+  rec.updated = utcTs();
+  if (rec.entries_done >= src.keys.length) {
+    rec.status = "complete";
+    rec.completed = utcTs();
+    rec.dict_hash = await sha256HexStr(pyCanonical(dict));
+  }
+  await env.SLSTATE.put("i18n:dict:" + code, JSON.stringify(dict));
+  await env.SLSTATE.put("i18n:derive:" + code, JSON.stringify(rec));
+  return jsonResponse({ status: rec.status, code, grade: "derived",
+    done: rec.entries_done, total: src.keys.length, record: rec });
+}
+
 async function recomputeCheckHandler(env, request) {
   const body = await readJsonBody(request);
   if (body === null || typeof body !== "object" || Array.isArray(body)) {
@@ -1809,6 +2074,8 @@ async function doGet(env, request, url) {
     const available = (LANGUAGES.carried || []).includes(code);
     return jsonResponse({ code, available });
   }
+  if (path === "/i18n-languages") return i18nLanguages(env);
+  if (path === "/i18n-derived") return i18nDerived(env, url);
   if (path.startsWith("/specs/")) {
     const base = path.slice("/specs/".length);
     if (base && !base.includes("/")) {
@@ -1837,6 +2104,7 @@ async function doPost(env, request, url) {
   if (path === "/verify-chain") return verifyChain(env, request);
   if (path === "/close-segment") return closeSegment(env, request);
   if (path === "/language-request") return languageRequest(env, request);
+  if (path === "/i18n-derive-step") return i18nDeriveStep(env, url);
   return notFound();
 }
 
