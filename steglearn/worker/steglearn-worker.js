@@ -1097,7 +1097,8 @@ function buildCrossing(result) {
 }
 
 async function rpcCall(url, method, params) {
-  const res = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" },
+  const res = await fetch(url, { method: "POST",
+    headers: { "Content-Type": "application/json", "User-Agent": "curl/8.5.0" },
     body: JSON.stringify({ jsonrpc: "2.0", id: 1, method, params }) });
   const j = await res.json();
   if (j.error) throw new Error(method + ": " + JSON.stringify(j.error));
@@ -1105,19 +1106,32 @@ async function rpcCall(url, method, params) {
 }
 
 async function liveQuoteInputs() {
-  const spotRes = await fetch("https://api.coinbase.com/v2/prices/ETH-USD/spot");
-  const spot = parseFloat((await spotRes.json()).data.amount);
+  const errors = [];
+  let spot = null;
+  const spotSources = [
+    ["coinbase", async () => parseFloat((await (await fetch("https://api.coinbase.com/v2/prices/ETH-USD/spot",
+      { headers: { "User-Agent": "curl/8.5.0" } })).json()).data.amount)],
+    ["kraken", async () => parseFloat((await (await fetch("https://api.kraken.com/0/public/Ticker?pair=ETHUSD",
+      { headers: { "User-Agent": "curl/8.5.0" } })).json()).result.XETHZUSD.c[0])]
+  ];
+  for (const [name, fn] of spotSources) {
+    try { const v = await fn(); if (v > 0) { spot = v; break; } errors.push(name + ": unusable value"); }
+    catch (e) { errors.push(name + ": " + (e && e.message || e)); }
+  }
   let baseFee = null;
   let priority = 100000;
-  for (const rpcUrl of ["https://mainnet.base.org", "https://base-rpc.publicnode.com"]) {
+  for (const rpcUrl of ["https://base-rpc.publicnode.com", "https://mainnet.base.org",
+                        "https://base.llamarpc.com", "https://base.drpc.org"]) {
     try {
       const fh = await rpcCall(rpcUrl, "eth_feeHistory", ["0x1", "latest", []]);
       baseFee = parseInt(fh.baseFeePerGas[fh.baseFeePerGas.length - 1], 16);
       try { priority = parseInt(await rpcCall(rpcUrl, "eth_maxPriorityFeePerGas", []), 16); } catch (e) { /* the driver's fallback */ }
       break;
-    } catch (e) { /* try the next public RPC */ }
+    } catch (e) { errors.push(rpcUrl + ": " + (e && e.message || e)); }
   }
-  if (baseFee === null || !(spot > 0)) throw new Error("live quote inputs unavailable");
+  if (baseFee === null || !(spot > 0)) {
+    throw new Error("live quote inputs unavailable (" + errors.join("; ") + ")");
+  }
   return { gas_units_basis: GAS_UNITS_BASIS, base_fee_per_gas_wei: baseFee,
            priority_fee_per_gas_wei: priority, max_fee_per_gas_wei: 2 * baseFee + priority,
            eth_usd: spot };
