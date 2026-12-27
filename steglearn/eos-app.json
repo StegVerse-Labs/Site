@@ -1,0 +1,115 @@
+{
+ "page": "eos-app",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "The EOS App",
+   "mr": "EOS App",
+   "es": "La app EOS",
+   "fr": "L'application EOS",
+   "it": "L'app EOS",
+   "nl": "De EOS-app",
+   "ja": "EOSアプリ"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "The EOS app is StegWS inverted: where the workspace holds the record, EOS asks against it. Vault cards are read at query time, the rundown shows the delta, and the ask door is the discipline that matters. A question put to EOS lands in exactly one of three standings: DETERMINED, answered from a determination that stands; OPEN, on a matter that already stands open; or OPEN by opening a new matter, which the question itself does.",
+   "mr": "EOS app mhanje ulatleli StegWS: jithe workspace record thevte, tithe EOS tyaviruddha vicharte. Vault card query chya veli vachli jatat, rundown delta dakhavte, ani vicharnyacha darvaza hich mahatvachi shist ahe. EOS la vicharlela prashna nemka teen stithinpaiki eka stithit land hoto: DETERMINED, ubhya asalelya nirnayavarun uttar dilele; OPEN, aadhich ughad asalelya vishayavar; kinva prashnanach naveen vishay ughadun OPEN, je prashna swataha karto.",
+   "es": "La app EOS es StegWS invertida: donde el espacio de trabajo guarda el registro, EOS pregunta contra él. Las tarjetas de la bóveda se leen en el momento de la consulta, el resumen muestra el delta, y la puerta de pregunta es la disciplina que importa. Una pregunta hecha a EOS cae en exactamente una de tres posiciones: DETERMINED, respondida desde una determinación que está en pie; OPEN, sobre un asunto que ya está abierto; o OPEN abriendo un asunto nuevo, que es lo que la propia pregunta hace.",
+   "fr": "L'application EOS est StegWS inversée : là où l'espace de travail conserve le registre, EOS interroge contre lui. Les cartes du coffre se lisent au moment de la requête, le récapitulatif montre le delta, et la porte de question est la discipline qui compte. Une question posée à EOS atterrit dans exactement une de trois positions : DETERMINED, répondue depuis une détermination qui se tient ; OPEN, sur une affaire déjà ouverte ; ou OPEN en ouvrant une affaire nouvelle, ce que la question elle-même fait.",
+   "it": "L'app EOS è StegWS invertita: dove lo spazio di lavoro conserva il registro, EOS interroga contro di esso. Le carte della cassaforte si leggono al momento della interrogazione, il riepilogo mostra il delta, e la porta di domanda è la disciplina che conta. Una domanda posta a EOS atterra in esattamente una di tre posizioni: DETERMINED, risposta da una determinazione che sta in piedi; OPEN, su una questione già aperta; o OPEN aprendo una questione nuova, che è ciò che la domanda stessa fa.",
+   "nl": "De EOS-app is StegWS omgekeerd: waar de werkruimte het record bewaart, vraagt EOS ertegen. Kluiskaarten worden gelezen op het moment van de vraag, het overzicht toont de delta, en de vraagdeur is de discipline die ertoe doet. Een vraag aan EOS landt in precies één van drie posities: DETERMINED, beantwoord uit een bepaling die staat; OPEN, over een zaak die al openstaat; of OPEN door een nieuwe zaak te openen, wat de vraag zelf doet.",
+   "ja": "EOSアプリは、反転したStegWSです。ワークスペースが記録を保持する場所で、EOSはそれに対して問いかけます。保管庫のカードは問い合わせの時点で読み取られ、概要はデルタを示し、問いの扉こそが重要な規律です。EOSに投げかけられた質問は、正確に3つの立場のうち1つに着地します。DETERMINEDは、立っている決定から答えられたもの、OPENは、すでに開いている案件について、またはOPENは、質問自体が行う、新しい案件を開くことによってです。"
+  },
+  {
+   "en": "What the ask door never does is the fourth thing every fluent system does by default: guess, smoothly, in the shape of an answer. If the record does not determine the question, EOS says which kind of open it is, and the matter stands for the lanes to work.",
+   "mr": "Vicharnyacha darvaza kadhihi karat nahi ti chauthi goshta ji pratyek asakhalit pranali mulatah karte: andaj lavne, sahajpane, uttarachya aakarat. Jar record prashna nishchit karat nahi, tar EOS te kontya prakarche open ahe te sangte, ani vishay lane ni kam karnyasathi ubha rahato.",
+   "es": "Lo que la puerta de pregunta nunca hace es la cuarta cosa que todo sistema fluido hace por defecto: adivinar, suavemente, con la forma de una respuesta. Si el registro no determina la pregunta, EOS dice qué clase de abierto es, y el asunto queda en pie para que las líneas trabajen en él.",
+   "fr": "Ce que la porte de question ne fait jamais, c'est la quatrième chose que tout système fluide fait par défaut : deviner, en douceur, sous la forme d'une réponse. Si le registre ne détermine pas la question, EOS dit de quelle sorte d'ouvert il s'agit, et l'affaire se tient pour que les voies y travaillent.",
+   "it": "Ciò che la porta di domanda non fa mai è la quarta cosa che ogni sistema fluente fa per impostazione predefinita: indovinare, dolcemente, nella forma di una risposta. Se il registro non determina la domanda, EOS dice di che tipo di aperto si tratta, e la questione sta in piedi perché le corsie vi lavorino.",
+   "nl": "Wat de vraagdeur nooit doet, is het vierde ding dat elk vloeiend systeem standaard doet: raden, soepel, in de vorm van een antwoord. Als het record de vraag niet bepaalt, zegt EOS welke soort open het is, en de zaak staat voor de banen om aan te werken.",
+   "ja": "問いの扉が決してしないことは、あらゆる流暢なシステムがデフォルトで行う4番目のことです。答えの形で、滑らかに推測することです。記録が質問を決定しない場合、EOSはそれがどの種類の開いているものかを言い、案件はレーンが取り組むために立ったままになります。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "The exercise proves the app end to end on temporary roots: cards read at query time rather than cached, the rundown delta derived, and questions steered into each of the three standings. The student's check is the third standing: a question with no determination and no matter comes back as a newly opened matter, not as prose.",
+   "mr": "Ha sarav app la tatpurtya mulanvar suruvatipasun shevatparyant siddha karto: card cache na karata query chya veli vachli jatat, rundown delta derive kelela, ani prashna teen stithinpaiki pratyek stithit nelele. Vidyarthyachi tapasani mhanje tisri stithi: nirnay nahi ani vishay nahi assa prashna naveen ughadlele vishay mhanun parat yeto, gadya mhanun nahi.",
+   "es": "El ejercicio prueba la app de principio a fin sobre raíces temporales: tarjetas leídas en el momento de la consulta en lugar de almacenadas en caché, el delta del resumen derivado, y preguntas dirigidas a cada una de las tres posiciones. La comprobación del estudiante es la tercera posición: una pregunta sin determinación y sin asunto vuelve como un asunto recién abierto, no como prosa.",
+   "fr": "L'exercice prouve l'application de bout en bout sur des racines temporaires : cartes lues au moment de la requête plutôt que mises en cache, le delta du récapitulatif dérivé, et des questions dirigées vers chacune des trois positions. La vérification de l'étudiant est la troisième position : une question sans détermination et sans affaire revient comme une affaire nouvellement ouverte, pas comme de la prose.",
+   "it": "L'esercizio prova l'app da un capo all'altro su radici temporanee: carte lette al momento della interrogazione piuttosto che memorizzate nella cache, il delta del riepilogo derivato, e domande indirizzate a ciascuna delle tre posizioni. La verifica dello studente è la terza posizione: una domanda senza determinazione e senza questione torna come una questione appena aperta, non come prosa.",
+   "nl": "De oefening bewijst de app van begin tot eind op tijdelijke wortels: kaarten gelezen op het moment van de vraag in plaats van gecached, de delta van het overzicht afgeleid, en vragen gestuurd naar elk van de drie posities. De controle van de student is de derde positie: een vraag zonder bepaling en zonder zaak komt terug als een pas geopende zaak, niet als proza.",
+   "ja": "この演習は、一時的なルート上でアプリを端から端まで証明します。カードはキャッシュされるのではなく問い合わせの時点で読み取られ、概要のデルタは導出され、質問は3つの立場のそれぞれに誘導されます。学生の確認は3番目の立場です。決定も案件もない質問は、新しく開かれた案件として戻ってきて、散文としては戻ってきません。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "The pair at this integration is the question's receipt and the standing it lands in. The asker holds the question as put; EOS holds the determination cited or the matter opened. An answer that cites a determination can be checked against it, and an opened matter can be watched as it is worked, so the asker's half is never just a transcript.",
+   "mr": "Ya integration var jodi mhanje prashnachi pavati ani te jya stithit land hote ti stithi. Vicharnara prashna jevha vicharla tevha jasa hota tasa thevto; EOS sandarbhit nirnay kinva ughadlele vishay thevte. Nirnayacha sandarbha denare uttar tyachya viruddha tapasle jau shakte, ani ughadlele vishay tyavar kam hotana pahile jau shakte, mhanun vicharnaryacha ardha bhag kadhihi fakt ek transcript nasto.",
+   "es": "El par en esta integración es el recibo de la pregunta y la posición en la que cae. Quien pregunta guarda la pregunta tal como se hizo; EOS guarda la determinación citada o el asunto abierto. Una respuesta que cita una determinación puede comprobarse contra ella, y un asunto abierto puede observarse mientras se trabaja en él, de modo que la mitad de quien pregunta nunca es solo una transcripción.",
+   "fr": "La paire à cette intégration est le reçu de la question et la position dans laquelle elle atterrit. Celui qui demande conserve la question telle qu'elle a été posée ; EOS conserve la détermination citée ou l'affaire ouverte. Une réponse qui cite une détermination peut être vérifiée face à elle, et une affaire ouverte peut être observée pendant qu'on y travaille, de sorte que la moitié de celui qui demande n'est jamais juste une transcription.",
+   "it": "La coppia in questa integrazione è la ricevuta della domanda e la posizione in cui atterra. Chi chiede conserva la domanda come posta; EOS conserva la determinazione citata o la questione aperta. Una risposta che cita una determinazione può essere verificata a confronto con essa, e una questione aperta può essere osservata mentre vi si lavora, così che la metà di chi chiede non è mai solo una trascrizione.",
+   "nl": "Het paar bij deze integratie is het ontvangstbewijs van de vraag en de positie waarin zij landt. De vrager bewaart de vraag zoals gesteld; EOS bewaart de geciteerde bepaling of de geopende zaak. Een antwoord dat een bepaling citeert, kan ertegen worden gecontroleerd, en een geopende zaak kan worden gevolgd terwijl eraan wordt gewerkt, zodat de helft van de vrager nooit slechts een transcript is.",
+   "ja": "この統合におけるペアは、質問の領収書と、それが着地する立場です。質問者は、投げかけられた通りの質問を保持し、EOSは引用された決定または開かれた案件を保持します。決定を引用する答えはそれと照合でき、開かれた案件は作業される様子を見守ることができるため、質問者の半分は決して単なる書き起こしではありません。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: a query face can be honest about the difference between knowing, not yet knowing, and having just been asked, mechanically. What it does not prove: the correctness of any determination it cites. That standing belongs to the chamber record the determination stands on.",
+   "mr": "Te kay siddha karta: eka query chehra mahit asne, ajun mahit nasne, ani nuktech vicharle gele asne yatil firkabaddal yantrikpane pramanik asu shakto. Te kay siddha karat nahi: to sandarbha deto tya konatyahi nirnayachi barobari. Ti stithi jya chamber record var nirnay ubha ahe tyachi ahe.",
+   "es": "Lo que prueba: una cara de consulta puede ser honesta sobre la diferencia entre saber, no saber todavía, y haber sido recién preguntada, mecánicamente. Lo que no prueba: la corrección de ninguna determinación que cita. Esa posición pertenece al registro de la cámara sobre el que la determinación se sostiene.",
+   "fr": "Ce qu'elle prouve : une face de requête peut être honnête sur la différence entre savoir, ne pas encore savoir, et venir d'être interrogée, mécaniquement. Ce qu'elle ne prouve pas : la justesse d'aucune détermination qu'elle cite. Cette position appartient au registre de la chambre sur lequel la détermination se tient.",
+   "it": "Cosa prova: una faccia di interrogazione può essere onesta sulla differenza tra sapere, non sapere ancora, ed essere appena stata interrogata, meccanicamente. Cosa non prova: la correttezza di alcuna determinazione che cita. Quella posizione appartiene al registro della camera su cui la determinazione sta.",
+   "nl": "Wat het bewijst: een vraaggezicht kan eerlijk zijn over het verschil tussen weten, nog niet weten, en net gevraagd zijn, mechanisch. Wat het niet bewijst: de juistheid van enige bepaling die het citeert. Die standing behoort toe aan het kamerrecord waarop de bepaling staat.",
+   "ja": "証明すること：問い合わせの顔は、知っていること、まだ知らないこと、そしてたった今尋ねられたことの違いについて、機械的に正直であることができます。証明しないこと：それが引用するどの決定の正しさも証明しません。その立場は、決定が立つチャンバーの記録に属します。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

@@ -1,0 +1,1749 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>StegLearn — Lesson 7: The Receipt</title>
+<link rel="alternate" type="application/json" href="/crossing-bench.json">
+    <style>
+      :root {
+        --bg: #ffffff;
+        --ink: #1a1d21;
+        --muted: #5a6169;
+        --line: #d8dce1;
+        --panel: #f4f6f8;
+        --panel-line: #c9cfd6;
+        --accent: #175cd3;
+        --accent-ink: #ffffff;
+        --good: #067647;
+        --good-bg: #ecfdf3;
+        --good-line: #6ce9a6;
+        --bad: #b42318;
+        --bad-bg: #fef3f2;
+        --bad-line: #fda29b;
+        --warn-bg: #fffaeb;
+        --warn-line: #fedf89;
+        --warn-ink: #93370d;
+        --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #121417;
+          --ink: #eceff2;
+          --muted: #a3abb4;
+          --line: #2e333a;
+          --panel: #1b1f24;
+          --panel-line: #3a4048;
+          --accent: #53b1fd;
+          --accent-ink: #0b1526;
+          --good: #32d583;
+          --good-bg: #0c2b1e;
+          --good-line: #067647;
+          --bad: #f97066;
+          --bad-bg: #3a1512;
+          --bad-line: #912018;
+          --warn-bg: #2e2105;
+          --warn-line: #93370d;
+          --warn-ink: #fec84b;
+        }
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 17px;
+        line-height: 1.55;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 24px 18px 56px;
+      }
+      h1 {
+        font-size: 1.65rem;
+        line-height: 1.2;
+        margin: 0 0 10px;
+        letter-spacing: -0.01em;
+      }
+      h2 {
+        font-size: 1.22rem;
+        line-height: 1.3;
+        margin: 0 0 8px;
+      }
+      h3 {
+        font-size: 1rem;
+        margin: 0 0 6px;
+      }
+      p { margin: 0 0 12px; }
+      .lede { font-size: 1.05rem; }
+      .device-note {
+        color: var(--muted);
+        font-size: 0.92rem;
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+        padding: 10px 0;
+        margin: 16px 0 8px;
+      }
+      section.part {
+        margin-top: 38px;
+        padding-top: 26px;
+        border-top: 2px solid var(--ink);
+      }
+      .part-label {
+        font-size: 0.82rem;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--muted);
+        margin: 0 0 4px;
+      }
+      .recipe, .slip, .limit {
+        background: var(--panel);
+        border: 1px solid var(--panel-line);
+        border-radius: 10px;
+        padding: 14px 16px;
+        margin: 14px 0;
+      }
+      .recipe p:last-child, .slip p:last-child { margin-bottom: 0; }
+      .limit {
+        background: var(--warn-bg);
+        border-color: var(--warn-line);
+        color: var(--warn-ink);
+        font-size: 0.98rem;
+      }
+      .limit p { margin: 0; }
+      code, .hash {
+        font-family: var(--mono);
+        font-size: 0.86em;
+      }
+      .hash {
+        word-break: break-all;
+        overflow-wrap: anywhere;
+        line-height: 1.5;
+      }
+      pre.format-block, pre.receipt-out {
+        font-family: var(--mono);
+        font-size: 0.8rem;
+        line-height: 1.6;
+        white-space: pre-wrap;
+        word-break: break-all;
+        overflow-wrap: anywhere;
+        background: var(--panel);
+        border: 1px solid var(--panel-line);
+        border-radius: 10px;
+        padding: 14px 16px;
+        margin: 12px 0;
+      }
+      pre.receipt-out { margin: 8px 0 10px; }
+      label.field-label {
+        display: block;
+        font-weight: 600;
+        margin: 18px 0 6px;
+      }
+      .field-hint {
+        color: var(--muted);
+        font-size: 0.92rem;
+        margin: 0 0 8px;
+      }
+      textarea, input[type="text"] {
+        width: 100%;
+        font: inherit;
+        color: var(--ink);
+        background: var(--bg);
+        border: 1px solid var(--panel-line);
+        border-radius: 8px;
+        padding: 10px 12px;
+        min-height: 44px;
+      }
+      textarea {
+        font-family: var(--mono);
+        font-size: 0.8rem;
+        line-height: 1.55;
+        resize: vertical;
+      }
+      textarea.plain-field, input[type="text"].plain-field {
+        font-family: inherit;
+        font-size: 1rem;
+      }
+      textarea:focus, input[type="text"]:focus {
+        outline: 2px solid var(--accent);
+        outline-offset: 1px;
+      }
+      .name-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 4px 16px;
+      }
+      @media (min-width: 620px) {
+        .name-grid { grid-template-columns: 1fr 1fr 1fr; }
+        .name-grid .wide { grid-column: span 1; }
+      }
+      .check-row {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        border: 1px solid var(--panel-line);
+        border-radius: 10px;
+        background: var(--panel);
+        padding: 12px 16px;
+        margin: 18px 0 4px;
+        min-height: 52px;
+        cursor: pointer;
+        font-weight: 600;
+      }
+      .check-row input[type="checkbox"] {
+        width: 26px;
+        height: 26px;
+        flex: 0 0 auto;
+        accent-color: var(--accent);
+      }
+      .btn-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin: 12px 0 4px;
+      }
+      button {
+        font: inherit;
+        font-weight: 600;
+        min-height: 44px;
+        padding: 10px 18px;
+        border-radius: 8px;
+        border: 1px solid var(--panel-line);
+        background: var(--panel);
+        color: var(--ink);
+        cursor: pointer;
+      }
+      button.primary {
+        background: var(--accent);
+        border-color: var(--accent);
+        color: var(--accent-ink);
+      }
+      button:active { transform: translateY(1px); }
+      button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+      .copy-btn {
+        min-height: 40px;
+        padding: 6px 14px;
+        font-size: 0.9rem;
+        white-space: nowrap;
+      }
+      .copied-msg {
+        color: var(--good);
+        font-size: 0.9rem;
+        font-weight: 600;
+        min-height: 1.2em;
+        margin: 4px 0 0;
+      }
+      .error-box {
+        display: none;
+        background: var(--bad-bg);
+        border: 1px solid var(--bad-line);
+        color: var(--bad);
+        border-radius: 10px;
+        padding: 12px 16px;
+        margin: 14px 0;
+        font-weight: 600;
+      }
+      .error-box.show { display: block; }
+      .outcome {
+        font-size: clamp(2rem, 9vw, 3.2rem);
+        font-weight: 800;
+        line-height: 1.1;
+        letter-spacing: 0.01em;
+        margin: 14px 0 8px;
+        word-break: break-word;
+      }
+      .outcome.good { color: var(--good); }
+      .outcome.bad { color: var(--bad); }
+      .copies-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 16px;
+        margin-top: 10px;
+      }
+      @media (min-width: 620px) {
+        .copies-grid { grid-template-columns: 1fr 1fr; }
+      }
+      .copy-cell h3 { margin-top: 6px; }
+      .compare-list { margin: 14px 0; }
+      .compare-row {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 14px;
+        border: 1px solid var(--panel-line);
+        border-radius: 8px;
+        padding: 9px 12px;
+        margin: 0 0 8px;
+        background: var(--bg);
+      }
+      .compare-row .field-name {
+        font-family: var(--mono);
+        font-size: 0.85rem;
+        word-break: break-all;
+      }
+      .compare-row .field-status {
+        font-weight: 800;
+        font-size: 0.85rem;
+        letter-spacing: 0.04em;
+        white-space: nowrap;
+      }
+      .compare-row.agrees .field-status { color: var(--good); }
+      .compare-row.differs { background: var(--bad-bg); border-color: var(--bad-line); }
+      .compare-row.differs .field-status { color: var(--bad); }
+      .verdict-line {
+        font-size: clamp(1.3rem, 5.5vw, 1.9rem);
+        font-weight: 800;
+        line-height: 1.2;
+        margin: 14px 0 8px;
+        word-break: break-word;
+      }
+      .verdict-line.good { color: var(--good); }
+      .verdict-line.bad { color: var(--bad); }
+      .result-block {
+        border: 1px solid var(--panel-line);
+        border-radius: 10px;
+        padding: 16px;
+        margin: 0 0 16px;
+        display: none;
+      }
+      .result-block.show { display: block; }
+      .result-block.good { background: var(--good-bg); border-color: var(--good-line); }
+      .result-block.bad { background: var(--bad-bg); border-color: var(--bad-line); }
+      .result-block p { margin: 0 0 8px; }
+      .result-block p:last-child { margin-bottom: 0; }
+      .compare-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 12px;
+        margin: 10px 0;
+      }
+      @media (min-width: 620px) {
+        .compare-grid { grid-template-columns: 1fr 1fr; }
+      }
+      .compare-cell {
+        border: 1px solid var(--panel-line);
+        border-radius: 8px;
+        padding: 10px 12px;
+        background: var(--bg);
+      }
+      .compare-cell .cell-label {
+        font-size: 0.82rem;
+        font-weight: 700;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        color: var(--muted);
+        margin: 0 0 6px;
+      }
+      .hash-line {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+      }
+      .hash-line .hash { flex: 1 1 auto; padding-top: 8px; }
+      .hash-line .copy-btn { flex: 0 0 auto; }
+      .binding-row {
+        border: 1px solid var(--panel-line);
+        border-radius: 8px;
+        padding: 12px 14px;
+        margin: 0 0 10px;
+        background: var(--bg);
+      }
+      .binding-row .binding-head {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .binding-row .binding-name { font-weight: 700; }
+      .binding-row .binding-verdict { font-weight: 800; letter-spacing: 0.03em; }
+      .binding-row .binding-verdict.good { color: var(--good); }
+      .binding-row .binding-verdict.bad { color: var(--bad); }
+      .binding-row p { margin: 6px 0 0; font-size: 0.95rem; }
+      .exercise {
+        margin-top: 38px;
+        padding-top: 26px;
+        border-top: 2px solid var(--ink);
+      }
+      .exercise blockquote {
+        margin: 14px 0;
+        padding: 14px 16px;
+        border: 1px solid var(--panel-line);
+        border-radius: 10px;
+        background: var(--panel);
+        font-size: 1.03rem;
+      }
+      .exercise blockquote p { margin: 0; }
+      .questions { font-size: 1.05rem; }
+      .questions p { margin: 0 0 6px; }
+      .sendback { font-weight: 600; margin-top: 16px; }
+      footer {
+        margin-top: 44px;
+        padding-top: 16px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+      [hidden] { display: none !important; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>StegLearn — Lesson 7: The Receipt</h1>
+      <p class="lede">In Lesson 5 a signature bound words to one key. In Lesson 6 an anchor fixed a record in time. This lesson puts two signatures on the same crossing. Two parties agree on one text, each signs it with a key of their own, and each leaves holding the same receipt. When a third party, a witness, also binds to the same crossing, the crossing is called something different. The receipt does not change shape. What it is called changes with the bindings it carries.</p>
+      <p class="device-note">Everything on this page is computed on your own device. Nothing is uploaded, no account is needed, nothing is stored, and the page makes no external requests. Closing the page clears everything on it.</p>
+
+      <div class="recipe">
+        <h3>The receipt format</h3>
+        <p>A receipt is plain text, one field per line, in the form <code>name: value</code>, in this order:</p>
+        <pre class="format-block">crossing: &lt;a short label&gt;
+text: &lt;the agreed text that crossed&gt;
+hash: &lt;SHA-256 hex of the signed content&gt;
+a_name: &lt;party A name&gt;
+a_key: &lt;party A public key, base64url&gt;
+a_fingerprint: &lt;SHA-256 hex of party A's raw public key&gt;
+a_signature: &lt;party A signature, base64url&gt;
+b_name: &lt;party B name&gt;
+b_key: &lt;party B public key, base64url&gt;
+b_fingerprint: &lt;SHA-256 hex of party B's raw public key&gt;
+b_signature: &lt;party B signature, base64url&gt;</pre>
+        <p>Then either the single line <code>witness: none</code>, or four more lines:</p>
+        <pre class="format-block">w_name: &lt;witness name&gt;
+w_key: &lt;witness public key, base64url&gt;
+w_fingerprint: &lt;SHA-256 hex of the witness's raw public key&gt;
+w_signature: &lt;witness signature, base64url&gt;</pre>
+        <h3>The signed content</h3>
+        <p>The signed content is three lines joined by newlines: the agreed text, party A's name, party B's name. The hash field is the SHA-256 hex of those exact bytes. Every signature is ECDSA P-256 with SHA-256 (Web Crypto, as in Lesson 5) over those same bytes; signatures are the raw P1363 form, written in base64url. A fingerprint is the SHA-256 hex of the raw public key bytes, as in Lesson 5. The witness signs the same content as the parties: the witness binds to the same crossing, and adding the witness does not change the parties' signatures.</p>
+      </div>
+
+      <section class="part" aria-labelledby="part1-h">
+        <p class="part-label">Part 1</p>
+        <h2 id="part1-h">Perform a crossing</h2>
+        <p>Fill in the two parties, the witness, the agreed text, and a short label for the crossing. Press Perform and the page generates a fresh ECDSA P-256 key pair for each role on this device, signs the signed content with each private key, and writes the receipt. The private keys are non-extractable, they are never shown, and they die with the page.</p>
+        <p>On this bench every key lives on this one page, so one student can perform all the parts. In the world, each private key stays with its own party, and no one can sign for another.</p>
+        <p>Two bindings make a crossing attested. Three, including the witness, make it executed.</p>
+
+        <div class="name-grid">
+          <div>
+            <label class="field-label" for="a-name">Party A name</label>
+            <input type="text" class="plain-field" id="a-name" value="Ana" autocomplete="off" />
+          </div>
+          <div>
+            <label class="field-label" for="b-name">Party B name</label>
+            <input type="text" class="plain-field" id="b-name" value="Ben" autocomplete="off" />
+          </div>
+          <div>
+            <label class="field-label" for="w-name">Witness name</label>
+            <input type="text" class="plain-field" id="w-name" value="Wes" autocomplete="off" />
+          </div>
+        </div>
+
+        <label class="field-label" for="crossing-label">Crossing label</label>
+        <input type="text" class="plain-field" id="crossing-label" value="the key handover" autocomplete="off" />
+
+        <label class="field-label" for="agreed-text">The agreed text</label>
+        <textarea id="agreed-text" class="plain-field" rows="2" spellcheck="false" autocomplete="off">One key was handed over.</textarea>
+
+        <label class="check-row" for="witness-check">
+          <input type="checkbox" id="witness-check" checked />
+          <span>The witness binds to this crossing</span>
+        </label>
+
+        <div class="btn-row">
+          <button type="button" class="primary" id="perform-btn">Perform the crossing</button>
+        </div>
+
+        <div class="error-box" id="perform-error" role="alert"></div>
+
+        <div id="perform-result" hidden>
+          <p class="outcome good" id="perform-outcome"></p>
+          <p id="perform-note"></p>
+          <div class="copies-grid">
+            <div class="copy-cell">
+              <h3 id="copy-a-label">Ana's copy</h3>
+              <pre class="receipt-out" id="copy-a-text"></pre>
+              <button type="button" class="copy-btn" data-copy-target="copy-a-text">Copy</button>
+              <p class="copied-msg" data-copied-for="copy-a-text" aria-live="polite"></p>
+            </div>
+            <div class="copy-cell">
+              <h3 id="copy-b-label">Ben's copy</h3>
+              <pre class="receipt-out" id="copy-b-text"></pre>
+              <button type="button" class="copy-btn" data-copy-target="copy-b-text">Copy</button>
+              <p class="copied-msg" data-copied-for="copy-b-text" aria-live="polite"></p>
+            </div>
+          </div>
+          <p>The two copies are the same receipt, character for character. Each party leaves holding one.</p>
+        </div>
+      </section>
+
+      <section class="part" aria-labelledby="part2-h">
+        <p class="part-label">Part 2</p>
+        <h2 id="part2-h">Compare the pair</h2>
+        <p>Paste two receipts, or load a pair. Compare reads both receipts field by field in the format's field order and reports each field as AGREES or DIFFERS.</p>
+
+        <label class="field-label" for="receipt-one">First receipt</label>
+        <textarea id="receipt-one" rows="10" spellcheck="false" autocomplete="off" autocapitalize="off" placeholder="crossing: &lt;label&gt;&#10;text: &lt;the agreed text&gt;"></textarea>
+
+        <label class="field-label" for="receipt-two">Second receipt</label>
+        <textarea id="receipt-two" rows="10" spellcheck="false" autocomplete="off" autocapitalize="off" placeholder="crossing: &lt;label&gt;&#10;text: &lt;the agreed text&gt;"></textarea>
+
+        <div class="btn-row">
+          <button type="button" id="load-pair-btn">Load the pair from Part 1</button>
+          <button type="button" id="load-exhibit-pair-btn">Load Exhibit 1 and its attested variant</button>
+          <button type="button" class="primary" id="compare-btn">Compare</button>
+        </div>
+
+        <div class="error-box" id="compare-error" role="alert"></div>
+
+        <div id="compare-result" hidden>
+          <div class="compare-list" id="compare-list"></div>
+          <p class="verdict-line" id="compare-verdict"></p>
+          <p id="compare-detail"></p>
+        </div>
+
+        <div class="limit">
+          <p>This compares the two copies field by field. It cannot say whether the crossing itself verifies; that is Part 3.</p>
+        </div>
+      </section>
+
+      <section class="part" aria-labelledby="part3-h">
+        <p class="part-label">Part 3</p>
+        <h2 id="part3-h">Verify an exhibit</h2>
+        <p>Paste a receipt, or load an exhibit. Verifying recomputes everything and trusts nothing on the receipt's face: the signed content is rebuilt from the text, a_name and b_name fields, the hash field is checked against its SHA-256, each fingerprint is checked against its public key, and each signature present is verified. Failures are named specifically.</p>
+        <p>The exhibits use throwaway bench keys made for this lesson.</p>
+
+        <label class="field-label" for="receipt-verify">Receipt</label>
+        <textarea id="receipt-verify" rows="14" spellcheck="false" autocomplete="off" autocapitalize="off" placeholder="crossing: &lt;label&gt;&#10;text: &lt;the agreed text&gt;"></textarea>
+
+        <div class="btn-row">
+          <button type="button" id="load-ex1-btn">Exhibit 1</button>
+          <button type="button" id="load-ex2-btn">Exhibit 2</button>
+          <button type="button" class="primary" id="verify-btn">Verify</button>
+        </div>
+
+        <div class="error-box" id="verify-error" role="alert"></div>
+
+        <div class="result-block" id="verify-block">
+          <h3>Hash check</h3>
+          <div class="compare-grid">
+            <div class="compare-cell">
+              <p class="cell-label">Recomputed hash</p>
+              <div class="hash-line">
+                <span class="hash" id="recomputed-hash"></span>
+                <button type="button" class="copy-btn" data-copy-target="recomputed-hash">Copy</button>
+              </div>
+              <p class="copied-msg" data-copied-for="recomputed-hash" aria-live="polite"></p>
+            </div>
+            <div class="compare-cell">
+              <p class="cell-label">The receipt's hash field</p>
+              <div class="hash-line">
+                <span class="hash" id="receipt-hash"></span>
+                <button type="button" class="copy-btn" data-copy-target="receipt-hash">Copy</button>
+              </div>
+              <p class="copied-msg" data-copied-for="receipt-hash" aria-live="polite"></p>
+            </div>
+          </div>
+          <p id="hash-detail"></p>
+
+          <h3 style="margin-top:16px;">Bindings</h3>
+          <div id="binding-list"></div>
+
+          <p class="outcome" id="verify-outcome"></p>
+          <p id="verify-detail"></p>
+        </div>
+      </section>
+
+<section class="slkv" aria-labelledby="slkv-h-7">
+  <h2 id="slkv-h-7">Your KV — Stage 7: The Receipt</h2>
+  <p class="slkv-adds">This stage adds a crossing, with its dual receipt. Name a counterparty; your KV performs the crossing and holds both receipts in its record — yours, and the counterparty's copy, differing only in the holder they name.</p>
+  <p class="slkv-stands">It stands on Stage 2 — The Chain: the crossing is receipted on it.</p>
+  <p class="slkv-bridge">Crossings between two frameworks ride the payment rails — the external form of this act, reached by connection across the 8374 rail; the x402 and Crossing Anatomy lessons teach that connection. This stage performs the crossing's form inside your own KV, where both custodies are yours to hold.</p>
+  <label>Counterparty <input type="text" id="slkv-counterparty" value="the witness" autocomplete="off" /></label>
+  <div data-slkv-stage="7"></div>
+</section>
+      <section class="exercise" aria-labelledby="exercise-h">
+        <h2 id="exercise-h">The exercise</h2>
+        <blockquote>
+          <p>Complete a crossing and hold both receipts. Compare them field by field. Then complete one where only two of the three bindings are present, and read what it is called.</p>
+        </blockquote>
+        <div class="questions">
+          <p>1. What does a receipt pair prove?</p>
+          <p>2. What does it NOT prove?</p>
+        </div>
+        <p class="sendback">Send back: the receipt pair, the fields that match, and your two answers in your own words.</p>
+      </section>
+
+      <footer>
+        <p>StegLearn, Lesson 7 of the hash chain series. Earlier lessons: Hash Check, Chain Builder, Replay Bench, Divergence Finder, Signing Bench, Anchor Desk.</p>
+      </footer>
+    </main>
+
+    <script>
+      (function () {
+        "use strict";
+
+        var HEX64 = /^[0-9a-f]{64}$/;
+        var B64URL = /^[A-Za-z0-9\-_]+$/;
+
+        var EXHIBIT_1 = [
+          "crossing: the key handover",
+          "text: One key was handed over.",
+          "hash: 441b93cb548a283e5c5e542e561c441fe1859f2106e14f3cecaba0ae67900645",
+          "a_name: Ana",
+          "a_key: BCYu0JIutqkojLdghibJZXEyuVasxJ7Lskeg_hO0sK9a2jxmPGWZKW0au6JSDQCeeDxNJchWmWxc_P2Tnx_d35A",
+          "a_fingerprint: 6aea71d20d183c1fd18e77add9826c55422b49f8dd6cadc7150efc10438aff9a",
+          "a_signature: boIWERbIz6xSKqABgJKtUszVRYeN1q-xpjFDhszcIUNC6tE7Wby81Yb617T-uGLkGqiJm5yD7xiXKRbNVe04Yw",
+          "b_name: Ben",
+          "b_key: BMtCmpNvrd6GOJWfDvRQHPf6A8wK75BYN0qRXPmKh1KlM6_6EUSdVsSiEglKreXgLAIiqYr7GKC296XP-pwpoPU",
+          "b_fingerprint: a3b9232a0975fbd98e643eb62e4283f00db16a897b9e408bf480d29342c87372",
+          "b_signature: Zp5Du1xD8-FVNhtLaIXZUFp5WODpmrobshN-B3gNtlkFJdeKEAo3QcIIOy9_iowQYyLpU-alxYE1P_nK0ZuuxQ",
+          "w_name: Wes",
+          "w_key: BKtv47zg8x88k9wMAkojQyPahZn4t62QNfgvW0783FApyWhVmbxQ4QXwyEuWe3nf06qcKM7OdxCgiQm5BwBsufY",
+          "w_fingerprint: 3b4308ed67e2c6ba12e2465e3b3621b88b86ad8d708c441fad6725244c0b3ddc",
+          "w_signature: 1MXAyUlrQcECIPxIAoI0aElBFg4ybPFiyxssPKuxGAmQk4xrw7ptmXFupuMzaO2w7OWPnJnBq0eSN3kgtqqqbg"
+        ].join("\n");
+
+        var EXHIBIT_1_ATTESTED = [
+          "crossing: the key handover",
+          "text: One key was handed over.",
+          "hash: 441b93cb548a283e5c5e542e561c441fe1859f2106e14f3cecaba0ae67900645",
+          "a_name: Ana",
+          "a_key: BCYu0JIutqkojLdghibJZXEyuVasxJ7Lskeg_hO0sK9a2jxmPGWZKW0au6JSDQCeeDxNJchWmWxc_P2Tnx_d35A",
+          "a_fingerprint: 6aea71d20d183c1fd18e77add9826c55422b49f8dd6cadc7150efc10438aff9a",
+          "a_signature: boIWERbIz6xSKqABgJKtUszVRYeN1q-xpjFDhszcIUNC6tE7Wby81Yb617T-uGLkGqiJm5yD7xiXKRbNVe04Yw",
+          "b_name: Ben",
+          "b_key: BMtCmpNvrd6GOJWfDvRQHPf6A8wK75BYN0qRXPmKh1KlM6_6EUSdVsSiEglKreXgLAIiqYr7GKC296XP-pwpoPU",
+          "b_fingerprint: a3b9232a0975fbd98e643eb62e4283f00db16a897b9e408bf480d29342c87372",
+          "b_signature: Zp5Du1xD8-FVNhtLaIXZUFp5WODpmrobshN-B3gNtlkFJdeKEAo3QcIIOy9_iowQYyLpU-alxYE1P_nK0ZuuxQ",
+          "witness: none"
+        ].join("\n");
+
+        var EXHIBIT_2 = EXHIBIT_1.replace("text: One key was handed over.", "text: Two keys were handed over.");
+
+        var COMPARE_FIELDS = [
+          "crossing", "text", "hash",
+          "a_name", "a_key", "a_fingerprint", "a_signature",
+          "b_name", "b_key", "b_fingerprint", "b_signature",
+          "witness", "w_name", "w_key", "w_fingerprint", "w_signature"
+        ];
+
+        var lastReceipt = "";
+
+        function $(id) { return document.getElementById(id); }
+
+        function showError(el, message) {
+          el.textContent = message;
+          el.classList.add("show");
+        }
+        function hideError(el) {
+          el.textContent = "";
+          el.classList.remove("show");
+        }
+
+        function b64urlEncode(bytes) {
+          var bin = "";
+          for (var i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+          return btoa(bin).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+        }
+
+        function b64urlDecode(text) {
+          var s = String(text || "").replace(/\s+/g, "");
+          if (s === "" || !B64URL.test(s)) return null;
+          var b64 = s.replace(/-/g, "+").replace(/_/g, "/");
+          while (b64.length % 4 !== 0) b64 += "=";
+          var bin;
+          try { bin = atob(b64); } catch (e) { return null; }
+          var out = new Uint8Array(bin.length);
+          for (var i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+          return out;
+        }
+
+        function hexOf(buf) {
+          var bytes = new Uint8Array(buf);
+          var s = "";
+          for (var i = 0; i < bytes.length; i++) s += ("0" + bytes[i].toString(16)).slice(-2);
+          return s;
+        }
+
+        function sha256HexOfBytes(bytes) {
+          return crypto.subtle.digest("SHA-256", bytes).then(function (buf) { return hexOf(buf); });
+        }
+
+        function copyText(text, msgEl) {
+          function done() {
+            if (msgEl) {
+              msgEl.textContent = "Copied.";
+              setTimeout(function () { msgEl.textContent = ""; }, 2500);
+            }
+          }
+          function fallback() {
+            var ta = document.createElement("textarea");
+            ta.value = text;
+            ta.style.position = "fixed";
+            ta.style.opacity = "0";
+            document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand("copy"); } catch (e) { /* leave text selected */ }
+            document.body.removeChild(ta);
+            done();
+          }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(done, fallback);
+          } else {
+            fallback();
+          }
+        }
+
+        var copyButtons = document.querySelectorAll("[data-copy-target]");
+        for (var k = 0; k < copyButtons.length; k++) {
+          (function (btn) {
+            btn.addEventListener("click", function () {
+              var target = $(btn.getAttribute("data-copy-target"));
+              var msg = document.querySelector('[data-copied-for="' + btn.getAttribute("data-copy-target") + '"]');
+              if (target) copyText(target.textContent.trim(), msg);
+            });
+          })(copyButtons[k]);
+        }
+
+        // Parses a receipt. Returns { ok: true, fields: {...}, hasWitness: bool }
+        // or { ok: false, message } with a plain refusal and no outcome word.
+        function parseReceipt(raw) {
+          var lines = String(raw || "").split(/\r?\n/);
+          var clean = [];
+          for (var i = 0; i < lines.length; i++) {
+            var t = lines[i].trim();
+            if (t !== "") clean.push(t);
+          }
+          if (clean.length === 0) {
+            return { ok: false, message: "The receipt field is empty. Paste a receipt first, or load an exhibit." };
+          }
+          var fields = {};
+          var order = [];
+          for (var j = 0; j < clean.length; j++) {
+            var m = clean[j].match(/^([a-z_]+):\s(.*)$/);
+            if (!m) {
+              return { ok: false, message: "Line " + (j + 1) + " of the receipt could not be read: \"" + clean[j] + "\". Each line takes the form: name: value. No verdict was given." };
+            }
+            var name = m[1];
+            var value = m[2];
+            if (Object.prototype.hasOwnProperty.call(fields, name)) {
+              return { ok: false, message: "The field \"" + name + "\" appears twice in the receipt. A receipt carries each field once. No verdict was given." };
+            }
+            fields[name] = value;
+            order.push(name);
+          }
+
+          var baseOrder = ["crossing", "text", "hash", "a_name", "a_key", "a_fingerprint", "a_signature", "b_name", "b_key", "b_fingerprint", "b_signature"];
+          for (var b = 0; b < baseOrder.length; b++) {
+            if (order[b] !== baseOrder[b]) {
+              return { ok: false, message: "The receipt's fields are missing or out of order at the \"" + baseOrder[b] + "\" field. A receipt carries its fields in the format's order, as printed at the top of this page. No verdict was given." };
+            }
+          }
+          var rest = order.slice(baseOrder.length);
+          var hasWitness = false;
+          if (rest.length === 1 && rest[0] === "witness") {
+            if (fields.witness !== "none") {
+              return { ok: false, message: "The witness line reads \"" + fields.witness + "\". Without a witness the line reads: witness: none. No verdict was given." };
+            }
+            hasWitness = false;
+          } else if (rest.length === 4 && rest[0] === "w_name" && rest[1] === "w_key" && rest[2] === "w_fingerprint" && rest[3] === "w_signature") {
+            hasWitness = true;
+          } else {
+            return { ok: false, message: "The receipt does not end as the format requires. After b_signature it carries either the single line \"witness: none\" or the four w_ lines, in order. No verdict was given." };
+          }
+
+          if (!HEX64.test(String(fields.hash).toLowerCase()) || fields.hash !== String(fields.hash).toLowerCase()) {
+            if (!/^[0-9a-fA-F]{64}$/.test(fields.hash)) {
+              return { ok: false, message: "The hash field could not be read as a 64 character hash. No verdict was given." };
+            }
+          }
+          var fpFields = ["a_fingerprint", "b_fingerprint"];
+          if (hasWitness) fpFields.push("w_fingerprint");
+          for (var f = 0; f < fpFields.length; f++) {
+            if (!/^[0-9a-fA-F]{64}$/.test(fields[fpFields[f]])) {
+              return { ok: false, message: "The " + fpFields[f] + " field could not be read as a 64 character hash. No verdict was given." };
+            }
+          }
+          var b64Fields = ["a_key", "a_signature", "b_key", "b_signature"];
+          if (hasWitness) { b64Fields.push("w_key"); b64Fields.push("w_signature"); }
+          for (var g = 0; g < b64Fields.length; g++) {
+            if (!B64URL.test(fields[b64Fields[g]])) {
+              return { ok: false, message: "The " + b64Fields[g] + " field could not be read as base64url. No verdict was given." };
+            }
+          }
+          return { ok: true, fields: fields, hasWitness: hasWitness };
+        }
+
+        function fieldForCompare(parsed, field) {
+          if (field === "witness") return parsed.hasWitness ? "present" : "none";
+          var v = parsed.fields[field];
+          return v === undefined ? "" : v;
+        }
+
+        // Part 1: perform a crossing
+
+        function makeRole(contentBytes) {
+          return crypto.subtle.generateKey(
+            { name: "ECDSA", namedCurve: "P-256" },
+            false,
+            ["sign", "verify"]
+          ).then(function (kp) {
+            return Promise.all([
+              crypto.subtle.exportKey("raw", kp.publicKey),
+              crypto.subtle.sign({ name: "ECDSA", hash: "SHA-256" }, kp.privateKey, contentBytes)
+            ]).then(function (res) {
+              var rawBytes = new Uint8Array(res[0]);
+              return sha256HexOfBytes(rawBytes).then(function (fp) {
+                return {
+                  key: b64urlEncode(rawBytes),
+                  fingerprint: fp,
+                  signature: b64urlEncode(new Uint8Array(res[1]))
+                };
+              });
+            });
+          });
+        }
+
+        $("perform-btn").addEventListener("click", function () {
+          var errEl = $("perform-error");
+          var resultEl = $("perform-result");
+          hideError(errEl);
+          resultEl.hidden = true;
+
+          if (!window.crypto || !crypto.subtle) {
+            showError(errEl, "This browser cannot make keys or signatures here, so no crossing was performed.");
+            return;
+          }
+
+          var aName = $("a-name").value.trim();
+          var bName = $("b-name").value.trim();
+          var wName = $("w-name").value.trim();
+          var label = $("crossing-label").value.trim();
+          var text = $("agreed-text").value;
+          var withWitness = $("witness-check").checked;
+
+          if (aName === "" || bName === "" || label === "" || text.trim() === "" || (withWitness && wName === "")) {
+            showError(errEl, "Every field needs a value before the crossing can be performed: both party names, the crossing label, the agreed text, and the witness name when the witness binds. Nothing was signed.");
+            return;
+          }
+          if (aName.indexOf("\n") !== -1 || bName.indexOf("\n") !== -1 || text.indexOf("\n") !== -1 || label.indexOf("\n") !== -1 || wName.indexOf("\n") !== -1) {
+            showError(errEl, "Names, the label, and the agreed text each stay on one line, because the signed content is built line by line. Nothing was signed.");
+            return;
+          }
+
+          var content = text + "\n" + aName + "\n" + bName;
+          var contentBytes = new TextEncoder().encode(content);
+
+          var btn = $("perform-btn");
+          btn.disabled = true;
+
+          Promise.all([
+            sha256HexOfBytes(contentBytes),
+            makeRole(contentBytes),
+            makeRole(contentBytes),
+            withWitness ? makeRole(contentBytes) : Promise.resolve(null)
+          ]).then(function (res) {
+            var hash = res[0];
+            var a = res[1];
+            var b = res[2];
+            var w = res[3];
+            var lines = [
+              "crossing: " + label,
+              "text: " + text,
+              "hash: " + hash,
+              "a_name: " + aName,
+              "a_key: " + a.key,
+              "a_fingerprint: " + a.fingerprint,
+              "a_signature: " + a.signature,
+              "b_name: " + bName,
+              "b_key: " + b.key,
+              "b_fingerprint: " + b.fingerprint,
+              "b_signature: " + b.signature
+            ];
+            if (withWitness) {
+              lines.push("w_name: " + wName);
+              lines.push("w_key: " + w.key);
+              lines.push("w_fingerprint: " + w.fingerprint);
+              lines.push("w_signature: " + w.signature);
+            } else {
+              lines.push("witness: none");
+            }
+            var receipt = lines.join("\n");
+            lastReceipt = receipt;
+
+            $("copy-a-label").textContent = aName + "'s copy";
+            $("copy-b-label").textContent = bName + "'s copy";
+            $("copy-a-text").textContent = receipt;
+            $("copy-b-text").textContent = receipt;
+            var outcome = $("perform-outcome");
+            outcome.textContent = withWitness ? "EXECUTED" : "ATTESTED";
+            outcome.className = "outcome good";
+            $("perform-note").textContent = withWitness
+              ? "Three bindings stand on this receipt: " + aName + ", " + bName + ", and the witness " + wName + ". A crossing with a witness binding is called executed."
+              : "Two bindings stand on this receipt: " + aName + " and " + bName + ", with no witness. A crossing with only the two parties' bindings is called attested.";
+            resultEl.hidden = false;
+            btn.disabled = false;
+          }).catch(function () {
+            showError(errEl, "The crossing could not be performed in this browser. Nothing was signed.");
+            btn.disabled = false;
+          });
+        });
+
+        // Part 2: compare the pair
+
+        $("load-pair-btn").addEventListener("click", function () {
+          var errEl = $("compare-error");
+          hideError(errEl);
+          $("compare-result").hidden = true;
+          if (lastReceipt === "") {
+            showError(errEl, "There is no pair from Part 1 yet. Perform a crossing in Part 1 first, and its two copies can be loaded here.");
+            return;
+          }
+          $("receipt-one").value = lastReceipt;
+          $("receipt-two").value = lastReceipt;
+        });
+
+        $("load-exhibit-pair-btn").addEventListener("click", function () {
+          hideError($("compare-error"));
+          $("compare-result").hidden = true;
+          $("receipt-one").value = EXHIBIT_1;
+          $("receipt-two").value = EXHIBIT_1_ATTESTED;
+        });
+
+        $("compare-btn").addEventListener("click", function () {
+          var errEl = $("compare-error");
+          var resultEl = $("compare-result");
+          hideError(errEl);
+          resultEl.hidden = true;
+
+          var one = parseReceipt($("receipt-one").value);
+          if (!one.ok) {
+            showError(errEl, "The first receipt could not be read. " + one.message);
+            return;
+          }
+          var two = parseReceipt($("receipt-two").value);
+          if (!two.ok) {
+            showError(errEl, "The second receipt could not be read. " + two.message);
+            return;
+          }
+
+          var list = $("compare-list");
+          list.innerHTML = "";
+          var firstDiffering = "";
+          COMPARE_FIELDS.forEach(function (field) {
+            var v1 = fieldForCompare(one, field);
+            var v2 = fieldForCompare(two, field);
+            var agrees = v1 === v2;
+            if (!agrees && firstDiffering === "") firstDiffering = field;
+            var row = document.createElement("div");
+            row.className = "compare-row " + (agrees ? "agrees" : "differs");
+            var nameEl = document.createElement("span");
+            nameEl.className = "field-name";
+            nameEl.textContent = field;
+            var statusEl = document.createElement("span");
+            statusEl.className = "field-status";
+            statusEl.textContent = agrees ? "AGREES" : "DIFFERS";
+            row.appendChild(nameEl);
+            row.appendChild(statusEl);
+            list.appendChild(row);
+          });
+
+          var verdict = $("compare-verdict");
+          var detail = $("compare-detail");
+          if (firstDiffering === "") {
+            verdict.textContent = "THE PAIR AGREES";
+            verdict.className = "verdict-line good";
+            detail.textContent = "Every field in the format's order agrees between the two copies. The pair is one receipt held twice.";
+          } else {
+            verdict.textContent = "THE PAIR DIFFERS AT " + firstDiffering;
+            verdict.className = "verdict-line bad";
+            detail.textContent = "The first field that differs is " + firstDiffering + ". Every field before it in the format's order agrees.";
+          }
+          resultEl.hidden = false;
+        });
+
+        // Part 3: verify an exhibit
+
+        $("load-ex1-btn").addEventListener("click", function () {
+          hideError($("verify-error"));
+          $("verify-block").classList.remove("show", "good", "bad");
+          $("receipt-verify").value = EXHIBIT_1;
+        });
+        $("load-ex2-btn").addEventListener("click", function () {
+          hideError($("verify-error"));
+          $("verify-block").classList.remove("show", "good", "bad");
+          $("receipt-verify").value = EXHIBIT_2;
+        });
+
+        function verifyBinding(roleLabel, displayName, keyText, fpText, sigText, contentBytes) {
+          var keyBytes = b64urlDecode(keyText);
+          var sigBytes = b64urlDecode(sigText);
+          if (keyBytes === null || keyBytes.length !== 65 || keyBytes[0] !== 0x04) {
+            return Promise.resolve({
+              name: displayName,
+              role: roleLabel,
+              verifies: false,
+              fingerprintOk: false,
+              signatureOk: false,
+              detail: "The public key could not be read as a 65 byte raw P-256 key, so the fingerprint and the signature could not be checked against it."
+            });
+          }
+          return sha256HexOfBytes(keyBytes).then(function (computedFp) {
+            var fpOk = computedFp === String(fpText).toLowerCase();
+            var sigCheck;
+            if (sigBytes === null || sigBytes.length !== 64) {
+              sigCheck = Promise.resolve(false);
+            } else {
+              sigCheck = crypto.subtle.importKey(
+                "raw", keyBytes, { name: "ECDSA", namedCurve: "P-256" }, false, ["verify"]
+              ).then(function (pub) {
+                return crypto.subtle.verify(
+                  { name: "ECDSA", hash: "SHA-256" }, pub, sigBytes, contentBytes
+                );
+              }).catch(function () { return false; });
+            }
+            return sigCheck.then(function (sigOk) {
+              var parts = [];
+              parts.push(fpOk ? "The fingerprint matches the public key." : "The fingerprint does not match its key.");
+              parts.push(sigOk ? "The signature verifies over the signed content." : "The signature does not verify over the signed content.");
+              return {
+                name: displayName,
+                role: roleLabel,
+                verifies: fpOk && sigOk,
+                fingerprintOk: fpOk,
+                signatureOk: sigOk,
+                detail: parts.join(" ")
+              };
+            });
+          });
+        }
+
+        $("verify-btn").addEventListener("click", function () {
+          var errEl = $("verify-error");
+          var block = $("verify-block");
+          hideError(errEl);
+          block.classList.remove("show", "good", "bad");
+
+          if (!window.crypto || !crypto.subtle) {
+            showError(errEl, "This browser cannot compute SHA-256 or verify signatures here, so no verification was run. No verdict was given.");
+            return;
+          }
+
+          var parsed = parseReceipt($("receipt-verify").value);
+          if (!parsed.ok) {
+            showError(errEl, parsed.message);
+            return;
+          }
+          var f = parsed.fields;
+          var content = f.text + "\n" + f.a_name + "\n" + f.b_name;
+          var contentBytes = new TextEncoder().encode(content);
+
+          var bindings = [
+            verifyBinding("Party A", f.a_name, f.a_key, f.a_fingerprint, f.a_signature, contentBytes),
+            verifyBinding("Party B", f.b_name, f.b_key, f.b_fingerprint, f.b_signature, contentBytes)
+          ];
+          if (parsed.hasWitness) {
+            bindings.push(verifyBinding("Witness", f.w_name, f.w_key, f.w_fingerprint, f.w_signature, contentBytes));
+          }
+
+          Promise.all([sha256HexOfBytes(contentBytes)].concat(bindings)).then(function (res) {
+            var recomputed = res[0];
+            var results = res.slice(1);
+            var hashOk = recomputed === String(f.hash).toLowerCase();
+
+            $("recomputed-hash").textContent = recomputed;
+            $("receipt-hash").textContent = f.hash;
+            $("hash-detail").textContent = hashOk
+              ? "The recomputed hash equals the receipt's hash field, character for character."
+              : "The recomputed hash does not match the hash field. The signed content rebuilt from this receipt is not the content the hash field was taken from.";
+
+            var list = $("binding-list");
+            list.innerHTML = "";
+            var failures = [];
+            if (!hashOk) failures.push("the hash field does not match the content");
+            results.forEach(function (r) {
+              var row = document.createElement("div");
+              row.className = "binding-row";
+              var head = document.createElement("div");
+              head.className = "binding-head";
+              var nameEl = document.createElement("span");
+              nameEl.className = "binding-name";
+              nameEl.textContent = r.role + ": " + r.name;
+              var verdictEl = document.createElement("span");
+              verdictEl.className = "binding-verdict " + (r.verifies ? "good" : "bad");
+              verdictEl.textContent = r.verifies ? "VERIFIES" : "DOES NOT VERIFY";
+              head.appendChild(nameEl);
+              head.appendChild(verdictEl);
+              var detailEl = document.createElement("p");
+              detailEl.textContent = r.detail;
+              row.appendChild(head);
+              row.appendChild(detailEl);
+              list.appendChild(row);
+              if (!r.fingerprintOk) failures.push(r.name + "'s fingerprint does not match its key");
+              if (!r.signatureOk) failures.push(r.name + "'s signature does not verify");
+            });
+
+            var outcome = $("verify-outcome");
+            var detail = $("verify-detail");
+            var partiesOk = results[0].verifies && results[1].verifies;
+            var witnessOk = !parsed.hasWitness || (results[2] && results[2].verifies);
+            block.classList.add("show");
+            if (hashOk && partiesOk && witnessOk && parsed.hasWitness) {
+              block.classList.add("good");
+              outcome.textContent = "EXECUTED";
+              outcome.className = "outcome good";
+              detail.textContent = "The hash matches the content, both parties' bindings verify, and a witness binding is present and verifies. This crossing is executed.";
+            } else if (hashOk && partiesOk && witnessOk && !parsed.hasWitness) {
+              block.classList.add("good");
+              outcome.textContent = "ATTESTED";
+              outcome.className = "outcome good";
+              detail.textContent = "The hash matches the content and both parties' bindings verify, and there is no witness. This crossing is attested.";
+            } else {
+              block.classList.add("bad");
+              outcome.textContent = "NOT A CROSSING";
+              outcome.className = "outcome bad";
+              detail.textContent = "This receipt does not stand as a crossing. The failures: " + failures.join("; ") + ".";
+            }
+          });
+        });
+      })();
+    </script>
+<script>
+window.I18N_EXTRA = {
+  mr: {
+    strings: {
+      "StegLearn — Lesson 7: The Receipt": "StegLearn — Dhada 7: Pavati",
+      "In Lesson 5 a signature bound words to one key. In Lesson 6 an anchor fixed a record in time. This lesson puts two signatures on the same crossing. Two parties agree on one text, each signs it with a key of their own, and each leaves holding the same receipt. When a third party, a witness, also binds to the same crossing, the crossing is called something different. The receipt does not change shape. What it is called changes with the bindings it carries.": "Dhada 5 madhe sahi shabdana eka key sobat bandhat hoti. Dhada 6 madhe anchor ne record velesobat pakka kela. Ya dhadyat ekach crossing var don sahi yetat. Don paksha eka text var sahmat hotat, pratyek swatachya key ne sahi karto, ani pratyek toch pavati gheun jato. Jevha tisra paksha, sakshidar, suddha tyach crossing sobat bandhala jato, tevha tya crossing la veglech nav milte. Pavati cha aakar badlat nahi. Tila milnare nav tichyavaril bandhanan varun badalte.",
+      "Everything on this page is computed on your own device. Nothing is uploaded, no account is needed, nothing is stored, and the page makes no external requests. Closing the page clears everything on it.": "Ya page varil sagle ganana tumchya swatachya device var hote. Kahich upload hot nahi, account chi garaj nahi, kahich save hot nahi, ani page baher kontyach request karat nahi. Page band kele ki tyavaril sagle nighun jate.",
+      "The receipt format": "Pavati cha format",
+      "A receipt is plain text, one field per line, in the form": "Pavati mhanje sadha text, pratyek olivar ek field, ya swarupat",
+      ", in this order:": ", ya kramane:",
+      "Then either the single line": "Mag ektar hi ekach ol",
+      ", or four more lines:": ", kinva ajun char oli:",
+      "The signed content": "Sahi kelela content",
+      "The signed content is three lines joined by newlines: the agreed text, party A's name, party B's name. The hash field is the SHA-256 hex of those exact bytes. Every signature is ECDSA P-256 with SHA-256 (Web Crypto, as in Lesson 5) over those same bytes; signatures are the raw P1363 form, written in base64url. A fingerprint is the SHA-256 hex of the raw public key bytes, as in Lesson 5. The witness signs the same content as the parties: the witness binds to the same crossing, and adding the witness does not change the parties' signatures.": "Sahi kelela content mhanje newline ne jodlelya teen oli: sahmat text, paksha A che nav, paksha B che nav. Hash field mhanje tyach bytes cha SHA-256 hex. Pratyek sahi tyach bytes var ECDSA P-256 ani SHA-256 ne keli jate (Web Crypto, Dhada 5 pramane); sahi raw P1363 swarupat aste, base64url madhe lihileli. Fingerprint mhanje raw public key bytes cha SHA-256 hex, Dhada 5 pramanech. Sakshidar pakshan pramane toch content sahi karto: sakshidar tyach crossing sobat bandhala jato, ani sakshidar jodlyane pakshanchya sahi badlat nahit.",
+      "Part 1": "Bhag 1",
+      "Perform a crossing": "Ek crossing kara",
+      "Fill in the two parties, the witness, the agreed text, and a short label for the crossing. Press Perform and the page generates a fresh ECDSA P-256 key pair for each role on this device, signs the signed content with each private key, and writes the receipt. The private keys are non-extractable, they are never shown, and they die with the page.": "Don paksha, sakshidar, sahmat text, ani crossing sathi ek lahan label bhara. Perform daba; mag page ya device var pratyek bhoomikesathi navin ECDSA P-256 key pair banavto, pratyek private key ne sahi kelela content var sahi karto, ani pavati lihito. Private keys kadhta yet nahit, tya kadhich dakhavlya jat nahit, ani page sobat tya sampatat.",
+      "On this bench every key lives on this one page, so one student can perform all the parts. In the world, each private key stays with its own party, and no one can sign for another.": "Ya bench var pratyek key yach ek page var rahte, mhanun ek vidyarthi saglya bhoomika karu shakto. Kharya jagat pratyek private key tichyach paksha kade rahte, ani dusryasathi konihi sahi karu shakat nahi.",
+      "Two bindings make a crossing attested. Three, including the witness, make it executed.": "Don bandhanan mule crossing attested hote. Teen bandhane, sakshidarasah, aslyavar te executed hote.",
+      "Party A name": "Paksha A che nav",
+      "Party B name": "Paksha B che nav",
+      "Witness name": "Sakshidar che nav",
+      "Crossing label": "Crossing che label",
+      "The agreed text": "Sahmat text",
+      "The witness binds to this crossing": "Sakshidar ya crossing sobat bandhala jato",
+      "Perform the crossing": "Crossing kara",
+      "The two copies are the same receipt, character for character. Each party leaves holding one.": "Donhi copy mhanje ekach pavati, akshar-na-akshar ek sarkhi. Pratyek paksha ek copy gheun jato.",
+      "Part 2": "Bhag 2",
+      "Compare the pair": "Jodichi tulana kara",
+      "Paste two receipts, or load a pair. Compare reads both receipts field by field in the format's field order and reports each field as AGREES or DIFFERS.": "Don pavati paste kara, kinva ek jodi load kara. Compare donhi pavati format chya field kramane field-b-field vachto, ani pratyek field AGREES kinva DIFFERS mhanun sangto.",
+      "First receipt": "Pahili pavati",
+      "Second receipt": "Dusri pavati",
+      "Load the pair from Part 1": "Bhag 1 madhil jodi load kara",
+      "Load Exhibit 1 and its attested variant": "Exhibit 1 ani ticha attested prakar load kara",
+      "Compare": "Tulana kara",
+      "This compares the two copies field by field. It cannot say whether the crossing itself verifies; that is Part 3.": "He don copy chi field-b-field tulana karte. Crossing swataha verify hote ki nahi he te sangu shakat nahi; te Bhag 3 aahe.",
+      "Part 3": "Bhag 3",
+      "Verify an exhibit": "Exhibit verify kara",
+      "Paste a receipt, or load an exhibit. Verifying recomputes everything and trusts nothing on the receipt's face: the signed content is rebuilt from the text, a_name and b_name fields, the hash field is checked against its SHA-256, each fingerprint is checked against its public key, and each signature present is verified. Failures are named specifically.": "Ek pavati paste kara, kinva ek exhibit load kara. Verify karne mhanje sagle punha ganana karne ani pavati var dista tyavar vishvas na thevne: sahi kelela content text, a_name ani b_name fields varun punha banavla jato, hash field tyachya SHA-256 sobat tapasle jate, pratyek fingerprint tichya public key sobat tapasli jate, ani asaleli pratyek sahi verify keli jate. Chuka navane sangitle jate.",
+      "The exhibits use throwaway bench keys made for this lesson.": "Exhibits ya dhadyasathich banavlelya bench keys vapartat.",
+      "Receipt": "Pavati",
+      "Verify": "Verify kara",
+      "Hash check": "Hash tapasni",
+      "Recomputed hash": "Punha kadhlela hash",
+      "The receipt's hash field": "Pavati che hash field",
+      "Bindings": "Bandhane",
+      "The exercise": "Sarav",
+      "Complete a crossing and hold both receipts. Compare them field by field. Then complete one where only two of the three bindings are present, and read what it is called.": "Ek crossing purn kara ani donhi pavati theva. Tyanchi field-b-field tulana kara. Mag ek crossing ase purn kara jyat teen paiki fakt don bandhane astat, ani tyala kay mhantat te vacha.",
+      "1. What does a receipt pair prove?": "1. Pavati chi jodi kay siddha karte?",
+      "2. What does it NOT prove?": "2. Ti kay siddha karat NAHI?",
+      "Send back: the receipt pair, the fields that match, and your two answers in your own words.": "Parat pathva: pavati chi jodi, julnari fields, ani tumchi don uttare tumchya swatachya shabdat.",
+      "StegLearn, Lesson 7 of the hash chain series. Earlier lessons: Hash Check, Chain Builder, Replay Bench, Divergence Finder, Signing Bench, Anchor Desk.": "StegLearn, hash chain series madhil Dhada 7. Adhiche dhade: Hash Check, Chain Builder, Replay Bench, Divergence Finder, Signing Bench, Anchor Desk.",
+      "This browser cannot make keys or signatures here, so no crossing was performed.": "Ha browser ithe keys kinva sahi banavu shakat nahi, mhanun ekhi crossing jhale nahi.",
+      "Every field needs a value before the crossing can be performed: both party names, the crossing label, the agreed text, and the witness name when the witness binds. Nothing was signed.": "Crossing karnyapurvi pratyek field madhe value have: donhi pakshanchi nave, crossing che label, sahmat text, ani sakshidar bandhala jat asel tar sakshidar che nav. Kashavarhi sahi jhali nahi.",
+      "Names, the label, and the agreed text each stay on one line, because the signed content is built line by line. Nothing was signed.": "Nave, label, ani sahmat text pratyek ekach olivar rahte, karan sahi kelela content ol-b-ol banavla jato. Kashavarhi sahi jhali nahi.",
+      "The crossing could not be performed in this browser. Nothing was signed.": "Ya browser madhe crossing purn karta ale nahi. Kashavarhi sahi jhali nahi.",
+      "There is no pair from Part 1 yet. Perform a crossing in Part 1 first, and its two copies can be loaded here.": "Bhag 1 madhil jodi ajun tayar nahi. Adhi Bhag 1 madhe crossing kara, mag tyachya don copy ithe load karta yetil.",
+      "Every field in the format's order agrees between the two copies. The pair is one receipt held twice.": "Format chya kramatil pratyek field don copy madhe julte. Hi jodi mhanje ekach pavati, don jagi thevleli.",
+      "The recomputed hash equals the receipt's hash field, character for character.": "Punha kadhlela hash pavati chya hash field shi akshar-na-akshar julato.",
+      "The recomputed hash does not match the hash field. The signed content rebuilt from this receipt is not the content the hash field was taken from.": "Punha kadhlela hash hash field shi julat nahi. Ya pavati varun punha banavlela sahi kelela content ha to content nahi jyavarun hash field ghetla gela hota.",
+      "The public key could not be read as a 65 byte raw P-256 key, so the fingerprint and the signature could not be checked against it.": "Public key 65 byte raw P-256 key mhanun vachata ali nahi, mhanun fingerprint ani sahi tichyashi tapasta ali nahi.",
+      "The fingerprint matches the public key. The signature verifies over the signed content.": "Fingerprint public key shi julte. Sahi kelelya content var sahi verify hote.",
+      "The fingerprint matches the public key. The signature does not verify over the signed content.": "Fingerprint public key shi julte. Sahi kelelya content var sahi verify hot nahi.",
+      "The fingerprint does not match its key. The signature verifies over the signed content.": "Fingerprint tichya key shi julat nahi. Sahi kelelya content var sahi verify hote.",
+      "The fingerprint does not match its key. The signature does not verify over the signed content.": "Fingerprint tichya key shi julat nahi. Sahi kelelya content var sahi verify hot nahi.",
+      "This browser cannot compute SHA-256 or verify signatures here, so no verification was run. No verdict was given.": "Ha browser ithe SHA-256 ganana karu shakat nahi kinva sahi verify karu shakat nahi, mhanun verification jhale nahi. Kontach verdict dila gela nahi.",
+      "The hash matches the content, both parties' bindings verify, and a witness binding is present and verifies. This crossing is executed.": "Hash content shi julato, donhi pakshanchi bandhane verify hotat, ani sakshidarache bandhan aahe ani te verify hote. He crossing executed aahe.",
+      "The hash matches the content and both parties' bindings verify, and there is no witness. This crossing is attested.": "Hash content shi julato ani donhi pakshanchi bandhane verify hotat, ani sakshidar nahi. He crossing attested aahe.",
+      "The receipt field is empty. Paste a receipt first, or load an exhibit.": "Pavati che field rikame aahe. Adhi pavati paste kara, kinva exhibit load kara.",
+      "The receipt does not end as the format requires. After b_signature it carries either the single line \"witness: none\" or the four w_ lines, in order. No verdict was given.": "Pavati format la havee tashi sampat nahi. b_signature nanter ektar ekach ol \"witness: none\" yete kinva char w_ oli, kramane. Kontach verdict dila gela nahi.",
+      "The hash field could not be read as a 64 character hash. No verdict was given.": "Hash field 64 aksharancha hash mhanun vachata aala nahi. Kontach verdict dila gela nahi.",
+      "The first receipt could not be read. The receipt field is empty. Paste a receipt first, or load an exhibit.": "Pahili pavati vachata ali nahi. Pavati che field rikame aahe. Adhi pavati paste kara, kinva exhibit load kara.",
+      "The second receipt could not be read. The receipt field is empty. Paste a receipt first, or load an exhibit.": "Dusri pavati vachata ali nahi. Pavati che field rikame aahe. Adhi pavati paste kara, kinva exhibit load kara.",
+      "The first receipt could not be read. The receipt does not end as the format requires. After b_signature it carries either the single line \"witness: none\" or the four w_ lines, in order. No verdict was given.": "Pahili pavati vachata ali nahi. Pavati format la havee tashi sampat nahi. b_signature nanter ektar ekach ol \"witness: none\" yete kinva char w_ oli, kramane. Kontach verdict dila gela nahi.",
+      "The second receipt could not be read. The receipt does not end as the format requires. After b_signature it carries either the single line \"witness: none\" or the four w_ lines, in order. No verdict was given.": "Dusri pavati vachata ali nahi. Pavati format la havee tashi sampat nahi. b_signature nanter ektar ekach ol \"witness: none\" yete kinva char w_ oli, kramane. Kontach verdict dila gela nahi.",
+      "The first receipt could not be read. The hash field could not be read as a 64 character hash. No verdict was given.": "Pahili pavati vachata ali nahi. Hash field 64 aksharancha hash mhanun vachata aala nahi. Kontach verdict dila gela nahi.",
+      "The second receipt could not be read. The hash field could not be read as a 64 character hash. No verdict was given.": "Dusri pavati vachata ali nahi. Hash field 64 aksharancha hash mhanun vachata aala nahi. Kontach verdict dila gela nahi."
+    },
+    patterns: [
+      [/^Line (\d+) of the receipt could not be read: "(.+)"\. Each line takes the form: name: value\. No verdict was given\.$/, "Pavati chi ol $1 vachata ali nahi: \"$2\". Pratyek ol ya swarupat aste: name: value. Kontach verdict dila gela nahi."],
+      [/^The field "(.+)" appears twice in the receipt\. A receipt carries each field once\. No verdict was given\.$/, "\"$1\" he field pavati madhe donada aale aahe. Pavati madhe pratyek field ekdach aste. Kontach verdict dila gela nahi."],
+      [/^The receipt's fields are missing or out of order at the "(.+)" field\. A receipt carries its fields in the format's order, as printed at the top of this page\. No verdict was given\.$/, "Pavati chi fields \"$1\" field chya jagi nahit kinva tyancha kram chukla aahe. Pavati tichi fields format chya kramane thevte, ya page chya var chhaplya pramane. Kontach verdict dila gela nahi."],
+      [/^The witness line reads "(.+)"\. Without a witness the line reads: witness: none\. No verdict was given\.$/, "Sakshidarachi ol ase vachate: \"$1\". Sakshidar nasel tar ol ase aste: witness: none. Kontach verdict dila gela nahi."],
+      [/^The (.+) field could not be read as a 64 character hash\. No verdict was given\.$/, "$1 field 64 aksharancha hash mhanun vachata aala nahi. Kontach verdict dila gela nahi."],
+      [/^The (.+) field could not be read as base64url\. No verdict was given\.$/, "$1 field base64url mhanun vachata aala nahi. Kontach verdict dila gela nahi."],
+      [/^The first receipt could not be read\. Line (\d+) of the receipt could not be read: "(.+)"\. Each line takes the form: name: value\. No verdict was given\.$/, "Pahili pavati vachata ali nahi. Pavati chi ol $1 vachata ali nahi: \"$2\". Pratyek ol ya swarupat aste: name: value. Kontach verdict dila gela nahi."],
+      [/^The second receipt could not be read\. Line (\d+) of the receipt could not be read: "(.+)"\. Each line takes the form: name: value\. No verdict was given\.$/, "Dusri pavati vachata ali nahi. Pavati chi ol $1 vachata ali nahi: \"$2\". Pratyek ol ya swarupat aste: name: value. Kontach verdict dila gela nahi."],
+      [/^The first receipt could not be read\. The field "(.+)" appears twice in the receipt\. A receipt carries each field once\. No verdict was given\.$/, "Pahili pavati vachata ali nahi. \"$1\" he field pavati madhe donada aale aahe. Pavati madhe pratyek field ekdach aste. Kontach verdict dila gela nahi."],
+      [/^The second receipt could not be read\. The field "(.+)" appears twice in the receipt\. A receipt carries each field once\. No verdict was given\.$/, "Dusri pavati vachata ali nahi. \"$1\" he field pavati madhe donada aale aahe. Pavati madhe pratyek field ekdach aste. Kontach verdict dila gela nahi."],
+      [/^The first receipt could not be read\. The receipt's fields are missing or out of order at the "(.+)" field\. A receipt carries its fields in the format's order, as printed at the top of this page\. No verdict was given\.$/, "Pahili pavati vachata ali nahi. Pavati chi fields \"$1\" field chya jagi nahit kinva tyancha kram chukla aahe. Pavati tichi fields format chya kramane thevte, ya page chya var chhaplya pramane. Kontach verdict dila gela nahi."],
+      [/^The second receipt could not be read\. The receipt's fields are missing or out of order at the "(.+)" field\. A receipt carries its fields in the format's order, as printed at the top of this page\. No verdict was given\.$/, "Dusri pavati vachata ali nahi. Pavati chi fields \"$1\" field chya jagi nahit kinva tyancha kram chukla aahe. Pavati tichi fields format chya kramane thevte, ya page chya var chhaplya pramane. Kontach verdict dila gela nahi."],
+      [/^The first receipt could not be read\. The witness line reads "(.+)"\. Without a witness the line reads: witness: none\. No verdict was given\.$/, "Pahili pavati vachata ali nahi. Sakshidarachi ol ase vachate: \"$1\". Sakshidar nasel tar ol ase aste: witness: none. Kontach verdict dila gela nahi."],
+      [/^The second receipt could not be read\. The witness line reads "(.+)"\. Without a witness the line reads: witness: none\. No verdict was given\.$/, "Dusri pavati vachata ali nahi. Sakshidarachi ol ase vachate: \"$1\". Sakshidar nasel tar ol ase aste: witness: none. Kontach verdict dila gela nahi."],
+      [/^The first receipt could not be read\. The (.+) field could not be read as a 64 character hash\. No verdict was given\.$/, "Pahili pavati vachata ali nahi. $1 field 64 aksharancha hash mhanun vachata aala nahi. Kontach verdict dila gela nahi."],
+      [/^The second receipt could not be read\. The (.+) field could not be read as a 64 character hash\. No verdict was given\.$/, "Dusri pavati vachata ali nahi. $1 field 64 aksharancha hash mhanun vachata aala nahi. Kontach verdict dila gela nahi."],
+      [/^The first receipt could not be read\. The (.+) field could not be read as base64url\. No verdict was given\.$/, "Pahili pavati vachata ali nahi. $1 field base64url mhanun vachata aala nahi. Kontach verdict dila gela nahi."],
+      [/^The second receipt could not be read\. The (.+) field could not be read as base64url\. No verdict was given\.$/, "Dusri pavati vachata ali nahi. $1 field base64url mhanun vachata aala nahi. Kontach verdict dila gela nahi."],
+      [/^Three bindings stand on this receipt: (.+), (.+), and the witness (.+)\. A crossing with a witness binding is called executed\.$/, "Ya pavati var teen bandhane astat: $1, $2, ani sakshidar $3. Sakshidarache bandhan asalelya crossing la executed mhantat."],
+      [/^Two bindings stand on this receipt: (.+) and (.+), with no witness\. A crossing with only the two parties' bindings is called attested\.$/, "Ya pavati var don bandhane astat: $1 ani $2, sakshidar nahi. Fakt don pakshanchich bandhane asalelya crossing la attested mhantat."],
+      [/^(.+)'s copy$/, "$1 chi copy"],
+      [/^Party A: (.+)$/, "Paksha A: $1"],
+      [/^Party B: (.+)$/, "Paksha B: $1"],
+      [/^Witness: (.+)$/, "Sakshidar: $1"],
+      [/^The first field that differs is (.+)\. Every field before it in the format's order agrees\.$/, "Pahile vegle padnare field mhanje $1. Tyachya adhichi format chya kramatil sagli fields julatat."]
+    ]
+  },
+  es: {
+    strings: {
+      "StegLearn — Lesson 7: The Receipt": "StegLearn — Lección 7: El recibo",
+      "In Lesson 5 a signature bound words to one key. In Lesson 6 an anchor fixed a record in time. This lesson puts two signatures on the same crossing. Two parties agree on one text, each signs it with a key of their own, and each leaves holding the same receipt. When a third party, a witness, also binds to the same crossing, the crossing is called something different. The receipt does not change shape. What it is called changes with the bindings it carries.": "En la Lección 5, una firma vinculaba unas palabras a una sola clave. En la Lección 6, un ancla fijaba un registro en el tiempo. En esta lección se ponen dos firmas sobre el mismo cruce. Dos partes se ponen de acuerdo en un mismo texto, cada una lo firma con una clave propia, y cada una se va con el mismo recibo en la mano. Cuando una tercera parte, un testigo, también se vincula al mismo cruce, el cruce pasa a llamarse de otra manera. El recibo no cambia de forma. Lo que cambia es cómo se llama, según los vínculos que lleva.",
+      "Everything on this page is computed on your own device. Nothing is uploaded, no account is needed, nothing is stored, and the page makes no external requests. Closing the page clears everything on it.": "Todo lo de esta página se calcula en tu propio dispositivo. No se sube nada, no hace falta ninguna cuenta, no se guarda nada, y la página no hace ninguna petición externa. Al cerrar la página se borra todo lo que hay en ella.",
+      "The receipt format": "El formato del recibo",
+      "A receipt is plain text, one field per line, in the form": "Un recibo es texto simple, un campo por línea, en la forma",
+      ", in this order:": ", en este orden:",
+      "Then either the single line": "Después, o bien la única línea",
+      ", or four more lines:": ", o bien cuatro líneas más:",
+      "The signed content": "El contenido firmado",
+      "The signed content is three lines joined by newlines: the agreed text, party A's name, party B's name. The hash field is the SHA-256 hex of those exact bytes. Every signature is ECDSA P-256 with SHA-256 (Web Crypto, as in Lesson 5) over those same bytes; signatures are the raw P1363 form, written in base64url. A fingerprint is the SHA-256 hex of the raw public key bytes, as in Lesson 5. The witness signs the same content as the parties: the witness binds to the same crossing, and adding the witness does not change the parties' signatures.": "El contenido firmado son tres líneas unidas por saltos de línea: el texto acordado, el nombre de la parte A y el nombre de la parte B. El campo hash es el SHA-256 en hexadecimal de esos bytes exactos. Cada firma es ECDSA P-256 con SHA-256 (Web Crypto, como en la Lección 5) sobre esos mismos bytes; las firmas van en la forma cruda P1363, escritas en base64url. Una huella es el SHA-256 en hexadecimal de los bytes crudos de la clave pública, como en la Lección 5. El testigo firma el mismo contenido que las partes: el testigo se vincula al mismo cruce, y añadir al testigo no cambia las firmas de las partes.",
+      "Part 1": "Parte 1",
+      "Perform a crossing": "Realizar un cruce",
+      "Fill in the two parties, the witness, the agreed text, and a short label for the crossing. Press Perform and the page generates a fresh ECDSA P-256 key pair for each role on this device, signs the signed content with each private key, and writes the receipt. The private keys are non-extractable, they are never shown, and they die with the page.": "Rellena las dos partes, el testigo, el texto acordado y una etiqueta corta para el cruce. Pulsa Realizar y la página genera un par de claves ECDSA P-256 nuevo para cada rol en este dispositivo, firma el contenido firmado con cada clave privada y escribe el recibo. Las claves privadas no se pueden extraer, nunca se muestran, y mueren con la página.",
+      "On this bench every key lives on this one page, so one student can perform all the parts. In the world, each private key stays with its own party, and no one can sign for another.": "En este banco todas las claves viven en esta única página, así que un solo estudiante puede hacer todos los papeles. En el mundo real, cada clave privada se queda con su propia parte, y nadie puede firmar por otro.",
+      "Two bindings make a crossing attested. Three, including the witness, make it executed.": "Dos vínculos hacen que un cruce quede attested. Tres, incluido el testigo, lo hacen executed.",
+      "Party A name": "Nombre de la parte A",
+      "Party B name": "Nombre de la parte B",
+      "Witness name": "Nombre del testigo",
+      "Crossing label": "Etiqueta del cruce",
+      "The agreed text": "El texto acordado",
+      "The witness binds to this crossing": "El testigo se vincula a este cruce",
+      "Perform the crossing": "Realizar el cruce",
+      "The two copies are the same receipt, character for character. Each party leaves holding one.": "Las dos copias son el mismo recibo, carácter por carácter. Cada parte se va con una en la mano.",
+      "Part 2": "Parte 2",
+      "Compare the pair": "Comparar el par",
+      "Paste two receipts, or load a pair. Compare reads both receipts field by field in the format's field order and reports each field as AGREES or DIFFERS.": "Pega dos recibos, o carga un par. Comparar lee ambos recibos campo por campo, en el orden de campos del formato, y dice de cada campo si es AGREES o DIFFERS.",
+      "First receipt": "Primer recibo",
+      "Second receipt": "Segundo recibo",
+      "Load the pair from Part 1": "Cargar el par de la Parte 1",
+      "Load Exhibit 1 and its attested variant": "Cargar el Exhibit 1 y su variante attested",
+      "Compare": "Comparar",
+      "This compares the two copies field by field. It cannot say whether the crossing itself verifies; that is Part 3.": "Esto compara las dos copias campo por campo. No puede decir si el cruce en sí se verifica; eso es la Parte 3.",
+      "Part 3": "Parte 3",
+      "Verify an exhibit": "Verificar un Exhibit",
+      "Paste a receipt, or load an exhibit. Verifying recomputes everything and trusts nothing on the receipt's face: the signed content is rebuilt from the text, a_name and b_name fields, the hash field is checked against its SHA-256, each fingerprint is checked against its public key, and each signature present is verified. Failures are named specifically.": "Pega un recibo, o carga un Exhibit. Verificar vuelve a calcularlo todo y no se fía de nada de lo que el recibo muestra: el contenido firmado se reconstruye a partir de los campos text, a_name y b_name, el campo hash se comprueba contra su SHA-256, cada huella se comprueba contra su clave pública, y cada firma presente se verifica. Los fallos se nombran de forma concreta.",
+      "The exhibits use throwaway bench keys made for this lesson.": "Los Exhibit usan claves de banco desechables hechas para esta lección.",
+      "Receipt": "Recibo",
+      "Verify": "Verificar",
+      "Hash check": "Comprobación del hash",
+      "Recomputed hash": "Hash recalculado",
+      "The receipt's hash field": "El campo hash del recibo",
+      "Bindings": "Vínculos",
+      "The exercise": "El ejercicio",
+      "Complete a crossing and hold both receipts. Compare them field by field. Then complete one where only two of the three bindings are present, and read what it is called.": "Completa un cruce y quédate con los dos recibos. Compáralos campo por campo. Después completa uno en el que solo estén dos de los tres vínculos, y lee cómo se llama.",
+      "1. What does a receipt pair prove?": "1. ¿Qué prueba un par de recibos?",
+      "2. What does it NOT prove?": "2. ¿Qué NO prueba?",
+      "Send back: the receipt pair, the fields that match, and your two answers in your own words.": "Envía de vuelta: el par de recibos, los campos que coinciden, y tus dos respuestas con tus propias palabras.",
+      "StegLearn, Lesson 7 of the hash chain series. Earlier lessons: Hash Check, Chain Builder, Replay Bench, Divergence Finder, Signing Bench, Anchor Desk.": "StegLearn, Lección 7 de la serie de la cadena de hashes. Lecciones anteriores: Hash Check, Chain Builder, Replay Bench, Divergence Finder, Signing Bench, Anchor Desk.",
+      "This browser cannot make keys or signatures here, so no crossing was performed.": "Este navegador no puede crear claves ni firmas aquí, así que no se realizó ningún cruce.",
+      "Every field needs a value before the crossing can be performed: both party names, the crossing label, the agreed text, and the witness name when the witness binds. Nothing was signed.": "Cada campo necesita un valor antes de poder realizar el cruce: los dos nombres de las partes, la etiqueta del cruce, el texto acordado, y el nombre del testigo cuando el testigo se vincula. No se firmó nada.",
+      "Names, the label, and the agreed text each stay on one line, because the signed content is built line by line. Nothing was signed.": "Los nombres, la etiqueta y el texto acordado quedan cada uno en una sola línea, porque el contenido firmado se construye línea por línea. No se firmó nada.",
+      "The crossing could not be performed in this browser. Nothing was signed.": "El cruce no se pudo realizar en este navegador. No se firmó nada.",
+      "There is no pair from Part 1 yet. Perform a crossing in Part 1 first, and its two copies can be loaded here.": "Todavía no hay ningún par de la Parte 1. Realiza primero un cruce en la Parte 1, y sus dos copias se podrán cargar aquí.",
+      "Every field in the format's order agrees between the two copies. The pair is one receipt held twice.": "Cada campo, en el orden del formato, coincide entre las dos copias. El par es un solo recibo guardado dos veces.",
+      "The recomputed hash equals the receipt's hash field, character for character.": "El hash recalculado es igual al campo hash del recibo, carácter por carácter.",
+      "The recomputed hash does not match the hash field. The signed content rebuilt from this receipt is not the content the hash field was taken from.": "El hash recalculado no coincide con el campo hash. El contenido firmado reconstruido desde este recibo no es el contenido del que se tomó el campo hash.",
+      "The public key could not be read as a 65 byte raw P-256 key, so the fingerprint and the signature could not be checked against it.": "La clave pública no se pudo leer como una clave P-256 cruda de 65 bytes, así que la huella y la firma no se pudieron comprobar contra ella.",
+      "The fingerprint matches the public key. The signature verifies over the signed content.": "La huella coincide con la clave pública. La firma se verifica sobre el contenido firmado.",
+      "The fingerprint matches the public key. The signature does not verify over the signed content.": "La huella coincide con la clave pública. La firma no se verifica sobre el contenido firmado.",
+      "The fingerprint does not match its key. The signature verifies over the signed content.": "La huella no coincide con su clave. La firma se verifica sobre el contenido firmado.",
+      "The fingerprint does not match its key. The signature does not verify over the signed content.": "La huella no coincide con su clave. La firma no se verifica sobre el contenido firmado.",
+      "This browser cannot compute SHA-256 or verify signatures here, so no verification was run. No verdict was given.": "Este navegador no puede calcular SHA-256 ni verificar firmas aquí, así que no se hizo ninguna verificación. No se dio ningún veredicto.",
+      "The hash matches the content, both parties' bindings verify, and a witness binding is present and verifies. This crossing is executed.": "El hash coincide con el contenido, los vínculos de las dos partes se verifican, y hay un vínculo de testigo presente que también se verifica. Este cruce es executed.",
+      "The hash matches the content and both parties' bindings verify, and there is no witness. This crossing is attested.": "El hash coincide con el contenido y los vínculos de las dos partes se verifican, y no hay testigo. Este cruce es attested.",
+      "The receipt field is empty. Paste a receipt first, or load an exhibit.": "El campo del recibo está vacío. Pega primero un recibo, o carga un Exhibit.",
+      "The receipt does not end as the format requires. After b_signature it carries either the single line \"witness: none\" or the four w_ lines, in order. No verdict was given.": "El recibo no termina como exige el formato. Después de b_signature lleva o bien la única línea \"witness: none\" o bien las cuatro líneas w_, en orden. No se dio ningún veredicto.",
+      "The hash field could not be read as a 64 character hash. No verdict was given.": "El campo hash no se pudo leer como un hash de 64 caracteres. No se dio ningún veredicto.",
+      "The first receipt could not be read. The receipt field is empty. Paste a receipt first, or load an exhibit.": "El primer recibo no se pudo leer. El campo del recibo está vacío. Pega primero un recibo, o carga un Exhibit.",
+      "The second receipt could not be read. The receipt field is empty. Paste a receipt first, or load an exhibit.": "El segundo recibo no se pudo leer. El campo del recibo está vacío. Pega primero un recibo, o carga un Exhibit.",
+      "The first receipt could not be read. The receipt does not end as the format requires. After b_signature it carries either the single line \"witness: none\" or the four w_ lines, in order. No verdict was given.": "El primer recibo no se pudo leer. El recibo no termina como exige el formato. Después de b_signature lleva o bien la única línea \"witness: none\" o bien las cuatro líneas w_, en orden. No se dio ningún veredicto.",
+      "The second receipt could not be read. The receipt does not end as the format requires. After b_signature it carries either the single line \"witness: none\" or the four w_ lines, in order. No verdict was given.": "El segundo recibo no se pudo leer. El recibo no termina como exige el formato. Después de b_signature lleva o bien la única línea \"witness: none\" o bien las cuatro líneas w_, en orden. No se dio ningún veredicto.",
+      "The first receipt could not be read. The hash field could not be read as a 64 character hash. No verdict was given.": "El primer recibo no se pudo leer. El campo hash no se pudo leer como un hash de 64 caracteres. No se dio ningún veredicto.",
+      "The second receipt could not be read. The hash field could not be read as a 64 character hash. No verdict was given.": "El segundo recibo no se pudo leer. El campo hash no se pudo leer como un hash de 64 caracteres. No se dio ningún veredicto."
+    },
+    patterns: [
+      [/^Line (\d+) of the receipt could not be read: "(.+)"\. Each line takes the form: name: value\. No verdict was given\.$/, "La línea $1 del recibo no se pudo leer: \"$2\". Cada línea tiene la forma: name: value. No se dio ningún veredicto."],
+      [/^The field "(.+)" appears twice in the receipt\. A receipt carries each field once\. No verdict was given\.$/, "El campo \"$1\" aparece dos veces en el recibo. Un recibo lleva cada campo una sola vez. No se dio ningún veredicto."],
+      [/^The receipt's fields are missing or out of order at the "(.+)" field\. A receipt carries its fields in the format's order, as printed at the top of this page\. No verdict was given\.$/, "Faltan campos del recibo o están fuera de orden en el campo \"$1\". Un recibo lleva sus campos en el orden del formato, tal como está impreso al principio de esta página. No se dio ningún veredicto."],
+      [/^The witness line reads "(.+)"\. Without a witness the line reads: witness: none\. No verdict was given\.$/, "La línea del testigo dice \"$1\". Sin testigo, la línea dice: witness: none. No se dio ningún veredicto."],
+      [/^The (.+) field could not be read as a 64 character hash\. No verdict was given\.$/, "El campo $1 no se pudo leer como un hash de 64 caracteres. No se dio ningún veredicto."],
+      [/^The (.+) field could not be read as base64url\. No verdict was given\.$/, "El campo $1 no se pudo leer como base64url. No se dio ningún veredicto."],
+      [/^The first receipt could not be read\. Line (\d+) of the receipt could not be read: "(.+)"\. Each line takes the form: name: value\. No verdict was given\.$/, "El primer recibo no se pudo leer. La línea $1 del recibo no se pudo leer: \"$2\". Cada línea tiene la forma: name: value. No se dio ningún veredicto."],
+      [/^The second receipt could not be read\. Line (\d+) of the receipt could not be read: "(.+)"\. Each line takes the form: name: value\. No verdict was given\.$/, "El segundo recibo no se pudo leer. La línea $1 del recibo no se pudo leer: \"$2\". Cada línea tiene la forma: name: value. No se dio ningún veredicto."],
+      [/^The first receipt could not be read\. The field "(.+)" appears twice in the receipt\. A receipt carries each field once\. No verdict was given\.$/, "El primer recibo no se pudo leer. El campo \"$1\" aparece dos veces en el recibo. Un recibo lleva cada campo una sola vez. No se dio ningún veredicto."],
+      [/^The second receipt could not be read\. The field "(.+)" appears twice in the receipt\. A receipt carries each field once\. No verdict was given\.$/, "El segundo recibo no se pudo leer. El campo \"$1\" aparece dos veces en el recibo. Un recibo lleva cada campo una sola vez. No se dio ningún veredicto."],
+      [/^The first receipt could not be read\. The receipt's fields are missing or out of order at the "(.+)" field\. A receipt carries its fields in the format's order, as printed at the top of this page\. No verdict was given\.$/, "El primer recibo no se pudo leer. Faltan campos del recibo o están fuera de orden en el campo \"$1\". Un recibo lleva sus campos en el orden del formato, tal como está impreso al principio de esta página. No se dio ningún veredicto."],
+      [/^The second receipt could not be read\. The receipt's fields are missing or out of order at the "(.+)" field\. A receipt carries its fields in the format's order, as printed at the top of this page\. No verdict was given\.$/, "El segundo recibo no se pudo leer. Faltan campos del recibo o están fuera de orden en el campo \"$1\". Un recibo lleva sus campos en el orden del formato, tal como está impreso al principio de esta página. No se dio ningún veredicto."],
+      [/^The first receipt could not be read\. The witness line reads "(.+)"\. Without a witness the line reads: witness: none\. No verdict was given\.$/, "El primer recibo no se pudo leer. La línea del testigo dice \"$1\". Sin testigo, la línea dice: witness: none. No se dio ningún veredicto."],
+      [/^The second receipt could not be read\. The witness line reads "(.+)"\. Without a witness the line reads: witness: none\. No verdict was given\.$/, "El segundo recibo no se pudo leer. La línea del testigo dice \"$1\". Sin testigo, la línea dice: witness: none. No se dio ningún veredicto."],
+      [/^The first receipt could not be read\. The (.+) field could not be read as a 64 character hash\. No verdict was given\.$/, "El primer recibo no se pudo leer. El campo $1 no se pudo leer como un hash de 64 caracteres. No se dio ningún veredicto."],
+      [/^The second receipt could not be read\. The (.+) field could not be read as a 64 character hash\. No verdict was given\.$/, "El segundo recibo no se pudo leer. El campo $1 no se pudo leer como un hash de 64 caracteres. No se dio ningún veredicto."],
+      [/^The first receipt could not be read\. The (.+) field could not be read as base64url\. No verdict was given\.$/, "El primer recibo no se pudo leer. El campo $1 no se pudo leer como base64url. No se dio ningún veredicto."],
+      [/^The second receipt could not be read\. The (.+) field could not be read as base64url\. No verdict was given\.$/, "El segundo recibo no se pudo leer. El campo $1 no se pudo leer como base64url. No se dio ningún veredicto."],
+      [/^Three bindings stand on this receipt: (.+), (.+), and the witness (.+)\. A crossing with a witness binding is called executed\.$/, "Sobre este recibo hay tres vínculos: $1, $2, y el testigo $3. Un cruce con un vínculo de testigo se llama executed."],
+      [/^Two bindings stand on this receipt: (.+) and (.+), with no witness\. A crossing with only the two parties' bindings is called attested\.$/, "Sobre este recibo hay dos vínculos: $1 y $2, sin testigo. Un cruce con solo los vínculos de las dos partes se llama attested."],
+      [/^(.+)'s copy$/, "Copia de $1"],
+      [/^Party A: (.+)$/, "Parte A: $1"],
+      [/^Party B: (.+)$/, "Parte B: $1"],
+      [/^Witness: (.+)$/, "Testigo: $1"],
+      [/^The first field that differs is (.+)\. Every field before it in the format's order agrees\.$/, "El primer campo que difiere es $1. Cada campo anterior, en el orden del formato, coincide."]
+    ]
+  },
+  fr: {
+    strings: {
+      "StegLearn — Lesson 7: The Receipt": "StegLearn — Leçon 7 : Le reçu",
+      "In Lesson 5 a signature bound words to one key. In Lesson 6 an anchor fixed a record in time. This lesson puts two signatures on the same crossing. Two parties agree on one text, each signs it with a key of their own, and each leaves holding the same receipt. When a third party, a witness, also binds to the same crossing, the crossing is called something different. The receipt does not change shape. What it is called changes with the bindings it carries.": "Dans la Leçon 5, une signature liait des mots à une seule clé. Dans la Leçon 6, une ancre fixait un enregistrement dans le temps. Cette leçon met deux signatures sur le même croisement. Deux parties se mettent d'accord sur un même texte, chacune le signe avec sa propre clé, et chacune repart avec le même reçu. Quand une troisième partie, un témoin, se lie elle aussi au même croisement, le croisement prend un autre nom. Le reçu ne change pas de forme. Ce qui change, c'est le nom qu'il porte, selon les liens qu'il contient.",
+      "Everything on this page is computed on your own device. Nothing is uploaded, no account is needed, nothing is stored, and the page makes no external requests. Closing the page clears everything on it.": "Tout sur cette page est calculé sur ton propre appareil. Rien n'est envoyé, aucun compte n'est nécessaire, rien n'est conservé, et la page ne fait aucune requête externe. Fermer la page efface tout ce qu'elle contient.",
+      "The receipt format": "Le format du reçu",
+      "A receipt is plain text, one field per line, in the form": "Un reçu est du texte simple, un champ par ligne, sous la forme",
+      ", in this order:": ", dans cet ordre :",
+      "Then either the single line": "Ensuite, soit la ligne unique",
+      ", or four more lines:": ", soit quatre lignes de plus :",
+      "The signed content": "Le contenu signé",
+      "The signed content is three lines joined by newlines: the agreed text, party A's name, party B's name. The hash field is the SHA-256 hex of those exact bytes. Every signature is ECDSA P-256 with SHA-256 (Web Crypto, as in Lesson 5) over those same bytes; signatures are the raw P1363 form, written in base64url. A fingerprint is the SHA-256 hex of the raw public key bytes, as in Lesson 5. The witness signs the same content as the parties: the witness binds to the same crossing, and adding the witness does not change the parties' signatures.": "Le contenu signé, ce sont trois lignes jointes par des retours à la ligne : le texte convenu, le nom de la partie A et le nom de la partie B. Le champ hash est le SHA-256 en hexadécimal de ces octets exacts. Chaque signature est ECDSA P-256 avec SHA-256 (Web Crypto, comme dans la Leçon 5) sur ces mêmes octets ; les signatures sont sous la forme brute P1363, écrites en base64url. Une empreinte est le SHA-256 en hexadécimal des octets bruts de la clé publique, comme dans la Leçon 5. Le témoin signe le même contenu que les parties : le témoin se lie au même croisement, et ajouter le témoin ne change pas les signatures des parties.",
+      "Part 1": "Partie 1",
+      "Perform a crossing": "Réaliser un croisement",
+      "Fill in the two parties, the witness, the agreed text, and a short label for the crossing. Press Perform and the page generates a fresh ECDSA P-256 key pair for each role on this device, signs the signed content with each private key, and writes the receipt. The private keys are non-extractable, they are never shown, and they die with the page.": "Remplis les deux parties, le témoin, le texte convenu et une courte étiquette pour le croisement. Appuie sur Réaliser et la page génère une nouvelle paire de clés ECDSA P-256 pour chaque rôle sur cet appareil, signe le contenu signé avec chaque clé privée, et écrit le reçu. Les clés privées sont non extractibles, elles ne sont jamais montrées, et elles disparaissent avec la page.",
+      "On this bench every key lives on this one page, so one student can perform all the parts. In the world, each private key stays with its own party, and no one can sign for another.": "Sur ce banc, toutes les clés vivent sur cette seule page, donc un seul élève peut jouer tous les rôles. Dans le monde réel, chaque clé privée reste chez sa propre partie, et personne ne peut signer pour un autre.",
+      "Two bindings make a crossing attested. Three, including the witness, make it executed.": "Deux liens font qu'un croisement est attested. Trois, témoin compris, le rendent executed.",
+      "Party A name": "Nom de la partie A",
+      "Party B name": "Nom de la partie B",
+      "Witness name": "Nom du témoin",
+      "Crossing label": "Étiquette du croisement",
+      "The agreed text": "Le texte convenu",
+      "The witness binds to this crossing": "Le témoin se lie à ce croisement",
+      "Perform the crossing": "Réaliser le croisement",
+      "The two copies are the same receipt, character for character. Each party leaves holding one.": "Les deux copies sont le même reçu, caractère pour caractère. Chaque partie repart avec l'une d'elles.",
+      "Part 2": "Partie 2",
+      "Compare the pair": "Comparer la paire",
+      "Paste two receipts, or load a pair. Compare reads both receipts field by field in the format's field order and reports each field as AGREES or DIFFERS.": "Colle deux reçus, ou charge une paire. Comparer lit les deux reçus champ par champ, dans l'ordre des champs du format, et indique pour chaque champ AGREES ou DIFFERS.",
+      "First receipt": "Premier reçu",
+      "Second receipt": "Deuxième reçu",
+      "Load the pair from Part 1": "Charger la paire de la Partie 1",
+      "Load Exhibit 1 and its attested variant": "Charger l'Exhibit 1 et sa variante attested",
+      "Compare": "Comparer",
+      "This compares the two copies field by field. It cannot say whether the crossing itself verifies; that is Part 3.": "Ceci compare les deux copies champ par champ. Cela ne peut pas dire si le croisement lui-même se vérifie ; c'est la Partie 3.",
+      "Part 3": "Partie 3",
+      "Verify an exhibit": "Vérifier un Exhibit",
+      "Paste a receipt, or load an exhibit. Verifying recomputes everything and trusts nothing on the receipt's face: the signed content is rebuilt from the text, a_name and b_name fields, the hash field is checked against its SHA-256, each fingerprint is checked against its public key, and each signature present is verified. Failures are named specifically.": "Colle un reçu, ou charge un Exhibit. Vérifier recalcule tout et ne fait confiance à rien de ce que le reçu affiche : le contenu signé est reconstruit à partir des champs text, a_name et b_name, le champ hash est contrôlé contre son SHA-256, chaque empreinte est contrôlée contre sa clé publique, et chaque signature présente est vérifiée. Les échecs sont nommés précisément.",
+      "The exhibits use throwaway bench keys made for this lesson.": "Les Exhibit utilisent des clés de banc jetables, faites pour cette leçon.",
+      "Receipt": "Reçu",
+      "Verify": "Vérifier",
+      "Hash check": "Contrôle du hash",
+      "Recomputed hash": "Hash recalculé",
+      "The receipt's hash field": "Le champ hash du reçu",
+      "Bindings": "Liens",
+      "The exercise": "L'exercice",
+      "Complete a crossing and hold both receipts. Compare them field by field. Then complete one where only two of the three bindings are present, and read what it is called.": "Termine un croisement et garde les deux reçus. Compare-les champ par champ. Ensuite, termine-en un où seuls deux des trois liens sont présents, et lis comment il s'appelle.",
+      "1. What does a receipt pair prove?": "1. Que prouve une paire de reçus ?",
+      "2. What does it NOT prove?": "2. Que ne prouve-t-elle PAS ?",
+      "Send back: the receipt pair, the fields that match, and your two answers in your own words.": "Renvoie : la paire de reçus, les champs qui concordent, et tes deux réponses avec tes propres mots.",
+      "StegLearn, Lesson 7 of the hash chain series. Earlier lessons: Hash Check, Chain Builder, Replay Bench, Divergence Finder, Signing Bench, Anchor Desk.": "StegLearn, Leçon 7 de la série sur la chaîne de hashes. Leçons précédentes : Hash Check, Chain Builder, Replay Bench, Divergence Finder, Signing Bench, Anchor Desk.",
+      "This browser cannot make keys or signatures here, so no crossing was performed.": "Ce navigateur ne peut pas créer de clés ni de signatures ici, donc aucun croisement n'a été réalisé.",
+      "Every field needs a value before the crossing can be performed: both party names, the crossing label, the agreed text, and the witness name when the witness binds. Nothing was signed.": "Chaque champ a besoin d'une valeur avant que le croisement puisse être réalisé : les deux noms des parties, l'étiquette du croisement, le texte convenu, et le nom du témoin quand le témoin se lie. Rien n'a été signé.",
+      "Names, the label, and the agreed text each stay on one line, because the signed content is built line by line. Nothing was signed.": "Les noms, l'étiquette et le texte convenu restent chacun sur une seule ligne, parce que le contenu signé se construit ligne par ligne. Rien n'a été signé.",
+      "The crossing could not be performed in this browser. Nothing was signed.": "Le croisement n'a pas pu être réalisé dans ce navigateur. Rien n'a été signé.",
+      "There is no pair from Part 1 yet. Perform a crossing in Part 1 first, and its two copies can be loaded here.": "Il n'y a pas encore de paire de la Partie 1. Réalise d'abord un croisement dans la Partie 1, et ses deux copies pourront être chargées ici.",
+      "Every field in the format's order agrees between the two copies. The pair is one receipt held twice.": "Chaque champ, dans l'ordre du format, concorde entre les deux copies. La paire est un seul reçu, conservé deux fois.",
+      "The recomputed hash equals the receipt's hash field, character for character.": "Le hash recalculé est égal au champ hash du reçu, caractère pour caractère.",
+      "The recomputed hash does not match the hash field. The signed content rebuilt from this receipt is not the content the hash field was taken from.": "Le hash recalculé ne correspond pas au champ hash. Le contenu signé reconstruit à partir de ce reçu n'est pas le contenu dont le champ hash a été tiré.",
+      "The public key could not be read as a 65 byte raw P-256 key, so the fingerprint and the signature could not be checked against it.": "La clé publique n'a pas pu être lue comme une clé P-256 brute de 65 octets, donc l'empreinte et la signature n'ont pas pu être contrôlées contre elle.",
+      "The fingerprint matches the public key. The signature verifies over the signed content.": "L'empreinte correspond à la clé publique. La signature se vérifie sur le contenu signé.",
+      "The fingerprint matches the public key. The signature does not verify over the signed content.": "L'empreinte correspond à la clé publique. La signature ne se vérifie pas sur le contenu signé.",
+      "The fingerprint does not match its key. The signature verifies over the signed content.": "L'empreinte ne correspond pas à sa clé. La signature se vérifie sur le contenu signé.",
+      "The fingerprint does not match its key. The signature does not verify over the signed content.": "L'empreinte ne correspond pas à sa clé. La signature ne se vérifie pas sur le contenu signé.",
+      "This browser cannot compute SHA-256 or verify signatures here, so no verification was run. No verdict was given.": "Ce navigateur ne peut pas calculer de SHA-256 ni vérifier de signatures ici, donc aucune vérification n'a été faite. Aucun verdict n'a été donné.",
+      "The hash matches the content, both parties' bindings verify, and a witness binding is present and verifies. This crossing is executed.": "Le hash correspond au contenu, les liens des deux parties se vérifient, et un lien de témoin est présent et se vérifie. Ce croisement est executed.",
+      "The hash matches the content and both parties' bindings verify, and there is no witness. This crossing is attested.": "Le hash correspond au contenu et les liens des deux parties se vérifient, et il n'y a pas de témoin. Ce croisement est attested.",
+      "The receipt field is empty. Paste a receipt first, or load an exhibit.": "Le champ du reçu est vide. Colle d'abord un reçu, ou charge un Exhibit.",
+      "The receipt does not end as the format requires. After b_signature it carries either the single line \"witness: none\" or the four w_ lines, in order. No verdict was given.": "Le reçu ne se termine pas comme le format l'exige. Après b_signature, il porte soit la ligne unique \"witness: none\", soit les quatre lignes w_, dans l'ordre. Aucun verdict n'a été donné.",
+      "The hash field could not be read as a 64 character hash. No verdict was given.": "Le champ hash n'a pas pu être lu comme un hash de 64 caractères. Aucun verdict n'a été donné.",
+      "The first receipt could not be read. The receipt field is empty. Paste a receipt first, or load an exhibit.": "Le premier reçu n'a pas pu être lu. Le champ du reçu est vide. Colle d'abord un reçu, ou charge un Exhibit.",
+      "The second receipt could not be read. The receipt field is empty. Paste a receipt first, or load an exhibit.": "Le deuxième reçu n'a pas pu être lu. Le champ du reçu est vide. Colle d'abord un reçu, ou charge un Exhibit.",
+      "The first receipt could not be read. The receipt does not end as the format requires. After b_signature it carries either the single line \"witness: none\" or the four w_ lines, in order. No verdict was given.": "Le premier reçu n'a pas pu être lu. Le reçu ne se termine pas comme le format l'exige. Après b_signature, il porte soit la ligne unique \"witness: none\", soit les quatre lignes w_, dans l'ordre. Aucun verdict n'a été donné.",
+      "The second receipt could not be read. The receipt does not end as the format requires. After b_signature it carries either the single line \"witness: none\" or the four w_ lines, in order. No verdict was given.": "Le deuxième reçu n'a pas pu être lu. Le reçu ne se termine pas comme le format l'exige. Après b_signature, il porte soit la ligne unique \"witness: none\", soit les quatre lignes w_, dans l'ordre. Aucun verdict n'a été donné.",
+      "The first receipt could not be read. The hash field could not be read as a 64 character hash. No verdict was given.": "Le premier reçu n'a pas pu être lu. Le champ hash n'a pas pu être lu comme un hash de 64 caractères. Aucun verdict n'a été donné.",
+      "The second receipt could not be read. The hash field could not be read as a 64 character hash. No verdict was given.": "Le deuxième reçu n'a pas pu être lu. Le champ hash n'a pas pu être lu comme un hash de 64 caractères. Aucun verdict n'a été donné."
+    },
+    patterns: [
+      [/^Line (\d+) of the receipt could not be read: "(.+)"\. Each line takes the form: name: value\. No verdict was given\.$/, "La ligne $1 du reçu n'a pas pu être lue : \"$2\". Chaque ligne prend la forme : name: value. Aucun verdict n'a été donné."],
+      [/^The field "(.+)" appears twice in the receipt\. A receipt carries each field once\. No verdict was given\.$/, "Le champ \"$1\" apparaît deux fois dans le reçu. Un reçu porte chaque champ une seule fois. Aucun verdict n'a été donné."],
+      [/^The receipt's fields are missing or out of order at the "(.+)" field\. A receipt carries its fields in the format's order, as printed at the top of this page\. No verdict was given\.$/, "Les champs du reçu manquent ou sont dans le désordre au champ \"$1\". Un reçu porte ses champs dans l'ordre du format, tel qu'il est imprimé en haut de cette page. Aucun verdict n'a été donné."],
+      [/^The witness line reads "(.+)"\. Without a witness the line reads: witness: none\. No verdict was given\.$/, "La ligne du témoin dit \"$1\". Sans témoin, la ligne dit : witness: none. Aucun verdict n'a été donné."],
+      [/^The (.+) field could not be read as a 64 character hash\. No verdict was given\.$/, "Le champ $1 n'a pas pu être lu comme un hash de 64 caractères. Aucun verdict n'a été donné."],
+      [/^The (.+) field could not be read as base64url\. No verdict was given\.$/, "Le champ $1 n'a pas pu être lu comme du base64url. Aucun verdict n'a été donné."],
+      [/^The first receipt could not be read\. Line (\d+) of the receipt could not be read: "(.+)"\. Each line takes the form: name: value\. No verdict was given\.$/, "Le premier reçu n'a pas pu être lu. La ligne $1 du reçu n'a pas pu être lue : \"$2\". Chaque ligne prend la forme : name: value. Aucun verdict n'a été donné."],
+      [/^The second receipt could not be read\. Line (\d+) of the receipt could not be read: "(.+)"\. Each line takes the form: name: value\. No verdict was given\.$/, "Le deuxième reçu n'a pas pu être lu. La ligne $1 du reçu n'a pas pu être lue : \"$2\". Chaque ligne prend la forme : name: value. Aucun verdict n'a été donné."],
+      [/^The first receipt could not be read\. The field "(.+)" appears twice in the receipt\. A receipt carries each field once\. No verdict was given\.$/, "Le premier reçu n'a pas pu être lu. Le champ \"$1\" apparaît deux fois dans le reçu. Un reçu porte chaque champ une seule fois. Aucun verdict n'a été donné."],
+      [/^The second receipt could not be read\. The field "(.+)" appears twice in the receipt\. A receipt carries each field once\. No verdict was given\.$/, "Le deuxième reçu n'a pas pu être lu. Le champ \"$1\" apparaît deux fois dans le reçu. Un reçu porte chaque champ une seule fois. Aucun verdict n'a été donné."],
+      [/^The first receipt could not be read\. The receipt's fields are missing or out of order at the "(.+)" field\. A receipt carries its fields in the format's order, as printed at the top of this page\. No verdict was given\.$/, "Le premier reçu n'a pas pu être lu. Les champs du reçu manquent ou sont dans le désordre au champ \"$1\". Un reçu porte ses champs dans l'ordre du format, tel qu'il est imprimé en haut de cette page. Aucun verdict n'a été donné."],
+      [/^The second receipt could not be read\. The receipt's fields are missing or out of order at the "(.+)" field\. A receipt carries its fields in the format's order, as printed at the top of this page\. No verdict was given\.$/, "Le deuxième reçu n'a pas pu être lu. Les champs du reçu manquent ou sont dans le désordre au champ \"$1\". Un reçu porte ses champs dans l'ordre du format, tel qu'il est imprimé en haut de cette page. Aucun verdict n'a été donné."],
+      [/^The first receipt could not be read\. The witness line reads "(.+)"\. Without a witness the line reads: witness: none\. No verdict was given\.$/, "Le premier reçu n'a pas pu être lu. La ligne du témoin dit \"$1\". Sans témoin, la ligne dit : witness: none. Aucun verdict n'a été donné."],
+      [/^The second receipt could not be read\. The witness line reads "(.+)"\. Without a witness the line reads: witness: none\. No verdict was given\.$/, "Le deuxième reçu n'a pas pu être lu. La ligne du témoin dit \"$1\". Sans témoin, la ligne dit : witness: none. Aucun verdict n'a été donné."],
+      [/^The first receipt could not be read\. The (.+) field could not be read as a 64 character hash\. No verdict was given\.$/, "Le premier reçu n'a pas pu être lu. Le champ $1 n'a pas pu être lu comme un hash de 64 caractères. Aucun verdict n'a été donné."],
+      [/^The second receipt could not be read\. The (.+) field could not be read as a 64 character hash\. No verdict was given\.$/, "Le deuxième reçu n'a pas pu être lu. Le champ $1 n'a pas pu être lu comme un hash de 64 caractères. Aucun verdict n'a été donné."],
+      [/^The first receipt could not be read\. The (.+) field could not be read as base64url\. No verdict was given\.$/, "Le premier reçu n'a pas pu être lu. Le champ $1 n'a pas pu être lu comme du base64url. Aucun verdict n'a été donné."],
+      [/^The second receipt could not be read\. The (.+) field could not be read as base64url\. No verdict was given\.$/, "Le deuxième reçu n'a pas pu être lu. Le champ $1 n'a pas pu être lu comme du base64url. Aucun verdict n'a été donné."],
+      [/^Three bindings stand on this receipt: (.+), (.+), and the witness (.+)\. A crossing with a witness binding is called executed\.$/, "Trois liens figurent sur ce reçu : $1, $2, et le témoin $3. Un croisement avec un lien de témoin s'appelle executed."],
+      [/^Two bindings stand on this receipt: (.+) and (.+), with no witness\. A crossing with only the two parties' bindings is called attested\.$/, "Deux liens figurent sur ce reçu : $1 et $2, sans témoin. Un croisement avec seulement les liens des deux parties s'appelle attested."],
+      [/^(.+)'s copy$/, "Copie de $1"],
+      [/^Party A: (.+)$/, "Partie A : $1"],
+      [/^Party B: (.+)$/, "Partie B : $1"],
+      [/^Witness: (.+)$/, "Témoin : $1"],
+      [/^The first field that differs is (.+)\. Every field before it in the format's order agrees\.$/, "Le premier champ qui diffère est $1. Chaque champ avant lui, dans l'ordre du format, concorde."]
+    ]
+  },
+  it: {
+    strings: {
+      "StegLearn — Lesson 7: The Receipt": "StegLearn — Lezione 7: La ricevuta",
+      "In Lesson 5 a signature bound words to one key. In Lesson 6 an anchor fixed a record in time. This lesson puts two signatures on the same crossing. Two parties agree on one text, each signs it with a key of their own, and each leaves holding the same receipt. When a third party, a witness, also binds to the same crossing, the crossing is called something different. The receipt does not change shape. What it is called changes with the bindings it carries.": "Nella Lezione 5 una firma legava delle parole a una sola chiave. Nella Lezione 6 un'ancora fissava un record nel tempo. In questa lezione si mettono due firme sullo stesso incrocio. Due parti si accordano su un unico testo, ciascuna lo firma con una propria chiave, e ciascuna se ne va con la stessa ricevuta in mano. Quando una terza parte, un testimone, si lega anch'essa allo stesso incrocio, l'incrocio viene chiamato in un altro modo. La ricevuta non cambia forma. Cambia il nome che porta, a seconda dei vincoli che contiene.",
+      "Everything on this page is computed on your own device. Nothing is uploaded, no account is needed, nothing is stored, and the page makes no external requests. Closing the page clears everything on it.": "Tutto in questa pagina viene calcolato sul tuo dispositivo. Non viene caricato niente, non serve un account, non viene salvato niente, e la pagina non fa nessuna richiesta esterna. Chiudendo la pagina si cancella tutto quello che contiene.",
+      "The receipt format": "Il formato della ricevuta",
+      "A receipt is plain text, one field per line, in the form": "Una ricevuta è testo semplice, un campo per riga, nella forma",
+      ", in this order:": ", in questo ordine:",
+      "Then either the single line": "Poi o la singola riga",
+      ", or four more lines:": ", oppure altre quattro righe:",
+      "The signed content": "Il contenuto firmato",
+      "The signed content is three lines joined by newlines: the agreed text, party A's name, party B's name. The hash field is the SHA-256 hex of those exact bytes. Every signature is ECDSA P-256 with SHA-256 (Web Crypto, as in Lesson 5) over those same bytes; signatures are the raw P1363 form, written in base64url. A fingerprint is the SHA-256 hex of the raw public key bytes, as in Lesson 5. The witness signs the same content as the parties: the witness binds to the same crossing, and adding the witness does not change the parties' signatures.": "Il contenuto firmato sono tre righe unite da ritorni a capo: il testo concordato, il nome della parte A e il nome della parte B. Il campo hash è lo SHA-256 in esadecimale di quei byte esatti. Ogni firma è ECDSA P-256 con SHA-256 (Web Crypto, come nella Lezione 5) su quegli stessi byte; le firme sono nella forma grezza P1363, scritte in base64url. Un'impronta è lo SHA-256 in esadecimale dei byte grezzi della chiave pubblica, come nella Lezione 5. Il testimone firma lo stesso contenuto delle parti: il testimone si lega allo stesso incrocio, e aggiungere il testimone non cambia le firme delle parti.",
+      "Part 1": "Parte 1",
+      "Perform a crossing": "Eseguire un incrocio",
+      "Fill in the two parties, the witness, the agreed text, and a short label for the crossing. Press Perform and the page generates a fresh ECDSA P-256 key pair for each role on this device, signs the signed content with each private key, and writes the receipt. The private keys are non-extractable, they are never shown, and they die with the page.": "Compila le due parti, il testimone, il testo concordato e una breve etichetta per l'incrocio. Premi Esegui e la pagina genera una nuova coppia di chiavi ECDSA P-256 per ogni ruolo su questo dispositivo, firma il contenuto firmato con ciascuna chiave privata e scrive la ricevuta. Le chiavi private non sono estraibili, non vengono mai mostrate, e muoiono con la pagina.",
+      "On this bench every key lives on this one page, so one student can perform all the parts. In the world, each private key stays with its own party, and no one can sign for another.": "Su questo banco ogni chiave vive su questa unica pagina, così uno studente può fare tutte le parti. Nel mondo reale, ogni chiave privata resta alla sua parte, e nessuno può firmare per un altro.",
+      "Two bindings make a crossing attested. Three, including the witness, make it executed.": "Due vincoli rendono un incrocio attested. Tre, testimone incluso, lo rendono executed.",
+      "Party A name": "Nome della parte A",
+      "Party B name": "Nome della parte B",
+      "Witness name": "Nome del testimone",
+      "Crossing label": "Etichetta dell'incrocio",
+      "The agreed text": "Il testo concordato",
+      "The witness binds to this crossing": "Il testimone si lega a questo incrocio",
+      "Perform the crossing": "Esegui l'incrocio",
+      "The two copies are the same receipt, character for character. Each party leaves holding one.": "Le due copie sono la stessa ricevuta, carattere per carattere. Ogni parte se ne va con una in mano.",
+      "Part 2": "Parte 2",
+      "Compare the pair": "Confrontare la coppia",
+      "Paste two receipts, or load a pair. Compare reads both receipts field by field in the format's field order and reports each field as AGREES or DIFFERS.": "Incolla due ricevute, o carica una coppia. Confronta legge entrambe le ricevute campo per campo, nell'ordine dei campi del formato, e riporta ogni campo come AGREES o DIFFERS.",
+      "First receipt": "Prima ricevuta",
+      "Second receipt": "Seconda ricevuta",
+      "Load the pair from Part 1": "Carica la coppia dalla Parte 1",
+      "Load Exhibit 1 and its attested variant": "Carica l'Exhibit 1 e la sua variante attested",
+      "Compare": "Confronta",
+      "This compares the two copies field by field. It cannot say whether the crossing itself verifies; that is Part 3.": "Questo confronta le due copie campo per campo. Non può dire se l'incrocio stesso si verifica; quello è la Parte 3.",
+      "Part 3": "Parte 3",
+      "Verify an exhibit": "Verificare un Exhibit",
+      "Paste a receipt, or load an exhibit. Verifying recomputes everything and trusts nothing on the receipt's face: the signed content is rebuilt from the text, a_name and b_name fields, the hash field is checked against its SHA-256, each fingerprint is checked against its public key, and each signature present is verified. Failures are named specifically.": "Incolla una ricevuta, o carica un Exhibit. Verificare ricalcola tutto e non si fida di niente di ciò che la ricevuta mostra: il contenuto firmato viene ricostruito dai campi text, a_name e b_name, il campo hash viene controllato contro il suo SHA-256, ogni impronta viene controllata contro la sua chiave pubblica, e ogni firma presente viene verificata. I fallimenti vengono nominati in modo preciso.",
+      "The exhibits use throwaway bench keys made for this lesson.": "Gli Exhibit usano chiavi da banco usa e getta, fatte per questa lezione.",
+      "Receipt": "Ricevuta",
+      "Verify": "Verifica",
+      "Hash check": "Controllo dell'hash",
+      "Recomputed hash": "Hash ricalcolato",
+      "The receipt's hash field": "Il campo hash della ricevuta",
+      "Bindings": "Vincoli",
+      "The exercise": "L'esercizio",
+      "Complete a crossing and hold both receipts. Compare them field by field. Then complete one where only two of the three bindings are present, and read what it is called.": "Completa un incrocio e tieni entrambe le ricevute. Confrontale campo per campo. Poi completane uno in cui sono presenti solo due dei tre vincoli, e leggi come viene chiamato.",
+      "1. What does a receipt pair prove?": "1. Che cosa prova una coppia di ricevute?",
+      "2. What does it NOT prove?": "2. Che cosa NON prova?",
+      "Send back: the receipt pair, the fields that match, and your two answers in your own words.": "Rimanda indietro: la coppia di ricevute, i campi che coincidono, e le tue due risposte con parole tue.",
+      "StegLearn, Lesson 7 of the hash chain series. Earlier lessons: Hash Check, Chain Builder, Replay Bench, Divergence Finder, Signing Bench, Anchor Desk.": "StegLearn, Lezione 7 della serie sulla catena di hash. Lezioni precedenti: Hash Check, Chain Builder, Replay Bench, Divergence Finder, Signing Bench, Anchor Desk.",
+      "This browser cannot make keys or signatures here, so no crossing was performed.": "Questo browser non può creare chiavi o firme qui, quindi non è stato eseguito nessun incrocio.",
+      "Every field needs a value before the crossing can be performed: both party names, the crossing label, the agreed text, and the witness name when the witness binds. Nothing was signed.": "Ogni campo ha bisogno di un valore prima che l'incrocio possa essere eseguito: i due nomi delle parti, l'etichetta dell'incrocio, il testo concordato, e il nome del testimone quando il testimone si lega. Non è stato firmato niente.",
+      "Names, the label, and the agreed text each stay on one line, because the signed content is built line by line. Nothing was signed.": "I nomi, l'etichetta e il testo concordato stanno ciascuno su una sola riga, perché il contenuto firmato si costruisce riga per riga. Non è stato firmato niente.",
+      "The crossing could not be performed in this browser. Nothing was signed.": "L'incrocio non ha potuto essere eseguito in questo browser. Non è stato firmato niente.",
+      "There is no pair from Part 1 yet. Perform a crossing in Part 1 first, and its two copies can be loaded here.": "Non c'è ancora nessuna coppia dalla Parte 1. Prima esegui un incrocio nella Parte 1, e le sue due copie potranno essere caricate qui.",
+      "Every field in the format's order agrees between the two copies. The pair is one receipt held twice.": "Ogni campo, nell'ordine del formato, coincide tra le due copie. La coppia è una sola ricevuta, conservata due volte.",
+      "The recomputed hash equals the receipt's hash field, character for character.": "L'hash ricalcolato è uguale al campo hash della ricevuta, carattere per carattere.",
+      "The recomputed hash does not match the hash field. The signed content rebuilt from this receipt is not the content the hash field was taken from.": "L'hash ricalcolato non coincide con il campo hash. Il contenuto firmato ricostruito da questa ricevuta non è il contenuto da cui è stato preso il campo hash.",
+      "The public key could not be read as a 65 byte raw P-256 key, so the fingerprint and the signature could not be checked against it.": "La chiave pubblica non ha potuto essere letta come una chiave P-256 grezza da 65 byte, quindi l'impronta e la firma non hanno potuto essere controllate contro di essa.",
+      "The fingerprint matches the public key. The signature verifies over the signed content.": "L'impronta coincide con la chiave pubblica. La firma si verifica sul contenuto firmato.",
+      "The fingerprint matches the public key. The signature does not verify over the signed content.": "L'impronta coincide con la chiave pubblica. La firma non si verifica sul contenuto firmato.",
+      "The fingerprint does not match its key. The signature verifies over the signed content.": "L'impronta non coincide con la sua chiave. La firma si verifica sul contenuto firmato.",
+      "The fingerprint does not match its key. The signature does not verify over the signed content.": "L'impronta non coincide con la sua chiave. La firma non si verifica sul contenuto firmato.",
+      "This browser cannot compute SHA-256 or verify signatures here, so no verification was run. No verdict was given.": "Questo browser non può calcolare SHA-256 né verificare firme qui, quindi non è stata fatta nessuna verifica. Non è stato dato nessun verdetto.",
+      "The hash matches the content, both parties' bindings verify, and a witness binding is present and verifies. This crossing is executed.": "L'hash coincide con il contenuto, i vincoli di entrambe le parti si verificano, ed è presente un vincolo del testimone che si verifica. Questo incrocio è executed.",
+      "The hash matches the content and both parties' bindings verify, and there is no witness. This crossing is attested.": "L'hash coincide con il contenuto e i vincoli di entrambe le parti si verificano, e non c'è nessun testimone. Questo incrocio è attested.",
+      "The receipt field is empty. Paste a receipt first, or load an exhibit.": "Il campo della ricevuta è vuoto. Prima incolla una ricevuta, o carica un Exhibit.",
+      "The receipt does not end as the format requires. After b_signature it carries either the single line \"witness: none\" or the four w_ lines, in order. No verdict was given.": "La ricevuta non finisce come richiede il formato. Dopo b_signature porta o la singola riga \"witness: none\" o le quattro righe w_, in ordine. Non è stato dato nessun verdetto.",
+      "The hash field could not be read as a 64 character hash. No verdict was given.": "Il campo hash non ha potuto essere letto come un hash di 64 caratteri. Non è stato dato nessun verdetto.",
+      "The first receipt could not be read. The receipt field is empty. Paste a receipt first, or load an exhibit.": "La prima ricevuta non ha potuto essere letta. Il campo della ricevuta è vuoto. Prima incolla una ricevuta, o carica un Exhibit.",
+      "The second receipt could not be read. The receipt field is empty. Paste a receipt first, or load an exhibit.": "La seconda ricevuta non ha potuto essere letta. Il campo della ricevuta è vuoto. Prima incolla una ricevuta, o carica un Exhibit.",
+      "The first receipt could not be read. The receipt does not end as the format requires. After b_signature it carries either the single line \"witness: none\" or the four w_ lines, in order. No verdict was given.": "La prima ricevuta non ha potuto essere letta. La ricevuta non finisce come richiede il formato. Dopo b_signature porta o la singola riga \"witness: none\" o le quattro righe w_, in ordine. Non è stato dato nessun verdetto.",
+      "The second receipt could not be read. The receipt does not end as the format requires. After b_signature it carries either the single line \"witness: none\" or the four w_ lines, in order. No verdict was given.": "La seconda ricevuta non ha potuto essere letta. La ricevuta non finisce come richiede il formato. Dopo b_signature porta o la singola riga \"witness: none\" o le quattro righe w_, in ordine. Non è stato dato nessun verdetto.",
+      "The first receipt could not be read. The hash field could not be read as a 64 character hash. No verdict was given.": "La prima ricevuta non ha potuto essere letta. Il campo hash non ha potuto essere letto come un hash di 64 caratteri. Non è stato dato nessun verdetto.",
+      "The second receipt could not be read. The hash field could not be read as a 64 character hash. No verdict was given.": "La seconda ricevuta non ha potuto essere letta. Il campo hash non ha potuto essere letto come un hash di 64 caratteri. Non è stato dato nessun verdetto."
+    },
+    patterns: [
+      [/^Line (\d+) of the receipt could not be read: "(.+)"\. Each line takes the form: name: value\. No verdict was given\.$/, "La riga $1 della ricevuta non ha potuto essere letta: \"$2\". Ogni riga ha la forma: name: value. Non è stato dato nessun verdetto."],
+      [/^The field "(.+)" appears twice in the receipt\. A receipt carries each field once\. No verdict was given\.$/, "Il campo \"$1\" appare due volte nella ricevuta. Una ricevuta porta ogni campo una sola volta. Non è stato dato nessun verdetto."],
+      [/^The receipt's fields are missing or out of order at the "(.+)" field\. A receipt carries its fields in the format's order, as printed at the top of this page\. No verdict was given\.$/, "I campi della ricevuta mancano o sono fuori ordine al campo \"$1\". Una ricevuta porta i suoi campi nell'ordine del formato, come stampato in cima a questa pagina. Non è stato dato nessun verdetto."],
+      [/^The witness line reads "(.+)"\. Without a witness the line reads: witness: none\. No verdict was given\.$/, "La riga del testimone dice \"$1\". Senza testimone la riga dice: witness: none. Non è stato dato nessun verdetto."],
+      [/^The (.+) field could not be read as a 64 character hash\. No verdict was given\.$/, "Il campo $1 non ha potuto essere letto come un hash di 64 caratteri. Non è stato dato nessun verdetto."],
+      [/^The (.+) field could not be read as base64url\. No verdict was given\.$/, "Il campo $1 non ha potuto essere letto come base64url. Non è stato dato nessun verdetto."],
+      [/^The first receipt could not be read\. Line (\d+) of the receipt could not be read: "(.+)"\. Each line takes the form: name: value\. No verdict was given\.$/, "La prima ricevuta non ha potuto essere letta. La riga $1 della ricevuta non ha potuto essere letta: \"$2\". Ogni riga ha la forma: name: value. Non è stato dato nessun verdetto."],
+      [/^The second receipt could not be read\. Line (\d+) of the receipt could not be read: "(.+)"\. Each line takes the form: name: value\. No verdict was given\.$/, "La seconda ricevuta non ha potuto essere letta. La riga $1 della ricevuta non ha potuto essere letta: \"$2\". Ogni riga ha la forma: name: value. Non è stato dato nessun verdetto."],
+      [/^The first receipt could not be read\. The field "(.+)" appears twice in the receipt\. A receipt carries each field once\. No verdict was given\.$/, "La prima ricevuta non ha potuto essere letta. Il campo \"$1\" appare due volte nella ricevuta. Una ricevuta porta ogni campo una sola volta. Non è stato dato nessun verdetto."],
+      [/^The second receipt could not be read\. The field "(.+)" appears twice in the receipt\. A receipt carries each field once\. No verdict was given\.$/, "La seconda ricevuta non ha potuto essere letta. Il campo \"$1\" appare due volte nella ricevuta. Una ricevuta porta ogni campo una sola volta. Non è stato dato nessun verdetto."],
+      [/^The first receipt could not be read\. The receipt's fields are missing or out of order at the "(.+)" field\. A receipt carries its fields in the format's order, as printed at the top of this page\. No verdict was given\.$/, "La prima ricevuta non ha potuto essere letta. I campi della ricevuta mancano o sono fuori ordine al campo \"$1\". Una ricevuta porta i suoi campi nell'ordine del formato, come stampato in cima a questa pagina. Non è stato dato nessun verdetto."],
+      [/^The second receipt could not be read\. The receipt's fields are missing or out of order at the "(.+)" field\. A receipt carries its fields in the format's order, as printed at the top of this page\. No verdict was given\.$/, "La seconda ricevuta non ha potuto essere letta. I campi della ricevuta mancano o sono fuori ordine al campo \"$1\". Una ricevuta porta i suoi campi nell'ordine del formato, come stampato in cima a questa pagina. Non è stato dato nessun verdetto."],
+      [/^The first receipt could not be read\. The witness line reads "(.+)"\. Without a witness the line reads: witness: none\. No verdict was given\.$/, "La prima ricevuta non ha potuto essere letta. La riga del testimone dice \"$1\". Senza testimone la riga dice: witness: none. Non è stato dato nessun verdetto."],
+      [/^The second receipt could not be read\. The witness line reads "(.+)"\. Without a witness the line reads: witness: none\. No verdict was given\.$/, "La seconda ricevuta non ha potuto essere letta. La riga del testimone dice \"$1\". Senza testimone la riga dice: witness: none. Non è stato dato nessun verdetto."],
+      [/^The first receipt could not be read\. The (.+) field could not be read as a 64 character hash\. No verdict was given\.$/, "La prima ricevuta non ha potuto essere letta. Il campo $1 non ha potuto essere letto come un hash di 64 caratteri. Non è stato dato nessun verdetto."],
+      [/^The second receipt could not be read\. The (.+) field could not be read as a 64 character hash\. No verdict was given\.$/, "La seconda ricevuta non ha potuto essere letta. Il campo $1 non ha potuto essere letto come un hash di 64 caratteri. Non è stato dato nessun verdetto."],
+      [/^The first receipt could not be read\. The (.+) field could not be read as base64url\. No verdict was given\.$/, "La prima ricevuta non ha potuto essere letta. Il campo $1 non ha potuto essere letto come base64url. Non è stato dato nessun verdetto."],
+      [/^The second receipt could not be read\. The (.+) field could not be read as base64url\. No verdict was given\.$/, "La seconda ricevuta non ha potuto essere letta. Il campo $1 non ha potuto essere letto come base64url. Non è stato dato nessun verdetto."],
+      [/^Three bindings stand on this receipt: (.+), (.+), and the witness (.+)\. A crossing with a witness binding is called executed\.$/, "Su questa ricevuta ci sono tre vincoli: $1, $2, e il testimone $3. Un incrocio con un vincolo del testimone si chiama executed."],
+      [/^Two bindings stand on this receipt: (.+) and (.+), with no witness\. A crossing with only the two parties' bindings is called attested\.$/, "Su questa ricevuta ci sono due vincoli: $1 e $2, senza testimone. Un incrocio con solo i vincoli delle due parti si chiama attested."],
+      [/^(.+)'s copy$/, "Copia di $1"],
+      [/^Party A: (.+)$/, "Parte A: $1"],
+      [/^Party B: (.+)$/, "Parte B: $1"],
+      [/^Witness: (.+)$/, "Testimone: $1"],
+      [/^The first field that differs is (.+)\. Every field before it in the format's order agrees\.$/, "Il primo campo che differisce è $1. Ogni campo prima di esso, nell'ordine del formato, coincide."]
+    ]
+  },
+  nl: {
+    strings: {
+      "StegLearn — Lesson 7: The Receipt": "StegLearn — Les 7: Het ontvangstbewijs",
+      "In Lesson 5 a signature bound words to one key. In Lesson 6 an anchor fixed a record in time. This lesson puts two signatures on the same crossing. Two parties agree on one text, each signs it with a key of their own, and each leaves holding the same receipt. When a third party, a witness, also binds to the same crossing, the crossing is called something different. The receipt does not change shape. What it is called changes with the bindings it carries.": "In Les 5 bond een handtekening woorden aan één sleutel. In Les 6 zette een anker een record vast in de tijd. In deze les komen er twee handtekeningen op dezelfde kruising. Twee partijen worden het eens over één tekst, ieder ondertekent hem met een eigen sleutel, en ieder vertrekt met hetzelfde ontvangstbewijs. Wanneer een derde partij, een getuige, zich ook aan dezelfde kruising bindt, krijgt de kruising een andere naam. Het ontvangstbewijs verandert niet van vorm. Wat verandert, is hoe het heet, afhankelijk van de bindingen die het draagt.",
+      "Everything on this page is computed on your own device. Nothing is uploaded, no account is needed, nothing is stored, and the page makes no external requests. Closing the page clears everything on it.": "Alles op deze pagina wordt op je eigen apparaat berekend. Er wordt niets geüpload, er is geen account nodig, er wordt niets opgeslagen, en de pagina doet geen externe verzoeken. Als je de pagina sluit, verdwijnt alles wat erop staat.",
+      "The receipt format": "Het formaat van het ontvangstbewijs",
+      "A receipt is plain text, one field per line, in the form": "Een ontvangstbewijs is gewone tekst, één veld per regel, in de vorm",
+      ", in this order:": ", in deze volgorde:",
+      "Then either the single line": "Daarna ofwel de ene regel",
+      ", or four more lines:": ", of nog vier regels:",
+      "The signed content": "De ondertekende inhoud",
+      "The signed content is three lines joined by newlines: the agreed text, party A's name, party B's name. The hash field is the SHA-256 hex of those exact bytes. Every signature is ECDSA P-256 with SHA-256 (Web Crypto, as in Lesson 5) over those same bytes; signatures are the raw P1363 form, written in base64url. A fingerprint is the SHA-256 hex of the raw public key bytes, as in Lesson 5. The witness signs the same content as the parties: the witness binds to the same crossing, and adding the witness does not change the parties' signatures.": "De ondertekende inhoud is drie regels, verbonden door regeleinden: de afgesproken tekst, de naam van partij A en de naam van partij B. Het hash-veld is de SHA-256 in hex van precies die bytes. Elke handtekening is ECDSA P-256 met SHA-256 (Web Crypto, zoals in Les 5) over dezelfde bytes; handtekeningen zijn de ruwe P1363-vorm, geschreven in base64url. Een vingerafdruk is de SHA-256 in hex van de ruwe bytes van de publieke sleutel, zoals in Les 5. De getuige ondertekent dezelfde inhoud als de partijen: de getuige bindt zich aan dezelfde kruising, en het toevoegen van de getuige verandert de handtekeningen van de partijen niet.",
+      "Part 1": "Deel 1",
+      "Perform a crossing": "Een kruising uitvoeren",
+      "Fill in the two parties, the witness, the agreed text, and a short label for the crossing. Press Perform and the page generates a fresh ECDSA P-256 key pair for each role on this device, signs the signed content with each private key, and writes the receipt. The private keys are non-extractable, they are never shown, and they die with the page.": "Vul de twee partijen, de getuige, de afgesproken tekst en een kort label voor de kruising in. Druk op Uitvoeren en de pagina maakt voor elke rol op dit apparaat een nieuw ECDSA P-256-sleutelpaar, ondertekent de ondertekende inhoud met elke privésleutel en schrijft het ontvangstbewijs. De privésleutels zijn niet te exporteren, worden nooit getoond, en verdwijnen met de pagina.",
+      "On this bench every key lives on this one page, so one student can perform all the parts. In the world, each private key stays with its own party, and no one can sign for another.": "Op deze werkbank leeft elke sleutel op deze ene pagina, dus één leerling kan alle rollen spelen. In de echte wereld blijft elke privésleutel bij zijn eigen partij, en niemand kan voor een ander ondertekenen.",
+      "Two bindings make a crossing attested. Three, including the witness, make it executed.": "Twee bindingen maken een kruising attested. Drie, inclusief de getuige, maken haar executed.",
+      "Party A name": "Naam van partij A",
+      "Party B name": "Naam van partij B",
+      "Witness name": "Naam van de getuige",
+      "Crossing label": "Label van de kruising",
+      "The agreed text": "De afgesproken tekst",
+      "The witness binds to this crossing": "De getuige bindt zich aan deze kruising",
+      "Perform the crossing": "Voer de kruising uit",
+      "The two copies are the same receipt, character for character. Each party leaves holding one.": "De twee kopieën zijn hetzelfde ontvangstbewijs, teken voor teken. Elke partij vertrekt met één ervan.",
+      "Part 2": "Deel 2",
+      "Compare the pair": "Het paar vergelijken",
+      "Paste two receipts, or load a pair. Compare reads both receipts field by field in the format's field order and reports each field as AGREES or DIFFERS.": "Plak twee ontvangstbewijzen, of laad een paar. Vergelijken leest beide ontvangstbewijzen veld voor veld, in de veldvolgorde van het formaat, en meldt elk veld als AGREES of DIFFERS.",
+      "First receipt": "Eerste ontvangstbewijs",
+      "Second receipt": "Tweede ontvangstbewijs",
+      "Load the pair from Part 1": "Laad het paar uit Deel 1",
+      "Load Exhibit 1 and its attested variant": "Laad Exhibit 1 en zijn attested variant",
+      "Compare": "Vergelijken",
+      "This compares the two copies field by field. It cannot say whether the crossing itself verifies; that is Part 3.": "Dit vergelijkt de twee kopieën veld voor veld. Het kan niet zeggen of de kruising zelf verifieert; dat is Deel 3.",
+      "Part 3": "Deel 3",
+      "Verify an exhibit": "Een Exhibit verifiëren",
+      "Paste a receipt, or load an exhibit. Verifying recomputes everything and trusts nothing on the receipt's face: the signed content is rebuilt from the text, a_name and b_name fields, the hash field is checked against its SHA-256, each fingerprint is checked against its public key, and each signature present is verified. Failures are named specifically.": "Plak een ontvangstbewijs, of laad een Exhibit. Verifiëren rekent alles opnieuw uit en vertrouwt niets van wat het ontvangstbewijs toont: de ondertekende inhoud wordt opnieuw opgebouwd uit de velden text, a_name en b_name, het hash-veld wordt gecontroleerd tegen zijn SHA-256, elke vingerafdruk wordt gecontroleerd tegen zijn publieke sleutel, en elke aanwezige handtekening wordt geverifieerd. Fouten worden bij naam genoemd.",
+      "The exhibits use throwaway bench keys made for this lesson.": "De Exhibits gebruiken wegwerp-werkbanksleutels, gemaakt voor deze les.",
+      "Receipt": "Ontvangstbewijs",
+      "Verify": "Verifiëren",
+      "Hash check": "Hash-controle",
+      "Recomputed hash": "Opnieuw berekende hash",
+      "The receipt's hash field": "Het hash-veld van het ontvangstbewijs",
+      "Bindings": "Bindingen",
+      "The exercise": "De oefening",
+      "Complete a crossing and hold both receipts. Compare them field by field. Then complete one where only two of the three bindings are present, and read what it is called.": "Voltooi een kruising en houd beide ontvangstbewijzen. Vergelijk ze veld voor veld. Voltooi er daarna een waar maar twee van de drie bindingen aanwezig zijn, en lees hoe die heet.",
+      "1. What does a receipt pair prove?": "1. Wat bewijst een paar ontvangstbewijzen?",
+      "2. What does it NOT prove?": "2. Wat bewijst het NIET?",
+      "Send back: the receipt pair, the fields that match, and your two answers in your own words.": "Stuur terug: het paar ontvangstbewijzen, de velden die overeenkomen, en je twee antwoorden in je eigen woorden.",
+      "StegLearn, Lesson 7 of the hash chain series. Earlier lessons: Hash Check, Chain Builder, Replay Bench, Divergence Finder, Signing Bench, Anchor Desk.": "StegLearn, Les 7 van de hashketen-reeks. Eerdere lessen: Hash Check, Chain Builder, Replay Bench, Divergence Finder, Signing Bench, Anchor Desk.",
+      "This browser cannot make keys or signatures here, so no crossing was performed.": "Deze browser kan hier geen sleutels of handtekeningen maken, dus er is geen kruising uitgevoerd.",
+      "Every field needs a value before the crossing can be performed: both party names, the crossing label, the agreed text, and the witness name when the witness binds. Nothing was signed.": "Elk veld heeft een waarde nodig voordat de kruising kan worden uitgevoerd: beide partijnamen, het label van de kruising, de afgesproken tekst, en de naam van de getuige wanneer de getuige zich bindt. Er is niets ondertekend.",
+      "Names, the label, and the agreed text each stay on one line, because the signed content is built line by line. Nothing was signed.": "Namen, het label en de afgesproken tekst blijven elk op één regel, omdat de ondertekende inhoud regel voor regel wordt opgebouwd. Er is niets ondertekend.",
+      "The crossing could not be performed in this browser. Nothing was signed.": "De kruising kon in deze browser niet worden uitgevoerd. Er is niets ondertekend.",
+      "There is no pair from Part 1 yet. Perform a crossing in Part 1 first, and its two copies can be loaded here.": "Er is nog geen paar uit Deel 1. Voer eerst een kruising uit in Deel 1, en dan kunnen de twee kopieën hier worden geladen.",
+      "Every field in the format's order agrees between the two copies. The pair is one receipt held twice.": "Elk veld, in de volgorde van het formaat, komt overeen tussen de twee kopieën. Het paar is één ontvangstbewijs, twee keer bewaard.",
+      "The recomputed hash equals the receipt's hash field, character for character.": "De opnieuw berekende hash is gelijk aan het hash-veld van het ontvangstbewijs, teken voor teken.",
+      "The recomputed hash does not match the hash field. The signed content rebuilt from this receipt is not the content the hash field was taken from.": "De opnieuw berekende hash komt niet overeen met het hash-veld. De ondertekende inhoud die uit dit ontvangstbewijs is opgebouwd, is niet de inhoud waar het hash-veld van is genomen.",
+      "The public key could not be read as a 65 byte raw P-256 key, so the fingerprint and the signature could not be checked against it.": "De publieke sleutel kon niet worden gelezen als een ruwe P-256-sleutel van 65 bytes, dus de vingerafdruk en de handtekening konden niet tegen haar worden gecontroleerd.",
+      "The fingerprint matches the public key. The signature verifies over the signed content.": "De vingerafdruk komt overeen met de publieke sleutel. De handtekening verifieert over de ondertekende inhoud.",
+      "The fingerprint matches the public key. The signature does not verify over the signed content.": "De vingerafdruk komt overeen met de publieke sleutel. De handtekening verifieert niet over de ondertekende inhoud.",
+      "The fingerprint does not match its key. The signature verifies over the signed content.": "De vingerafdruk komt niet overeen met zijn sleutel. De handtekening verifieert over de ondertekende inhoud.",
+      "The fingerprint does not match its key. The signature does not verify over the signed content.": "De vingerafdruk komt niet overeen met zijn sleutel. De handtekening verifieert niet over de ondertekende inhoud.",
+      "This browser cannot compute SHA-256 or verify signatures here, so no verification was run. No verdict was given.": "Deze browser kan hier geen SHA-256 berekenen of handtekeningen verifiëren, dus er is geen verificatie uitgevoerd. Er is geen oordeel gegeven.",
+      "The hash matches the content, both parties' bindings verify, and a witness binding is present and verifies. This crossing is executed.": "De hash komt overeen met de inhoud, de bindingen van beide partijen verifiëren, en er is een getuigenbinding aanwezig die verifieert. Deze kruising is executed.",
+      "The hash matches the content and both parties' bindings verify, and there is no witness. This crossing is attested.": "De hash komt overeen met de inhoud en de bindingen van beide partijen verifiëren, en er is geen getuige. Deze kruising is attested.",
+      "The receipt field is empty. Paste a receipt first, or load an exhibit.": "Het veld van het ontvangstbewijs is leeg. Plak eerst een ontvangstbewijs, of laad een Exhibit.",
+      "The receipt does not end as the format requires. After b_signature it carries either the single line \"witness: none\" or the four w_ lines, in order. No verdict was given.": "Het ontvangstbewijs eindigt niet zoals het formaat vereist. Na b_signature draagt het ofwel de ene regel \"witness: none\" ofwel de vier w_-regels, in volgorde. Er is geen oordeel gegeven.",
+      "The hash field could not be read as a 64 character hash. No verdict was given.": "Het hash-veld kon niet worden gelezen als een hash van 64 tekens. Er is geen oordeel gegeven.",
+      "The first receipt could not be read. The receipt field is empty. Paste a receipt first, or load an exhibit.": "Het eerste ontvangstbewijs kon niet worden gelezen. Het veld van het ontvangstbewijs is leeg. Plak eerst een ontvangstbewijs, of laad een Exhibit.",
+      "The second receipt could not be read. The receipt field is empty. Paste a receipt first, or load an exhibit.": "Het tweede ontvangstbewijs kon niet worden gelezen. Het veld van het ontvangstbewijs is leeg. Plak eerst een ontvangstbewijs, of laad een Exhibit.",
+      "The first receipt could not be read. The receipt does not end as the format requires. After b_signature it carries either the single line \"witness: none\" or the four w_ lines, in order. No verdict was given.": "Het eerste ontvangstbewijs kon niet worden gelezen. Het ontvangstbewijs eindigt niet zoals het formaat vereist. Na b_signature draagt het ofwel de ene regel \"witness: none\" ofwel de vier w_-regels, in volgorde. Er is geen oordeel gegeven.",
+      "The second receipt could not be read. The receipt does not end as the format requires. After b_signature it carries either the single line \"witness: none\" or the four w_ lines, in order. No verdict was given.": "Het tweede ontvangstbewijs kon niet worden gelezen. Het ontvangstbewijs eindigt niet zoals het formaat vereist. Na b_signature draagt het ofwel de ene regel \"witness: none\" ofwel de vier w_-regels, in volgorde. Er is geen oordeel gegeven.",
+      "The first receipt could not be read. The hash field could not be read as a 64 character hash. No verdict was given.": "Het eerste ontvangstbewijs kon niet worden gelezen. Het hash-veld kon niet worden gelezen als een hash van 64 tekens. Er is geen oordeel gegeven.",
+      "The second receipt could not be read. The hash field could not be read as a 64 character hash. No verdict was given.": "Het tweede ontvangstbewijs kon niet worden gelezen. Het hash-veld kon niet worden gelezen als een hash van 64 tekens. Er is geen oordeel gegeven."
+    },
+    patterns: [
+      [/^Line (\d+) of the receipt could not be read: "(.+)"\. Each line takes the form: name: value\. No verdict was given\.$/, "Regel $1 van het ontvangstbewijs kon niet worden gelezen: \"$2\". Elke regel heeft de vorm: name: value. Er is geen oordeel gegeven."],
+      [/^The field "(.+)" appears twice in the receipt\. A receipt carries each field once\. No verdict was given\.$/, "Het veld \"$1\" komt twee keer voor in het ontvangstbewijs. Een ontvangstbewijs draagt elk veld één keer. Er is geen oordeel gegeven."],
+      [/^The receipt's fields are missing or out of order at the "(.+)" field\. A receipt carries its fields in the format's order, as printed at the top of this page\. No verdict was given\.$/, "De velden van het ontvangstbewijs ontbreken of staan in de verkeerde volgorde bij het veld \"$1\". Een ontvangstbewijs draagt zijn velden in de volgorde van het formaat, zoals bovenaan deze pagina gedrukt. Er is geen oordeel gegeven."],
+      [/^The witness line reads "(.+)"\. Without a witness the line reads: witness: none\. No verdict was given\.$/, "De regel van de getuige luidt \"$1\". Zonder getuige luidt de regel: witness: none. Er is geen oordeel gegeven."],
+      [/^The (.+) field could not be read as a 64 character hash\. No verdict was given\.$/, "Het veld $1 kon niet worden gelezen als een hash van 64 tekens. Er is geen oordeel gegeven."],
+      [/^The (.+) field could not be read as base64url\. No verdict was given\.$/, "Het veld $1 kon niet worden gelezen als base64url. Er is geen oordeel gegeven."],
+      [/^The first receipt could not be read\. Line (\d+) of the receipt could not be read: "(.+)"\. Each line takes the form: name: value\. No verdict was given\.$/, "Het eerste ontvangstbewijs kon niet worden gelezen. Regel $1 van het ontvangstbewijs kon niet worden gelezen: \"$2\". Elke regel heeft de vorm: name: value. Er is geen oordeel gegeven."],
+      [/^The second receipt could not be read\. Line (\d+) of the receipt could not be read: "(.+)"\. Each line takes the form: name: value\. No verdict was given\.$/, "Het tweede ontvangstbewijs kon niet worden gelezen. Regel $1 van het ontvangstbewijs kon niet worden gelezen: \"$2\". Elke regel heeft de vorm: name: value. Er is geen oordeel gegeven."],
+      [/^The first receipt could not be read\. The field "(.+)" appears twice in the receipt\. A receipt carries each field once\. No verdict was given\.$/, "Het eerste ontvangstbewijs kon niet worden gelezen. Het veld \"$1\" komt twee keer voor in het ontvangstbewijs. Een ontvangstbewijs draagt elk veld één keer. Er is geen oordeel gegeven."],
+      [/^The second receipt could not be read\. The field "(.+)" appears twice in the receipt\. A receipt carries each field once\. No verdict was given\.$/, "Het tweede ontvangstbewijs kon niet worden gelezen. Het veld \"$1\" komt twee keer voor in het ontvangstbewijs. Een ontvangstbewijs draagt elk veld één keer. Er is geen oordeel gegeven."],
+      [/^The first receipt could not be read\. The receipt's fields are missing or out of order at the "(.+)" field\. A receipt carries its fields in the format's order, as printed at the top of this page\. No verdict was given\.$/, "Het eerste ontvangstbewijs kon niet worden gelezen. De velden van het ontvangstbewijs ontbreken of staan in de verkeerde volgorde bij het veld \"$1\". Een ontvangstbewijs draagt zijn velden in de volgorde van het formaat, zoals bovenaan deze pagina gedrukt. Er is geen oordeel gegeven."],
+      [/^The second receipt could not be read\. The receipt's fields are missing or out of order at the "(.+)" field\. A receipt carries its fields in the format's order, as printed at the top of this page\. No verdict was given\.$/, "Het tweede ontvangstbewijs kon niet worden gelezen. De velden van het ontvangstbewijs ontbreken of staan in de verkeerde volgorde bij het veld \"$1\". Een ontvangstbewijs draagt zijn velden in de volgorde van het formaat, zoals bovenaan deze pagina gedrukt. Er is geen oordeel gegeven."],
+      [/^The first receipt could not be read\. The witness line reads "(.+)"\. Without a witness the line reads: witness: none\. No verdict was given\.$/, "Het eerste ontvangstbewijs kon niet worden gelezen. De regel van de getuige luidt \"$1\". Zonder getuige luidt de regel: witness: none. Er is geen oordeel gegeven."],
+      [/^The second receipt could not be read\. The witness line reads "(.+)"\. Without a witness the line reads: witness: none\. No verdict was given\.$/, "Het tweede ontvangstbewijs kon niet worden gelezen. De regel van de getuige luidt \"$1\". Zonder getuige luidt de regel: witness: none. Er is geen oordeel gegeven."],
+      [/^The first receipt could not be read\. The (.+) field could not be read as a 64 character hash\. No verdict was given\.$/, "Het eerste ontvangstbewijs kon niet worden gelezen. Het veld $1 kon niet worden gelezen als een hash van 64 tekens. Er is geen oordeel gegeven."],
+      [/^The second receipt could not be read\. The (.+) field could not be read as a 64 character hash\. No verdict was given\.$/, "Het tweede ontvangstbewijs kon niet worden gelezen. Het veld $1 kon niet worden gelezen als een hash van 64 tekens. Er is geen oordeel gegeven."],
+      [/^The first receipt could not be read\. The (.+) field could not be read as base64url\. No verdict was given\.$/, "Het eerste ontvangstbewijs kon niet worden gelezen. Het veld $1 kon niet worden gelezen als base64url. Er is geen oordeel gegeven."],
+      [/^The second receipt could not be read\. The (.+) field could not be read as base64url\. No verdict was given\.$/, "Het tweede ontvangstbewijs kon niet worden gelezen. Het veld $1 kon niet worden gelezen als base64url. Er is geen oordeel gegeven."],
+      [/^Three bindings stand on this receipt: (.+), (.+), and the witness (.+)\. A crossing with a witness binding is called executed\.$/, "Op dit ontvangstbewijs staan drie bindingen: $1, $2, en de getuige $3. Een kruising met een getuigenbinding heet executed."],
+      [/^Two bindings stand on this receipt: (.+) and (.+), with no witness\. A crossing with only the two parties' bindings is called attested\.$/, "Op dit ontvangstbewijs staan twee bindingen: $1 en $2, zonder getuige. Een kruising met alleen de bindingen van de twee partijen heet attested."],
+      [/^(.+)'s copy$/, "Kopie van $1"],
+      [/^Party A: (.+)$/, "Partij A: $1"],
+      [/^Party B: (.+)$/, "Partij B: $1"],
+      [/^Witness: (.+)$/, "Getuige: $1"],
+      [/^The first field that differs is (.+)\. Every field before it in the format's order agrees\.$/, "Het eerste veld dat verschilt is $1. Elk veld ervoor, in de volgorde van het formaat, komt overeen."]
+    ]
+  },
+  ja: {
+    strings: {
+      "StegLearn — Lesson 7: The Receipt": "StegLearn — レッスン7：領収書",
+      "In Lesson 5 a signature bound words to one key. In Lesson 6 an anchor fixed a record in time. This lesson puts two signatures on the same crossing. Two parties agree on one text, each signs it with a key of their own, and each leaves holding the same receipt. When a third party, a witness, also binds to the same crossing, the crossing is called something different. The receipt does not change shape. What it is called changes with the bindings it carries.": "レッスン5では、署名が言葉を1つの鍵に結びつけました。レッスン6では、アンカーが記録を時間の中に固定しました。このレッスンでは、同じクロッシングに2つの署名を置きます。2人の当事者が1つのテキストに合意し、それぞれ自分の鍵で署名し、それぞれが同じ領収書を持って離れます。第三者である証人も同じクロッシングに結びつくと、そのクロッシングは違う名前で呼ばれます。領収書の形は変わりません。変わるのは呼び名で、それは領収書が持つバインディングによって決まります。",
+      "Everything on this page is computed on your own device. Nothing is uploaded, no account is needed, nothing is stored, and the page makes no external requests. Closing the page clears everything on it.": "このページの計算はすべて自分のデバイス上で行われます。何もアップロードされず、アカウントは不要で、何も保存されず、ページは外部へのリクエストを一切行いません。ページを閉じると、その上のすべてが消えます。",
+      "The receipt format": "領収書のフォーマット",
+      "A receipt is plain text, one field per line, in the form": "領収書はプレーンテキストで、1行に1つのフィールド、次の形式です",
+      ", in this order:": "、この順番で：",
+      "Then either the single line": "次に、どちらか一方です。1行だけの",
+      ", or four more lines:": "、あるいは、さらに4行：",
+      "The signed content": "署名されるコンテンツ",
+      "The signed content is three lines joined by newlines: the agreed text, party A's name, party B's name. The hash field is the SHA-256 hex of those exact bytes. Every signature is ECDSA P-256 with SHA-256 (Web Crypto, as in Lesson 5) over those same bytes; signatures are the raw P1363 form, written in base64url. A fingerprint is the SHA-256 hex of the raw public key bytes, as in Lesson 5. The witness signs the same content as the parties: the witness binds to the same crossing, and adding the witness does not change the parties' signatures.": "署名されるコンテンツは、改行でつながれた3行です：合意したテキスト、当事者Aの名前、当事者Bの名前。hashフィールドは、その正確なバイト列のSHA-256の16進数です。各署名は、それら同じバイトに対するECDSA P-256とSHA-256（レッスン5と同じくWeb Crypto）であり、署名は生のP1363形式で、base64urlで書かれます。フィンガープリントは、レッスン5と同じく、生の公開鍵バイトのSHA-256の16進数です。証人は当事者と同じコンテンツに署名します：証人は同じクロッシングに結びつき、証人を加えても当事者の署名は変わりません。",
+      "Part 1": "パート1",
+      "Perform a crossing": "クロッシングを実行する",
+      "Fill in the two parties, the witness, the agreed text, and a short label for the crossing. Press Perform and the page generates a fresh ECDSA P-256 key pair for each role on this device, signs the signed content with each private key, and writes the receipt. The private keys are non-extractable, they are never shown, and they die with the page.": "2人の当事者、証人、合意したテキスト、そしてクロッシングの短いラベルを入力してください。「実行」を押すと、ページはこのデバイス上で各役割のために新しいECDSA P-256の鍵ペアを生成し、各秘密鍵で署名されるコンテンツに署名し、領収書を書きます。秘密鍵は取り出すことができず、決して表示されず、ページとともに消えます。",
+      "On this bench every key lives on this one page, so one student can perform all the parts. In the world, each private key stays with its own party, and no one can sign for another.": "このベンチでは、すべての鍵がこの1つのページの上にあるため、1人の生徒がすべての役割を演じられます。現実の世界では、各秘密鍵はその当事者のもとにあり、誰も他人のために署名することはできません。",
+      "Two bindings make a crossing attested. Three, including the witness, make it executed.": "2つのバインディングでクロッシングはattestedになります。証人を含む3つで、executedになります。",
+      "Party A name": "当事者Aの名前",
+      "Party B name": "当事者Bの名前",
+      "Witness name": "証人の名前",
+      "Crossing label": "クロッシングのラベル",
+      "The agreed text": "合意したテキスト",
+      "The witness binds to this crossing": "証人はこのクロッシングに結びつきます",
+      "Perform the crossing": "クロッシングを実行",
+      "The two copies are the same receipt, character for character. Each party leaves holding one.": "2つのコピーは同じ領収書で、文字単位で同一です。各当事者はその1つを持って離れます。",
+      "Part 2": "パート2",
+      "Compare the pair": "ペアを比べる",
+      "Paste two receipts, or load a pair. Compare reads both receipts field by field in the format's field order and reports each field as AGREES or DIFFERS.": "2つの領収書を貼り付けるか、ペアを読み込んでください。「比べる」は、フォーマットのフィールド順に、両方の領収書をフィールドごとに読み、各フィールドをAGREESまたはDIFFERSとして報告します。",
+      "First receipt": "1つ目の領収書",
+      "Second receipt": "2つ目の領収書",
+      "Load the pair from Part 1": "パート1のペアを読み込む",
+      "Load Exhibit 1 and its attested variant": "Exhibit 1とそのattested版を読み込む",
+      "Compare": "比べる",
+      "This compares the two copies field by field. It cannot say whether the crossing itself verifies; that is Part 3.": "これは2つのコピーをフィールドごとに比べます。クロッシング自体が検証できるかどうかは言えません。それはパート3です。",
+      "Part 3": "パート3",
+      "Verify an exhibit": "Exhibitを検証する",
+      "Paste a receipt, or load an exhibit. Verifying recomputes everything and trusts nothing on the receipt's face: the signed content is rebuilt from the text, a_name and b_name fields, the hash field is checked against its SHA-256, each fingerprint is checked against its public key, and each signature present is verified. Failures are named specifically.": "領収書を貼り付けるか、Exhibitを読み込んでください。検証はすべてを再計算し、領収書の表面に書かれたことは何も信用しません：署名されるコンテンツはtext、a_name、b_nameの各フィールドから再構築され、hashフィールドはそのSHA-256と照合され、各フィンガープリントはその公開鍵と照合され、存在する各署名が検証されます。失敗は具体的に名前を挙げて示されます。",
+      "The exhibits use throwaway bench keys made for this lesson.": "Exhibitはこのレッスンのために作られた使い捨てのベンチ鍵を使います。",
+      "Receipt": "領収書",
+      "Verify": "検証",
+      "Hash check": "ハッシュの確認",
+      "Recomputed hash": "再計算したハッシュ",
+      "The receipt's hash field": "領収書のhashフィールド",
+      "Bindings": "バインディング",
+      "The exercise": "演習",
+      "Complete a crossing and hold both receipts. Compare them field by field. Then complete one where only two of the three bindings are present, and read what it is called.": "クロッシングを1つ完了し、両方の領収書を持ってください。フィールドごとに比べてください。次に、3つのバインディングのうち2つだけがあるクロッシングを完了し、それが何と呼ばれるかを読んでください。",
+      "1. What does a receipt pair prove?": "1. 領収書のペアは何を証明しますか？",
+      "2. What does it NOT prove?": "2. それは何を証明しませんか？",
+      "Send back: the receipt pair, the fields that match, and your two answers in your own words.": "送り返してください：領収書のペア、一致するフィールド、そして自分の言葉での2つの答え。",
+      "StegLearn, Lesson 7 of the hash chain series. Earlier lessons: Hash Check, Chain Builder, Replay Bench, Divergence Finder, Signing Bench, Anchor Desk.": "StegLearn、ハッシュチェーンシリーズのレッスン7。これまでのレッスン：Hash Check、Chain Builder、Replay Bench、Divergence Finder、Signing Bench、Anchor Desk。",
+      "This browser cannot make keys or signatures here, so no crossing was performed.": "このブラウザではここで鍵や署名を作れないため、クロッシングは実行されませんでした。",
+      "Every field needs a value before the crossing can be performed: both party names, the crossing label, the agreed text, and the witness name when the witness binds. Nothing was signed.": "クロッシングを実行する前に、すべてのフィールドに値が必要です：両当事者の名前、クロッシングのラベル、合意したテキスト、そして証人が結びつく場合は証人の名前。何も署名されませんでした。",
+      "Names, the label, and the agreed text each stay on one line, because the signed content is built line by line. Nothing was signed.": "名前、ラベル、合意したテキストは、それぞれ1行に収まります。署名されるコンテンツが行ごとに作られるためです。何も署名されませんでした。",
+      "The crossing could not be performed in this browser. Nothing was signed.": "このブラウザではクロッシングを完了できませんでした。何も署名されませんでした。",
+      "There is no pair from Part 1 yet. Perform a crossing in Part 1 first, and its two copies can be loaded here.": "パート1のペアはまだありません。まずパート1でクロッシングを実行してください。その2つのコピーをここに読み込めます。",
+      "Every field in the format's order agrees between the two copies. The pair is one receipt held twice.": "フォーマットの順番のすべてのフィールドが、2つのコピーの間で一致します。このペアは、2回持たれた1つの領収書です。",
+      "The recomputed hash equals the receipt's hash field, character for character.": "再計算したハッシュは、領収書のhashフィールドと文字単位で一致します。",
+      "The recomputed hash does not match the hash field. The signed content rebuilt from this receipt is not the content the hash field was taken from.": "再計算したハッシュはhashフィールドと一致しません。この領収書から再構築された署名されるコンテンツは、hashフィールドが取られたコンテンツではありません。",
+      "The public key could not be read as a 65 byte raw P-256 key, so the fingerprint and the signature could not be checked against it.": "公開鍵を65バイトの生のP-256鍵として読めなかったため、フィンガープリントと署名をそれと照合できませんでした。",
+      "The fingerprint matches the public key. The signature verifies over the signed content.": "フィンガープリントは公開鍵と一致します。署名は署名されるコンテンツに対して検証できます。",
+      "The fingerprint matches the public key. The signature does not verify over the signed content.": "フィンガープリントは公開鍵と一致します。署名は署名されるコンテンツに対して検証できません。",
+      "The fingerprint does not match its key. The signature verifies over the signed content.": "フィンガープリントはその鍵と一致しません。署名は署名されるコンテンツに対して検証できます。",
+      "The fingerprint does not match its key. The signature does not verify over the signed content.": "フィンガープリントはその鍵と一致しません。署名は署名されるコンテンツに対して検証できません。",
+      "This browser cannot compute SHA-256 or verify signatures here, so no verification was run. No verdict was given.": "このブラウザではここでSHA-256を計算したり署名を検証したりできないため、検証は実行されませんでした。判定は出されませんでした。",
+      "The hash matches the content, both parties' bindings verify, and a witness binding is present and verifies. This crossing is executed.": "ハッシュはコンテンツと一致し、両当事者のバインディングが検証でき、証人のバインディングが存在して検証できます。このクロッシングはexecutedです。",
+      "The hash matches the content and both parties' bindings verify, and there is no witness. This crossing is attested.": "ハッシュはコンテンツと一致し、両当事者のバインディングが検証でき、証人はいません。このクロッシングはattestedです。",
+      "The receipt field is empty. Paste a receipt first, or load an exhibit.": "領収書のフィールドが空です。まず領収書を貼り付けるか、Exhibitを読み込んでください。",
+      "The receipt does not end as the format requires. After b_signature it carries either the single line \"witness: none\" or the four w_ lines, in order. No verdict was given.": "領収書が、フォーマットが要求する形で終わっていません。b_signatureの後には、1行だけの「witness: none」か、順番通りの4つのw_行のどちらかが来ます。判定は出されませんでした。",
+      "The hash field could not be read as a 64 character hash. No verdict was given.": "hashフィールドを64文字のハッシュとして読めませんでした。判定は出されませんでした。",
+      "The first receipt could not be read. The receipt field is empty. Paste a receipt first, or load an exhibit.": "1つ目の領収書を読めませんでした。領収書のフィールドが空です。まず領収書を貼り付けるか、Exhibitを読み込んでください。",
+      "The second receipt could not be read. The receipt field is empty. Paste a receipt first, or load an exhibit.": "2つ目の領収書を読めませんでした。領収書のフィールドが空です。まず領収書を貼り付けるか、Exhibitを読み込んでください。",
+      "The first receipt could not be read. The receipt does not end as the format requires. After b_signature it carries either the single line \"witness: none\" or the four w_ lines, in order. No verdict was given.": "1つ目の領収書を読めませんでした。領収書が、フォーマットが要求する形で終わっていません。b_signatureの後には、1行だけの「witness: none」か、順番通りの4つのw_行のどちらかが来ます。判定は出されませんでした。",
+      "The second receipt could not be read. The receipt does not end as the format requires. After b_signature it carries either the single line \"witness: none\" or the four w_ lines, in order. No verdict was given.": "2つ目の領収書を読めませんでした。領収書が、フォーマットが要求する形で終わっていません。b_signatureの後には、1行だけの「witness: none」か、順番通りの4つのw_行のどちらかが来ます。判定は出されませんでした。",
+      "The first receipt could not be read. The hash field could not be read as a 64 character hash. No verdict was given.": "1つ目の領収書を読めませんでした。hashフィールドを64文字のハッシュとして読めませんでした。判定は出されませんでした。",
+      "The second receipt could not be read. The hash field could not be read as a 64 character hash. No verdict was given.": "2つ目の領収書を読めませんでした。hashフィールドを64文字のハッシュとして読めませんでした。判定は出されませんでした。"
+    },
+    patterns: [
+      [/^Line (\d+) of the receipt could not be read: "(.+)"\. Each line takes the form: name: value\. No verdict was given\.$/, "領収書の$1行目を読めませんでした：「$2」。各行は name: value の形式です。判定は出されませんでした。"],
+      [/^The field "(.+)" appears twice in the receipt\. A receipt carries each field once\. No verdict was given\.$/, "フィールド「$1」が領収書に2回現れます。領収書は各フィールドを1回だけ持ちます。判定は出されませんでした。"],
+      [/^The receipt's fields are missing or out of order at the "(.+)" field\. A receipt carries its fields in the format's order, as printed at the top of this page\. No verdict was given\.$/, "領収書のフィールドが、フィールド「$1」のところで欠けているか、順番が違います。領収書は、このページの上に印刷された通り、フォーマットの順番でフィールドを持ちます。判定は出されませんでした。"],
+      [/^The witness line reads "(.+)"\. Without a witness the line reads: witness: none\. No verdict was given\.$/, "証人の行は「$1」と読めます。証人がいない場合、その行は witness: none と読めます。判定は出されませんでした。"],
+      [/^The (.+) field could not be read as a 64 character hash\. No verdict was given\.$/, "$1フィールドを64文字のハッシュとして読めませんでした。判定は出されませんでした。"],
+      [/^The (.+) field could not be read as base64url\. No verdict was given\.$/, "$1フィールドをbase64urlとして読めませんでした。判定は出されませんでした。"],
+      [/^The first receipt could not be read\. Line (\d+) of the receipt could not be read: "(.+)"\. Each line takes the form: name: value\. No verdict was given\.$/, "1つ目の領収書を読めませんでした。領収書の$1行目を読めませんでした：「$2」。各行は name: value の形式です。判定は出されませんでした。"],
+      [/^The second receipt could not be read\. Line (\d+) of the receipt could not be read: "(.+)"\. Each line takes the form: name: value\. No verdict was given\.$/, "2つ目の領収書を読めませんでした。領収書の$1行目を読めませんでした：「$2」。各行は name: value の形式です。判定は出されませんでした。"],
+      [/^The first receipt could not be read\. The field "(.+)" appears twice in the receipt\. A receipt carries each field once\. No verdict was given\.$/, "1つ目の領収書を読めませんでした。フィールド「$1」が領収書に2回現れます。領収書は各フィールドを1回だけ持ちます。判定は出されませんでした。"],
+      [/^The second receipt could not be read\. The field "(.+)" appears twice in the receipt\. A receipt carries each field once\. No verdict was given\.$/, "2つ目の領収書を読めませんでした。フィールド「$1」が領収書に2回現れます。領収書は各フィールドを1回だけ持ちます。判定は出されませんでした。"],
+      [/^The first receipt could not be read\. The receipt's fields are missing or out of order at the "(.+)" field\. A receipt carries its fields in the format's order, as printed at the top of this page\. No verdict was given\.$/, "1つ目の領収書を読めませんでした。領収書のフィールドが、フィールド「$1」のところで欠けているか、順番が違います。領収書は、このページの上に印刷された通り、フォーマットの順番でフィールドを持ちます。判定は出されませんでした。"],
+      [/^The second receipt could not be read\. The receipt's fields are missing or out of order at the "(.+)" field\. A receipt carries its fields in the format's order, as printed at the top of this page\. No verdict was given\.$/, "2つ目の領収書を読めませんでした。領収書のフィールドが、フィールド「$1」のところで欠けているか、順番が違います。領収書は、このページの上に印刷された通り、フォーマットの順番でフィールドを持ちます。判定は出されませんでした。"],
+      [/^The first receipt could not be read\. The witness line reads "(.+)"\. Without a witness the line reads: witness: none\. No verdict was given\.$/, "1つ目の領収書を読めませんでした。証人の行は「$1」と読めます。証人がいない場合、その行は witness: none と読めます。判定は出されませんでした。"],
+      [/^The second receipt could not be read\. The witness line reads "(.+)"\. Without a witness the line reads: witness: none\. No verdict was given\.$/, "2つ目の領収書を読めませんでした。証人の行は「$1」と読めます。証人がいない場合、その行は witness: none と読めます。判定は出されませんでした。"],
+      [/^The first receipt could not be read\. The (.+) field could not be read as a 64 character hash\. No verdict was given\.$/, "1つ目の領収書を読めませんでした。$1フィールドを64文字のハッシュとして読めませんでした。判定は出されませんでした。"],
+      [/^The second receipt could not be read\. The (.+) field could not be read as a 64 character hash\. No verdict was given\.$/, "2つ目の領収書を読めませんでした。$1フィールドを64文字のハッシュとして読めませんでした。判定は出されませんでした。"],
+      [/^The first receipt could not be read\. The (.+) field could not be read as base64url\. No verdict was given\.$/, "1つ目の領収書を読めませんでした。$1フィールドをbase64urlとして読めませんでした。判定は出されませんでした。"],
+      [/^The second receipt could not be read\. The (.+) field could not be read as base64url\. No verdict was given\.$/, "2つ目の領収書を読めませんでした。$1フィールドをbase64urlとして読めませんでした。判定は出されませんでした。"],
+      [/^Three bindings stand on this receipt: (.+), (.+), and the witness (.+)\. A crossing with a witness binding is called executed\.$/, "この領収書には3つのバインディングがあります：$1、$2、そして証人$3です。証人のバインディングがあるクロッシングはexecutedと呼ばれます。"],
+      [/^Two bindings stand on this receipt: (.+) and (.+), with no witness\. A crossing with only the two parties' bindings is called attested\.$/, "この領収書には2つのバインディングがあります：$1と$2で、証人はいません。2人の当事者のバインディングだけのクロッシングはattestedと呼ばれます。"],
+      [/^(.+)'s copy$/, "$1のコピー"],
+      [/^Party A: (.+)$/, "当事者A：$1"],
+      [/^Party B: (.+)$/, "当事者B：$1"],
+      [/^Witness: (.+)$/, "証人：$1"],
+      [/^The first field that differs is (.+)\. Every field before it in the format's order agrees\.$/, "最初に異なるフィールドは$1です。フォーマットの順番でそれより前のフィールドはすべて一致します。"]
+    ]
+  }
+};
+</script>
+<script src="/i18n.js?v=5"></script>
+  <script src="/kv-build.js?v=1"></script>
+</body>
+</html>

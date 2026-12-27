@@ -1,0 +1,52 @@
+{
+ "page": "companion-4-0-the-matter",
+ "title": "The Matter: A Question With an Address — StegLearn",
+ "form": "lesson",
+ "languages": [
+  "en"
+ ],
+ "strings": [
+  {
+   "en": "The Matter: A Question With an Address"
+  },
+  {
+   "en": "A StegVerse lesson, from the State Transitions Companion — Chapter Four: The Boundaries of the Record, §4.0"
+  },
+  {
+   "en": "The chamber chain is a chain kept as the record of a standing body, whose entries are openings, positions, determinations, and conversion entries. The Chamber is not a process and keeps no state apart from the chain: everything the Chamber knows is the fold of the chain under its named step rule, and a component that reports the Chamber's knowledge from a maintained store is reporting a claim about the chain, graded as a claim, until folded from the chain itself. A matter is a named question standing on the chamber chain. It is brought into being by an opening entry whose body carries a matter identifier, the question stated in terms precise enough to be settled, and the opener's identity. The record of the matter is the subsequence of the chain consisting of the entries that cite it: its opening, its positions, its determinations, and its conversion entries, in chain order. The record of a matter is a function of the chain and the identifier alone: any reader holding the chain extracts the same subsequence, because citation is a field of the entries and extraction is a fold."
+  },
+  {
+   "en": "Ingress is unconditional, and governance is after input. Any party may open a matter and any party may file on one: opening and filing are inputs, and input is never the governed step; governance binds what an entry can do once it stands. A question posed by any lane is therefore directed to the Chamber, not carried to a person: in the mathematics, the matter's address is an identifier in the chain, not a session, a seat, or a human's attention. Sessions end; the identifier does not. And the matter is not its opener — but the opening entry names its opener, and the opener's identity stays on the matter permanently, because the determination chapter's first bar needs it: whether a party is the author of a matter is a decidable question about the matter's record, read off the opening entry, never a matter of recollection. Authorship in this chapter is a field, not a memory."
+  },
+  {
+   "en": "The act"
+  },
+  {
+   "en": "Extract the record of each matter in the exhibit from the chain, by citation. State each matter's state at the chain's head, and name the entries that decide it."
+  },
+  {
+   "en": "A chamber chain of five entries:\nseq 0 | prev null | hash 9b6d0bbb8c8a52c517640760a139cdf23f5aa0b639162ce481f784ac98d152d5 | {\"aspect\":\"OPENING\",\"body\":\"the question of M-1, stated in terms precise enough to be settled\",\"cost\":0,\"from\":null,\"to\":\"M-1\"} | ALLOW\nseq 1 | prev 9b6d0bbb8c8a52c517640760a139cdf23f5aa0b639162ce481f784ac98d152d5 | hash 0d943fd61048b527bd4545c48269514af481d520f1dd3e3b2852af0ec6e948ed | {\"aspect\":\"OPENING\",\"body\":\"the question of M-2\",\"cost\":0,\"from\":null,\"to\":\"M-2\"} | ALLOW\nseq 2 | prev 0d943fd61048b527bd4545c48269514af481d520f1dd3e3b2852af0ec6e948ed | hash a33baab2f362af3ce9d3f6401319c448a39e3f03dee1ef5781de46923ae30ab3 | {\"aspect\":\"POSITION\",\"body\":\"a position on M-1\",\"cost\":0,\"from\":null,\"to\":\"M-1\"} | ALLOW\nseq 3 | prev a33baab2f362af3ce9d3f6401319c448a39e3f03dee1ef5781de46923ae30ab3 | hash fc0d37de81701bf87439d533e2d8c069aa238f84bb2c19a1702edb904e961cd6 | {\"aspect\":\"POSITION\",\"body\":\"a second position on M-1\",\"cost\":0,\"from\":null,\"to\":\"M-1\"} | ALLOW\nseq 4 | prev fc0d37de81701bf87439d533e2d8c069aa238f84bb2c19a1702edb904e961cd6 | hash 398d05b96a40b77aa8225249a488afb5cb19ebe47bd803963906f83985da4d32 | {\"aspect\":\"DETERMINATION\",\"body\":\"a determination on M-2\",\"cost\":0,\"from\":null,\"to\":\"M-2\"} | ALLOW\n\nThe record of a matter is the subsequence of the chain consisting of the entries that cite it. R(M-1) = entries at indices [0, 2, 3]. R(M-2) = entries at indices [1, 4]. Any reader holding the chain extracts the same subsequences, because citation is a field of the entries and extraction is a fold.\n\nState, at the chain's head: M-1 stands OPEN — positions stand on it and no determination does. M-2 stands DETERMINED — a determination entry stands in its record. The Chamber keeps no state apart from the chain: everything it knows is the fold of this chain under its named step rule."
+  },
+  {
+   "en": "The extraction is the lesson's quiet point. Nothing in the exhibit was retrieved from a docket, a dashboard, or anyone's memory of the matters: the two subsequences were computed from the chain by one rule, citation, and any reader performing it gets the same two subsequences, because there is nothing else to get. That is what it means for a question to have an address. The question does not live in the session where it was asked, or in the attention of whoever was asked it; it lives at an identifier in a chain, where it can be found, folded, and answered by whoever comes, whenever they come."
+  },
+  {
+   "en": "Assessment"
+  },
+  {
+   "en": "1. What is a matter, and what three things does its opening entry carry? 2. Define the record of a matter, and give R(M-1) and R(M-2) as index lists. 3. Why is authorship in this chapter a field and not a memory, and which later construction depends on it? 4. A component reports the Chamber's knowledge from its own maintained store. What grade does the report carry, and what would make it derived?"
+  },
+  {
+   "en": "What it proves, and what it does not prove"
+  },
+  {
+   "en": "What it proves: a matter is an addressable object on a chain — its record is an extraction any reader performs identically, and its state is a fold, not a recollection. What it does not prove: that the chamber chain presented is the chamber chain there is (OPEN-4 at the chamber's inputs), or that filings existing on other surfaces are visible to the fold before they are carried into the chain (OPEN-5, spent at the chamber's door)."
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50."
+  },
+  {
+   "en": "Return to the table of contents"
+  }
+ ]
+}

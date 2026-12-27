@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The State of a Matter Is a Fold — StegLearn</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1a1a1a; --dim: #5a5a5a; --line: #c9c9c9; --bg: #ffffff; --card: #f4f4f2; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ececec; --dim: #a8a8a8; --line: #3d3d3d; --bg: #161616; --card: #202020; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px 48px; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 24px 0 6px; }
+  p { margin: 0 0 14px; }
+  .byline { color: var(--dim); font-size: 16px; margin-bottom: 18px; }
+  .note { color: var(--dim); font-size: 15px; }
+  .exhibit { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; white-space: pre-line; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>The State of a Matter Is a Fold</h1>
+  <p class="byline">A StegVerse lesson, from the State Transitions Companion — Chapter Four: The Boundaries of the Record, §4.2</p>
+  <p>The governing determination of a matter, where one stands, is the determination entry of greatest index in its record. The state of the matter is OPEN if no determination entry stands in its record, and otherwise DETERMINED with the governing determination's verdict and determiner. A determination whose verdict holds the matter open under named conditions yields a determined state with that holding stated in the verdict: the matter is settled at the grade of not being settleable on the present record, which is a settlement, not an absence of one. Supersession is by entry only: a later determination replaces the governing one by standing after it, and the earlier determination remains in the record as provenance. And, under the condition the amendment adds to this definition, the fold's scan admits a later entry as governing only under the citation discipline: a determination entry standing after a governing determination governs only if its body cites the determination it supersedes and states its grounds for superseding it. An entry that does neither is not a determination entry for this fold, whatever its body claims: it reclassifies as a position of its author, and the earlier determination continues to govern. The state is graded as what it is: a function of the record and the named rule and the depth at which the fold is performed, governing as filed, pending replay.</p>
+  <p>Matter state is a function of the record: for a fixed chamber chain and step rule, any two evaluations agree — the same OPEN, or the same governing determination with the same verdict and determiner. There is no other input: no clock, no session, no reader's memory of the matter. It follows that an open matter cannot evaporate. A matter standing OPEN at some prefix stands OPEN at every later prefix at which no determination entry citing it has been appended, and the set of open matters at any point is exactly the opened matters minus the matters with a governing determination, both sets folds over the chain at that point. A matter can leave the open set in exactly one way: by a determination entry, receipted, at an address. Its disappearance without such an entry would require the removal or alteration of its opening entry, which the head binds and alteration detection prices. The ordinary fate of an unanswered question, evaporation without trace, is in this construction an operation the record does not contain: there is no transition that deletes a matter, and the state that reports it open is recomputed from the chain at every query, so its openness does not depend on anyone remembering to keep it open.</p>
+  <h2>The act</h2>
+  <p>Fold the record of M-1 in the exhibit prefix by prefix, applying the supersession condition. State the matter's state after each entry, and name the entry at which the governing determination changes.</p>
+  <p class="exhibit">The record of M-1, folded prefix by prefix. A determination entry standing after a governing determination governs only if its body cites the determination it supersedes and states its grounds; an entry that does neither reclassifies as a position of its author, and the earlier determination continues to govern.
+
+after entry open (opening): state(M-1) = OPEN
+after entry p1 (position): state(M-1) = OPEN
+after entry d1 (determination): state(M-1) = DETERMINED(STANDS, Party Q)
+after entry d2bad (determination): state(M-1) = DETERMINED(STANDS, Party Q)
+after entry d2 (determination): state(M-1) = DETERMINED(DOES_NOT_STAND, Party R)
+
+The entry d2bad claims the determination form and a new verdict, and cites nothing and states no grounds: the fold passes it as a position, and d1 governs through it. The entry d2 cites d1 and states its grounds, and governs from its index. The earlier determination remains in the record as provenance, readable by any reader who wants the history of the settlement and not only its head.
+
+A second matter, M-2, stands opened with positions only: it stands OPEN at every prefix, and can leave the open set in exactly one way — by a determination entry, receipted, at an address.</p>
+  <p>The d2bad entry is the amendment's whole point in one line of the fold. It has the determination form, a verdict, and a determiner, and under the pre-amendment scan — greatest index governs — it would have silently replaced d1, and the settlement of M-1 would have turned on whichever entry happened to be appended last, with no obligation to face the determination it displaced. Under the amended condition, displacement is work: the superseding entry must cite what it supersedes and state its grounds, and an entry that will not do the work does not govern. Notice that the fold, not an overseer, enforces this: every reader folding the record gets d1 governing through d2bad and d2 governing after it, identically, because the scan's rule is part of the fold's definition.</p>
+  <h2>Assessment</h2>
+  <p>1. State the matter-state function, both branches. 2. After d2bad, what governs M-1, and what is d2bad, for the fold? 3. What two things must a superseding determination's body carry, and what happens to the determination it supersedes? 4. State the two ways the text gives for a matter to leave the open set — and which of them the record actually contains.</p>
+  <h2>What it proves, and what it does not prove</h2>
+  <p>What it proves: settlement is a fold value — the same record and rule return the same state for every reader, supersession is disciplined by citation, and an open matter cannot evaporate because no transition in the construction deletes one. What it does not prove: that the governing determination's verdict is correct. Its authority is its recomputability, §4.3's subject; the fold establishes that it governs, as filed, pending replay, and the state a derivation spends must cite the rule and depth it folded at.</p>
+  <p>Learning is open. Validation is the gated act, at the ratified $0.50.</p>
+  <p class="note"><a href="/">Return to the table of contents</a></p>
+</main>
+<script src="/i18n.js?v=5"></script>
+</body>
+</html>

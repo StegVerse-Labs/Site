@@ -1,0 +1,133 @@
+{
+ "page": "crossing-anatomy",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "Anatomy of a Crossing",
+   "mr": "Crossing cha Rachnatmak Abhyas",
+   "es": "Anatomía de un cruce",
+   "fr": "Anatomie d'un croisement",
+   "it": "Anatomia di un attraversamento",
+   "nl": "Anatomie van een crossing",
+   "ja": "クロッシングの構造"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "A crossing is the rail's unit of work, and it issues exactly one pair of receipts for it. The endpoint side records the act: the crossing as presented, the disposition, and the evaluation's result. The counterparty side records the same crossing from the other half of the pair, and it carries the pair anchor, the hash of the endpoint side, so the second half cannot be separated from the first or paired with any other. A pair with one half is not half a proof; it is no proof, and the rail's replay counts a pair's members and reads an unmatched pair as a problem.",
+   "mr": "Crossing mhanje rail che kamache ekak, ani te tyasaathi nemki ekach pavtyanchi jodi dete. Endpoint bajoo kruti nondavate: sadar kelele crossing, disposition, ani mulyankanacha nikal. Counterparty bajoo toch crossing jodichya dusrya ardhyatun nondavate, ani ti pair anchor gheun jate, endpoint bajoocha hash, mhanun dusra ardha bhag pahilya pasun vegla karata yet nahi kinva itar konashi jodta yet nahi. Ek ardha bhag asaleli jodi mhanje ardha purava nahi; to puravach nahi, ani rail chi replay jodichya sadasyanna mojate ani na julleli jodi samasya mhanun vachate.",
+   "es": "Un cruce es la unidad de trabajo del riel, y emite exactamente un par de recibos por él. El lado del endpoint registra el acto: el cruce tal como se presentó, la disposición, y el resultado de la evaluación. El lado de la contraparte registra el mismo cruce desde la otra mitad del par, y lleva el ancla del par, el hash del lado del endpoint, de modo que la segunda mitad no puede separarse de la primera ni emparejarse con ninguna otra. Un par con una sola mitad no es medio prueba; no es prueba alguna, y la reproducción del riel cuenta los miembros de un par y lee un par sin pareja como un problema.",
+   "fr": "Un croisement est l'unité de travail du rail, et il émet exactement une paire de reçus pour lui. Le côté endpoint enregistre l'acte : le croisement tel que présenté, la disposition, et le résultat de l'évaluation. Le côté contrepartie enregistre le même croisement depuis l'autre moitié de la paire, et il porte l'ancre de la paire, le hachage du côté endpoint, de sorte que la deuxième moitié ne peut pas être séparée de la première ni appariée avec aucune autre. Une paire avec une seule moitié n'est pas une demi-preuve ; ce n'est aucune preuve, et la relecture du rail compte les membres d'une paire et lit une paire non appariée comme un problème.",
+   "it": "Un attraversamento è l'unità di lavoro del binario, ed emette esattamente una coppia di ricevute per esso. Il lato endpoint registra l'atto: l'attraversamento come presentato, la disposizione, e il risultato della valutazione. Il lato controparte registra lo stesso attraversamento dall'altra metà della coppia, e porta l'ancora della coppia, l'hash del lato endpoint, così la seconda metà non può essere separata dalla prima né accoppiata con nessun'altra. Una coppia con una sola metà non è mezza prova; non è alcuna prova, e la riproduzione del binario conta i membri di una coppia e legge una coppia senza corrispondenza come un problema.",
+   "nl": "Een crossing is de werkeenheid van de rail, en zij geeft er precies één paar ontvangstbewijzen voor uit. De endpointkant registreert de handeling: de crossing zoals gepresenteerd, de dispositie, en het resultaat van de evaluatie. De tegenpartijkant registreert dezelfde crossing vanuit de andere helft van het paar, en zij draagt het paaranker, de hash van de endpointkant, zodat de tweede helft niet van de eerste kan worden gescheiden of met een andere kan worden gepaard. Een paar met één helft is geen half bewijs; het is geen bewijs, en de replay van de rail telt de leden van een paar en leest een ongepaard paar als een probleem.",
+   "ja": "クロッシングはレールの作業単位であり、それに対して正確に1組の領収書を発行します。エンドポイント側は行為を記録します。提示されたクロッシング、処分、そして評価の結果です。相手方側は、ペアのもう半分から同じクロッシングを記録し、ペアアンカー、すなわちエンドポイント側のハッシュを保持します。そのため、後半を前半から分離したり、他のものとペアにしたりすることはできません。半分だけのペアは半分の証明ではありません。それは証明ではなく、レールのリプレイはペアのメンバーを数え、対になっていないペアを問題として読みます。"
+  },
+  {
+   "en": "The specimen crossing below is real: it is the first railed determination StegLearn issued, on 2026-12-13. The learner's record was recomputed by the node, carried to the rail as a governed evaluation, paid for under the gate of the first lesson, and allowed. The pair stands on the endpoint chain, and the determination stands on both records at once, which is the subject of the validation lessons. Here, only the anatomy matters.",
+   "mr": "Khali dilela namuna crossing khara aahe: to StegLearn ne 2026-12-13 roji dilela pahila railed nirnay aahe. Shikanaryacha record node ne punha mojla, governed mulyankan mhanun rail kade nela, pahilya paathachya gate khali tyasaathi paise dile, ani paravanagi dili. Jodi endpoint chain var ubhi aahe, ani nirnay donhi records var ekach veli ubha aahe, jo validation paathancha vishay aahe. Ithe, fakt rachnach mahatvachi aahe.",
+   "es": "El cruce de muestra siguiente es real: es la primera determinación con riel que StegLearn emitió, el 2026-12-13. El registro del aprendiz fue recomputado por el nodo, llevado al riel como una evaluación gobernada, pagado bajo la puerta de la primera lección, y permitido. El par está en la cadena del endpoint, y la determinación está en ambos registros a la vez, que es el tema de las lecciones de validación. Aquí, solo importa la anatomía.",
+   "fr": "Le croisement spécimen ci-dessous est réel : c'est la première détermination sur rail que StegLearn a émise, le 2026-12-13. L'enregistrement de l'apprenant a été recomputé par le nœud, porté au rail comme une évaluation gouvernée, payé sous la porte de la première leçon, et autorisé. La paire se tient sur la chaîne de l'endpoint, et la détermination se tient sur les deux enregistrements à la fois, ce qui est le sujet des leçons de validation. Ici, seule l'anatomie compte.",
+   "it": "L'attraversamento campione qui sotto è reale: è la prima determinazione su binario che StegLearn ha emesso, il 2026-12-13. Il record dell'apprendista è stato ricalcolato dal nodo, portato al binario come una valutazione governata, pagato sotto la porta della prima lezione, e consentito. La coppia sta sulla catena dell'endpoint, e la determinazione sta su entrambi i record allo stesso tempo, che è il soggetto delle lezioni di validazione. Qui, conta solo l'anatomia.",
+   "nl": "De specimen-crossing hieronder is echt: het is de eerste geraalde bepaling die StegLearn uitgaf, op 2026-12-13. Het record van de leerling werd door de node herberekend, als een bestuurde evaluatie naar de rail gedragen, onder de poort van de eerste les betaald, en toegestaan. Het paar staat op de endpointketen, en de bepaling staat op beide records tegelijk, wat het onderwerp van de validatielessen is. Hier telt alleen de anatomie.",
+   "ja": "以下の標本クロッシングは実在します。それはStegLearnが2026-12-13に発行した最初のレール付き判定です。学習者の記録はノードによって再計算され、統治された評価としてレールに運ばれ、最初のレッスンのゲートの下で支払われ、許可されました。ペアはエンドポイントチェーン上に立ち、判定は両方の記録の上に同時に立っています。それが検証レッスンの主題です。ここでは、構造だけが重要です。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "Verify the pair from its exhibit. Check three agreements between the halves: the pair id, the disposition, and the amount; then check the linkage: the counterparty side's pair anchor is the endpoint side's hash.",
+   "mr": "Jodi tichya exhibit varun padtala. Ardhyanchya darmyan teen karar tapasa: pair id, disposition, ani rakam; mag jodani tapasa: counterparty bajoocha pair anchor mhanje endpoint bajoocha hash.",
+   "es": "Verifica el par desde su exhibición. Comprueba tres acuerdos entre las mitades: el id del par, la disposición, y el monto; luego comprueba el enlace: el ancla del par del lado de la contraparte es el hash del lado del endpoint.",
+   "fr": "Vérifiez la paire à partir de son exhibit. Vérifiez trois accords entre les moitiés : l'identifiant de la paire, la disposition, et le montant ; puis vérifiez la liaison : l'ancre de la paire du côté contrepartie est le hachage du côté endpoint.",
+   "it": "Verifica la coppia dal suo exhibit. Controlla tre accordi tra le metà: l'id della coppia, la disposizione, e l'importo; poi controlla il collegamento: l'ancora della coppia del lato controparte è l'hash del lato endpoint.",
+   "nl": "Verifieer het paar vanuit zijn exhibit. Controleer drie overeenkomsten tussen de helften: de paar-id, de dispositie, en het bedrag; controleer dan de koppeling: het paaranker van de tegenpartijkant is de hash van de endpointkant.",
+   "ja": "その展示からペアを検証してください。半分同士の3つの一致を確認してください。ペアid、処分、そして金額です。次に連結を確認してください。相手方側のペアアンカーはエンドポイント側のハッシュです。"
+  },
+  {
+   "en": "PAIR-000307, endpoint side, file entry 883 (stored index 881): kind: RECEIPT_ENDPOINT_SIDE disposition: ALLOW amount: 16,408 micro-USDC hash: 9996a1e0dba0c717… PAIR-000307, counterparty side, file entry 884 (stored index 882): kind: RECEIPT_COUNTERPARTY_SIDE disposition: ALLOW amount: 16,408 micro-USDC pair_anchor: 9996a1e0dba0c717… hash: 07f322c1781f1942…",
+   "mr": "PAIR-000307, endpoint side, file entry 883 (stored index 881): kind: RECEIPT_ENDPOINT_SIDE disposition: ALLOW amount: 16,408 micro-USDC hash: 9996a1e0dba0c717… PAIR-000307, counterparty side, file entry 884 (stored index 882): kind: RECEIPT_COUNTERPARTY_SIDE disposition: ALLOW amount: 16,408 micro-USDC pair_anchor: 9996a1e0dba0c717… hash: 07f322c1781f1942…",
+   "es": "PAIR-000307, endpoint side, file entry 883 (stored index 881): kind: RECEIPT_ENDPOINT_SIDE disposition: ALLOW amount: 16,408 micro-USDC hash: 9996a1e0dba0c717… PAIR-000307, counterparty side, file entry 884 (stored index 882): kind: RECEIPT_COUNTERPARTY_SIDE disposition: ALLOW amount: 16,408 micro-USDC pair_anchor: 9996a1e0dba0c717… hash: 07f322c1781f1942…",
+   "fr": "PAIR-000307, endpoint side, file entry 883 (stored index 881): kind: RECEIPT_ENDPOINT_SIDE disposition: ALLOW amount: 16,408 micro-USDC hash: 9996a1e0dba0c717… PAIR-000307, counterparty side, file entry 884 (stored index 882): kind: RECEIPT_COUNTERPARTY_SIDE disposition: ALLOW amount: 16,408 micro-USDC pair_anchor: 9996a1e0dba0c717… hash: 07f322c1781f1942…",
+   "it": "PAIR-000307, endpoint side, file entry 883 (stored index 881): kind: RECEIPT_ENDPOINT_SIDE disposition: ALLOW amount: 16,408 micro-USDC hash: 9996a1e0dba0c717… PAIR-000307, counterparty side, file entry 884 (stored index 882): kind: RECEIPT_COUNTERPARTY_SIDE disposition: ALLOW amount: 16,408 micro-USDC pair_anchor: 9996a1e0dba0c717… hash: 07f322c1781f1942…",
+   "nl": "PAIR-000307, endpoint side, file entry 883 (stored index 881): kind: RECEIPT_ENDPOINT_SIDE disposition: ALLOW amount: 16,408 micro-USDC hash: 9996a1e0dba0c717… PAIR-000307, counterparty side, file entry 884 (stored index 882): kind: RECEIPT_COUNTERPARTY_SIDE disposition: ALLOW amount: 16,408 micro-USDC pair_anchor: 9996a1e0dba0c717… hash: 07f322c1781f1942…",
+   "ja": "PAIR-000307, endpoint side, file entry 883 (stored index 881): kind: RECEIPT_ENDPOINT_SIDE disposition: ALLOW amount: 16,408 micro-USDC hash: 9996a1e0dba0c717… PAIR-000307, counterparty side, file entry 884 (stored index 882): kind: RECEIPT_COUNTERPARTY_SIDE disposition: ALLOW amount: 16,408 micro-USDC pair_anchor: 9996a1e0dba0c717… hash: 07f322c1781f1942…"
+  },
+  {
+   "en": "The halves agree on all three terms, and the anchor binds the second to the first. Note the stored indices: they stand two behind the file entries. That offset is not an error in this exhibit; it is the subject of the inherited-offset lesson, and the pair stands accounted there.",
+   "mr": "Ardhe bhag tinhi atin var jultatat, ani anchor dusryala pahilyashi bandhte. Sangrahit indices lakshat ghya: te file entries chya don mage ubhe aahet. To offset ya exhibit madhe truti nahi; to inherited-offset paathacha vishay aahe, ani jodi tithe hishebat ubhi aahe.",
+   "es": "Las mitades concuerdan en los tres términos, y el ancla une la segunda a la primera. Nota los índices almacenados: están dos detrás de las entradas del archivo. Ese desplazamiento no es un error en esta exhibición; es el tema de la lección del desplazamiento heredado, y el par está contabilizado allí.",
+   "fr": "Les moitiés concordent sur les trois termes, et l'ancre lie la seconde à la première. Notez les indices stockés : ils se tiennent deux derrière les entrées du fichier. Ce décalage n'est pas une erreur dans cet exhibit ; c'est le sujet de la leçon sur le décalage hérité, et la paire y est comptabilisée.",
+   "it": "Le metà concordano su tutti e tre i termini, e l'ancora lega la seconda alla prima. Nota gli indici memorizzati: stanno due dietro le voci del file. Quell'offset non è un errore in questo exhibit; è il soggetto della lezione sull'offset ereditato, e la coppia vi sta contabilizzata.",
+   "nl": "De helften komen overeen op alle drie de termen, en het anker bindt de tweede aan de eerste. Let op de opgeslagen indices: ze staan twee achter de bestandsinvoeren. Die offset is geen fout in dit exhibit; het is het onderwerp van de les over de geërfde offset, en het paar staat daar verantwoord.",
+   "ja": "半分は3つの条件すべてで一致し、アンカーは後者を前者に結び付けます。格納されたインデックスに注目してください。それらはファイルエントリの2つ後ろに立っています。そのオフセットはこの展示における誤りではありません。それは継承されたオフセットのレッスンの主題であり、ペアはそこで説明されています。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "This lesson's pair is the dual receipt itself. The endpoint holds its side, the counterparty's record holds the other, and the pair anchor is the weld between them. It is the form every integration on this rail takes: two records, two custodians, one act, and a check anyone can perform.",
+   "mr": "Ya paathachi jodi mhanje swataha dual receipt. Endpoint tyachi bajoo thevto, counterparty cha record dusri bajoo thevto, ani pair anchor mhanje tyanchyamadhi welding. Ha to aakar aahe jo ya rail varil pratyek integration gheto: don records, don tabyat thevnare, ek kruti, ani konihi karu shakel ashi tapas.",
+   "es": "El par de esta lección es el propio recibo dual. El endpoint guarda su lado, el registro de la contraparte guarda el otro, y el ancla del par es la soldadura entre ellos. Es la forma que toma cada integración en este riel: dos registros, dos custodios, un acto, y una comprobación que cualquiera puede realizar.",
+   "fr": "La paire de cette leçon est le double reçu lui-même. L'endpoint détient son côté, l'enregistrement de la contrepartie détient l'autre, et l'ancre de la paire est la soudure entre eux. C'est la forme que prend chaque intégration sur ce rail : deux enregistrements, deux dépositaires, un acte, et une vérification que n'importe qui peut effectuer.",
+   "it": "La coppia di questa lezione è la doppia ricevuta stessa. L'endpoint detiene il suo lato, il record della controparte detiene l'altro, e l'ancora della coppia è la saldatura tra loro. È la forma che ogni integrazione su questo binario assume: due record, due custodi, un atto, e una verifica che chiunque può eseguire.",
+   "nl": "Het paar van deze les is het dubbele ontvangstbewijs zelf. Het endpoint houdt zijn kant, het record van de tegenpartij houdt de andere, en het paaranker is de las tussen hen. Het is de vorm die elke integratie op deze rail aanneemt: twee records, twee bewaarders, één handeling, en een controle die iedereen kan uitvoeren.",
+   "ja": "このレッスンのペアは、二重の領収書そのものです。エンドポイントはその側を保持し、相手方の記録はもう一方を保持し、ペアアンカーはその間の溶接です。それは、このレール上のすべての統合が取る形です。2つの記録、2人の保管者、1つの行為、そして誰でも実行できる確認です。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: that one crossing happened, once, with the disposition and amount both halves name. What it does not prove: that the evaluation inside the crossing was right. The pair receipts the act and its disposition under the governing policy; the evaluation's own standing rides on the evidence it was given, which is the next lesson.",
+   "mr": "Te kay siddha karta: ki ek crossing ghadla, ekdach, donhi ardhe bhag nav detat tya disposition ani rakmesah. Te kay siddha karat nahi: ki crossing chya aatil mulyankan barobar hote. Jodi kruti ani tichi disposition shasit policy antargat receipt karte; mulyankanachi swatachi sthiti tila dilelya puravyavar aste, jo pudhcha paath aahe.",
+   "es": "Lo que prueba: que un cruce ocurrió, una vez, con la disposición y el monto que ambas mitades nombran. Lo que no prueba: que la evaluación dentro del cruce fuera correcta. El par recibe el acto y su disposición bajo la política gobernante; la propia posición de la evaluación descansa en la evidencia que se le dio, que es la lección siguiente.",
+   "fr": "Ce qu'elle prouve : qu'un croisement a eu lieu, une fois, avec la disposition et le montant que les deux moitiés nomment. Ce qu'elle ne prouve pas : que l'évaluation à l'intérieur du croisement était juste. La paire reçoit l'acte et sa disposition sous la politique gouvernante ; la position propre de l'évaluation repose sur les preuves qui lui ont été données, ce qui est la leçon suivante.",
+   "it": "Cosa prova: che un attraversamento è avvenuto, una volta, con la disposizione e l'importo che entrambe le metà nominano. Cosa non prova: che la valutazione dentro l'attraversamento fosse giusta. La coppia riceve l'atto e la sua disposizione sotto la politica governante; la posizione propria della valutazione poggia sulle prove che le sono state date, che è la lezione successiva.",
+   "nl": "Wat het bewijst: dat één crossing plaatsvond, één keer, met de dispositie en het bedrag die beide helften noemen. Wat het niet bewijst: dat de evaluatie binnen de crossing juist was. Het paar ontvangt de handeling en haar dispositie onder het besturende beleid; de eigen positie van de evaluatie rust op het bewijs dat haar werd gegeven, wat de volgende les is.",
+   "ja": "証明すること：1つのクロッシングが、両半分が名指す処分と金額をもって、一度だけ起きたこと。証明しないこと：クロッシング内部の評価が正しかったこと。ペアは、統治するポリシーの下で行為とその処分を領収します。評価自身の地位は、それに与えられた証拠の上にあり、それが次のレッスンです。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

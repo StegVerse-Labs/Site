@@ -1,0 +1,52 @@
+{
+ "page": "non-custodial-by-construction",
+ "title": "Non-Custodial by Construction — StegLearn",
+ "form": "lesson",
+ "languages": [
+  "en"
+ ],
+ "strings": [
+  {
+   "en": "Non-Custodial by Construction"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record"
+  },
+  {
+   "en": "Say the ordinary sentences first, so their absence can be heard. Your balance is held with us. Deposits are insured. Withdrawals may take three to five business days. Every one of those sentences describes custody: your property sitting in someone else's hands, as their liability and your hope, available to be lent, frozen, seized, or lost by hands that are not yours, with your remedy being a claim against the holder, graded by the holder's solvency and goodwill. The entire vocabulary of consumer finance is a vocabulary for managing the risks of having handed the thing over. A platform built on the governed crossing cannot speak that vocabulary, because the conditions for it never occur. It takes no deposits, because the package never arrives. It keeps no user balances, because a balance is a sum in custody and there is no custody to sum over. It carries no float, because float is other people's property in transit through its accounts, and nothing transits through its accounts. This is stated on the record as a determination about the construction, rendered at exactly that grade: non-custodial, not as a policy the platform promises to keep, but as a description of what the platform is physically able to hold. Policies are kept or broken by the people who announce them. Constructions constrain the people who operate them, including on their worst day, including after they are acquired, including under orders. The difference between we do not take custody and custody cannot be taken here is the difference between a promise and a shape."
+  },
+  {
+   "en": "What, then, is the number on your screen, the one that looks like a balance? It is a projection: a state derived by replaying your record, from the receipts that concern you. It stands only while it replays MATCH. The projection is a convenience, and it has the standing of a convenience. If the projection and the record ever disagree, the record governs, the projection is wrong, and the disagreement has an address in the segment where the fold first departs. The platform cannot quietly adjust your balance, because it never held one; what it holds is receipts, and receipts are paired, anchored, and replayable by the person they concern. Editing one is not an adjustment. It is a forgery with an address. Leaving is where the construction is tested. In the custodial world, leaving is a withdrawal: you ask for your property back, and the holder's willingness and ability to return it are the substance of the event, which is why withdrawals are the moment custodial failures announce themselves. Here there is nothing to withdraw. A user leaves with their complete record, sufficient to re-derive their entire state anywhere else, under any other roof, without the platform's participation or permission. A platform that can hold your record hostage holds custody under another name, whatever its brochure says. This one cannot, not because it has promised not to, but because hostage-taking requires holding something the hostage needs and cannot reproduce, and everything here reproduces from the record the user already has."
+  },
+  {
+   "en": "The act"
+  },
+  {
+   "en": "Inspect the crossing's full record in the exhibit and list every point at which custody could have been taken, showing from the record that the construction takes it at none. Then read the contrast rendering and state, per sentence, which missing entry makes the sentence unsayable."
+  },
+  {
+   "en": "A CROSSING'S FULL RECORD (the whole of what the platform holds):\n1 | 6f496076d786b66a7dc7070d07c790bae004062fa44219800d0f871861db18a3 | A crossing is presented: a package and its payment terms, from the sender side to the receiver side.\n2 | 3842f4f67d3d71094f856cad58881faba775f947ed764fee07dbdc3efcbba772 | The crossing is judged under the named governance and dispositioned ALLOW.\n3 | e53815185b4ce8ff8184b2cffb4082708a211474b1089dfaef1172ea0d2a706a | The destination act is reached at the receiver side; the payment settles against the destination receipt.\n4 | fce4eb9deddb23a8c37ab55eac9424a9bcb4339225d29efbc2670daacb3f63a8 | The pair closes: each side carries its own side of the receipt, sufficient to re-derive its state without the other side or the platform.\nTerminal: fce4eb9deddb23a8c37ab55eac9424a9bcb4339225d29efbc2670daacb3f63a8\n\nCUSTODY POINTS, READ OFF THE RECORD:\nDeposit (property received into the platform's hands): NO ENTRY OF THIS KIND STANDS.\nBalance (a sum held in custody, to be summed over): NO ENTRY OF THIS KIND STANDS.\nFloat (property in transit through the platform's accounts): NO ENTRY OF THIS KIND STANDS.\nWithdrawal (property returned on request at leaving): NO ENTRY OF THIS KIND STANDS.\n\nTHE SAME MOVEMENT IN CUSTODY VOCABULARY (contrast rendering, built for this lesson):\n\"Your balance is held with us.\" - CANNOT BE SAID OF THE BUILT FORM: no balance entry stands.\n\"Deposits are insured.\" - CANNOT BE SAID OF THE BUILT FORM: no deposit entry stands.\n\"Withdrawals may take three to five business days.\" - CANNOT BE SAID OF THE BUILT FORM: no withdrawal entry stands, because there is nothing to withdraw."
+  },
+  {
+   "en": "The inspection is an absence read, and it is only as strong as the record is complete: the claim is not that custody is unlikely or against policy, but that across the whole record of the crossing, no entry of a custody kind stands. The number a user sees is the fold of the fourth entry's kind, a projection over receipts, and it replays or it is wrong. This is the construction BYO Chain applies directly: a customer keeps custody of their own chain, and what is sold is the graded determination on the rails, never the holding of the thing."
+  },
+  {
+   "en": "Assessment"
+  },
+  {
+   "en": "1. Recompute the record's terminal. 2. Name the four custody points and, for each, the record evidence that custody is not taken there. 3. The screen shows a figure that looks like a balance: what is it, what standing does it have, and what governs if it and the record disagree? 4. A user leaves: state what they carry, what the platform keeps, and why the event is not a withdrawal."
+  },
+  {
+   "en": "What it proves, and what it does not prove"
+  },
+  {
+   "en": "What it proves: for the crossing in the exhibit, non-custodial is a checkable property of the construction: the full record contains no custody act, and every sentence of the custody vocabulary fails against it for a named reason. What it does not prove: the grade of any named platform. That a named platform is non-custodial is a determination, standing while that platform's whole history replays to the restricted form and no custody path outside the record stands; the second half of that condition stands open on the record as its own predicate."
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50."
+  },
+  {
+   "en": "Return to the table of contents"
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Copy That Cannot Carry the Check — StegLearn</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1a1a1a; --dim: #5a5a5a; --line: #c9c9c9; --bg: #ffffff; --card: #f4f4f2; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ececec; --dim: #a8a8a8; --line: #3d3d3d; --bg: #161616; --card: #202020; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px 48px; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 24px 0 6px; }
+  p { margin: 0 0 14px; }
+  .byline { color: var(--dim); font-size: 16px; margin-bottom: 18px; }
+  .note { color: var(--dim); font-size: 15px; }
+  .exhibit { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; white-space: pre-line; overflow-wrap: anywhere; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>The Copy That Cannot Carry the Check</h1>
+  <p class="byline">A StegLearn lesson, from the Failure Series: Detection and Remediation — F-36. The specimen is assessment round 3, finding R3-09, on the public record.</p>
+  <p>A published verification copy is a folder that carries a record and the check that grades it, so that any reader can recompute the record offline — disconnected, asking nothing of the live surface, trusting nothing the publisher says. The recheck folder is such a copy: it publishes the two anchor chains and the verifier that replays them. A copy like this makes a promise, and the promise is precise: everything the check consumes stands inside the copy. If an input the check needs lives only on the live surface, the copy does not carry the check. It carries a pointer to the evidence, which is a different and lesser thing.</p>
+  <p>The specimen: in assessment round 3, finding R3-09, the published recheck folder let a reader recompute the two anchor chains offline, and that part of the check ran to its verdict from the copy alone. But the verifier also consumes the rail exports — the exports of the rails the chains are welded to — and those existed only on the live rail faces. A disconnected reader could run the chain half of the verification and no more; the full verdict the copy invited still needed the live surface. Nothing in the folder was false, and nothing in it announced the gap. The item stands noted-not-cured from round 3: the class is registered, and what this lesson teaches is the detection, and the standing form the remediation takes when it is discharged.</p>
+  <h2>Detection</h2>
+  <p>The detection is an inventory, run from the copy alone, disconnected. First list what the check consumes: read the check itself, not its description, and name every input it reads. Then list what the copy carries. Any input the check names that the copy does not carry is the finding, and it is found by comparison, not by trust. The test is strict about its conditions: the run that detects this failure must not touch the live surface at all, because a run that quietly fetches what the copy lacks will pass, and the copy will look complete. Run the published check from the published copy alone; if the check still needs the live surface, the copy is not evidence.</p>
+  <h2>The act</h2>
+  <p>The exhibit names a miniature verifier and two published folders. The verifier's input manifest names six inputs. Play the disconnected reader: for each folder, state whether the check can run to a verdict from that folder alone, and name exactly which inputs are missing, if any. Then check your answers against the printed results.</p>
+  <p class="exhibit">The verifier's input manifest (inputs.json) names six inputs:
+anchor-chain.jsonl — the anchor chain export
+dcac-chain.jsonl — the DCAC chain export
+rail-ethereum.jsonl — the Ethereum rail export
+rail-polygon.jsonl — the Polygon rail export
+rail-arbitrum.jsonl — the Arbitrum rail export
+rail-bsc.jsonl — the BSC rail export
+
+Published Folder A carries three files:
+inputs.json
+anchor-chain.jsonl
+dcac-chain.jsonl
+
+Published Folder B carries seven files:
+inputs.json
+anchor-chain.jsonl
+dcac-chain.jsonl
+rail-ethereum.jsonl
+rail-polygon.jsonl
+rail-arbitrum.jsonl
+rail-bsc.jsonl
+
+Printed results: Folder A — the check cannot run to a verdict. Four inputs are missing: rail-ethereum.jsonl, rail-polygon.jsonl, rail-arbitrum.jsonl, rail-bsc.jsonl. The two chain exports replay, but the rail half of the verification has nothing to read. Folder B — the check runs to a verdict from the folder alone. Nothing is missing: all six named inputs stand in the copy, beside the manifest that names them.</p>
+  <p>Folder A is the quieter lesson. The copy was not dishonest: everything in it was byte-exact, and the chains in it did recompute. What failed was completeness, measured against the check's own appetite. The folder carried a proper subset of the inputs and presented the same face as the whole set. A subset does not announce itself as a subset; only the inventory tells.</p>
+  <h2>Remediation</h2>
+  <p>The remediation is a standing form, stated here precisely because it is not yet a discharged cure: publish the exports the check consumes, byte-exact, with the copy — every input the verifier names, in the folder, at the same heads the copy claims — so the disconnected reader's run needs nothing live. For the specimen, R3-09 stands noted-not-cured from round 3; the exports the verifier consumes have not been brought into the published folder, and this lesson does not claim they have. Until the remediation is discharged, the honest statement about the copy is the partial one: the two anchor chains verify from it, and the full check does not. A copy's claim is graded by its inventory, and a partial copy is named partial.</p>
+  <h2>Assessment</h2>
+  <p>1. What promise does a published verification copy make? 2. In the specimen, which part of the check could the disconnected reader run, and which part could they not? 3. In the exhibit, which inputs is Folder A missing — name all of them. 4. What is the standing remediation, and what is the honest statement about the copy until it is discharged?</p>
+  <h2>What it proves, and what it does not prove</h2>
+  <p>What it proves: the completeness of a copy is checkable by inventory — list what the check consumes, list what the copy carries, and compare — and no trust in the publisher is needed for that comparison. What it does not prove: that a complete copy is a true copy. Completeness says the check can run; the run's verdict is what grades the contents. A folder can carry every input and still fail the check, and that failure is the check working, not the copy failing to carry it.</p>
+  <p>Learning is open. Validation is the gated act, at the ratified $0.50.</p>
+  <p class="note"><a href="/">Return to the table of contents</a></p>
+</main>
+<script src="/i18n.js?v=5"></script>
+</body>
+</html>

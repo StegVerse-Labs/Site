@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Check That Condemns the Valid Form — StegLearn</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1a1a1a; --dim: #5a5a5a; --line: #c9c9c9; --bg: #ffffff; --card: #f4f4f2; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ececec; --dim: #a8a8a8; --line: #3d3d3d; --bg: #161616; --card: #202020; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px 48px; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 24px 0 6px; }
+  p { margin: 0 0 14px; }
+  .byline { color: var(--dim); font-size: 16px; margin-bottom: 18px; }
+  .note { color: var(--dim); font-size: 15px; }
+  .exhibit { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; white-space: pre-line; overflow-wrap: anywhere; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>The Check That Condemns the Valid Form</h1>
+  <p class="byline">A StegLearn lesson, from the Failure Series: Detection and Remediation — F-29. The specimen is PAIR-000144 on the 8374 endpoint chain, on the public record.</p>
+  <p>A verifier carries two kinds of predicates, and they answer different questions. The linkage predicates ask whether the record is intact: does every entry's hash recompute from what stands before it, and does the recomputation end at the record's stated terminal anchor? The form predicates ask whether each entry is shaped the way the check requires: the fields it names, in the order it names them, in the number it names. Both sets of predicates are the check's own definitions. A record can satisfy every linkage predicate and still be condemned by a form predicate — and when that happens, the failure sits in one of two places: in the data, or in the check's definition of well-formed. Telling those apart is the whole skill of this lesson.</p>
+  <p>The specimen: PAIR-000144, Tim Zlomke's pair on the 8374 endpoint chain, carried two changelog well-formedness problems. No cure pair was permitted to divert them, because the chain's content was undamaged: every entry hash recomputed, and the recomputed terminal anchor matched the stored one. The contributor stood behind his form — it was the form a governed act had deliberately used. The diagnosis (CHAIN_GAP_DIAGNOSIS__01, 2026-12-13) concluded that the mismatch was positional and definitional, not cryptographic: it lived in the check's definition of well-formed, not in the pair. The endpoint chain reached MATCH by a verifier check-form amendment carried into the chain as a RULE_CHANGE. Not one byte of the pair was edited.</p>
+  <h2>Detection</h2>
+  <p>The detection is a separation, and it is a reader's act: run the linkage predicates and the form predicates separately, and look at which set fails. When every linkage predicate passes — every hash recomputing, the terminal anchor matching — and exactly one form predicate fails, against a form a governed act deliberately used, suspect the check before you suspect the data. The data's integrity is proved by recomputation, which no one's say-so can substitute for. If the data verifies and only the shape offends, the defect is in the check's definition, and it is the check that must move. The second specimen makes the same point from inside the writer: the anchor writer's twin-close digest form was refused by the writer's own continuity rule, and the cure was twin-close schema v2.1 — the rule moved; the closes already filed did not.</p>
+  <h2>The act</h2>
+  <p>The exhibit is a miniature of the specimen. An entry is one line of text, and its hash is the SHA-256 of its text. The contributor's changelog line carries two fields, rule and date. The check's required form demands three fields, in the order authority, rule, date. Do three things, in order: recompute the entry's hash from its text and compare it with the printed hash; apply the check's form predicate to the entry; then name the verdict — data at fault, or check at fault — and state what the rule change must carry. Check your work against the printed results.</p>
+  <p class="exhibit">The contributor's changelog entry (two fields: rule, date):
+rule=every rule change is carried into the chain as a changelog receipt; date=2026-12-09
+
+Its printed hash (the SHA-256 of the line above):
+912d4b204352bf39d013af045a0c30aeeda65d32c3f081170464712364d54f6e
+
+The check's required form: three fields, in the order authority, rule, date.
+
+Printed results: the hash recomputes exactly — the data is intact. The form predicate fails: the authority field is absent, so the entry is condemned as not well-formed. Verdict: data intact, check at fault. The rule change must carry the amended definition of well-formed — accepting the two-field changelog form — into the chain as a RULE_CHANGE entry, and it must leave the entry's bytes exactly as filed.</p>
+  <p>The temptation in the exhibit is to repair the entry: add the missing field, and the check passes. Resist it, and see why. The entry is a contributor's filed act; editing it would rewrite what he filed and contradict him, and the edited entry's hash would no longer be the hash that stands in the chain — the repair would break the linkage it claimed to serve. When the data verifies and the form offends, the data is not the thing that is wrong.</p>
+  <h2>Remediation</h2>
+  <p>The remediation is a rule change, and it stands on the record in two specimens. On the endpoint chain, the cure was a verifier check-form amendment carried into the chain as a RULE_CHANGE: the chain's own history now shows which definition of well-formed governs, from which entry, and the pair it condemned stands byte-identical. At the anchor writer, the cure was twin-close schema v2.1, under which a close names its own chain's previous close entry hash: again the rule moved, by a named and dated amendment, and no filed close was rewritten. The rule of the remediation has three clauses. Never edit the data to fit the check. Amend the check by a rule change carried on the record, so any reader can see which form governs and when it began to. And never loosen the check off the record: a checker quietly patched in place leaves the next reader unable to tell whether the data passed the old form or the new one, and the verdict becomes a claim about the checker's current mood instead of a fact about the record.</p>
+  <h2>Assessment</h2>
+  <p>1. A verifier carries two kinds of predicates: name them, and state which kind condemned PAIR-000144. 2. What evidence showed the endpoint chain's content was undamaged? 3. In the exhibit, does the entry's hash recompute, and does the entry pass the check's form predicate? Name the verdict. 4. The rule change must carry two things: the amended definition, and what guarantee about the data?</p>
+  <h2>What it proves, and what it does not prove</h2>
+  <p>What it proves: a form mismatch can be localized. Recompute the data independently of the form predicates; if the data verifies whole while one form predicate fails against a deliberately used form, the defect can be assigned to the check, and the check can be amended on the record with the data left byte-identical. What it does not prove: that every refused form is valid. A genuinely malformed entry — one whose hash does not recompute, or whose substance is missing — is still refused under the amended check, and must be. Amending a form is not loosening it; it is correcting which forms the check accepts, in the open, where the amendment itself can be checked.</p>
+  <p>Learning is open. Validation is the gated act, at the ratified $0.50.</p>
+  <p class="note"><a href="/">Return to the table of contents</a></p>
+</main>
+<script src="/i18n.js?v=5"></script>
+</body>
+</html>

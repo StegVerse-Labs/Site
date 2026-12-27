@@ -1,0 +1,133 @@
+{
+ "page": "anchor-service",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "The Anchor Service",
+   "mr": "Anchor Service",
+   "es": "El servicio de anclaje",
+   "fr": "Le service d'ancrage",
+   "it": "Il servizio di ancoraggio",
+   "nl": "De ankerdienst",
+   "ja": "アンカーサービス"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "The anchor service takes the terminal hash of a record, a chain, a piece of work, and places it as an anchor on the public anchor chain. From that moment the anchored thing has a standing outside itself: anyone can recompute the record and compare it against the anchor, and the comparison does not depend on trusting the person who placed it.",
+   "mr": "Anchor service ekhadya record cha, chain cha, kamachya tukdya cha shevatcha hash ghete ani to sarvajanik anchor chain var anchor mhanun thevate. Tya kshanapasun anchor kelelya goshtila tichya swatah chya baher ek sthan aste: konihi record punha mojun tyachi anchor sobat tulana karu shakto, ani ti tulana thevnarya vyaktivar vishwas thevnyavar avalambun naste.",
+   "es": "El servicio de anclaje toma el hash terminal de un registro, una cadena, una pieza de trabajo, y lo coloca como un ancla en la cadena de anclaje pública. Desde ese momento, la cosa anclada tiene una posición fuera de sí misma: cualquiera puede recomputar el registro y compararlo con el ancla, y la comparación no depende de confiar en la persona que lo colocó.",
+   "fr": "Le service d'ancrage prend le hachage terminal d'un enregistrement, d'une chaîne, d'un morceau de travail, et le place comme une ancre sur la chaîne d'ancrage publique. À partir de ce moment, la chose ancrée a une position en dehors d'elle-même : n'importe qui peut recomputer l'enregistrement et le comparer à l'ancre, et la comparaison ne dépend pas de la confiance envers la personne qui l'a placée.",
+   "it": "Il servizio di ancoraggio prende l'hash terminale di un record, di una catena, di un pezzo di lavoro, e lo posiziona come un'ancora sulla catena di ancoraggio pubblica. Da quel momento la cosa ancorata ha una posizione fuori di sé: chiunque può ricalcolare il record e confrontarlo con l'ancora, e il confronto non dipende dal fidarsi della persona che l'ha posizionata.",
+   "nl": "De ankerdienst neemt de terminale hash van een record, een keten, een stuk werk, en plaatst die als een anker op de publieke ankerketen. Vanaf dat moment heeft het verankerde ding een positie buiten zichzelf: iedereen kan het record herberekenen en het vergelijken met het anker, en de vergelijking hangt er niet van af dat men de persoon vertrouwt die het plaatste.",
+   "ja": "アンカーサービスは、記録、チェーン、作業の終端ハッシュを取り、それを公開アンカーチェーン上にアンカーとして配置します。その瞬間から、アンカーされたものは自身の外側に位置を持ちます。誰でも記録を再計算してアンカーと比較でき、その比較はそれを配置した人物を信頼することに依存しません。"
+  },
+  {
+   "en": "The service's second half is attribution. Work in this ecosystem is built by many hands, and the anchor chain carries the attribution of every contributor as a receipted pair: who contributed, what the contribution was, and the pair that carries it. An attribution on the chain is not a thank-you. It is a claim standing on a record, checkable by the person it names and by anyone else.",
+   "mr": "Service cha dusra ardha bhag mhanje shrey. Ya ecosystem madhil kaam anek hatani bandhle jate, ani anchor chain pratyek yogdankartyache shrey ek receipt keleli jodi mhanun gheun jate: koni yogdan dile, yogdan kay hote, ani ti gheun janari jodi. Chain varil shrey mhanje dhanyavad nahi. Te record var ubha asalela ek dava aahe, jyala te nav dete tya vyaktikadun ani itar konakadunhi tapasata yete.",
+   "es": "La segunda mitad del servicio es la atribución. El trabajo en este ecosistema lo construyen muchas manos, y la cadena de anclaje lleva la atribución de cada contribuyente como un par con recibo: quién contribuyó, qué fue la contribución, y el par que la lleva. Una atribución en la cadena no es un agradecimiento. Es una afirmación que está sobre un registro, comprobable por la persona que nombra y por cualquier otra.",
+   "fr": "La deuxième moitié du service est l'attribution. Le travail dans cet écosystème est construit par de nombreuses mains, et la chaîne d'ancrage porte l'attribution de chaque contributeur comme une paire reçue : qui a contribué, ce qu'était la contribution, et la paire qui la porte. Une attribution sur la chaîne n'est pas un remerciement. C'est une affirmation qui se tient sur un enregistrement, vérifiable par la personne qu'elle nomme et par n'importe qui d'autre.",
+   "it": "La seconda metà del servizio è l'attribuzione. Il lavoro in questo ecosistema è costruito da molte mani, e la catena di ancoraggio porta l'attribuzione di ogni contributore come una coppia con ricevuta: chi ha contribuito, cosa è stato il contributo, e la coppia che lo porta. Un'attribuzione sulla catena non è un ringraziamento. È un'affermazione che sta su un record, verificabile dalla persona che nomina e da chiunque altro.",
+   "nl": "De tweede helft van de dienst is attributie. Werk in dit ecosysteem wordt door vele handen gebouwd, en de ankerketen draagt de attributie van elke bijdrager als een paar met ontvangstbewijs: wie bijdroeg, wat de bijdrage was, en het paar dat haar draagt. Een attributie op de keten is geen bedankje. Het is een bewering die op een record staat, controleerbaar door de persoon die zij noemt en door iedereen anders.",
+   "ja": "サービスの後半は帰属です。このエコシステムの作業は多くの手によって構築され、アンカーチェーンは各貢献者の帰属を領収書付きのペアとして保持します。誰が貢献したか、貢献が何であったか、そしてそれを保持するペアです。チェーン上の帰属は感謝ではありません。それは記録の上に立つ主張であり、それが指名する人物によっても、他の誰によっても確認できます。"
+  },
+  {
+   "en": "The service stands at a ratified price of $3, a convenience fee over the same anchoring act the payment rail performs inside a full evaluation. The price is not the lesson. The lesson is that anchoring and attribution are one act: the work is fixed in place, and its makers are named on the same record that fixes it.",
+   "mr": "Service $3 chya manjur kimmati var ubhi aahe, toch anchoring act jo payment rail full evaluation chya aat karate tyavaril ek soyiskar shulk. Kimmat mhanje paath nahi. Paath ha aahe ki anchoring ani shrey he ekach kruti aahe: kaam jagevar nishchit hote, ani tyache nirmatye tyach record var nav dilele astat jo te nishchit karto.",
+   "es": "El servicio se sitúa a un precio ratificado de $3, una tarifa de conveniencia sobre el mismo acto de anclaje que el riel de pago realiza dentro de una evaluación completa. El precio no es la lección. La lección es que el anclaje y la atribución son un solo acto: el trabajo se fija en su lugar, y sus creadores son nombrados en el mismo registro que lo fija.",
+   "fr": "Le service se tient à un prix ratifié de $3, des frais de commodité au-dessus du même acte d'ancrage que le rail de paiement effectue à l'intérieur d'une évaluation complète. Le prix n'est pas la leçon. La leçon est que l'ancrage et l'attribution sont un seul acte : le travail est fixé en place, et ses créateurs sont nommés sur le même enregistrement qui le fixe.",
+   "it": "Il servizio sta a un prezzo ratificato di $3, una commissione di convenienza sopra lo stesso atto di ancoraggio che il binario di pagamento esegue dentro una valutazione completa. Il prezzo non è la lezione. La lezione è che l'ancoraggio e l'attribuzione sono un solo atto: il lavoro è fissato al suo posto, e i suoi creatori sono nominati sullo stesso record che lo fissa.",
+   "nl": "De dienst staat tegen een geratificeerde prijs van $3, een gemakstarief boven dezelfde verankeringshandeling die de betaalrail binnen een volledige evaluatie uitvoert. De prijs is niet de les. De les is dat verankering en attributie één handeling zijn: het werk wordt op zijn plaats vastgelegd, en zijn makers worden genoemd op hetzelfde record dat het vastlegt.",
+   "ja": "このサービスは、承認された価格である$3に立っています。これは、支払いレールが完全な評価の中で行うのと同じアンカー行為に対する利便性手数料です。価格はレッスンではありません。レッスンは、アンカーすることと帰属は一つの行為であるということです。作業は所定の位置に固定され、その作成者は、それを固定するのと同じ記録上に名前が記されます。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "Below are three attributions as they stand on the anchor chain. For each one, find the three things an attribution must carry: the contributor's name, the contribution itself, and the pair that receipts it. An attribution missing any one of the three is a mention, not an attribution.",
+   "mr": "Khali teen shrey aahet jee anchor chain var ubhi aahet. Pratyekasathi, shreyane gheun jayalach havya tya teen goshti shodha: yogdankartyache nav, swataha yogdan, ani tyala receipt karnari jodi. Tya teen paiki ekahi nasalela shrey mhanje ullekh, shrey nahi.",
+   "es": "Abajo hay tres atribuciones tal como están en la cadena de anclaje. Para cada una, encuentra las tres cosas que una atribución debe llevar: el nombre del contribuyente, la contribución en sí, y el par que la recibe. Una atribución a la que le falta cualquiera de las tres es una mención, no una atribución.",
+   "fr": "Ci-dessous se trouvent trois attributions telles qu'elles se tiennent sur la chaîne d'ancrage. Pour chacune, trouvez les trois choses qu'une attribution doit porter : le nom du contributeur, la contribution elle-même, et la paire qui la reçoit. Une attribution à laquelle il manque l'une des trois est une mention, pas une attribution.",
+   "it": "Qui sotto ci sono tre attribuzioni così come stanno sulla catena di ancoraggio. Per ciascuna, trova le tre cose che un'attribuzione deve portare: il nome del contributore, il contributo stesso, e la coppia che lo riceve. Un'attribuzione a cui manca una qualsiasi delle tre è una menzione, non un'attribuzione.",
+   "nl": "Hieronder staan drie attributies zoals ze op de ankerketen staan. Vind voor elk de drie dingen die een attributie moet dragen: de naam van de bijdrager, de bijdrage zelf, en het paar dat haar ontvangt. Een attributie waaraan een van de drie ontbreekt, is een vermelding, geen attributie.",
+   "ja": "以下は、アンカーチェーン上に立っている3つの帰属です。それぞれについて、帰属が保持しなければならない3つのものを見つけてください。貢献者の名前、貢献そのもの、そしてそれを領収するペアです。その3つのうち1つでも欠けている帰属は、言及であって帰属ではありません。"
+  },
+  {
+   "en": "PAIR-000250 — Daniel Hatton: the attribution-versus-absorption distinction, adopted as Adoption 02. PAIR-000252 — Amit Thakur: the entry-anchored denominator and cost-as-structure proposals, adopted as Adoption 03. PAIR-000258 — George Linicomn: the anchoring criterion for his team's Intent OS, and the revocation distinction he extended in reply.",
+   "mr": "PAIR-000250 — Daniel Hatton: the attribution-versus-absorption distinction, adopted as Adoption 02. PAIR-000252 — Amit Thakur: the entry-anchored denominator and cost-as-structure proposals, adopted as Adoption 03. PAIR-000258 — George Linicomn: the anchoring criterion for his team's Intent OS, and the revocation distinction he extended in reply.",
+   "es": "PAIR-000250 — Daniel Hatton: the attribution-versus-absorption distinction, adopted as Adoption 02. PAIR-000252 — Amit Thakur: the entry-anchored denominator and cost-as-structure proposals, adopted as Adoption 03. PAIR-000258 — George Linicomn: the anchoring criterion for his team's Intent OS, and the revocation distinction he extended in reply.",
+   "fr": "PAIR-000250 — Daniel Hatton: the attribution-versus-absorption distinction, adopted as Adoption 02. PAIR-000252 — Amit Thakur: the entry-anchored denominator and cost-as-structure proposals, adopted as Adoption 03. PAIR-000258 — George Linicomn: the anchoring criterion for his team's Intent OS, and the revocation distinction he extended in reply.",
+   "it": "PAIR-000250 — Daniel Hatton: the attribution-versus-absorption distinction, adopted as Adoption 02. PAIR-000252 — Amit Thakur: the entry-anchored denominator and cost-as-structure proposals, adopted as Adoption 03. PAIR-000258 — George Linicomn: the anchoring criterion for his team's Intent OS, and the revocation distinction he extended in reply.",
+   "nl": "PAIR-000250 — Daniel Hatton: the attribution-versus-absorption distinction, adopted as Adoption 02. PAIR-000252 — Amit Thakur: the entry-anchored denominator and cost-as-structure proposals, adopted as Adoption 03. PAIR-000258 — George Linicomn: the anchoring criterion for his team's Intent OS, and the revocation distinction he extended in reply.",
+   "ja": "PAIR-000250 — Daniel Hatton: the attribution-versus-absorption distinction, adopted as Adoption 02. PAIR-000252 — Amit Thakur: the entry-anchored denominator and cost-as-structure proposals, adopted as Adoption 03. PAIR-000258 — George Linicomn: the anchoring criterion for his team's Intent OS, and the revocation distinction he extended in reply."
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "At this integration the pair is the contributor's act and the service's anchored attribution. The contributor holds their own record of what they did; the chain holds the attribution naming them. Either half can be checked against the other, and a contribution the chain does not name cannot be claimed from the service's side, just as an attribution the contributor never made cannot be invented from theirs.",
+   "mr": "Ya integration var jodi mhanje yogdankartyachi kruti ani service che anchor kelele shrey. Yogdankartyakade tyani kay kele tyacha swatacha record asto; chain kade tyana nav denare shrey aste. Donhi ardhe bhag ekamekaviruddha tapasata yetat, ani je yogdan chain nav det nahi te service chya bajune davle jau shakat nahi, jasech je shrey yogdankartyane kadhich dile nahi te tyanchya bajune shodhun kadhta yet nahi.",
+   "es": "En esta integración, el par es el acto del contribuyente y la atribución anclada del servicio. El contribuyente conserva su propio registro de lo que hizo; la cadena conserva la atribución que lo nombra. Cada mitad puede verificarse contra la otra, y una contribución que la cadena no nombra no puede reclamarse desde el lado del servicio, del mismo modo que una atribución que el contribuyente nunca hizo no puede inventarse desde el suyo.",
+   "fr": "À cette intégration, la paire est l'acte du contributeur et l'attribution ancrée du service. Le contributeur détient son propre enregistrement de ce qu'il a fait ; la chaîne détient l'attribution qui le nomme. Chaque moitié peut être vérifiée par rapport à l'autre, et une contribution que la chaîne ne nomme pas ne peut pas être réclamée du côté du service, tout comme une attribution que le contributeur n'a jamais faite ne peut pas être inventée du sien.",
+   "it": "A questa integrazione la coppia è l'atto del contributore e l'attribuzione ancorata del servizio. Il contributore detiene il proprio record di ciò che ha fatto; la catena detiene l'attribuzione che lo nomina. Ciascuna metà può essere verificata rispetto all'altra, e un contributo che la catena non nomina non può essere reclamato dal lato del servizio, così come un'attribuzione che il contributore non ha mai fatto non può essere inventata dal suo.",
+   "nl": "Bij deze integratie is het paar de handeling van de bijdrager en de verankerde attributie van de dienst. De bijdrager houdt zijn eigen record van wat hij deed; de keten houdt de attributie die hem noemt. Elke helft kan tegen de andere worden gecontroleerd, en een bijdrage die de keten niet noemt kan niet vanuit de kant van de dienst worden opgeëist, net zoals een attributie die de bijdrager nooit maakte niet vanuit de zijne kan worden verzonnen.",
+   "ja": "この統合では、ペアは貢献者の行為とサービスのアンカーされた帰属です。貢献者は自分が行ったことの自身の記録を保持し、チェーンはその人を指名する帰属を保持します。どちらの半分も他方と照合でき、チェーンが指名しない貢献はサービス側から主張できず、貢献者が決して行わなかった帰属はその人側から作り出すことはできません。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: a record can be fixed at a point in its life, and the people who built it can be named on the same record, in a form a stranger can recompute. What it does not prove: that the anchored work is correct, valuable, or complete. An anchor fixes what a thing was when it was anchored. Grading what it is worth is a different act, on a different record.",
+   "mr": "Te kay siddha karta: ek record tyachya ayushyatil ekha bindu var nishchit kele jau shakate, ani te bandhnare lok tyach record var nav dile jau shaktat, asha swarupat ki ek anolakhi vyakti te punha mojun pahu shakel. Te kay siddha karat nahi: ki anchor kelele kaam barobar, maulyavan kinva purn aahe. Ek anchor ek gosht jevha anchor keli tevha kay hoti te nishchit karate. Tichi kimmat kay aahe yache mulyankan ha vegla act aahe, veglya record var.",
+   "es": "Lo que prueba: un registro puede fijarse en un punto de su vida, y las personas que lo construyeron pueden ser nombradas en el mismo registro, en una forma que un extraño puede recomputar. Lo que no prueba: que el trabajo anclado sea correcto, valioso o completo. Un ancla fija lo que una cosa era cuando fue anclada. Calificar lo que vale es un acto diferente, en un registro diferente.",
+   "fr": "Ce qu'elle prouve : un enregistrement peut être fixé à un point de sa vie, et les personnes qui l'ont construit peuvent être nommées sur le même enregistrement, sous une forme qu'un étranger peut recomputer. Ce qu'elle ne prouve pas : que le travail ancré est correct, précieux ou complet. Une ancre fixe ce qu'une chose était lorsqu'elle a été ancrée. Évaluer ce qu'elle vaut est un acte différent, sur un enregistrement différent.",
+   "it": "Cosa prova: un record può essere fissato in un punto della sua vita, e le persone che l'hanno costruito possono essere nominate sullo stesso record, in una forma che un estraneo può ricalcolare. Cosa non prova: che il lavoro ancorato sia corretto, prezioso o completo. Un'ancora fissa ciò che una cosa era quando è stata ancorata. Valutare quanto vale è un atto diverso, su un record diverso.",
+   "nl": "Wat het bewijst: een record kan op een punt in zijn leven worden vastgelegd, en de mensen die het bouwden kunnen op hetzelfde record worden genoemd, in een vorm die een vreemde kan herberekenen. Wat het niet bewijst: dat het verankerde werk correct, waardevol of volledig is. Een anker legt vast wat een ding was toen het werd verankerd. Beoordelen wat het waard is, is een andere handeling, op een ander record.",
+   "ja": "証明すること：記録はその生涯のある時点で固定でき、それを構築した人々は、見知らぬ人が再計算できる形式で、同じ記録上に名前を記すことができます。証明しないこと：アンカーされた作業が正しい、価値がある、または完全であること。アンカーは、あるものがアンカーされたときに何であったかを固定します。その価値を評価することは別の行為であり、別の記録の上にあります。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

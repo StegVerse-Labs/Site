@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Pin That Binds the Wrong Object — StegLearn</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1a1a1a; --dim: #5a5a5a; --line: #c9c9c9; --bg: #ffffff; --card: #f4f4f2; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ececec; --dim: #a8a8a8; --line: #3d3d3d; --bg: #161616; --card: #202020; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px 48px; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 24px 0 6px; }
+  p { margin: 0 0 14px; }
+  .byline { color: var(--dim); font-size: 16px; margin-bottom: 18px; }
+  .note { color: var(--dim); font-size: 15px; }
+  .exhibit { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; white-space: pre-line; overflow-wrap: anywhere; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>The Pin That Binds the Wrong Object</h1>
+  <p class="byline">A StegLearn lesson, from the Failure Series: Detection and Remediation — F-32. The specimens are the genesis welds at anchor chain entries 296–300, and their correction at entry 331, on the public record.</p>
+  <p>A weld binds one chain into another. The weld entry names a chain and pins a hash: the genesis hash of the chain it names, the hash of that chain's first entry. The pin is what lets a reader start from the weld, recompute the named chain from its first entry, and know that the chain standing under that name is the chain the weld meant. A pin is a claim about a named thing: this value is that chain's genesis. Like every hash field, it has a form — 64 lowercase hexadecimal characters — and the form can be checked without knowing anything about the chain. The claim cannot.</p>
+  <p>The specimen: the genesis welds at anchor chain 296–300, with their twins at DCAC 5–9, pinned the genesis terminals of the rails harness service chain — real hashes, of a real chain — as if they were the genesis hashes of the chains the welds named. Every form check passed: each pinned value was 64 lowercase hex characters, and each one genuinely was the terminal hash of the harness chain. The values were not malformed, not truncated, not invented. They were true hashes of the wrong chain. Cure round 2 found it (finding R2-04); the correction stands at anchor chain 331, with its twin at DCAC 35, and the correction document is published on the recheck face.</p>
+  <h2>Detection</h2>
+  <p>The detection is recomputation against the named object, and it is a reader's act: take the chain the weld names, recompute its genesis hash from its own first entry — each entry's hash is the SHA-256 of the previous entry's hash, a newline, and the entry's text, and the first entry's previous hash is 64 zeros — and compare the result with the pin. A pin cannot be verified against itself, and it cannot be verified against the chain it happens to match; the harness chain would confirm these pins gladly. It can only be verified against the thing it names. The lesson generalizes: any filed value that claims to be a property of a named object — its genesis, its head, its manifest — is verified by deriving that property from the object itself, never by the value's form, and never by finding some other object the value fits.</p>
+  <h2>The act</h2>
+  <p>Recompute both chains in the exhibit from the genesis link of 64 zeros, entry by entry, under the rule stated above. Name each chain's genesis hash and terminal. Then name which computed value the weld's pin equals, and the verdict. Check your results against the printed results.</p>
+  <p class="exhibit">Chain N — the named chain (rail-a):
+entry 1 text: rail-a genesis: the rail chain opens and receipts its first crossing
+entry 2 text: rail-a entry 2: the first receipt-rung crossing settles
+
+Chain H — the harness chain:
+entry 1 text: harness genesis: the rails harness service chain opens
+entry 2 text: harness entry 2: the harness records the rail state at its terminal
+
+The weld entry, as filed:
+GENESIS WELD — chain named: rail-a — genesis hash pinned:
+7049d81f592a88f981ade7b7c05faaee6d2c977164c52cea81346e9479e8e6c9
+
+Printed results: Chain N genesis hash: 5198b8ab52af1b4af7ae629dc5f1ef0728472641a373d27ea83cf0a58e524089. Chain N terminal: 4a9c5cc89ea3e152ab32a23a878a6a07e357d16ec5affd2946f683f988f22daa. Chain H genesis hash: 996e5b8822b3092a628a63aac02b6e1e5439fa47bc297bf3f6b952d4c2b26db2. Chain H terminal: 7049d81f592a88f981ade7b7c05faaee6d2c977164c52cea81346e9479e8e6c9 — the pinned value, exactly. Verdict: the pin is a genuine hash of the wrong chain. It is Chain H's terminal, and it is neither Chain N's genesis nor Chain N's terminal.</p>
+  <p>The weld's value is the quieter lesson. Checked against the harness chain, it verifies perfectly — it really is that chain's terminal. Checked for form, it passes. It fails only against the one thing it claims to be: the genesis of the chain it names. A check that searches for any object the value fits will always find the harness; a check that derives the value from the named object cannot be fooled.</p>
+  <h2>Remediation</h2>
+  <p>The remediation stands on the record, and the filed welds are never edited. A correction entry (anchor chain 331, with its twin at DCAC 35) binds the true referents — the genesis hashes of the chains the welds named — and names the defect it corrects. The correction document, GENESIS__WELD__CORRECTION__01.md (SHA-256 6b14d9e455b3a247cd4c608f55a851631cc78917b74176384d35707ba17b0765), is published on the recheck face, so any reader can check the correction itself against the chains. And the welds stand re-graded as pins of what they actually pin: the harness service chain's genesis terminals. The record keeps both what was claimed and what was true, and the difference between them is the lesson.</p>
+  <h2>Assessment</h2>
+  <p>1. State, in one sentence, the claim a genesis weld makes. 2. Why did every form check pass over the defective welds? 3. In the exhibit, the pinned value is exactly which hash of which chain — and what is the named chain's true genesis hash? 4. The remediation leaves the filed welds standing: what does the correction entry do instead of editing them, and how are the welds re-graded?</p>
+  <h2>What it proves, and what it does not prove</h2>
+  <p>What it proves: a pin's truth is decidable by any reader who recomputes the named object from its start; a wrong-referent pin is detectable with no trust in whoever filed it, because the named chain itself supplies the value the pin must match. What it does not prove: that a pin matching the genesis makes the named chain sound. The genesis binds the chain's start; the chain must still be replayed, entry by entry, to its terminal before anything standing on it is trusted — and a correct pin says nothing about whether welding that chain was the right act.</p>
+  <p>Learning is open. Validation is the gated act, at the ratified $0.50.</p>
+  <p class="note"><a href="/">Return to the table of contents</a></p>
+</main>
+<script src="/i18n.js?v=5"></script>
+</body>
+</html>

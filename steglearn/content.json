@@ -1,0 +1,115 @@
+{
+ "page": "content",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "Content",
+   "mr": "Samagri",
+   "es": "Contenido",
+   "fr": "Contenu",
+   "it": "Contenuto",
+   "nl": "Inhoud",
+   "ja": "コンテンツ"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "The content capability governs what happens when material enters a KV. Recognition is read from the content, not from its name, its extension, or the wrapper it arrived in. Wrappers dissolve at ingress: what is carried inside is what gets recognized. A file is never called text when it is not, because a mislabeled file poisons every act that trusts the label.",
+   "mr": "Content kshamata jevha sahitya KV madhe pravesh karte tevha kay hote te niyantrit karte. Olakh samagritun vachli jate, tyachya navatun, extension madhun, kinva te jya wrapper madhe ale tyatun nahi. Wrapper praveshavar virghalte: aat je vahile jate tech olakhle jate. File jevha majkoor naste tevha tila kadhihi majkoor mhatle jaat nahi, karan chukiche label asaleli file tya label var vishwas thevnarya pratyek krutila vishari karte.",
+   "es": "La capacidad de contenido gobierna lo que ocurre cuando el material entra en un KV. El reconocimiento se lee del contenido, no de su nombre, su extensión, o el envoltorio en el que llegó. Los envoltorios se disuelven en el ingreso: lo que se lleva dentro es lo que se reconoce. Un archivo nunca se llama texto cuando no lo es, porque un archivo mal etiquetado envenena cada acto que confía en la etiqueta.",
+   "fr": "La capacité de contenu gouverne ce qui se passe lorsque du matériel entre dans un KV. La reconnaissance se lit depuis le contenu, non depuis son nom, son extension, ou l'emballage dans lequel il est arrivé. Les emballages se dissolvent à l'entrée : ce qui est porté à l'intérieur est ce qui est reconnu. Un fichier n'est jamais appelé texte quand il ne l'est pas, parce qu'un fichier mal étiqueté empoisonne chaque acte qui fait confiance à l'étiquette.",
+   "it": "La capacità di contenuto governa ciò che accade quando il materiale entra in un KV. Il riconoscimento si legge dal contenuto, non dal suo nome, dalla sua estensione, o dall'involucro in cui è arrivato. Gli involucri si dissolvono all'ingresso: ciò che è portato dentro è ciò che viene riconosciuto. Un file non viene mai chiamato testo quando non lo è, perché un file etichettato male avvelena ogni atto che si fida dell'etichetta.",
+   "nl": "De inhoudscapaciteit bestuurt wat er gebeurt wanneer materiaal een KV binnenkomt. Herkenning wordt gelezen uit de inhoud, niet uit haar naam, haar extensie, of de verpakking waarin zij aankwam. Verpakkingen lossen op bij binnenkomst: wat erin wordt gedragen, is wat wordt herkend. Een bestand wordt nooit tekst genoemd wanneer het dat niet is, omdat een verkeerd gelabeld bestand elke handeling vergiftigt die op het label vertrouwt.",
+   "ja": "コンテンツ機能は、素材がKVに入るときに何が起こるかを統治します。認識はコンテンツから読み取られ、その名前、拡張子、またはそれが到着したラッパーからは読み取られません。ラッパーは入口で溶けます。中に運ばれるものが認識されるものです。ファイルがテキストでないときにテキストと呼ばれることは決してありません。誤ってラベル付けされたファイルは、そのラベルを信頼するすべての行為を毒するからです。"
+  },
+  {
+   "en": "Where a faithful rebuild of the content exists, one is offered, and only offered, and only where one exists. The capability does not improve content, summarize it into the record, or pretend a rebuild is the original.",
+   "mr": "Jithe samagricha vishwasarh punarbandhani astitvat ahe, tithe ti offer keli jate, ani fakt offer keli jate, ani fakt jithe ti astitvat ahe tithach. Kshamata samagri sudharat nahi, ticha record madhe saransh karat nahi, kinva punarbandhani mool ahe ase bhasavat nahi.",
+   "es": "Donde existe una reconstrucción fiel del contenido, se ofrece una, y solo se ofrece, y solo donde existe una. La capacidad no mejora el contenido, no lo resume en el registro, ni pretende que una reconstrucción sea el original.",
+   "fr": "Là où une reconstruction fidèle du contenu existe, une est offerte, et seulement offerte, et seulement là où une existe. La capacité n'améliore pas le contenu, ne le résume pas dans le registre, et ne prétend pas qu'une reconstruction est l'original.",
+   "it": "Dove esiste una ricostruzione fedele del contenuto, ne viene offerta una, e solo offerta, e solo dove ne esiste una. La capacità non migliora il contenuto, non lo riassume nel registro, e non finge che una ricostruzione sia l'originale.",
+   "nl": "Waar een getrouwe herbouw van de inhoud bestaat, wordt er een aangeboden, en alleen aangeboden, en alleen waar er een bestaat. De capaciteit verbetert de inhoud niet, vat haar niet samen in het record, en doet niet alsof een herbouw het origineel is.",
+   "ja": "コンテンツの忠実な再構築が存在する場所では、それが提供されますが、提供されるだけであり、存在する場所でのみ提供されます。この機能はコンテンツを改善したり、それを記録に要約したり、再構築がオリジナルであるかのように装ったりはしません。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "The exercise feeds the capability wrapped, mislabeled, and binary material and checks the recognitions against the contents themselves, including the cases where the honest answer is that the material is not text and no faithful rebuild exists. The student's check is the refusal cases: they are the capability working, not failing.",
+   "mr": "Ha sarav kshamatela gundallele, chukiche label aslele, ani binary sahitya deto ani olakhi swatah samagrishi tapasto, jyamadhe ashi prakarane samavisht ahet jithe pramanik uttar he ahe ki sahitya majkoor nahi ani konatihi vishwasarh punarbandhani astitvat nahi. Vidyarthyachi tapasani mhanje nakarachi prakarane: ti kshamata kam karat ahe, ayashasvi hot nahi.",
+   "es": "El ejercicio alimenta a la capacidad con material envuelto, mal etiquetado y binario, y comprueba los reconocimientos contra los contenidos mismos, incluidos los casos en que la respuesta honesta es que el material no es texto y no existe ninguna reconstrucción fiel. La comprobación del estudiante son los casos de rechazo: son la capacidad funcionando, no fallando.",
+   "fr": "L'exercice nourrit la capacité avec du matériel emballé, mal étiqueté et binaire, et vérifie les reconnaissances face aux contenus eux-mêmes, y compris les cas où la réponse honnête est que le matériel n'est pas du texte et qu'aucune reconstruction fidèle n'existe. La vérification de l'étudiant, ce sont les cas de refus : c'est la capacité qui fonctionne, pas qui échoue.",
+   "it": "L'esercizio alimenta la capacità con materiale avvolto, etichettato male e binario, e verifica i riconoscimenti a confronto con i contenuti stessi, inclusi i casi in cui la risposta onesta è che il materiale non è testo e non esiste alcuna ricostruzione fedele. La verifica dello studente sono i casi di rifiuto: sono la capacità che funziona, non che fallisce.",
+   "nl": "De oefening voedt de capaciteit met verpakt, verkeerd gelabeld en binair materiaal en controleert de herkenningen tegen de inhoud zelf, inclusief de gevallen waarin het eerlijke antwoord is dat het materiaal geen tekst is en er geen getrouwe herbouw bestaat. De controle van de student zijn de weigeringsgevallen: dat is de capaciteit aan het werk, niet aan het falen.",
+   "ja": "この演習は、ラップされた素材、誤ってラベル付けされた素材、バイナリ素材を機能に与え、認識をコンテンツ自体と照合します。正直な答えが、素材はテキストではなく忠実な再構築は存在しない、という場合も含まれます。学生の確認は拒否のケースです。それは機能が働いているのであって、失敗しているのではありません。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "The pair at this integration is the material as presented and the material as recognized. The presenter holds what they sent; the KV holds what it recognized, with the recognition receipted at ingress. A dispute about what entered the record is settled by the pair, not by either side's memory of the act.",
+   "mr": "Ya integration var jodi mhanje sadar kelele sahitya ani olakhlele sahitya. Sadar karta tyane pathavlele thevto; KV tyane olakhlele thevte, olakhila praveshavar pavati milaleli asate. Record madhe kay pravesh kele yabaddalcha vad jodidware mitavla jato, konatyahi bajuchya krutichya aathvanine nahi.",
+   "es": "El par en esta integración es el material tal como se presentó y el material tal como se reconoció. El presentador guarda lo que envió; el KV guarda lo que reconoció, con el reconocimiento recibado en el ingreso. Una disputa sobre lo que entró en el registro se resuelve por el par, no por la memoria del acto de ninguna de las partes.",
+   "fr": "La paire à cette intégration est le matériel tel qu'il a été présenté et le matériel tel qu'il a été reconnu. Le présentateur conserve ce qu'il a envoyé ; le KV conserve ce qu'il a reconnu, avec la reconnaissance reçue à l'entrée. Un différend sur ce qui est entré dans le registre se règle par la paire, non par la mémoire de l'acte de l'une ou l'autre partie.",
+   "it": "La coppia in questa integrazione è il materiale come presentato e il materiale come riconosciuto. Il presentatore conserva ciò che ha inviato; il KV conserva ciò che ha riconosciuto, con il riconoscimento ricevutato all'ingresso. Una disputa su ciò che è entrato nel registro si risolve con la coppia, non con la memoria dell'atto di una delle due parti.",
+   "nl": "Het paar bij deze integratie is het materiaal zoals gepresenteerd en het materiaal zoals herkend. De presentator bewaart wat hij stuurde; de KV bewaart wat hij herkende, met de herkenning ontvangen bij binnenkomst. Een geschil over wat het record binnenkwam, wordt beslecht door het paar, niet door het geheugen van de handeling van een van beide partijen.",
+   "ja": "この統合におけるペアは、提示された素材と認識された素材です。提示者は自分が送ったものを保持し、KVは認識したものを保持し、認識は入口で領収されます。記録に入ったものについての争いは、このペアによって解決され、どちらの側の行為の記憶によってではありません。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: ingress can be honest about what it received, mechanically, without trusting labels. What it does not prove: that recognized content is true, safe, or useful. Recognition is the floor of custody, not a judgment on the material.",
+   "mr": "Te kay siddha karta: pravesh tyala je milale tyabaddal yantrikpane pramanik asu shakto, label var vishwas na thevta. Te kay siddha karat nahi: olakhleli samagri satya, surakshit, kinva upayukt ahe he. Olakh mhanje tabyacha paya ahe, sahityavaril nirnay nahi.",
+   "es": "Lo que prueba: el ingreso puede ser honesto sobre lo que recibió, mecánicamente, sin confiar en las etiquetas. Lo que no prueba: que el contenido reconocido sea verdadero, seguro o útil. El reconocimiento es el suelo de la custodia, no un juicio sobre el material.",
+   "fr": "Ce qu'elle prouve : l'entrée peut être honnête sur ce qu'elle a reçu, mécaniquement, sans faire confiance aux étiquettes. Ce qu'elle ne prouve pas : que le contenu reconnu soit vrai, sûr ou utile. La reconnaissance est le plancher de la garde, pas un jugement sur le matériel.",
+   "it": "Cosa prova: l'ingresso può essere onesto su ciò che ha ricevuto, meccanicamente, senza fidarsi delle etichette. Cosa non prova: che il contenuto riconosciuto sia vero, sicuro o utile. Il riconoscimento è il pavimento della custodia, non un giudizio sul materiale.",
+   "nl": "Wat het bewijst: binnenkomst kan eerlijk zijn over wat zij ontving, mechanisch, zonder op labels te vertrouwen. Wat het niet bewijst: dat herkende inhoud waar, veilig of nuttig is. Herkenning is de vloer van de bewaring, geen oordeel over het materiaal.",
+   "ja": "証明すること：入口は、ラベルを信頼することなく、機械的に、受け取ったものについて正直であることができます。証明しないこと：認識されたコンテンツが真実である、安全である、または有用であるということ。認識は保管の床であり、素材に対する判断ではありません。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

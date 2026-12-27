@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>States, Transitions, Dispositions — StegLearn</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1a1a1a; --dim: #5a5a5a; --line: #c9c9c9; --bg: #ffffff; --card: #f4f4f2; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ececec; --dim: #a8a8a8; --line: #3d3d3d; --bg: #161616; --card: #202020; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px 48px; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 24px 0 6px; }
+  p { margin: 0 0 14px; }
+  .byline { color: var(--dim); font-size: 16px; margin-bottom: 18px; }
+  .note { color: var(--dim); font-size: 15px; }
+  .exhibit { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; white-space: pre-line; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>States, Transitions, Dispositions</h1>
+  <p class="byline">A StegVerse lesson, from the State Transitions Companion — Chapter One: The Replay Boundary, §1.1</p>
+  <p>A state is an element of a state space: a balance, a door's openness, a name's signedness. The mathematics requires only that states be objects, so that they can be serialized, compared for equality, and digested; equality of states is equality of canonical forms, decidable by byte comparison. A transition is a record with five fields: aspect, from, to, cost, body — what kind of crossing, from where, to where, at what cost, and the aspect-specific content of what crossed, between which parties, under which references.</p>
+  <p>A step rule is a function from a state and a transition to the state the transition produces, or FAIL where the transition is not admissible from that state. The step rule is where governance lives in the mathematics: admissibility, standing, and price are all evaluated inside it, and the chapter proves its results for an arbitrary step rule, uniformly. A governed crossing does not merely produce a state; it issues a disposition, one of six values: ALLOW, NOT_ALLOW, NOT_DENY, DENY, NONCE, FAIL_CLOSED. ALLOW and its negative companions record the standing evaluation's outcome; DENY records refusal with its predicate; NONCE records that nothing crossed, which is itself a state a later transition reads; FAIL_CLOSED records that the crossing could not be evaluated and holds its evidence for the crossing that reopens it. Execution, in the language's terms, is the accumulation of dispositions at crossings.</p>
+  <h2>The act</h2>
+  <p>Evaluate the step rule of the exhibit on each of the four cases, in order, and check the printed results. Name the disposition each case's entry records.</p>
+  <p class="exhibit">The step rule of this exhibit: Step(state, transition) returns the transition's to-state when the transition's from-state is the standing state, its cost does not exceed the standing state, and its to-state is the standing state minus its cost; otherwise FAIL.
+
+Step(10, {"aspect":"MOVE","body":"value crosses to the receiver side","cost":3,"from":10,"to":7}) = 7   (disposition recorded: ALLOW)
+Step(7, {"aspect":"MOVE","body":"value crosses to the receiver side","cost":4,"from":7,"to":3}) = 3   (disposition recorded: ALLOW)
+Step(3, {"aspect":"MOVE","body":"value crosses to the receiver side","cost":5,"from":3,"to":0}) = FAIL   (disposition recorded: DENY)
+Step(3, {"aspect":"HOLD","body":"nothing crosses; the state is read","cost":0,"from":3,"to":3}) = 3   (disposition recorded: NONCE)
+
+The disposition alphabet D = { ALLOW, NOT_ALLOW, NOT_DENY, DENY, NONCE, FAIL_CLOSED }: six values. The fold accumulates dispositions together with states; a record of states without their dispositions would not determine what the record claims.</p>
+  <p>The third case is the one to look at. The transition asks to move 5 out of a standing state of 3, and its stated to-state does not follow from the rule: the step returns FAIL, and no state change stands. The crossing was still receipted, with its disposition, because a record that kept only its successes could not be folded into the truth about its failures. The fourth case shows the other end of the alphabet: nothing crossed, and the record says so, in a value a later transition can read. The alphabet is not decoration on the state machine. It is half of what the fold accumulates.</p>
+  <h2>Assessment</h2>
+  <p>1. State the five fields of a transition. 2. Evaluate case two by hand: what does the step rule return, and which three conditions did it check? 3. Why does case three return FAIL: which conditions fail? 4. How many values does the disposition alphabet carry, and what does NONCE record?</p>
+  <h2>What it proves, and what it does not prove</h2>
+  <p>What it proves: states, transitions, and dispositions are definite objects with a definite evaluation, and the evaluation is a function: the same state and transition under the same rule return the same result for every reader. What it does not prove: that any particular step rule is the right rule, complete over the cases that can arise. That is OPEN-3, and every verdict that does not name its step rule is incomplete for the same reason a verdict that does not name its depth is incomplete.</p>
+  <p>Learning is open. Validation is the gated act, at the ratified $0.50.</p>
+  <p class="note"><a href="/">Return to the table of contents</a></p>
+</main>
+<script src="/i18n.js?v=5"></script>
+</body>
+</html>

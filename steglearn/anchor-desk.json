@@ -1,0 +1,466 @@
+{
+ "page": "anchor-desk",
+ "title": "StegLearn — Lesson 6: The Anchor",
+ "form": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "A hash chain proves a record matches itself. It does not prove the record you are holding is the record that existed at some earlier time, because anyone who rewrites the chain can reseal it and hand you a new terminal hash that checks out. An anchor closes that gap. You take the chain's terminal hash and place it somewhere public, dated, and outside your control. Later, any copy of the record can be checked against what was placed. If the hashes differ, the copy is not the anchored record, no matter how cleanly it replays.",
+   "mr": "Hash chain he dakhavte ki record swatahashi julato. Pan tumchya hatatla record mhanje aadhi ekha veli kharach asalela record ch aahe, he ti dakhavat nahi. Karan chain parat lihnara konihi ti parat seal karun tumhala naveen terminal hash deu shakto, jo tapasla tar barobar ch nighato. Anchor hach gap bharato. Tumhi chain cha terminal hash gheun ekha public thikani thevta, jithe tyachi tarikh rahate ani te thikan tumchya niyantrana baher aste. Nantar, record chi kontihi copy thevalelya hash sobat tapasata yete. Hash vegle asle tar ti copy anchored record nahi, ti kiti hi changlya prakare replay hot aso.",
+   "es": "Una cadena de hashes demuestra que un registro coincide consigo mismo. No demuestra que el registro que tienes en la mano sea el registro que existía en algún momento anterior, porque cualquiera que reescriba la cadena puede volver a sellarla y darte un hash terminal nuevo que supera la comprobación. Un anchor cierra esa brecha. Tomas el hash terminal de la cadena y lo colocas en un lugar público, con fecha y fuera de tu control. Más tarde, cualquier copia del registro puede comprobarse contra lo que se colocó. Si los hashes difieren, la copia no es el registro del anchor, por muy limpiamente que se reproduzca.",
+   "fr": "Une chaîne de hachage prouve qu'un enregistrement correspond à lui-même. Elle ne prouve pas que l'enregistrement que vous tenez est celui qui existait à un moment antérieur, car quiconque réécrit la chaîne peut la resceller et vous remettre un nouveau hash terminal qui passe la vérification. Un anchor comble ce vide. Vous prenez le hash terminal de la chaîne et vous le placez quelque part de public, de daté, et hors de votre contrôle. Plus tard, n'importe quelle copie de l'enregistrement peut être comparée à ce qui a été placé. Si les hashes diffèrent, la copie n'est pas l'enregistrement lié à l'anchor, aussi proprement qu'elle se rejoue.",
+   "it": "Una catena di hash dimostra che un record corrisponde a se stesso. Non dimostra che il record che hai in mano sia il record che esisteva in un momento precedente, perché chiunque riscriva la catena può risigillarla e darti un nuovo hash terminale che supera la verifica. Un anchor chiude questo vuoto. Prendi l'hash terminale della catena e lo metti in un luogo pubblico, datato e fuori dal tuo controllo. In seguito, qualsiasi copia del record può essere confrontata con ciò che è stato messo. Se gli hash differiscono, la copia non è il record dell'anchor, per quanto pulitamente si riproduca.",
+   "nl": "Een hashketen bewijst dat een record met zichzelf overeenkomt. Het bewijst niet dat het record dat je vasthoudt het record is dat op een eerder moment bestond, want iedereen die de keten herschrijft kan hem opnieuw verzegelen en je een nieuwe terminal hash geven die de controle doorstaat. Een anchor dicht dat gat. Je neemt de terminal hash van de keten en plaatst die ergens publiek, gedateerd en buiten je controle. Later kan elke kopie van het record worden vergeleken met wat er is geplaatst. Als de hashes verschillen, is de kopie niet het record van de anchor, hoe schoon de replay ook is.",
+   "ja": "ハッシュチェーンは、レコードがそれ自身と一致することを証明します。しかし、あなたが持っているレコードが、以前のある時点で存在したレコードそのものであることは証明しません。チェーンを書き換えた人は、もう一度封をして、検証に通る新しいターミナルハッシュを渡すことができるからです。anchor はその隙間を埋めます。チェーンのターミナルハッシュを取り、日付が付き、自分の管理の及ばない公共の場所に置きます。後から、レコードのどのコピーも、置かれたものと照合できます。ハッシュが違えば、そのコピーは anchor のレコードではありません。どれだけきれいにリプレイできても同じです。"
+  },
+  {
+   "en": "Everything on this page is computed on your own device. Nothing is uploaded, no account is needed, nothing is stored, and the page makes no external requests. Closing the page clears everything on it.",
+   "mr": "Ya page varchi sagli ganana tumchya swatachya device var hote. Kahich upload hot nahi, account chi garaj nahi, kahich sathavle jat nahi, ani page baher kontihi request pathvat nahi. Page band kele ki tyavarche sagle nighun jate.",
+   "es": "Todo en esta página se calcula en tu propio dispositivo. No se sube nada, no hace falta ninguna cuenta, no se guarda nada y la página no hace ninguna petición externa. Al cerrar la página se borra todo lo que hay en ella.",
+   "fr": "Tout sur cette page est calculé sur votre propre appareil. Rien n'est envoyé, aucun compte n'est nécessaire, rien n'est conservé, et la page ne fait aucune requête externe. Fermer la page efface tout ce qu'elle contient.",
+   "it": "Tutto in questa pagina viene calcolato sul tuo dispositivo. Non viene caricato niente, non serve nessun account, non viene conservato niente e la pagina non fa nessuna richiesta esterna. Chiudendo la pagina si cancella tutto ciò che contiene.",
+   "nl": "Alles op deze pagina wordt berekend op je eigen apparaat. Er wordt niets geüpload, er is geen account nodig, er wordt niets bewaard en de pagina doet geen externe verzoeken. De pagina sluiten wist alles erop.",
+   "ja": "このページの計算はすべて、あなた自身のデバイス上で行われます。何もアップロードされず、アカウントは不要で、何も保存されず、ページは外部へのリクエストを一切しません。ページを閉じると、その上のものはすべて消えます。"
+  },
+  {
+   "en": "The chain recipe (same as Lessons 2 to 4)",
+   "mr": "Chain chi recipe (Lesson 2 te 4 sarkhich)",
+   "es": "La receta de la cadena (la misma de las lecciones 2 a 4)",
+   "fr": "La recette de la chaîne (la même que dans les leçons 2 à 4)",
+   "it": "La ricetta della catena (la stessa delle lezioni da 2 a 4)",
+   "nl": "Het ketenrecept (hetzelfde als in les 2 tot en met 4)",
+   "ja": "チェーンのレシピ（レッスン2から4までと同じ）"
+  },
+  {
+   "en": "Genesis link: 64 zero characters.",
+   "mr": "Genesis link: 64 shunya akshare.",
+   "es": "Genesis link: 64 caracteres cero.",
+   "fr": "Genesis link: 64 caractères zéro.",
+   "it": "Genesis link: 64 caratteri zero.",
+   "nl": "Genesis link: 64 nultekens.",
+   "ja": "Genesis link: 64個のゼロ文字。"
+  },
+  {
+   "en": "Entry hash: SHA-256 of (previous hash + newline + entry text), UTF-8, lowercase hex.",
+   "mr": "Entry hash: (mageel hash + newline + entry text) cha SHA-256, UTF-8, lowercase hex.",
+   "es": "Entry hash: SHA-256 de (previous hash + newline + entry text), UTF-8, lowercase hex.",
+   "fr": "Entry hash: SHA-256 de (previous hash + newline + entry text), UTF-8, lowercase hex.",
+   "it": "Entry hash: SHA-256 di (previous hash + newline + entry text), UTF-8, lowercase hex.",
+   "nl": "Entry hash: SHA-256 van (previous hash + newline + entry text), UTF-8, lowercase hex.",
+   "ja": "Entry hash: (previous hash + newline + entry text) の SHA-256、UTF-8、lowercase hex。"
+  },
+  {
+   "en": "Record format (same as Lessons 3 and 4): the first line is",
+   "mr": "Record format (Lesson 3 ani 4 sarkhach): pahili line ashi aste",
+   "es": "Formato del registro (el mismo de las lecciones 3 y 4): la primera línea es",
+   "fr": "Format de l'enregistrement (le même que dans les leçons 3 et 4): la première ligne est",
+   "it": "Formato del record (lo stesso delle lezioni 3 e 4): la prima riga è",
+   "nl": "Recordformaat (hetzelfde als in les 3 en 4): de eerste regel is",
+   "ja": "レコードの形式（レッスン3と4と同じ）：最初の行は"
+  },
+  {
+   "en": ", then one line per entry:",
+   "mr": ", mag pratyek entry sathi ek line:",
+   "es": ", luego una línea por cada entrada:",
+   "fr": ", puis une ligne par entrée:",
+   "it": ", poi una riga per ogni voce:",
+   "nl": ", daarna één regel per entry:",
+   "ja": "、続いてエントリごとに1行："
+  },
+  {
+   "en": "Part 1",
+   "mr": "Bhag 1",
+   "es": "Parte 1",
+   "fr": "Partie 1",
+   "it": "Parte 1",
+   "nl": "Deel 1",
+   "ja": "パート1"
+  },
+  {
+   "en": "Part 2",
+   "mr": "Bhag 2",
+   "es": "Parte 2",
+   "fr": "Partie 2",
+   "it": "Parte 2",
+   "nl": "Deel 2",
+   "ja": "パート2"
+  },
+  {
+   "en": "Part 3",
+   "mr": "Bhag 3",
+   "es": "Parte 3",
+   "fr": "Partie 3",
+   "it": "Parte 3",
+   "nl": "Deel 3",
+   "ja": "パート3"
+  },
+  {
+   "en": "The placed anchor",
+   "mr": "Thevalela anchor",
+   "es": "El anchor colocado",
+   "fr": "L'anchor placé",
+   "it": "L'anchor messo",
+   "nl": "De geplaatste anchor",
+   "ja": "置かれた anchor"
+  },
+  {
+   "en": "Below is one hash, fixed in advance. In Part 2 you will check records against it. You can leave it as it stands or paste in a different one.",
+   "mr": "Khali ek hash aahe, aadhi pasun fix kelela. Bhag 2 madhe tumhi record yachya sobat tapasal. To aahe tasa thevu shakta, kinva dusra hash paste karu shakta.",
+   "es": "Abajo hay un hash, fijado de antemano. En la Parte 2 comprobarás registros contra él. Puedes dejarlo como está o pegar otro distinto.",
+   "fr": "Ci-dessous se trouve un hash, fixé à l'avance. Dans la partie 2, vous comparerez des enregistrements à celui-ci. Vous pouvez le laisser tel quel ou en coller un autre.",
+   "it": "Qui sotto c'è un hash, fissato in anticipo. Nella Parte 2 confronterai i record con esso. Puoi lasciarlo com'è o incollarne un altro.",
+   "nl": "Hieronder staat één hash, van tevoren vastgelegd. In Deel 2 controleer je records ertegen. Je kunt hem laten staan zoals hij is, of een andere plakken.",
+   "ja": "下にあるのは、あらかじめ固定された1つのハッシュです。パート2では、これとレコードを照合します。そのままにしておいても、別のものを貼り付けても構いません。"
+  },
+  {
+   "en": "One 64 character hash. This field is what Part 2 checks against.",
+   "mr": "Ek 64 aksharancha hash. Bhag 2 chi tapasni yach field sobat hote.",
+   "es": "Un hash de 64 caracteres. Este campo es contra lo que comprueba la Parte 2.",
+   "fr": "Un hash de 64 caractères. C'est par rapport à ce champ que la partie 2 vérifie.",
+   "it": "Un hash di 64 caratteri. Questo campo è quello con cui la Parte 2 confronta.",
+   "nl": "Eén hash van 64 tekens. Dit veld is waar Deel 2 tegen controleert.",
+   "ja": "64文字のハッシュが1つ。このフィールドが、パート2の照合の相手です。"
+  },
+  {
+   "en": "Check a record against the placed anchor",
+   "mr": "Thevalelya anchor sobat record tapasa",
+   "es": "Comprobar un registro contra el anchor colocado",
+   "fr": "Vérifier un enregistrement par rapport à l'anchor placé",
+   "it": "Controllare un record rispetto all'anchor messo",
+   "nl": "Een record controleren tegen de geplaatste anchor",
+   "ja": "置かれた anchor とレコードを照合する"
+  },
+  {
+   "en": "Paste a record, or load one of the two supplied records. Checking does two separate things and reports both: it replays the record against its own stated anchor, and it compares the recomputed terminal hash against the placed anchor above. The two results are kept separate on purpose.",
+   "mr": "Ek record paste kara, kinva dilelya don record paiki ek load kara. Tapasni don veglya goshti karte ani donhi sangte: ti record la tyachya swatachya dilelya anchor sobat replay karte, ani parat kadhlelya terminal hash chi varchya thevalelya anchor sobat tulana karte. He don nikaal muddaam vegle thevle aahet.",
+   "es": "Pega un registro, o carga uno de los dos registros suministrados. La comprobación hace dos cosas por separado y muestra ambas: reproduce el registro contra su propio anchor declarado, y compara el hash terminal recalculado contra el anchor colocado de arriba. Los dos resultados se mantienen separados a propósito.",
+   "fr": "Collez un enregistrement, ou chargez l'un des deux enregistrements fournis. La vérification fait deux choses séparées et rapporte les deux: elle rejoue l'enregistrement par rapport à son propre anchor déclaré, et elle compare le hash terminal recalculé à l'anchor placé ci-dessus. Les deux résultats sont gardés séparés à dessein.",
+   "it": "Incolla un record, o carica uno dei due record forniti. Il controllo fa due cose separate e le riporta entrambe: riproduce il record rispetto al suo anchor dichiarato, e confronta l'hash terminale ricalcolato con l'anchor messo qui sopra. I due risultati sono tenuti separati di proposito.",
+   "nl": "Plak een record, of laad een van de twee meegeleverde records. De controle doet twee aparte dingen en meldt beide: hij speelt het record opnieuw af tegen zijn eigen opgegeven anchor, en hij vergelijkt de opnieuw berekende terminal hash met de geplaatste anchor hierboven. De twee resultaten worden met opzet apart gehouden.",
+   "ja": "レコードを貼り付けるか、用意された2つのレコードのどちらかを読み込んでください。照合は別々の2つのことを行い、両方を報告します。レコードを、それ自身に書かれた anchor に対してリプレイすること、そして、再計算したターミナルハッシュを上の置かれた anchor と比べることです。この2つの結果は、意図的に分けてあります。"
+  },
+  {
+   "en": "Check",
+   "mr": "Tapasa",
+   "es": "Comprobar",
+   "fr": "Vérifier",
+   "it": "Controlla",
+   "nl": "Controleer",
+   "ja": "照合する"
+  },
+  {
+   "en": "Result 1: Replay against the record's own stated anchor",
+   "mr": "Parinam 1: Record chya swatachya dilelya anchor sobat replay",
+   "es": "Resultado 1: Replay contra el anchor declarado del propio registro",
+   "fr": "Résultat 1: Replay par rapport au propre anchor déclaré de l'enregistrement",
+   "it": "Risultato 1: Replay rispetto all'anchor dichiarato del record stesso",
+   "nl": "Resultaat 1: Replay tegen de eigen opgegeven anchor van het record",
+   "ja": "結果1：レコード自身に書かれた anchor に対するリプレイ"
+  },
+  {
+   "en": "Result 2: Against the placed anchor",
+   "mr": "Parinam 2: Thevalelya anchor sobat",
+   "es": "Resultado 2: Contra el anchor colocado",
+   "fr": "Résultat 2: Par rapport à l'anchor placé",
+   "it": "Risultato 2: Rispetto all'anchor messo",
+   "nl": "Resultaat 2: Tegen de geplaatste anchor",
+   "ja": "結果2：置かれた anchor に対して"
+  },
+  {
+   "en": "Recomputed terminal hash",
+   "mr": "Parat kadhlela terminal hash",
+   "es": "Hash terminal recalculado",
+   "fr": "Hash terminal recalculé",
+   "it": "Hash terminale ricalcolato",
+   "nl": "Opnieuw berekende terminal hash",
+   "ja": "再計算したターミナルハッシュ"
+  },
+  {
+   "en": "A record can replay MATCH against its own stated anchor and still not be the anchored record. The stated anchor travels with the record, so whoever hands you the record chooses it. The placed anchor was fixed earlier, somewhere the record's holder does not control.",
+   "mr": "Ek record swatachya dilelya anchor sobat MATCH replay karu shakto, tarihi to anchored record aselach ase nahi. Dilela anchor record sobatach firto, mhanun jo record tumhala deto toch to anchor nivadto. Thevalela anchor yachya aadhi fix kelela hota, ashya thikani jithe record thevnaryache kahich niyantran naste.",
+   "es": "Un registro puede hacer replay con MATCH contra su propio anchor declarado y aun así no ser el registro del anchor. El anchor declarado viaja con el registro, así que quien te lo entrega es quien lo elige. El anchor colocado se fijó antes, en un lugar fuera del control de quien guarda el registro.",
+   "fr": "Un enregistrement peut rejouer MATCH par rapport à son propre anchor déclaré et ne pas être pour autant l'enregistrement de l'anchor. L'anchor déclaré voyage avec l'enregistrement, donc celui qui vous remet l'enregistrement le choisit. L'anchor placé a été fixé plus tôt, quelque part que le détenteur de l'enregistrement ne contrôle pas.",
+   "it": "Un record può riprodursi con MATCH rispetto al suo anchor dichiarato e comunque non essere il record dell'anchor. L'anchor dichiarato viaggia con il record, quindi chi ti consegna il record lo sceglie lui. L'anchor messo è stato fissato prima, in un luogo che chi detiene il record non controlla.",
+   "nl": "Een record kan met MATCH afspelen tegen zijn eigen opgegeven anchor en toch niet het record van de anchor zijn. De opgegeven anchor reist met het record mee, dus wie je het record overhandigt, kiest hem. De geplaatste anchor is eerder vastgelegd, ergens waar de houder van het record geen controle over heeft.",
+   "ja": "レコードは、それ自身に書かれた anchor に対して MATCH とリプレイできても、anchor のレコードであるとは限りません。書かれた anchor はレコードと一緒に移動するので、レコードを渡す人がそれを選びます。置かれた anchor は、それより前に、レコードの持ち主の管理が及ばない場所で固定されました。"
+  },
+  {
+   "en": "Place your own anchor",
+   "mr": "Tumcha swatacha anchor theva",
+   "es": "Coloca tu propio anchor",
+   "fr": "Placez votre propre anchor",
+   "it": "Metti il tuo anchor",
+   "nl": "Plaats je eigen anchor",
+   "ja": "自分の anchor を置く"
+  },
+  {
+   "en": "Paste a chain record of your own, for example one you built in Lesson 2. The page replays it and computes its terminal hash. That hash, on its own, is the anchor statement to publish.",
+   "mr": "Tumcha swatacha ek chain record paste kara, udaharanarth Lesson 2 madhe tumhi banavlela. Page to replay karel ani tyacha terminal hash kadhel. Toch hash, ekta, mhanje publish karayche anchor statement aahe.",
+   "es": "Pega un registro de cadena tuyo, por ejemplo uno que construiste en la Lección 2. La página lo reproduce y calcula su hash terminal. Ese hash, por sí solo, es el anchor statement que hay que publicar.",
+   "fr": "Collez un de vos propres enregistrements de chaîne, par exemple un que vous avez construit dans la leçon 2. La page le rejoue et calcule son hash terminal. Ce hash, à lui seul, est l'anchor statement à publier.",
+   "it": "Incolla un tuo record di catena, per esempio uno che hai costruito nella Lezione 2. La pagina lo riproduce e calcola il suo hash terminale. Quell'hash, da solo, è l'anchor statement da pubblicare.",
+   "nl": "Plak een eigen ketenrecord, bijvoorbeeld een dat je in les 2 hebt gebouwd. De pagina speelt het opnieuw af en berekent zijn terminal hash. Die hash is op zichzelf het anchor statement om te publiceren.",
+   "ja": "自分のチェーンレコードを貼り付けてください。たとえばレッスン2で作ったものなどです。ページはそれをリプレイし、ターミナルハッシュを計算します。そのハッシュ単体が、公開する anchor statement です。"
+  },
+  {
+   "en": "Your record",
+   "mr": "Tumcha record",
+   "es": "Tu registro",
+   "fr": "Votre enregistrement",
+   "it": "Il tuo record",
+   "nl": "Jouw record",
+   "ja": "あなたのレコード"
+  },
+  {
+   "en": "Use the record above",
+   "mr": "Varacha record vapra",
+   "es": "Usar el registro de arriba",
+   "fr": "Utiliser l'enregistrement ci-dessus",
+   "it": "Usa il record qui sopra",
+   "nl": "Gebruik het record hierboven",
+   "ja": "上のレコードを使う"
+  },
+  {
+   "en": "Compute the anchor",
+   "mr": "Anchor kadha",
+   "es": "Calcular el anchor",
+   "fr": "Calculer l'anchor",
+   "it": "Calcola l'anchor",
+   "nl": "Bereken de anchor",
+   "ja": "anchor を計算する"
+  },
+  {
+   "en": "Copy the hash",
+   "mr": "Hash copy kara",
+   "es": "Copiar el hash",
+   "fr": "Copier le hash",
+   "it": "Copia l'hash",
+   "nl": "Kopieer de hash",
+   "ja": "ハッシュをコピーする"
+  },
+  {
+   "en": "Place the hash alone in a public place that carries its own date, a public post is enough. Then write down where it stands and when you placed it. The hash is the whole anchor; nothing else needs to be published.",
+   "mr": "Hash ekta ekha public thikani theva jithe tyachi swatachi tarikh asel; ek public post purese aahe. Mag to kuthe aahe ani tumhi kadhi thevla te lihoon theva. Hash mhanjech sampurna anchor; dusre kahich publish karaychi garaj nahi.",
+   "es": "Coloca el hash solo en un lugar público que lleve su propia fecha; una publicación pública es suficiente. Luego anota dónde está y cuándo lo colocaste. El hash es todo el anchor; no hace falta publicar nada más.",
+   "fr": "Placez le hash seul dans un endroit public qui porte sa propre date; une publication publique suffit. Notez ensuite où il se trouve et quand vous l'avez placé. Le hash est tout l'anchor; rien d'autre n'a besoin d'être publié.",
+   "it": "Metti l'hash da solo in un luogo pubblico che porta la sua data; un post pubblico basta. Poi annota dove si trova e quando l'hai messo. L'hash è tutto l'anchor; non serve pubblicare nient'altro.",
+   "nl": "Plaats de hash alleen op een publieke plek die zijn eigen datum draagt; een publieke post is genoeg. Schrijf daarna op waar hij staat en wanneer je hem hebt geplaatst. De hash is de hele anchor; er hoeft verder niets te worden gepubliceerd.",
+   "ja": "ハッシュだけを、それ自身の日付を持つ公共の場所に置いてください。公開投稿で十分です。それから、それがどこにあり、いつ置いたかを書き留めてください。ハッシュが anchor のすべてです。他に公開するものは何もありません。"
+  },
+  {
+   "en": "Where it stands",
+   "mr": "To kuthe aahe",
+   "es": "Dónde está",
+   "fr": "Où il se trouve",
+   "it": "Dove si trova",
+   "nl": "Waar hij staat",
+   "ja": "置かれている場所"
+  },
+  {
+   "en": "When placed",
+   "mr": "Kadhi thevla",
+   "es": "Cuándo se colocó",
+   "fr": "Quand il a été placé",
+   "it": "Quando è stato messo",
+   "nl": "Wanneer geplaatst",
+   "ja": "置いた日時"
+  },
+  {
+   "en": "For example, the post or page where the hash stands",
+   "mr": "Udaharanarth, ti post kinva page jithe hash aahe",
+   "es": "Por ejemplo, la publicación o la página donde está el hash",
+   "fr": "Par exemple, la publication ou la page où se trouve le hash",
+   "it": "Per esempio, il post o la pagina dove si trova l'hash",
+   "nl": "Bijvoorbeeld de post of pagina waar de hash staat",
+   "ja": "たとえば、ハッシュが置かれている投稿やページ"
+  },
+  {
+   "en": "These two fields are a scratch pad for composing your note. Nothing typed here is stored or sent anywhere.",
+   "mr": "Hi don field mhanje tumchi note lihnyasathi ek scratch pad aahe. Ithe type kelele kahich sathavle jat nahi kinva kuthehi pathavle jat nahi.",
+   "es": "Estos dos campos son un borrador para componer tu nota. Nada de lo que escribas aquí se guarda ni se envía a ningún sitio.",
+   "fr": "Ces deux champs sont un bloc-notes pour composer votre note. Rien de ce qui est tapé ici n'est conservé ni envoyé quelque part.",
+   "it": "Questi due campi sono un blocco per appunti per comporre la tua nota. Niente di ciò che scrivi qui viene conservato o inviato da qualche parte.",
+   "nl": "Deze twee velden zijn een kladblok om je notitie op te stellen. Niets wat hier wordt getypt, wordt ergens bewaard of naartoe gestuurd.",
+   "ja": "この2つのフィールドは、メモを書くための下書き用です。ここに入力したものは、どこにも保存されず、送信されません。"
+  },
+  {
+   "en": "This page cannot date anything. The date bound is only as strong as the place the anchor stands in. An anchor dates a record; it does not bless it.",
+   "mr": "He page kashalihi tarikh deu shakat nahi. Tarikh cha bandh fakt titkach majboot asto jitki majboot ti jaga jithe anchor ubha aahe. Anchor record la tarikh deto; to tyala changle tharvat nahi.",
+   "es": "Esta página no puede fechar nada. La fuerza de la fecha depende por completo del lugar donde está el anchor. Un anchor fecha un registro; no lo bendice.",
+   "fr": "Cette page ne peut rien dater. Le lien de la date n'est aussi fort que l'endroit où se tient l'anchor. Un anchor date un enregistrement; il ne le bénit pas.",
+   "it": "Questa pagina non può datare niente. Il vincolo della data è forte solo quanto il luogo in cui sta l'anchor. Un anchor data un record; non lo benedice.",
+   "nl": "Deze pagina kan niets dateren. De datumverbinding is alleen zo sterk als de plek waar de anchor staat. Een anchor dateert een record; hij zegent het niet.",
+   "ja": "このページは、何ものにも日付を付けることはできません。日付の結びつきは、anchor が置かれている場所の強さまでしか強くありません。anchor はレコードに日付を付けますが、太鼓判を押すわけではありません。"
+  },
+  {
+   "en": "The exercise",
+   "mr": "Sarav",
+   "es": "El ejercicio",
+   "fr": "L'exercice",
+   "it": "L'esercizio",
+   "nl": "De oefening",
+   "ja": "練習"
+  },
+  {
+   "en": "Anchor one of your chains. Write down where the anchor stands and when you placed it. Tomorrow, or any day after, recompute the chain's anchor and compare it against what was placed.",
+   "mr": "Tumchya ekha chain cha anchor theva. Anchor kuthe aahe ani tumhi kadhi thevla te lihoon theva. Udya, kinva tyanantarchya konatyahi divshi, chain cha anchor parat kadha ani thevalelya anchor sobat tyachi tulana kara.",
+   "es": "Coloca el anchor de una de tus cadenas. Anota dónde está el anchor y cuándo lo colocaste. Mañana, o cualquier día después, vuelve a calcular el anchor de la cadena y compáralo con lo que se colocó.",
+   "fr": "Placez l'anchor d'une de vos chaînes. Notez où se trouve l'anchor et quand vous l'avez placé. Demain, ou n'importe quel jour après, recalculez l'anchor de la chaîne et comparez-le à ce qui a été placé.",
+   "it": "Metti l'anchor di una delle tue catene. Annota dove sta l'anchor e quando l'hai messo. Domani, o in qualsiasi giorno successivo, ricalcola l'anchor della catena e confrontalo con ciò che è stato messo.",
+   "nl": "Plaats de anchor van een van je ketens. Schrijf op waar de anchor staat en wanneer je hem hebt geplaatst. Bereken morgen, of op een willekeurige dag daarna, de anchor van de keten opnieuw en vergelijk hem met wat er is geplaatst.",
+   "ja": "自分のチェーンのどれか1つに anchor を置いてください。anchor がどこにあり、いつ置いたかを書き留めてください。明日、またはそれ以降のいつでも、チェーンの anchor を再計算し、置かれたものと比べてください。"
+  },
+  {
+   "en": "1. What does an anchor prove?",
+   "mr": "1. Anchor kay siddha karto?",
+   "es": "1. ¿Qué demuestra un anchor?",
+   "fr": "1. Que prouve un anchor?",
+   "it": "1. Che cosa dimostra un anchor?",
+   "nl": "1. Wat bewijst een anchor?",
+   "ja": "1. anchor は何を証明しますか？"
+  },
+  {
+   "en": "2. What does it NOT prove?",
+   "mr": "2. To kay siddha karat NAHI?",
+   "es": "2. ¿Qué NO demuestra?",
+   "fr": "2. Que ne prouve-t-il PAS?",
+   "it": "2. Che cosa NON dimostra?",
+   "nl": "2. Wat bewijst hij NIET?",
+   "ja": "2. 何を証明しませんか？"
+  },
+  {
+   "en": "Send back: the anchor, where it stands, and your two answers in your own words.",
+   "mr": "Parat pathva: anchor, to kuthe aahe, ani tumchi don uttare tumchya swatachya shabdat.",
+   "es": "Envía de vuelta: el anchor, dónde está, y tus dos respuestas con tus propias palabras.",
+   "fr": "Renvoyez: l'anchor, où il se trouve, et vos deux réponses dans vos propres mots.",
+   "it": "Rimanda indietro: l'anchor, dove si trova, e le tue due risposte con parole tue.",
+   "nl": "Stuur terug: de anchor, waar hij staat, en je twee antwoorden in je eigen woorden.",
+   "ja": "返送するもの：anchor、それが置かれている場所、そして自分の言葉で書いた2つの答え。"
+  },
+  {
+   "en": "StegLearn, Lesson 6 of the hash chain series. Earlier lessons: Hash Check, Chain Builder, Replay Bench, Divergence Finder, Signing Bench.",
+   "mr": "StegLearn, hash chain series cha Lesson 6. Aadhiche lesson: Hash Check, Chain Builder, Replay Bench, Divergence Finder, Signing Bench.",
+   "es": "StegLearn, lección 6 de la serie de la cadena de hashes. Lecciones anteriores: Hash Check, Chain Builder, Replay Bench, Divergence Finder, Signing Bench.",
+   "fr": "StegLearn, leçon 6 de la série sur la chaîne de hachage. Leçons précédentes: Hash Check, Chain Builder, Replay Bench, Divergence Finder, Signing Bench.",
+   "it": "StegLearn, lezione 6 della serie sulla catena di hash. Lezioni precedenti: Hash Check, Chain Builder, Replay Bench, Divergence Finder, Signing Bench.",
+   "nl": "StegLearn, les 6 van de hashketenreeks. Eerdere lessen: Hash Check, Chain Builder, Replay Bench, Divergence Finder, Signing Bench.",
+   "ja": "StegLearn、ハッシュチェーンシリーズのレッスン6。これまでのレッスン：Hash Check、Chain Builder、Replay Bench、Divergence Finder、Signing Bench。"
+  },
+  {
+   "en": "The record field is empty. Paste a record first, or load Record A or Record B.",
+   "mr": "Record field rikame aahe. Adhi ek record paste kara, kinva Record A kinva Record B load kara.",
+   "es": "El campo del registro está vacío. Pega primero un registro, o carga el Record A o el Record B.",
+   "fr": "Le champ de l'enregistrement est vide. Collez d'abord un enregistrement, ou chargez le Record A ou le Record B.",
+   "it": "Il campo del record è vuoto. Prima incolla un record, o carica il Record A o il Record B.",
+   "nl": "Het recordveld is leeg. Plak eerst een record, of laad Record A of Record B.",
+   "ja": "レコードのフィールドが空です。まずレコードを貼り付けるか、Record A か Record B を読み込んでください。"
+  },
+  {
+   "en": "The first line could not be read. A record starts with a line in the form: anchor: <hash>",
+   "mr": "Pahili line vachata ali nahi. Record chi suruvat asha aakarachya line ne hote: anchor: <hash>",
+   "es": "No se pudo leer la primera línea. Un registro empieza con una línea de la forma: anchor: <hash>",
+   "fr": "La première ligne n'a pas pu être lue. Un enregistrement commence par une ligne de la forme: anchor: <hash>",
+   "it": "La prima riga non ha potuto essere letta. Un record inizia con una riga nella forma: anchor: <hash>",
+   "nl": "De eerste regel kon niet worden gelezen. Een record begint met een regel in de vorm: anchor: <hash>",
+   "ja": "最初の行が読み取れませんでした。レコードは次の形式の行から始まります：anchor: <hash>"
+  },
+  {
+   "en": "The record has an anchor line but no entries. A record needs at least one entry line below the anchor.",
+   "mr": "Record madhe anchor line aahe pan ekhi entry nahi. Record la anchor chya khali kiman ek entry line lagte.",
+   "es": "El registro tiene una línea de anchor pero ninguna entrada. Un registro necesita al menos una línea de entrada debajo del anchor.",
+   "fr": "L'enregistrement a une ligne d'anchor mais aucune entrée. Un enregistrement a besoin d'au moins une ligne d'entrée sous l'anchor.",
+   "it": "Il record ha una riga di anchor ma nessuna voce. Un record ha bisogno di almeno una riga di voce sotto l'anchor.",
+   "nl": "Het record heeft een anchorregel maar geen entries. Een record heeft minstens één entryregel onder de anchor nodig.",
+   "ja": "レコードには anchor の行がありますが、エントリがありません。レコードには anchor の下に少なくとも1行のエントリが必要です。"
+  },
+  {
+   "en": "This browser cannot compute SHA-256 here, so no check was run. No verdict was given.",
+   "mr": "Ha browser ithe SHA-256 kadhu shakat nahi, mhanun tapasni zali nahi. Kuthlachi nikal dila gela nahi.",
+   "es": "Este navegador no puede calcular SHA-256 aquí, así que no se hizo ninguna comprobación. No se dio ningún veredicto.",
+   "fr": "Ce navigateur ne peut pas calculer SHA-256 ici, donc aucune vérification n'a été faite. Aucun verdict n'a été donné.",
+   "it": "Questo browser non può calcolare SHA-256 qui, quindi non è stato fatto nessun controllo. Non è stato dato nessun verdetto.",
+   "nl": "Deze browser kan hier geen SHA-256 berekenen, dus er is geen controle uitgevoerd. Er is geen oordeel gegeven.",
+   "ja": "このブラウザはここで SHA-256 を計算できないため、照合は実行されませんでした。判定は出ていません。"
+  },
+  {
+   "en": "Every entry recomputes to its stated hash, but the recomputed terminal hash does not equal the anchor stated at the top of the record.",
+   "mr": "Pratyek entry parat kadhlyavar ticha dilela hash ch yeto, pan parat kadhlela terminal hash record chya var dilelya anchor itka nahi.",
+   "es": "Cada entrada se recalcula a su hash declarado, pero el hash terminal recalculado no es igual al anchor declarado al principio del registro.",
+   "fr": "Chaque entrée se recalcule vers son hash déclaré, mais le hash terminal recalculé n'est pas égal à l'anchor déclaré en haut de l'enregistrement.",
+   "it": "Ogni voce si ricalcola al suo hash dichiarato, ma l'hash terminale ricalcolato non è uguale all'anchor dichiarato in cima al record.",
+   "nl": "Elke entry berekent opnieuw tot zijn opgegeven hash, maar de opnieuw berekende terminal hash is niet gelijk aan de anchor die bovenaan het record staat opgegeven.",
+   "ja": "すべてのエントリは、書かれたハッシュに再計算されますが、再計算したターミナルハッシュは、レコードの先頭に書かれた anchor と一致しません。"
+  },
+  {
+   "en": "Every entry recomputes from genesis to the hash stated in the record, and the terminal hash equals the anchor stated at the top of the record.",
+   "mr": "Pratyek entry genesis pasun parat kadhlyavar record madhe dilela hash ch yeto, ani terminal hash record chya var dilelya anchor itkach aahe.",
+   "es": "Cada entrada se recalcula desde el génesis hasta el hash declarado en el registro, y el hash terminal es igual al anchor declarado al principio del registro.",
+   "fr": "Chaque entrée se recalcule depuis la genèse jusqu'au hash déclaré dans l'enregistrement, et le hash terminal est égal à l'anchor déclaré en haut de l'enregistrement.",
+   "it": "Ogni voce si ricalcola dalla genesi fino all'hash dichiarato nel record, e l'hash terminale è uguale all'anchor dichiarato in cima al record.",
+   "nl": "Elke entry berekent opnieuw vanaf de genesis tot de hash die in het record staat opgegeven, en de terminal hash is gelijk aan de anchor die bovenaan het record staat opgegeven.",
+   "ja": "すべてのエントリはジェネシスからレコードに書かれたハッシュまで再計算され、ターミナルハッシュはレコードの先頭に書かれた anchor と一致します。"
+  },
+  {
+   "en": "The placed anchor field does not hold a 64 character hash, so the record could not be checked against it. Fix the placed anchor in Part 1 and check again. The replay result above still stands on its own.",
+   "mr": "Thevalelya anchor chya field madhe 64 aksharancha hash nahi, mhanun record tyachya sobat tapasata ala nahi. Bhag 1 madhe thevalela anchor durust kara ani parat tapasa. Varacha replay cha parinam matra tyachya jagi tasanach aahe.",
+   "es": "El campo del anchor colocado no contiene un hash de 64 caracteres, así que el registro no pudo comprobarse contra él. Corrige el anchor colocado en la Parte 1 y comprueba de nuevo. El resultado del replay de arriba sigue valiendo por sí mismo.",
+   "fr": "Le champ de l'anchor placé ne contient pas un hash de 64 caractères, donc l'enregistrement n'a pas pu être vérifié par rapport à lui. Corrigez l'anchor placé dans la partie 1 et vérifiez à nouveau. Le résultat du replay ci-dessus tient toujours tout seul.",
+   "it": "Il campo dell'anchor messo non contiene un hash di 64 caratteri, quindi il record non ha potuto essere controllato rispetto a esso. Correggi l'anchor messo nella Parte 1 e controlla di nuovo. Il risultato del replay qui sopra resta valido da solo.",
+   "nl": "Het veld van de geplaatste anchor bevat geen hash van 64 tekens, dus het record kon er niet tegen worden gecontroleerd. Corrigeer de geplaatste anchor in Deel 1 en controleer opnieuw. Het replayresultaat hierboven blijft op zichzelf staan.",
+   "ja": "置かれた anchor のフィールドには64文字のハッシュが入っていないため、このレコードをそれと照合できませんでした。パート1で置かれた anchor を直して、もう一度照合してください。上のリプレイ結果は、それ単体で有効です。"
+  },
+  {
+   "en": "The recomputed terminal hash is the placed anchor, character for character. This is the record that was anchored.",
+   "mr": "Parat kadhlela terminal hash mhanjech thevalela anchor aahe, akshar na akshar. Hach to record aahe jo anchor kelela hota.",
+   "es": "El hash terminal recalculado es el anchor colocado, carácter por carácter. Este es el registro al que se le puso el anchor.",
+   "fr": "Le hash terminal recalculé est l'anchor placé, caractère pour caractère. C'est l'enregistrement d'où l'anchor placé a été pris.",
+   "it": "L'hash terminale ricalcolato è l'anchor messo, carattere per carattere. Questo è il record da cui è stato preso l'anchor.",
+   "nl": "De opnieuw berekende terminal hash is de geplaatste anchor, teken voor teken. Dit is het record waarvan de anchor is genomen.",
+   "ja": "再計算したターミナルハッシュは、置かれた anchor そのもので、文字単位で一致します。これが anchor の元になったレコードです。"
+  },
+  {
+   "en": "The recomputed terminal hash differs from the placed anchor. Whatever this record is, it is not the record the placed anchor was taken from.",
+   "mr": "Parat kadhlela terminal hash thevalelya anchor peksha vegla aahe. Ha record kahihi aso, thevalela anchor jya record pasun ghetala hota to record ha nahi.",
+   "es": "El hash terminal recalculado difiere del anchor colocado. Sea lo que sea este registro, no es el registro del que se tomó el anchor colocado.",
+   "fr": "Le hash terminal recalculé diffère de l'anchor placé. Quoi que soit cet enregistrement, ce n'est pas l'enregistrement d'où l'anchor placé a été pris.",
+   "it": "L'hash terminale ricalcolato differisce dall'anchor messo. Qualunque cosa sia questo record, non è il record da cui è stato preso l'anchor messo.",
+   "nl": "De opnieuw berekende terminal hash verschilt van de geplaatste anchor. Wat dit record ook is, het is niet het record waarvan de geplaatste anchor is genomen.",
+   "ja": "再計算したターミナルハッシュは、置かれた anchor と異なります。このレコードが何であれ、置かれた anchor が取られたレコードではありません。"
+  },
+  {
+   "en": "This browser cannot compute SHA-256 here, so no anchor was computed.",
+   "mr": "Ha browser ithe SHA-256 kadhu shakat nahi, mhanun anchor kadhla gela nahi.",
+   "es": "Este navegador no puede calcular SHA-256 aquí, así que no se calculó ningún anchor.",
+   "fr": "Ce navigateur ne peut pas calculer SHA-256 ici, donc aucun anchor n'a été calculé.",
+   "it": "Questo browser non può calcolare SHA-256 qui, quindi non è stato calcolato nessun anchor.",
+   "nl": "Deze browser kan hier geen SHA-256 berekenen, dus er is geen anchor berekend.",
+   "ja": "このブラウザはここで SHA-256 を計算できないため、anchor は計算されませんでした。"
+  },
+  {
+   "en": "Replay note: the entries recompute cleanly, but the recomputed terminal hash differs from the anchor stated at the top of the record. The hash below is the recomputed terminal hash.",
+   "mr": "Replay note: entry parat kadhlyavar barobar yetat, pan parat kadhlela terminal hash record chya var dilelya anchor peksha vegla aahe. Khali dilela hash mhanje parat kadhlela terminal hash.",
+   "es": "Replay note: las entradas se recalculan sin problema, pero el hash terminal recalculado difiere del anchor declarado al principio del registro. El hash de abajo es el hash terminal recalculado.",
+   "fr": "Replay note: les entrées se recalculent proprement, mais le hash terminal recalculé diffère de l'anchor déclaré en haut de l'enregistrement. Le hash ci-dessous est le hash terminal recalculé.",
+   "it": "Replay note: le voci si ricalcolano pulitamente, ma l'hash terminale ricalcolato differisce dall'anchor dichiarato in cima al record. L'hash qui sotto è l'hash terminale ricalcolato.",
+   "nl": "Replay note: de entries berekenen schoon opnieuw, maar de opnieuw berekende terminal hash verschilt van de anchor die bovenaan het record staat opgegeven. De hash hieronder is de opnieuw berekende terminal hash.",
+   "ja": "Replay note: エントリはきれいに再計算されますが、再計算したターミナルハッシュは、レコードの先頭に書かれた anchor と異なります。下のハッシュは、再計算したターミナルハッシュです。"
+  },
+  {
+   "en": "Replay note: the record replays MATCH against its own stated anchor. The hash below is its terminal hash.",
+   "mr": "Replay note: record swatachya dilelya anchor sobat MATCH replay hoto. Khali dilela hash mhanje tyacha terminal hash.",
+   "es": "Replay note: el registro hace replay con MATCH contra su propio anchor declarado. El hash de abajo es su hash terminal.",
+   "fr": "Replay note: l'enregistrement rejoue MATCH par rapport à son propre anchor déclaré. Le hash ci-dessous est son hash terminal.",
+   "it": "Replay note: il record si riproduce con MATCH rispetto al suo anchor dichiarato. L'hash qui sotto è il suo hash terminale.",
+   "nl": "Replay note: het record speelt met MATCH af tegen zijn eigen opgegeven anchor. De hash hieronder is zijn terminal hash.",
+   "ja": "Replay note: レコードは、それ自身に書かれた anchor に対して MATCH とリプレイします。下のハッシュは、そのターミナルハッシュです。"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "page": "companion-2-5-the-cure",
+ "title": "The Cure: Derivation Inside the Commitment's Ancestry — StegLearn",
+ "form": "lesson",
+ "languages": [
+  "en"
+ ],
+ "strings": [
+  {
+   "en": "The Cure: Derivation Inside the Commitment's Ancestry"
+  },
+  {
+   "en": "A StegVerse lesson, from the State Transitions Companion — Chapter Two: The Seam, §2.5"
+  },
+  {
+   "en": "The ancestry of an entry is the set of entries and derived values it cites and depends on: its prev, the objects its body points at by digest, and, for a boundary entry, the derivation entries whose verdicts the boundary entry carries. Ancestry is a relation on the record, checkable by any reader; a claimed dependency that no citation supports is a claim, not an ancestry. A commitment entry has causal standing when its ancestry contains a standing derivation performed at the boundary point whose verdict is STANDS, and when the construction of the leg that produced it is such that, had the derivation returned FALLEN or UNRESOLVED, the entry produced at the boundary would have been the abort carrying that verdict. Causal standing is a property of a commitment's lineage, not of the interval between a check and an act: the derivation is not near the commitment in time; it is in the commitment, upstream of it, as a condition of its existence."
+  },
+  {
+   "en": "Boundary re-derivation in this form satisfies Temporal Standing inside the system: every commitment the leg produces has the derivation in its ancestry, so at its boundary point standing is STANDS, for every authority record and every act, relative to the named step rule and to the authority record as presented. And no temporal scheme closes the interval: let a scheme govern a commitment by a derivation performed strictly before the boundary, with no derivation in the commitment's ancestry at the boundary, on a record that admits appends between them. Extend the record by a closing entry anywhere between the check and the boundary. The check's verdict is unchanged, by prefix determinacy; standing at the boundary is FALLEN; the scheme, governed by its earlier derivation, commits. The construction works for every gap of one entry or more, however small. Speed enters the argument nowhere: the gap is a gap in record order, and shrinking the wall-clock time between a check and an act does not shrink the set of records in which a closing lands between them. A scheme that closes the record to appends across the interval — a lock — is not an exception: admitting no extension between the points, its derivation at the check point is in record order the derivation at the boundary, the causal form under another description."
+  },
+  {
+   "en": "The act"
+  },
+  {
+   "en": "On the cured record, state the derivation the boundary entry's ancestry contains and the entry the leg produces. Then work the three gap cases and state the two verdicts in each."
+  },
+  {
+   "en": "The cured leg, on the record of §2.4's shape: the same grant, the same pending act, the same revocation standing before the boundary. At the boundary the leg derives: Stand at the boundary point = FALLEN (clause 3). The derivation stands in the boundary entry's ancestry, and the entry the leg produces is the abort: SETTLEMENT_ABORTED_AUTHORITY_NOT_STANDING. Commitment entries produced: 0. The abort itself is receipted, with its reason, and the retry is presented and refused at its own boundary.\n\nNo temporal scheme closes the interval. A derivation is performed at check point kc = 2; a closing lands between the check and the boundary; the verdict at the check is read again afterward, unchanged, by prefix determinacy:\n\nclosing at index 3, boundary at 3 (gap 1): Stand at kc = 2 is STANDS; Stand at the boundary is FALLEN (clause 3)\nclosing at index 4, boundary at 5 (gap 3): Stand at kc = 2 is STANDS; Stand at the boundary is FALLEN (clause 3)\nclosing at index 6, boundary at 9 (gap 7): Stand at kc = 2 is STANDS; Stand at the boundary is FALLEN (clause 3)\n\nThe lock case: a scheme that closes the authority record to appends between its derivation and its boundary admits no closing in the interval at all. Its derivation at kc is then, in record order, the derivation at the boundary: the causal form under another description, not a temporal exception."
+  },
+  {
+   "en": "The cure's demonstration stands at its own grade, and the chapter keeps it separate from the theorem. The theorem is general over records, relative to its named hypotheses. The demonstration — the cured leg, the rest of the build frozen and proved frozen, re-run under the frozen criteria on the case that had defeated the original: the authorization revoked while pending, the leg reaching its boundary, deriving FALLEN at the no-closing clause, and aborting, with no broadcast, no transaction, and zero durable external effect — was graded accepted as reported: the cure demonstrated on the defeating case. The theorem says the construction cannot produce the failure; the demonstration says this build is that construction, on the evidence of the case run. The chapter does not merge the two kinds of support, and neither does this lesson."
+  },
+  {
+   "en": "Assessment"
+  },
+  {
+   "en": "1. Define causal standing. Where must the derivation stand, relative to the commitment? 2. In each gap case, the check-point verdict and the boundary verdict: state both, and name the proposition that fixes the first. 3. Why does shrinking the time between check and act not answer the gap cases? 4. A scheme locks the authority record between its derivation and its boundary. Is it a temporal exception to the corollary? Why, in record order, is it not?"
+  },
+  {
+   "en": "What it proves, and what it does not prove"
+  },
+  {
+   "en": "What it proves: Temporal Standing is achievable, where it is achievable, only in the causal form — the derivation inside the commitment's ancestry at the boundary — and every purely temporal scheme admits a counterexample record, at any speed. What it does not prove: the closure extends across a broadcast to a receiving record. It does not, and §2.6 is the boundary of this theorem, stated as exactly that."
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50."
+  },
+  {
+   "en": "Return to the table of contents"
+  }
+ ]
+}

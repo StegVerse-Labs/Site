@@ -1,0 +1,133 @@
+{
+ "page": "rail-changelog",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "The Changelog",
+   "mr": "Changelog",
+   "es": "El registro de cambios",
+   "fr": "Le journal des modifications",
+   "it": "Il registro delle modifiche",
+   "nl": "Het wijzigingslogboek",
+   "ja": "変更履歴"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "A governed rail's rules will change: a check is amended, a basis is replaced, a form is accepted that was refused before. The discipline is that a rule change is itself an act on the record. Every change is carried into the chain as a CHANGELOG pair, on its face: the change's name, the old rule and the new rule in one plain statement each, the position from which the change governs, and the authority that directed it. Each changelog names the changelog before it, so the ruleset's history is a chain inside the chain, and any past act can be re-judged under the rules that governed at its position.",
+   "mr": "Shasit rail che niyam badaltatil: ek tapas sudharli jate, ek paya badlala jato, aadhi nakarlele swarup swikarle jate. Shist hi aahe ki niyam badal ha swataha record varil ek kruti aahe. Pratyek badal chain madhe CHANGELOG jodi mhanun nela jato, tyachya chehryavar: badalache nav, juna niyam ani naveen niyam pratyek ekha sadya nivedanat, badal jya sthanapasun shasan karato te sthan, ani tyala nirdeshit karnara adhikar. Pratyek changelog tyachya aadhi chya changelog la nav dete, mhanun niyamsanchacha itihas mhanje chain chya aat ek chain, ani konatahi bhootkalin act tyachya sthani shasan karanarya niyamankhali punha mojala jau shakto.",
+   "es": "Las reglas de un riel gobernado cambiarán: una comprobación se enmienda, una base se reemplaza, una forma que fue rechazada antes se acepta. La disciplina es que un cambio de regla es en sí mismo un acto en el registro. Cada cambio se lleva a la cadena como un par CHANGELOG, en su rostro: el nombre del cambio, la regla antigua y la regla nueva en una declaración llana cada una, la posición desde la cual el cambio gobierna, y la autoridad que lo dirigió. Cada registro de cambios nombra al registro de cambios anterior a él, de modo que la historia del conjunto de reglas es una cadena dentro de la cadena, y cualquier acto pasado puede ser juzgado de nuevo bajo las reglas que gobernaban en su posición.",
+   "fr": "Les règles d'un rail gouverné changeront : une vérification est amendée, une base est remplacée, une forme qui fut refusée avant est acceptée. La discipline est qu'un changement de règle est lui-même un acte sur l'enregistrement. Chaque changement est porté dans la chaîne comme une paire CHANGELOG, sur son visage : le nom du changement, l'ancienne règle et la nouvelle règle en une déclaration claire chacune, la position à partir de laquelle le changement gouverne, et l'autorité qui l'a dirigé. Chaque journal nomme le journal avant lui, de sorte que l'histoire de l'ensemble de règles est une chaîne dans la chaîne, et tout acte passé peut être rejugé sous les règles qui gouvernaient à sa position.",
+   "it": "Le regole di un binario governato cambieranno: una verifica viene modificata, una base viene sostituita, una forma che prima era rifiutata viene accettata. La disciplina è che un cambiamento di regola è esso stesso un atto sul record. Ogni cambiamento viene portato nella catena come una coppia CHANGELOG, sul suo volto: il nome del cambiamento, la vecchia regola e la nuova regola in una dichiarazione semplice ciascuna, la posizione dalla quale il cambiamento governa, e l'autorità che lo ha diretto. Ogni registro delle modifiche nomina il registro delle modifiche prima di esso, così la storia dell'insieme di regole è una catena dentro la catena, e ogni atto passato può essere giudicato di nuovo sotto le regole che governavano alla sua posizione.",
+   "nl": "De regels van een bestuurde rail zullen veranderen: een controle wordt gewijzigd, een basis wordt vervangen, een vorm die eerder werd geweigerd wordt aanvaard. De discipline is dat een regelwijziging zelf een handeling op het record is. Elke wijziging wordt als een CHANGELOG-paar in de keten gedragen, op haar gezicht: de naam van de wijziging, de oude regel en de nieuwe regel in elk één gewone verklaring, de positie van waaruit de wijziging bestuurt, en de autoriteit die haar aanwees. Elke changelog noemt de changelog voor haar, dus de geschiedenis van de regelset is een keten binnen de keten, en elke handeling uit het verleden kan opnieuw worden beoordeeld onder de regels die op haar positie bestuurden.",
+   "ja": "統治されたレールの規則は変化します。確認が改正され、基盤が置き換えられ、以前は拒否された形式が受け入れられます。規律は、規則の変更自体が記録上の行為であることです。すべての変更は、その表面にCHANGELOGペアとしてチェーンに運ばれます。変更の名前、古い規則と新しい規則がそれぞれ1つの平易な声明で、変更が統治する位置、そしてそれを指示した権限です。各変更履歴はその前の変更履歴を名指すため、規則セットの歴史はチェーンの中のチェーンとなり、過去の行為はその位置で統治していた規則の下で再判定できます。"
+  },
+  {
+   "en": "Two changelogs stand in this rail's recent record. PAIR-000301 amended the verifier's well-formedness check to accept the file-change form of a changelog change, the amendment that let one contributor's directed pair stand exactly as written rather than be edited into compliance. PAIR-000309 amended the append rule itself, deriving the next stored index from file position, the fix of the inherited-offset lesson. Neither change edited a historical entry. Both govern from their own position forward, and both say so on their faces.",
+   "mr": "Don changelogs ya rail chya alikadil record madhe ubhe aahet. PAIR-000301 ne verifier chya well-formedness tapas sudharli, changelog badalache file-change swarup swikarnyasaathi, ti sudharana jine ekha yogdankartyachya nirdeshit jodila sampadan karun anupalanat aananyaivaji nemke lihilyapramane ubhe rahnyas dile. PAIR-000309 ne append niyam swataha sudharla, pudhcha sangrahit index file position varun kadhun, inherited-offset paathachi durusti. Donhi badalanni ekahi aitihasik entry sampadit keli nahi. Donhi tyanchya swatachya sthanapasun pudhe shasan kartat, ani donhi tyanchya chehryanvar tevdhech sangtat.",
+   "es": "Dos registros de cambios están en el registro reciente de este riel. PAIR-000301 enmendó la comprobación de buena forma del verificador para aceptar la forma de cambio de archivo de un cambio de registro, la enmienda que dejó que el par dirigido de un contribuyente se mantuviera exactamente como fue escrito en lugar de ser editado hacia el cumplimiento. PAIR-000309 enmendó la propia regla de anexado, derivando el siguiente índice almacenado de la posición del archivo, la corrección de la lección del desplazamiento heredado. Ningún cambio editó una entrada histórica. Ambos gobiernan desde su propia posición en adelante, y ambos lo dicen en sus rostros.",
+   "fr": "Deux journaux se tiennent dans l'enregistrement récent de ce rail. PAIR-000301 a amendé la vérification de bonne formation du vérificateur pour accepter la forme de changement de fichier d'un changement de journal, l'amendement qui a laissé la paire dirigée d'un contributeur se tenir exactement comme écrite plutôt que d'être éditée vers la conformité. PAIR-000309 a amendé la règle d'ajout elle-même, dérivant l'indice stocké suivant de la position du fichier, la correction de la leçon du décalage hérité. Aucun changement n'a édité une entrée historique. Tous deux gouvernent depuis leur propre position vers l'avant, et tous deux le disent sur leurs visages.",
+   "it": "Due registri delle modifiche stanno nel record recente di questo binario. PAIR-000301 ha modificato la verifica di buona formazione del verificatore per accettare la forma di cambiamento di file di un cambiamento di registro, la modifica che ha lasciato che la coppia diretta di un contributore stesse esattamente come scritta invece di essere modificata verso la conformità. PAIR-000309 ha modificato la regola di aggiunta stessa, derivando l'indice memorizzato successivo dalla posizione del file, la correzione della lezione dell'offset ereditato. Nessun cambiamento ha modificato una voce storica. Entrambi governano dalla propria posizione in avanti, ed entrambi lo dicono sui loro volti.",
+   "nl": "Twee changelogs staan in het recente record van deze rail. PAIR-000301 wijzigde de welgevormdheidscontrole van de verificateur om de bestandsveranderingsvorm van een changelog-wijziging te aanvaarden, de wijziging die het aangewezen paar van een bijdrager exact liet staan zoals geschreven in plaats van te worden bewerkt naar naleving. PAIR-000309 wijzigde de append-regel zelf, de volgende opgeslagen index afleidend van de bestandspositie, de correctie van de les over de geërfde offset. Geen van beide wijzigingen bewerkte een historische invoer. Beide besturen vanaf hun eigen positie voorwaarts, en beide zeggen dat op hun gezicht.",
+   "ja": "このレールの最近の記録には2つの変更履歴が立っています。PAIR-000301は、検証者の整形式確認を改正し、変更履歴の変更のファイル変更形式を受け入れるようにしました。これは、ある貢献者の指示されたペアが、コンプライアンスに合わせて編集されるのではなく、書かれたとおり正確に立つことを可能にした改正です。PAIR-000309は追加規則自体を改正し、次の格納インデックスをファイル位置から導出するようにしました。これは継承されたオフセットのレッスンの修正です。どちらの変更も歴史的なエントリを編集しませんでした。両方とも自身の位置から前方へ統治し、両方ともその表面でそう述べています。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "Verify the changelog chain from the exhibit. For each pair, name the rule that changed, the position it governs from, and the pair it succeeds.",
+   "mr": "Changelog chain exhibit varun padtala. Pratyek jodisaathi, badallela niyam, to jya sthanapasun shasan karato te sthan, ani ti jya jodicha uttaradhikari aahe ti jodi sanga.",
+   "es": "Verifica la cadena de registros de cambios desde la exhibición. Para cada par, nombra la regla que cambió, la posición desde la que gobierna, y el par al que sucede.",
+   "fr": "Vérifiez la chaîne des journaux à partir de l'exhibit. Pour chaque paire, nommez la règle qui a changé, la position à partir de laquelle elle gouverne, et la paire à laquelle elle succède.",
+   "it": "Verifica la catena dei registri delle modifiche dall'exhibit. Per ogni coppia, nomina la regola che è cambiata, la posizione dalla quale governa, e la coppia a cui succede.",
+   "nl": "Verifieer de changelog-keten vanuit het exhibit. Noem voor elk paar de regel die veranderde, de positie van waaruit zij bestuurt, en het paar dat zij opvolgt.",
+   "ja": "展示から変更履歴チェーンを検証してください。各ペアについて、変更された規則、それが統治する位置、そしてそれが継承するペアを名指してください。"
+  },
+  {
+   "en": "PAIR-000301, CHANGELOG: well-formedness amendment, the file-change form accepted. Effective from pair 301. Succeeds the changelog pairs before it. PAIR-000309, CHANGELOG: APPEND_NEXT_INDEX_DERIVES_FROM_FILE_POSITION. Old rule: the next stored index derives from the last stored index. New rule: it derives from the file position. Effective: pair_seq 309. back_reference: PAIR-000301.",
+   "mr": "PAIR-000301, CHANGELOG: well-formedness amendment, the file-change form accepted. Effective from pair 301. Succeeds the changelog pairs before it. PAIR-000309, CHANGELOG: APPEND_NEXT_INDEX_DERIVES_FROM_FILE_POSITION. Old rule: the next stored index derives from the last stored index. New rule: it derives from the file position. Effective: pair_seq 309. back_reference: PAIR-000301.",
+   "es": "PAIR-000301, CHANGELOG: well-formedness amendment, the file-change form accepted. Effective from pair 301. Succeeds the changelog pairs before it. PAIR-000309, CHANGELOG: APPEND_NEXT_INDEX_DERIVES_FROM_FILE_POSITION. Old rule: the next stored index derives from the last stored index. New rule: it derives from the file position. Effective: pair_seq 309. back_reference: PAIR-000301.",
+   "fr": "PAIR-000301, CHANGELOG: well-formedness amendment, the file-change form accepted. Effective from pair 301. Succeeds the changelog pairs before it. PAIR-000309, CHANGELOG: APPEND_NEXT_INDEX_DERIVES_FROM_FILE_POSITION. Old rule: the next stored index derives from the last stored index. New rule: it derives from the file position. Effective: pair_seq 309. back_reference: PAIR-000301.",
+   "it": "PAIR-000301, CHANGELOG: well-formedness amendment, the file-change form accepted. Effective from pair 301. Succeeds the changelog pairs before it. PAIR-000309, CHANGELOG: APPEND_NEXT_INDEX_DERIVES_FROM_FILE_POSITION. Old rule: the next stored index derives from the last stored index. New rule: it derives from the file position. Effective: pair_seq 309. back_reference: PAIR-000301.",
+   "nl": "PAIR-000301, CHANGELOG: well-formedness amendment, the file-change form accepted. Effective from pair 301. Succeeds the changelog pairs before it. PAIR-000309, CHANGELOG: APPEND_NEXT_INDEX_DERIVES_FROM_FILE_POSITION. Old rule: the next stored index derives from the last stored index. New rule: it derives from the file position. Effective: pair_seq 309. back_reference: PAIR-000301.",
+   "ja": "PAIR-000301, CHANGELOG: well-formedness amendment, the file-change form accepted. Effective from pair 301. Succeeds the changelog pairs before it. PAIR-000309, CHANGELOG: APPEND_NEXT_INDEX_DERIVES_FROM_FILE_POSITION. Old rule: the next stored index derives from the last stored index. New rule: it derives from the file position. Effective: pair_seq 309. back_reference: PAIR-000301."
+  },
+  {
+   "en": "PAIR-000309 succeeds PAIR-000301 by its back reference, and its effective position is its own pair number, which the pair carries on its face rather than leaving to inference. An act at pair 305 is judged under the old append rule, because that is the rule that governed at its position; an act at 311 is judged under the new one. The record does not ask the reader to remember when the rules changed. It receipts it.",
+   "mr": "PAIR-000309 tyachya back reference ne PAIR-000301 cha uttaradhikari aahe, ani tyache prabhavi sthan mhanje tyacha swatacha pair number, jo jodi anumana var sodnyaivaji tyachya chehryavar gheun jate. Pair 305 varil ek kruti junya append niyama khali mojali jate, karan tech niyam tyachya sthani shasan karat hota; 311 varil ek kruti naveen niyama khali mojali jate. Record vachakala niyam kevha badalle te aathavnyas sangat nahi. To receipt karato.",
+   "es": "PAIR-000309 sucede a PAIR-000301 por su referencia hacia atrás, y su posición efectiva es su propio número de par, que el par lleva en su rostro en lugar de dejarlo a la inferencia. Un acto en el par 305 se juzga bajo la antigua regla de anexado, porque esa es la regla que gobernaba en su posición; un acto en 311 se juzga bajo la nueva. El registro no pide al lector que recuerde cuándo cambiaron las reglas. Lo recibe.",
+   "fr": "PAIR-000309 succède à PAIR-000301 par sa référence arrière, et sa position effective est son propre numéro de paire, que la paire porte sur son visage plutôt que de le laisser à l'inférence. Un acte à la paire 305 est jugé sous l'ancienne règle d'ajout, parce que c'est la règle qui gouvernait à sa position ; un acte à 311 est jugé sous la nouvelle. L'enregistrement ne demande pas au lecteur de se souvenir de quand les règles ont changé. Il le reçoit.",
+   "it": "PAIR-000309 succede a PAIR-000301 per il suo riferimento all'indietro, e la sua posizione effettiva è il suo proprio numero di coppia, che la coppia porta sul suo volto invece di lasciarlo all'inferenza. Un atto alla coppia 305 è giudicato sotto la vecchia regola di aggiunta, perché quella è la regola che governava alla sua posizione; un atto a 311 è giudicato sotto la nuova. Il record non chiede al lettore di ricordare quando le regole sono cambiate. Lo riceve.",
+   "nl": "PAIR-000309 volgt PAIR-000301 op door haar terugverwijzing, en haar effectieve positie is haar eigen paarnummer, dat het paar op zijn gezicht draagt in plaats van het aan gevolgtrekking over te laten. Een handeling bij paar 305 wordt beoordeeld onder de oude append-regel, omdat dat de regel is die op haar positie bestuurde; een handeling bij 311 wordt beoordeeld onder de nieuwe. Het record vraagt de lezer niet te onthouden wanneer de regels veranderden. Het ontvangt het.",
+   "ja": "PAIR-000309は、その後方参照によってPAIR-000301を継承し、その有効な位置はそれ自身のペア番号であり、ペアはそれを推論に任せるのではなくその表面に保持します。ペア305における行為は古い追加規則の下で判断されます。なぜなら、それがその位置で統治していた規則だからです。311における行為は新しい規則の下で判断されます。記録は、規則がいつ変更されたかを読者に覚えているよう求めません。それを領収します。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "At this integration the pair is the changelog pair and the code it governs. The chain holds the rule as stated and directed; the running service holds the rule as implemented, and the endpoint's batteries are the check that the two agree. A rule that stands on the chain but not in the code, or in the code but not on the chain, is exactly the divergence the changelog discipline exists to prevent, and either half can be audited against the other.",
+   "mr": "Ya integration var jodi mhanje changelog jodi ani ti shasan karato to code. Chain niyam sangitlela ani nirdeshit kelela thevate; chalu service niyam amalat aanlela thevate, ani endpoint chya batteries hi tapas aahe ki donhi jultatat. Chain var ubha pan code madhe nasalela niyam, kinva code madhe pan chain var nasalela, mhanje nemki ti visangati ji rokhnyasaathi changelog shist astitvat aahe, ani donhi ardhe bhag ekamekaviruddha tapasata yetat.",
+   "es": "En esta integración, el par es el par de registro de cambios y el código que gobierna. La cadena guarda la regla tal como fue declarada y dirigida; el servicio en ejecución guarda la regla tal como fue implementada, y las baterías del endpoint son la comprobación de que ambas concuerdan. Una regla que está en la cadena pero no en el código, o en el código pero no en la cadena, es exactamente la divergencia que la disciplina del registro de cambios existe para prevenir, y cada mitad puede auditarse contra la otra.",
+   "fr": "À cette intégration, la paire est la paire de journal et le code qu'elle gouverne. La chaîne détient la règle telle que déclarée et dirigée ; le service en cours détient la règle telle que mise en œuvre, et les batteries de l'endpoint sont la vérification que les deux concordent. Une règle qui se tient sur la chaîne mais pas dans le code, ou dans le code mais pas sur la chaîne, est exactement la divergence que la discipline du journal existe pour empêcher, et chaque moitié peut être auditée par rapport à l'autre.",
+   "it": "A questa integrazione la coppia è la coppia di registro delle modifiche e il codice che governa. La catena detiene la regola come dichiarata e diretta; il servizio in esecuzione detiene la regola come implementata, e le batterie dell'endpoint sono la verifica che le due concordano. Una regola che sta sulla catena ma non nel codice, o nel codice ma non sulla catena, è esattamente la divergenza che la disciplina del registro delle modifiche esiste per prevenire, e ciascuna metà può essere verificata rispetto all'altra.",
+   "nl": "Bij deze integratie is het paar het changelog-paar en de code die het bestuurt. De keten houdt de regel zoals verklaard en aangewezen; de draaiende dienst houdt de regel zoals geïmplementeerd, en de batterijen van het endpoint zijn de controle dat de twee overeenkomen. Een regel die op de keten staat maar niet in de code, of in de code maar niet op de keten, is exact de divergentie die de changelog-discipline bestaat om te voorkomen, en elke helft kan tegen de andere worden gecontroleerd.",
+   "ja": "この統合では、ペアは変更履歴ペアとそれが統治するコードです。チェーンは、述べられ指示されたとおりの規則を保持し、実行中のサービスは、実装されたとおりの規則を保持し、エンドポイントのバッテリーは、両者が一致することの確認です。チェーンの上に立っているがコードの中にない規則、あるいはコードの中にあるがチェーンの上にない規則は、まさに変更履歴の規律が防ぐために存在する相違であり、どちらの半分も他方に対して監査できます。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: that the rules under which any act on the chain was judged can be recovered exactly, and that changes were directed, dated, and positioned rather than silent. What it does not prove: that a change was wise. The changelog receipts governance; it does not grade it. Grading belongs to the same place it always has: the record, read whole, by whoever comes to check.",
+   "mr": "Te kay siddha karta: ki chain varil kontyahi kruticha nirnay jya niyamankhali jhala te niyam nemke parat milavta yetat, ani badal nirdeshit, tarkheche, ani sthanit hote, gappa naslele. Te kay siddha karat nahi: ki ek badal shahana hota. Changelog shasan receipt karato; to grade karat nahi. Grade karne tyach jageche aahe jithe te nehmich hote: record, sampurn vachlela, tapasayla yenarya konakadunhi.",
+   "es": "Lo que prueba: que las reglas bajo las cuales cualquier acto en la cadena fue juzgado pueden recuperarse exactamente, y que los cambios fueron dirigidos, fechados y posicionados en lugar de silenciosos. Lo que no prueba: que un cambio fuera sabio. El registro de cambios recibe la gobernanza; no la califica. Calificar pertenece al mismo lugar de siempre: el registro, leído entero, por quienquiera que venga a comprobar.",
+   "fr": "Ce qu'elle prouve : que les règles sous lesquelles tout acte sur la chaîne a été jugé peuvent être retrouvées exactement, et que les changements ont été dirigés, datés et positionnés plutôt que silencieux. Ce qu'elle ne prouve pas : qu'un changement était sage. Le journal reçoit la gouvernance ; il ne la note pas. Noter appartient au même endroit qu'il a toujours été : l'enregistrement, lu entier, par quiconque vient vérifier.",
+   "it": "Cosa prova: che le regole sotto le quali ogni atto sulla catena è stato giudicato possono essere recuperate esattamente, e che i cambiamenti sono stati diretti, datati e posizionati invece che silenziosi. Cosa non prova: che un cambiamento fosse saggio. Il registro delle modifiche riceve la governance; non la valuta. Valutare appartiene allo stesso posto di sempre: il record, letto intero, da chiunque venga a controllare.",
+   "nl": "Wat het bewijst: dat de regels waaronder elke handeling op de keten werd beoordeeld exact kunnen worden teruggevonden, en dat wijzigingen aangewezen, gedateerd en gepositioneerd waren in plaats van stil. Wat het niet bewijst: dat een wijziging wijs was. De changelog ontvangt bestuur; zij beoordeelt het niet. Beoordelen behoort tot dezelfde plaats als altijd: het record, in zijn geheel gelezen, door wie er ook komt controleren.",
+   "ja": "証明すること：チェーン上のあらゆる行為が判断された規則を正確に回復できること、そして変更が静かではなく、指示され、日付が付けられ、位置付けられていたこと。証明しないこと：変更が賢明であったこと。変更履歴はガバナンスを領収します。それを評価はしません。評価は常にあったのと同じ場所に属します。記録全体を読み、確認しに来る者によってです。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

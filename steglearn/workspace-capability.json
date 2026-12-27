@@ -1,0 +1,115 @@
+{
+ "page": "workspace-capability",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "WorkSpace Capability",
+   "mr": "WorkSpace kshamata",
+   "es": "Capacidad de WorkSpace",
+   "fr": "Capacité de WorkSpace",
+   "it": "Capacità di WorkSpace",
+   "nl": "WorkSpace-capaciteit",
+   "ja": "WorkSpace機能"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "The WorkSpace holds a principal's KV relationships and reads them at query time; nothing is pre-built and nothing polls. When an act's parties span more than one registered KV, a coordination necessity stands in state, and the WorkSpace expresses it. The first expression births EOS: before that expression, coordination is refused, because EOS is born by the act that needs it and does not exist in advance of one.",
+   "mr": "WorkSpace pramukhachya KV sambandhanna thevte ani query chya veli te vachte; kahich aadhi bandhlele naste ani kahich poll karat nahi. Jevha eka krutiche paksha ekapeksha jaast nondanikrut KV var vistartat, tevha samanvayachi garaj stithit ubhi rahate, ani WorkSpace ti vyakt karte. Pahili abhivyakti EOS la janm dete: tya abhivyaktipurvi, samanvay nakarla jato, karan EOS jya krutila tyachi garaj ahe tyanech janmala yete ani eka krutipurvi astitvat naste.",
+   "es": "El WorkSpace guarda las relaciones KV de un principal y las lee en el momento de la consulta; nada está preconstruido y nada sondea. Cuando las partes de un acto abarcan más de un KV registrado, una necesidad de coordinación se levanta en el estado, y el WorkSpace la expresa. La primera expresión da nacimiento a EOS: antes de esa expresión, la coordinación se rechaza, porque EOS nace por el acto que la necesita y no existe por adelantado de uno.",
+   "fr": "Le WorkSpace conserve les relations KV d'un principal et les lit au moment de la requête ; rien n'est préconstruit et rien ne sonde. Quand les parties d'un acte s'étendent sur plus d'un KV enregistré, une nécessité de coordination se tient dans l'état, et le WorkSpace l'exprime. La première expression donne naissance à EOS : avant cette expression, la coordination est refusée, parce que EOS naît par l'acte qui en a besoin et n'existe pas à l'avance d'un acte.",
+   "it": "Il WorkSpace conserva le relazioni KV di un principale e le legge al momento della interrogazione; nulla è precostruito e nulla sonda. Quando le parti di un atto si estendono su più di un KV registrato, una necessità di coordinamento sta nello stato, e il WorkSpace la esprime. La prima espressione dà nascita a EOS: prima di quell'espressione, il coordinamento è rifiutato, perché EOS nasce dall'atto che ne ha bisogno e non esiste in anticipo rispetto a un atto.",
+   "nl": "De WorkSpace bewaart de KV-relaties van een opdrachtgever en leest ze op het moment van de vraag; niets is vooraf gebouwd en niets pollt. Wanneer de partijen van een handeling meer dan één geregistreerde KV omspannen, staat een coördinatienoodzaak in de staat, en de WorkSpace drukt haar uit. De eerste uitdrukking baart EOS: vóór die uitdrukking wordt coördinatie geweigerd, omdat EOS wordt geboren door de handeling die haar nodig heeft en niet voorafgaand aan een handeling bestaat.",
+   "ja": "WorkSpaceはプリンシパルのKV関係を保持し、問い合わせの時点でそれらを読みます。何も事前に構築されておらず、何もポーリングしません。行為の当事者が複数の登録されたKVにまたがるとき、調整の必要性が状態の中に立ち、WorkSpaceがそれを表現します。最初の表現がEOSを生みます。その表現の前は、調整は拒否されます。EOSはそれを必要とする行為によって生まれ、行為に先立って存在しないからです。"
+  },
+  {
+   "en": "Each expression is ledgered as a pair, assistant and workspace. Each coordination is one receipt pair per branch, EOS and the branch KV, and the coordination fee is charged once and apportioned across the branches, its shares summing exactly, so decomposition never multiplies the price of an act.",
+   "mr": "Pratyek abhivyakti jodi mhanun ledger madhe nondli jate, assistant ani workspace. Pratyek samanvay mhanje pratyek shakhemage ek pavati jodi, EOS ani shakha KV, ani samanvay shulk ekdach aakarle jate ani shakhanmadhye vibhagale jate, tyache hisse nemke julat, mhanun vighatan kadhihi krutichi kimmat vadhavat nahi.",
+   "es": "Cada expresión se asienta en el libro como un par, asistente y espacio de trabajo. Cada coordinación es un par de recibos por rama, EOS y el KV de la rama, y la tarifa de coordinación se cobra una vez y se reparte entre las ramas, sus partes sumando exactamente, de modo que la descomposición nunca multiplica el precio de un acto.",
+   "fr": "Chaque expression est inscrite au grand livre comme une paire, assistant et espace de travail. Chaque coordination est une paire de reçus par branche, EOS et le KV de la branche, et les frais de coordination sont facturés une fois et répartis entre les branches, leurs parts s'additionnant exactement, de sorte que la décomposition ne multiplie jamais le prix d'un acte.",
+   "it": "Ogni espressione è registrata nel libro mastro come una coppia, assistente e spazio di lavoro. Ogni coordinamento è una coppia di ricevute per ramo, EOS e il KV del ramo, e la tariffa di coordinamento è addebitata una volta e ripartita tra i rami, le sue quote sommando esattamente, così che la decomposizione non moltiplica mai il prezzo di un atto.",
+   "nl": "Elke uitdrukking wordt als een paar in het grootboek geboekt, assistent en werkruimte. Elke coördinatie is één ontvangstpaar per tak, EOS en de tak-KV, en de coördinatievergoeding wordt eenmaal in rekening gebracht en over de takken verdeeld, haar delen tellen exact op, zodat ontleding nooit de prijs van een handeling vermenigvuldigt.",
+   "ja": "各表現は、ペアとして台帳に記録されます。アシスタントとワークスペースです。各調整はブランチごとに1つの領収書ペア、EOSとブランチKVであり、調整料金は一度だけ請求され、ブランチに配分され、そのシェアは正確に合計されるため、分解が行為の価格を増やすことは決してありません。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "The exercise stands one KV alone and shows it expressing nothing, EOS unborn; a cross-KV act makes the necessity stand; the expression births EOS; a two-branch crossing halves the one fee and a four-branch crossing quarters it; covered necessities stay silent; and all chains replay MATCH. The student's check is the fee arithmetic across the splits: one act, one fee, shares summing to the whole.",
+   "mr": "Ha sarav ek KV ekta ubha karto ani te kahich vyakt karat nahiye, EOS ajanma, he dakhavto; KV-o-KV kruti garaj ubhi karte; abhivyakti EOS la janm dete; don-shakhanche crossing ek shulk ardhe karte ani char-shakhanche crossing tyala chaturthansh karte; samavisht garja shant rahatat; ani saglya chain MATCH replay hotat. Vidyarthyachi tapasani mhanje vibhagnyanvaril shulk ganit: ek kruti, ek shulk, hisse sampurnashi julat.",
+   "es": "El ejercicio levanta un KV solo y lo muestra sin expresar nada, EOS no nacida; un acto entre KV hace que la necesidad se levante; la expresión da nacimiento a EOS; un cruce de dos ramas parte la única tarifa por la mitad y un cruce de cuatro ramas la parte en cuartos; las necesidades cubiertas permanecen en silencio; y todas las cadenas se reproducen MATCH. La comprobación del estudiante es la aritmética de la tarifa a través de las divisiones: un acto, una tarifa, partes que suman el todo.",
+   "fr": "L'exercice dresse un KV seul et le montre n'exprimant rien, EOS non née ; un acte entre KV fait se tenir la nécessité ; l'expression donne naissance à EOS ; un croisement de deux branches divise l'unique redevance par deux et un croisement de quatre branches la divise en quarts ; les nécessités couvertes restent silencieuses ; et toutes les chaînes se rejouent MATCH. La vérification de l'étudiant est l'arithmétique de la redevance à travers les partages : un acte, une redevance, des parts qui s'additionnent au tout.",
+   "it": "L'esercizio alza un KV solo e lo mostra senza esprimere nulla, EOS non nata; un atto tra KV fa stare la necessità; l'espressione dà nascita a EOS; un incrocio di due rami dimezza l'unica tariffa e un incrocio di quattro rami la riduce a un quarto; le necessità coperte restano silenziose; e tutte le catene si riproducono MATCH. La verifica dello studente è l'aritmetica della tariffa attraverso le divisioni: un atto, una tariffa, quote che sommano all'intero.",
+   "nl": "De oefening zet één KV alleen en toont haar niets uitdrukkend, EOS ongeboren; een handeling over KV's heen laat de noodzaak staan; de uitdrukking baart EOS; een kruising van twee takken halveert de ene vergoeding en een kruising van vier takken kwart haar; gedekte noodzakelijkheden blijven stil; en alle ketens spelen MATCH opnieuw af. De controle van de student is de vergoedingsrekenkunde over de verdelingen: één handeling, één vergoeding, delen die optellen tot het geheel.",
+   "ja": "この演習は、1つのKVを単独で立て、それが何も表現せず、EOSが未生であることを示します。KVをまたぐ行為が必要性を立たせ、表現がEOSを生みます。2ブランチの横断は1つの料金を半分にし、4ブランチの横断はそれを4分の1にします。カバーされた必要性は沈黙したままで、すべてのチェーンはMATCHを再生します。学生の確認は、分割を横断する料金の算術です。1つの行為、1つの料金、全体に合計されるシェアです。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "The pair at this integration is the expression pair and the coordination pairs: the assistant/workspace pair that births the coordination, and one EOS/branch pair per branch it crosses. The structure of the act is visible in its receipts, branch by branch, with the single fee apportioned across them.",
+   "mr": "Ya integration var jodi mhanje abhivyakti jodi ani samanvay jodya: samanvayala janm denari assistant/workspace jodi, ani ti paar karte tya pratyek shakhesathi ek EOS/shakha jodi. Krutichi rachna tichya pavtyanmadhye disate, shakha-dar-shakha, ekach shulk tyanchyamadhye vibhagalele.",
+   "es": "El par en esta integración es el par de expresión y los pares de coordinación: el par asistente/espacio de trabajo que da nacimiento a la coordinación, y un par EOS/rama por cada rama que cruza. La estructura del acto es visible en sus recibos, rama por rama, con la única tarifa repartida entre ellas.",
+   "fr": "La paire à cette intégration est la paire d'expression et les paires de coordination : la paire assistant/espace de travail qui donne naissance à la coordination, et une paire EOS/branche par branche qu'elle croise. La structure de l'acte est visible dans ses reçus, branche par branche, avec l'unique redevance répartie entre elles.",
+   "it": "La coppia in questa integrazione è la coppia di espressione e le coppie di coordinamento: la coppia assistente/spazio di lavoro che dà nascita al coordinamento, e una coppia EOS/ramo per ogni ramo che incrocia. La struttura dell'atto è visibile nelle sue ricevute, ramo per ramo, con l'unica tariffa ripartita tra essi.",
+   "nl": "Het paar bij deze integratie is het uitdrukkingspaar en de coördinatieparen: het assistent/werkruimte-paar dat de coördinatie baart, en één EOS/tak-paar per tak die zij kruist. De structuur van de handeling is zichtbaar in haar ontvangstbewijzen, tak voor tak, met de enkele vergoeding over hen verdeeld.",
+   "ja": "この統合におけるペアは、表現ペアと調整ペアです。調整を生むアシスタント/ワークスペースのペアと、それが横断するブランチごとに1つのEOS/ブランチペアです。行為の構造は、その領収書の中に、ブランチごとに、単一の料金がそれらに配分されて見えます。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: coordination can be born by the act that needs it, receipted in pairs, and priced once across however many branches the act decomposes into. What it does not prove: the fee amounts, which in the exercise are specimen data entered against the public tiers.",
+   "mr": "Te kay siddha karta: samanvay tyala garaj asalelya krutine janmala yeu shakto, jodyanmadhye pavati asalela, ani kruti kithihi shakhanmadhye vibhagali tarihi ekdach kimmat asalela. Te kay siddha karat nahi: shulkachya rakkama, jya saravat sarvajanik tier viruddha nondavlela namuna data ahet.",
+   "es": "Lo que prueba: la coordinación puede nacer por el acto que la necesita, recibada en pares, y puesta a precio una vez a través de cuantas ramas el acto se descomponga. Lo que no prueba: los montos de las tarifas, que en el ejercicio son datos espécimen ingresados contra los niveles públicos.",
+   "fr": "Ce qu'elle prouve : la coordination peut naître par l'acte qui en a besoin, reçue en paires, et tarifée une fois à travers autant de branches que l'acte se décompose. Ce qu'elle ne prouve pas : les montants des redevances, qui dans l'exercice sont des données spécimens saisies face aux niveaux publics.",
+   "it": "Cosa prova: il coordinamento può nascere dall'atto che ne ha bisogno, ricevutato in coppie, e prezzato una volta attraverso quanti rami l'atto si decompone. Cosa non prova: gli importi delle tariffe, che nell'esercizio sono dati esemplari inseriti a confronto con i livelli pubblici.",
+   "nl": "Wat het bewijst: coördinatie kan worden geboren door de handeling die haar nodig heeft, in paren ontvangen, en eenmaal geprijsd over hoeveel takken de handeling ook ontleedt. Wat het niet bewijst: de vergoedingsbedragen, die in de oefening specimengegevens zijn, ingevoerd tegen de openbare niveaus.",
+   "ja": "証明すること：調整は、それを必要とする行為によって生まれ、ペアで領収され、行為が分解されるブランチの数にかかわらず一度だけ価格設定されることができます。証明しないこと：料金の金額。それは演習では、公開されたティアに対して入力された標本データです。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

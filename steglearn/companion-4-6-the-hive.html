@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Hive — StegLearn</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1a1a1a; --dim: #5a5a5a; --line: #c9c9c9; --bg: #ffffff; --card: #f4f4f2; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ececec; --dim: #a8a8a8; --line: #3d3d3d; --bg: #161616; --card: #202020; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px 48px; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 24px 0 6px; }
+  p { margin: 0 0 14px; }
+  .byline { color: var(--dim); font-size: 16px; margin-bottom: 18px; }
+  .note { color: var(--dim); font-size: 15px; }
+  .exhibit { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; white-space: pre-line; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>The Hive</h1>
+  <p class="byline">A StegVerse lesson, from the State Transitions Companion — Chapter Four: The Boundaries of the Record, §4.6</p>
+  <p>A hive query is a query whose opening entry fixes its roster: the set of lanes the answer is composed from, named in the opening entry itself, under the amendment's restatement of the definition. Each lane on the roster may return a segment: a receipted derivation over the record the query names, performed by that lane, carrying its own digest and its recorded derivation cost. The recombination is the fold over the segments received and the query, and the answer is the recombination and nothing else: no segment is silently promoted to the answer, no answering process adds a claim of its own, and a lane on the roster that returns no segment stands in the recombination as a named absence — ABSENT of that lane — so the answer carries its own incompleteness on its face. The mode of the answer is derived from its receipts: where segments from more than one roster lane stand, the mode is HIVE; where one lane's work alone stands, the mode is SOLO, whatever any entry later asserts about it. Mode is a fold value, not a label.</p>
+  <p>The cost of a hive answer is derived by a mechanism and priced by nothing in this text. The mechanism: the answer's cost basis is the sum of the recorded derivation costs of the segments that compose it, each segment's cost standing on its own receipts, so the basis is a fold like everything else here. The price that would bind to that basis is UNBOUND (OPEN-15): no price stands bound to the hive mechanism in this text, and this lesson states none. The distinction is the one the whole set maintains between a derivation and a determination: the mechanism is derived, completely, and a reader can recompute any hive answer's cost basis from its segments' receipts. What that basis is worth, in any unit, at any door, is a further act — a binding — and until it stands receipted somewhere, the honest statement of the hive's price is that there is not one.</p>
+  <h2>The act</h2>
+  <p>Recompute the recombination in the exhibit from the segment digests. Derive the mode of each query from its receipts. Sum the cost basis, and state the price.</p>
+  <p class="exhibit">A hive query. Its opening entry fixes the roster in the entry itself:
+{"question":"the state of the matter the query names","roster":["Lane One","Lane Two","Lane Three"]}
+
+Segments received, each a receipted derivation over the record the query names:
+Lane One: segment digest e9ebcfe6e6a8746c8c5f02a82a1a77b564aaf87b193574dc0e5f2d2ae04cd1a5; recorded derivation cost 3 units
+Lane Two: segment digest 5c9bac310318720961e980d65f6b112b210fda98964edd197d4d08f69223f158; recorded derivation cost 5 units
+Lane Three: no segment stands. The recombination carries ABSENT(Lane Three) as a named segment of the fold: the absence is in the answer, not smoothed over by it.
+
+The recombination: the fold over the segment digests and the query, digest ed67658df3652df616d711b797a3ef0962cc6a9d254045d6916bf06a81f983d5. The mode is derived from the receipts: two segments stand, so the mode is HIVE, and the answer is the recombination and nothing else.
+
+The cost mechanism: the recorded derivation costs sum to 8 units. The price of a hive answer is UNBOUND (OPEN-15): the mechanism that would price it is derived, and no price stands bound to it in this text or anywhere the text cites.
+
+A second query, same roster in its opening entry, no segments received: its mode, derived from its receipts, is SOLO — and a later entry claiming the second answer was a hive answer does not change the fold. The mode is what the receipts derive, not what any entry asserts.</p>
+  <p>The roster's placement in the opening entry is the amendment's cure, and the exhibit shows why it matters. Under a roster fixed anywhere else — in a later entry, in a configuration, in the answering process's memory — the set of lanes whose absence must be named could itself be edited after the segments arrive, and an absent lane could be removed from the roster instead of named in the answer. With the roster in the opening entry, the fold reads it from the same place it reads everything: the record, at the query's first entry, before any segment exists. ABSENT(Lane Three) is therefore not a courtesy. It is a fold value, computed from the roster and the receipts, and an answer that omitted it would fail to recompute.</p>
+  <h2>Assessment</h2>
+  <p>1. Where is the roster fixed, and why does its placement matter? 2. What stands in the recombination for a roster lane that returns no segment? 3. Derive the mode of each query in the exhibit, and state what a later entry claiming otherwise changes. 4. State the cost basis of the exhibit's answer, and the price of a hive answer, exactly.</p>
+  <h2>What it proves, and what it does not prove</h2>
+  <p>What it proves: a multi-lane answer is a fold with its absences named, its mode derived from its receipts, and its cost basis recomputable from its segments. What it does not prove: the price. The hive price is unbound (OPEN-15), and this lesson states no price for the hive, in any unit, at any door — the mechanism is derived, and the binding is a further act that has not been receipted.</p>
+  <p class="note"><a href="/">Return to the table of contents</a></p>
+</main>
+<script src="/i18n.js?v=5"></script>
+</body>
+</html>

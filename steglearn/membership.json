@@ -1,0 +1,115 @@
+{
+ "page": "membership",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "Membership",
+   "mr": "Sadasyatva",
+   "es": "Membresía",
+   "fr": "Appartenance",
+   "it": "Appartenenza",
+   "nl": "Lidmaatschap",
+   "ja": "メンバーシップ"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "Membership is not a row in a central registry. A membership is a receipted grant on the KV's own chain, and standing derives at query time from that chain. The role belongs to the relationship, not to the member in general: the same party can stand in different roles in different relationships, because each grant is its own record.",
+   "mr": "Sadasyatva mhanje kendriya registry madhil ol nahi. Sadasyatva mhanje KV chya swatachya chain varil pavati aslele anudan, ani stithi query chya veli tya chain varun derive hote. Bhumika hi sambandhachi ahe, samanyapane sadasyachi nahi: toch paksha vegveglya sambandhanmadhye vegveglya bhumikanmadhye ubha rahu shakto, karan pratyek anudan mhanje tyacha swatacha record.",
+   "es": "La membresía no es una fila en un registro central. Una membresía es una concesión recibada en la propia cadena del KV, y la posición se deriva en el momento de la consulta desde esa cadena. El rol pertenece a la relación, no al miembro en general: la misma parte puede estar en roles diferentes en relaciones diferentes, porque cada concesión es su propio registro.",
+   "fr": "L'appartenance n'est pas une ligne dans un registre central. Une appartenance est une concession reçue sur la propre chaîne du KV, et la position se dérive au moment de la requête depuis cette chaîne. Le rôle appartient à la relation, pas au membre en général : la même partie peut se tenir dans des rôles différents dans des relations différentes, parce que chaque concession est son propre registre.",
+   "it": "L'appartenenza non è una riga in un registro centrale. Un'appartenenza è una concessione ricevutata sulla catena propria del KV, e la posizione si deriva al momento della interrogazione da quella catena. Il ruolo appartiene alla relazione, non al membro in generale: la stessa parte può stare in ruoli diversi in relazioni diverse, perché ogni concessione è il suo proprio registro.",
+   "nl": "Lidmaatschap is geen rij in een centraal register. Een lidmaatschap is een ontvangen toekenning op de eigen keten van de KV, en standing leidt af op het moment van de vraag uit die keten. De rol behoort tot de relatie, niet tot het lid in het algemeen: dezelfde partij kan in verschillende relaties in verschillende rollen staan, omdat elke toekenning haar eigen record is.",
+   "ja": "メンバーシップは中央レジストリの行ではありません。メンバーシップは、KV自身のチェーン上の領収された付与であり、その立場は問い合わせの時点でそのチェーンから導出されます。役割は関係に属し、一般的なメンバーには属しません。同じ当事者が異なる関係で異なる役割に立つことができます。各付与がそれ自身の記録だからです。"
+  },
+  {
+   "en": "An organization the owner belongs to interacts with the owner's projections inside the relationship. An unaffiliated organization knocks, and the owner's admission answers the knock. The membership check derives member, role, and the member chain's depth from the organization's own record, so the answer is computed from the record at the moment of asking.",
+   "mr": "Ji sanstha malkachi sambandhit ahe ti sambandhachya aat malkachya projection shi sanvad sadhte. Asambandhit sanstha thatthavate, ani malkacha pravesh tya thatthavnyala uttar deto. Sadasyatva tapasani sansthechya swatachya record varun sadasya, bhumika, ani sadasya chain chi kholi derive karte, mhanun uttar vicharnyachya kshani record varun ganana kele jate.",
+   "es": "Una organización a la que el dueño pertenece interactúa con las proyecciones del dueño dentro de la relación. Una organización no afiliada llama a la puerta, y la admisión del dueño responde a la llamada. La comprobación de membresía deriva el miembro, el rol, y la profundidad de la cadena del miembro desde el propio registro de la organización, de modo que la respuesta se calcula desde el registro en el momento de preguntar.",
+   "fr": "Une organisation à laquelle le propriétaire appartient interagit avec les projections du propriétaire à l'intérieur de la relation. Une organisation non affiliée frappe, et l'admission du propriétaire répond au coup. La vérification d'appartenance dérive le membre, le rôle, et la profondeur de la chaîne du membre depuis le propre registre de l'organisation, de sorte que la réponse est calculée depuis le registre au moment de la demande.",
+   "it": "Un'organizzazione a cui il proprietario appartiene interagisce con le proiezioni del proprietario dentro la relazione. Un'organizzazione non affiliata bussa, e l'ammissione del proprietario risponde al bussare. La verifica di appartenenza deriva il membro, il ruolo, e la profondità della catena del membro dal registro proprio dell'organizzazione, così che la risposta è calcolata dal registro al momento della domanda.",
+   "nl": "Een organisatie waartoe de eigenaar behoort, interageert met de projecties van de eigenaar binnen de relatie. Een niet-aangesloten organisatie klopt, en de toelating van de eigenaar beantwoordt het kloppen. De lidmaatschapscontrole leidt lid, rol, en de diepte van de ledenketen af uit het eigen record van de organisatie, zodat het antwoord wordt berekend uit het record op het moment van vragen.",
+   "ja": "所有者が属する組織は、関係の内側で所有者のプロジェクションと相互作用します。無関係な組織はノックし、所有者の入場がそのノックに答えます。メンバーシップの確認は、組織自身の記録からメンバー、役割、およびメンバーチェーンの深さを導出するため、答えは尋ねる瞬間に記録から計算されます。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "The exercise grants, knocks, admits, and checks across organizations affiliated and not, deriving standings at query time. The student's check is the unaffiliated case: the knock is the only door, and no standing appears for a relationship the record does not carry.",
+   "mr": "Ha sarav sambandhit ani asambandhit sansthanmadhye anudan deto, thatthavto, pravesh deto, ani tapasto, query chya veli stithi derive karun. Vidyarthyachi tapasani mhanje asambandhit prakaran: thatthavne hech ekmev darvaza ahe, ani record je vahat nahi tya sambandhasathi konatihi stithi disat nahi.",
+   "es": "El ejercicio concede, llama, admite y comprueba a través de organizaciones afiliadas y no afiliadas, derivando posiciones en el momento de la consulta. La comprobación del estudiante es el caso no afiliado: la llamada es la única puerta, y no aparece ninguna posición para una relación que el registro no lleva.",
+   "fr": "L'exercice concède, frappe, admet et vérifie à travers des organisations affiliées et non affiliées, en dérivant les positions au moment de la requête. La vérification de l'étudiant est le cas non affilié : le coup est la seule porte, et aucune position n'apparaît pour une relation que le registre ne porte pas.",
+   "it": "L'esercizio concede, bussa, ammette e verifica attraverso organizzazioni affiliate e non, derivando le posizioni al momento della interrogazione. La verifica dello studente è il caso non affiliato: il bussare è l'unica porta, e nessuna posizione appare per una relazione che il registro non porta.",
+   "nl": "De oefening kent toe, klopt, laat toe, en controleert over organisaties aangesloten en niet, waarbij standings op het moment van de vraag worden afgeleid. De controle van de student is het niet-aangesloten geval: het kloppen is de enige deur, en er verschijnt geen standing voor een relatie die het record niet draagt.",
+   "ja": "この演習は、関係のある組織とない組織を横断して、付与し、ノックし、入場させ、確認し、問い合わせの時点で立場を導出します。学生の確認は無関係なケースです。ノックが唯一の扉であり、記録が担わない関係については立場は現れません。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "The pair at this integration is the grant on the organization's chain and the standing read from the member's side. The grant is written once, in one place; the standing is derived whenever asked, anywhere the record is read. The pair is checked by deriving the standing fresh and comparing it against the grant it claims to derive from.",
+   "mr": "Ya integration var jodi mhanje sansthechya chain varile anudan ani sadasyachya bajune vachleli stithi. Anudan ekda, eka thikani lihile jate; stithi jevha vicharli jate tevha, record jithe vachla jato tithe derive keli jate. Jodi stithi naveen derive karun ani ti jya anudanatun derive jhalyacha dava karte tyachyashi tulna karun tapasli jate.",
+   "es": "El par en esta integración es la concesión en la cadena de la organización y la posición leída desde el lado del miembro. La concesión se escribe una vez, en un lugar; la posición se deriva siempre que se pregunta, en cualquier lugar donde se lee el registro. El par se comprueba derivando la posición de nuevo y comparándola contra la concesión de la que afirma derivarse.",
+   "fr": "La paire à cette intégration est la concession sur la chaîne de l'organisation et la position lue depuis le côté du membre. La concession est écrite une fois, en un lieu ; la position se dérive chaque fois qu'on le demande, partout où le registre se lit. La paire se vérifie en dérivant la position à nouveau et en la comparant face à la concession dont elle prétend se dériver.",
+   "it": "La coppia in questa integrazione è la concessione sulla catena dell'organizzazione e la posizione letta dal lato del membro. La concessione è scritta una volta, in un luogo; la posizione si deriva ogni volta che viene chiesta, ovunque il registro viene letto. La coppia si verifica derivando la posizione da nuovo e confrontandola con la concessione da cui afferma di derivarsi.",
+   "nl": "Het paar bij deze integratie is de toekenning op de keten van de organisatie en de standing gelezen van de kant van het lid. De toekenning wordt eenmaal geschreven, op één plaats; de standing wordt afgeleid telkens wanneer ernaar wordt gevraagd, overal waar het record wordt gelezen. Het paar wordt gecontroleerd door de standing vers af te leiden en haar te vergelijken tegen de toekenning waarvan zij beweert af te leiden.",
+   "ja": "この統合におけるペアは、組織のチェーン上の付与と、メンバー側から読み取られた立場です。付与は一度だけ、1つの場所に書かれます。立場は、尋ねられるたびに、記録が読まれる場所ならどこでも導出されます。ペアは、立場を新たに導出し、それが導出されると主張する付与と比較することによって確認されます。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: membership can be a property of records and relationships, computed at query time, with no registry to trust or to breach. What it does not prove: a member's standing in any relationship but the one checked. Each relationship's record speaks only for itself.",
+   "mr": "Te kay siddha karta: sadasyatva record ani sambandhancha gunadharm asu shakto, query chya veli ganana kelela, vishwas thevnyasathi kinva bhednyasathi registry naslela. Te kay siddha karat nahi: tapaslelya sambandhavyatirikt konatyahi sambandhat sadasyachi stithi. Pratyek sambandhacha record fakt swatahsathich bolto.",
+   "es": "Lo que prueba: la membresía puede ser una propiedad de registros y relaciones, calculada en el momento de la consulta, sin ningún registro en el que confiar o que vulnerar. Lo que no prueba: la posición de un miembro en ninguna relación excepto la comprobada. El registro de cada relación habla solo por sí mismo.",
+   "fr": "Ce qu'elle prouve : l'appartenance peut être une propriété des registres et des relations, calculée au moment de la requête, sans aucun registre auquel faire confiance ou à enfreindre. Ce qu'elle ne prouve pas : la position d'un membre dans aucune relation sauf celle vérifiée. Le registre de chaque relation ne parle que pour lui-même.",
+   "it": "Cosa prova: l'appartenenza può essere una proprietà di registri e relazioni, calcolata al momento della interrogazione, senza alcun registro di cui fidarsi o da violare. Cosa non prova: la posizione di un membro in alcuna relazione tranne quella verificata. Il registro di ogni relazione parla solo per se stesso.",
+   "nl": "Wat het bewijst: lidmaatschap kan een eigenschap zijn van records en relaties, berekend op het moment van de vraag, zonder register om te vertrouwen of te doorbreken. Wat het niet bewijst: de standing van een lid in enige relatie behalve de gecontroleerde. Het record van elke relatie spreekt alleen voor zichzelf.",
+   "ja": "証明すること：メンバーシップは記録と関係の特性であることができ、問い合わせの時点で計算され、信頼したり侵害したりするレジストリは存在しません。証明しないこと：確認された関係以外のどの関係におけるメンバーの立場も証明しません。各関係の記録は、それ自身のためにのみ語ります。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

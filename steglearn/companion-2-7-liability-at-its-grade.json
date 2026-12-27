@@ -1,0 +1,52 @@
+{
+ "page": "companion-2-7-liability-at-its-grade",
+ "title": "Liability, at Its Grade — StegLearn",
+ "form": "lesson",
+ "languages": [
+  "en"
+ ],
+ "strings": [
+  {
+   "en": "Liability, at Its Grade"
+  },
+  {
+   "en": "A StegVerse lesson, from the State Transitions Companion — Chapter Two: The Seam, §2.7"
+  },
+  {
+   "en": "The reader set follows standing to the question of who answers for an act, and states its conclusion as a general form: only the real liability is applied to the real owner. The mathematics of this chapter contributes exactly one observation to that subject, and states it at exactly its grade. The ancestry of a grant is a path in the authority record from the act's cited grant to a root. The standing derivation already walks this path, link by link, at its fourth clause. The walk that answers 'under what authority did this act commit' and the walk that answers 'whose grant stands at the head of this act's authority' are therefore the same walk over the same record, returning the same path; the second question's answer is the path's head, a source the record names, whose grant is in the act's ancestry with its scope, and the act inside the scope."
+  },
+  {
+   "en": "No step of this observation assigns liability in any case. It establishes that the record from which standing is derived is also the record from which the answerability path is read, so that the two derivations cannot quietly diverge: a system cannot derive standing from a chain and then plead a different chain when the act is answered for. Everything beyond the observation is determination, case by case: whether a particular grant was genuinely issued by its named source, which is provenance applied to the authority record; whether a particular act fell inside its scope, which is derivable at the scope clause; whether the chain walked is the chain that governed, which is the exclusivity predicate applied to the authority record. The general form stands as a general form. This section derives the walk and names the predicates its application in any case depends on, and does not decide any case, because deciding cases is the Chamber's work, not a theorem's."
+  },
+  {
+   "en": "The act"
+  },
+  {
+   "en": "Perform both walks in the exhibit over the §2.0 record and compare them as lists. State the head of the path and what the equality of the walks establishes — and what it does not decide."
+  },
+  {
+   "en": "An act commits under grant g2 of the §2.0 record. Two questions are put to the record.\n\nUnder what authority did this act commit? The standing derivation answers at its fourth clause, walking the ancestry link by link: g2 -> g1 -> g0 -> the root, whose basis the record names and the derivation cites.\n\nWhose grant stands at the head of this act's authority — who answers for it, at the record's grade? The answerability walk runs: g2 -> g1 -> g0 -> the root.\n\nThe two walks are the same walk: clause 4's path and the answerability path are identical as lists, g2 -> g1 -> g0. The head of the path is the root the record names: the source whose grant is in the act's ancestry, with its scope, and the act inside the scope."
+  },
+  {
+   "en": "The observation is small and its smallness is its strength. Because the two walks are one walk, an answerability dispute cannot be settled by producing a second, friendlier chain after the fact: the chain that would have to be produced is the chain the standing derivation already walked, and any difference between them is a divergence with an address, under the pair construction. What the exhibit does not contain is a decided case. No act in it is found liable or absolved; the walk returns a path and a head, and the application of the general form to any real act waits on the predicates the analysis names, determined where determinations are made."
+  },
+  {
+   "en": "Assessment"
+  },
+  {
+   "en": "1. State the observation of this section in one sentence. 2. The two walks in the exhibit: are they the same list? What is the head of the path? 3. Why can a system not plead a different chain for answerability than the chain it derived standing from? 4. Name the three case-by-case questions that stand between the observation and any decided case, and the predicate or clause each belongs to."
+  },
+  {
+   "en": "What it proves, and what it does not prove"
+  },
+  {
+   "en": "What it proves: answerability is read off the same record, by the same walk, as standing — one derivation, two questions, no divergence possible between them that the record cannot locate. What it does not prove: liability in any case. The observation assigns nothing; it fixes the record from which a determination, made where determinations are made, would have to read."
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50."
+  },
+  {
+   "en": "Return to the table of contents"
+  }
+ ]
+}

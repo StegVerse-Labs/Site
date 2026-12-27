@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Pending Act and the Three Answers — StegLearn</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1a1a1a; --dim: #5a5a5a; --line: #c9c9c9; --bg: #ffffff; --card: #f4f4f2; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ececec; --dim: #a8a8a8; --line: #3d3d3d; --bg: #161616; --card: #202020; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px 48px; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 24px 0 6px; }
+  p { margin: 0 0 14px; }
+  .byline { color: var(--dim); font-size: 16px; margin-bottom: 18px; }
+  .note { color: var(--dim); font-size: 15px; }
+  .exhibit { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; white-space: pre-line; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>The Pending Act and the Three Answers</h1>
+  <p class="byline">A StegVerse lesson, from the State Transitions Companion — Chapter Two: The Seam, §2.3</p>
+  <p>An act with a life longer than an instant meets revocation in the middle, and the mathematics must say where in the act's life standing is evaluated. A governed act stands on its act chain as a sequence of entries: an append entry, at which the act is born pending; a settlement entry; a commitment, the entry after which the act's effect is irreversible within the system that keeps the chain; and an abort entry, recording termination without effect. The commitment boundary of the act is the last entry position at which an abort can still stand in place of a commitment: a position in the act's own construction, named by the construction, not a moment estimated from outside it.</p>
+  <p>Three candidate disciplines answer the question, and they are three different functions of the record, not three speeds of one discipline. Inheritance governs the commitment by the verdict derived when the act was appended. Instantaneous enforcement governs it by the condition that no closing stand at any point of the interval from append to boundary, evaluated over the whole interval including points at which no entry of the act stands. Boundary re-derivation governs it by the verdict derived at the boundary itself, as a constituent of the boundary entry: if the verdict is STANDS the commitment may stand; if FALLEN or UNRESOLVED, the entry at the boundary is the abort. The three disagree on exactly the records where a closing stands in the interval. On such a record inheritance returns the stale verdict; instantaneous enforcement names the right condition in a form no derivation over the act's record can discharge, because the condition quantifies over points between the act's entries, where the act performs no evaluation and records nothing; and boundary re-derivation returns the current verdict at the only point where returning it still governs the outcome.</p>
+  <h2>The act</h2>
+  <p>Derive the governing verdict under each of the three disciplines on the exhibit's one record. For the second discipline, state exactly why no derivation performed at the boundary discharges its condition.</p>
+  <p class="exhibit">One record, three disciplines. A pending act citing grant ga is appended at point k0 = 2; a closing of ga stands at index 4; the act reaches its commitment boundary at point kb = 6. The act's own entries stand at points 2 and 6; no entry of the act stands at points 3, 4, or 5.
+
+Discipline 1, inheritance: the commitment is governed by Stand(ga, the transition, k0 = 2) = STANDS. The settlement leg carries that verdict forward and spends it at the boundary.
+
+Discipline 2, instantaneous enforcement: the commitment is governed by the condition that no closing stand at any point of [2, 6]. The condition quantifies over points 3, 4, and 5, at which the act performs no evaluation and records nothing: no derivation over the act's record and the authority record, performed at the boundary, discharges it.
+
+Discipline 3, boundary re-derivation: the commitment is governed by Stand(ga, the transition, kb = 6) = FALLEN (clause 3), derived at the boundary as a constituent of the boundary entry. On this verdict the entry that stands at the boundary is the abort, carrying the verdict and its named clause.</p>
+  <p>One record, and the disciplines part company on it, which is the proof that they are different functions and not different speeds. Inheritance spends a verdict that was true at its point and is false at the boundary; nothing in the discipline notices, because nothing in it derives at the boundary. Instantaneous enforcement notices everything and can be performed by nothing: its condition is a property of an interval of points, and a discrete record contains derivations only where entries stand. Boundary re-derivation is the only one of the three that is both a function of the record and evaluated where it governs. The examination of the next section is a theorem about exactly this fork, stated over a record that stands on a live endpoint.</p>
+  <h2>Assessment</h2>
+  <p>1. Name the four entry kinds of an act's lifecycle, and define the commitment boundary. 2. On the exhibit's record, what does inheritance return, and what is wrong with it? 3. Why is instantaneous enforcement not a derivation over the act's record? Name the points its condition quantifies over that defeat it. 4. Under boundary re-derivation, what entry stands at the boundary of the exhibit's act, and what does it carry?</p>
+  <h2>What it proves, and what it does not prove</h2>
+  <p>What it proves: the place of evaluation is a construction choice with three distinct candidates, two of which fail on the records that matter — one by staleness, one by being unstatable as a derivation over records. What it does not prove: that any built leg is of the third construction. That is shown per build, by exercise, at its own receipts — the next section's examination being the set's worked case.</p>
+  <p>Learning is open. Validation is the gated act, at the ratified $0.50.</p>
+  <p class="note"><a href="/">Return to the table of contents</a></p>
+</main>
+<script src="/i18n.js?v=5"></script>
+</body>
+</html>

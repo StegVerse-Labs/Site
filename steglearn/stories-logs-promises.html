@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stories, Logs, and Promises — StegLearn</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1a1a1a; --dim: #5a5a5a; --line: #c9c9c9; --bg: #ffffff; --card: #f4f4f2; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ececec; --dim: #a8a8a8; --line: #3d3d3d; --bg: #161616; --card: #202020; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px 48px; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 24px 0 6px; }
+  p { margin: 0 0 14px; }
+  .byline { color: var(--dim); font-size: 16px; margin-bottom: 18px; }
+  .note { color: var(--dim); font-size: 15px; }
+  .exhibit { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; white-space: pre-line; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Stories, Logs, and Promises</h1>
+  <p class="byline">A StegVerse lesson, from the StegVerse record</p>
+  <p>Start with something small enough to hold in one hand. A payment leaves your account on a Tuesday. On Wednesday the money is not where it was supposed to arrive, and you call the bank. The bank is not lying to you; that is the first thing to understand. The bank looks at its screens and tells you, honestly, what its screens say: a transfer was initiated, a confirmation was issued, the funds were released. Every word of that may be true, and none of it is the payment. It is the bank's story of the payment, a story the bank's systems tell the bank, which the bank now tells you. Somewhere between your account and the other end, something crossed or did not cross, in some amount, under somebody's authority. The story and the crossing are two different things, and when they disagree, it is always the story you are shown and the crossing you are missing.</p>
+  <p>This is not a defect of banks. It is the ordinary condition of every system that acts and then describes its actions afterward, in a separate step, from memory. A log is a memory. When a program finishes doing something, it writes down what it believes it did, and the writing happens after the act, in different code, under different pressures, and it can be edited, rotated, truncated, or lost without the act itself changing in the slightest. A promise is the same shape pointed the other way: a statement about an act that has not happened yet, kept separately from the act, so that when the time comes the two may or may not meet. Notice what story, log, promise, and evidence assembled afterward all have in common. The act is one event. The evidence of the act is another event, later, elsewhere, in somebody's custody. Everything we call accountability is an attempt to stitch those two events back together after the fact, and the stitching is where the trouble lives. The record is kept by the actor, about the actor, and offered by the actor in the actor's defense. A machine act leaves exactly what it was built to leave, no more, and what it was built to leave is a story. The question the books open with is whether the evidence can be made part of the crossing instead of a report about the crossing, so that the two cannot come apart, cannot be edited separately, cannot be lost separately, and do not have to be trusted separately. It can, and the receipt is the form it takes.</p>
+  <h2>The act</h2>
+  <p>The exhibit presents one crossing three ways: as its paired receipt, as a log line, and as a promise. The log line and the promise are renderings, built for this lesson and labelled as renderings; the receipt is a chain you can recompute. For each of the three, state whether a stranger can replay it, and what exactly the stranger would be holding if they tried.</p>
+  <p class="exhibit">THE RECEIPT (the crossing itself, paired):
+1 | ff0ae0c17e015500600b52c065de6826b7cc5b9a0337e8a7adb2a4459ebd21c7 | A crossing is presented: a payment of 40 units from the sender side to the receiver side, under a stated authority.
+2 | fed2ef75ae8a97376d7f7c7d0506f2cb05e073b6fce6858698e0d7e5408b162a | The crossing is judged under the named governance and dispositioned ALLOW; the payment settles and the pair closes, both sides carrying the receipt.
+Terminal: fed2ef75ae8a97376d7f7c7d0506f2cb05e073b6fce6858698e0d7e5408b162a
+
+RENDERING - A LOG LINE (built for this lesson; a description written after the act):
+2026-12-19 03:12:07 INFO payment-service: transfer of 40 units completed successfully, ref 8841.
+
+RENDERING - A PROMISE (built for this lesson; a statement made before the act):
+"We will deliver the 40 units to the receiver by Friday, as agreed."</p>
+  <p>The log line asserts completion and offers nothing to check: no authority, no disposition, no hash, no other side. It could be edited tonight and nothing anywhere would disagree with the edit. The promise asserts an intention and is separated from the act by everything that has not happened yet. The receipt is neither a description nor an intention. It is constitutive of the act: the crossing is not complete without its pair, the pair's entries hash one to the next, and a stranger can recompute the terminal from the entries alone and hold the result against any copy. When the story and the crossing disagree, the story is what you are shown and the crossing is what you are missing. The exhibit is built so you can feel the difference in your hands: two of its three parts cannot be replayed at all, and the third cannot be edited without the edit acquiring an address.</p>
+  <h2>Assessment</h2>
+  <p>1. Recompute the receipt's terminal from its two entries. Does it match the exhibit? 2. Which of the three parts of the exhibit can be replayed, and what property makes replay possible for that part and impossible for the other two? 3. The log line is edited after the fact to read 400 units instead of 40: what, anywhere, contradicts the edit? 4. The promise is kept and the payment settles exactly as promised: state what the promise contributed to the evidence of the act.</p>
+  <h2>What it proves, and what it does not prove</h2>
+  <p>What it proves: the difference between a description of an act and the act's own evidence is mechanical, not rhetorical, and can be exhibited on a single crossing: replayability, pairing, and resistance to silent edit are properties one of the three forms carries and the other two structurally lack. What it does not prove: that any particular live log is false, or that any particular promise will be broken. Stories and promises are graded case by case, against crossings, which is precisely the arrangement this lesson exists to make possible.</p>
+  <p>Learning is open. Validation is the gated act, at the ratified $0.50.</p>
+  <p class="note"><a href="/">Return to the table of contents</a></p>
+</main>
+<script src="/i18n.js?v=5"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+{
+ "page": "ratings",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "Ratings",
+   "mr": "Ratings",
+   "es": "Calificaciones",
+   "fr": "Évaluations",
+   "it": "Valutazioni",
+   "nl": "Beoordelingen",
+   "ja": "レーティング"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "Lane ratings live in the Knowledge Chamber. Performance rows are receipted in as work is discharged: the lane, the capability, the elapsed time, the outcome, the depth, the cost. Ratings are folded from those rows at query time, on the axes of time to respond, depth of thought, and instant answers, with grades of Demonstrated, Provisional, Not Demonstrated, Suspended on fabrication at a capability, and Unrated.",
+   "mr": "Lane ratings Knowledge Chamber madhe rahtat. Performance rows kaam discharge hot asatana receipt kelya jatat: lane, kshamata, gelela vel, nikal, khol, kimmat. Ratings tya rows varun query chya veli fold kelya jatat, uttar denyachya vel, vicharachi kholi, ani tatkshan uttare ya akshan var, Demonstrated, Provisional, Not Demonstrated, ekha kshamatevar banavatikaranavar Suspended, ani Unrated ya grades sah.",
+   "es": "Las calificaciones de carriles viven en la Knowledge Chamber. Las filas de rendimiento se reciben a medida que el trabajo se descarga: el carril, la capacidad, el tiempo transcurrido, el resultado, la profundidad, el costo. Las calificaciones se pliegan desde esas filas en el momento de la consulta, en los ejes de tiempo para responder, profundidad de pensamiento, y respuestas instantáneas, con grados de Demonstrated, Provisional, Not Demonstrated, Suspended por fabricación en una capacidad, y Unrated.",
+   "fr": "Les évaluations de voies vivent dans la Knowledge Chamber. Les lignes de performance sont reçues au fur et à mesure que le travail est déchargé : la voie, la capacité, le temps écoulé, le résultat, la profondeur, le coût. Les évaluations sont pliées à partir de ces lignes au moment de la requête, sur les axes du temps de réponse, de la profondeur de pensée, et des réponses instantanées, avec les grades Demonstrated, Provisional, Not Demonstrated, Suspended pour fabrication à une capacité, et Unrated.",
+   "it": "Le valutazioni delle corsie vivono nella Knowledge Chamber. Le righe di prestazione vengono ricevute man mano che il lavoro viene scaricato: la corsia, la capacità, il tempo trascorso, il risultato, la profondità, il costo. Le valutazioni vengono piegate da quelle righe al momento della query, sugli assi del tempo di risposta, della profondità di pensiero, e delle risposte istantanee, con gradi di Demonstrated, Provisional, Not Demonstrated, Suspended per fabbricazione a una capacità, e Unrated.",
+   "nl": "Lane-beoordelingen leven in de Knowledge Chamber. Prestatierijen worden ontvangen naarmate werk wordt ontlast: de lane, de capaciteit, de verstreken tijd, de uitkomst, de diepte, de kosten. Beoordelingen worden op het moment van de query uit die rijen gevouwen, op de assen van tijd om te reageren, diepte van denken, en onmiddellijke antwoorden, met graden van Demonstrated, Provisional, Not Demonstrated, Suspended bij fabricage op een capaciteit, en Unrated.",
+   "ja": "レーンレーティングはKnowledge Chamberに存在します。パフォーマンス行は、作業が解放されるにつれて領収されます。レーン、能力、経過時間、結果、深さ、コストです。レーティングはクエリ時にそれらの行から折りたたまれ、応答までの時間、思考の深さ、即時の回答の軸に沿って、Demonstrated、Provisional、Not Demonstrated、能力における捏造によるSuspended、そしてUnratedのグレードを持ちます。"
+  },
+  {
+   "en": "Nothing in a rating is self-declared and nothing is hand-set; glyph counts derive from the folded record. A lane with no history is UNRATED, not zero, because the absence of evidence is a different fact from evidence of failure, and the fold keeps them different.",
+   "mr": "Rating madhil kahihi swataha ghoshit naste ani kahihi hatane set naste; glyph sankhya fold kelelya record varun yetat. Itihas nasaleli lane UNRATED aste, shunya nahi, karan puravyacha abhav ha apayashachya puravya peksha vegla tathya aahe, ani fold tyana vegle thevte.",
+   "es": "Nada en una calificación es autodeclarado y nada se ajusta a mano; los conteos de glifos derivan del registro plegado. Un carril sin historia es UNRATED, no cero, porque la ausencia de evidencia es un hecho diferente de la evidencia de fracaso, y el pliegue los mantiene diferentes.",
+   "fr": "Rien dans une évaluation n'est auto-déclaré et rien n'est réglé à la main ; les comptes de glyphes dérivent de l'enregistrement plié. Une voie sans histoire est UNRATED, pas zéro, parce que l'absence de preuves est un fait différent de la preuve d'échec, et le pli les maintient différents.",
+   "it": "Nulla in una valutazione è autodichiarato e nulla è impostato a mano; i conteggi dei glifi derivano dal record piegato. Una corsia senza storia è UNRATED, non zero, perché l'assenza di prove è un fatto diverso dalla prova di fallimento, e la piega li mantiene diversi.",
+   "nl": "Niets in een beoordeling is zelfverklaard en niets wordt met de hand ingesteld; glyfentellingen leiden af van het gevouwen record. Een lane zonder geschiedenis is UNRATED, niet nul, omdat de afwezigheid van bewijs een ander feit is dan bewijs van falen, en de vouw houdt ze verschillend.",
+   "ja": "レーティングの中の何も自己申告ではなく、何も手で設定されません。グリフの数は折りたたまれた記録から導かれます。履歴のないレーンはゼロではなくUNRATEDです。なぜなら、証拠の不在は失敗の証拠とは異なる事実であり、折りたたみはそれらを異なるものに保つからです。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "The exercise receipts performance rows and folds ratings at query time, checking the grades against the rows by hand: a lane with three verified repetitions stands Demonstrated, a lane with none stands Unrated, and a fabricated row suspends its lane at that capability. The student's check is the unrated lane: the fold refuses to invent a grade for it.",
+   "mr": "Vyayam performance rows receipt karato ani query chya veli ratings fold karato, grades rows viruddha hatane tapasun: teen padtallelya punaravrutti asaleli lane Demonstrated ubhi aste, ekahi nasaleli lane Unrated ubhi aste, ani ek banavati row tichya lane la tya kshamatevar suspend karte. Vidyarthyachi tapas mhanje unrated lane: fold tichyaasaathi grade shodhun kadhnyas nakar dete.",
+   "es": "El ejercicio recibe filas de rendimiento y pliega calificaciones en el momento de la consulta, comprobando los grados contra las filas a mano: un carril con tres repeticiones verificadas está Demonstrated, un carril sin ninguna está Unrated, y una fila fabricada suspende su carril en esa capacidad. La comprobación del estudiante es el carril sin calificar: el pliegue se niega a inventar un grado para él.",
+   "fr": "L'exercice reçoit des lignes de performance et plie les évaluations au moment de la requête, vérifiant les grades par rapport aux lignes à la main : une voie avec trois répétitions vérifiées se tient Demonstrated, une voie sans aucune se tient Unrated, et une ligne fabriquée suspend sa voie à cette capacité. La vérification de l'étudiant est la voie non évaluée : le pli refuse d'inventer un grade pour elle.",
+   "it": "L'esercizio riceve righe di prestazione e piega le valutazioni al momento della query, controllando i gradi rispetto alle righe a mano: una corsia con tre ripetizioni verificate sta Demonstrated, una corsia senza nessuna sta Unrated, e una riga fabbricata sospende la sua corsia a quella capacità. La verifica dello studente è la corsia senza valutazione: la piega si rifiuta di inventare un grado per essa.",
+   "nl": "De oefening ontvangt prestatierijen en vouwt beoordelingen op het moment van de query, de graden met de hand tegen de rijen controlerend: een lane met drie geverifieerde herhalingen staat Demonstrated, een lane met geen staat Unrated, en een gefabriceerde rij schorst haar lane op die capaciteit. De controle van de student is de onbeoordeelde lane: de vouw weigert er een graad voor te verzinnen.",
+   "ja": "この演習はパフォーマンス行を領収し、クエリ時にレーティングを折りたたみ、手作業で行に対してグレードを確認します。3回の検証済みの繰り返しを持つレーンはDemonstratedとして立ち、1つもないレーンはUnratedとして立ち、捏造された行はその能力においてそのレーンを停止させます。学生の確認は、レーティングのないレーンです。折りたたみは、そのレーンのためにグレードを作り出すことを拒否します。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "The pair at this integration is the performance row and the folded grade. The row is the lane's discharged work, receipted at the time; the grade is the chamber's derivation, recomputed whenever asked. A grade can always be unfolded back into the rows that produced it, which is what makes it a grade rather than a reputation.",
+   "mr": "Ya integration var jodi mhanje performance row ani fold kelela grade. Row mhanje lane che discharge kelele kaam, tya veli receipt kelele; grade mhanje chamber chi vyutpatti, vicharle tevha kadhi punha mojleli. Grade nehmich jya rows ni to nirman kela tyanchya madhe punha ughadta yeto, jach tyala reputation nahi tar grade banavate.",
+   "es": "El par en esta integración es la fila de rendimiento y el grado plegado. La fila es el trabajo descargado del carril, recibido en su momento; el grado es la derivación de la cámara, recomputada cada vez que se pide. Un grado siempre puede desplegarse de nuevo en las filas que lo produjeron, que es lo que lo convierte en un grado en lugar de una reputación.",
+   "fr": "La paire à cette intégration est la ligne de performance et le grade plié. La ligne est le travail déchargé de la voie, reçu à l'époque ; le grade est la dérivation de la chambre, recomputée chaque fois qu'on le demande. Un grade peut toujours être déplié de nouveau dans les lignes qui l'ont produit, ce qui en fait un grade plutôt qu'une réputation.",
+   "it": "La coppia a questa integrazione è la riga di prestazione e il grado piegato. La riga è il lavoro scaricato della corsia, ricevuto all'epoca; il grado è la derivazione della camera, ricalcolata ogni volta che viene chiesta. Un grado può sempre essere dispiegato di nuovo nelle righe che lo hanno prodotto, che è ciò che lo rende un grado invece di una reputazione.",
+   "nl": "Het paar bij deze integratie is de prestatierij en de gevouwen graad. De rij is het ontlaste werk van de lane, ontvangen op dat moment; de graad is de afleiding van de kamer, herberekend telkens wanneer erom wordt gevraagd. Een graad kan altijd worden teruggevouwen in de rijen die haar produceerden, wat haar tot een graad maakt in plaats van een reputatie.",
+   "ja": "この統合におけるペアは、パフォーマンス行と折りたたまれたグレードです。行はレーンの解放された作業であり、その時点で領収されました。グレードはチャンバーの導出であり、求められるたびに再計算されます。グレードは、それを生み出した行の中に常に戻して展開できます。それが、それを評判ではなくグレードにしているのです。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: grading can be entirely derived from receipted work, with absence kept distinct from failure. What it does not prove: future performance. A rating is a fold over the past, and the next act is graded when it is discharged, not before.",
+   "mr": "Te kay siddha karta: mulyankan purnapane receipt kelelya kamavarun kadhta yete, abhav apayasha pasun vegla thevun. Te kay siddha karat nahi: bhavishyatil kamgiri. Rating mhanje bhootkalavaril fold, ani pudhchi kruti jevha discharge hote tevha mojali jate, aadhi nahi.",
+   "es": "Lo que prueba: la calificación puede derivarse enteramente del trabajo recibido, con la ausencia mantenida distinta del fracaso. Lo que no prueba: el rendimiento futuro. Una calificación es un pliegue sobre el pasado, y el próximo acto se califica cuando se descarga, no antes.",
+   "fr": "Ce qu'elle prouve : la notation peut être entièrement dérivée du travail reçu, l'absence étant maintenue distincte de l'échec. Ce qu'elle ne prouve pas : la performance future. Une évaluation est un pli sur le passé, et le prochain acte est noté lorsqu'il est déchargé, pas avant.",
+   "it": "Cosa prova: la valutazione può essere interamente derivata dal lavoro ricevuto, con l'assenza mantenuta distinta dal fallimento. Cosa non prova: la prestazione futura. Una valutazione è una piega sul passato, e il prossimo atto viene valutato quando viene scaricato, non prima.",
+   "nl": "Wat het bewijst: beoordeling kan geheel worden afgeleid uit ontvangen werk, met afwezigheid verschillend gehouden van falen. Wat het niet bewijst: toekomstige prestaties. Een beoordeling is een vouw over het verleden, en de volgende handeling wordt beoordeeld wanneer zij wordt ontlast, niet eerder.",
+   "ja": "証明すること：評価は、領収された作業から完全に導くことができ、不在は失敗とは別に保たれます。証明しないこと：将来のパフォーマンス。レーティングは過去に対する折りたたみであり、次の行為は、それが解放されるときに評価され、それ以前ではありません。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "page": "companion-1-3-the-fold",
+ "title": "The Fold: State as a Derived Quantity — StegLearn",
+ "form": "lesson",
+ "languages": [
+  "en"
+ ],
+ "strings": [
+  {
+   "en": "The Fold: State as a Derived Quantity"
+  },
+  {
+   "en": "A StegVerse lesson, from the State Transitions Companion — Chapter One: The Replay Boundary, §1.3"
+  },
+  {
+   "en": "The fold of a chain under a step rule is the sequence of states the chain's transitions produce, starting from the initial state the genesis entry declares. At each later entry the step rule is applied to the standing state and the entry's transition; if it returns FAIL, the fold fails at that index; if it returns a state, the fold requires that state to equal the recorded to-state, and fails at that index if it differs. When the fold completes, the terminal state is the chain's state under the named rule, and the fold has also accumulated the entries' dispositions in order: the pair, terminal state and disposition sequence, is what the chain, under the rule, claims happened."
+  },
+  {
+   "en": "The fold is a function of the record. Any two evaluations of the fold over the same chain under the same rule produce the same outcome: the same failure index, or the same terminal state and disposition sequence. There is no input other than the chain and the rule, no appeal to wall-clock time, and no standing process whose internal condition could enter the result. This is the mathematical content of the clause that there is no traditional runtime: state is not maintained by a process running between events; state is the fold of the receipts standing at the point in question. Two corollaries follow. Any claimed state not presented as the fold of a named chain under a named rule is, within this mathematics, a claim and nothing more. And whether anything is pending, open, or outstanding at a point is a property of the fold over the record standing at that point: liveness is read, not announced."
+  },
+  {
+   "en": "The act"
+  },
+  {
+   "en": "Fold the chain in the exhibit under its stated rule, checking each recorded to-state against the computed state. Then fold the variant and state where it fails and why."
+  },
+  {
+   "en": "The step rule of this exhibit: a CREDIT transition from state s with cost c produces s + c; the fold requires the computed state to equal the recorded to-state.\n\nThe chain:\nseq 0 | prev null | hash 0bb746ada1a560dac697fb53dc1864498cd842c0d6b9eb88a7dd86615e66ecc3 | {\"aspect\":\"OPEN\",\"body\":\"genesis: the balance stands at zero\",\"cost\":0,\"from\":null,\"to\":0} | ALLOW\nseq 1 | prev 0bb746ada1a560dac697fb53dc1864498cd842c0d6b9eb88a7dd86615e66ecc3 | hash 6b2cd8bbc4959b394bbccf1e448f5073168f996951e949565c7c23303add10ba | {\"aspect\":\"CREDIT\",\"body\":\"a crossing credited\",\"cost\":40,\"from\":0,\"to\":40} | ALLOW\nseq 2 | prev 6b2cd8bbc4959b394bbccf1e448f5073168f996951e949565c7c23303add10ba | hash 54ab0954bf3c7c20fac0306627ff948fcb30076fce8327eaf60ef7b5f62e7ce5 | {\"aspect\":\"CREDIT\",\"body\":\"a crossing credited\",\"cost\":25,\"from\":40,\"to\":65} | ALLOW\nseq 3 | prev 54ab0954bf3c7c20fac0306627ff948fcb30076fce8327eaf60ef7b5f62e7ce5 | hash 2a6f2923410c7187fe8680fc96333f363e64100b307252755a7f7f26354fdf63 | {\"aspect\":\"CREDIT\",\"body\":\"a crossing credited\",\"cost\":25,\"from\":65,\"to\":90} | ALLOW\nseq 4 | prev 2a6f2923410c7187fe8680fc96333f363e64100b307252755a7f7f26354fdf63 | hash 67f38f0a9b040e4c07993196b4439966ee2e671fd907c15e82e8fb369101d371 | {\"aspect\":\"DEBIT\",\"body\":\"a reading of the standing state\",\"cost\":0,\"from\":90,\"to\":90} | ALLOW\n\nThe fold: state after entry 0 = 0; after entry 1 = 40; after entry 2 = 65; after entry 3 = 90; after entry 4 = 90.\nstate(C, Step) = 90. Disposition sequence accumulated: ALLOW, ALLOW, ALLOW, ALLOW, ALLOW.\n\nThe variant: entry 3 records to = 95 where the rule computes 65 + 25 = 90. The fold fails at index 3: the computed state differs from the recorded to-state."
+  },
+  {
+   "en": "Notice what the variant's failure is. The variant chain is well-formed: its digests and linkage all check, because the recorded to-state of 95 was sealed into the entry when the entry was written. Well-formedness and foldability are different checks over the same record, and a chain can pass one and fail the other. The fold is the check that the record's claimed states follow from its transitions under the rule; the digest checks only that the record is the record it was written as. A reader who runs only the digest checks has verified a transcript, not a derivation."
+  },
+  {
+   "en": "Assessment"
+  },
+  {
+   "en": "1. State the fold's two failure conditions. 2. Give the fold's state sequence for the exhibit chain, and state(C, Step). 3. At which index does the variant's fold fail, and which condition fails there? 4. A component reports a state from its own maintained store. Under the chapter's corollaries, what is that report, and what would make it derived?"
+  },
+  {
+   "en": "What it proves, and what it does not prove"
+  },
+  {
+   "en": "What it proves: state is a derived quantity, recomputable by any reader from the record and the named rule, and a fold failure localizes to the first index whose recorded state the rule does not produce. What it does not prove: that the named rule is complete over the cases that can arise (OPEN-3), or that the record folded is the whole record (OPEN-4). The fold is correct relative to its inputs, and it names them."
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50."
+  },
+  {
+   "en": "Return to the table of contents"
+  }
+ ]
+}

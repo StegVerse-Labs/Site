@@ -1,0 +1,378 @@
+{
+ "page": "reproducibility",
+ "title": "Lesson 31: Reproducibility",
+ "form": "lesson",
+ "series": "pay-as-you-go",
+ "phase": "Phase 2",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "Lesson 31: Reproducibility",
+   "mr": "Dhada 31: Reproducibility",
+   "es": "Lección 31: Reproducibilidad",
+   "fr": "Leçon 31 : Reproductibilité",
+   "it": "Lezione 31: Riproducibilità",
+   "nl": "Les 31: Reproduceerbaarheid",
+   "ja": "レッスン 31：再現性"
+  },
+  {
+   "en": "This lesson stands in the StegLearn pay-as-you-go series. The reading and the practice on your own device are free. The workstation part stands behind the resource gate described on this page, under the series' boundary rule: as free as it can be up to the point where additional resources must be presented for the lesson. Its subject is reproducibility: random seeds, environment lockfiles, dataset versions, model versions, and experiment logs, the roadmap's list. Every earlier lesson in this phase has been quietly practising it (seeds in receipts, datasets under hashes, settings named); this lesson makes the practice itself the subject and receipts each piece.",
+   "mr": "Ha dhada StegLearn chya pay-as-you-go series madhe ubha aahe. Vachan aani tumchya swatachya device varil practice mofat aahe. Workstation cha bhag ya page var varnan kelelya resource gate chya mage ubha aahe, series chya boundary rule khali: dhadyasathi additional resources present karave lagtil tya point parant shakya titke mofat. Tyacha vishay reproducibility aahe: random seeds, environment lockfiles, dataset versions, model versions, aani experiment logs, roadmap chi yadi. Ya phase madhil pratyek aadhlacha dhada shant pane tyacha sarav karat hota (receipts madhe seeds, hashes khali datasets, settings naav dilelya); ha dhada saravala swatalach vishay banavto aani pratyek tukda receipt karto.",
+   "es": "Esta lección se encuentra en la serie de pago por uso de StegLearn. La lectura y la práctica en tu propio dispositivo son gratuitas. La parte de la estación de trabajo se encuentra tras la puerta de recursos descrita en esta página, bajo la regla de límite de la serie: tan gratuita como pueda ser hasta el punto en que deban presentarse recursos adicionales para la lección. Su tema es la reproducibilidad: semillas aleatorias, archivos de bloqueo de entorno, versiones de conjuntos de datos, versiones de modelos y registros de experimentos, la lista de la hoja de ruta. Cada lección anterior de esta fase la ha estado practicando en silencio (semillas en los recibos, conjuntos de datos bajo hashes, ajustes nombrados); esta lección convierte la práctica misma en tema y registra cada pieza.",
+   "fr": "Cette leçon se trouve dans la série au paiement à l'usage de StegLearn. La lecture et la pratique sur votre propre appareil sont gratuites. La partie poste de travail se trouve derrière la porte de ressources décrite sur cette page, sous la règle de limite de la série : aussi gratuite qu'elle peut l'être jusqu'au point où des ressources supplémentaires doivent être présentées pour la leçon. Son sujet est la reproductibilité : graines aléatoires, fichiers de verrouillage d'environnement, versions des jeux de données, versions des modèles et journaux d'expériences, la liste de la feuille de route. Chaque leçon précédente de cette phase la pratiquait en silence (graines dans les reçus, jeux de données sous hashes, réglages nommés) ; cette leçon fait de la pratique elle-même le sujet et reçoit chaque pièce.",
+   "it": "Questa lezione si trova nella serie a consumo di StegLearn. La lettura e la pratica sul proprio dispositivo sono gratuite. La parte della postazione di lavoro si trova dietro il cancello di risorse descritto in questa pagina, sotto la regola di confine della serie: gratuita quanto può esserlo fino al punto in cui devono essere presentate risorse aggiuntive per la lezione. Il suo argomento è la riproducibilità: semi casuali, file di blocco dell'ambiente, versioni dei set di dati, versioni dei modelli e registri degli esperimenti, l'elenco della tabella di marcia. Ogni lezione precedente di questa fase l'ha praticata in silenzio (semi nelle ricevute, set di dati sotto hash, impostazioni nominate); questa lezione rende la pratica stessa l'argomento e registra ogni pezzo.",
+   "nl": "Deze les staat in de pay-as-you-go-serie van StegLearn. Het lezen en het oefenen op je eigen apparaat zijn gratis. Het werkstationdeel staat achter de resource gate die op deze pagina wordt beschreven, onder de grensregel van de serie: zo gratis als het kan zijn tot het punt waarop aanvullende resources voor de les moeten worden gepresenteerd. Het onderwerp is reproduceerbaarheid: random seeds, environment lockfiles, dataset versions, model versions en experiment logs, de lijst van de roadmap. Elke eerdere les in deze fase heeft haar in stilte beoefend (seeds in receipts, datasets onder hashes, settings benoemd); deze les maakt de beoefening zelf tot onderwerp en receipt elk stuk.",
+   "ja": "このレッスンは StegLearn の従量課金シリーズにあります。読み物と自分の端末での練習は無料です。ワークステーション部分は、このページに記述されたリソースゲートの背後にあり、シリーズの境界ルールの下にあります。すなわち、レッスンのために追加のリソースを提示しなければならない地点までは、可能な限り無料です。その主題は再現性です。ランダムシード、環境ロックファイル、データセットのバージョン、モデルのバージョン、実験ログという、ロードマップのリストです。このフェーズのこれまでのすべてのレッスンは静かにそれを実践してきました（レシートの中のシード、ハッシュの下のデータセット、名指された設定）。このレッスンはその実践自体を主題とし、各要素をレシートします。"
+  },
+  {
+   "en": "Sameness, as a hash",
+   "mr": "Sarkhepan, hash mhanun",
+   "es": "La igualdad, como un hash",
+   "fr": "L'identité, comme un hash",
+   "it": "L'uguaglianza, come un hash",
+   "nl": "Gelijkheid, als een hash",
+   "ja": "同一性を、ハッシュとして"
+  },
+  {
+   "en": "Fit Lesson 27's forest three times: twice at seed 7, once at seed 8. Hash the test scores each time. The two seed-7 hashes agree exactly (first sixteen characters 644475e84a02c599); the seed-8 hash differs (8e4dbda482f444df). Sameness and difference stop being impressions and become facts anyone can recompute. The version record then names every artifact the experiments depend on: the dataset by its SHA-256 (da8ca5ad44cd91db9934aa06a8c5249dab048aca96a819e581e5c0f934350835), the generator code by its hash (5bd9376e...), the model code by its hash (60a5fd5c...), Python 3.12.3, NumPy 1.26.4. An experiment whose dependencies are named at this grain can be re-run; one named as 'the data' and 'the code' cannot, and the difference is the whole lesson.",
+   "mr": "Lesson 27 cha forest teen vela fit kara: donada seed 7 var, ekda seed 8 var. Pratyek vela test scores hash kara. Don seed-7 hashes nemke julatat (pahili sola akshare 644475e84a02c599); seed-8 hash vegala aahe (8e4dbda482f444df). Sarkhepan aani fark chhap asane thambun konihi punha moju shakel ase tathya hotat. Version record mag prayog avalambun asalelya pratyek artifact la naav dete: dataset tyachya SHA-256 ne (da8ca5ad44cd91db9934aa06a8c5249dab048aca96a819e581e5c0f934350835), generator code tyachya hash ne (5bd9376e...), model code tyachya hash ne (60a5fd5c...), Python 3.12.3, NumPy 1.26.4. Jya prayogachya avalambitva ya grain var naav dilelya ahet to punha chalavta yeto; 'the data' aani 'the code' mhanun naav dilela chalavta yet nahi, aani fark mhanje sampurna dhada.",
+   "es": "Ajusta el bosque de la Lección 27 tres veces: dos con la semilla 7, una con la semilla 8. Hashea las puntuaciones de prueba cada vez. Los dos hashes de la semilla 7 coinciden exactamente (primeros dieciséis caracteres 644475e84a02c599); el hash de la semilla 8 difiere (8e4dbda482f444df). La igualdad y la diferencia dejan de ser impresiones y se convierten en hechos que cualquiera puede recomputar. El registro de versiones nombra entonces cada artefacto del que dependen los experimentos: el conjunto de datos por su SHA-256 (da8ca5ad44cd91db9934aa06a8c5249dab048aca96a819e581e5c0f934350835), el código del generador por su hash (5bd9376e...), el código del modelo por su hash (60a5fd5c...), Python 3.12.3, NumPy 1.26.4. Un experimento cuyas dependencias se nombran con este grano puede volver a ejecutarse; uno nombrado como 'los datos' y 'el código' no puede, y la diferencia es toda la lección.",
+   "fr": "Ajustez la forêt de la Leçon 27 trois fois : deux fois à la graine 7, une fois à la graine 8. Hachez les scores de test à chaque fois. Les deux hashes de la graine 7 concordent exactement (seize premiers caractères 644475e84a02c599) ; le hash de la graine 8 diffère (8e4dbda482f444df). L'identité et la différence cessent d'être des impressions et deviennent des faits que quiconque peut recalculer. Le registre de versions nomme alors chaque artefact dont dépendent les expériences : le jeu de données par son SHA-256 (da8ca5ad44cd91db9934aa06a8c5249dab048aca96a819e581e5c0f934350835), le code du générateur par son hash (5bd9376e...), le code du modèle par son hash (60a5fd5c...), Python 3.12.3, NumPy 1.26.4. Une expérience dont les dépendances sont nommées à ce grain peut être réexécutée ; une nommée comme 'les données' et 'le code' ne le peut pas, et la différence est toute la leçon.",
+   "it": "Adatta la foresta della Lezione 27 tre volte: due volte al seme 7, una volta al seme 8. Esegui l'hash dei punteggi di test ogni volta. I due hash del seme 7 concordano esattamente (primi sedici caratteri 644475e84a02c599); l'hash del seme 8 differisce (8e4dbda482f444df). Uguaglianza e differenza smettono di essere impressioni e diventano fatti che chiunque può ricalcolare. Il registro delle versioni nomina poi ogni artefatto da cui dipendono gli esperimenti: il set di dati con il suo SHA-256 (da8ca5ad44cd91db9934aa06a8c5249dab048aca96a819e581e5c0f934350835), il codice del generatore con il suo hash (5bd9376e...), il codice del modello con il suo hash (60a5fd5c...), Python 3.12.3, NumPy 1.26.4. Un esperimento le cui dipendenze sono nominate a questa grana può essere rieseguito; uno nominato come 'i dati' e 'il codice' non può, e la differenza è l'intera lezione.",
+   "nl": "Fit het forest van Les 27 drie keer: twee keer bij seed 7, één keer bij seed 8. Hash de test scores elke keer. De twee seed-7 hashes stemmen exact overeen (eerste zestien tekens 644475e84a02c599); de seed-8 hash verschilt (8e4dbda482f444df). Gelijkheid en verschil houden op indrukken te zijn en worden feiten die iedereen opnieuw kan berekenen. Het version record noemt dan elk artefact waarvan de experimenten afhangen: de dataset aan zijn SHA-256 (da8ca5ad44cd91db9934aa06a8c5249dab048aca96a819e581e5c0f934350835), de generator code aan zijn hash (5bd9376e...), de model code aan zijn hash (60a5fd5c...), Python 3.12.3, NumPy 1.26.4. Een experiment waarvan de afhankelijkheden op deze korrel worden benoemd kan opnieuw worden gedraaid; een dat wordt benoemd als 'de data' en 'de code' kan dat niet, en het verschil is de hele les.",
+   "ja": "レッスン 27 のフォレストを 三回フィットしてください。二回は seed 7 で、一回は seed 8 でです。毎回テストスコアをハッシュしてください。二つの seed-7 のハッシュは正確に一致し（最初の 十六文字は 644475e84a02c599）、seed-8 のハッシュは異なります（8e4dbda482f444df）。同一性と相違は印象であることをやめ、誰もが再計算できる事実になります。次にバージョンレコードは、実験が依存するすべての成果物を名指します。データセットはその SHA-256（da8ca5ad44cd91db9934aa06a8c5249dab048aca96a819e581e5c0f934350835）で、ジェネレータコードはそのハッシュ（5bd9376e...）で、モデルコードはそのハッシュ（60a5fd5c...）で、Python 3.12.3、NumPy 1.26.4 です。依存関係がこの粒度で名指された実験は再実行できます。「データ」と「コード」と名指されたものはできず、その違いこそがレッスン全体です。"
+  },
+  {
+   "en": "StegArchitecture form | Traditional-runtime counterpart",
+   "mr": "StegArchitecture form | paramparik-runtime counterpart",
+   "es": "Forma StegArchitecture | Equivalente en tiempo de ejecución tradicional",
+   "fr": "Forme StegArchitecture | Équivalent en exécution traditionnelle",
+   "it": "Forma StegArchitecture | Equivalente nel runtime tradizionale",
+   "nl": "StegArchitecture-vorm | Tegenhanger in traditionele runtime",
+   "ja": "StegArchitecture の形 | 従来ランタイムの対応物"
+  },
+  {
+   "en": "A run's identity as the hash of its inputs, settings, and outputs, any later run compared against it exactly | A lockfile and a pinned environment in a build system",
+   "mr": "Run chi olakh tyachya inputs, settings, aani outputs chya hash mhanun, nantarcha konatahi run tyachya viruddha nemka tulna kelela | Build system madhil lockfile aani pinned environment",
+   "es": "La identidad de una ejecución como el hash de sus entradas, ajustes y salidas, cualquier ejecución posterior comparada contra él exactamente | Un archivo de bloqueo y un entorno fijado en un sistema de construcción",
+   "fr": "L'identité d'une exécution comme le hash de ses entrées, réglages et sorties, toute exécution ultérieure comparée contre lui exactement | Un fichier de verrouillage et un environnement épinglé dans un système de construction",
+   "it": "L'identità di un'esecuzione come hash dei suoi input, impostazioni e output, qualsiasi esecuzione successiva confrontata con esso esattamente | Un file di blocco e un ambiente fissato in un sistema di build",
+   "nl": "De identiteit van een run als de hash van zijn inputs, settings en outputs, elke latere run er exact mee vergeleken | Een lockfile en een gepinde omgeving in een build system",
+   "ja": "実行のアイデンティティとは、その入力、設定、出力のハッシュであり、後の実行はそれと正確に比較される | ビルドシステムにおけるロックファイルと固定された環境"
+  },
+  {
+   "en": "An experiment log as an append-only hash chain, each entry naming its run, the log verifying by recompute | An experiment tracker's run history, held in a service's database",
+   "mr": "Experiment log append-only hash chain mhanun, pratyek entry tyachya run la naav dete, log punha mojun verify hoto | Experiment tracker cha run history, service chya database madhe thevlela",
+   "es": "Un registro de experimentos como cadena de hashes de solo anexado, cada entrada nombra su ejecución, el registro se verifica por recomputación | El historial de ejecuciones de un rastreador de experimentos, guardado en la base de datos de un servicio",
+   "fr": "Un journal d'expériences comme chaîne de hachage en ajout seul, chaque entrée nomme son exécution, le journal se vérifie par recalcul | L'historique des exécutions d'un traqueur d'expériences, tenu dans la base de données d'un service",
+   "it": "Un registro degli esperimenti come catena di hash di solo accodamento, ogni voce nomina la sua esecuzione, il registro si verifica per ricalcolo | La cronologia delle esecuzioni di un tracker di esperimenti, tenuta nel database di un servizio",
+   "nl": "Een experiment log als een append-only hash chain, elke entry noemt zijn run, het log verifieert door opnieuw berekenen | De run history van een experiment tracker, bewaard in de database van een service",
+   "ja": "実験ログとは追記専用のハッシュチェーンであり、各エントリはその実行を名指し、ログは再計算によって検証される | サービスのデータベースに保持される、実験トラッカーの実行履歴"
+  },
+  {
+   "en": "A version as a content hash: the artifact is its name, and two artifacts with one name cannot differ silently | A semantic version label, which two different artifacts can share",
+   "mr": "Version content hash mhanun: artifact mhanje tyache naav, aani ekach navache don artifacts shant pane vegale asu shakat nahit | Semantic version label, je don vegale artifacts share karu shakatat",
+   "es": "Una versión como hash de contenido: el artefacto es su nombre, y dos artefactos con un nombre no pueden diferir en silencio | Una etiqueta de versión semántica, que dos artefactos diferentes pueden compartir",
+   "fr": "Une version comme hash de contenu : l'artefact est son nom, et deux artefacts d'un même nom ne peuvent pas différer en silence | Une étiquette de version sémantique, que deux artefacts différents peuvent partager",
+   "it": "Una versione come hash di contenuto: l'artefatto è il suo nome, e due artefatti con un nome non possono differire in silenzio | Un'etichetta di versione semantica, che due artefatti diversi possono condividere",
+   "nl": "Een versie als een content hash: het artefact is zijn naam, en twee artefacten met één naam kunnen niet in stilte verschillen | Een semantic version label, dat twee verschillende artefacten kunnen delen",
+   "ja": "バージョンとはコンテンツハッシュである：成果物はその名前であり、一つの名前を持つ二つの成果物が静かに異なることはできない | 二つの異なる成果物が共有できるセマンティックバージョンラベル"
+  },
+  {
+   "en": "The runs nobody logged: the record holds the runs that were entered and no entry enumerates the experiments that were tried and discarded (ABSENT_NAMED) | No counterpart: a tracker holds what was logged to it; the unlogged is outside every system",
+   "mr": "Koni log na kelele runs: record nondavlele runs thevate aani prayatna karun taklele prayoganchi yadi karnari ekahi entry nahi (ABSENT_NAMED) | Counterpart nahi: tracker tyala log kelele tech thevto; na log kelele pratyek system chya baher aahe",
+   "es": "Las ejecuciones que nadie registró: el registro guarda las ejecuciones que fueron introducidas y ninguna entrada enumera los experimentos que se intentaron y se descartaron (ABSENT_NAMED) | Sin equivalente: un rastreador guarda lo que se le registró; lo no registrado está fuera de todo sistema",
+   "fr": "Les exécutions que personne n'a journalisées : le registre garde les exécutions qui ont été saisies et aucune entrée n'énumère les expériences qui ont été essayées et écartées (ABSENT_NAMED) | Aucun équivalent : un traqueur garde ce qui lui a été journalisé ; le non-journalisé est hors de tout système",
+   "it": "Le esecuzioni che nessuno ha registrato: il registro conserva le esecuzioni che sono state inserite e nessuna voce elenca gli esperimenti che sono stati provati e scartati (ABSENT_NAMED) | Nessun equivalente: un tracker conserva ciò che gli è stato registrato; il non registrato è fuori da ogni sistema",
+   "nl": "De runs die niemand logde: het record bewaart de runs die werden ingevoerd en geen entry somt de experimenten op die werden geprobeerd en weggegooid (ABSENT_NAMED) | Geen tegenhanger: een tracker bewaart wat erin werd gelogd; het niet-gelogde valt buiten elk systeem",
+   "ja": "誰もログしなかった実行：記録は入力された実行を保持し、試みて捨てられた実験を列挙するエントリは一つもない（ABSENT_NAMED） | 対応物なし：トラッカーはそこにログされたものを保持する。ログされなかったものはあらゆるシステムの外にある"
+  },
+  {
+   "en": "The pieces, in words",
+   "mr": "Tukde, shabdat",
+   "es": "Las piezas, en palabras",
+   "fr": "Les pièces, en mots",
+   "it": "I pezzi, a parole",
+   "nl": "De stukken, in woorden",
+   "ja": "要素を、言葉で"
+  },
+  {
+   "en": "The experiment log is kept in the chain's own form on purpose: three entries (the logistic run at threshold 0.35 with test F1 0.5263, the forest at 0.25 with 0.1333, the boosting run at 0.30 with 0.4000), each hash-linked to its predecessor from a genesis of zeros, head bf7e2711..., and the verification act recomputes the chain from the file alone. An experiment log that can be edited silently is a notebook; one that cannot is a record. The StegVM chains the student has been building all series are the same construction at a larger grain, which is the point of the exercise: the student has been keeping a reproducibility log since Lesson 01 without being told its name.",
+   "mr": "Experiment log hetupurvak chain chya swatachya form madhe thevlela aahe: teen entries (threshold 0.35 var logistic run test F1 0.5263 sah, 0.25 var forest 0.1333 sah, 0.30 var boosting run 0.4000 sah), pratyek shunyanchya genesis pasun tyachya purvajashi hash-linked, head bf7e2711..., aani verification act fakt file varun chain punha mojte. Shant pane edit karata yenara experiment log mhanje notebook; na karata yenara mhanje record. Vidyarthyane sampurna series madhe banavlelya StegVM chains motya grain var tech bandhkam ahet, hech exercise cha mudda aahe: vidyarthi Lesson 01 pasun tyache naav na sangta reproducibility log thevat hota.",
+   "es": "El registro de experimentos se mantiene en la propia forma de la cadena a propósito: tres entradas (la ejecución logística con umbral 0.35 con F1 de prueba 0.5263, el bosque a 0.25 con 0.1333, la ejecución de boosting a 0.30 con 0.4000), cada una enlazada por hash a su predecesora desde un génesis de ceros, cabeza bf7e2711..., y el acto de verificación recomputa la cadena solo desde el archivo. Un registro de experimentos que puede editarse en silencio es un cuaderno; uno que no puede es un registro. Las cadenas StegVM que el estudiante ha estado construyendo durante toda la serie son la misma construcción a mayor grano, que es el punto del ejercicio: el estudiante ha estado llevando un registro de reproducibilidad desde la Lección 01 sin que se le dijera su nombre.",
+   "fr": "Le journal d'expériences est tenu dans la forme propre de la chaîne à dessein : trois entrées (l'exécution logistique au seuil 0.35 avec F1 de test 0.5263, la forêt à 0.25 avec 0.1333, l'exécution de boosting à 0.30 avec 0.4000), chacune liée par hash à sa prédécesseure depuis une genèse de zéros, tête bf7e2711..., et l'acte de vérification recalcule la chaîne à partir du seul fichier. Un journal d'expériences qui peut être édité en silence est un cahier ; un qui ne le peut pas est un registre. Les chaînes StegVM que l'étudiant construit depuis toute la série sont la même construction à plus gros grain, ce qui est le point de l'exercice : l'étudiant tient un journal de reproductibilité depuis la Leçon 01 sans qu'on lui ait dit son nom.",
+   "it": "Il registro degli esperimenti è tenuto deliberatamente nella forma propria della catena: tre voci (l'esecuzione logistica alla soglia 0.35 con F1 di test 0.5263, la foresta a 0.25 con 0.1333, l'esecuzione di boosting a 0.30 con 0.4000), ciascuna legata per hash alla sua predecessora da una genesi di zeri, testa bf7e2711..., e l'atto di verifica ricalcola la catena dal solo file. Un registro degli esperimenti che può essere modificato in silenzio è un quaderno; uno che non può è un registro. Le catene StegVM che lo studente ha costruito per tutta la serie sono la stessa costruzione a grana più grande, che è il punto dell'esercizio: lo studente tiene un registro di riproducibilità dalla Lezione 01 senza che gli sia stato detto il suo nome.",
+   "nl": "Het experiment log wordt met opzet in de eigen vorm van de keten bewaard: drie entries (de logistic run bij threshold 0.35 met test F1 0.5263, het forest bij 0.25 met 0.1333, de boosting run bij 0.30 met 0.4000), elk hash-gelinkt aan zijn voorganger vanaf een genesis van nullen, head bf7e2711..., en de verificatiehandeling berekent de keten opnieuw uit het bestand alleen. Een experiment log dat in stilte kan worden bewerkt is een notebook; een dat dat niet kan is een record. De StegVM-ketens die de student de hele serie heeft gebouwd zijn dezelfde constructie op grotere korrel, wat het punt van de oefening is: de student houdt sinds Les 01 een reproduceerbaarheidslog bij zonder dat hem zijn naam is verteld.",
+   "ja": "実験ログは意図的にチェーン自身の形で保持されます。三つのエントリ（閾値 0.35 のロジスティック実行でテスト F1 0.5263、0.25 のフォレストで 0.1333、0.30 のブースティング実行で 0.4000）があり、それぞれが ゼロのジェネシスから前任者へハッシュリンクされ、ヘッドは bf7e2711... で、検証行為はファイルのみからチェーンを再計算します。静かに編集できる実験ログはノートブックであり、できないものは記録です。生徒がシリーズ全体を通して構築してきた StegVM チェーンは、より大きな粒度での同じ構築物であり、それこそがこの演習の要点です。生徒はその名前を告げられることなく、レッスン 01 から再現性ログを保持してきたのです。"
+  },
+  {
+   "en": "Dataset versioning closes the loop: the verification act regenerates the risk set from its generator at seed 20260616 and lands on the dataset's hash exactly. A dataset that can be regenerated from stated code at a stated seed is versioned in the strongest available sense; a dataset that can only be copied is versioned by its hash alone, which is still a version, and Lesson 25's mango sets stand in that second, honest position.",
+   "mr": "Dataset versioning loop bandhte: verification act seed 20260616 var tyachya generator pasun risk set punha generate karte aani dataset chya hash var nemke yete. Sangitlelya seed var sangitlelya code pasun punha generate karata yenara dataset uplabdha sarvat majbut arthane versioned aahe; fakt copy karata yenara dataset tyachya hash ne ekta versioned aahe, jo ajunhi ek version aahe, aani Lesson 25 che mango sets tya dusrya, pramanik sthanat ubhe ahet.",
+   "es": "El versionado del conjunto de datos cierra el círculo: el acto de verificación regenera el conjunto de riesgo desde su generador con la semilla 20260616 y cae exactamente en el hash del conjunto de datos. Un conjunto de datos que puede regenerarse desde código declarado con una semilla declarada está versionado en el sentido más fuerte disponible; un conjunto de datos que solo puede copiarse está versionado solo por su hash, que sigue siendo una versión, y los conjuntos de mango de la Lección 25 se encuentran en esa segunda y honesta posición.",
+   "fr": "Le versionnage du jeu de données ferme la boucle : l'acte de vérification régénère le jeu de risque depuis son générateur à la graine 20260616 et tombe exactement sur le hash du jeu de données. Un jeu de données qui peut être régénéré depuis un code énoncé à une graine énoncée est versionné au sens le plus fort disponible ; un jeu de données qui ne peut qu'être copié est versionné par son seul hash, ce qui reste une version, et les jeux de mangue de la Leçon 25 se tiennent dans cette seconde et honnête position.",
+   "it": "Il versionamento del set di dati chiude il cerchio: l'atto di verifica rigenera l'insieme di rischio dal suo generatore al seme 20260616 e cade esattamente sull'hash del set di dati. Un set di dati che può essere rigenerato da codice dichiarato a un seme dichiarato è versionato nel senso più forte disponibile; un set di dati che può solo essere copiato è versionato dal suo solo hash, che è comunque una versione, e gli insiemi di mango della Lezione 25 si trovano in quella seconda e onesta posizione.",
+   "nl": "Dataset versioning sluit de lus: de verificatiehandeling regenereert de risk set uit zijn generator bij seed 20260616 en landt exact op de hash van de dataset. Een dataset die uit vermelde code bij een vermelde seed kan worden geregenereerd is geversioneerd in de sterkste beschikbare zin; een dataset die alleen kan worden gekopieerd is geversioneerd aan zijn hash alleen, wat nog steeds een versie is, en de mango sets van Les 25 staan in die tweede, eerlijke positie.",
+   "ja": "データセットのバージョニングがループを閉じます。検証行為は、seed 20260616 でそのジェネレータからリスクセットを再生成し、データセットのハッシュに正確に到達します。述べられた seed で述べられたコードから再生成できるデータセットは、利用可能な最も強い意味でバージョン管理されています。コピーしかできないデータセットはそのハッシュのみでバージョン管理され、それでもなおバージョンであり、レッスン 25 のマンゴーセットはその第二の、正直な位置に立ちます。"
+  },
+  {
+   "en": "Environment is the dependency most often left unnamed. Python 3.12.3 and NumPy 1.26.4 stand in this lesson's version record because Lesson 24's figures are those versions' figures; a different NumPy can legitimately produce different last digits, and a reproducibility claim that does not name its environment has a silent term of exactly the kind Lesson 27 charged against the unseeded forest.",
+   "mr": "Environment ha sarvat varanvar naav na dilela avalambitva aahe. Python 3.12.3 aani NumPy 1.26.4 ya dhadyachya version record madhe ubhe ahet karan Lesson 24 che aakde tya versions che aakde ahet; vegala NumPy kayadeshir pane vegale shevatchya aakde tayar karu shakto, aani tyache environment naav na denara reproducibility dava mhanje nemka tyach prakarcha shant term jo Lesson 27 ne unseeded forest viruddha lavla hota.",
+   "es": "El entorno es la dependencia que más a menudo se deja sin nombrar. Python 3.12.3 y NumPy 1.26.4 figuran en el registro de versiones de esta lección porque las cifras de la Lección 24 son las cifras de esas versiones; un NumPy diferente puede legítimamente producir últimos dígitos diferentes, y una afirmación de reproducibilidad que no nombra su entorno tiene un término silencioso exactamente del tipo que la Lección 27 imputó al bosque sin semilla.",
+   "fr": "L'environnement est la dépendance le plus souvent laissée sans nom. Python 3.12.3 et NumPy 1.26.4 figurent dans le registre de versions de cette leçon parce que les chiffres de la Leçon 24 sont les chiffres de ces versions ; un NumPy différent peut légitimement produire des derniers chiffres différents, et une affirmation de reproductibilité qui ne nomme pas son environnement a un terme silencieux exactement du genre que la Leçon 27 a imputé à la forêt sans graine.",
+   "it": "L'ambiente è la dipendenza lasciata più spesso senza nome. Python 3.12.3 e NumPy 1.26.4 figurano nel registro delle versioni di questa lezione perché le cifre della Lezione 24 sono le cifre di quelle versioni; un NumPy diverso può legittimamente produrre ultime cifre diverse, e un'affermazione di riproducibilità che non nomina il suo ambiente ha un termine silenzioso esattamente del tipo che la Lezione 27 ha imputato alla foresta senza seme.",
+   "nl": "Environment is de afhankelijkheid die het vaakst onbenoemd blijft. Python 3.12.3 en NumPy 1.26.4 staan in het version record van deze les omdat de cijfers van Les 24 de cijfers van die versies zijn; een andere NumPy kan legitiem andere laatste cijfers produceren, en een reproduceerbaarheidsclaim die zijn environment niet benoemt heeft een stille term van precies het soort dat Les 27 tegen het forest zonder seed in rekening bracht.",
+   "ja": "環境は最も頻繁に名指されずに残される依存関係です。Python 3.12.3 と NumPy 1.26.4 がこのレッスンのバージョンレコードに立つのは、レッスン 24 の数字がそれらのバージョンの数字だからです。異なる NumPy は正当に異なる末尾の数字を生み出すことができ、その環境を名指さない再現性の主張には、レッスン 27 がシードなしのフォレストに対して指摘したのとまさに同じ種類の静かな項があります。"
+  },
+  {
+   "en": "Practice on your own device",
+   "mr": "Tumchya swatachya device var practice kara",
+   "es": "Práctica en tu propio dispositivo",
+   "fr": "Pratique sur votre propre appareil",
+   "it": "Pratica sul proprio dispositivo",
+   "nl": "Oefenen op je eigen apparaat",
+   "ja": "自分の端末で練習"
+  },
+  {
+   "en": "These five acts run on any machine you already hold. Nothing additional is presented, so under the series' boundary rule they are free.",
+   "mr": "He paach acts tumchyakade aadhich asalelya konatyahi machine var chaltat. Kahich additional present kele jat nahi, mhanun series chya boundary rule nusar te mofat ahet.",
+   "es": "Estos cinco actos se ejecutan en cualquier máquina que ya tengas. No se presenta nada adicional, así que bajo la regla de límite de la serie son gratuitos.",
+   "fr": "Ces cinq actes s'exécutent sur n'importe quelle machine que vous possédez déjà. Rien de supplémentaire n'est présenté, donc sous la règle de limite de la série ils sont gratuits.",
+   "it": "Questi cinque atti si eseguono su qualsiasi macchina tu abbia già. Non viene presentato nulla di aggiuntivo, quindi sotto la regola di confine della serie sono gratuiti.",
+   "nl": "Deze vijf handelingen draaien op elke machine die je al hebt. Er wordt niets aanvullends gepresenteerd, dus onder de grensregel van de serie zijn ze gratis.",
+   "ja": "この 五つの行為は、すでに持っているどのマシンでも実行できます。追加で提示されるものは何もないため、シリーズの境界ルールの下で無料です。"
+  },
+  {
+   "en": "1. Two runs at seed 7 hash alike and seed 8 differs. State what the hash was taken over, and why hashing the scores beats eyeballing them.",
+   "mr": "1. Seed 7 varil don runs sarkhe hash hotat aani seed 8 vegala aahe. Hash kashavar ghetla hota te sanga, aani scores hash karne dolyani pahanya peksha ka changle aahe.",
+   "es": "1. Dos ejecuciones con la semilla 7 hashean igual y la semilla 8 difiere. Declara sobre qué se tomó el hash, y por qué hashear las puntuaciones supera mirarlas a simple vista.",
+   "fr": "1. Deux exécutions à la graine 7 hachent à l'identique et la graine 8 diffère. Dites sur quoi le hash a été pris, et pourquoi hacher les scores vaut mieux que les regarder à l'œil.",
+   "it": "1. Due esecuzioni al seme 7 producono lo stesso hash e il seme 8 differisce. Dichiara su cosa è stato preso l'hash, e perché eseguire l'hash dei punteggi batte guardarli a occhio.",
+   "nl": "1. Twee runs bij seed 7 hashen gelijk en seed 8 verschilt. Vermeld waarover de hash werd genomen, en waarom het hashen van de scores beter is dan ze op het oog bekijken.",
+   "ja": "1. seed 7 での 二回の実行は同じハッシュになり、seed 8 は異なります。ハッシュが何に対して取られたか、そしてスコアをハッシュすることがそれらを目で見ることより優れている理由を述べてください。"
+  },
+  {
+   "en": "2. List the five dependencies in the version record and state which two are code and which one is data.",
+   "mr": "2. Version record madhil paach avalambitva yadi kara aani konti don code ahet aani konta ek data aahe te sanga.",
+   "es": "2. Enumera las cinco dependencias del registro de versiones y declara cuáles dos son código y cuál una es datos.",
+   "fr": "2. Listez les cinq dépendances du registre de versions et dites lesquelles deux sont du code et laquelle est des données.",
+   "it": "2. Elenca le cinque dipendenze nel registro delle versioni e dichiara quali due sono codice e quale una è dati.",
+   "nl": "2. Noem de vijf afhankelijkheden in het version record en vermeld welke twee code zijn en welke ene data is.",
+   "ja": "2. バージョンレコードの 五つの依存関係を列挙し、どれ 二つがコードで、どれ 一つがデータか述べてください。"
+  },
+  {
+   "en": "3. The experiment log's head is bf7e2711... (first eight). State what a changed third entry would do to the head, and how a reader detects the change.",
+   "mr": "3. Experiment log cha head bf7e2711... aahe (pahili aath). Badalalela tisra entry head la kay karel te sanga, aani vachak badal kasa shodhto.",
+   "es": "3. La cabeza del registro de experimentos es bf7e2711... (primeros ocho). Declara qué haría una tercera entrada cambiada a la cabeza, y cómo un lector detecta el cambio.",
+   "fr": "3. La tête du journal d'expériences est bf7e2711... (huit premiers). Dites ce qu'une troisième entrée modifiée ferait à la tête, et comment un lecteur détecte le changement.",
+   "it": "3. La testa del registro degli esperimenti è bf7e2711... (primi otto). Dichiara cosa farebbe una terza voce modificata alla testa, e come un lettore rileva la modifica.",
+   "nl": "3. De head van het experiment log is bf7e2711... (eerste acht). Vermeld wat een gewijzigde derde entry met de head zou doen, en hoe een lezer de wijziging detecteert.",
+   "ja": "3. 実験ログのヘッドは bf7e2711...（最初の 八文字）です。変更された 三番目のエントリがヘッドに何をするか、そして読者がその変更をどのように検出するか述べてください。"
+  },
+  {
+   "en": "4. The mango sets are versioned by hash alone and the risk set by regeneration. State the difference and which is stronger.",
+   "mr": "4. Mango sets fakt hash ne versioned ahet aani risk set regeneration ne. Fark sanga aani konta majbut aahe.",
+   "es": "4. Los conjuntos de mango están versionados solo por hash y el conjunto de riesgo por regeneración. Declara la diferencia y cuál es más fuerte.",
+   "fr": "4. Les jeux de mangue sont versionnés par le seul hash et le jeu de risque par régénération. Énoncez la différence et lequel est le plus fort.",
+   "it": "4. Gli insiemi di mango sono versionati solo per hash e l'insieme di rischio per rigenerazione. Dichiara la differenza e quale è più forte.",
+   "nl": "4. De mango sets zijn alleen aan hash geversioneerd en de risk set aan regeneratie. Vermeld het verschil en welke sterker is.",
+   "ja": "4. マンゴーセットはハッシュのみでバージョン管理され、リスクセットは再生成でバージョン管理されます。その違いと、どちらがより強いか述べてください。"
+  },
+  {
+   "en": "5. A colleague reports F1 0.61 for 'the forest on the risk data'. List what you must ask before the figure can be checked.",
+   "mr": "5. Sahkari 'risk data varil forest' sathi F1 0.61 sangto. Aakda tapasata yenyapurvi tumhi kay vicharle pahije tyachi yadi kara.",
+   "es": "5. Un colega informa F1 0.61 para 'el bosque sobre los datos de riesgo'. Enumera lo que debes preguntar antes de que la cifra pueda comprobarse.",
+   "fr": "5. Un collègue rapporte F1 0.61 pour 'la forêt sur les données de risque'. Listez ce que vous devez demander avant que le chiffre puisse être vérifié.",
+   "it": "5. Un collega riporta F1 0.61 per 'la foresta sui dati di rischio'. Elenca cosa devi chiedere prima che la cifra possa essere verificata.",
+   "nl": "5. Een collega rapporteert F1 0.61 voor 'het forest op de risk data'. Noem wat je moet vragen voordat het cijfer kan worden gecontroleerd.",
+   "ja": "5. 同僚が「リスクデータに対するフォレスト」について F1 0.61 を報告します。その数字をチェックできるようになる前に尋ねなければならないことを列挙してください。"
+  },
+  {
+   "en": "The resource gate",
+   "mr": "Resource gate",
+   "es": "La puerta de recursos",
+   "fr": "La porte de ressources",
+   "it": "Il cancello di risorse",
+   "nl": "De resource gate",
+   "ja": "リソースゲート"
+  },
+  {
+   "en": "Here the lesson changes kind. Everything above ran on a machine you already hold. The workstation part provisions a StegVM for your Node ID: an additional resource, presented for this lesson. Under the boundary rule, as free as it can be up to the point where additional resources must be presented for the lesson, the payment begins exactly here, at the act that provisions the workstation, and the stack it must cover stands on this face, derived, not stipulated.",
+   "mr": "Ithe dhada prakar badalto. Varche sagla tumchyakade aadhich asalelya machine var chalale. Workstation cha bhag tumchya Node ID sathi StegVM provision karto: ek additional resource, ya dhadyasathi present kelela. Boundary rule nusar, dhadyasathi additional resources present karave lagtil tya point parant shakya titke mofat, payment nemke ithe suru hote, workstation provision karnarya act var, aani tyala cover karava lagnara stack ya face var ubha aahe, derived, stipulated nahi.",
+   "es": "Aquí la lección cambia de tipo. Todo lo anterior se ejecutó en una máquina que ya tienes. La parte de la estación de trabajo aprovisiona una StegVM para tu Node ID: un recurso adicional, presentado para esta lección. Bajo la regla de límite, tan gratuita como pueda ser hasta el punto en que deban presentarse recursos adicionales para la lección, el pago comienza exactamente aquí, en el acto que aprovisiona la estación de trabajo, y la pila que debe cubrir se encuentra en este frente, derivada, no estipulada.",
+   "fr": "Ici la leçon change de nature. Tout ce qui précède s'est exécuté sur une machine que vous possédez déjà. La partie poste de travail provisionne une StegVM pour votre Node ID : une ressource supplémentaire, présentée pour cette leçon. Sous la règle de limite, aussi gratuite qu'elle peut l'être jusqu'au point où des ressources supplémentaires doivent être présentées pour la leçon, le paiement commence exactement ici, à l'acte qui provisionne le poste de travail, et la pile qu'il doit couvrir se trouve sur cette face, dérivée, non stipulée.",
+   "it": "Qui la lezione cambia tipo. Tutto quanto sopra si è eseguito su una macchina che hai già. La parte della postazione di lavoro approvvigiona una StegVM per il tuo Node ID: una risorsa aggiuntiva, presentata per questa lezione. Sotto la regola di confine, gratuita quanto può esserlo fino al punto in cui devono essere presentate risorse aggiuntive per la lezione, il pagamento inizia esattamente qui, all'atto che approvvigiona la postazione di lavoro, e la pila che deve coprire si trova su questa faccia, derivata, non stipulata.",
+   "nl": "Hier verandert de les van soort. Alles hierboven draaide op een machine die je al hebt. Het werkstationdeel provisioneert een StegVM voor je Node ID: een aanvullende resource, gepresenteerd voor deze les. Onder de grensregel, zo gratis als het kan zijn tot het punt waarop aanvullende resources voor de les moeten worden gepresenteerd, begint de betaling precies hier, bij de handeling die het werkstation provisioneert, en de stack die hij moet dekken staat op deze face, afgeleid, niet gestipuleerd.",
+   "ja": "ここでレッスンの種類が変わります。上記のすべては、すでに持っているマシンで実行されました。ワークステーション部分は、あなたの Node ID のために StegVM をプロビジョニングします。これは追加のリソースであり、このレッスンのために提示されます。境界ルールの下、レッスンのために追加のリソースを提示しなければならない地点までは可能な限り無料であり、支払いはまさにここ、ワークステーションをプロビジョニングする行為から始まります。そしてそれがカバーしなければならないスタックはこの表面に立っており、導出されたものであって、規定されたものではありません。"
+  },
+  {
+   "en": "Receipted actions: the workstation part receipts fourteen crossings at the receipt rung of 0.0005 (spin-up, twelve acts, teardown) and one full evaluation at 0.015, the evaluation that folds the lesson's chain and grades its state entire: 14 x 0.0005 + 1 x 0.015 = 0.0220, in USDT on the 4LPH4 rail, mirrored in USDC on the 8374 router.",
+   "mr": "Receipted actions: workstation cha bhag receipt rung 0.0005 var chauda crossings receipt karto (spin-up, baara acts, teardown) aani 0.015 var ek full evaluation, je mulyankan dhadyachi chain fold karte aani tyachi state sampurna grade karte: 14 x 0.0005 + 1 x 0.015 = 0.0220, 4LPH4 rail var USDT madhe, 8374 router var USDC madhe mirrored.",
+   "es": "Acciones con recibo: la parte de la estación de trabajo registra catorce cruces en el peldaño de recibo de 0.0005 (puesta en marcha, doce actos, desmontaje) y una evaluación completa a 0.015, la evaluación que pliega la cadena de la lección y califica su estado entero: 14 x 0.0005 + 1 x 0.015 = 0.0220, en USDT en el riel 4LPH4, reflejado en USDC en el enrutador 8374.",
+   "fr": "Actions reçues : la partie poste de travail reçoit quatorze franchissements au barreau de reçu de 0.0005 (démarrage, douze actes, démontage) et une évaluation complète à 0.015, l'évaluation qui plie la chaîne de la leçon et note son état entier : 14 x 0.0005 + 1 x 0.015 = 0.0220, en USDT sur le rail 4LPH4, reflété en USDC sur le routeur 8374.",
+   "it": "Azioni con ricevuta: la parte della postazione di lavoro registra quattordici attraversamenti al gradino di ricevuta di 0.0005 (avvio, dodici atti, smantellamento) e una valutazione completa a 0.015, la valutazione che ripiega la catena della lezione e valuta il suo stato intero: 14 x 0.0005 + 1 x 0.015 = 0.0220, in USDT sul binario 4LPH4, rispecchiato in USDC sul router 8374.",
+   "nl": "Receipted actions: het werkstationdeel receipt veertien crossings op de receipt rung van 0.0005 (spin-up, twaalf handelingen, teardown) en één full evaluation op 0.015, de evaluatie die de keten van de les vouwt en haar staat in haar geheel beoordeelt: 14 x 0.0005 + 1 x 0.015 = 0.0220, in USDT op de 4LPH4-rail, gespiegeld in USDC op de 8374-router.",
+   "ja": "レシート付き行為：ワークステーション部分は、レシートラング 0.0005 で 十四回の crossing（スピンアップ、十二の行為、ティアダウン）と、0.015 で 一回の完全評価をレシートします。その評価はレッスンのチェーンを畳み、その状態全体を評価します。14 x 0.0005 + 1 x 0.015 = 0.0220、4LPH4 レール上の USDT で、8374 ルーター上で USDC にミラーされます。"
+  },
+  {
+   "en": "Compute, measured, not priced from a table: on this host, spin-up with replay of the 14 receipts took between 0.205 and 0.242 seconds across three trials, and the full cycle (spin-up, the twelve acts, teardown) between 1.77 and 2.15 seconds (PHASE2__MEASUREMENTS.md, stegvm folder, this series). A production hosting measures the same quantities on its own substrate and derives its compute term from its reconciled payables pool, by the ledger's stated allocation rule.",
+   "mr": "Compute, mojlele, table madhun kimmat lavleli nahi: ya host var, 14 receipts chya replay sah spin-up teen trials madhe 0.205 aani 0.242 seconds chya darmyan ghetle, aani full cycle (spin-up, baara acts, teardown) 1.77 aani 2.15 seconds chya darmyan (PHASE2__MEASUREMENTS.md, stegvm folder, hi series). Production hosting tech praman tyachya swatachya substrate var mojte aani ledger chya sangitlelya allocation rule nusar tyachya reconciled payables pool madhun tyacha compute term derive karte.",
+   "es": "Cómputo, medido, no valorado desde una tabla: en este host, la puesta en marcha con reproducción de los 14 recibos tomó entre 0.205 y 0.242 segundos en tres ensayos, y el ciclo completo (puesta en marcha, los doce actos, desmontaje) entre 1.77 y 2.15 segundos (PHASE2__MEASUREMENTS.md, carpeta stegvm, esta serie). Un alojamiento de producción mide las mismas cantidades en su propio sustrato y deriva su término de cómputo de su fondo de cuentas por pagar reconciliado, según la regla de asignación declarada del libro mayor.",
+   "fr": "Calcul, mesuré, non tarifé d'après un tableau : sur cet hôte, le démarrage avec rejeu des 14 reçus a pris entre 0.205 et 0.242 secondes sur trois essais, et le cycle complet (démarrage, les douze actes, démontage) entre 1.77 et 2.15 secondes (PHASE2__MEASUREMENTS.md, dossier stegvm, cette série). Un hébergement de production mesure les mêmes quantités sur son propre substrat et dérive son terme de calcul de son fonds de dettes reconcilié, selon la règle d'allocation énoncée du grand livre.",
+   "it": "Calcolo, misurato, non prezzato da una tabella: su questo host, l'avvio con la riproduzione delle 14 ricevute ha richiesto tra 0.205 e 0.242 secondi in tre prove, e il ciclo completo (avvio, i dodici atti, smantellamento) tra 1.77 e 2.15 secondi (PHASE2__MEASUREMENTS.md, cartella stegvm, questa serie). Un hosting di produzione misura le stesse quantità sul proprio substrato e deriva il suo termine di calcolo dal suo fondo di debiti riconciliato, secondo la regola di allocazione dichiarata del registro.",
+   "nl": "Compute, gemeten, niet geprijsd uit een tabel: op deze host duurde spin-up met replay van de 14 receipts tussen 0.205 en 0.242 seconden over drie trials, en de volledige cyclus (spin-up, de twaalf handelingen, teardown) tussen 1.77 en 2.15 seconden (PHASE2__MEASUREMENTS.md, stegvm-map, deze serie). Een productiehosting meet dezelfde hoeveelheden op haar eigen substraat en leidt haar compute-term af uit haar verzoende payables-pool, volgens de vermelde allocatieregel van het ledger.",
+   "ja": "コンピュートは、測定されたものであり、表から価格付けされたものではありません。このホストでは、14 件のレシートのリプレイを伴うスピンアップは 三回の試行で 0.205 秒から 0.242 秒の間かかり、フルサイクル（スピンアップ、十二の行為、ティアダウン）は 1.77 秒から 2.15 秒の間かかりました（PHASE2__MEASUREMENTS.md、stegvm フォルダ、このシリーズ）。本番ホスティングは自らの基盤上で同じ量を測定し、台帳の述べられた配分ルールにより、調整済みの支払プールからそのコンピュート項を導出します。"
+  },
+  {
+   "en": "Margin: MARGIN_TERM, a percentage of the derived stack, always collected, covering StegVerse LLC's payables. The percentage is the company's to state; it is not invented on this page. The price you are quoted at the gate is the derived stack with the margin term applied, and the derivation travels with the quote.",
+   "mr": "Margin: MARGIN_TERM, derived stack chi takkevari, nehmi gola keli jate, StegVerse LLC chya payables cover karte. Takkevari company ne sangaychi aahe; ti ya page var shodhli jaat nahi. Gate var tumhala quote keleli kimmat margin term lagoo kelela derived stack aahe, aani derivation quote sobat pravas karte.",
+   "es": "Margen: MARGIN_TERM, un porcentaje de la pila derivada, siempre cobrado, que cubre las cuentas por pagar de StegVerse LLC. El porcentaje corresponde declararlo a la empresa; no se inventa en esta página. El precio que se te cotiza en la puerta es la pila derivada con el término de margen aplicado, y la derivación viaja con la cotización.",
+   "fr": "Marge : MARGIN_TERM, un pourcentage de la pile dérivée, toujours collecté, couvrant les dettes de StegVerse LLC. Le pourcentage appartient à l'entreprise de l'énoncer ; il n'est pas inventé sur cette page. Le prix qui vous est coté à la porte est la pile dérivée avec le terme de marge appliqué, et la dérivation voyage avec la cotation.",
+   "it": "Margine: MARGIN_TERM, una percentuale della pila derivata, sempre riscosso, che copre i debiti di StegVerse LLC. La percentuale spetta all'azienda dichiararla; non è inventata in questa pagina. Il prezzo che ti viene quotato al cancello è la pila derivata con il termine di margine applicato, e la derivazione viaggia con la quotazione.",
+   "nl": "Marge: MARGIN_TERM, een percentage van de afgeleide stack, altijd geïnd, dat de payables van StegVerse LLC dekt. Het percentage is aan het bedrijf om te vermelden; het wordt niet op deze pagina verzonnen. De prijs die je aan de gate wordt geoffreerd is de afgeleide stack met de marge-term toegepast, en de afleiding reist mee met de offerte.",
+   "ja": "マージン：MARGIN_TERM、導出されたスタックのパーセンテージであり、常に徴収され、StegVerse LLC の支払債務をカバーします。そのパーセンテージは会社が述べるべきものであり、このページで発明されるものではありません。ゲートであなたに提示される価格は、マージン項が適用された導出スタックであり、その導出は見積もりとともに移動します。"
+  },
+  {
+   "en": "The $0.50 validation act stands separate and optional, as everywhere in this series: a graded determination of the lesson's assessment, receipted against your Node ID, feeding the series' badges. It is not part of the gate stack.",
+   "mr": "$0.50 validation act vegala aani optional ubha aahe, ya series madhe sarvatra kelya pramane: dhadyachya assessment chi graded determination, tumchya Node ID viruddha receipt keleli, series chya badges la puravte. To gate stack cha bhag nahi.",
+   "es": "El acto de validación de $0.50 se mantiene separado y opcional, como en toda esta serie: una determinación calificada de la evaluación de la lección, registrada contra tu Node ID, que alimenta las insignias de la serie. No forma parte de la pila de la puerta.",
+   "fr": "L'acte de validation de $0.50 se tient séparé et optionnel, comme partout dans cette série : une détermination notée de l'évaluation de la leçon, reçue contre votre Node ID, alimentant les badges de la série. Il ne fait pas partie de la pile de la porte.",
+   "it": "L'atto di convalida da $0.50 resta separato e opzionale, come ovunque in questa serie: una determinazione valutata della verifica della lezione, registrata contro il tuo Node ID, che alimenta i badge della serie. Non fa parte della pila del cancello.",
+   "nl": "De validatiehandeling van $0.50 staat apart en optioneel, zoals overal in deze serie: een beoordeelde bepaling van de assessment van de les, gereceipt tegen je Node ID, die de badges van de serie voedt. Ze maakt geen deel uit van de gate stack.",
+   "ja": "$0.50 の検証行為は独立して任意であり、このシリーズの至るところと同様です。それはレッスンの評価に対するグレード付き決定であり、あなたの Node ID に対してレシートされ、シリーズのバッジに供給されます。ゲートスタックの一部ではありません。"
+  },
+  {
+   "en": "The workstation: reproducibility performed, receipted",
+   "mr": "Workstation: reproducibility sadar keli, receipt keleli",
+   "es": "La estación de trabajo: la reproducibilidad realizada, con recibo",
+   "fr": "Le poste de travail : la reproductibilité accomplie, reçue",
+   "it": "La postazione di lavoro: la riproducibilità eseguita, con ricevuta",
+   "nl": "Het werkstation: reproduceerbaarheid uitgevoerd, gereceipt",
+   "ja": "ワークステーション：再現性が実行され、レシートされる"
+  },
+  {
+   "en": "The workstation is a StegVM: an ephemeral instance provisioned for your Node ID when the gate's crossing settles. Every act inside it is receipted into a hash chain under your Node ID. The instance is stateless; the record is the state. Spin a new instance up and it replays your receipts to the last available receipt and materializes the same folded state; teardown destroys the instance and loses nothing, because nothing lived only in the instance. The twelve acts:",
+   "mr": "Workstation mhanje StegVM: gate che crossing settle zalyavar tumchya Node ID sathi provision kelela ephemeral instance. Tyachya aatil pratyek act tumchya Node ID khali hash chain madhe receipt kelela asto. Instance stateless aahe; record mhanje state. Navin instance spin kara aani to tumchya receipts shevatchya uplabdha receipt paryant replay karto aani tech folded state materialize karto; teardown instance nasht karte aani kahich harvat nahi, karan kahich fakt instance madhe jagle navte. Baara acts:",
+   "es": "La estación de trabajo es una StegVM: una instancia efímera aprovisionada para tu Node ID cuando el cruce de la puerta se liquida. Cada acto dentro de ella se registra en una cadena de hashes bajo tu Node ID. La instancia no tiene estado; el registro es el estado. Pon en marcha una instancia nueva y reproduce tus recibos hasta el último recibo disponible y materializa el mismo estado plegado; el desmontaje destruye la instancia y no pierde nada, porque nada vivía solo en la instancia. Los doce actos:",
+   "fr": "Le poste de travail est une StegVM : une instance éphémère provisionnée pour votre Node ID quand le franchissement de la porte se règle. Chaque acte en son sein est reçu dans une chaîne de hachage sous votre Node ID. L'instance est sans état ; le registre est l'état. Lancez une nouvelle instance et elle rejoue vos reçus jusqu'au dernier reçu disponible et matérialise le même état plié ; le démontage détruit l'instance et ne perd rien, parce que rien ne vivait seulement dans l'instance. Les douze actes :",
+   "it": "La postazione di lavoro è una StegVM: un'istanza effimera approvvigionata per il tuo Node ID quando l'attraversamento del cancello si liquida. Ogni atto al suo interno è registrato in una catena di hash sotto il tuo Node ID. L'istanza è senza stato; il registro è lo stato. Avvia una nuova istanza e riproduce le tue ricevute fino all'ultima ricevuta disponibile e materializza lo stesso stato ripiegato; lo smantellamento distrugge l'istanza e non perde nulla, perché nulla viveva solo nell'istanza. I dodici atti:",
+   "nl": "Het werkstation is een StegVM: een ephemeral instance die voor je Node ID wordt geprovisioneerd wanneer de crossing van de gate settleert. Elke handeling erin wordt gereceipt in een hash chain onder je Node ID. De instance is stateless; het record is de staat. Spin een nieuwe instance op en hij speelt je receipts opnieuw af tot de laatste beschikbare receipt en materialiseert dezelfde gevouwen staat; teardown vernietigt de instance en verliest niets, omdat niets alleen in de instance leefde. De twaalf handelingen:",
+   "ja": "ワークステーションは StegVM です。ゲートの crossing が決済されるときにあなたの Node ID のためにプロビジョニングされる一時的なインスタンスです。その中のすべての行為は、あなたの Node ID の下でハッシュチェーンにレシートされます。インスタンスはステートレスであり、記録が状態です。新しいインスタンスを立ち上げると、最後に利用可能なレシートまであなたのレシートをリプレイし、同じ畳まれた状態を具体化します。ティアダウンはインスタンスを破壊しますが、何も失いません。何もインスタンスの中だけに生きていたわけではないからです。十二の行為："
+  },
+  {
+   "en": "1. Write the generator, loader, and model code into the instance.\n2. Generate the set inside the instance and name it: SHA-256 da8ca5ad44cd91db9934aa06a8c5249dab048aca96a819e581e5c0f934350835.\n3. Write seeds.py: the forest fitted at seeds 7, 7, and 8, the scores hashed each time.\n4. Run it: same seed, same hash; different seed, different hash, printed as facts.\n5. Write versions.py: the version record over data, code, and environment.\n6. Run it: every dependency named by its hash or its version.\n7. Write log.py: the three-run experiment log in hash-chain form.\n8. Run it: head bf7e2711..., the chain verifying inside the act.\n9. Write verify.py: the log's chain recomputed from its file, and the dataset regenerated from its generator.\n10. Run it: chain verifies, regenerated hash matches the version record, agreement printed.\n11. Write the lesson's card, reproducibility-card.json, and run it.\n12. Hash the state entire.",
+   "mr": "1. Generator, loader, aani model code instance madhe liha.\n2. Set instance chya aat generate kara aani tyala naav dya: SHA-256 da8ca5ad44cd91db9934aa06a8c5249dab048aca96a819e581e5c0f934350835.\n3. seeds.py liha: forest seeds 7, 7, aani 8 var fit kelela, scores pratyek vela hash kelele.\n4. To chalva: toch seed, toch hash; vegala seed, vegala hash, tathya mhanun print kelele.\n5. versions.py liha: data, code, aani environment varil version record.\n6. To chalva: pratyek avalambitva tyachya hash ne kinva tyachya version ne naav dilele.\n7. log.py liha: teen-run experiment log hash-chain form madhe.\n8. To chalva: head bf7e2711..., chain act chya aat verify hote.\n9. verify.py liha: log chi chain tyachya file varun punha mojleli, aani dataset tyachya generator pasun punha generate kelela.\n10. To chalva: chain verify hote, punha generate kelela hash version record shi julato, agreement print kelela.\n11. Dhadyache card, reproducibility-card.json, liha aani chalva.\n12. State sampurna hash kara.",
+   "es": "1. Escribe el código del generador, el cargador y el modelo en la instancia.\n2. Genera el conjunto dentro de la instancia y nómbralo: SHA-256 da8ca5ad44cd91db9934aa06a8c5249dab048aca96a819e581e5c0f934350835.\n3. Escribe seeds.py: el bosque ajustado con las semillas 7, 7 y 8, las puntuaciones hasheadas cada vez.\n4. Ejecútalo: misma semilla, mismo hash; semilla diferente, hash diferente, impreso como hechos.\n5. Escribe versions.py: el registro de versiones sobre datos, código y entorno.\n6. Ejecútalo: cada dependencia nombrada por su hash o por su versión.\n7. Escribe log.py: el registro de experimentos de tres ejecuciones en forma de cadena de hashes.\n8. Ejecútalo: cabeza bf7e2711..., la cadena se verifica dentro del acto.\n9. Escribe verify.py: la cadena del registro recomputada desde su archivo, y el conjunto de datos regenerado desde su generador.\n10. Ejecútalo: la cadena se verifica, el hash regenerado coincide con el registro de versiones, acuerdo impreso.\n11. Escribe la tarjeta de la lección, reproducibility-card.json, y ejecútala.\n12. Hashea el estado entero.",
+   "fr": "1. Écrivez le code du générateur, du chargeur et du modèle dans l'instance.\n2. Générez l'ensemble à l'intérieur de l'instance et nommez-le : SHA-256 da8ca5ad44cd91db9934aa06a8c5249dab048aca96a819e581e5c0f934350835.\n3. Écrivez seeds.py : la forêt ajustée aux graines 7, 7 et 8, les scores hachés à chaque fois.\n4. Exécutez-le : même graine, même hash ; graine différente, hash différent, imprimé comme des faits.\n5. Écrivez versions.py : le registre de versions sur les données, le code et l'environnement.\n6. Exécutez-le : chaque dépendance nommée par son hash ou par sa version.\n7. Écrivez log.py : le journal d'expériences de trois exécutions en forme de chaîne de hachage.\n8. Exécutez-le : tête bf7e2711..., la chaîne se vérifie à l'intérieur de l'acte.\n9. Écrivez verify.py : la chaîne du journal recalculée depuis son fichier, et le jeu de données régénéré depuis son générateur.\n10. Exécutez-le : la chaîne se vérifie, le hash régénéré concorde avec le registre de versions, accord imprimé.\n11. Écrivez la carte de la leçon, reproducibility-card.json, et exécutez-la.\n12. Hachez l'état entier.",
+   "it": "1. Scrivi il codice del generatore, del caricatore e del modello nell'istanza.\n2. Genera l'insieme dentro l'istanza e nominalo: SHA-256 da8ca5ad44cd91db9934aa06a8c5249dab048aca96a819e581e5c0f934350835.\n3. Scrivi seeds.py: la foresta adattata ai semi 7, 7 e 8, i punteggi sottoposti a hash ogni volta.\n4. Eseguilo: stesso seme, stesso hash; seme diverso, hash diverso, stampato come fatti.\n5. Scrivi versions.py: il registro delle versioni su dati, codice e ambiente.\n6. Eseguilo: ogni dipendenza nominata dal suo hash o dalla sua versione.\n7. Scrivi log.py: il registro degli esperimenti di tre esecuzioni in forma di catena di hash.\n8. Eseguilo: testa bf7e2711..., la catena si verifica dentro l'atto.\n9. Scrivi verify.py: la catena del registro ricalcolata dal suo file, e il set di dati rigenerato dal suo generatore.\n10. Eseguilo: la catena si verifica, l'hash rigenerato coincide con il registro delle versioni, accordo stampato.\n11. Scrivi la scheda della lezione, reproducibility-card.json, ed eseguila.\n12. Esegui l'hash dello stato intero.",
+   "nl": "1. Schrijf de generator-, loader- en modelcode in de instance.\n2. Genereer de set in de instance en noem haar: SHA-256 da8ca5ad44cd91db9934aa06a8c5249dab048aca96a819e581e5c0f934350835.\n3. Schrijf seeds.py: het forest gefit bij seeds 7, 7 en 8, de scores elke keer gehasht.\n4. Voer het uit: dezelfde seed, dezelfde hash; andere seed, andere hash, als feiten afgedrukt.\n5. Schrijf versions.py: het version record over data, code en environment.\n6. Voer het uit: elke afhankelijkheid benoemd aan zijn hash of aan zijn versie.\n7. Schrijf log.py: het experiment log van drie runs in hash-chain-vorm.\n8. Voer het uit: head bf7e2711..., de keten verifieert binnen de handeling.\n9. Schrijf verify.py: de keten van het log opnieuw berekend uit zijn bestand, en de dataset geregenereerd uit zijn generator.\n10. Voer het uit: keten verifieert, geregenereerde hash stemt overeen met het version record, overeenstemming afgedrukt.\n11. Schrijf de kaart van de les, reproducibility-card.json, en voer haar uit.\n12. Hash de staat in haar geheel.",
+   "ja": "1. ジェネレータ、ローダー、モデルのコードをインスタンスに書き込んでください。\n2. セットをインスタンスの中で生成し、名前を付けてください：SHA-256 da8ca5ad44cd91db9934aa06a8c5249dab048aca96a819e581e5c0f934350835。\n3. seeds.py を書いてください：seed 7、7、8 でフィットされたフォレスト、スコアは毎回ハッシュされます。\n4. それを実行してください：同じ seed、同じハッシュ。異なる seed、異なるハッシュ。事実として印刷されます。\n5. versions.py を書いてください：データ、コード、環境に対するバージョンレコード。\n6. それを実行してください：すべての依存関係がそのハッシュまたはそのバージョンで名指されます。\n7. log.py を書いてください：三回の実行の実験ログをハッシュチェーンの形で。\n8. それを実行してください：ヘッド bf7e2711...、チェーンは行為の中で検証されます。\n9. verify.py を書いてください：ログのチェーンをそのファイルから再計算し、データセットをそのジェネレータから再生成します。\n10. それを実行してください：チェーンが検証され、再生成されたハッシュがバージョンレコードと一致し、一致が印刷されます。\n11. レッスンのカード reproducibility-card.json を書き、実行してください。\n12. 状態全体をハッシュしてください。"
+  },
+  {
+   "en": "On completion the instance holds the seed demonstration, the version record, the experiment log, the verification, and the card. Your chain stands at 14 receipts, and the folded state is the lab's manifest.",
+   "mr": "Purn zalyavar instance seed demonstration, version record, experiment log, verification, aani card thevate. Tumchi chain 14 receipts var ubhi aahe, aani folded state lab cha manifest aahe.",
+   "es": "Al completarse, la instancia contiene la demostración de semillas, el registro de versiones, el registro de experimentos, la verificación y la tarjeta. Tu cadena se encuentra en 14 recibos, y el estado plegado es el manifiesto del laboratorio.",
+   "fr": "À l'achèvement, l'instance contient la démonstration des graines, le registre de versions, le journal d'expériences, la vérification et la carte. Votre chaîne se tient à 14 reçus, et l'état plié est le manifeste du laboratoire.",
+   "it": "Al completamento l'istanza contiene la dimostrazione dei semi, il registro delle versioni, il registro degli esperimenti, la verifica e la scheda. La tua catena si trova a 14 ricevute, e lo stato ripiegato è il manifesto del laboratorio.",
+   "nl": "Bij voltooiing bevat de instance de seed-demonstratie, het version record, het experiment log, de verificatie en de kaart. Je keten staat op 14 receipts, en de gevouwen staat is het manifest van het lab.",
+   "ja": "完了すると、インスタンスはシードの実演、バージョンレコード、実験ログ、検証、カードを保持します。あなたのチェーンは 14 件のレシートに立ち、畳まれた状態はラボのマニフェストです。"
+  },
+  {
+   "en": "What this lesson proves, and what it does not prove",
+   "mr": "Ha dhada kay siddha karto, aani kay siddha karat nahi",
+   "es": "Lo que esta lección prueba, y lo que no prueba",
+   "fr": "Ce que cette leçon prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova questa lezione, e cosa non prova",
+   "nl": "Wat deze les bewijst, en wat ze niet bewijst",
+   "ja": "このレッスンが証明すること、そして証明しないこと"
+  },
+  {
+   "en": "It proves that the seeded constructions are exactly repeatable, that the experiment log verifies by recompute, and that the dataset regenerates to its hash from its stated generator: reproducibility as performed acts, not as a policy.",
+   "mr": "He siddha karte ki seeded rachna nemkya punha karata yetat, experiment log punha mojun verify hote, aani dataset tyachya sangitlelya generator pasun tyachya hash parant punha generate hote: reproducibility policy mhanun nahi, kelelya kruti mhanun.",
+   "es": "Prueba que las construcciones con semilla son exactamente repetibles, que el registro de experimentos se verifica por recomputación, y que el conjunto de datos se regenera hasta su hash desde su generador declarado: la reproducibilidad como actos realizados, no como política.",
+   "fr": "Elle prouve que les constructions à graine sont exactement répétables, que le journal d'expériences se vérifie par recalcul, et que le jeu de données se régénère jusqu'à son hash depuis son générateur énoncé : la reproductibilité comme actes accomplis, non comme politique.",
+   "it": "Prova che le costruzioni con seme sono esattamente ripetibili, che il registro degli esperimenti si verifica per ricalcolo, e che il set di dati si rigenera fino al suo hash dal suo generatore dichiarato: la riproducibilità come atti eseguiti, non come politica.",
+   "nl": "Het bewijst dat de constructies met seed exact herhaalbaar zijn, dat het experiment log verifieert door opnieuw berekenen, en dat de dataset regenereert tot zijn hash uit zijn vermelde generator: reproduceerbaarheid als uitgevoerde handelingen, niet als een beleid.",
+   "ja": "それは、シード付きの構築物が正確に繰り返し可能であること、実験ログが再計算によって検証されること、そしてデータセットが述べられたジェネレータからそのハッシュまで再生成されることを証明します。再現性とは政策ではなく、実行された行為であるということです。"
+  },
+  {
+   "en": "It does not prove that any other environment reproduces these figures to the last digit; it names this environment so the claim's boundary is visible. It does not enumerate the runs that were never logged, its own included.",
+   "mr": "Konatehi itar environment he aakde shevatchya aakdya parant punha tayar karte he he siddha karat nahi; davyachi boundary disavi mhanun te ya environment la naav dete. Kadhi log na kelele runs, tyache swatacha sah, te mojmat nahi.",
+   "es": "No prueba que ningún otro entorno reproduzca estas cifras hasta el último dígito; nombra este entorno para que el límite de la afirmación sea visible. No enumera las ejecuciones que nunca fueron registradas, incluidas las suyas.",
+   "fr": "Elle ne prouve pas qu'un autre environnement reproduise ces chiffres jusqu'au dernier chiffre ; elle nomme cet environnement pour que la limite de l'affirmation soit visible. Elle n'énumère pas les exécutions qui n'ont jamais été journalisées, les siennes comprises.",
+   "it": "Non prova che qualsiasi altro ambiente riproduca queste cifre fino all'ultima cifra; nomina questo ambiente in modo che il confine dell'affermazione sia visibile. Non elenca le esecuzioni che non sono mai state registrate, incluse le proprie.",
+   "nl": "Het bewijst niet dat enige andere omgeving deze cijfers tot het laatste cijfer reproduceert; het benoemt deze omgeving zodat de grens van de claim zichtbaar is. Het somt de runs die nooit werden gelogd niet op, de zijne inbegrepen.",
+   "ja": "それは、他のどの環境もこれらの数字を最後の桁まで再現することを証明しません。主張の境界が見えるように、この環境を名指すのです。決してログされなかった実行を、それ自身のものを含め、列挙することはありません。"
+  },
+  {
+   "en": "Assessment",
+   "mr": "Assessment",
+   "es": "Evaluación",
+   "fr": "Évaluation",
+   "it": "Verifica",
+   "nl": "Assessment",
+   "ja": "評価課題"
+  },
+  {
+   "en": "1. What was hashed in the seed demonstration, and what two facts did the hashes establish?",
+   "mr": "1. Seed demonstration madhe kashacha hash kelela hota, aani hashes ne konta don tathya sthapit kele?",
+   "es": "1. ¿Qué se hasheó en la demostración de semillas, y qué dos hechos establecieron los hashes?",
+   "fr": "1. Qu'a-t-on haché dans la démonstration des graines, et quels deux faits les hashes ont-ils établis ?",
+   "it": "1. Cosa è stato sottoposto a hash nella dimostrazione dei semi, e quali due fatti hanno stabilito gli hash?",
+   "nl": "1. Wat werd gehasht in de seed-demonstratie, en welke twee feiten stelden de hashes vast?",
+   "ja": "1. シードの実演では何がハッシュされましたか。そしてハッシュはどの 二つの事実を確立しましたか？"
+  },
+  {
+   "en": "2. Name the version record's five entries and the kind of each.",
+   "mr": "2. Version record chya paach entries chi nave sanga aani pratyekacha prakar sanga.",
+   "es": "2. Nombra las cinco entradas del registro de versiones y el tipo de cada una.",
+   "fr": "2. Nommez les cinq entrées du registre de versions et le type de chacune.",
+   "it": "2. Nomina le cinque voci del registro delle versioni e il tipo di ciascuna.",
+   "nl": "2. Noem de vijf entries van het version record en het soort van elk.",
+   "ja": "2. バージョンレコードの 五つのエントリと、それぞれの種類を名指してください。"
+  },
+  {
+   "en": "3. How does the experiment log's form differ from a notebook's, and what does the difference buy?",
+   "mr": "3. Experiment log cha form notebook chya form peksha kasa vegala aahe, aani farkane kay milte?",
+   "es": "3. ¿En qué difiere la forma del registro de experimentos de la de un cuaderno, y qué compra la diferencia?",
+   "fr": "3. En quoi la forme du journal d'expériences diffère-t-elle de celle d'un cahier, et qu'achète la différence ?",
+   "it": "3. In cosa differisce la forma del registro degli esperimenti da quella di un quaderno, e cosa compra la differenza?",
+   "nl": "3. Hoe verschilt de vorm van het experiment log van die van een notebook, en wat levert het verschil op?",
+   "ja": "3. 実験ログの形はノートブックの形とどのように異なり、その違いは何をもたらしますか？"
+  },
+  {
+   "en": "4. Regeneration versus hash-only versioning: state both and rank them.",
+   "mr": "4. Regeneration viruddha hash-only versioning: donhi sanga aani tyanna kram dya.",
+   "es": "4. Regeneración frente a versionado solo por hash: declara ambos y ordénalos.",
+   "fr": "4. Régénération contre versionnage par le seul hash : énoncez les deux et classez-les.",
+   "it": "4. Rigenerazione contro versionamento solo per hash: dichiara entrambi e classificali.",
+   "nl": "4. Regeneratie tegenover versioning alleen aan hash: vermeld beide en rangschik ze.",
+   "ja": "4. 再生成とハッシュのみのバージョニング：両方を述べ、順位を付けてください。"
+  },
+  {
+   "en": "5. Which workstation act regenerates the dataset, and what does its match with the version record close?",
+   "mr": "5. Konta workstation act dataset punha generate karto, aani version record shi tyacha julava kay bandhto?",
+   "es": "5. ¿Qué acto de la estación de trabajo regenera el conjunto de datos, y qué cierra su coincidencia con el registro de versiones?",
+   "fr": "5. Quel acte du poste de travail régénère le jeu de données, et que ferme sa concordance avec le registre de versions ?",
+   "it": "5. Quale atto della postazione di lavoro rigenera il set di dati, e cosa chiude la sua coincidenza con il registro delle versioni?",
+   "nl": "5. Welke werkstation-handeling regenereert de dataset, en wat sluit haar overeenstemming met het version record?",
+   "ja": "5. どのワークステーションの行為がデータセットを再生成しますか。そしてバージョンレコードとの一致は何を閉じますか？"
+  },
+  {
+   "en": "6. This lesson's ABSENT_NAMED row concerns unlogged runs. Why can no system fill that row from inside itself?",
+   "mr": "6. Ya dhadyachi ABSENT_NAMED row na log kelelya runs baddal aahe. Konatihi system ti row aatoon ka bharu shakat nahi?",
+   "es": "6. La fila ABSENT_NAMED de esta lección concierne a las ejecuciones no registradas. ¿Por qué ningún sistema puede llenar esa fila desde dentro de sí mismo?",
+   "fr": "6. La ligne ABSENT_NAMED de cette leçon concerne les exécutions non journalisées. Pourquoi aucun système ne peut-il remplir cette ligne depuis l'intérieur de lui-même ?",
+   "it": "6. La riga ABSENT_NAMED di questa lezione riguarda le esecuzioni non registrate. Perché nessun sistema può riempire quella riga dall'interno di sé stesso?",
+   "nl": "6. De ABSENT_NAMED row van deze les betreft niet-gelogde runs. Waarom kan geen systeem die row van binnenuit zichzelf vullen?",
+   "ja": "6. このレッスンの ABSENT_NAMED の行は、ログされなかった実行に関するものです。なぜどのシステムも、その行を自分自身の内側から埋めることができないのですか？"
+  }
+ ]
+}

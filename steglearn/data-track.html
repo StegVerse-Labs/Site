@@ -1,0 +1,1441 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Collect, Clean, Analyse, Visualize and Predict Benches · StegLearn Data Analytics Track</title>
+<style>
+  :root{
+    --bg:#ffffff; --fg:#111111; --muted:#555555; --line:#c8c8c8;
+    --panel:#f4f4f4; --field:#ffffff; --btn-bg:#111111; --btn-fg:#ffffff;
+    --chip-bg:#e8e8e8; --chip-fg:#111111; --good:#0b6e2f; --warn:#8a5a00;
+    --flash:#fff3b0; --focus:#005fcc; --human:#eef4ff;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#121212; --fg:#f2f2f2; --muted:#aaaaaa; --line:#3a3a3a;
+      --panel:#1c1c1c; --field:#1a1a1a; --btn-bg:#f2f2f2; --btn-fg:#111111;
+      --chip-bg:#2c2c2c; --chip-fg:#f2f2f2; --good:#4cc38a; --warn:#e0a63f;
+      --flash:#4a3f00; --focus:#66aaff; --human:#16233d;
+    }
+  }
+  *{ box-sizing:border-box; }
+  body{
+    margin:0; background:var(--bg); color:var(--fg);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size:17px; line-height:1.5; padding:20px 16px 40px;
+  }
+  main{ max-width:1080px; margin:0 auto; }
+  h1{ font-size:32px; line-height:1.15; margin:0 0 6px; font-weight:700; }
+  h2{ font-size:22px; margin:0 0 10px; }
+  h3{ font-size:18px; margin:16px 0 8px; }
+  .sub{ color:var(--muted); margin:0 0 16px; }
+  .intro{ border:1px solid var(--line); border-radius:10px; background:var(--panel); padding:14px 16px; margin:0 0 16px; }
+  .intro p{ margin:0 0 10px; } .intro p:last-child{ margin:0; }
+  .pane{ border:1px solid var(--line); border-radius:10px; padding:14px 16px; background:var(--bg); margin:0 0 16px; }
+  .pane.locked{ opacity:.55; }
+  .proves{ display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:12px 0; }
+  @media (max-width: 700px){ .proves{ grid-template-columns:1fr; } }
+  .proves .box{ border:1px solid var(--line); border-radius:8px; padding:10px 12px; }
+  .proves .box.yes{ border-color:var(--good); }
+  .proves .box.no{ border-color:var(--warn); }
+  .proves h3{ margin:0 0 6px; font-size:16px; }
+  .proves p{ margin:0; }
+  table.data{ border-collapse:collapse; width:100%; margin:8px 0; font-size:15px; }
+  table.data td, table.data th{ border:1px solid var(--line); padding:5px 8px; text-align:left; vertical-align:top; }
+  table.data td.num{ font-variant-numeric:tabular-nums; }
+  .src{ border:1px solid var(--line); border-radius:10px; padding:12px 14px; margin:0 0 12px; background:var(--panel); }
+  .src label{ display:flex; gap:8px; align-items:center; font-weight:700; cursor:pointer; }
+  .src .note{ margin:6px 0 0; }
+  button{
+    font:inherit; font-size:15px; border-radius:999px; border:1px solid var(--line);
+    background:var(--chip-bg); color:var(--chip-fg); padding:8px 14px; cursor:pointer;
+  }
+  button.primary{ background:var(--btn-bg); color:var(--btn-fg); border-color:var(--btn-bg); }
+  button:focus-visible, input:focus-visible{ outline:2px solid var(--focus); outline-offset:2px; }
+  .btnrow{ display:flex; flex-wrap:wrap; gap:8px; margin:10px 0; }
+  pre.canon{
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:12.5px;
+    white-space:pre-wrap; word-break:break-all; border:1px solid var(--line);
+    border-radius:8px; padding:10px 12px; background:var(--field); margin:8px 0;
+  }
+  .receiptpair{ display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:12px 0; }
+  @media (max-width: 700px){ .receiptpair{ grid-template-columns:1fr; } }
+  .receipt{ border:1px dashed var(--line); border-radius:8px; padding:10px 12px; font-size:14px; }
+  .receipt h3{ margin:0 0 6px; font-size:15px; }
+  .receipt .hash{ font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:11.5px; word-break:break-all; }
+  .receipt dl{ margin:0; display:grid; grid-template-columns: 118px 1fr; row-gap:3px; column-gap:10px; }
+  .receipt dt{ color:var(--muted); font-size:13px; }
+  .receipt dd{ margin:0; word-break:break-word; }
+  .note{ color:var(--muted); font-size:14px; }
+  .rule{ border:1px solid var(--warn); border-radius:8px; padding:10px 12px; margin:10px 0; }
+  .rule b{ color:var(--warn); }
+  .problem{ border:1px solid var(--line); border-radius:10px; padding:12px 14px; background:var(--human); margin:10px 0; }
+  .log{ margin:8px 0; padding-left:18px; }
+  .log li{ margin-bottom:4px; }
+  .stat b{ font-variant-numeric:tabular-nums; }
+  svg.chart{ width:100%; height:auto; display:block; margin:8px 0; }
+  svg.chart text{ fill:var(--fg); font-size:11px; font-family:inherit; }
+  svg.chart .axisline{ stroke:var(--line); stroke-width:1; }
+  svg.chart .bar{ fill:var(--focus); }
+  svg.chart .linepath{ stroke:var(--good); stroke-width:2; fill:none; }
+  svg.chart .pt{ fill:var(--good); }
+  svg.chart .dot{ fill:var(--warn); }
+  footer{ margin-top:22px; color:var(--muted); font-size:14px; }
+  [hidden]{ display:none !important; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Collect, Clean, Analyse, Visualize, Predict</h1>
+  <p class="sub">All five benches of the StegLearn Data Analytics with AI track. The track follows the same five outcomes as the institutional data science curriculum it is mapped to: collect data, clean data, analyse data, visualize data, and then how data and machine learning predict future trends. The five stand on the evidence lessons beneath them: Hash Check, Chain Builder, Replay Bench, Divergence Finder, and the Signing Bench.</p>
+
+  <section class="intro">
+    <p>One dataset runs through the whole track, the way one scenario runs through a course. It is the daily sales log of a mango stall, kept in a paper notebook across three weeks of June 2026. The stall, the seller, and every number are fictional, invented for this track. Nothing here is real data about anyone.</p>
+    <p>On the Collect Bench you assemble the dataset yourself, from the three notebook pages, and receipt exactly what you collected. On the Clean Bench you clean that same dataset, act by act, under stated rules, and receipt exactly what changed. On the Analyse Bench you direct five stated computations over the cleaned dataset, each figure shown with the rows and arithmetic it came from, and receipt the analysis. On the Visualize Bench you choose how the cleaned dataset is charted, the page draws each chart from those rows only, and you receipt the charts and the choices behind them, including where the bar chart's axis starts. On the Predict Bench you fit the smallest honest model to the cleaned rows, a straight line of kilograms against price, compare it against predicting the mean, and receipt the model, its errors, and one prediction of your own choosing. Your receipts chain together: each receipt names the ones it came from, so a grader can walk the whole story from the notebook pages to the charts and the model, and recompute every step.</p>
+    <p>Learning is free. If you later seek a graded validation of your receipts, that validation act is priced at $0.50. Nothing on this page is sent anywhere or stored; the benches run entirely in your browser.</p>
+  </section>
+
+  <section class="pane" id="collectPane" aria-label="Collect Bench">
+    <h2>Bench 1: Collect</h2>
+    <p>The dataset exists as three notebook pages. Each page is a source, with its own habits: the first page writes some dates day first, the third page was written by a helper. Collecting means choosing your sources and taking the rows exactly as they stand, mess included. Cleaning comes later, on the next bench, and it is a separate receipted act. Do not tidy anything here.</p>
+    <div id="sources"></div>
+    <div class="btnrow">
+      <button class="primary" id="collectBtn" type="button">Collect the dataset</button>
+      <span class="stat" id="collectStat"></span>
+    </div>
+    <div id="collectedView" hidden>
+      <h3>The collected dataset, exactly as collected</h3>
+      <div id="collectedTable"></div>
+      <p class="note">This exact text, one row per line, fields separated by a vertical bar, is what the receipt hashes. Change any character anywhere in it and the hash changes.</p>
+      <pre class="canon" id="collectedCanon"></pre>
+    </div>
+    <div id="collectReceipt"></div>
+    <div class="proves">
+      <div class="box yes">
+        <h3>What this bench proves</h3>
+        <p>Provenance and integrity. The receipt fixes which sources were collected, how many rows, under which fields, and the hash of the collected set exactly as it stood at collection. Any later change to the source data, or to your copy, shows against that hash.</p>
+      </div>
+      <div class="box no">
+        <h3>What it does not prove</h3>
+        <p>It does not prove the data is accurate, that it is complete in the world, or that it is clean. A receipted dataset can be faithfully collected and still wrong, partial, and messy. That is what the next bench is for, and its limits are stated there too.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="pane locked" id="cleanPane" aria-label="Clean Bench">
+    <h2>Bench 2: Clean</h2>
+    <p id="cleanLockNote">This bench opens when you have collected the dataset on Bench 1. It cleans the dataset you collected, not a fresh copy, so your cleaning receipt binds to your collecting receipt.</p>
+    <div id="cleanBody" hidden>
+      <p>Cleaning here is done under five stated rules. The bench finds each row a rule covers and presents it to you. For each row, choose the act the rule prescribes. If you choose a different act, the bench will not apply it; it will show you the rule again. Every applied act is written to the cleaning log, with the row, the rule, and what changed.</p>
+      <h3>The five rules</h3>
+      <div class="rule"><b>R1, exact duplicates.</b> If a row repeats an earlier row exactly, all three fields the same, remove the later copy. One day, one row.</div>
+      <div class="rule"><b>R2, missing values.</b> If a required field is blank, drop the row. A blank is not a zero, and the bench does not invent values to fill gaps.</div>
+      <div class="rule"><b>R3, malformed numbers.</b> If a number is written in a form the dataset cannot use, a comma standing in for the decimal point, or a currency word attached to it, repair it to the number that was plainly meant.</div>
+      <div class="rule"><b>R4, date formats.</b> Rewrite every date to the dataset's one format, year month day as YYYY-MM-DD, reading day first slashes and written out months as they were meant.</div>
+      <div class="rule"><b>R5, impossible values.</b> Kilograms sold must be from 0 to 200, and the price must be above 0. A row outside that range cannot describe a real day at the stall. Drop it.</div>
+      <p class="stat">Rows now: <b id="rowsNow">0</b> · Problems waiting: <b id="problemsLeft">0</b> · Acts applied: <b id="actsApplied">0</b></p>
+      <div id="problemBox"></div>
+      <h3>Cleaning log</h3>
+      <ul class="log" id="cleanLog"><li class="note">Nothing applied yet.</li></ul>
+      <div class="btnrow">
+        <button class="primary" id="finishCleanBtn" type="button" hidden>Finish: receipt the cleaned dataset</button>
+      </div>
+      <div id="cleanedView" hidden>
+        <h3>The cleaned dataset</h3>
+        <div id="cleanedTable"></div>
+        <p class="note">This exact text is what the clean receipt hashes, and the clean receipt also names the collected set's hash, so the two receipts chain.</p>
+        <pre class="canon" id="cleanedCanon"></pre>
+      </div>
+      <div id="cleanReceipt"></div>
+    </div>
+    <div class="proves">
+      <div class="box yes">
+        <h3>What this bench proves</h3>
+        <p>Exactly which transformations were applied, under the stated rules: which rows were removed and why, which values were repaired and to what, and the hash of the cleaned set bound to the hash of the collected set. Anyone holding both receipts can recompute the cleaned dataset from the collected one and check that nothing else changed.</p>
+      </div>
+      <div class="box no">
+        <h3>What it does not prove</h3>
+        <p>It does not prove the cleaning choices were the right ones. Dropping a row with a missing value is a choice; another analyst might defend a different one. And it does not prove the cleaned data is true. Cleaned means the stated rules were applied and receipted, nothing more.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="pane locked" id="analysePane" aria-label="Analyse Bench">
+    <h2>Bench 3: Analyse</h2>
+    <p id="analyseLockNote">This bench opens when you have receipted the cleaned dataset on Bench 2. It analyses the dataset you cleaned, not a fresh copy, so your analysis receipt binds to your clean receipt.</p>
+    <div id="analyseBody" hidden>
+      <p>Analysis here is five stated computations over the cleaned dataset. Direct each one and the bench performs it in front of you: every figure is shown with the rows and the arithmetic it came from, so you can check any of it by hand. When all five are done, the bench receipts the analysis: the acts performed and the headline figures, bound to the cleaned set's hash.</p>
+      <p class="stat">Cleaned rows: <b id="analyseRows">0</b> · Acts performed: <b id="analyseActs">0</b> of 5</p>
+      <div id="analyseActsBox"></div>
+      <div class="btnrow">
+        <button class="primary" id="finishAnalyseBtn" type="button" hidden>Finish: receipt the analysis</button>
+      </div>
+      <div id="analyseReceipt"></div>
+    </div>
+    <div class="proves">
+      <div class="box yes">
+        <h3>What this bench proves</h3>
+        <p>That the figures on the receipt are exactly the computations named, performed over exactly the cleaned dataset bound by its hash: the totals, means, groupings, and extremes recompute from those rows and no others. Anyone holding the clean receipt and this one can redo every computation and land on the same figures.</p>
+      </div>
+      <div class="box no">
+        <h3>What it does not prove</h3>
+        <p>It does not prove the cleaned data is true; the analysis inherits whatever the notebook got wrong. It does not prove the groupings chosen here are the meaningful ones; a week is a choice, and so is a price band. And it does not prove any pattern in the figures is a real-world effect. In this log the price rose across the month while sales also grew, so a comparison across prices mixes the price with the calendar, and no arithmetic on these rows alone can separate the two.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="pane locked" id="visualizePane" aria-label="Visualize Bench">
+    <h2>Bench 4: Visualize</h2>
+    <p id="visualizeLockNote">This bench opens when you have receipted the analysis on Bench 3. It charts the dataset you cleaned, not a fresh copy, so your visualize receipt binds to your clean receipt and your analysis receipt.</p>
+    <div id="visualizeBody" hidden>
+      <p>Every chart on this bench is drawn from the cleaned rows and nothing else, by this page, at the moment you ask for it. Beside each chart stands the list of values it plots, so you can check any bar, point, or dot against the rows it came from. Build all three charts, then receipt them: the receipt names the charts and the bar chart's axis setting as it stands at that moment.</p>
+      <p class="stat">Cleaned rows: <b id="vizRows">0</b> · Charts built: <b id="vizCharts">0</b> of 3 · Bar chart axis at receipt time: <b id="vizAxisNow">starts at zero</b></p>
+      <div id="vizActsBox"></div>
+      <div class="btnrow">
+        <button class="primary" id="finishVisualizeBtn" type="button" hidden>Finish: receipt the charts</button>
+      </div>
+      <div id="visualizeReceipt"></div>
+    </div>
+    <div class="proves">
+      <div class="box yes">
+        <h3>What this bench proves</h3>
+        <p>That the charts are renderings of exactly the cleaned dataset bound by its hash, under the chart choices named on the receipt: every bar height, line point, and scatter dot recomputes from those rows under the named axis settings. Anyone holding the clean receipt and this one can rebuild the same charts and land on the same geometry.</p>
+      </div>
+      <div class="box no">
+        <h3>What it does not prove</h3>
+        <p>It does not prove the chart choice is the honest or the meaningful one. The same rows read differently under different choices: a bar chart whose axis starts above zero stretches the differences between bars, so a gap looks larger than it is, and the receipt names the axis setting precisely so a reader can see which choice stands behind the picture. It does not prove a pattern the eye finds in a chart is a real effect. And it does not prove the underlying data is true; the charts inherit whatever the notebook got wrong.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="pane locked" id="predictPane" aria-label="Predict Bench">
+    <h2>Bench 5: Predict</h2>
+    <p id="predictLockNote">This bench opens when you have receipted the charts on Bench 4. It fits a model to the dataset you cleaned, not a fresh copy, so your predict receipt binds to your clean receipt and the receipts that followed it.</p>
+    <div id="predictBody" hidden>
+      <p>This is a first machine learning act, kept as small and honest as it can be. The model is a straight line: kilograms sold predicted from the price charged, fitted to the cleaned rows by least squares, the line that makes the total squared miss over those rows as small as it can be. The page fits it in front of you, with the arithmetic shown, and fits a naive baseline beside it: predict the mean day's kilograms for every day, whatever the price. The two are then compared on the same cleaned rows by mean absolute error, so which one does better on this data is a measured fact on this bench, not a claim.</p>
+      <p class="stat">Cleaned rows: <b id="predictRows">0</b> · Observed prices in the cleaned log: <b id="predictRange">none yet</b></p>
+      <div id="predictFitBox"></div>
+      <div id="predictUseBox" hidden>
+        <h3>Use the model: choose a price</h3>
+        <p>Enter a price per kilogram and the fitted line gives its prediction. A price between the lowest and highest prices in the cleaned log is interpolation, inside the range the line was fitted on. A price outside that range is extrapolation: the line is extended into territory where no day was ever observed, and the receipt will say which kind your chosen prediction is.</p>
+        <div class="btnrow">
+          <input id="predictPriceInput" type="text" inputmode="decimal" placeholder="Price per kilogram, e.g. 130" size="26" />
+          <button class="primary" id="predictRunBtn" type="button">Predict kilograms at this price</button>
+        </div>
+        <p class="stat" id="predictOut"></p>
+      </div>
+      <div class="btnrow">
+        <button class="primary" id="finishPredictBtn" type="button" hidden>Finish: receipt the model and my prediction</button>
+      </div>
+      <div id="predictReceipt"></div>
+    </div>
+    <div class="proves">
+      <div class="box yes">
+        <h3>What this bench proves</h3>
+        <p>That the model on the receipt, a least squares line with the named slope and intercept, is exactly the fit of that named method over exactly the cleaned dataset bound by its hash, and that the two training errors are exactly the named mean absolute error computations over those rows. Anyone holding the clean receipt and this one can refit the line and land on the same parameters, the same errors, and the same prediction for the chosen price.</p>
+      </div>
+      <div class="box no">
+        <h3>What it does not prove</h3>
+        <p>It does not prove the model will predict future sales; both errors are measured on the same rows the line was fitted to, and a model can hug its own training rows and still miss tomorrow. It does not prove the price causes the kilograms; in this log the price and the calendar rose together, the confound the Analyse bench named, so the line may be reading the month, not the price. It does not prove the relationship is a straight line in the world, only that a straight line is the model fitted here. A prediction at a price outside the observed range extends that line where no day was ever observed, and carries the most risk of all. And it does not prove the underlying data is true.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="pane locked" id="completePane" aria-label="Track completion">
+    <h2>Track complete: your five receipts</h2>
+    <p id="completeLockNote">This section opens when you have receipted the model on Bench 5. It gathers the five receipts of the track in order, the whole story of one dataset from notebook pages to a fitted model.</p>
+    <div id="completeBody" hidden>
+      <p>Five benches, five receipts, one dataset. Each receipt names the ones it came from, so the chain can be walked and recomputed end to end.</p>
+      <div id="completeList"></div>
+      <p class="note">Learning is free. If you seek a graded validation of these receipts, that validation act is priced at $0.50. The receipts themselves are generated in your browser and stored nowhere; keep your copies.</p>
+    </div>
+  </section>
+
+  <section class="pane" aria-label="The same instrument on an operating record">
+    <h2>The same instrument, turned on an operating record</h2>
+    <p>The five benches are one instrument: take a record as it stands, work it in the open, and let every result be recomputed from the receipts. The same instrument reads an operating record, a business assistant's call record, for example, where the questions are about callers in uncomfortable situations: in what share of cancellations was the fee stated before the act, how many callers were asked for the same fact twice, how many handoffs carried the whole record, how many promised acts stand as promised. Those are this track's questions with a different dataset: a count, a rate, a named confound (a bad week is not a bad assistant), and a prediction that knows its own range. Satisfaction, measured this way, is not surveyed. It is computed from the record, and anyone holding the record recomputes the same numbers.</p>
+  </section>
+
+  <footer>
+    <p>These benches run entirely in your browser. No information is sent anywhere or stored. The stall, the seller, and the notebook are fictional. The hashes on the receipts are real SHA-256, computed on this page as each act completes, and both copies of a receipt carry the same hash, so either copy can be checked against the other.</p>
+    <p><a href="/">Return to the table of contents</a></p>
+  </footer>
+</main>
+<script>
+"use strict";
+// === DATA CORE START ===
+// Pure dataset logic for the Collect and Clean benches. No page
+// elements are touched in this section, so the staging validator can
+// lift it out and run the whole collect and clean on its own.
+const DATASET = {
+  name: "Maya's Mango Stall daily sales log, June 2026",
+  fields: ["date", "kg_sold", "price_per_kg"],
+  header: "date|kg_sold|price_per_kg"
+};
+// The three sources, exactly as written in the notebook. Values are
+// raw strings, mess included: collecting takes them as they stand.
+const SOURCES = [
+  { id: "A", name: "Notebook page 1",
+    note: "June 1 to June 7, written at the stall each evening. Where slashes are used on this page, the date is written day first.",
+    rows: [
+      ["2026-06-01", "12.5", "120"],
+      ["2026-06-02", "14", "120"],
+      ["03/06/2026", "11.5", "120"],
+      ["2026-06-04", "13", "125"],
+      ["2026-06-05", "15.5", "125"],
+      ["2026-06-06", "18", "130"],
+      ["2026-06-07", "16.5", "130"]
+    ] },
+  { id: "B", name: "Notebook page 2",
+    note: "June 8 to June 14. The stall was closed on June 13, so there is no entry for that day.",
+    rows: [
+      ["2026-06-08", "12", "130"],
+      ["2026-06-09", "10.5", "125"],
+      ["2026-06-09", "10.5", "125"],
+      ["2026-06-10", "", "125"],
+      ["2026-06-11", "9,5", "120"],
+      ["2026-06-12", "13.5", "120"],
+      ["2026-06-14", "16", "125"]
+    ] },
+  { id: "C", name: "Notebook page 3",
+    note: "June 15 to June 21, written by a helper while Maya was away.",
+    rows: [
+      ["2026-06-15", "14.5", "130"],
+      ["2026-06-16", "-3", "130"],
+      ["2026-06-17", "12", "135"],
+      ["June 18, 2026", "13", "135"],
+      ["2026-06-19", "15", "Rs 140"],
+      ["2026-06-20", "19.5", "140"],
+      ["2026-06-21", "17.5", "140"]
+    ] }
+];
+const RULES = {
+  R1: "R1, exact duplicates: remove the later copy of a row that repeats an earlier row exactly.",
+  R2: "R2, missing values: drop a row with a blank required field. A blank is not a zero, and no value is invented.",
+  R3: "R3, malformed numbers: repair a number written in an unusable form to the number that was plainly meant.",
+  R4: "R4, date formats: rewrite the date to YYYY-MM-DD, reading day first slashes and written out months as meant.",
+  R5: "R5, impossible values: kilograms sold must be from 0 to 200 and price above 0. Drop a row outside that range."
+};
+const KG_MIN = 0, KG_MAX = 200;
+function allRowsFlat() {
+  const out = [];
+  SOURCES.forEach(src => {
+    src.rows.forEach(r => {
+      out.push({ id: "r" + (out.length + 1), source: src.id, date: r[0], kg: r[1], price: r[2] });
+    });
+  });
+  return out;
+}
+function collectRows(sourceIds) {
+  const wanted = new Set(sourceIds);
+  return allRowsFlat().filter(r => wanted.has(r.source));
+}
+function canonicalDatasetText(rows) {
+  const lines = rows.map(r => r.date + "|" + r.kg + "|" + r.price);
+  return [DATASET.header].concat(lines).join("\n");
+}
+function isISODate(s) { return /^\d{4}-\d{2}-\d{2}$/.test(s); }
+function repairDate(s) {
+  const t = String(s || "").trim();
+  let m = t.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
+  if (m) {
+    const dd = m[1].padStart(2, "0"), mm = m[2].padStart(2, "0");
+    if (Number(mm) >= 1 && Number(mm) <= 12 && Number(dd) >= 1 && Number(dd) <= 31) return m[3] + "-" + mm + "-" + dd;
+    return null;
+  }
+  const months = { january: "01", february: "02", march: "03", april: "04", may: "05", june: "06",
+    july: "07", august: "08", september: "09", october: "10", november: "11", december: "12" };
+  m = t.match(/^([A-Za-z]+)\s+(\d{1,2}),\s*(\d{4})$/);
+  if (m && months[m[1].toLowerCase()]) return m[3] + "-" + months[m[1].toLowerCase()] + "-" + m[2].padStart(2, "0");
+  return null;
+}
+function strictNumber(s) {
+  const t = String(s || "").trim();
+  if (!/^-?\d+(\.\d+)?$/.test(t)) return null;
+  return Number(t);
+}
+function repairNumber(s) {
+  let t = String(s || "").trim();
+  t = t.replace(/^[A-Za-z]{1,3}\s+/, "");
+  if (/^-?\d+,\d+$/.test(t)) t = t.replace(",", ".");
+  return strictNumber(t) === null ? null : t;
+}
+function findProblems(rows) {
+  const problems = [];
+  const seen = new Map();
+  rows.forEach(r => {
+    const triple = r.date + "|" + r.kg + "|" + r.price;
+    if (seen.has(triple)) {
+      problems.push({ rowId: r.id, rule: "R1", kind: "remove", field: null, from: triple, to: null,
+        detail: "This row repeats row " + seen.get(triple) + " exactly, all three fields the same." });
+      return;
+    }
+    seen.set(triple, r.id);
+    if (r.date === "" || r.kg === "" || r.price === "") {
+      const blank = r.date === "" ? "date" : (r.kg === "" ? "kg_sold" : "price_per_kg");
+      problems.push({ rowId: r.id, rule: "R2", kind: "remove", field: null, from: triple, to: null,
+        detail: "The " + blank + " field is blank on this row." });
+      return;
+    }
+    if (!isISODate(r.date)) {
+      const fixed = repairDate(r.date);
+      if (fixed !== null) {
+        problems.push({ rowId: r.id, rule: "R4", kind: "repair", field: "date", from: r.date, to: fixed,
+          detail: "The date is written as " + r.date + ", not in the dataset's format." });
+        return;
+      }
+    }
+    if (strictNumber(r.kg) === null) {
+      const fixed = repairNumber(r.kg);
+      if (fixed !== null) {
+        problems.push({ rowId: r.id, rule: "R3", kind: "repair", field: "kg", from: r.kg, to: fixed,
+          detail: "Kilograms sold is written as " + r.kg + ", a form the dataset cannot use." });
+        return;
+      }
+    }
+    if (strictNumber(r.price) === null) {
+      const fixed = repairNumber(r.price);
+      if (fixed !== null) {
+        problems.push({ rowId: r.id, rule: "R3", kind: "repair", field: "price", from: r.price, to: fixed,
+          detail: "The price is written as " + r.price + ", a form the dataset cannot use." });
+        return;
+      }
+    }
+    const kg = strictNumber(r.kg), price = strictNumber(r.price);
+    if (kg !== null && (kg < KG_MIN || kg > KG_MAX)) {
+      problems.push({ rowId: r.id, rule: "R5", kind: "remove", field: null, from: triple, to: null,
+        detail: "Kilograms sold reads " + r.kg + ", outside the possible range of " + KG_MIN + " to " + KG_MAX + "." });
+      return;
+    }
+    if (price !== null && price <= 0) {
+      problems.push({ rowId: r.id, rule: "R5", kind: "remove", field: null, from: triple, to: null,
+        detail: "The price reads " + r.price + ", which is not above 0." });
+      return;
+    }
+  });
+  return problems;
+}
+function applyProblem(rows, problem) {
+  if (problem.kind === "remove") return rows.filter(r => r.id !== problem.rowId);
+  return rows.map(r => {
+    if (r.id !== problem.rowId) return r;
+    const copy = { id: r.id, source: r.source, date: r.date, kg: r.kg, price: r.price };
+    copy[problem.field] = problem.to;
+    return copy;
+  });
+}
+function rulesSummary(log) {
+  const counts = {};
+  log.forEach(e => { counts[e.rule] = (counts[e.rule] || 0) + 1; });
+  return Object.keys(counts).sort().map(k => k + "x" + counts[k]).join(",");
+}
+function collectReceiptFields(rows, sourceIds, datasetSha256, pair, when) {
+  const names = SOURCES.filter(s => sourceIds.includes(s.id)).map(s => s.name);
+  return {
+    act: "COLLECT",
+    dataset: DATASET.name,
+    sources: names.join(" + "),
+    rows: rows.length,
+    fields: DATASET.fields.join("|"),
+    dataset_sha256: datasetSha256,
+    pair: pair,
+    when: when
+  };
+}
+function cleanReceiptFields(before, after, log, collectSha256, collectPair, cleanedSha256, pair, when) {
+  return {
+    act: "CLEAN",
+    dataset: DATASET.name,
+    binds_to_sha256: collectSha256,
+    collect_pair: collectPair,
+    rows_before: before,
+    rows_after: after,
+    rules_applied: rulesSummary(log),
+    cleaned_sha256: cleanedSha256,
+    pair: pair,
+    when: when
+  };
+}
+function canonicalReceipt(r) {
+  const keys = Object.keys(r).sort();
+  const parts = keys.map(k => JSON.stringify(k) + ":" + JSON.stringify(r[k]));
+  return "{" + parts.join(",") + "}";
+}
+// ---- Analyse bench core ----
+// Figures are formatted two ways, and the formats are part of the
+// receipt: totals use fmtTotal (whole numbers plain, halves with one
+// decimal, matching how the dataset itself is written), means use
+// fmtMean (always two decimals).
+function fmtTotal(x) {
+  const r = Math.round(x * 10) / 10;
+  return String(r);
+}
+function fmtMean(x) { return x.toFixed(2); }
+function weekOfDate(dateStr) {
+  const day = Number(String(dateStr).slice(8, 10));
+  return Math.floor((day - 1) / 7) + 1;
+}
+function analyseDataset(rows) {
+  const rs = rows.map(r => ({ date: r.date, kg: strictNumber(r.kg), price: strictNumber(r.price) }));
+  const n = rs.length;
+  const sumKg = rs.reduce((a, r) => a + r.kg, 0);
+  const sumPrice = rs.reduce((a, r) => a + r.price, 0);
+  const sumRevenue = rs.reduce((a, r) => a + r.kg * r.price, 0);
+  const weekNums = Array.from(new Set(rs.map(r => weekOfDate(r.date)))).sort((a, b) => a - b);
+  const weeks = weekNums.map(w => {
+    const wr = rs.filter(r => weekOfDate(r.date) === w);
+    const wKg = wr.reduce((a, r) => a + r.kg, 0);
+    const wPrice = wr.reduce((a, r) => a + r.price, 0);
+    return { week: w, rows: wr, days: wr.length, totalKg: wKg,
+      meanKg: wKg / wr.length, meanPrice: wPrice / wr.length };
+  });
+  const priceVals = Array.from(new Set(rs.map(r => r.price))).sort((a, b) => a - b);
+  const prices = priceVals.map(p => {
+    const pr = rs.filter(r => r.price === p);
+    const pKg = pr.reduce((a, r) => a + r.kg, 0);
+    return { price: p, rows: pr, days: pr.length, totalKg: pKg, meanKg: pKg / pr.length };
+  });
+  let best = rs[0], worst = rs[0];
+  rs.forEach(r => { if (r.kg > best.kg) best = r; if (r.kg < worst.kg) worst = r; });
+  const low = prices[0], high = prices[prices.length - 1];
+  return {
+    rows: rs, days: n, totalKg: sumKg, meanKg: sumKg / n, meanPrice: sumPrice / n,
+    sumPrice: sumPrice, totalRevenue: sumRevenue,
+    weeks: weeks, prices: prices, best: best, worst: worst,
+    relation: { lowPrice: low.price, lowMeanKg: low.meanKg, lowDays: low.days,
+      highPrice: high.price, highMeanKg: high.meanKg, highDays: high.days,
+      diff: high.meanKg - low.meanKg }
+  };
+}
+// ---- Visualize bench core ----
+// Chart geometry is computed here, in the data core, from the
+// cleaned rows and nothing else, in a fixed view coordinate system
+// (680 by 300, margins left 44, right 12, top 12, bottom 34), so the
+// staging validator can recompute every coordinate independently
+// and the page's drawing is only a rendering of these numbers.
+// Coordinates are rounded to two decimals; the rounding is part of
+// the geometry, so a recompute lands on the same values.
+const CHART_VIEW = { w: 680, h: 300, ml: 44, mr: 12, mt: 12, mb: 34 };
+function round2(x) { return Math.round(x * 100) / 100; }
+function chartRows(rows) {
+  return rows.map(r => ({ date: r.date, kg: strictNumber(r.kg), price: strictNumber(r.price) }));
+}
+function priceAxis(rows) {
+  const prices = rows.map(r => r.price);
+  const lo = Math.min.apply(null, prices), hi = Math.max.apply(null, prices);
+  return { axisMin: Math.floor((lo - 1) / 10) * 10, axisMax: Math.ceil(hi / 10) * 10 };
+}
+function barChartGeometry(rows, mode) {
+  const plotW = CHART_VIEW.w - CHART_VIEW.ml - CHART_VIEW.mr;
+  const plotH = CHART_VIEW.h - CHART_VIEW.mt - CHART_VIEW.mb;
+  const kgs = rows.map(r => r.kg);
+  const maxKg = Math.max.apply(null, kgs), minKg = Math.min.apply(null, kgs);
+  const axisMax = Math.ceil(maxKg);
+  const axisMin = mode === "truncated" ? Math.floor(minKg) - 1 : 0;
+  const slot = plotW / rows.length;
+  const bw = slot * 0.7;
+  const bars = rows.map((r, i) => {
+    const h = (r.kg - axisMin) / (axisMax - axisMin) * plotH;
+    return { date: r.date, kg: r.kg,
+      x: round2(CHART_VIEW.ml + i * slot + (slot - bw) / 2),
+      y: round2(CHART_VIEW.mt + plotH - h),
+      w: round2(bw), h: round2(h) };
+  });
+  return { mode: mode, axisMin: axisMin, axisMax: axisMax, plotW: plotW, plotH: plotH, bars: bars };
+}
+function lineChartGeometry(rows) {
+  const plotW = CHART_VIEW.w - CHART_VIEW.ml - CHART_VIEW.mr;
+  const plotH = CHART_VIEW.h - CHART_VIEW.mt - CHART_VIEW.mb;
+  const ax = priceAxis(rows);
+  const points = rows.map((r, i) => {
+    const x = CHART_VIEW.ml + i * (plotW / (rows.length - 1));
+    const y = CHART_VIEW.mt + plotH - (r.price - ax.axisMin) / (ax.axisMax - ax.axisMin) * plotH;
+    return { date: r.date, price: r.price, x: round2(x), y: round2(y) };
+  });
+  return { axisMin: ax.axisMin, axisMax: ax.axisMax, plotW: plotW, plotH: plotH, points: points };
+}
+function scatterChartGeometry(rows) {
+  const plotW = CHART_VIEW.w - CHART_VIEW.ml - CHART_VIEW.mr;
+  const plotH = CHART_VIEW.h - CHART_VIEW.mt - CHART_VIEW.mb;
+  const ax = priceAxis(rows);
+  const kgs = rows.map(r => r.kg);
+  const xAxisMax = Math.ceil(Math.max.apply(null, kgs));
+  const points = rows.map(r => {
+    const x = CHART_VIEW.ml + (r.kg - 0) / (xAxisMax - 0) * plotW;
+    const y = CHART_VIEW.mt + plotH - (r.price - ax.axisMin) / (ax.axisMax - ax.axisMin) * plotH;
+    return { date: r.date, kg: r.kg, price: r.price, x: round2(x), y: round2(y) };
+  });
+  return { xAxisMin: 0, xAxisMax: xAxisMax, yAxisMin: ax.axisMin, yAxisMax: ax.axisMax,
+    plotW: plotW, plotH: plotH, points: points };
+}
+function visualizeReceiptFields(cleanedSha256, cleanPair, analysePair, charts, barAxis, rows, pair, when) {
+  return {
+    act: "VISUALIZE",
+    dataset: DATASET.name,
+    binds_to_cleaned_sha256: cleanedSha256,
+    clean_pair: cleanPair,
+    analyse_pair: analysePair,
+    rows: rows,
+    charts: charts,
+    bar_axis: barAxis,
+    pair: pair,
+    when: when
+  };
+}
+// ---- Predict bench core ----
+// The smallest honest model: a simple linear regression of kg_sold
+// on price_per_kg, fitted by least squares over the cleaned rows.
+// Every number the bench shows comes from this section: the means,
+// the sums of products and squares behind the slope, the fitted
+// value and absolute error per row, and the mean absolute errors
+// of the model and of the naive baseline (predict the mean
+// kilograms for every row), both measured on the same training
+// rows. Parameters are carried on the receipt at four decimals
+// (fmtCoef); errors at two decimals, like the analysis means.
+function fmtCoef(x) { return x.toFixed(4); }
+function predictFit(rows) {
+  const rs = chartRows(rows);
+  const n = rs.length;
+  const meanPrice = rs.reduce((a, r) => a + r.price, 0) / n;
+  const meanKg = rs.reduce((a, r) => a + r.kg, 0) / n;
+  const terms = rs.map(r => {
+    const dx = r.price - meanPrice, dy = r.kg - meanKg;
+    return { date: r.date, price: r.price, kg: r.kg, dx: dx, dy: dy,
+      product: dx * dy, square: dx * dx };
+  });
+  const sxy = terms.reduce((a, t) => a + t.product, 0);
+  const sxx = terms.reduce((a, t) => a + t.square, 0);
+  const slope = sxy / sxx;
+  const intercept = meanKg - slope * meanPrice;
+  const fitted = terms.map(t => {
+    const predicted = intercept + slope * t.price;
+    return { date: t.date, price: t.price, kg: t.kg, predicted: predicted,
+      error: Math.abs(t.kg - predicted), baseline: meanKg,
+      baselineError: Math.abs(t.kg - meanKg) };
+  });
+  const maeModel = fitted.reduce((a, f) => a + f.error, 0) / n;
+  const maeBaseline = fitted.reduce((a, f) => a + f.baselineError, 0) / n;
+  const prices = rs.map(r => r.price);
+  return { rows: fitted, terms: terms, n: n, meanPrice: meanPrice, meanKg: meanKg,
+    sxy: sxy, sxx: sxx, slope: slope, intercept: intercept,
+    maeModel: maeModel, maeBaseline: maeBaseline,
+    minPrice: Math.min.apply(null, prices), maxPrice: Math.max.apply(null, prices) };
+}
+function predictAt(fit, price) { return fit.intercept + fit.slope * price; }
+function pricePosition(fit, price) {
+  return price >= fit.minPrice && price <= fit.maxPrice ? "inside" : "outside";
+}
+function predictReceiptFields(cleanedSha256, cleanPair, analysePair, visualizePair, fit, chosenPrice, chosenKg, position, pair, when) {
+  return {
+    act: "PREDICT",
+    dataset: DATASET.name,
+    binds_to_cleaned_sha256: cleanedSha256,
+    clean_pair: cleanPair,
+    analyse_pair: analysePair,
+    visualize_pair: visualizePair,
+    rows: fit.n,
+    model: "least squares line, kg_sold on price_per_kg",
+    slope: fmtCoef(fit.slope),
+    intercept: fmtCoef(fit.intercept),
+    baseline: "mean kg predicted for every row",
+    training_mae_model: fmtMean(fit.maeModel),
+    training_mae_baseline: fmtMean(fit.maeBaseline),
+    observed_price_range: fmtTotal(fit.minPrice) + " to " + fmtTotal(fit.maxPrice),
+    chosen_price: fmtTotal(chosenPrice),
+    predicted_kg: fmtMean(chosenKg),
+    chosen_price_position: position,
+    pair: pair,
+    when: when
+  };
+}
+function analyseReceiptFields(figures, cleanedSha256, cleanPair, pair, when) {
+  return {
+    act: "ANALYSE",
+    dataset: DATASET.name,
+    binds_to_cleaned_sha256: cleanedSha256,
+    clean_pair: cleanPair,
+    rows: figures.days,
+    acts: "totals|weeks|prices|extremes|relation",
+    total_kg: fmtTotal(figures.totalKg),
+    mean_kg: fmtMean(figures.meanKg),
+    mean_price: fmtMean(figures.meanPrice),
+    total_revenue: fmtTotal(figures.totalRevenue),
+    best_day: figures.best.date + "|" + fmtTotal(figures.best.kg),
+    worst_day: figures.worst.date + "|" + fmtTotal(figures.worst.kg),
+    pair: pair,
+    when: when
+  };
+}
+// === DATA CORE END ===
+
+// ---- Page wiring ----
+const $ = id => document.getElementById(id);
+const S = { collected: null, collectedText: "", collectedHash: "", collectPair: "",
+  sourceIds: [], working: null, problems: [], problemIdx: 0, log: [], receiptSeq: 0, cleanedDone: false,
+  cleanedText: "", cleanedHash: "", cleanPair: "", analyseFigs: null, actsDone: {}, analyseDone: false,
+  analysePair: "", vizCharts: {}, vizAxis: "zero", vizDone: false, visualizePair: "",
+  predictFit: null, predictChosen: null, predictDone: false, predictPair: "" };
+
+async function sha256hex(text) {
+  if (window.crypto && crypto.subtle) {
+    const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+    return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, "0")).join("");
+  }
+  return sha256sync(text);
+}
+function sha256sync(ascii) {
+  function rr(v, a) { return (v >>> a) | (v << (32 - a)); }
+  const K = [0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];
+  let H = [0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];
+  const bytes = unescape(encodeURIComponent(ascii));
+  const l = bytes.length;
+  const bitLen = l * 8;
+  const withOne = bytes + "\x80";
+  const padLen = (56 - (withOne.length % 64) + 64) % 64;
+  let padded = withOne + "\x00".repeat(padLen);
+  const hi = Math.floor(bitLen / 4294967296), lo = bitLen >>> 0;
+  for (let i = 3; i >= 0; i--) padded += String.fromCharCode((hi >>> (i * 8)) & 0xff);
+  for (let i = 3; i >= 0; i--) padded += String.fromCharCode((lo >>> (i * 8)) & 0xff);
+  for (let c = 0; c < padded.length; c += 64) {
+    const w = new Array(64);
+    for (let t = 0; t < 16; t++) w[t] = (padded.charCodeAt(c + t * 4) << 24) | (padded.charCodeAt(c + t * 4 + 1) << 16) | (padded.charCodeAt(c + t * 4 + 2) << 8) | padded.charCodeAt(c + t * 4 + 3);
+    for (let t = 16; t < 64; t++) {
+      const s0 = rr(w[t-15], 7) ^ rr(w[t-15], 18) ^ (w[t-15] >>> 3);
+      const s1 = rr(w[t-2], 17) ^ rr(w[t-2], 19) ^ (w[t-2] >>> 10);
+      w[t] = (w[t-16] + s0 + w[t-7] + s1) | 0;
+    }
+    let [a,b,cc,d,e,f,g,h] = H;
+    for (let t = 0; t < 64; t++) {
+      const S1 = rr(e, 6) ^ rr(e, 11) ^ rr(e, 25);
+      const ch = (e & f) ^ (~e & g);
+      const t1 = (h + S1 + ch + K[t] + w[t]) | 0;
+      const S0 = rr(a, 2) ^ rr(a, 13) ^ rr(a, 22);
+      const mj = (a & b) ^ (a & cc) ^ (b & cc);
+      const t2 = (S0 + mj) | 0;
+      h = g; g = f; f = e; e = (d + t1) | 0; d = cc; cc = b; b = a; a = (t1 + t2) | 0;
+    }
+    H = [(H[0]+a)|0,(H[1]+b)|0,(H[2]+cc)|0,(H[3]+d)|0,(H[4]+e)|0,(H[5]+f)|0,(H[6]+g)|0,(H[7]+h)|0];
+  }
+  return H.map(x => ("00000000" + (x >>> 0).toString(16)).slice(-8)).join("");
+}
+function renderDatasetTable(rows, mount) {
+  const tbl = document.createElement("table");
+  tbl.className = "data";
+  const head = document.createElement("tr");
+  ["Row", "Date", "Kilograms sold", "Price per kilogram"].forEach(h => {
+    const th = document.createElement("th"); th.textContent = h; head.appendChild(th);
+  });
+  tbl.appendChild(head);
+  rows.forEach(r => {
+    const tr = document.createElement("tr");
+    [r.id, r.date, r.kg, r.price].forEach((v, i) => {
+      const td = document.createElement("td");
+      if (i > 0) td.className = "num";
+      td.textContent = v === "" ? "(blank)" : v;
+      tr.appendChild(td);
+    });
+    tbl.appendChild(tr);
+  });
+  mount.innerHTML = "";
+  mount.appendChild(tbl);
+}
+function renderReceiptPair(mount, title, receiptObj, canon, hash, displayRows) {
+  mount.innerHTML = "";
+  const h = document.createElement("h3"); h.textContent = title; mount.appendChild(h);
+  const grid = document.createElement("div"); grid.className = "receiptpair";
+  ["Learner copy", "Grader copy"].forEach(label => {
+    const card = document.createElement("div"); card.className = "receipt";
+    const h3 = document.createElement("h3"); h3.textContent = label; card.appendChild(h3);
+    const dl = document.createElement("dl");
+    displayRows.forEach(([k, v]) => {
+      const dt = document.createElement("dt"); dt.textContent = k;
+      const dd = document.createElement("dd"); dd.textContent = v;
+      dl.append(dt, dd);
+    });
+    card.appendChild(dl);
+    const hp = document.createElement("p"); hp.className = "hash"; hp.textContent = "SHA-256 " + hash;
+    card.appendChild(hp);
+    grid.appendChild(card);
+  });
+  mount.appendChild(grid);
+  const det = document.createElement("details");
+  const sum = document.createElement("summary"); sum.textContent = "The exact text both copies hash, so anyone can recompute it";
+  const pre = document.createElement("pre"); pre.className = "canon"; pre.textContent = canon;
+  det.append(sum, pre); mount.appendChild(det);
+  const note = document.createElement("p"); note.className = "note";
+  note.textContent = "Two copies, one hash. If either copy is ever changed, its hash will no longer match the other copy, and the change will show.";
+  mount.appendChild(note);
+}
+function renderSources() {
+  const box = $("sources"); box.innerHTML = "";
+  SOURCES.forEach(src => {
+    const div = document.createElement("div"); div.className = "src";
+    const lab = document.createElement("label");
+    const cb = document.createElement("input");
+    cb.type = "checkbox"; cb.checked = true; cb.id = "src-" + src.id;
+    lab.appendChild(cb);
+    lab.appendChild(document.createTextNode(" Include " + src.name));
+    div.appendChild(lab);
+    const note = document.createElement("p"); note.className = "note"; note.textContent = src.note;
+    div.appendChild(note);
+    const rows = src.rows.map((r, i) => ({ id: "s" + src.id + (i + 1), date: r[0], kg: r[1], price: r[2] }));
+    const holder = document.createElement("div");
+    renderDatasetTable(rows, holder);
+    div.appendChild(holder);
+    box.appendChild(div);
+  });
+}
+async function doCollect() {
+  const ids = SOURCES.filter(s => $("src-" + s.id).checked).map(s => s.id);
+  if (!ids.length) {
+    $("collectStat").textContent = " Choose at least one source first.";
+    return;
+  }
+  S.sourceIds = ids;
+  S.collected = collectRows(ids);
+  S.collectedText = canonicalDatasetText(S.collected);
+  S.collectedHash = await sha256hex(S.collectedText);
+  S.receiptSeq += 1;
+  S.collectPair = "PAIR-DATA-" + String(S.receiptSeq).padStart(4, "0");
+  const when = new Date().toISOString();
+  const fields = collectReceiptFields(S.collected, ids, S.collectedHash, S.collectPair, when);
+  const canon = canonicalReceipt(fields);
+  const hash = await sha256hex(canon);
+  $("collectedView").hidden = false;
+  renderDatasetTable(S.collected, $("collectedTable"));
+  $("collectedCanon").textContent = S.collectedText;
+  $("collectStat").textContent = " Collected " + S.collected.length + " rows from " + ids.length + " source" + (ids.length === 1 ? "" : "s") + ".";
+  renderReceiptPair($("collectReceipt"), "Collect receipt " + S.collectPair, fields, canon, hash, [
+    ["Act", "COLLECT"], ["Dataset", DATASET.name], ["Sources", fields.sources],
+    ["Rows", String(fields.rows)], ["Fields", fields.fields],
+    ["Dataset SHA-256", S.collectedHash], ["Pair", S.collectPair]
+  ]);
+  openCleanBench();
+}
+function openCleanBench() {
+  S.working = S.collected.map(r => ({ id: r.id, source: r.source, date: r.date, kg: r.kg, price: r.price }));
+  S.problems = findProblems(S.working);
+  S.problemIdx = 0;
+  S.log = [];
+  S.cleanedDone = false;
+  $("cleanPane").classList.remove("locked");
+  $("cleanLockNote").textContent = "This bench is cleaning the dataset you collected on Bench 1: " + S.collected.length + " rows, collected set SHA-256 " + S.collectedHash + ".";
+  $("cleanBody").hidden = false;
+  $("cleanedView").hidden = true;
+  $("cleanReceipt").innerHTML = "";
+  $("finishCleanBtn").hidden = true;
+  renderCleanLog();
+  showProblem();
+}
+function renderCleanLog() {
+  const ul = $("cleanLog"); ul.innerHTML = "";
+  if (!S.log.length) { ul.innerHTML = "<li class=\"note\">Nothing applied yet.</li>"; }
+  S.log.forEach(e => {
+    const li = document.createElement("li"); li.textContent = e.text; ul.appendChild(li);
+  });
+  $("rowsNow").textContent = S.working ? S.working.length : 0;
+  $("problemsLeft").textContent = S.problems.length - S.problemIdx;
+  $("actsApplied").textContent = S.log.length;
+}
+function showProblem() {
+  const box = $("problemBox"); box.innerHTML = "";
+  renderCleanLog();
+  if (S.problemIdx >= S.problems.length) {
+    const p = document.createElement("p");
+    p.textContent = S.log.length
+      ? "Every problem the rules cover has been dealt with. Finish when you are ready: the cleaned dataset and its receipt come next."
+      : "The rules found nothing to change in this dataset. Finish when you are ready: the cleaned dataset is the collected dataset, and its receipt says so.";
+    box.appendChild(p);
+    $("finishCleanBtn").hidden = false;
+    return;
+  }
+  const prob = S.problems[S.problemIdx];
+  const row = S.working.find(r => r.id === prob.rowId) || S.collected.find(r => r.id === prob.rowId);
+  const div = document.createElement("div"); div.className = "problem";
+  const title = document.createElement("p");
+  title.innerHTML = "<b>Problem " + (S.problemIdx + 1) + " of " + S.problems.length + ", row " + prob.rowId + ".</b>";
+  div.appendChild(title);
+  const holder = document.createElement("div");
+  renderDatasetTable([row], holder);
+  div.appendChild(holder);
+  const det = document.createElement("p"); det.textContent = prob.detail;
+  div.appendChild(det);
+  const rule = document.createElement("div"); rule.className = "rule";
+  rule.innerHTML = "<b>The rule that covers this row:</b> ";
+  rule.appendChild(document.createTextNode(RULES[prob.rule]));
+  div.appendChild(rule);
+  const verdict = document.createElement("p"); verdict.className = "note"; verdict.id = "verdict";
+  const btns = document.createElement("div"); btns.className = "btnrow";
+  const options = [];
+  if (prob.kind === "remove") {
+    options.push({ label: "Remove this row from the dataset", correct: true });
+    options.push({ label: "Keep this row exactly as it is", correct: false });
+  } else {
+    const fieldName = prob.field === "date" ? "the date" : (prob.field === "kg" ? "kilograms sold" : "the price");
+    options.push({ label: "Repair " + fieldName + " to " + prob.to, correct: true });
+    options.push({ label: "Remove this row from the dataset", correct: false });
+    options.push({ label: "Keep this row exactly as it is", correct: false });
+  }
+  options.forEach(opt => {
+    const b = document.createElement("button");
+    b.type = "button"; b.textContent = opt.label;
+    if (opt.correct) b.className = "primary";
+    b.addEventListener("click", () => chooseAct(prob, opt.correct, verdict));
+    btns.appendChild(b);
+  });
+  div.appendChild(btns);
+  div.appendChild(verdict);
+  box.appendChild(div);
+}
+function chooseAct(prob, correct, verdict) {
+  if (!correct) {
+    verdict.textContent = "That is not the act this rule prescribes, so the bench has not applied it. Read the rule once more and choose the act it names.";
+    return;
+  }
+  S.working = applyProblem(S.working, prob);
+  const text = prob.kind === "remove"
+    ? prob.rule + ": removed row " + prob.rowId + " (" + prob.from + ")."
+    : prob.rule + ": repaired row " + prob.rowId + ", " + prob.field + " from " + JSON.stringify(prob.from) + " to " + JSON.stringify(prob.to) + ".";
+  S.log.push({ rule: prob.rule, kind: prob.kind, rowId: prob.rowId, text: text });
+  S.problemIdx += 1;
+  showProblem();
+}
+async function doFinishClean() {
+  if (S.cleanedDone) return;
+  S.cleanedDone = true;
+  const cleanedText = canonicalDatasetText(S.working);
+  const cleanedHash = await sha256hex(cleanedText);
+  S.cleanedText = cleanedText;
+  S.cleanedHash = cleanedHash;
+  S.receiptSeq += 1;
+  const pair = "PAIR-DATA-" + String(S.receiptSeq).padStart(4, "0");
+  S.cleanPair = pair;
+  const when = new Date().toISOString();
+  const fields = cleanReceiptFields(S.collected.length, S.working.length, S.log,
+    S.collectedHash, S.collectPair, cleanedHash, pair, when);
+  const canon = canonicalReceipt(fields);
+  const hash = await sha256hex(canon);
+  $("cleanedView").hidden = false;
+  renderDatasetTable(S.working, $("cleanedTable"));
+  $("cleanedCanon").textContent = cleanedText;
+  renderReceiptPair($("cleanReceipt"), "Clean receipt " + pair, fields, canon, hash, [
+    ["Act", "CLEAN"], ["Dataset", DATASET.name],
+    ["Binds to collected SHA-256", S.collectedHash], ["Collect pair", S.collectPair],
+    ["Rows before", String(fields.rows_before)], ["Rows after", String(fields.rows_after)],
+    ["Rules applied", fields.rules_applied || "none"],
+    ["Cleaned SHA-256", cleanedHash], ["Pair", pair]
+  ]);
+  $("finishCleanBtn").hidden = true;
+  openAnalyseBench();
+}
+// ---- Analyse bench wiring ----
+function derivationBlock(summaryText, lines) {
+  const det = document.createElement("details");
+  const sum = document.createElement("summary"); sum.textContent = summaryText;
+  const pre = document.createElement("pre"); pre.className = "canon"; pre.textContent = lines.join("\n");
+  det.append(sum, pre);
+  return det;
+}
+function sumExpr(values) { return values.map(v => fmtTotal(v)).join(" + "); }
+function openAnalyseBench() {
+  S.analyseFigs = analyseDataset(S.working);
+  S.actsDone = {};
+  S.analyseDone = false;
+  $("analysePane").classList.remove("locked");
+  $("analyseLockNote").textContent = "This bench is analysing the dataset you cleaned on Bench 2: " + S.working.length + " rows, cleaned set SHA-256 " + S.cleanedHash + ".";
+  $("analyseBody").hidden = false;
+  $("analyseReceipt").innerHTML = "";
+  $("finishAnalyseBtn").hidden = true;
+  $("analyseRows").textContent = S.working.length;
+  $("analyseActs").textContent = "0";
+  renderAnalyseActs();
+}
+function renderAnalyseActs() {
+  const box = $("analyseActsBox"); box.innerHTML = "";
+  const F = S.analyseFigs;
+  const acts = [
+    { id: "totals", title: "Act 1: Totals and averages",
+      intro: "Add up the whole cleaned month: total kilograms sold, the mean day's kilograms, the mean price, and the month's revenue, kilograms times price, day by day.",
+      render: mount => {
+        const lines = [];
+        lines.push("Days counted: " + F.days + " cleaned rows.");
+        lines.push("Total kilograms = " + sumExpr(F.rows.map(r => r.kg)) + " = " + fmtTotal(F.totalKg));
+        lines.push("Mean kilograms per day = " + fmtTotal(F.totalKg) + " / " + F.days + " = " + fmtMean(F.meanKg) + " (two decimals).");
+        lines.push("Mean price = (" + sumExpr(F.rows.map(r => r.price)) + ") / " + F.days + " = " + fmtTotal(F.sumPrice) + " / " + F.days + " = " + fmtMean(F.meanPrice) + " (two decimals).");
+        lines.push("Revenue, day by day (kilograms x price):");
+        F.rows.forEach(r => { lines.push("  " + r.date + ": " + fmtTotal(r.kg) + " x " + fmtTotal(r.price) + " = " + fmtTotal(r.kg * r.price)); });
+        lines.push("Total revenue = " + sumExpr(F.rows.map(r => r.kg * r.price)) + " = " + fmtTotal(F.totalRevenue));
+        addFigureLines(mount, [
+          ["Days", String(F.days)],
+          ["Total kilograms sold", fmtTotal(F.totalKg)],
+          ["Mean kilograms per day", fmtMean(F.meanKg)],
+          ["Mean price per kilogram", fmtMean(F.meanPrice)],
+          ["Total revenue", fmtTotal(F.totalRevenue)]
+        ]);
+        mount.appendChild(derivationBlock("Show the rows and arithmetic behind these figures", lines));
+      } },
+    { id: "weeks", title: "Act 2: Grouping by week",
+      intro: "Group the cleaned rows into the three weeks of the log, days 1 to 7, 8 to 14, and 15 to 21, and summarise each week on its own.",
+      render: mount => {
+        const rowsOut = [], lines = [];
+        F.weeks.forEach(w => {
+          rowsOut.push(["Week " + w.week + " (" + w.rows[0].date + " to " + w.rows[w.rows.length - 1].date + ")",
+            w.days + " days, " + fmtTotal(w.totalKg) + " kg, mean " + fmtMean(w.meanKg) + " kg a day, mean price " + fmtMean(w.meanPrice)]);
+          lines.push("Week " + w.week + ": days " + w.rows.map(r => r.date).join(", ") + ".");
+          lines.push("  Kilograms = " + sumExpr(w.rows.map(r => r.kg)) + " = " + fmtTotal(w.totalKg) + "; mean = " + fmtTotal(w.totalKg) + " / " + w.days + " = " + fmtMean(w.meanKg) + ".");
+          lines.push("  Mean price = (" + sumExpr(w.rows.map(r => r.price)) + ") / " + w.days + " = " + fmtMean(w.meanPrice) + ".");
+        });
+        addFigureLines(mount, rowsOut);
+        mount.appendChild(derivationBlock("Show the rows and arithmetic behind these figures", lines));
+      } },
+    { id: "prices", title: "Act 3: Grouping by price",
+      intro: "Group the cleaned rows by the price charged that day, and summarise each price on its own: how many days, and how many kilograms those days sold.",
+      render: mount => {
+        const rowsOut = [], lines = [];
+        F.prices.forEach(p => {
+          rowsOut.push(["Price " + fmtTotal(p.price), p.days + " days, " + fmtTotal(p.totalKg) + " kg, mean " + fmtMean(p.meanKg) + " kg a day"]);
+          lines.push("Price " + fmtTotal(p.price) + ": days " + p.rows.map(r => r.date).join(", ") + ".");
+          lines.push("  Kilograms = " + sumExpr(p.rows.map(r => r.kg)) + " = " + fmtTotal(p.totalKg) + "; mean = " + fmtTotal(p.totalKg) + " / " + p.days + " = " + fmtMean(p.meanKg) + ".");
+        });
+        addFigureLines(mount, rowsOut);
+        mount.appendChild(derivationBlock("Show the rows and arithmetic behind these figures", lines));
+      } },
+    { id: "extremes", title: "Act 4: Extremes",
+      intro: "Find the best day and the worst day of the cleaned month, by kilograms sold.",
+      render: mount => {
+        const sorted = F.rows.slice().sort((a, b) => b.kg - a.kg);
+        const lines = ["All " + F.days + " days, most kilograms first:"];
+        sorted.forEach(r => { lines.push("  " + fmtTotal(r.kg) + " kg on " + r.date + " at price " + fmtTotal(r.price)); });
+        lines.push("The first line of that list is the best day; the last line is the worst day.");
+        addFigureLines(mount, [
+          ["Best day", F.best.date + ", " + fmtTotal(F.best.kg) + " kg at price " + fmtTotal(F.best.price)],
+          ["Worst day", F.worst.date + ", " + fmtTotal(F.worst.kg) + " kg at price " + fmtTotal(F.worst.price)]
+        ]);
+        mount.appendChild(derivationBlock("Show every day, sorted, behind these figures", lines));
+      } },
+    { id: "relation", title: "Act 5: Kilograms against price",
+      intro: "Read kilograms sold against the price charged: list the days in price order, then compare the mean day at the lowest price with the mean day at the highest price.",
+      render: mount => {
+        const sorted = F.rows.slice().sort((a, b) => (a.price - b.price) || (a.date < b.date ? -1 : 1));
+        const tblRows = sorted.map((r, i) => ({ id: String(i + 1), date: r.date, kg: fmtTotal(r.kg), price: fmtTotal(r.price) }));
+        const holder = document.createElement("div");
+        renderDatasetTable(tblRows, holder);
+        mount.appendChild(holder);
+        const R = F.relation;
+        addFigureLines(mount, [
+          ["Mean day at the lowest price, " + fmtTotal(R.lowPrice), fmtMean(R.lowMeanKg) + " kg over " + R.lowDays + " days"],
+          ["Mean day at the highest price, " + fmtTotal(R.highPrice), fmtMean(R.highMeanKg) + " kg over " + R.highDays + " days"],
+          ["Difference, highest minus lowest", fmtMean(R.diff) + " kg"]
+        ]);
+        const lines = [];
+        lines.push("Mean at price " + fmtTotal(R.lowPrice) + " = the Act 3 figure for that price; mean at price " + fmtTotal(R.highPrice) + " likewise.");
+        lines.push("Difference = " + fmtMean(R.highMeanKg) + " - " + fmtMean(R.lowMeanKg) + " = " + fmtMean(R.diff) + ", computed from the unrounded means and shown at two decimals.");
+        lines.push("Read the table in price order and the pattern is visible. What it means is a separate question, and the box below this bench states the limit: price and calendar rose together in this log.");
+        mount.appendChild(derivationBlock("Show how the comparison is built", lines));
+      } }
+  ];
+  acts.forEach(act => {
+    const div = document.createElement("div"); div.className = "src";
+    const h = document.createElement("h3"); h.textContent = act.title; div.appendChild(h);
+    const p = document.createElement("p"); p.textContent = act.intro; div.appendChild(p);
+    const btns = document.createElement("div"); btns.className = "btnrow";
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "primary"; b.textContent = "Perform this computation";
+    const mount = document.createElement("div");
+    b.addEventListener("click", () => {
+      if (S.actsDone[act.id]) return;
+      act.render(mount);
+      S.actsDone[act.id] = true;
+      b.disabled = true; b.textContent = "Performed";
+      const done = Object.keys(S.actsDone).length;
+      $("analyseActs").textContent = String(done);
+      if (done === acts.length) $("finishAnalyseBtn").hidden = false;
+    });
+    btns.appendChild(b);
+    div.appendChild(btns);
+    div.appendChild(mount);
+    box.appendChild(div);
+  });
+}
+function addFigureLines(mount, rowsOut) {
+  const dl = document.createElement("dl");
+  dl.style.display = "grid";
+  dl.style.gridTemplateColumns = "minmax(150px, 260px) 1fr";
+  dl.style.rowGap = "3px"; dl.style.columnGap = "10px"; dl.style.margin = "8px 0";
+  rowsOut.forEach(([k, v]) => {
+    const dt = document.createElement("dt"); dt.textContent = k; dt.style.color = "var(--muted)"; dt.style.fontSize = "14px";
+    const dd = document.createElement("dd"); dd.textContent = v; dd.style.margin = "0";
+    dl.append(dt, dd);
+  });
+  mount.appendChild(dl);
+}
+async function doFinishAnalyse() {
+  if (S.analyseDone) return;
+  S.analyseDone = true;
+  S.receiptSeq += 1;
+  const pair = "PAIR-DATA-" + String(S.receiptSeq).padStart(4, "0");
+  S.analysePair = pair;
+  const when = new Date().toISOString();
+  const F = S.analyseFigs;
+  const fields = analyseReceiptFields(F, S.cleanedHash, S.cleanPair, pair, when);
+  const canon = canonicalReceipt(fields);
+  const hash = await sha256hex(canon);
+  renderReceiptPair($("analyseReceipt"), "Analysis receipt " + pair, fields, canon, hash, [
+    ["Act", "ANALYSE"], ["Dataset", DATASET.name],
+    ["Binds to cleaned SHA-256", S.cleanedHash], ["Clean pair", S.cleanPair],
+    ["Rows", String(fields.rows)], ["Acts performed", "totals, weeks, prices, extremes, relation"],
+    ["Total kilograms", fields.total_kg], ["Mean kilograms per day", fields.mean_kg],
+    ["Mean price", fields.mean_price], ["Total revenue", fields.total_revenue],
+    ["Best day", fields.best_day], ["Worst day", fields.worst_day], ["Pair", pair]
+  ]);
+  $("finishAnalyseBtn").hidden = true;
+  openVisualizeBench();
+}
+// ---- Visualize bench wiring ----
+// The drawing below only renders the geometry the data core
+// computes; it introduces no numbers of its own beyond axis labels
+// read off that geometry.
+function renderSimpleTable(mount, headers, rowsArrays) {
+  const tbl = document.createElement("table");
+  tbl.className = "data";
+  const head = document.createElement("tr");
+  headers.forEach(h => { const th = document.createElement("th"); th.textContent = h; head.appendChild(th); });
+  tbl.appendChild(head);
+  rowsArrays.forEach(vals => {
+    const tr = document.createElement("tr");
+    vals.forEach((v, i) => {
+      const td = document.createElement("td");
+      if (i > 0) td.className = "num";
+      td.textContent = v;
+      tr.appendChild(td);
+    });
+    tbl.appendChild(tr);
+  });
+  mount.innerHTML = "";
+  mount.appendChild(tbl);
+}
+function svgOpen() {
+  return "<svg class=\"chart\" viewBox=\"0 0 " + CHART_VIEW.w + " " + CHART_VIEW.h + "\" role=\"img\">";
+}
+function axisFrame(x0, y0, x1, y1) {
+  return "<line class=\"axisline\" x1=\"" + x0 + "\" y1=\"" + y0 + "\" x2=\"" + x1 + "\" y2=\"" + y0 + "\"/>"
+    + "<line class=\"axisline\" x1=\"" + x0 + "\" y1=\"" + y0 + "\" x2=\"" + x0 + "\" y2=\"" + y1 + "\"/>";
+}
+function openVisualizeBench() {
+  S.vizCharts = {};
+  S.vizAxis = "zero";
+  S.vizDone = false;
+  $("visualizePane").classList.remove("locked");
+  $("visualizeLockNote").textContent = "This bench is charting the dataset you cleaned on Bench 2: " + S.working.length + " rows, cleaned set SHA-256 " + S.cleanedHash + ".";
+  $("visualizeBody").hidden = false;
+  $("visualizeReceipt").innerHTML = "";
+  $("finishVisualizeBtn").hidden = true;
+  $("vizRows").textContent = S.working.length;
+  $("vizCharts").textContent = "0";
+  $("vizAxisNow").textContent = "starts at zero";
+  renderVizActs();
+}
+function markVizChart(id) {
+  if (S.vizCharts[id]) return;
+  S.vizCharts[id] = true;
+  const done = Object.keys(S.vizCharts).length;
+  $("vizCharts").textContent = String(done);
+  if (done === 3) $("finishVisualizeBtn").hidden = false;
+}
+function drawBarChart(mount) {
+  const rows = chartRows(S.working);
+  const g = barChartGeometry(rows, S.vizAxis);
+  const base = CHART_VIEW.mt + g.plotH, right = CHART_VIEW.ml + g.plotW;
+  let s = svgOpen();
+  s += axisFrame(CHART_VIEW.ml, base, right, CHART_VIEW.mt);
+  s += "<text x=\"" + (CHART_VIEW.ml - 6) + "\" y=\"" + (CHART_VIEW.mt + 4) + "\" text-anchor=\"end\">" + g.axisMax + " kg</text>";
+  s += "<text x=\"" + (CHART_VIEW.ml - 6) + "\" y=\"" + (base + 4) + "\" text-anchor=\"end\">" + g.axisMin + "</text>";
+  g.bars.forEach(b => {
+    s += "<rect class=\"bar\" x=\"" + b.x + "\" y=\"" + b.y + "\" width=\"" + b.w + "\" height=\"" + b.h + "\"/>";
+    s += "<text x=\"" + round2(b.x + b.w / 2) + "\" y=\"" + (b.y - 4) + "\" text-anchor=\"middle\">" + fmtTotal(b.kg) + "</text>";
+    s += "<text x=\"" + round2(b.x + b.w / 2) + "\" y=\"" + (base + 16) + "\" text-anchor=\"middle\">" + b.date.slice(8, 10) + "</text>";
+  });
+  s += "</svg>";
+  mount.innerHTML = s;
+  const heights = g.bars.map(b => b.h);
+  const visualPct = Math.round(Math.min.apply(null, heights) / Math.max.apply(null, heights) * 100);
+  const kgs = rows.map(r => r.kg);
+  const truePct = Math.round(Math.min.apply(null, kgs) / Math.max.apply(null, kgs) * 100);
+  const note = document.createElement("p");
+  note.className = "note";
+  note.textContent = "Read the same bars two ways. In truth the worst day sold " + truePct + "% of the best day. "
+    + (S.vizAxis === "zero"
+      ? "With the axis starting at zero, the shortest bar also stands at " + visualPct + "% of the tallest: the picture and the figures agree."
+      : "With the axis starting at " + g.axisMin + " instead of zero, the shortest bar stands at only " + visualPct + "% of the tallest: the same figures, made to look further apart. Nothing about the data changed; only where the axis starts.");
+  mount.appendChild(note);
+}
+function drawLineChart(mount) {
+  const rows = chartRows(S.working);
+  const g = lineChartGeometry(rows);
+  const base = CHART_VIEW.mt + g.plotH, right = CHART_VIEW.ml + g.plotW;
+  let s = svgOpen();
+  s += axisFrame(CHART_VIEW.ml, base, right, CHART_VIEW.mt);
+  s += "<text x=\"" + (CHART_VIEW.ml - 6) + "\" y=\"" + (CHART_VIEW.mt + 4) + "\" text-anchor=\"end\">" + g.axisMax + "</text>";
+  s += "<text x=\"" + (CHART_VIEW.ml - 6) + "\" y=\"" + (base + 4) + "\" text-anchor=\"end\">" + g.axisMin + "</text>";
+  s += "<polyline class=\"linepath\" points=\"" + g.points.map(p => p.x + "," + p.y).join(" ") + "\"/>";
+  g.points.forEach(p => { s += "<circle class=\"pt\" cx=\"" + p.x + "\" cy=\"" + p.y + "\" r=\"3\"/>"; });
+  s += "<text x=\"" + CHART_VIEW.ml + "\" y=\"" + (base + 16) + "\">" + g.points[0].date + "</text>";
+  s += "<text x=\"" + right + "\" y=\"" + (base + 16) + "\" text-anchor=\"end\">" + g.points[g.points.length - 1].date + "</text>";
+  s += "</svg>";
+  mount.innerHTML = s;
+}
+function drawScatterChart(mount) {
+  const rows = chartRows(S.working);
+  const g = scatterChartGeometry(rows);
+  const base = CHART_VIEW.mt + g.plotH, right = CHART_VIEW.ml + g.plotW;
+  let s = svgOpen();
+  s += axisFrame(CHART_VIEW.ml, base, right, CHART_VIEW.mt);
+  s += "<text x=\"" + (CHART_VIEW.ml - 6) + "\" y=\"" + (CHART_VIEW.mt + 4) + "\" text-anchor=\"end\">" + g.yAxisMax + "</text>";
+  s += "<text x=\"" + (CHART_VIEW.ml - 6) + "\" y=\"" + (base + 4) + "\" text-anchor=\"end\">" + g.yAxisMin + "</text>";
+  s += "<text x=\"" + CHART_VIEW.ml + "\" y=\"" + (base + 16) + "\">" + g.xAxisMin + " kg</text>";
+  s += "<text x=\"" + right + "\" y=\"" + (base + 16) + "\" text-anchor=\"end\">" + g.xAxisMax + " kg</text>";
+  g.points.forEach(p => { s += "<circle class=\"dot\" cx=\"" + p.x + "\" cy=\"" + p.y + "\" r=\"4\"/>"; });
+  s += "</svg>";
+  mount.innerHTML = s;
+}
+function renderVizActs() {
+  const box = $("vizActsBox"); box.innerHTML = "";
+  const rows = chartRows(S.working);
+  const acts = [
+    { id: "bars", title: "Chart 1: Kilograms sold by day, bars",
+      intro: "One bar per cleaned day, its height the kilograms sold that day. The number over each bar and the day of the month under it are the plotted values, and the table under the chart lists them all, so the chart can be checked bar by bar.",
+      render: mount => {
+        const chartHolder = document.createElement("div");
+        mount.appendChild(chartHolder);
+        drawBarChart(chartHolder);
+        const btns = document.createElement("div"); btns.className = "btnrow";
+        const bZero = document.createElement("button"); bZero.type = "button"; bZero.textContent = "Axis starts at zero";
+        const bTrunc = document.createElement("button"); bTrunc.type = "button"; bTrunc.textContent = "Axis truncated";
+        const applyAxis = () => {
+          $("vizAxisNow").textContent = S.vizAxis === "zero" ? "starts at zero" : "truncated, starts at " + barChartGeometry(rows, S.vizAxis).axisMin;
+          bZero.className = S.vizAxis === "zero" ? "primary" : "";
+          bTrunc.className = S.vizAxis === "truncated" ? "primary" : "";
+          drawBarChart(chartHolder);
+        };
+        bZero.addEventListener("click", () => { S.vizAxis = "zero"; applyAxis(); });
+        bTrunc.addEventListener("click", () => { S.vizAxis = "truncated"; applyAxis(); });
+        btns.append(bZero, bTrunc);
+        mount.appendChild(btns);
+        applyAxis();
+        const tableHolder = document.createElement("div");
+        renderSimpleTable(tableHolder, ["Date", "Kilograms sold"], rows.map(r => [r.date, fmtTotal(r.kg)]));
+        mount.appendChild(tableHolder);
+      } },
+    { id: "line", title: "Chart 2: Price by day, a line",
+      intro: "The price charged each day, joined in date order. A line has no bar heights to stretch, so its axis does not start at zero; what matters is the slope you read between points, and the table under the chart gives every plotted price.",
+      render: mount => {
+        drawLineChart(mount);
+        const tableHolder = document.createElement("div");
+        renderSimpleTable(tableHolder, ["Date", "Price per kilogram"], rows.map(r => [r.date, fmtTotal(r.price)]));
+        mount.appendChild(tableHolder);
+      } },
+    { id: "scatter", title: "Chart 3: Kilograms against price, a scatter",
+      intro: "One dot per cleaned day: across is kilograms sold, up is the price charged. This is the Analyse bench's fifth act drawn instead of computed, and it carries the same warning: in this log the price and the calendar rose together, so a drift in the dots mixes the two.",
+      render: mount => {
+        drawScatterChart(mount);
+        const tableHolder = document.createElement("div");
+        renderSimpleTable(tableHolder, ["Date", "Kilograms sold", "Price per kilogram"],
+          rows.map(r => [r.date, fmtTotal(r.kg), fmtTotal(r.price)]));
+        mount.appendChild(tableHolder);
+      } }
+  ];
+  acts.forEach(act => {
+    const div = document.createElement("div"); div.className = "src";
+    const h = document.createElement("h3"); h.textContent = act.title; div.appendChild(h);
+    const p = document.createElement("p"); p.textContent = act.intro; div.appendChild(p);
+    const btns = document.createElement("div"); btns.className = "btnrow";
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "primary"; b.textContent = "Build this chart";
+    const mount = document.createElement("div");
+    b.addEventListener("click", () => {
+      if (S.vizCharts[act.id]) return;
+      act.render(mount);
+      markVizChart(act.id);
+      b.disabled = true; b.textContent = "Built";
+    });
+    btns.appendChild(b);
+    div.appendChild(btns);
+    div.appendChild(mount);
+    box.appendChild(div);
+  });
+}
+async function doFinishVisualize() {
+  if (S.vizDone) return;
+  S.vizDone = true;
+  S.receiptSeq += 1;
+  const pair = "PAIR-DATA-" + String(S.receiptSeq).padStart(4, "0");
+  S.visualizePair = pair;
+  const when = new Date().toISOString();
+  const rows = chartRows(S.working);
+  const axisLabel = S.vizAxis === "zero" ? "zero" : "truncated@" + barChartGeometry(rows, S.vizAxis).axisMin;
+  const fields = visualizeReceiptFields(S.cleanedHash, S.cleanPair, S.analysePair,
+    "bars|line|scatter", axisLabel, S.working.length, pair, when);
+  const canon = canonicalReceipt(fields);
+  const hash = await sha256hex(canon);
+  renderReceiptPair($("visualizeReceipt"), "Visualize receipt " + pair, fields, canon, hash, [
+    ["Act", "VISUALIZE"], ["Dataset", DATASET.name],
+    ["Binds to cleaned SHA-256", S.cleanedHash], ["Clean pair", S.cleanPair],
+    ["Analysis pair", S.analysePair],
+    ["Rows charted", String(fields.rows)],
+    ["Charts built", "bars (kilograms by day), line (price by day), scatter (kilograms against price)"],
+    ["Bar chart axis", S.vizAxis === "zero" ? "starts at zero" : "truncated, starts at " + barChartGeometry(rows, S.vizAxis).axisMin],
+    ["Pair", pair]
+  ]);
+  $("finishVisualizeBtn").hidden = true;
+  openPredictBench();
+}
+// ---- Predict bench wiring ----
+// The fit is performed by the data core in front of the learner,
+// with the arithmetic shown; the learner then chooses a price, is
+// told whether it stands inside or outside the observed range,
+// and receipts the model together with that one chosen prediction.
+function openPredictBench() {
+  S.predictFit = predictFit(S.working);
+  S.predictChosen = null;
+  S.predictDone = false;
+  $("predictPane").classList.remove("locked");
+  $("predictLockNote").textContent = "This bench is fitting a model to the dataset you cleaned on Bench 2: " + S.working.length + " rows, cleaned set SHA-256 " + S.cleanedHash + ".";
+  $("predictBody").hidden = false;
+  $("predictReceipt").innerHTML = "";
+  $("predictUseBox").hidden = true;
+  $("finishPredictBtn").hidden = true;
+  $("predictOut").textContent = "";
+  $("predictRows").textContent = S.working.length;
+  $("predictRange").textContent = fmtTotal(S.predictFit.minPrice) + " to " + fmtTotal(S.predictFit.maxPrice);
+  renderPredictFit();
+}
+function renderPredictFit() {
+  const box = $("predictFitBox"); box.innerHTML = "";
+  const div = document.createElement("div"); div.className = "src";
+  const h = document.createElement("h3"); h.textContent = "Step 1: Fit the line"; div.appendChild(h);
+  const p = document.createElement("p");
+  p.textContent = "The line reads: kilograms = intercept + slope x price. Least squares chooses the slope and intercept that make the total squared miss over the cleaned rows as small as it can be. The slope comes from the rows themselves: how price and kilograms move together, divided by how far price spreads out. Fit it and the page shows every figure it used.";
+  div.appendChild(p);
+  const btns = document.createElement("div"); btns.className = "btnrow";
+  const b = document.createElement("button");
+  b.type = "button"; b.className = "primary"; b.textContent = "Fit the model";
+  const mount = document.createElement("div");
+  b.addEventListener("click", () => {
+    if (mount.childNodes.length) return;
+    renderFitResult(mount);
+    b.disabled = true; b.textContent = "Fitted";
+    $("predictUseBox").hidden = false;
+  });
+  btns.appendChild(b);
+  div.appendChild(btns);
+  div.appendChild(mount);
+  box.appendChild(div);
+}
+function renderFitResult(mount) {
+  const F = S.predictFit;
+  addFigureLines(mount, [
+    ["Mean price over the cleaned rows", fmtMean(F.meanPrice)],
+    ["Mean kilograms over the cleaned rows", fmtMean(F.meanKg)],
+    ["Slope", fmtCoef(F.slope) + " kilograms per unit of price"],
+    ["Intercept", fmtCoef(F.intercept) + " kilograms at price zero: a parameter of the line, not a day anyone saw"],
+    ["The fitted line", "kilograms = " + fmtCoef(F.intercept) + " + " + fmtCoef(F.slope) + " x price"],
+    ["Model error, mean absolute, on the training rows", fmtMean(F.maeModel) + " kg"],
+    ["Baseline error, mean absolute, on the same rows", fmtMean(F.maeBaseline) + " kg"],
+    ["The comparison, as the data gives it", F.maeModel < F.maeBaseline
+      ? "The line beats the baseline on these rows: its average miss is smaller by " + fmtMean(F.maeBaseline - F.maeModel) + " kg a day. That margin is a measured fact about the training rows. Whether it survives days the line has never seen is a different question, and the box below this bench states the limits."
+      : "The line does not beat the baseline on these rows: predicting the mean every day misses by less, on average, than the fitted line does. The fit is still receipted exactly as computed; this bench receipts the comparison as it stands, not as anyone hoped."]
+  ]);
+  const tableHolder = document.createElement("div");
+  renderSimpleTable(tableHolder, ["Date", "Price", "Actual kg", "Line predicts", "Line miss", "Baseline (the mean)", "Baseline miss"],
+    F.rows.map(f => [f.date, fmtTotal(f.price), fmtTotal(f.kg), fmtMean(f.predicted),
+      fmtMean(f.error), fmtMean(f.baseline), fmtMean(f.baselineError)]));
+  mount.appendChild(tableHolder);
+  const lines = [];
+  lines.push("Mean price = (sum of the prices) / " + F.n + " = " + fmtMean(F.meanPrice) + " (two decimals).");
+  lines.push("Mean kilograms = (sum of the kilograms) / " + F.n + " = " + fmtMean(F.meanKg) + " (two decimals).");
+  lines.push("Per row: (price - mean price), (kg - mean kg), their product, and (price - mean price) squared:");
+  F.terms.forEach(t => { lines.push("  " + t.date + ": (" + fmtMean(t.dx) + ") x (" + fmtMean(t.dy) + ") = " + fmtMean(t.product) + "; (" + fmtMean(t.dx) + ")^2 = " + fmtMean(t.square)); });
+  lines.push("Sum of products = " + fmtMean(F.sxy) + "; sum of squares = " + fmtMean(F.sxx) + " (sums of the unrounded terms, shown at two decimals).");
+  lines.push("Slope = sum of products / sum of squares = " + fmtCoef(F.slope) + " (four decimals).");
+  lines.push("Intercept = mean kg - slope x mean price = " + fmtCoef(F.intercept) + " (four decimals, from the unrounded slope).");
+  lines.push("Model error = mean of |actual kg - line kg| over the " + F.n + " rows = " + fmtMean(F.maeModel) + " kg.");
+  lines.push("Baseline error = mean of |actual kg - mean kg| over the same rows = " + fmtMean(F.maeBaseline) + " kg.");
+  mount.appendChild(derivationBlock("Show the arithmetic behind the fit", lines));
+}
+function doPredictRun() {
+  const price = strictNumber($("predictPriceInput").value);
+  const out = $("predictOut");
+  if (price === null || price <= 0) {
+    out.textContent = " Enter a price above 0, as a plain number, for example 130.";
+    return;
+  }
+  const F = S.predictFit;
+  const kg = predictAt(F, price);
+  const pos = pricePosition(F, price);
+  S.predictChosen = { price: price, kg: kg, position: pos };
+  out.textContent = " At price " + fmtTotal(price) + " the line predicts " + fmtMean(kg) + " kg. That price is " + pos
+    + " the observed range of " + fmtTotal(F.minPrice) + " to " + fmtTotal(F.maxPrice)
+    + (pos === "inside"
+      ? ": interpolation, between prices the stall actually charged."
+      : ": extrapolation, beyond every price in the log, where the line runs on its own shape with no day behind it.")
+    + (kg < 0 ? " The line also says a negative amount here, which no stall can sell; that is the line speaking outside its evidence, not a prediction to use." : "")
+    + " Run another price if you like; the last one you run is the one the receipt names.";
+  $("finishPredictBtn").hidden = false;
+}
+async function doFinishPredict() {
+  if (S.predictDone || !S.predictChosen) return;
+  S.predictDone = true;
+  S.receiptSeq += 1;
+  const pair = "PAIR-DATA-" + String(S.receiptSeq).padStart(4, "0");
+  S.predictPair = pair;
+  const when = new Date().toISOString();
+  const F = S.predictFit, C = S.predictChosen;
+  const fields = predictReceiptFields(S.cleanedHash, S.cleanPair, S.analysePair, S.visualizePair,
+    F, C.price, C.kg, C.position, pair, when);
+  const canon = canonicalReceipt(fields);
+  const hash = await sha256hex(canon);
+  renderReceiptPair($("predictReceipt"), "Predict receipt " + pair, fields, canon, hash, [
+    ["Act", "PREDICT"], ["Dataset", DATASET.name],
+    ["Binds to cleaned SHA-256", S.cleanedHash], ["Clean pair", S.cleanPair],
+    ["Analysis pair", S.analysePair], ["Visualize pair", S.visualizePair],
+    ["Rows fitted", String(fields.rows)],
+    ["Model", "least squares line, kilograms sold on price per kilogram"],
+    ["Slope", fields.slope], ["Intercept", fields.intercept],
+    ["Model training error (mean absolute)", fields.training_mae_model + " kg"],
+    ["Baseline training error (mean absolute)", fields.training_mae_baseline + " kg"],
+    ["Observed price range", fields.observed_price_range],
+    ["Chosen price", fields.chosen_price],
+    ["Predicted kilograms", fields.predicted_kg],
+    ["Chosen price position", C.position + " the observed range"],
+    ["Pair", pair]
+  ]);
+  $("finishPredictBtn").hidden = true;
+  openCompleteSection();
+}
+function openCompleteSection() {
+  $("completePane").classList.remove("locked");
+  $("completeLockNote").textContent = "The track is complete. The five receipts below were issued in this session, in this order, over the one dataset of the track.";
+  $("completeBody").hidden = false;
+  const holder = $("completeList"); holder.innerHTML = "";
+  renderSimpleTable(holder, ["Bench", "Receipt pair", "What the receipt fixes"], [
+    ["Bench 1, Collect", S.collectPair, "the dataset as collected: its sources, its rows, and its hash"],
+    ["Bench 2, Clean", S.cleanPair, "the transformations applied under the rules, bound to the collected set"],
+    ["Bench 3, Analyse", S.analysePair, "the five computations and their headline figures, bound to the cleaned set"],
+    ["Bench 4, Visualize", S.visualizePair, "the three charts and the bar chart axis setting, bound to the cleaned set"],
+    ["Bench 5, Predict", S.predictPair, "the fitted line, its training errors against the baseline, and the chosen prediction"]
+  ]);
+}
+$("collectBtn").addEventListener("click", doCollect);
+$("finishCleanBtn").addEventListener("click", doFinishClean);
+$("finishAnalyseBtn").addEventListener("click", doFinishAnalyse);
+$("finishVisualizeBtn").addEventListener("click", doFinishVisualize);
+$("predictRunBtn").addEventListener("click", doPredictRun);
+$("finishPredictBtn").addEventListener("click", doFinishPredict);
+renderSources();
+</script>
+<script src="/kv-build.js?v=1"></script>
+</body>
+</html>

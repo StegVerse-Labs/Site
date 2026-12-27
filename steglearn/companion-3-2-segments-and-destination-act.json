@@ -1,0 +1,52 @@
+{
+ "page": "companion-3-2-segments-and-destination-act",
+ "title": "Segments, the Destination Act, and the Binding of Payment — StegLearn",
+ "form": "lesson",
+ "languages": [
+  "en"
+ ],
+ "strings": [
+  {
+   "en": "Segments, the Destination Act, and the Binding of Payment"
+  },
+  {
+   "en": "A StegVerse lesson, from the State Transitions Companion — Chapter Three: Where Action and Consequence Bind, §3.2"
+  },
+  {
+   "en": "A crossing that moves anything across distance, time, or custody is rarely one act. A segment is a crossing with its own presentation, its own pair, and its own destination act. A segmented crossing is a finite sequence of segments under one governing presentation, where each segment's destination act is the next segment's origin. A segment is complete when its pair carries ALLOW and its destination act stands receipted; its completion receipt is the pair of entries, disposition entry and destination receipt, that establish the completion. The completion receipt of one segment is the trigger of the next in the only sense this mathematics recognizes: the next segment's presentation cites it, and a presentation whose cited trigger does not stand in the record derives UNRESOLVED at the citation. Nothing advances a segmented crossing on a promise. The destination act of a crossing is the act the crossing is for, named by the presentation before the crossing is judged, not a description fitted afterward to whatever occurred; a crossing whose presentation names no destination act has no completion condition, and a payment bound to it has nothing to bind to."
+  },
+  {
+   "en": "Payment binds to the destination act by a condition on the release's ancestry: the release of a segment's payment is admissible under the governing rule only if its ancestry contains the completion receipt of that segment. Payment, in this construction, has causal standing or it does not occur, in exactly the sense of Chapter Two: the receipt of the destination act is in the release, upstream of it, as a condition of its existence. It follows that failure localizes to the segment after the last good receipt. Let the least index at which a segment is not complete be j. The segments before j stand executed and their payments stand released, each release's ancestry containing its segment's completion receipt. The payment of segment j has not been released by any admissible release, because the completion receipt its ancestry requires does not stand. And the failure lies in segment j, the segment beginning at the last good receipt, and in no earlier segment. The stronger sentence, that the failed segment's payment never moved, follows from this together with the exclusivity predicate applied to the payment path, and the chapter states the conditional form where that predicate stands open, because the sentence is the one readers will repeat."
+  },
+  {
+   "en": "The act"
+  },
+  {
+   "en": "For each segment in the exhibit, determine completeness from its pair and its destination receipt, then determine which payments stand released and where the failure localizes."
+  },
+  {
+   "en": "A segmented crossing of three segments under one governing presentation, each segment's destination act the next segment's origin, with a payment obligation fixed per segment in the presentation's terms.\n\nSegment 1: disposition ALLOW; destination act receipted, f895514d7ff98a1acddd29c9d54a684bd1e5390291db112f07d45c12350d6296; payment 40: RELEASED — the release's ancestry contains the completion receipt\nSegment 2: disposition ALLOW; destination act receipted, 32700af832b14acca1793de748106664f6b8639ba89cfceb82e73ace40ee877c; payment 35: RELEASED — the release's ancestry contains the completion receipt\nSegment 3: disposition ALLOW; destination act NOT RECEIPTED; payment 25: NOT RELEASED — no admissible release exists, because the completion receipt its ancestry requires does not stand\n\nThe least index at which a segment is not complete is 3. Segments before it stand executed and their payments released. The failure lies in segment 3: the segment beginning at the last good receipt, and in no earlier segment."
+  },
+  {
+   "en": "Segment 3 is where the construction's two disciplines meet. Its disposition is ALLOW: the crossing was judged and allowed, and a reader scanning dispositions alone would call the crossing executed end to end. But its destination act stands unreceipted, so the segment is not complete, no completion receipt exists for a release's ancestry to contain, and its payment has not been released by any release the rule admits. The departure is evidence; the arrival is the purchase. Note what the localization buys: the fault is not 'somewhere in the crossing' but in the one segment after the last good receipt, and the segments before it are not merely probably fine — their releases stand on receipts any reader can recompute."
+  },
+  {
+   "en": "Assessment"
+  },
+  {
+   "en": "1. State what makes a segment complete, and what its completion receipt consists of. 2. State the payment binding as a condition on the release's ancestry. 3. Segment 3 carries ALLOW: why is its payment not released? 4. Where does the failure localize, and what stronger sentence about the unreleased payment requires which further predicate?"
+  },
+  {
+   "en": "What it proves, and what it does not prove"
+  },
+  {
+   "en": "What it proves: within a segmentation, payment waits on arrival by construction — a release without the completion receipt in its ancestry is not a release the rule produces — and failure localizes to the segment after the last good receipt. What it does not prove: that the failed segment's payment never moved off the record (OPEN-4 at the payment path), that a destination act on a receiving record is governed by the in-system derivation (OPEN-8), or that the segmentation itself covers the journey with no unreceipted stretch (OPEN-11)."
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50."
+  },
+  {
+   "en": "Return to the table of contents"
+  }
+ ]
+}

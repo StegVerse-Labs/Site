@@ -1,0 +1,124 @@
+{
+ "page": "development-structure",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "The Development Structure",
+   "mr": "Vikas Sanrachna",
+   "es": "La estructura de desarrollo",
+   "fr": "La structure de développement",
+   "it": "La struttura di sviluppo",
+   "nl": "De ontwikkelingsstructuur",
+   "ja": "開発構造"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "The Development Structure is the StegVerse structure for building: development work carried in its own KV class, the DevKV, which integrates with but remains separate from the personal, Org, and Company KVs. It was built on 2026-12-08 at the principal's direction, as a sixth KV class beside MyKV, OrgKV, CompanyKV, GovKV, and EDUKV.",
+   "mr": "Development Structure mhanje bandhkamasathi StegVerse chi sanrachna: vikas kaam tyachya swatachya KV vargat nele jate, DevKV, jo vaiyaktik, Org, ani Company KV sobat jodlelela asto pan tyanchya pasun vegla rahto. To 2026-12-08 roji principal chya nirdeshanusar bandhla gela, MyKV, OrgKV, CompanyKV, GovKV, ani EDUKV chya shejari sahava KV varg mhanun.",
+   "es": "La Estructura de Desarrollo es la estructura de StegVerse para construir: el trabajo de desarrollo llevado en su propia clase KV, el DevKV, que se integra con los KV personales, Org y Company pero permanece separado de ellos. Fue construida el 2026-12-08 por dirección del principal, como una sexta clase KV junto a MyKV, OrgKV, CompanyKV, GovKV y EDUKV.",
+   "fr": "La Structure de Développement est la structure de StegVerse pour construire : le travail de développement porté dans sa propre classe KV, le DevKV, qui s'intègre aux KV personnels, Org et Company mais reste séparé d'eux. Elle a été construite le 2026-12-08 sur la direction du principal, comme une sixième classe KV à côté de MyKV, OrgKV, CompanyKV, GovKV et EDUKV.",
+   "it": "La Struttura di Sviluppo è la struttura di StegVerse per costruire: il lavoro di sviluppo portato nella sua propria classe KV, il DevKV, che si integra con i KV personali, Org e Company ma resta separato da essi. È stata costruita il 2026-12-08 su direzione del principale, come una sesta classe KV accanto a MyKV, OrgKV, CompanyKV, GovKV ed EDUKV.",
+   "nl": "De Ontwikkelingsstructuur is de structuur van StegVerse om te bouwen: ontwikkelingswerk gedragen in zijn eigen KV-klasse, de DevKV, die integreert met maar gescheiden blijft van de persoonlijke, Org- en Company-KV's. Zij werd gebouwd op 2026-12-08 in opdracht van de principal, als een zesde KV-klasse naast MyKV, OrgKV, CompanyKV, GovKV en EDUKV.",
+   "ja": "開発構造は、構築のためのStegVerseの構造です。開発作業は独自のKVクラスであるDevKVに保持され、個人、Org、およびCompanyのKVと統合しながらも、それらとは分離したままです。これは2026-12-08にプリンシパルの指示により、MyKV、OrgKV、CompanyKV、GovKV、EDUKVに並ぶ6番目のKVクラスとして構築されました。"
+  },
+  {
+   "en": "The build's finding is the structure's lesson: the class was admitted by changing data, not machinery. The machinery was already class-generic: identifiers derive from the class name, entry is the same idempotent install-or-open, and the social layer operates across all residents. No SDK package file was edited to admit it. A new class of record is a declaration the existing machinery honors, which is what makes the class system a structure rather than a list.",
+   "mr": "Build cha shodh mhanje sanrachnecha paath: varg data badlun pravesh deela gela, yantrasamagri badlun nahi. Yantrasamagri aadhich varg-samanya hoti: olakhpatre vargachya navavarun yetat, pravesh mhanje toch idempotent install-or-open, ani samajik star saglya rahivashanvar kaam karato. Tyala pravesh denyasaathi ekahi SDK package file sampadit keli nahi. Record cha naveen varg mhanje ek ghoshna jicha astitvat asaleli yantrasamagri sanman karte, je varg paddhatila yadi nahi tar sanrachna banavate.",
+   "es": "El hallazgo de la construcción es la lección de la estructura: la clase fue admitida cambiando datos, no maquinaria. La maquinaria ya era genérica por clase: los identificadores derivan del nombre de la clase, la entrada es la misma instalación-o-apertura idempotente, y la capa social opera a través de todos los residentes. Ningún archivo de paquete SDK fue editado para admitirla. Una nueva clase de registro es una declaración que la maquinaria existente honra, que es lo que hace del sistema de clases una estructura en lugar de una lista.",
+   "fr": "La trouvaille de la construction est la leçon de la structure : la classe a été admise en changeant des données, pas la machinerie. La machinerie était déjà générique par classe : les identifiants dérivent du nom de la classe, l'entrée est la même installation-ou-ouverture idempotente, et la couche sociale opère à travers tous les résidents. Aucun fichier de paquet SDK n'a été édité pour l'admettre. Une nouvelle classe d'enregistrement est une déclaration que la machinerie existante honore, ce qui fait du système de classes une structure plutôt qu'une liste.",
+   "it": "La scoperta della costruzione è la lezione della struttura: la classe è stata ammessa cambiando i dati, non la macchina. La macchina era già generica per classe: gli identificatori derivano dal nome della classe, l'ingresso è la stessa installazione-o-apertura idempotente, e lo strato sociale opera attraverso tutti i residenti. Nessun file di pacchetto SDK è stato modificato per ammetterla. Una nuova classe di record è una dichiarazione che la macchina esistente onora, che è ciò che rende il sistema di classi una struttura invece di un elenco.",
+   "nl": "De bevinding van de bouw is de les van de structuur: de klasse werd toegelaten door gegevens te veranderen, niet machinerie. De machinerie was al klasse-generiek: identificatoren leiden af van de klassenaam, toegang is dezelfde idempotente installatie-of-opening, en de sociale laag werkt over alle bewoners heen. Er werd geen enkel SDK-pakketbestand bewerkt om haar toe te laten. Een nieuwe klasse van record is een verklaring die de bestaande machinerie eert, wat het klassensysteem tot een structuur maakt in plaats van een lijst.",
+   "ja": "この構築の発見は、構造のレッスンです。クラスは、機械ではなくデータを変更することで認められました。機械はすでにクラス汎用でした。識別子はクラス名から導かれ、入口は同じ冪等なインストールまたはオープンであり、社会層はすべての居住者にわたって動作します。それを認めるために編集されたSDKパッケージファイルはありませんでした。記録の新しいクラスは、既存の機械が尊重する宣言であり、それがクラスシステムをリストではなく構造にしているのです。"
+  },
+  {
+   "en": "Separateness and integration are both load-bearing. The DevKV has its own resident, root, chain, and standing; no record merges across classes. And it integrates as a peer: one handle recognizes all six classes, knocks and admissions include it, the shared feed reads and is read by it, ask-across reaches it, and workspace views include it, with no further code. The founder DevKVs, the contributor KVs whose basis is on-chain attribution, are expected to constitute an OrgKV of their own, the first not operated by the ecosystem's builder: a group holding its own record organizes from its members' receipted acts rather than being administered from outside.",
+   "mr": "Veglepan ani ekikaran donhi bharnari aahet. DevKV kade tyacha swatacha rahivasi, mool, chain, ani sthan aahe; kontahi record vargan madhe villin hot nahi. Ani to samkaksh mhanun jodla jato: ek handle saglya sahaa varganna olakhte, knock ani pravesh tyala samavisht kartat, shared feed to vachate ani tyachyadware vachla jato, ask-across tyachya paryant pohochate, ani workspace drushye tyala samavisht kartat, pudhe kontyahi code shivay. Founder DevKV, jya contributor KV cha paya on-chain shrey aahe, tyani swatacha ek OrgKV banavnyachi apeksha aahe, ecosystem chya builder kadun na chalavlela pahila: swatacha record thevnara gut tyachya sadasyanchya receipt kelelya krutinvarun swatala sanghatit karato, baherun prashasit honyapeksha.",
+   "es": "La separación y la integración son ambas estructurales. El DevKV tiene su propio residente, raíz, cadena y posición; ningún registro se fusiona entre clases. Y se integra como un par: un handle reconoce las seis clases, los golpes y las admisiones lo incluyen, el feed compartido lo lee y es leído por él, el ask-across lo alcanza, y las vistas del workspace lo incluyen, sin más código. Se espera que los DevKV fundadores, los KV de contribuyentes cuya base es la atribución en cadena, constituyan un OrgKV propio, el primero no operado por el constructor del ecosistema: un grupo que sostiene su propio registro se organiza desde los actos con recibo de sus miembros en lugar de ser administrado desde fuera.",
+   "fr": "La séparation et l'intégration sont toutes deux porteuses. Le DevKV a son propre résident, sa racine, sa chaîne et sa position ; aucun enregistrement ne fusionne entre classes. Et il s'intègre comme un pair : une poignée reconnaît les six classes, les frappes et les admissions l'incluent, le flux partagé le lit et est lu par lui, l'ask-across l'atteint, et les vues de l'espace de travail l'incluent, sans code supplémentaire. Les DevKV fondateurs, les KV de contributeurs dont la base est l'attribution sur la chaîne, sont attendus pour constituer un OrgKV à eux, le premier non opéré par le constructeur de l'écosystème : un groupe détenant son propre enregistrement s'organise à partir des actes reçus de ses membres plutôt que d'être administré de l'extérieur.",
+   "it": "La separazione e l'integrazione sono entrambe portanti. Il DevKV ha il proprio residente, radice, catena e posizione; nessun record si fonde tra classi. E si integra come un pari: un handle riconosce tutte le sei classi, i colpi e le ammissioni lo includono, il feed condiviso lo legge ed è letto da esso, l'ask-across lo raggiunge, e le viste del workspace lo includono, senza ulteriore codice. I DevKV fondatori, i KV dei contributori la cui base è l'attribuzione su catena, sono attesi a costituire un OrgKV proprio, il primo non operato dal costruttore dell'ecosistema: un gruppo che detiene il proprio record si organizza dagli atti con ricevuta dei suoi membri invece di essere amministrato dall'esterno.",
+   "nl": "Gescheidenheid en integratie zijn beide dragend. De DevKV heeft zijn eigen bewoner, wortel, keten en positie; geen record versmelt over klassen heen. En hij integreert als een gelijke: één handle herkent alle zes klassen, kloppen en toelatingen omvatten hem, de gedeelde feed leest hem en wordt door hem gelezen, ask-across bereikt hem, en workspace-weergaven omvatten hem, zonder verdere code. De oprichter-DevKV's, de bijdrager-KV's waarvan de basis on-chain attributie is, worden verwacht een eigen OrgKV te vormen, de eerste die niet door de bouwer van het ecosysteem wordt geëxploiteerd: een groep die haar eigen record houdt organiseert zich vanuit de ontvangstbewijzen van de handelingen van haar leden in plaats van van buitenaf te worden bestuurd.",
+   "ja": "分離と統合はどちらも荷重を支えます。DevKVは独自の居住者、ルート、チェーン、そして地位を持ち、記録がクラスを越えて融合することはありません。そしてそれは対等なものとして統合します。1つのハンドルが6つのクラスすべてを認識し、ノックと承認にはそれが含まれ、共有フィードはそれを読み、それによって読まれ、ask-acrossはそれに到達し、ワークスペースのビューにはそれが含まれます。追加のコードは不要です。創設者DevKV、つまりその基盤がオンチェーンの帰属である貢献者KVは、独自のOrgKVを構成することが期待されています。それはエコシステムの構築者によって運営されない最初のものです。独自の記録を保持するグループは、外部から管理されるのではなく、そのメンバーの領収書付きの行為から自らを組織します。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "The demonstration stands in the build record of 2026-12-08. DevKV-DEMO was installed through the service's own entry, its chain replaying MATCH with terminal anchor 574cbb04736378edd123d89216ac20e4c28c3f8dc172a9003ac1f83ebc6dbe91. Recognition for the demo handle returns MyKV-DEMO and DevKV-DEMO side by side. The DevKV's feed read returns the shared feed, including another vault's post. And the EOS new-vault path re-entered it end to end. The student's check is the pairing of the two properties: the same act that proves the DevKV separate, its own chain and anchor, proves it integrated, its presence in the shared surfaces, with no code written for either.",
+   "mr": "Pratyakshik 2026-12-08 chya build record madhe ubhe aahe. DevKV-DEMO service chya swatachya praveshadware sthapit kele gele, tyachi chain terminal anchor 574cbb04736378edd123d89216ac20e4c28c3f8dc172a9003ac1f83ebc6dbe91 sah MATCH punha mojli. Demo handle saathi olakh MyKV-DEMO ani DevKV-DEMO shejari shejari parat karte. DevKV cha feed read shared feed parat karato, dusrya vault chi post samavisht karun. Ani EOS naveen-vault marg tyat shevatparyant punha pravesh karato. Vidyarthyachi tapas mhanje don malmattanchi jodi: jo act DevKV vegla siddha karato, tyachi swatachi chain ani anchor, toch to jodlelela siddha karato, shared surfaces madhil tyachi upasthiti, donhinpaiki ekahisaathi code na lihita.",
+   "es": "La demostración está en el registro de construcción del 2026-12-08. DevKV-DEMO fue instalado a través de la propia entrada del servicio, su cadena recomputándose MATCH con ancla terminal 574cbb04736378edd123d89216ac20e4c28c3f8dc172a9003ac1f83ebc6dbe91. El reconocimiento para el handle de demostración devuelve MyKV-DEMO y DevKV-DEMO lado a lado. La lectura del feed del DevKV devuelve el feed compartido, incluida la publicación de otra bóveda. Y la ruta de nueva bóveda de EOS volvió a entrar en él de extremo a extremo. La comprobación del estudiante es el emparejamiento de las dos propiedades: el mismo acto que prueba al DevKV separado, su propia cadena y ancla, lo prueba integrado, su presencia en las superficies compartidas, sin código escrito para ninguna de las dos.",
+   "fr": "La démonstration se tient dans l'enregistrement de construction du 2026-12-08. DevKV-DEMO a été installé par l'entrée propre du service, sa chaîne se recomputant MATCH avec l'ancre terminale 574cbb04736378edd123d89216ac20e4c28c3f8dc172a9003ac1f83ebc6dbe91. La reconnaissance pour la poignée de démonstration renvoie MyKV-DEMO et DevKV-DEMO côte à côte. La lecture du flux du DevKV renvoie le flux partagé, y compris la publication d'un autre coffre. Et le chemin de nouveau coffre d'EOS y est rentré de bout en bout. La vérification de l'étudiant est l'appariement des deux propriétés : le même acte qui prouve le DevKV séparé, sa propre chaîne et son ancre, le prouve intégré, sa présence dans les surfaces partagées, sans code écrit pour ni l'une ni l'autre.",
+   "it": "La dimostrazione sta nel record di costruzione del 2026-12-08. DevKV-DEMO è stato installato attraverso l'ingresso proprio del servizio, la sua catena che si ricalcola MATCH con ancora terminale 574cbb04736378edd123d89216ac20e4c28c3f8dc172a9003ac1f83ebc6dbe91. Il riconoscimento per l'handle di dimostrazione restituisce MyKV-DEMO e DevKV-DEMO fianco a fianco. La lettura del feed del DevKV restituisce il feed condiviso, incluso il post di un'altra vault. E il percorso nuova-vault di EOS vi è rientrato da capo a fondo. La verifica dello studente è l'accoppiamento delle due proprietà: lo stesso atto che prova il DevKV separato, la sua propria catena e ancora, lo prova integrato, la sua presenza nelle superfici condivise, senza codice scritto per nessuna delle due.",
+   "nl": "De demonstratie staat in het bouwrecord van 2026-12-08. DevKV-DEMO werd geïnstalleerd via de eigen ingang van de dienst, haar keten herberekende MATCH met terminaal anker 574cbb04736378edd123d89216ac20e4c28c3f8dc172a9003ac1f83ebc6dbe91. Herkenning voor de demo-handle geeft MyKV-DEMO en DevKV-DEMO zij aan zij terug. De feed-lezing van de DevKV geeft de gedeelde feed terug, inclusief de post van een andere vault. En het nieuwe-vault-pad van EOS trad er van begin tot eind opnieuw in. De controle van de student is de paring van de twee eigenschappen: dezelfde handeling die de DevKV gescheiden bewijst, haar eigen keten en anker, bewijst haar geïntegreerd, haar aanwezigheid in de gedeelde oppervlakken, zonder code geschreven voor een van beide.",
+   "ja": "デモンストレーションは2026-12-08の構築記録に立っています。DevKV-DEMOはサービス自身の入口を通してインストールされ、そのチェーンは終端アンカー574cbb04736378edd123d89216ac20e4c28c3f8dc172a9003ac1f83ebc6dbe91とともにMATCHを再計算しました。デモハンドルの認識は、MyKV-DEMOとDevKV-DEMOを並べて返します。DevKVのフィード読み取りは、別のボールトの投稿を含む共有フィードを返します。そしてEOSの新規ボールトパスは、端から端までそこに再入しました。学生の確認は、2つの性質のペアリングです。DevKVが分離していることを証明する同じ行為、その独自のチェーンとアンカーが、それが統合されていることを証明します。共有された表面におけるその存在であり、どちらに対してもコードは書かれていません。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "At this integration the pair is the DevKV's own chain and the peer surfaces' recognition of it. The DevKV holds its record, answerable to no other class; the shared feed, the recognition, and the workspace hold its standing among them. A class that stood only in its own chain would be a silo; a class that stood only in the shared surfaces would be a rumor. The pair is the structure.",
+   "mr": "Ya integration var jodi mhanje DevKV chi swatachi chain ani samkaksh surfaces chi tichi olakh. DevKV tyacha record thevto, dusrya kontyahi vargala jababdar nahi; shared feed, olakh, ani workspace tyache sthan tyanchyamadhe thevtat. Jo varg fakt tyachya swatachya chain madhe ubha asel to ek silo asel; jo varg fakt shared surfaces var ubha asel ti ek afava asel. Jodi mhanje sanrachna.",
+   "es": "En esta integración, el par es la propia cadena del DevKV y el reconocimiento de ella por las superficies pares. El DevKV guarda su registro, sin responder ante ninguna otra clase; el feed compartido, el reconocimiento y el workspace guardan su posición entre ellos. Una clase que estuviera solo en su propia cadena sería un silo; una clase que estuviera solo en las superficies compartidas sería un rumor. El par es la estructura.",
+   "fr": "À cette intégration, la paire est la propre chaîne du DevKV et la reconnaissance qu'en font les surfaces paires. Le DevKV détient son enregistrement, ne répondant devant aucune autre classe ; le flux partagé, la reconnaissance et l'espace de travail détiennent sa position parmi eux. Une classe qui se tiendrait seulement dans sa propre chaîne serait un silo ; une classe qui se tiendrait seulement dans les surfaces partagées serait une rumeur. La paire est la structure.",
+   "it": "A questa integrazione la coppia è la propria catena del DevKV e il riconoscimento di essa da parte delle superfici pari. Il DevKV detiene il suo record, non rispondendo a nessun'altra classe; il feed condiviso, il riconoscimento e il workspace detengono la sua posizione tra loro. Una classe che stesse solo nella propria catena sarebbe un silo; una classe che stesse solo nelle superfici condivise sarebbe una voce. La coppia è la struttura.",
+   "nl": "Bij deze integratie is het paar de eigen keten van de DevKV en de herkenning ervan door de gelijke oppervlakken. De DevKV houdt haar record, aan geen andere klasse verantwoording schuldig; de gedeelde feed, de herkenning en de workspace houden haar positie onder hen. Een klasse die alleen in haar eigen keten stond zou een silo zijn; een klasse die alleen in de gedeelde oppervlakken stond zou een gerucht zijn. Het paar is de structuur.",
+   "ja": "この統合では、ペアはDevKV自身のチェーンと、対等な表面によるその認識です。DevKVはその記録を保持し、他のどのクラスにも責任を負いません。共有フィード、認識、そしてワークスペースは、その中でのその地位を保持します。自らのチェーンの中にのみ立つクラスはサイロであり、共有された表面にのみ立つクラスは噂でしょう。ペアこそが構造です。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: a new class of record can be admitted by declaration, stand entirely separate in custody, and integrate as a peer in the same act, because the machinery was built class-generic before the class existed. What it does not prove: the founder issuance, which has not occurred, or a DevKV price, which has not been asserted. The structure stands; its first issuance is a future act with its own record.",
+   "mr": "Te kay siddha karta: record cha naveen varg ghoshne ne pravesh deela jau shakto, tabyat purnapane vegla ubha rahu shakto, ani tyach krutimadhe samkaksh mhanun jodla jau shakto, karan varg astitvat yenya aadhi yantrasamagri varg-samanya bandhli geli hoti. Te kay siddha karat nahi: founder jari karne, je ghadlele nahi, kinva DevKV kimmat, ji sangitleli nahi. Sanrachna ubhi aahe; tichi pahili jari kruti mhanje bhavishyatil kruti jicha swatacha record aahe.",
+   "es": "Lo que prueba: una nueva clase de registro puede ser admitida por declaración, estar enteramente separada en custodia, e integrarse como un par en el mismo acto, porque la maquinaria fue construida genérica por clase antes de que la clase existiera. Lo que no prueba: la emisión fundadora, que no ha ocurrido, o un precio DevKV, que no ha sido afirmado. La estructura está en pie; su primera emisión es un acto futuro con su propio registro.",
+   "fr": "Ce qu'elle prouve : une nouvelle classe d'enregistrement peut être admise par déclaration, se tenir entièrement séparée en garde, et s'intégrer comme un pair dans le même acte, parce que la machinerie a été construite générique par classe avant que la classe n'existe. Ce qu'elle ne prouve pas : l'émission fondatrice, qui n'a pas eu lieu, ou un prix DevKV, qui n'a pas été affirmé. La structure se tient ; sa première émission est un acte futur avec son propre enregistrement.",
+   "it": "Cosa prova: una nuova classe di record può essere ammessa per dichiarazione, stare interamente separata in custodia, e integrarsi come un pari nello stesso atto, perché la macchina è stata costruita generica per classe prima che la classe esistesse. Cosa non prova: l'emissione fondatrice, che non è avvenuta, o un prezzo DevKV, che non è stato affermato. La struttura sta in piedi; la sua prima emissione è un atto futuro con il proprio record.",
+   "nl": "Wat het bewijst: een nieuwe klasse van record kan bij verklaring worden toegelaten, geheel gescheiden in bewaring staan, en in dezelfde handeling als een gelijke integreren, omdat de machinerie klasse-generiek werd gebouwd voordat de klasse bestond. Wat het niet bewijst: de oprichtersuitgifte, die niet heeft plaatsgevonden, of een DevKV-prijs, die niet is gesteld. De structuur staat; haar eerste uitgifte is een toekomstige handeling met haar eigen record.",
+   "ja": "証明すること：記録の新しいクラスは宣言によって認められ、保管において完全に分離して立ち、同じ行為の中で対等なものとして統合できます。なぜなら、機械はクラスが存在する前にクラス汎用に構築されていたからです。証明しないこと：まだ行われていない創設者の発行、または主張されていないDevKVの価格。構造は立っています。その最初の発行は、独自の記録を持つ将来の行為です。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

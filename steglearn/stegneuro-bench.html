@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Signal Bench — StegLearn</title>
+<link rel="alternate" type="application/json" href="/stegneuro-bench.json">
+    <style>
+      :root {
+        --bg: #ffffff; --ink: #111111; --muted: #4d4d4d; --line: #111111;
+        --soft-line: #b9b9b9; --panel: #f4f4f4; --agree: #0a5c1e; --differ: #a11212;
+        --btn-bg: #111111; --btn-ink: #ffffff; --field-bg: #ffffff;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #101010; --ink: #f2f2f2; --muted: #bdbdbd; --line: #f2f2f2;
+          --soft-line: #555555; --panel: #1b1b1b; --agree: #7ed492; --differ: #ff9a9a;
+          --btn-bg: #f2f2f2; --btn-ink: #101010; --field-bg: #181818;
+        }
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body { margin: 0; background: var(--bg); color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 18px; line-height: 1.5; padding: 20px 16px 48px; }
+      main { max-width: 720px; margin: 0 auto; }
+      h1 { font-size: 1.55rem; line-height: 1.25; margin: 0 0 6px; font-weight: 700; }
+      h2 { font-size: 1.2rem; margin: 0 0 10px; font-weight: 700; }
+      p { margin: 0 0 12px; }
+      .muted { color: var(--muted); }
+      section { border-top: 2px solid var(--line); padding: 20px 0 8px; margin-top: 20px; }
+      section:first-of-type { margin-top: 14px; }
+      .record-text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 0.8rem; white-space: pre-wrap; background: var(--panel);
+        border: 1px solid var(--soft-line); padding: 12px; margin: 0 0 12px; }
+      button { font: inherit; min-height: 48px; padding: 10px 18px; border: 2px solid var(--line);
+        background: var(--bg); color: var(--ink); cursor: pointer; border-radius: 4px; }
+      button:active { opacity: 0.75; }
+      .btn-primary { background: var(--btn-bg); color: var(--btn-ink); font-weight: 700; width: 100%; }
+      select { font: inherit; width: 100%; min-height: 44px; padding: 6px 8px;
+        border: 1px solid var(--line); border-radius: 4px; background: var(--field-bg); color: var(--ink); }
+      .q { margin: 0 0 14px; }
+      .q label { display: block; font-weight: 600; margin: 0 0 4px; }
+      .mark { font-weight: 800; }
+      .mark.agree { color: var(--agree); }
+      .mark.differ { color: var(--differ); }
+      .verdict { font-weight: 700; font-size: 1.1rem; min-height: 1.5em; }
+      .verdict.agree { color: var(--agree); }
+      .verdict.differ { color: var(--differ); }
+      table { border-collapse: collapse; width: 100%; margin: 0 0 12px; font-size: 0.92rem; }
+      th, td { border: 1px solid var(--soft-line); padding: 6px 8px; text-align: left; }
+      .note { color: var(--muted); font-size: 0.95rem; }
+      a { color: inherit; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Signal Bench</h1>
+      <p>A StegVerse lesson, from the StegVerse record. This bench works entirely on your device; nothing you enter is uploaded, and nothing is kept.</p>
+      <p>Three paths stand below, each with the observations its record carries. Your work is the protocol's own work: derive every segment's state, localize the failure to the first segment where the signal died, and classify one observation. The page checks your answers against the reference derivation rules, the same rules the StegNeuro module runs, implemented here in the page. It does not grade your words. It grades the derivation, which is the part that can be graded.</p>
+      <section>
+        <h2>The rules of the derivation</h2>
+        <p>Evidence classes rank, strongest first: REPLAY, then RECEIPT_PAIR, then CLOSE_RECORD, then PROBE. A weaker class never overrides a stronger class's grade of the same segment. Within the strongest class present, the worst signal governs.</p>
+        <p>Each segment derives one of five states: STANDING, DEGRADED, LOSS, UNOBSERVED (no observation grades it), or SHADOWED (the signal died upstream, so its own state cannot be graded from this path's traffic). A segment downstream of a LOSS derives SHADOWED unless an observation grades the segment itself. Localization names the first segment, in path order, whose state is DEGRADED or LOSS. Where a loss is evidenced but no observation grades any segment of the path, the loss cannot be localized: the result names the missing observation instead.</p>
+        <p>Classification: an observation carrying a named artifact shape, or a non-standing report that does not survive derivation because a stronger class graded its segment STANDING, is a TOPOLOGY_ARTIFACT. A non-standing observation that survives derivation is a PHYSICAL_PATH failure. Anything else is UNDETERMINED.</p>
+      </section>
+      <div id="cases"></div>
+      <section>
+        <h2>The exercise</h2>
+        <ol>
+          <li>Work Case 1. Notice which observation the precedence rule sets aside, and what the segment it accused derives instead.</li>
+          <li>Work Case 2. Notice which segments the record is merely silent about, and which it marks shadowed, and why the last segment stands anyway.</li>
+          <li>Work Case 3. Notice what the honest answer is when the record cannot localize a loss, and what would have to be recorded to cure it.</li>
+        </ol>
+      </section>
+      <section>
+        <h2>What it proves, and what it does not prove</h2>
+        <p>What it proves: the derivation is mechanical. Given the same path and the same observations, the rules produce the same states, the same localization, and the same classification, in this page as in the reference implementation, which is what makes a diagnosis checkable by a stranger. What it does not prove: that the observations fed to it are complete. The bench hands you a closed record; the live protocol derives over whatever the corpus holds, and says UNOBSERVED where the record is silent.</p>
+        <p class="note"><a href="/stegneuro">Back to StegNeuro</a></p>
+        <p class="note"><a href="/">Return to the table of contents</a></p>
+      </section>
+    </main>
+    <script>
+      var PRECEDENCE = { REPLAY: 4, RECEIPT_PAIR: 3, CLOSE_RECORD: 2, PROBE: 1 };
+      var SEVERITY = { STANDING: 0, DEGRADED: 1, LOST: 2 };
+      var ARTIFACTS = ["residency_race", "surface_mismatch", "polling_probe"];
+      var STATES = ["STANDING", "DEGRADED", "LOSS", "UNOBSERVED", "SHADOWED"];
+      var CLASSES = ["PHYSICAL_PATH", "TOPOLOGY_ARTIFACT", "UNDETERMINED"];
+
+      function derive(path, observations) {
+        var names = {};
+        path.segments.forEach(function (s) { names[s.name] = true; });
+        var best = {}, allIds = {};
+        observations.forEach(function (obs) {
+          if (obs.path !== path.name) return;
+          if (!names[obs.segment]) return;
+          (allIds[obs.segment] = allIds[obs.segment] || []).push(obs.obs_id);
+          var cur = best[obs.segment];
+          if (!cur) { best[obs.segment] = obs; return; }
+          var pn = PRECEDENCE[obs.evidence_class], pc = PRECEDENCE[cur.evidence_class];
+          if (pn > pc || (pn === pc && SEVERITY[obs.signal] > SEVERITY[cur.signal])) best[obs.segment] = obs;
+        });
+        var out = {}, shadowed = false;
+        path.segments.forEach(function (s) {
+          var obs = best[s.name];
+          if (!obs) {
+            out[s.name] = { state: shadowed ? "SHADOWED" : "UNOBSERVED", signal: null, evidence_class: null, obs_id: null, obs_ids: [] };
+            return;
+          }
+          var state = { STANDING: "STANDING", DEGRADED: "DEGRADED", LOST: "LOSS" }[obs.signal];
+          out[s.name] = { state: state, signal: obs.signal, evidence_class: obs.evidence_class, obs_id: obs.obs_id, obs_ids: allIds[s.name] || [] };
+          if (state === "LOSS") shadowed = true;
+        });
+        return out;
+      }
+
+      function classify(observation, derivedState) {
+        if (ARTIFACTS.indexOf(observation.artifact) !== -1) return "TOPOLOGY_ARTIFACT";
+        if ((observation.signal === "DEGRADED" || observation.signal === "LOST") && derivedState === "STANDING") return "TOPOLOGY_ARTIFACT";
+        if (observation.signal === "DEGRADED" || observation.signal === "LOST") return "PHYSICAL_PATH";
+        return "UNDETERMINED";
+      }
+
+      function localize(path, observations) {
+        var states = derive(path, observations);
+        var names = {};
+        path.segments.forEach(function (s) { names[s.name] = true; });
+        for (var i = 0; i < path.segments.length; i++) {
+          var s = path.segments[i], st = states[s.name];
+          if (st.state === "DEGRADED" || st.state === "LOSS") {
+            var obs = null;
+            observations.forEach(function (o) { if (o.obs_id === st.obs_id) obs = o; });
+            return { localizable: true, segment: s.name, user_label: s.user_label, state: st.state, classification: classify(obs, st.state), observation: obs };
+          }
+        }
+        var evidencedLoss = observations.some(function (o) {
+          return o.path === path.name && o.signal === "LOST" && !names[o.segment];
+        });
+        if (evidencedLoss) {
+          return { localizable: false, segment: null,
+            missing: "no observation grades a segment of this path; the loss is evidenced only in aggregate, so the path does not emit the observation that would localize it" };
+        }
+        var unobserved = [];
+        path.segments.forEach(function (s) { if (states[s.name].state === "UNOBSERVED") unobserved.push(s.name); });
+        return { localizable: true, segment: null, state: "ALL_STANDING", unobserved: unobserved };
+      }
+
+      function userReport(path, observations) {
+        var loc = localize(path, observations), lines = [];
+        if (loc.segment === null && !loc.localizable) {
+          lines.push("Something on this path is failing, but the record cannot yet say where: " + loc.missing + ".");
+          return lines;
+        }
+        if (loc.segment === null) {
+          lines.push("Nothing on this path is misbehaving right now: every graded segment is standing.");
+          if (loc.unobserved.length) lines.push("Segments with no observation yet: " + loc.unobserved.join(", ") + ".");
+          return lines;
+        }
+        var obs = loc.observation, label = loc.user_label, subj, at;
+        if (label.indexOf("your ") === 0) { subj = label.charAt(0).toUpperCase() + label.slice(1); at = "at " + label; }
+        else { subj = "The " + label; at = "at the " + label; }
+        if (loc.classification === "TOPOLOGY_ARTIFACT") {
+          if (obs.artifact === "surface_mismatch") lines.push(subj + " is fine. The work was read on the wrong surface: it stood on another surface the whole time.");
+          else if (ARTIFACTS.indexOf(obs.artifact) !== -1) lines.push(subj + " is fine. The failure was in how it was being watched: a check caught it between moments and reported it down, and its own record replays clean.");
+          else lines.push(subj + " is fine. A weaker report said it was down, and its own record replays clean.");
+        } else if (loc.state === "LOSS") {
+          lines.push("The signal is dying " + at + ". Everything past it is waiting on a signal that never arrives.");
+        } else {
+          lines.push("The signal is degrading " + at + ". It gets through, but impaired.");
+        }
+        lines.push("Evidence: " + obs.evidence_class + " " + obs.evidence + " (observation " + obs.obs_id + ").");
+        return lines;
+      }
+
+      var CASES = [
+        {
+          id: "case1",
+          title: "Case 1: The watched surface",
+          intro: "A wall-clock watchdog reported this path's endpoint dead. The endpoint's own chain was replayed afterward. Grade the path from the whole record, not from the alarm.",
+          path: { name: "bench-watched", segments: [
+            { name: "device", kind: "physical", user_label: "your phone" },
+            { name: "wifi", kind: "physical", user_label: "your WiFi" },
+            { name: "host", kind: "physical", user_label: "the host" },
+            { name: "endpoint", kind: "logical", user_label: "the endpoint" }
+          ]},
+          observations: [
+            { obs_id: "bench-1-watchdog", path: "bench-watched", segment: "endpoint", signal: "LOST", evidence_class: "PROBE", artifact: "residency_race", evidence: "a wall-clock probe of a surface that exists when called", detail: "the watchdog found the endpoint's chair empty and reported it dead" },
+            { obs_id: "bench-1-replay", path: "bench-watched", segment: "endpoint", signal: "STANDING", evidence_class: "REPLAY", artifact: null, evidence: "the endpoint chain replays MATCH at its standing anchor", detail: "the endpoint's own record, recomputed" },
+            { obs_id: "bench-1-wifi", path: "bench-watched", segment: "wifi", signal: "DEGRADED", evidence_class: "PROBE", artifact: null, evidence: "a probe measured loss on the WiFi hop", detail: "the only evidence grading the WiFi segment" },
+            { obs_id: "bench-1-host", path: "bench-watched", segment: "host", signal: "STANDING", evidence_class: "REPLAY", artifact: null, evidence: "the host chain replays MATCH", detail: "the host's own record, recomputed" }
+          ],
+          classify_target: "bench-1-watchdog"
+        },
+        {
+          id: "case2",
+          title: "Case 2: The dying signal",
+          intro: "A path from a phone to a task registry, graded by replays at both ends and silent in the middle. The signal dies on this path; the record says where, and says what cannot be graded past it.",
+          path: { name: "bench-dying", segments: [
+            { name: "device", kind: "physical", user_label: "your phone" },
+            { name: "wifi", kind: "physical", user_label: "your WiFi" },
+            { name: "cellular", kind: "physical", user_label: "the cellular network" },
+            { name: "host", kind: "physical", user_label: "the host" },
+            { name: "registry", kind: "logical", user_label: "the task registry" }
+          ]},
+          observations: [
+            { obs_id: "bench-2-device", path: "bench-dying", segment: "device", signal: "STANDING", evidence_class: "REPLAY", artifact: null, evidence: "the device segment's crossings replay clean", detail: "the phone's side of the record" },
+            { obs_id: "bench-2-wifi", path: "bench-dying", segment: "wifi", signal: "LOST", evidence_class: "REPLAY", artifact: null, evidence: "the WiFi segment's crossings replay as lost", detail: "the loss stands at the strongest class" },
+            { obs_id: "bench-2-registry", path: "bench-dying", segment: "registry", signal: "STANDING", evidence_class: "REPLAY", artifact: null, evidence: "the registry's own record replays MATCH", detail: "the far end grades itself, past the loss" }
+          ],
+          classify_target: "bench-2-wifi"
+        },
+        {
+          id: "case3",
+          title: "Case 3: The loss with no address",
+          intro: "A lane's close records that work vanished somewhere on this coordination path. No observation grades any segment of it. Derive the path, and answer the localization question the way the protocol answers it.",
+          path: { name: "bench-unaddressed", segments: [
+            { name: "queue", kind: "logical", user_label: "the lane's home queue" },
+            { name: "folder", kind: "logical", user_label: "the coordination folder" },
+            { name: "registry", kind: "logical", user_label: "the registry" }
+          ]},
+          observations: [
+            { obs_id: "bench-3-aggregate", path: "bench-unaddressed", segment: "the path as a whole", signal: "LOST", evidence_class: "CLOSE_RECORD", artifact: null, evidence: "a lane close records that work vanished somewhere on this path", detail: "the loss is evidenced only in aggregate; it grades no segment" }
+          ],
+          classify_target: null
+        }
+      ];
+
+      function el(tag, cls, text) {
+        var e = document.createElement(tag);
+        if (cls) e.className = cls;
+        if (text !== undefined) e.textContent = text;
+        return e;
+      }
+
+      function buildCase(c) {
+        var sec = el("section");
+        sec.appendChild(el("h2", null, c.title));
+        sec.appendChild(el("p", null, c.intro));
+        var pathLines = c.path.segments.map(function (s, i) {
+          return (i + 1) + ". " + s.name + " (" + s.kind + ") · " + s.user_label;
+        }).join("\n");
+        var p1 = el("p", "record-text", "The path, in crossing order:\n" + pathLines);
+        sec.appendChild(p1);
+        var obsLines = c.observations.map(function (o) {
+          var line = o.obs_id + " | segment: " + o.segment + " | signal: " + o.signal + " | evidence: " + o.evidence_class;
+          if (o.artifact) line += " | artifact: " + o.artifact;
+          return line + "\n    " + o.detail;
+        }).join("\n");
+        sec.appendChild(el("p", "record-text", "The observations:\n" + obsLines));
+        var selects = {};
+        c.path.segments.forEach(function (s) {
+          var q = el("div", "q");
+          q.appendChild(el("label", null, "State of " + s.name + " (" + s.user_label + ")"));
+          var sel = document.createElement("select");
+          sel.id = c.id + "-state-" + s.name;
+          var blank = document.createElement("option");
+          blank.value = ""; blank.textContent = "Choose a state";
+          sel.appendChild(blank);
+          STATES.forEach(function (st) {
+            var o = document.createElement("option");
+            o.value = st; o.textContent = st;
+            sel.appendChild(o);
+          });
+          q.appendChild(sel);
+          var mark = el("span", "mark", "");
+          mark.id = c.id + "-mark-" + s.name;
+          q.appendChild(mark);
+          sec.appendChild(q);
+          selects[s.name] = sel;
+        });
+        var ql = el("div", "q");
+        ql.appendChild(el("label", null, "Where does the signal die? The localization:"));
+        var lsel = document.createElement("select");
+        lsel.id = c.id + "-localize";
+        var lb = document.createElement("option");
+        lb.value = ""; lb.textContent = "Choose the localization";
+        lsel.appendChild(lb);
+        c.path.segments.forEach(function (s) {
+          var o = document.createElement("option");
+          o.value = s.name; o.textContent = s.name + " (" + s.user_label + ")";
+          lsel.appendChild(o);
+        });
+        var onl = document.createElement("option");
+        onl.value = "__none__"; onl.textContent = "No segment: every graded segment is standing";
+        lsel.appendChild(onl);
+        var oml = document.createElement("option");
+        oml.value = "__missing__"; oml.textContent = "It cannot be localized: no observation grades a segment of this path";
+        lsel.appendChild(oml);
+        ql.appendChild(lsel);
+        var lmark = el("span", "mark", "");
+        lmark.id = c.id + "-mark-localize";
+        ql.appendChild(lmark);
+        sec.appendChild(ql);
+        var csel = null;
+        if (c.classify_target) {
+          var qc = el("div", "q");
+          qc.appendChild(el("label", null, "Classify observation " + c.classify_target + ":"));
+          csel = document.createElement("select");
+          csel.id = c.id + "-classify";
+          var cb = document.createElement("option");
+          cb.value = ""; cb.textContent = "Choose a classification";
+          csel.appendChild(cb);
+          CLASSES.forEach(function (cl) {
+            var o = document.createElement("option");
+            o.value = cl; o.textContent = cl;
+            csel.appendChild(o);
+          });
+          qc.appendChild(csel);
+          var cmark = el("span", "mark", "");
+          cmark.id = c.id + "-mark-classify";
+          qc.appendChild(cmark);
+          sec.appendChild(qc);
+        }
+        var btn = el("button", "btn-primary", "Check the derivation");
+        btn.type = "button";
+        sec.appendChild(btn);
+        var verdict = el("p", "verdict", "");
+        verdict.id = c.id + "-verdict";
+        sec.appendChild(verdict);
+        var results = el("div", "", "");
+        results.id = c.id + "-results";
+        sec.appendChild(results);
+        btn.addEventListener("click", function () { checkCase(c, selects, lsel, csel, verdict, results); });
+        return sec;
+      }
+
+      function checkCase(c, selects, lsel, csel, verdict, results) {
+        var states = derive(c.path, c.observations);
+        var loc = localize(c.path, c.observations);
+        var wrong = 0, total = 0;
+        c.path.segments.forEach(function (s) {
+          total++;
+          var got = selects[s.name].value, want = states[s.name].state;
+          var mark = document.getElementById(c.id + "-mark-" + s.name);
+          if (got === want) { mark.textContent = " agrees"; mark.className = "mark agree"; }
+          else { mark.textContent = " differs: the derivation gives " + want; mark.className = "mark differ"; wrong++; }
+        });
+        total++;
+        var wantLoc = loc.segment ? loc.segment : (loc.localizable ? "__none__" : "__missing__");
+        var lmark = document.getElementById(c.id + "-mark-localize");
+        if (lsel.value === wantLoc) { lmark.textContent = " agrees"; lmark.className = "mark agree"; }
+        else {
+          lmark.textContent = " differs: " + (loc.segment ? "the signal dies at " + loc.segment : (loc.localizable ? "no segment is degraded or lost" : "the loss cannot be localized from this record"));
+          lmark.className = "mark differ"; wrong++;
+        }
+        if (csel) {
+          total++;
+          var target = null;
+          c.observations.forEach(function (o) { if (o.obs_id === c.classify_target) target = o; });
+          var wantClass = classify(target, states[target.segment].state);
+          var cmark = document.getElementById(c.id + "-mark-classify");
+          if (csel.value === wantClass) { cmark.textContent = " agrees"; cmark.className = "mark agree"; }
+          else { cmark.textContent = " differs: the classification is " + wantClass; cmark.className = "mark differ"; wrong++; }
+        }
+        if (wrong === 0) { verdict.textContent = "Every answer agrees with the derivation."; verdict.className = "verdict agree"; }
+        else { verdict.textContent = wrong + " of " + total + " answers differ from the derivation. The derived record stands below."; verdict.className = "verdict differ"; }
+        results.innerHTML = "";
+        var table = document.createElement("table");
+        var head = document.createElement("tr");
+        ["Segment", "State", "Governing evidence", "Governing observation"].forEach(function (h) {
+          head.appendChild(el("th", null, h));
+        });
+        table.appendChild(head);
+        c.path.segments.forEach(function (s) {
+          var st = states[s.name], tr = document.createElement("tr");
+          tr.appendChild(el("td", null, s.name));
+          tr.appendChild(el("td", null, st.state));
+          tr.appendChild(el("td", null, st.evidence_class || "none"));
+          tr.appendChild(el("td", null, st.obs_id || "none"));
+          table.appendChild(tr);
+        });
+        results.appendChild(table);
+        userReport(c.path, c.observations).forEach(function (line) {
+          results.appendChild(el("p", null, line));
+        });
+      }
+
+      var holder = document.getElementById("cases");
+      CASES.forEach(function (c) { holder.appendChild(buildCase(c)); });
+    </script>
+<script>
+window.I18N_EXTRA = {
+ "mr": {
+  "strings": {
+   "Signal Bench — StegLearn": "Signal Bench — StegLearn",
+   "Signal Bench": "Signal Bench",
+   "A StegVerse lesson, from the StegVerse record. This bench works entirely on your device; nothing you enter is uploaded, and nothing is kept.": "Ek StegVerse paath, StegVerse record madhun. He bench purnpane tumchya device var kaam karte; tumhi taklele kahich upload hot nahi, ani kahich thevle jaat nahi.",
+   "Three paths stand below, each with the observations its record carries. Your work is the protocol's own work: derive every segment's state, localize the failure to the first segment where the signal died, and classify one observation. The page checks your answers against the reference derivation rules, the same rules the StegNeuro module runs, implemented here in the page. It does not grade your words. It grades the derivation, which is the part that can be graded.": "Khali teen marg ubhe ahet, pratyekasobat tyachya record ne vahileli observation. Tumche kaam protocol che swata chech kaam ahe: pratyek segment chi state kadha, signal jithe pratham mela tya pahilya segment paryant apayashache sthan nishchit kara, ani eka observation che vargikaran kara. Page tumchi uttare reference derivation niyamanviruddha tapaste, tech niyam je StegNeuro module chalavte, ithe page madhe amalat aanlele. Te tumchya shabdana grade karat nahi. Te derivation la grade karte, jo bhag grade karata yeto toch.",
+   "The rules of the derivation": "Derivation che niyam",
+   "Evidence classes rank, strongest first: REPLAY, then RECEIPT_PAIR, then CLOSE_RECORD, then PROBE. A weaker class never overrides a stronger class's grade of the same segment. Within the strongest class present, the worst signal governs.": "Purava varg kramane, sarvat majboot pratham: REPLAY, mag RECEIPT_PAIR, mag CLOSE_RECORD, mag PROBE. Ekach segment chya grade var kamkuvat varg majboot vargachya grade la kadhich override karat nahi. Upasthit asalelya sarvat majboot vargat, sarvat white signal niyantran karte.",
+   "Each segment derives one of five states: STANDING, DEGRADED, LOSS, UNOBSERVED (no observation grades it), or SHADOWED (the signal died upstream, so its own state cannot be graded from this path's traffic). A segment downstream of a LOSS derives SHADOWED unless an observation grades the segment itself. Localization names the first segment, in path order, whose state is DEGRADED or LOSS. Where a loss is evidenced but no observation grades any segment of the path, the loss cannot be localized: the result names the missing observation instead.": "Pratyek segment paach state paiki ek derive karte: STANDING, DEGRADED, LOSS, UNOBSERVED (konatehi observation tiche grade karat nahi), kiwa SHADOWED (signal varchya bajula mela, tyamule ya margachya traffic varun tichi swatachi state grade karata yet nahi). LOSS chya khalchya bajucha segment SHADOWED derive karte, joparyant ek observation swata tya segment la grade karat nahi. Localization margachya kramane pahilya segment che nav sangte jichi state DEGRADED kiwa LOSS ahe. Jithe loss cha purava ahe pan margachya konatyahi segment la konatehi observation grade karat nahi, tithe loss che sthan nishchit karata yet nahi: nikal tyaeivaji haravalelya observation che nav sangto.",
+   "Classification: an observation carrying a named artifact shape, or a non-standing report that does not survive derivation because a stronger class graded its segment STANDING, is a TOPOLOGY_ARTIFACT. A non-standing observation that survives derivation is a PHYSICAL_PATH failure. Anything else is UNDETERMINED.": "Vargikaran: nav dilela artifact aakar vahenari observation, kiwa derivation tikat nahi ashi non-standing report karan majboot vargane tichya segment la STANDING grade kele, ti TOPOLOGY_ARTIFACT ahe. Derivation madhe tiknari non-standing observation hi PHYSICAL_PATH apayash ahe. Dusre kahihi UNDETERMINED ahe.",
+   "The exercise": "Sarav",
+   "Work Case 1. Notice which observation the precedence rule sets aside, and what the segment it accused derives instead.": "Work Case 1 kara. Lakshat ghya precedence niyam konati observation bajula thevto, ani tyane aarop kelela segment tyaeivaji kay derive karte.",
+   "Work Case 2. Notice which segments the record is merely silent about, and which it marks shadowed, and why the last segment stands anyway.": "Work Case 2 kara. Lakshat ghya record konatya segment baddal fakt gappa ahe, ani konatyana shadowed mhanun chinhankit karte, ani shevatcha segment tarihi ka ubha rahato.",
+   "Work Case 3. Notice what the honest answer is when the record cannot localize a loss, and what would have to be recorded to cure it.": "Work Case 3 kara. Lakshat ghya jevha record loss che sthan nishchit karu shakat nahi tevha pramanik uttar kay ahe, ani te bare karnyasathi kay record karave lagel.",
+   "What it proves, and what it does not prove": "Te kay siddha karta, ani kay siddha karat nahi",
+   "What it proves: the derivation is mechanical. Given the same path and the same observations, the rules produce the same states, the same localization, and the same classification, in this page as in the reference implementation, which is what makes a diagnosis checkable by a stranger. What it does not prove: that the observations fed to it are complete. The bench hands you a closed record; the live protocol derives over whatever the corpus holds, and says UNOBSERVED where the record is silent.": "Te kay siddha karta: derivation yantrik ahe. Tech marg ani tich observation dilee, tar niyam tich state, tech sthan-nishchiti, ani tech vargikaran nirman kartat, ya page madhe jase reference implementation madhe, jyamule diagnosis anolakhi vyaktila tapasta yete. Te kay siddha karat nahi: tyala dileli observation purna ahet. Bench tumhala band record dete; live protocol corpus kadey je kahihi ahe tyavar derive karte, ani record gappa asal tithe UNOBSERVED sangte.",
+   "Back to StegNeuro": "StegNeuro kade parat",
+   "Return to the table of contents": "Anukramanikekade parat ja"
+  },
+  "patterns": []
+ },
+ "es": {
+  "strings": {
+   "Signal Bench — StegLearn": "El banco de señales — StegLearn",
+   "Signal Bench": "El banco de señales",
+   "A StegVerse lesson, from the StegVerse record. This bench works entirely on your device; nothing you enter is uploaded, and nothing is kept.": "Una lección de StegVerse, tomada del registro de StegVerse. Este banco funciona enteramente en tu dispositivo; nada de lo que introduces se sube, y nada se guarda.",
+   "Three paths stand below, each with the observations its record carries. Your work is the protocol's own work: derive every segment's state, localize the failure to the first segment where the signal died, and classify one observation. The page checks your answers against the reference derivation rules, the same rules the StegNeuro module runs, implemented here in the page. It does not grade your words. It grades the derivation, which is the part that can be graded.": "Tres caminos están abajo, cada uno con las observaciones que su registro lleva. Tu trabajo es el trabajo propio del protocolo: derivar el estado de cada segmento, localizar el fallo en el primer segmento donde murió la señal, y clasificar una observación. La página comprueba tus respuestas contra las reglas de derivación de referencia, las mismas reglas que ejecuta el módulo StegNeuro, implementadas aquí en la página. No califica tus palabras. Califica la derivación, que es la parte que puede ser calificada.",
+   "The rules of the derivation": "Las reglas de la derivación",
+   "Evidence classes rank, strongest first: REPLAY, then RECEIPT_PAIR, then CLOSE_RECORD, then PROBE. A weaker class never overrides a stronger class's grade of the same segment. Within the strongest class present, the worst signal governs.": "Las clases de evidencia se ordenan, la más fuerte primero: REPLAY, luego RECEIPT_PAIR, luego CLOSE_RECORD, luego PROBE. Una clase más débil nunca anula el grado de una clase más fuerte sobre el mismo segmento. Dentro de la clase más fuerte presente, gobierna la peor señal.",
+   "Each segment derives one of five states: STANDING, DEGRADED, LOSS, UNOBSERVED (no observation grades it), or SHADOWED (the signal died upstream, so its own state cannot be graded from this path's traffic). A segment downstream of a LOSS derives SHADOWED unless an observation grades the segment itself. Localization names the first segment, in path order, whose state is DEGRADED or LOSS. Where a loss is evidenced but no observation grades any segment of the path, the loss cannot be localized: the result names the missing observation instead.": "Cada segmento deriva uno de cinco estados: STANDING, DEGRADED, LOSS, UNOBSERVED (ninguna observación lo califica), o SHADOWED (la señal murió aguas arriba, así que su propio estado no puede calificarse desde el tráfico de este camino). Un segmento aguas abajo de un LOSS deriva SHADOWED a menos que una observación califique el segmento mismo. La localización nombra el primer segmento, en orden del camino, cuyo estado es DEGRADED o LOSS. Donde una pérdida está evidenciada pero ninguna observación califica ningún segmento del camino, la pérdida no puede localizarse: el resultado nombra en su lugar la observación que falta.",
+   "Classification: an observation carrying a named artifact shape, or a non-standing report that does not survive derivation because a stronger class graded its segment STANDING, is a TOPOLOGY_ARTIFACT. A non-standing observation that survives derivation is a PHYSICAL_PATH failure. Anything else is UNDETERMINED.": "Clasificación: una observación que lleva una forma de artefacto nombrada, o un informe no standing que no sobrevive a la derivación porque una clase más fuerte calificó su segmento STANDING, es un TOPOLOGY_ARTIFACT. Una observación no standing que sobrevive a la derivación es un fallo PHYSICAL_PATH. Cualquier otra cosa es UNDETERMINED.",
+   "The exercise": "El ejercicio",
+   "Work Case 1. Notice which observation the precedence rule sets aside, and what the segment it accused derives instead.": "Trabaja el Caso 1. Nota qué observación deja de lado la regla de precedencia, y qué deriva en su lugar el segmento al que acusó.",
+   "Work Case 2. Notice which segments the record is merely silent about, and which it marks shadowed, and why the last segment stands anyway.": "Trabaja el Caso 2. Nota sobre qué segmentos el registro simplemente guarda silencio, y cuáles marca como shadowed, y por qué el último segmento se mantiene de todos modos.",
+   "Work Case 3. Notice what the honest answer is when the record cannot localize a loss, and what would have to be recorded to cure it.": "Trabaja el Caso 3. Nota cuál es la respuesta honesta cuando el registro no puede localizar una pérdida, y qué tendría que registrarse para curarla.",
+   "What it proves, and what it does not prove": "Lo que prueba, y lo que no prueba",
+   "What it proves: the derivation is mechanical. Given the same path and the same observations, the rules produce the same states, the same localization, and the same classification, in this page as in the reference implementation, which is what makes a diagnosis checkable by a stranger. What it does not prove: that the observations fed to it are complete. The bench hands you a closed record; the live protocol derives over whatever the corpus holds, and says UNOBSERVED where the record is silent.": "Lo que prueba: la derivación es mecánica. Dados el mismo camino y las mismas observaciones, las reglas producen los mismos estados, la misma localización y la misma clasificación, en esta página como en la implementación de referencia, que es lo que hace que un diagnóstico sea comprobable por un extraño. Lo que no prueba: que las observaciones que se le dan sean completas. El banco te entrega un registro cerrado; el protocolo en vivo deriva sobre lo que sea que el corpus contenga, y dice UNOBSERVED donde el registro guarda silencio.",
+   "Back to StegNeuro": "Volver a StegNeuro",
+   "Return to the table of contents": "Volver al índice"
+  },
+  "patterns": []
+ },
+ "fr": {
+  "strings": {
+   "Signal Bench — StegLearn": "Le banc de signaux — StegLearn",
+   "Signal Bench": "Le banc de signaux",
+   "A StegVerse lesson, from the StegVerse record. This bench works entirely on your device; nothing you enter is uploaded, and nothing is kept.": "Une leçon StegVerse, tirée du registre StegVerse. Ce banc fonctionne entièrement sur votre appareil ; rien de ce que vous saisissez n'est envoyé, et rien n'est conservé.",
+   "Three paths stand below, each with the observations its record carries. Your work is the protocol's own work: derive every segment's state, localize the failure to the first segment where the signal died, and classify one observation. The page checks your answers against the reference derivation rules, the same rules the StegNeuro module runs, implemented here in the page. It does not grade your words. It grades the derivation, which is the part that can be graded.": "Trois chemins se tiennent ci-dessous, chacun avec les observations que son registre porte. Votre travail est le travail propre du protocole : dériver l'état de chaque segment, localiser l'échec au premier segment où le signal est mort, et classer une observation. La page vérifie vos réponses par rapport aux règles de dérivation de référence, les mêmes règles que le module StegNeuro exécute, mises en œuvre ici dans la page. Elle ne note pas vos mots. Elle note la dérivation, qui est la partie qui peut être notée.",
+   "The rules of the derivation": "Les règles de la dérivation",
+   "Evidence classes rank, strongest first: REPLAY, then RECEIPT_PAIR, then CLOSE_RECORD, then PROBE. A weaker class never overrides a stronger class's grade of the same segment. Within the strongest class present, the worst signal governs.": "Les classes de preuves se classent, la plus forte d'abord : REPLAY, puis RECEIPT_PAIR, puis CLOSE_RECORD, puis PROBE. Une classe plus faible ne l'emporte jamais sur le grade d'une classe plus forte sur le même segment. Au sein de la classe la plus forte présente, le pire signal gouverne.",
+   "Each segment derives one of five states: STANDING, DEGRADED, LOSS, UNOBSERVED (no observation grades it), or SHADOWED (the signal died upstream, so its own state cannot be graded from this path's traffic). A segment downstream of a LOSS derives SHADOWED unless an observation grades the segment itself. Localization names the first segment, in path order, whose state is DEGRADED or LOSS. Where a loss is evidenced but no observation grades any segment of the path, the loss cannot be localized: the result names the missing observation instead.": "Chaque segment dérive l'un de cinq états : STANDING, DEGRADED, LOSS, UNOBSERVED (aucune observation ne le note), ou SHADOWED (le signal est mort en amont, donc son propre état ne peut pas être noté à partir du trafic de ce chemin). Un segment en aval d'un LOSS dérive SHADOWED sauf si une observation note le segment lui-même. La localisation nomme le premier segment, dans l'ordre du chemin, dont l'état est DEGRADED ou LOSS. Là où une perte est attestée mais où aucune observation ne note aucun segment du chemin, la perte ne peut pas être localisée : le résultat nomme à la place l'observation manquante.",
+   "Classification: an observation carrying a named artifact shape, or a non-standing report that does not survive derivation because a stronger class graded its segment STANDING, is a TOPOLOGY_ARTIFACT. A non-standing observation that survives derivation is a PHYSICAL_PATH failure. Anything else is UNDETERMINED.": "Classification : une observation portant une forme d'artefact nommée, ou un rapport non standing qui ne survit pas à la dérivation parce qu'une classe plus forte a noté son segment STANDING, est un TOPOLOGY_ARTIFACT. Une observation non standing qui survit à la dérivation est un échec PHYSICAL_PATH. Tout le reste est UNDETERMINED.",
+   "The exercise": "L’exercice",
+   "Work Case 1. Notice which observation the precedence rule sets aside, and what the segment it accused derives instead.": "Travaillez le Cas 1. Notez quelle observation la règle de précédence met de côté, et ce que le segment qu'elle accusait dérive à la place.",
+   "Work Case 2. Notice which segments the record is merely silent about, and which it marks shadowed, and why the last segment stands anyway.": "Travaillez le Cas 2. Notez sur quels segments le registre garde simplement le silence, et lesquels il marque comme shadowed, et pourquoi le dernier segment tient quand même.",
+   "Work Case 3. Notice what the honest answer is when the record cannot localize a loss, and what would have to be recorded to cure it.": "Travaillez le Cas 3. Notez quelle est la réponse honnête lorsque le registre ne peut pas localiser une perte, et ce qu'il faudrait enregistrer pour la guérir.",
+   "What it proves, and what it does not prove": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "What it proves: the derivation is mechanical. Given the same path and the same observations, the rules produce the same states, the same localization, and the same classification, in this page as in the reference implementation, which is what makes a diagnosis checkable by a stranger. What it does not prove: that the observations fed to it are complete. The bench hands you a closed record; the live protocol derives over whatever the corpus holds, and says UNOBSERVED where the record is silent.": "Ce qu'elle prouve : la dérivation est mécanique. Étant donnés le même chemin et les mêmes observations, les règles produisent les mêmes états, la même localisation et la même classification, dans cette page comme dans l'implémentation de référence, ce qui rend un diagnostic vérifiable par un étranger. Ce qu'elle ne prouve pas : que les observations qui lui sont données soient complètes. Le banc vous remet un registre fermé ; le protocole en direct dérive sur tout ce que le corpus contient, et dit UNOBSERVED là où le registre garde le silence.",
+   "Back to StegNeuro": "Retour à StegNeuro",
+   "Return to the table of contents": "Retourner à la table des matières"
+  },
+  "patterns": []
+ },
+ "it": {
+  "strings": {
+   "Signal Bench — StegLearn": "Il banco dei segnali — StegLearn",
+   "Signal Bench": "Il banco dei segnali",
+   "A StegVerse lesson, from the StegVerse record. This bench works entirely on your device; nothing you enter is uploaded, and nothing is kept.": "Una lezione StegVerse, dal registro StegVerse. Questo banco funziona interamente sul tuo dispositivo; niente di ciò che inserisci viene caricato, e niente viene conservato.",
+   "Three paths stand below, each with the observations its record carries. Your work is the protocol's own work: derive every segment's state, localize the failure to the first segment where the signal died, and classify one observation. The page checks your answers against the reference derivation rules, the same rules the StegNeuro module runs, implemented here in the page. It does not grade your words. It grades the derivation, which is the part that can be graded.": "Tre percorsi stanno sotto, ciascuno con le osservazioni che il suo record porta. Il tuo lavoro è il lavoro proprio del protocollo: derivare lo stato di ogni segmento, localizzare il fallimento al primo segmento in cui il segnale è morto, e classificare un'osservazione. La pagina controlla le tue risposte rispetto alle regole di derivazione di riferimento, le stesse regole che il modulo StegNeuro esegue, implementate qui nella pagina. Non valuta le tue parole. Valuta la derivazione, che è la parte che può essere valutata.",
+   "The rules of the derivation": "Le regole della derivazione",
+   "Evidence classes rank, strongest first: REPLAY, then RECEIPT_PAIR, then CLOSE_RECORD, then PROBE. A weaker class never overrides a stronger class's grade of the same segment. Within the strongest class present, the worst signal governs.": "Le classi di evidenza si ordinano, la più forte per prima: REPLAY, poi RECEIPT_PAIR, poi CLOSE_RECORD, poi PROBE. Una classe più debole non prevale mai sul grado di una classe più forte dello stesso segmento. All'interno della classe più forte presente, governa il segnale peggiore.",
+   "Each segment derives one of five states: STANDING, DEGRADED, LOSS, UNOBSERVED (no observation grades it), or SHADOWED (the signal died upstream, so its own state cannot be graded from this path's traffic). A segment downstream of a LOSS derives SHADOWED unless an observation grades the segment itself. Localization names the first segment, in path order, whose state is DEGRADED or LOSS. Where a loss is evidenced but no observation grades any segment of the path, the loss cannot be localized: the result names the missing observation instead.": "Ogni segmento deriva uno di cinque stati: STANDING, DEGRADED, LOSS, UNOBSERVED (nessuna osservazione lo valuta), o SHADOWED (il segnale è morto a monte, quindi il suo stesso stato non può essere valutato dal traffico di questo percorso). Un segmento a valle di un LOSS deriva SHADOWED a meno che un'osservazione valuti il segmento stesso. La localizzazione nomina il primo segmento, in ordine di percorso, il cui stato è DEGRADED o LOSS. Dove una perdita è evidenziata ma nessuna osservazione valuta alcun segmento del percorso, la perdita non può essere localizzata: il risultato nomina invece l'osservazione mancante.",
+   "Classification: an observation carrying a named artifact shape, or a non-standing report that does not survive derivation because a stronger class graded its segment STANDING, is a TOPOLOGY_ARTIFACT. A non-standing observation that survives derivation is a PHYSICAL_PATH failure. Anything else is UNDETERMINED.": "Classificazione: un'osservazione che porta una forma di artefatto nominata, o un rapporto non standing che non sopravvive alla derivazione perché una classe più forte ha valutato il suo segmento STANDING, è un TOPOLOGY_ARTIFACT. Un'osservazione non standing che sopravvive alla derivazione è un fallimento PHYSICAL_PATH. Qualsiasi altra cosa è UNDETERMINED.",
+   "The exercise": "L’esercizio",
+   "Work Case 1. Notice which observation the precedence rule sets aside, and what the segment it accused derives instead.": "Lavora sul Caso 1. Nota quale osservazione la regola di precedenza mette da parte, e cosa deriva invece il segmento che essa accusava.",
+   "Work Case 2. Notice which segments the record is merely silent about, and which it marks shadowed, and why the last segment stands anyway.": "Lavora sul Caso 2. Nota su quali segmenti il record semplicemente tace, e quali marca come shadowed, e perché l'ultimo segmento sta comunque.",
+   "Work Case 3. Notice what the honest answer is when the record cannot localize a loss, and what would have to be recorded to cure it.": "Lavora sul Caso 3. Nota qual è la risposta onesta quando il record non può localizzare una perdita, e cosa dovrebbe essere registrato per curarla.",
+   "What it proves, and what it does not prove": "Cosa prova, e cosa non prova",
+   "What it proves: the derivation is mechanical. Given the same path and the same observations, the rules produce the same states, the same localization, and the same classification, in this page as in the reference implementation, which is what makes a diagnosis checkable by a stranger. What it does not prove: that the observations fed to it are complete. The bench hands you a closed record; the live protocol derives over whatever the corpus holds, and says UNOBSERVED where the record is silent.": "Cosa prova: la derivazione è meccanica. Dati lo stesso percorso e le stesse osservazioni, le regole producono gli stessi stati, la stessa localizzazione e la stessa classificazione, in questa pagina come nell'implementazione di riferimento, che è ciò che rende una diagnosi verificabile da un estraneo. Cosa non prova: che le osservazioni che le vengono date siano complete. Il banco ti consegna un record chiuso; il protocollo dal vivo deriva su qualsiasi cosa il corpus contenga, e dice UNOBSERVED dove il record tace.",
+   "Back to StegNeuro": "Torna a StegNeuro",
+   "Return to the table of contents": "Torna all'indice"
+  },
+  "patterns": []
+ },
+ "nl": {
+  "strings": {
+   "Signal Bench — StegLearn": "De signaalbank — StegLearn",
+   "Signal Bench": "De signaalbank",
+   "A StegVerse lesson, from the StegVerse record. This bench works entirely on your device; nothing you enter is uploaded, and nothing is kept.": "Een StegVerse-les, uit het StegVerse-record. Deze bank werkt geheel op je apparaat; niets van wat je invoert wordt geüpload, en niets wordt bewaard.",
+   "Three paths stand below, each with the observations its record carries. Your work is the protocol's own work: derive every segment's state, localize the failure to the first segment where the signal died, and classify one observation. The page checks your answers against the reference derivation rules, the same rules the StegNeuro module runs, implemented here in the page. It does not grade your words. It grades the derivation, which is the part that can be graded.": "Drie paden staan hieronder, elk met de waarnemingen die zijn record draagt. Je werk is het eigen werk van het protocol: leid de staat van elk segment af, lokaliseer de mislukking bij het eerste segment waar het signaal stierf, en classificeer één waarneming. De pagina controleert je antwoorden tegen de referentie-afleidingsregels, dezelfde regels die de StegNeuro-module draait, hier in de pagina geïmplementeerd. Zij beoordeelt je woorden niet. Zij beoordeelt de afleiding, wat het deel is dat beoordeeld kan worden.",
+   "The rules of the derivation": "De regels van de afleiding",
+   "Evidence classes rank, strongest first: REPLAY, then RECEIPT_PAIR, then CLOSE_RECORD, then PROBE. A weaker class never overrides a stronger class's grade of the same segment. Within the strongest class present, the worst signal governs.": "Bewijsklassen rangschikken, sterkste eerst: REPLAY, dan RECEIPT_PAIR, dan CLOSE_RECORD, dan PROBE. Een zwakkere klasse overschrijft nooit de graad van een sterkere klasse van hetzelfde segment. Binnen de sterkste aanwezige klasse regeert het slechtste signaal.",
+   "Each segment derives one of five states: STANDING, DEGRADED, LOSS, UNOBSERVED (no observation grades it), or SHADOWED (the signal died upstream, so its own state cannot be graded from this path's traffic). A segment downstream of a LOSS derives SHADOWED unless an observation grades the segment itself. Localization names the first segment, in path order, whose state is DEGRADED or LOSS. Where a loss is evidenced but no observation grades any segment of the path, the loss cannot be localized: the result names the missing observation instead.": "Elk segment leidt één van vijf staten af: STANDING, DEGRADED, LOSS, UNOBSERVED (geen waarneming beoordeelt het), of SHADOWED (het signaal stierf stroomopwaarts, zodat zijn eigen staat niet kan worden beoordeeld uit het verkeer van dit pad). Een segment stroomafwaarts van een LOSS leidt SHADOWED af, tenzij een waarneming het segment zelf beoordeelt. Lokalisatie benoemt het eerste segment, in padvolgorde, waarvan de staat DEGRADED of LOSS is. Waar een verlies is aangetoond maar geen waarneming enig segment van het pad beoordeelt, kan het verlies niet worden gelokaliseerd: het resultaat benoemt in plaats daarvan de ontbrekende waarneming.",
+   "Classification: an observation carrying a named artifact shape, or a non-standing report that does not survive derivation because a stronger class graded its segment STANDING, is a TOPOLOGY_ARTIFACT. A non-standing observation that survives derivation is a PHYSICAL_PATH failure. Anything else is UNDETERMINED.": "Classificatie: een waarneming die een benoemde artefactvorm draagt, of een niet-standing rapport dat de afleiding niet overleeft omdat een sterkere klasse zijn segment STANDING beoordeelde, is een TOPOLOGY_ARTIFACT. Een niet-standing waarneming die de afleiding overleeft is een PHYSICAL_PATH-mislukking. Al het andere is UNDETERMINED.",
+   "The exercise": "De oefening",
+   "Work Case 1. Notice which observation the precedence rule sets aside, and what the segment it accused derives instead.": "Werk Casus 1. Merk op welke waarneming de voorrangsregel opzij zet, en wat het segment dat zij beschuldigde in plaats daarvan afleidt.",
+   "Work Case 2. Notice which segments the record is merely silent about, and which it marks shadowed, and why the last segment stands anyway.": "Werk Casus 2. Merk op over welke segmenten het record slechts zwijgt, en welke het als shadowed markeert, en waarom het laatste segment toch staat.",
+   "Work Case 3. Notice what the honest answer is when the record cannot localize a loss, and what would have to be recorded to cure it.": "Werk Casus 3. Merk op wat het eerlijke antwoord is wanneer het record een verlies niet kan lokaliseren, en wat er geregistreerd zou moeten worden om het te helen.",
+   "What it proves, and what it does not prove": "Wat het bewijst, en wat het niet bewijst",
+   "What it proves: the derivation is mechanical. Given the same path and the same observations, the rules produce the same states, the same localization, and the same classification, in this page as in the reference implementation, which is what makes a diagnosis checkable by a stranger. What it does not prove: that the observations fed to it are complete. The bench hands you a closed record; the live protocol derives over whatever the corpus holds, and says UNOBSERVED where the record is silent.": "Wat het bewijst: de afleiding is mechanisch. Gegeven hetzelfde pad en dezelfde waarnemingen produceren de regels dezelfde staten, dezelfde lokalisatie en dezelfde classificatie, in deze pagina als in de referentie-implementatie, wat een diagnose controleerbaar maakt door een vreemde. Wat het niet bewijst: dat de waarnemingen die eraan worden gegeven volledig zijn. De bank overhandigt je een gesloten record; het live protocol leidt af over wat het corpus ook bevat, en zegt UNOBSERVED waar het record zwijgt.",
+   "Back to StegNeuro": "Terug naar StegNeuro",
+   "Return to the table of contents": "Terug naar de inhoudsopgave"
+  },
+  "patterns": []
+ },
+ "ja": {
+  "strings": {
+   "Signal Bench — StegLearn": "信号ベンチ — StegLearn",
+   "Signal Bench": "信号ベンチ",
+   "A StegVerse lesson, from the StegVerse record. This bench works entirely on your device; nothing you enter is uploaded, and nothing is kept.": "StegVerseの記録から生まれた、StegVerseのレッスン。このベンチは完全にあなたの端末で動作します。入力したものは何もアップロードされず、何も保持されません。",
+   "Three paths stand below, each with the observations its record carries. Your work is the protocol's own work: derive every segment's state, localize the failure to the first segment where the signal died, and classify one observation. The page checks your answers against the reference derivation rules, the same rules the StegNeuro module runs, implemented here in the page. It does not grade your words. It grades the derivation, which is the part that can be graded.": "下に三つの経路があり、それぞれにその記録が持つ観測が伴います。あなたの作業はプロトコル自身の作業です。各セグメントの状態を導出し、信号が死んだ最初のセグメントまで失敗を局所化し、一つの観測を分類することです。ページは、参照導出規則に対してあなたの答えを照合します。それはStegNeuroモジュールが実行するのと同じ規則であり、ここではページに実装されています。あなたの言葉をグレード付けするのではありません。グレード付けできる部分である導出をグレード付けします。",
+   "The rules of the derivation": "導出の規則",
+   "Evidence classes rank, strongest first: REPLAY, then RECEIPT_PAIR, then CLOSE_RECORD, then PROBE. A weaker class never overrides a stronger class's grade of the same segment. Within the strongest class present, the worst signal governs.": "証拠クラスは強い順に並びます。REPLAY、次に RECEIPT_PAIR、次に CLOSE_RECORD、次に PROBE です。弱いクラスが、同じセグメントに対する強いクラスのグレードを覆すことは決してありません。存在する最強のクラスの中では、最悪の信号が支配します。",
+   "Each segment derives one of five states: STANDING, DEGRADED, LOSS, UNOBSERVED (no observation grades it), or SHADOWED (the signal died upstream, so its own state cannot be graded from this path's traffic). A segment downstream of a LOSS derives SHADOWED unless an observation grades the segment itself. Localization names the first segment, in path order, whose state is DEGRADED or LOSS. Where a loss is evidenced but no observation grades any segment of the path, the loss cannot be localized: the result names the missing observation instead.": "各セグメントは五つの状態のうち一つを導出します。STANDING、DEGRADED、LOSS、UNOBSERVED（どの観測もそれをグレード付けしません）、または SHADOWED（信号が上流で死んだため、この経路のトラフィックからはその状態をグレード付けできません）です。LOSS の下流のセグメントは、観測がそのセグメント自体をグレード付けしない限り、SHADOWED を導出します。局所化は、状態が DEGRADED または LOSS である、経路順で最初のセグメントを名指します。損失が証拠付けられているのに、経路のどのセグメントも観測がグレード付けしない場合、その損失は局所化できません。結果は代わりに、欠けている観測を名指します。",
+   "Classification: an observation carrying a named artifact shape, or a non-standing report that does not survive derivation because a stronger class graded its segment STANDING, is a TOPOLOGY_ARTIFACT. A non-standing observation that survives derivation is a PHYSICAL_PATH failure. Anything else is UNDETERMINED.": "分類。名前付きアーティファクト形状を持つ観測、またはより強いクラスがそのセグメントを STANDING とグレード付けしたために導出を生き残らない非standing報告は、TOPOLOGY_ARTIFACT です。導出を生き残る非standing観測は PHYSICAL_PATH の失敗です。それ以外はすべて UNDETERMINED です。",
+   "The exercise": "練習問題",
+   "Work Case 1. Notice which observation the precedence rule sets aside, and what the segment it accused derives instead.": "ワークケース1に取り組んでください。優先規則がどの観測を脇に置くか、そしてそれが非難したセグメントが代わりに何を導出するかに注目してください。",
+   "Work Case 2. Notice which segments the record is merely silent about, and which it marks shadowed, and why the last segment stands anyway.": "ワークケース2に取り組んでください。記録が単に沈黙しているセグメントと、shadowedと印付けているセグメント、そして最後のセグメントがそれでも立つ理由に注目してください。",
+   "Work Case 3. Notice what the honest answer is when the record cannot localize a loss, and what would have to be recorded to cure it.": "ワークケース3に取り組んでください。記録が損失を局所化できないときの正直な答えが何か、そしてそれを治すために何を記録しなければならないかに注目してください。",
+   "What it proves, and what it does not prove": "何を証明し、何を証明しないか",
+   "What it proves: the derivation is mechanical. Given the same path and the same observations, the rules produce the same states, the same localization, and the same classification, in this page as in the reference implementation, which is what makes a diagnosis checkable by a stranger. What it does not prove: that the observations fed to it are complete. The bench hands you a closed record; the live protocol derives over whatever the corpus holds, and says UNOBSERVED where the record is silent.": "何を証明するか。導出は機械的です。同じ経路と同じ観測が与えられれば、規則は同じ状態、同じ局所化、同じ分類を生みます。このページでも参照実装でも同様であり、それが診断を見知らぬ人にも検証可能にします。何を証明しないか。それに与えられた観測が完全であることは証明しません。ベンチは閉じた記録をあなたに渡します。ライブプロトコルはコーパスが持つものが何であれその上で導出し、記録が沈黙している箇所では UNOBSERVED と言います。",
+   "Back to StegNeuro": "StegNeuroに戻る",
+   "Return to the table of contents": "目次に戻る"
+  },
+  "patterns": []
+ }
+};
+</script>
+<script src="/i18n.js?v=5"></script>
+<script src="/kv-build.js?v=1"></script>
+</body>
+</html>

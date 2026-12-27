@@ -1,0 +1,250 @@
+{
+ "page": "stegneuro",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "StegNeuro — StegLearn",
+   "mr": "StegNeuro — StegLearn",
+   "es": "StegNeuro — StegLearn",
+   "fr": "StegNeuro — StegLearn",
+   "it": "StegNeuro — StegLearn",
+   "nl": "StegNeuro — StegLearn",
+   "ja": "StegNeuro — StegLearn"
+  },
+  {
+   "en": "StegNeuro",
+   "mr": "StegNeuro",
+   "es": "StegNeuro",
+   "fr": "StegNeuro",
+   "it": "StegNeuro",
+   "nl": "StegNeuro",
+   "ja": "StegNeuro"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "StegNeuro is how the ecosystem knows where its own signals die. It correlates signal degradation and signal loss to nodes, physical and ephemeral, so a failure is localized to the segment where the signal died instead of presenting as the far end not performing. Work downstream of a loss is marked as shadowed, visible without being graded against the lane that performed it.",
+   "mr": "StegNeuro mhanje ecosystem la kase samajte ki tyache swatacha signals kuthe martat. Te signal degradation ani signal loss la nodes shi sambandhit karte, physical ani ephemeral, jenekarun apayash tya segment madhe sthanik hote jithe signal mela, he durcha tok kamgiri karat nahi ase disnyaivaji. Loss chya pudhe downstream aslele kam shadowed mhanun chinhankit kele jate, jya lane ne te kele tya lane viruddha grade na deta te disel ase.",
+   "es": "StegNeuro es la forma en que el ecosistema sabe dónde mueren sus propias señales. Correlaciona la degradación de la señal y la pérdida de la señal con los nodos, físicos y efímeros, de modo que un fallo se localiza en el segmento donde murió la señal en lugar de presentarse como que el extremo lejano no está rindiendo. El trabajo posterior a una pérdida se marca como shadowed, visible sin ser calificado en contra de la lane que lo realizó.",
+   "fr": "StegNeuro est la manière dont l'écosystème sait où ses propres signaux meurent. Il corrèle la dégradation du signal et la perte du signal aux nœuds, physiques et éphémères, de sorte qu'une défaillance est localisée dans le segment où le signal est mort au lieu de se présenter comme l'extrémité éloignée qui ne fonctionne pas. Le travail en aval d'une perte est marqué comme shadowed, visible sans être noté par rapport à la lane qui l'a réalisé.",
+   "it": "StegNeuro è il modo in cui l'ecosistema sa dove muoiono i suoi stessi segnali. Correla il degrado del segnale e la perdita del segnale ai nodi, fisici ed effimeri, in modo che un guasto sia localizzato nel segmento in cui è morto il segnale invece di presentarsi come l'estremità lontana che non funziona. Il lavoro a valle di una perdita è contrassegnato come shadowed, visibile senza essere valutato rispetto alla lane che lo ha eseguito.",
+   "nl": "StegNeuro is hoe het ecosysteem weet waar zijn eigen signalen sterven. Het correleert signaaldegradatie en signaalverlies aan knooppunten, fysiek en efemeer, zodat een storing wordt gelokaliseerd in het segment waar het signaal stierf in plaats van zich voor te doen als het verre uiteinde dat niet presteert. Werk stroomafwaarts van een verlies wordt gemarkeerd als shadowed, zichtbaar zonder te worden beoordeeld tegen de lane die het heeft uitgevoerd.",
+   "ja": "StegNeuroは、エコシステムが自らの信号がどこで死ぬかを知る方法です。信号の劣化と信号の喪失を、物理的および一時的なノードに関連付けることで、障害は、遠端が機能していないように見えるのではなく、信号が死んだセグメントに局在化されます。喪失の下流の作業はshadowedとしてマークされ、それを実行したレーンに対して評価されることなく可視となります。"
+  },
+  {
+   "en": "It does not poll. There is no daemon and no clock in it. Its ping is a derivation over the receipted record at query time, the state-transition shape of everything else in the ecosystem: a surface that exists when called cannot be down between calls.",
+   "mr": "Te poll karat nahi. Tyat daemon nahi ani ghadyal nahi. Tyacha ping mhanje query chya veli pavati asalelya record var keleli vyutpatti, ecosystem madhil saglya itar goshtincha state-transition aakar: je surface bolavlyavar astitvat yete te bolavnyanchya darmyan band asu shakat nahi.",
+   "es": "No hace polling. No hay ningún demonio ni ningún reloj en él. Su ping es una derivación sobre el registro con recibos en el momento de la consulta, la forma de transición de estado de todo lo demás en el ecosistema: una superficie que existe cuando se la llama no puede estar caída entre llamadas.",
+   "fr": "Il ne fait pas de polling. Il n'y a ni démon ni horloge en lui. Son ping est une dérivation sur le registre muni de reçus au moment de la requête, la forme de transition d'état de tout le reste dans l'écosystème : une surface qui existe lorsqu'elle est appelée ne peut pas être hors service entre les appels.",
+   "it": "Non fa polling. Non c'è nessun demone e nessun orologio in esso. Il suo ping è una derivazione sul registro con ricevute al momento della richiesta, la forma di transizione di stato di tutto il resto nell'ecosistema: una superficie che esiste quando viene chiamata non può essere inattiva tra una chiamata e l'altra.",
+   "nl": "Het pollt niet. Er zit geen daemon en geen klok in. Zijn ping is een afleiding over het record met ontvangstbewijzen op het moment van de vraag, de toestandsovergangsvorm van al het andere in het ecosysteem: een oppervlak dat bestaat wanneer het wordt aangeroepen, kan tussen aanroepen niet uitgevallen zijn.",
+   "ja": "ポーリングはしません。その中にはデーモンも時計もありません。そのpingは、クエリ時に領収書付き記録に対して行う導出であり、エコシステム内の他のすべてのものの状態遷移の形です。呼ばれたときに存在する表面は、呼び出しの間にダウンすることはありません。"
+  },
+  {
+   "en": "The protocol is one form, stated over crossings, segments, and observations, and it holds for any carrier that admits them. A path is an ordered sequence of named segments. An observation grades one segment's signal and names the evidence the grade stands on. A derivation folds the observations into a state for every segment, at the moment anyone asks. A failure is localized to the segment where the signal died, classified as a failure of the path or a failure of the watching, and rendered to the path's owner in the owner's own terms. The modality, the kind of carrier the signal crosses, is a variable of the form, never an element of it.",
+   "mr": "Protocol ha ekach form ahe, crossings, segments ani observations var sangitlela, ani to tya sarva carrier sathi lagoo hoto je tyanna parvanagi detat. Marg mhanje nav asalelya segments cha kramik kram. Ek observation ekach segment chya signal la grade karte ani grade jya puravyavar ubha ahe tyache nav sangte. Ek vyutpatti observations na pratyek segment sathi ek state madhe fold karte, koni vicharte tya kshani. Apayash tya segment madhe sthanik kele jate jithe signal mela, margache apayash kinva pahanyache apayash mhanun vargikrut kele jate, ani margachya malkala malkachya swatachya shabdat dile jate. Modality, signal jya prakarchya carrier la olandte to prakar, ha form cha variable ahe, tyacha ghatak kadhich nahi.",
+   "es": "El protocolo es una sola forma, enunciada sobre cruces, segmentos y observaciones, y vale para cualquier portador que los admita. Un camino es una secuencia ordenada de segmentos con nombre. Una observación califica la señal de un segmento y nombra la evidencia sobre la que se apoya la calificación. Una derivación pliega las observaciones en un estado para cada segmento, en el momento en que alguien pregunta. Un fallo se localiza en el segmento donde murió la señal, se clasifica como un fallo del camino o un fallo de la observación, y se presenta al propietario del camino en los propios términos del propietario. La modalidad, el tipo de portador que cruza la señal, es una variable de la forma, nunca un elemento de ella.",
+   "fr": "Le protocole est une seule forme, énoncée sur les traversées, les segments et les observations, et elle vaut pour tout support qui les admet. Un chemin est une séquence ordonnée de segments nommés. Une observation note le signal d'un segment et nomme les preuves sur lesquelles repose la note. Une dérivation plie les observations en un état pour chaque segment, au moment où quelqu'un le demande. Une défaillance est localisée dans le segment où le signal est mort, classée comme une défaillance du chemin ou une défaillance de l'observation, et présentée au propriétaire du chemin dans les propres termes du propriétaire. La modalité, le type de support que le signal traverse, est une variable de la forme, jamais un élément de celle-ci.",
+   "it": "Il protocollo è una sola forma, enunciata su attraversamenti, segmenti e osservazioni, e vale per qualsiasi vettore che li ammetta. Un percorso è una sequenza ordinata di segmenti nominati. Un'osservazione valuta il segnale di un segmento e nomina le prove su cui si basa la valutazione. Una derivazione ripiega le osservazioni in uno stato per ogni segmento, nel momento in cui qualcuno lo chiede. Un guasto è localizzato nel segmento in cui è morto il segnale, classificato come un guasto del percorso o un guasto dell'osservazione, e presentato al proprietario del percorso nei termini propri del proprietario. La modalità, il tipo di vettore che il segnale attraversa, è una variabile della forma, mai un suo elemento.",
+   "nl": "Het protocol is één vorm, geformuleerd over overgangen, segmenten en observaties, en het geldt voor elke drager die ze toelaat. Een pad is een geordende reeks van benoemde segmenten. Een observatie beoordeelt het signaal van één segment en benoemt het bewijs waarop de beoordeling berust. Een afleiding vouwt de observaties tot een toestand voor elk segment, op het moment dat iemand erom vraagt. Een storing wordt gelokaliseerd in het segment waar het signaal stierf, geclassificeerd als een storing van het pad of een storing van het waarnemen, en weergegeven aan de eigenaar van het pad in de eigen bewoordingen van de eigenaar. De modaliteit, het soort drager dat het signaal oversteekt, is een variabele van de vorm, nooit een element ervan.",
+   "ja": "プロトコルは1つの形式であり、横断、セグメント、観測について述べられ、それらを認めるあらゆるキャリアに適用されます。経路は、名前付きセグメントの順序付けられた列です。観測は1つのセグメントの信号を評価し、その評価が基づく証拠を名指します。導出は、誰かが尋ねた瞬間に、観測をすべてのセグメントに対する状態へと畳み込みます。障害は信号が死んだセグメントに局在化され、経路の障害または観測の障害として分類され、経路の所有者自身の言葉で所有者に提示されます。モダリティ、すなわち信号が横断するキャリアの種類は、形式の変数であり、その要素ではありません。"
+  },
+  {
+   "en": "The record it stands on is the observation corpus: an append-only, predecessor-linked chain, replayable like every other record in the ecosystem. The corpus of record carries 110 observations and replays MATCH. Its paths are the fleet's own: device, WiFi, host, and endpoint segments watched through a season of outages; the coordination surfaces where the lanes work; the standing pair records of the payment crossings; a trained network's layers; and the regions of a human scalp, read from published recordings. Every lesson in this set is drawn from that corpus and graded exactly as the record grades it.",
+   "mr": "To jya record var ubha ahe to observation corpus ahe: ek append-only, purvajanshi jodleli saakhli, ecosystem madhil pratyek itar record pramane replay karata yete. Record cha corpus 110 observations gheun jato ani MATCH replay karte. Tyache marg fleet che swatacha ahet: device, WiFi, host ani endpoint segments je outages chya hangamat pahile gele; coordination surfaces jithe lanes kam kartat; payment crossings che standing jodi records; ek prashikshit network che layers; ani manavi scalp che pradesh, prakashit recordings madhun vachlele. Ya set madhil pratyek paath tya corpus madhun kadhlela ahe ani record jase grade karte tasach nemka grade kelela ahe.",
+   "es": "El registro sobre el que se apoya es el corpus de observaciones: una cadena de solo anexado, enlazada a predecesores, reproducible como cualquier otro registro del ecosistema. El corpus de registro lleva 110 observaciones y reproduce MATCH. Sus caminos son los propios de la flota: segmentos de dispositivo, WiFi, host y endpoint vigilados durante una temporada de interrupciones; las superficies de coordinación donde trabajan las lanes; los registros de pares permanentes de los cruces de pago; las capas de una red entrenada; y las regiones de un cuero cabelludo humano, leídas de grabaciones publicadas. Cada lección de este conjunto se extrae de ese corpus y se califica exactamente como lo califica el registro.",
+   "fr": "Le registre sur lequel il repose est le corpus d'observations : une chaîne en ajout seul, liée aux prédécesseurs, rejouable comme tout autre registre de l'écosystème. Le corpus de référence porte 110 observations et rejoue MATCH. Ses chemins sont ceux de la flotte elle-même : les segments d'appareil, de WiFi, d'hôte et de point de terminaison surveillés pendant une saison de pannes ; les surfaces de coordination où les lanes travaillent ; les registres de paires permanentes des traversées de paiement ; les couches d'un réseau entraîné ; et les régions d'un cuir chevelu humain, lues à partir d'enregistrements publiés. Chaque leçon de cet ensemble est tirée de ce corpus et notée exactement comme le registre la note.",
+   "it": "Il registro su cui si basa è il corpus delle osservazioni: una catena di sola aggiunta, collegata ai predecessori, riproducibile come ogni altro registro dell'ecosistema. Il corpus di riferimento contiene 110 osservazioni e riproduce MATCH. I suoi percorsi sono quelli della flotta stessa: segmenti di dispositivo, WiFi, host ed endpoint osservati durante una stagione di interruzioni; le superfici di coordinamento dove lavorano le lanes; i registri permanenti delle coppie degli attraversamenti di pagamento; gli strati di una rete addestrata; e le regioni di un cuoio capelluto umano, lette da registrazioni pubblicate. Ogni lezione di questo insieme è tratta da quel corpus e valutata esattamente come la valuta il registro.",
+   "nl": "Het record waarop het berust is het observatiecorpus: een alleen-toevoegbare, aan voorgangers gekoppelde keten, herspeelbaar zoals elk ander record in het ecosysteem. Het corpus van record draagt 110 observaties en herspeelt MATCH. Zijn paden zijn die van de vloot zelf: apparaat-, WiFi-, host- en endpointsegmenten die tijdens een seizoen van uitvallen zijn bewaakt; de coördinatieoppervlakken waar de lanes werken; de staande paarrecords van de betalingsovergangen; de lagen van een getraind netwerk; en de gebieden van een menselijke hoofdhuid, gelezen uit gepubliceerde opnames. Elke les in deze set is uit dat corpus gehaald en precies beoordeeld zoals het record het beoordeelt.",
+   "ja": "それが基づく記録は観測コーパスです。これは追加専用で前任者にリンクされたチェーンであり、エコシステム内の他のすべての記録と同様にリプレイ可能です。記録のコーパスは110件の観測を保持し、MATCH をリプレイします。その経路はフリート自身のものです。障害の季節を通して監視されたデバイス、WiFi、ホスト、エンドポイントのセグメント、レーンが作業する調整表面、支払い横断の常設ペア記録、訓練されたネットワークの層、そして公開された記録から読み取られた人間の頭皮の領域です。このセットのすべてのレッスンはそのコーパスから引き出され、記録が評価する通りに正確に評価されています。"
+  },
+  {
+   "en": "The lessons",
+   "mr": "Paath",
+   "es": "Las lecciones",
+   "fr": "Les leçons",
+   "it": "Le lezioni",
+   "nl": "De lessen",
+   "ja": "レッスン"
+  },
+  {
+   "en": "The Path and the Crossing: what a path is, what a segment is, and why the carrier is a variable and not an element.",
+   "mr": "Marg ani Crossing: marg mhanje kay, segment mhanje kay, ani carrier ha variable ka ahe, ghatak ka nahi.",
+   "es": "El camino y el cruce: qué es un camino, qué es un segmento, y por qué el portador es una variable y no un elemento.",
+   "fr": "Le chemin et la traversée : ce qu'est un chemin, ce qu'est un segment, et pourquoi le support est une variable et non un élément.",
+   "it": "Il percorso e l'attraversamento: cos'è un percorso, cos'è un segmento, e perché il vettore è una variabile e non un elemento.",
+   "nl": "Het pad en de oversteek: wat een pad is, wat een segment is, en waarom de drager een variabele is en geen element.",
+   "ja": "経路と横断：経路とは何か、セグメントとは何か、そしてなぜキャリアが要素ではなく変数なのか。"
+  },
+  {
+   "en": "Observation and the Evidence Classes: the grammar of an observation, and the precedence that decides which evidence grades a segment.",
+   "mr": "Nirikshan ani Purava Varg: ek observation che vyakaran, ani konta purava ek segment la grade karto he tharavnara pradhanya kram.",
+   "es": "La observación y las clases de evidencia: la gramática de una observación, y la precedencia que decide qué evidencia califica un segmento.",
+   "fr": "L'observation et les classes de preuves : la grammaire d'une observation, et la préséance qui décide quelles preuves notent un segment.",
+   "it": "L'osservazione e le classi di prova: la grammatica di un'osservazione, e la precedenza che decide quali prove valutano un segmento.",
+   "nl": "Observatie en de bewijsklassen: de grammatica van een observatie, en de voorrang die beslist welk bewijs een segment beoordeelt.",
+   "ja": "観測と証拠クラス：観測の文法と、どの証拠がセグメントを評価するかを決める優先順位。"
+  },
+  {
+   "en": "Derivation at Query Time: the five states a segment can stand in, and how shadowing keeps downstream work honest.",
+   "mr": "Query chya veli Vyutpatti: ek segment ubha rahu shakto tya paach sthiti, ani shadowing downstream kamala pramanik kase thevte.",
+   "es": "Derivación en el momento de la consulta: los cinco estados en los que puede estar un segmento, y cómo el shadowing mantiene honesto el trabajo posterior.",
+   "fr": "La dérivation au moment de la requête : les cinq états dans lesquels un segment peut se trouver, et comment le shadowing garde honnête le travail en aval.",
+   "it": "Derivazione al momento della richiesta: i cinque stati in cui può trovarsi un segmento, e come lo shadowing mantiene onesto il lavoro a valle.",
+   "nl": "Afleiding op het moment van de vraag: de vijf toestanden waarin een segment kan staan, en hoe shadowing stroomafwaarts werk eerlijk houdt.",
+   "ja": "クエリ時の導出：セグメントが取りうる5つの状態と、シャドーイングが下流の作業を誠実に保つ方法。"
+  },
+  {
+   "en": "Localization: Where the Signal Died: the first degraded segment, and the branch that names a missing observation instead of inventing a location.",
+   "mr": "Sthanikikaran: Signal kuthe mela: pahila degraded segment, ani sthan shodhnyaivaji haravleli observation nav denari shakha.",
+   "es": "Localización: dónde murió la señal: el primer segmento degradado, y la rama que nombra una observación ausente en lugar de inventar una ubicación.",
+   "fr": "Localisation : où le signal est mort : le premier segment dégradé, et la branche qui nomme une observation manquante au lieu d'inventer un emplacement.",
+   "it": "Localizzazione: dove è morto il segnale: il primo segmento degradato, e il ramo che nomina un'osservazione mancante invece di inventare una posizione.",
+   "nl": "Lokalisatie: waar het signaal stierf: het eerste gedegradeerde segment, en de tak die een ontbrekende observatie benoemt in plaats van een locatie te verzinnen.",
+   "ja": "局在化：信号が死んだ場所：最初に劣化したセグメントと、場所をでっち上げる代わりに欠けた観測を名指す分岐。"
+  },
+  {
+   "en": "Failure Classification: the failure of the path, the failure of the watching, and the defective EEG run that teaches the difference.",
+   "mr": "Apayash Vargikaran: margache apayash, pahanyache apayash, ani doshpurna EEG run jo farak shikavto.",
+   "es": "Clasificación de fallos: el fallo del camino, el fallo de la observación, y la ejecución de EEG defectuosa que enseña la diferencia.",
+   "fr": "Classification des défaillances : la défaillance du chemin, la défaillance de l'observation, et l'exécution EEG défectueuse qui enseigne la différence.",
+   "it": "Classificazione dei guasti: il guasto del percorso, il guasto dell'osservazione, e l'esecuzione EEG difettosa che insegna la differenza.",
+   "nl": "Faalclassificatie: het falen van het pad, het falen van het waarnemen, en de defecte EEG-run die het verschil leert.",
+   "ja": "障害の分類：経路の障害、観測の障害、そして違いを教える欠陥のあるEEGラン。"
+  },
+  {
+   "en": "The Dual Receipt Overlay: two independent derivations of one crossing, receipted as a pair, across 334 standing pairs, a trained network, and human EEG.",
+   "mr": "Don Pavtyancha Overlay: ekach crossing chya don swatantra vyutpatti, jodi mhanun pavati asalelya, 334 standing jodyanvar, ek prashikshit network var, ani manavi EEG var.",
+   "es": "La superposición del doble recibo: dos derivaciones independientes de un mismo cruce, con recibo como un par, a través de 334 pares permanentes, una red entrenada, y EEG humano.",
+   "fr": "La superposition du double reçu : deux dérivations indépendantes d'une même traversée, munies d'un reçu en tant que paire, à travers 334 paires permanentes, un réseau entraîné, et l'EEG humain.",
+   "it": "La sovrapposizione della doppia ricevuta: due derivazioni indipendenti di uno stesso attraversamento, con ricevuta come coppia, attraverso 334 coppie permanenti, una rete addestrata, e l'EEG umano.",
+   "nl": "De overlay van het dubbele ontvangstbewijs: twee onafhankelijke afleidingen van één oversteek, met ontvangstbewijs als een paar, over 334 staande paren, een getraind netwerk, en menselijke EEG.",
+   "ja": "二重領収書のオーバーレイ：1つの横断に対する2つの独立した導出がペアとして領収され、334の常設ペア、訓練されたネットワーク、そして人間のEEGにわたります。"
+  },
+  {
+   "en": "The Noise Floor: why a grade is taken from divergence against a stated floor, and never from digest equality alone.",
+   "mr": "Noise Floor: grade sangitlelya floor viruddhchya vichalanavarun ka ghetala jato, ani fakt digest samanatevarun kadhich ka nahi.",
+   "es": "El suelo de ruido: por qué una calificación se toma de la divergencia frente a un suelo declarado, y nunca solo de la igualdad de digest.",
+   "fr": "Le plancher de bruit : pourquoi une note est tirée de la divergence par rapport à un plancher déclaré, et jamais de la seule égalité des digest.",
+   "it": "Il fondo di rumore: perché una valutazione è presa dalla divergenza rispetto a un fondo dichiarato, e mai dalla sola uguaglianza dei digest.",
+   "nl": "De ruisvloer: waarom een beoordeling wordt genomen uit divergentie tegen een opgegeven vloer, en nooit alleen uit digestgelijkheid.",
+   "ja": "ノイズフロア：なぜ評価は、ダイジェストの一致のみからではなく、明示されたフロアに対する乖離から取られるのか。"
+  },
+  {
+   "en": "Attribution in Plain Words: the report the owner reads, the exoneration form, and the conjunction with the chamber ratings and their display.",
+   "mr": "Sadhya shabdat shrey: malak vachto to ahwal, nirdosh tharvnyacha form, ani chamber ratings ani tyanchya display shi jod.",
+   "es": "Atribución en palabras sencillas: el informe que lee el propietario, el formulario de exoneración, y la conjunción con las calificaciones de la cámara y su visualización.",
+   "fr": "L'attribution en mots simples : le rapport que lit le propriétaire, le formulaire d'exonération, et la conjonction avec les notations de la chambre et leur affichage.",
+   "it": "Attribuzione in parole semplici: il rapporto che legge il proprietario, il modulo di esonero, e la congiunzione con le valutazioni della camera e la loro visualizzazione.",
+   "nl": "Toeschrijving in gewone woorden: het rapport dat de eigenaar leest, het vrijwaringsformulier, en de samenvoeging met de kamerbeoordelingen en hun weergave.",
+   "ja": "平易な言葉での帰属：所有者が読むレポート、免責の形式、そしてチャンバーの評価とその表示との結合。"
+  },
+  {
+   "en": "The Signal Bench: three paths and their observations. Derive every segment, localize the failure, classify it, and have the page check your work against the same rules.",
+   "mr": "Signal Bench: teen marg ani tyanchya observations. Pratyek segment derive kara, apayash sthanik kara, tyache vargikaran kara, ani page la tech niyam vaprun tumche kam tapasu dya.",
+   "es": "El banco de señales: tres caminos y sus observaciones. Deriva cada segmento, localiza el fallo, clasifícalo, y deja que la página revise tu trabajo con las mismas reglas.",
+   "fr": "Le banc de signaux : trois chemins et leurs observations. Dérivez chaque segment, localisez la défaillance, classez-la, et laissez la page vérifier votre travail selon les mêmes règles.",
+   "it": "Il banco dei segnali: tre percorsi e le loro osservazioni. Deriva ogni segmento, localizza il guasto, classificalo, e lascia che la pagina controlli il tuo lavoro con le stesse regole.",
+   "nl": "De signaalbank: drie paden en hun observaties. Leid elk segment af, lokaliseer de storing, classificeer deze, en laat de pagina je werk controleren aan de hand van dezelfde regels.",
+   "ja": "信号ベンチ：3つの経路とその観測。すべてのセグメントを導出し、障害を局在化し、分類し、ページに同じルールであなたの作業をチェックさせてください。"
+  },
+  {
+   "en": "The grades, stated as they stand",
+   "mr": "Grades, jase ahet tase sangitlele",
+   "es": "Las calificaciones, enunciadas tal como están",
+   "fr": "Les notes, énoncées telles qu'elles sont",
+   "it": "Le valutazioni, enunciate così come stanno",
+   "nl": "De beoordelingen, vermeld zoals ze staan",
+   "ja": "評価は、現状のまま述べられます"
+  },
+  {
+   "en": "The mechanisms of this set stand Demonstrated in the data-network and logical service topology instantiations, on the reference implementation and the operating record. The radio-frequency instantiation stands Provisional, set by variable from demonstrated media, with no dedicated corpus of its own yet. The neural instantiation's data legs stand at specimen grade: a trained network's activations, and published human EEG, each framed and graded in one controlled exercise with a negative control. The neural crossing itself stands Not Demonstrated: no live bidirectional channel with a person stands on the record, and nothing in these lessons asserts one. No lesson in this set claims coherence of a neural signal; that mechanism has not been demonstrated, and the form reaches it only as groundwork still owed.",
+   "mr": "Ya set che mechanisms data-network ani logical service topology instantiations madhe Demonstrated ubhe ahet, reference implementation ani operating record var. Radio-frequency instantiation Provisional ubha ahe, demonstrated media madhun variable ne set kelela, swatacha samarpit corpus ajun nastana. Neural instantiation che data legs specimen grade var ubhe ahet: ek prashikshit network che activations, ani prakashit manavi EEG, pratyek ek niyantrit vyayam madhe negative control sah frame ani grade kelele. Neural crossing swata Not Demonstrated ubha ahe: ekhadya vyaktishi thet don-disha channel record var ubha nahi, ani ya paathanmadhe kahihi tase sangat nahi. Ya set madhil konatahi paath neural signal chya susangatatecha dava karat nahi; te mechanism ajun demonstrated nahi, ani form tyaparyant fakt ajun dyaychi payabharani mhanun pohochto.",
+   "es": "Los mecanismos de este conjunto están Demonstrated en las instanciaciones de red de datos y de topología de servicio lógico, sobre la implementación de referencia y el registro operativo. La instanciación de radiofrecuencia está Provisional, fijada por variable a partir de medios demostrados, sin un corpus dedicado propio todavía. Las patas de datos de la instanciación neuronal están en grado de espécimen: las activaciones de una red entrenada, y EEG humano publicado, cada uno enmarcado y calificado en un ejercicio controlado con un control negativo. El cruce neuronal en sí está Not Demonstrated: ningún canal bidireccional en vivo con una persona consta en el registro, y ninguna de estas lecciones afirma uno. Ninguna lección de este conjunto reclama coherencia de una señal neuronal; ese mecanismo no ha sido demostrado, y la forma solo lo alcanza como trabajo de base aún pendiente.",
+   "fr": "Les mécanismes de cet ensemble sont Demonstrated dans les instanciations de réseau de données et de topologie de service logique, sur l'implémentation de référence et le registre d'exploitation. L'instanciation en radiofréquence est Provisional, fixée par variable à partir de supports démontrés, sans corpus dédié propre pour le moment. Les branches de données de l'instanciation neuronale sont au grade de spécimen : les activations d'un réseau entraîné, et l'EEG humain publié, chacun encadré et noté dans un exercice contrôlé avec un contrôle négatif. La traversée neuronale elle-même est Not Demonstrated : aucun canal bidirectionnel en direct avec une personne ne figure dans le registre, et aucune de ces leçons n'en affirme un. Aucune leçon de cet ensemble ne revendique la cohérence d'un signal neuronal ; ce mécanisme n'a pas été démontré, et la forme ne l'atteint que comme un travail de base encore dû.",
+   "it": "I meccanismi di questo insieme sono Demonstrated nelle istanziazioni di rete di dati e di topologia di servizio logico, sull'implementazione di riferimento e sul registro operativo. L'istanziazione in radiofrequenza è Provisional, impostata per variabile da mezzi dimostrati, senza ancora un corpus dedicato proprio. Le gambe di dati dell'istanziazione neurale sono a grado di campione: le attivazioni di una rete addestrata, e l'EEG umano pubblicato, ciascuno inquadrato e valutato in un esercizio controllato con un controllo negativo. L'attraversamento neurale stesso è Not Demonstrated: nessun canale bidirezionale dal vivo con una persona consta nel registro, e nessuna di queste lezioni ne afferma uno. Nessuna lezione di questo insieme rivendica la coerenza di un segnale neurale; quel meccanismo non è stato dimostrato, e la forma lo raggiunge solo come lavoro di base ancora dovuto.",
+   "nl": "De mechanismen van deze set staan Demonstrated in de datanetwerk- en logische servicetopologie-instantiaties, op de referentie-implementatie en het operationele record. De radiofrequentie-instantiatie staat Provisional, per variabele ingesteld vanuit gedemonstreerde media, nog zonder eigen toegewijd corpus. De databen van de neurale instantiatie staan op specimengraad: de activaties van een getraind netwerk, en gepubliceerde menselijke EEG, elk gekaderd en beoordeeld in één gecontroleerde oefening met een negatieve controle. De neurale oversteek zelf staat Not Demonstrated: er staat geen live bidirectioneel kanaal met een persoon op het record, en geen van deze lessen beweert er een. Geen les in deze set claimt coherentie van een neuraal signaal; dat mechanisme is niet gedemonstreerd, en de vorm reikt er alleen naar als nog verschuldigd grondwerk.",
+   "ja": "このセットのメカニズムは、参照実装と運用記録において、データネットワークおよび論理サービストポロジーのインスタンス化でDemonstratedとして立っています。無線周波数のインスタンス化はProvisionalとして立ち、実証された媒体から変数によって設定され、独自の専用コーパスはまだありません。ニューラルインスタンス化のデータレッグは標本グレードに立っています。訓練されたネットワークの活性化と、公開された人間のEEGであり、それぞれ陰性対照を伴う1つの管理された演習で枠付けされ評価されました。ニューラル横断自体はNot Demonstratedとして立っています。人とのライブ双方向チャネルは記録に立っておらず、これらのレッスンのいずれもそれを主張しません。このセットのレッスンは、ニューラル信号のコヒーレンスを主張しません。そのメカニズムは実証されておらず、形式はまだ果たすべき基礎作業としてのみそれに到達します。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "The exercise walks the standing specimens: a transport loss on a lane's read path; a probe that manufactured a failure against a chain replaying clean; a signal that died on the principal's own device; a filing read on the wrong surface; a loss the record cannot localize; and the evidence rules themselves, precedence between classes and the worst signal within a class. The student's check is the manufactured failure: StegNeuro grades the probe's claim against the chain's clean replay and localizes the loss to the probe, not the chain. Then the bench at the end of this set puts three fresh paths in front of you and checks your derivation against the rules, in the page.",
+   "mr": "Vyayam standing specimens var chalavto: ek lane chya read path var transport loss; ek probe jyane swachha replay karnarya saakhli viruddha apayash banavle; principal chya swatachya device var melela signal; chukichya surface var vachleli filing; record sthanik karu shakat nahi asa loss; ani purava niyam swata, varganmadhil pradhanya ani ek vargatil sarvat white signal. Vidyarthyachi tapasani mhanje banavlele apayash: StegNeuro probe chya davya la saakhlichya swachha replay viruddha grade karte ani loss la probe var sthanik karte, saakhli var nahi. Mag ya set chya shevti bench teen nave marg tumchyasamor thevto ani page madhe, niyamanviruddha tumchi vyutpatti tapasto.",
+   "es": "El ejercicio recorre los especímenes permanentes: una pérdida de transporte en la ruta de lectura de una lane; una sonda que fabricó un fallo contra una cadena que reproducía limpiamente; una señal que murió en el propio dispositivo del principal; una presentación leída en la superficie equivocada; una pérdida que el registro no puede localizar; y las propias reglas de evidencia, la precedencia entre clases y la peor señal dentro de una clase. La comprobación del estudiante es el fallo fabricado: StegNeuro califica la afirmación de la sonda contra la reproducción limpia de la cadena y localiza la pérdida en la sonda, no en la cadena. Luego el banco al final de este conjunto pone tres caminos nuevos frente a ti y revisa tu derivación contra las reglas, en la página.",
+   "fr": "L'exercice parcourt les spécimens permanents : une perte de transport sur le chemin de lecture d'une lane ; une sonde qui a fabriqué une défaillance contre une chaîne qui rejouait proprement ; un signal qui est mort sur l'appareil même du principal ; un dépôt lu sur la mauvaise surface ; une perte que le registre ne peut pas localiser ; et les règles de preuve elles-mêmes, la préséance entre les classes et le pire signal au sein d'une classe. Le contrôle de l'étudiant est la défaillance fabriquée : StegNeuro note l'affirmation de la sonde par rapport à la relecture propre de la chaîne et localise la perte dans la sonde, pas dans la chaîne. Puis le banc à la fin de cet ensemble place trois nouveaux chemins devant vous et vérifie votre dérivation par rapport aux règles, dans la page.",
+   "it": "L'esercizio percorre i campioni permanenti: una perdita di trasporto sul percorso di lettura di una lane; una sonda che ha fabbricato un guasto contro una catena che riproduceva pulita; un segnale morto sul dispositivo stesso del principale; un deposito letto sulla superficie sbagliata; una perdita che il registro non può localizzare; e le stesse regole di prova, la precedenza tra le classi e il segnale peggiore all'interno di una classe. Il controllo dello studente è il guasto fabbricato: StegNeuro valuta l'affermazione della sonda rispetto alla riproduzione pulita della catena e localizza la perdita nella sonda, non nella catena. Poi il banco alla fine di questo insieme mette tre nuovi percorsi davanti a te e controlla la tua derivazione rispetto alle regole, nella pagina.",
+   "nl": "De oefening doorloopt de staande specimens: een transportverlies op het leespad van een lane; een probe die een storing fabriceerde tegen een keten die schoon herspeelde; een signaal dat stierf op het eigen apparaat van de principal; een filing gelezen op het verkeerde oppervlak; een verlies dat het record niet kan lokaliseren; en de bewijsregels zelf, voorrang tussen klassen en het slechtste signaal binnen een klasse. De controle van de student is de gefabriceerde storing: StegNeuro beoordeelt de claim van de probe tegen de schone herspeling van de keten en lokaliseert het verlies bij de probe, niet bij de keten. Daarna zet de bank aan het einde van deze set drie verse paden voor je en controleert je afleiding tegen de regels, in de pagina.",
+   "ja": "演習は常設の標本を辿ります。レーンの読み取り経路での輸送喪失、クリーンにリプレイするチェーンに対して障害を作り出したプローブ、本人自身のデバイスで死んだ信号、間違った表面で読まれた提出、記録が局在化できない喪失、そして証拠ルール自体、クラス間の優先順位とクラス内の最悪の信号です。学生のチェックは作り出された障害です。StegNeuroは、チェーンのクリーンなリプレイに対してプローブの主張を評価し、喪失をチェーンではなくプローブに局在化します。その後、このセットの最後にあるベンチが3つの新しい経路をあなたの前に置き、ページ内でルールに対してあなたの導出をチェックします。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "The pair at this integration is the observation and the localized segment. An observation says something degraded; the localization says where, from the record. Either alone is half a diagnosis, and the pair is checked by walking the segment's own receipts.",
+   "mr": "Ya integration var jodi mhanje observation ani sthanik kelela segment. Ek observation sangte kahitari degraded jhale; localization record madhun sangte kuthe. Donhinpaiki ekte ardhe nidan ahe, ani jodi segment chya swatachya pavtyanvarun chalun tapasli jate.",
+   "es": "El par en esta integración es la observación y el segmento localizado. Una observación dice que algo se degradó; la localización dice dónde, a partir del registro. Cualquiera de los dos por sí solo es medio diagnóstico, y el par se comprueba recorriendo los propios recibos del segmento.",
+   "fr": "La paire à cette intégration est l'observation et le segment localisé. Une observation dit que quelque chose s'est dégradé ; la localisation dit où, à partir du registre. Chacun seul est un demi-diagnostic, et la paire est vérifiée en parcourant les propres reçus du segment.",
+   "it": "La coppia in questa integrazione è l'osservazione e il segmento localizzato. Un'osservazione dice che qualcosa si è degradato; la localizzazione dice dove, dal registro. Ciascuno da solo è mezza diagnosi, e la coppia è controllata percorrendo le ricevute proprie del segmento.",
+   "nl": "Het paar bij deze integratie is de observatie en het gelokaliseerde segment. Een observatie zegt dat iets gedegradeerd is; de lokalisatie zegt waar, uit het record. Elk alleen is een halve diagnose, en het paar wordt gecontroleerd door de eigen ontvangstbewijzen van het segment te doorlopen.",
+   "ja": "この統合におけるペアは、観測と局在化されたセグメントです。観測は何かが劣化したと言い、局在化は記録からどこかと言います。どちらか単独では半分の診断であり、ペアはセグメント自身の領収書を辿ることでチェックされます。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: failures in a receipted network can be localized to their segment from the record, at query time, including failures of the measuring instruments themselves. What it does not prove: that the far end performed well. A clean path to a lane says the signal arrived; what the lane did with it is graded by the ratings fold, a different instrument.",
+   "mr": "Te kay siddha karta: pavati asalelya network madhil apayash record madhun, query chya veli, tyanchya segment var sthanik kele jau shaktat, mojmap yantra swatachyach apayashansah. Te kay siddha karat nahi: durche tok changli kamgiri karte. Ek lane paryantcha swachha marg sangto ki signal pohchla; lane ne tyache kay kele he ratings fold dware grade kele jate, ek vegle yantra.",
+   "es": "Lo que prueba: los fallos en una red con recibos pueden localizarse en su segmento a partir del registro, en el momento de la consulta, incluidos los fallos de los propios instrumentos de medición. Lo que no prueba: que el extremo lejano rindió bien. Un camino limpio hasta una lane dice que la señal llegó; lo que la lane hizo con ella lo califica el pliegue de calificaciones, un instrumento diferente.",
+   "fr": "Ce qu'elle prouve : les défaillances dans un réseau muni de reçus peuvent être localisées dans leur segment à partir du registre, au moment de la requête, y compris les défaillances des instruments de mesure eux-mêmes. Ce qu'elle ne prouve pas : que l'extrémité éloignée a bien fonctionné. Un chemin propre jusqu'à une lane dit que le signal est arrivé ; ce que la lane en a fait est noté par le pli des notations, un instrument différent.",
+   "it": "Cosa prova: i guasti in una rete con ricevute possono essere localizzati nel loro segmento a partire dal registro, al momento della richiesta, compresi i guasti degli stessi strumenti di misura. Cosa non prova: che l'estremità lontana abbia funzionato bene. Un percorso pulito fino a una lane dice che il segnale è arrivato; ciò che la lane ne ha fatto è valutato dalla piega delle valutazioni, uno strumento diverso.",
+   "nl": "Wat het bewijst: storingen in een netwerk met ontvangstbewijzen kunnen uit het record, op het moment van de vraag, worden gelokaliseerd in hun segment, inclusief storingen van de meetinstrumenten zelf. Wat het niet bewijst: dat het verre uiteinde goed presteerde. Een schoon pad naar een lane zegt dat het signaal aankwam; wat de lane ermee deed wordt beoordeeld door de beoordelingsvouw, een ander instrument.",
+   "ja": "何を証明するか：領収書付きネットワークにおける障害は、測定器自体の障害を含め、クエリ時に記録からそのセグメントに局在化できます。何を証明しないか：遠端がうまく機能したことです。レーンまでのクリーンな経路は信号が到着したことを示します。レーンがそれで何をしたかは、評価の畳み込みという別の器具によって評価されます。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

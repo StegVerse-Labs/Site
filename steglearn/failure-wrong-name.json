@@ -1,0 +1,169 @@
+{
+ "page": "failure-wrong-name",
+ "title": "The Well-Formed Wrong Name — StegLearn",
+ "form": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "The Well-Formed Wrong Name",
+   "mr": "Yogya swarupache chukiche naav",
+   "es": "El nombre bien formado y equivocado",
+   "fr": "Le nom bien formé et faux",
+   "it": "Il nome ben formato e sbagliato",
+   "nl": "De goedgevormde verkeerde naam",
+   "ja": "整った形の間違った名前"
+  },
+  {
+   "en": "A StegLearn lesson, from the Failure Series: Detection and Remediation — F-34. The specimen is anchor chain entry 300 and DCAC entry 9, corrected at anchor chain 323 and DCAC 29, on the public record.",
+   "mr": "StegLearn cha eka paath, Failure Series madhun: Detection and Remediation — F-34. Namuna mhanje anchor chain entry 300 ani DCAC entry 9, durusti anchor chain 323 ani DCAC 29 var, sarvajanik record var.",
+   "es": "Una lección de StegLearn, de la Serie de Fallos: Detección y Remediación — F-34. El espécimen es la entrada 300 de la cadena ancla y la entrada 9 de DCAC, corregidas en la entrada 323 de la cadena ancla y la 29 de DCAC, en el registro público.",
+   "fr": "Une leçon StegLearn, de la Série des défaillances : Détection et correction — F-34. Le spécimen est l'entrée 300 de la chaîne d'ancrage et l'entrée 9 de DCAC, corrigées à l'entrée 323 de la chaîne d'ancrage et à l'entrée 29 de DCAC, dans le registre public.",
+   "it": "Una lezione StegLearn, dalla Serie dei guasti: Rilevamento e rimedio — F-34. L'esemplare è la voce 300 della catena di ancoraggio e la voce 9 di DCAC, corrette alla voce 323 della catena di ancoraggio e alla voce 29 di DCAC, nel registro pubblico.",
+   "nl": "Een StegLearn-les, uit de Foutenserie: Detectie en herstel — F-34. Het specimen is invoer 300 van de ankerketen en invoer 9 van DCAC, gecorrigeerd bij invoer 323 van de ankerketen en invoer 29 van DCAC, in het openbare record.",
+   "ja": "StegLearnのレッスン、障害シリーズ「検出と修復」F-34。標本はアンカーチェーンのエントリ300とDCACのエントリ9で、アンカーチェーン323とDCAC29で訂正され、公開記録にあります。"
+  },
+  {
+   "en": "A rail's record names the hostname at which the rail answers, and a hostname is a different kind of field from a hash. A hash claims a form: 64 lowercase hex characters, checkable from the field alone, as F-02 teaches. A hostname claims a fact about the world: that this name resolves in DNS and that a face answers at it. A hostname also has a form — labels of letters, digits, and hyphens, separated by dots — and the form is all a form check can see. Whether the name names anything is not in the field. It is in the world.",
+   "mr": "Rail cha record tya hostname che naav sangto jithe rail uttar deto, ani hostname he hash peksha veglya prakarche field aahe. Hash ek form sangto: 64 lowercase hex akshare, fakt field varun tapasta yete, jase F-02 shikavte. Hostname jagabaddal ek tathya sangto: he naav DNS madhe resolve hote ani tithhe ek face uttar deto. Hostname cha ek form hi aahe — akshare, ank ani hyphen yanche labels, bindunni vegale kelele — ani form hech form check la disu shakte. Naav kharokhar kahila naav dete ka, he field madhe nahi. Te jagat aahe.",
+   "es": "El registro de un riel nombra el nombre de host en el que el riel responde, y un nombre de host es una clase de campo distinta de un hash. Un hash afirma una forma: 64 caracteres hexadecimales en minúscula, comprobables desde el campo solo, como enseña F-02. Un nombre de host afirma un hecho sobre el mundo: que este nombre se resuelve en DNS y que una cara responde en él. Un nombre de host también tiene una forma — etiquetas de letras, dígitos y guiones, separadas por puntos — y la forma es todo lo que una comprobación de forma puede ver. Si el nombre nombra algo no está en el campo. Está en el mundo.",
+   "fr": "Le registre d'un rail nomme le nom d'hôte auquel le rail répond, et un nom d'hôte est une sorte de champ différente d'un hash. Un hash prétend une forme : 64 caractères hexadécimaux minuscules, vérifiables à partir du champ seul, comme F-02 l'enseigne. Un nom d'hôte prétend un fait sur le monde : que ce nom se résout dans le DNS et qu'une face y répond. Un nom d'hôte a aussi une forme — des étiquettes de lettres, de chiffres et de tirets, séparées par des points — et la forme est tout ce qu'un contrôle de forme peut voir. Que le nom nomme quelque chose n'est pas dans le champ. C'est dans le monde.",
+   "it": "Il registro di una rotaia nomina l'hostname al quale la rotaia risponde, e un hostname è un tipo di campo diverso da un hash. Un hash dichiara una forma: 64 caratteri esadecimali minuscoli, verificabili dal campo da solo, come insegna F-02. Un hostname dichiara un fatto sul mondo: che questo nome si risolve nel DNS e che una faccia vi risponde. Un hostname ha anche una forma — etichette di lettere, cifre e trattini, separate da punti — e la forma è tutto ciò che un controllo di forma può vedere. Se il nome nomini qualcosa non è nel campo. È nel mondo.",
+   "nl": "Het record van een rail noemt de hostnaam waarop de rail antwoordt, en een hostnaam is een ander soort veld dan een hash. Een hash beweert een vorm: 64 kleine hex-tekens, controleerbaar uit het veld alleen, zoals F-02 leert. Een hostnaam beweert een feit over de wereld: dat deze naam in DNS oplost en dat er een gezicht op antwoordt. Een hostnaam heeft ook een vorm — labels van letters, cijfers en koppeltekens, gescheiden door punten — en de vorm is alles wat een vormcontrole kan zien. Of de naam iets noemt, staat niet in het veld. Het staat in de wereld.",
+   "ja": "レールの記録は、レールが応答するホスト名を名指します。ホスト名はハッシュとは異なる種類のフィールドです。ハッシュは形を主張します。小文字16進数64文字で、F-02が教えるようにフィールドだけからチェックできます。ホスト名は世界についての事実を主張します。この名前がDNSで解決され、そこでフェイスが応答することです。ホスト名にも形があります。文字、数字、ハイフンのラベルがドットで区切られたもので、形は形のチェックが見られるすべてです。その名前が何かを指しているかどうかは、フィールドにはありません。世界にあります。"
+  },
+  {
+   "en": "The specimen: anchor chain 300 and DCAC 9 named the BNB rail at bnbchain.stegverse.org. The name is perfectly formed: right shape, right suffix, and a plausible reading, since the rail serves the BNB Chain and the word chain sounds like part of its name. But no DNS record stands behind it; nothing resolves, and nothing answers there. The rail answers at bnb.stegverse.org. Both chains replayed to MATCH carrying the wrong name, because replay checks that each entry follows from the entry before it; it does not check that a name inside an entry resolves to anything.",
+   "mr": "Namuna: anchor chain 300 ani DCAC 9 yanni BNB rail la bnbchain.stegverse.org var naav dile. Naav purnapane yogya swarupache aahe: barobar aakar, barobar suffix, ani vajvi vachan, karan rail BNB Chain chi seva deto ani chain ha shabd tyachya navacha bhag vatto. Pan tyachya mage konatahi DNS record ubha nahi; kahich resolve hot nahi, ani tithe kahich uttar det nahi. Rail bnb.stegverse.org var uttar deto. Donhi chains chukiche naav gheun MATCH paryant replay jhalya, karan replay pratyek entry aadhichya entry varun yete ka te tapasto; entry chya aatle naav kahala resolve hote ka, he te tapasat nahi.",
+   "es": "El espécimen: la entrada 300 de la cadena ancla y la 9 de DCAC nombraron el riel BNB en bnbchain.stegverse.org. El nombre está perfectamente formado: forma correcta, sufijo correcto, y una lectura plausible, ya que el riel sirve a la BNB Chain y la palabra chain suena como parte de su nombre. Pero ningún registro DNS lo respalda; nada se resuelve, y nada responde allí. El riel responde en bnb.stegverse.org. Ambas cadenas se reprodujeron hasta MATCH llevando el nombre equivocado, porque la reproducción comprueba que cada entrada sigue de la anterior; no comprueba que un nombre dentro de una entrada se resuelva en algo.",
+   "fr": "Le spécimen : l'entrée 300 de la chaîne d'ancrage et l'entrée 9 de DCAC ont nommé le rail BNB à bnbchain.stegverse.org. Le nom est parfaitement formé : bonne forme, bon suffixe, et une lecture plausible, puisque le rail sert la BNB Chain et que le mot chain sonne comme une partie de son nom. Mais aucun enregistrement DNS ne le soutient ; rien ne se résout, et rien n'y répond. Le rail répond à bnb.stegverse.org. Les deux chaînes se sont rejouées jusqu'à MATCH en portant le faux nom, parce que le rejeu vérifie que chaque entrée suit de la précédente ; il ne vérifie pas qu'un nom à l'intérieur d'une entrée se résolve en quoi que ce soit.",
+   "it": "L'esemplare: la voce 300 della catena di ancoraggio e la voce 9 di DCAC hanno nominato la rotaia BNB a bnbchain.stegverse.org. Il nome è perfettamente formato: forma giusta, suffisso giusto, e una lettura plausibile, poiché la rotaia serve la BNB Chain e la parola chain suona come parte del suo nome. Ma nessun record DNS lo sostiene; nulla si risolve, e nulla vi risponde. La rotaia risponde a bnb.stegverse.org. Entrambe le catene si sono riprodotte fino a MATCH portando il nome sbagliato, perché la riproduzione verifica che ogni voce segua dalla precedente; non verifica che un nome dentro una voce si risolva in qualcosa.",
+   "nl": "Het specimen: invoer 300 van de ankerketen en invoer 9 van DCAC noemden de BNB-rail op bnbchain.stegverse.org. De naam is volmaakt gevormd: juiste vorm, juist achtervoegsel, en een aannemelijke lezing, omdat de rail de BNB Chain bedient en het woord chain als deel van haar naam klinkt. Maar er staat geen DNS-record achter; niets lost op, en niets antwoordt daar. De rail antwoordt op bnb.stegverse.org. Beide ketens herberekenden tot MATCH met de verkeerde naam, omdat herberekening controleert dat elke invoer uit de voorgaande volgt; ze controleert niet of een naam in een invoer naar iets oplost.",
+   "ja": "標本：アンカーチェーン300とDCAC9は、BNBレールをbnbchain.stegverse.orgと名指しました。その名前は完璧に整っています。正しい形、正しい接尾辞、そして尤もらしい読み方です。レールはBNB Chainに仕え、chainという単語はその名前の一部に聞こえるからです。しかし、その背後にはDNSレコードがありません。何も解決されず、そこでは何も応答しません。レールはbnb.stegverse.orgで応答します。両チェーンは間違った名前を持ったままMATCHまでリプレイしました。リプレイは各エントリが前のエントリから続くかをチェックするのであって、エントリ内の名前が何かに解決されるかはチェックしないからです。"
+  },
+  {
+   "en": "Detection",
+   "mr": "Shodh",
+   "es": "Detección",
+   "fr": "Détection",
+   "it": "Rilevamento",
+   "nl": "Detectie",
+   "ja": "検出"
+  },
+  {
+   "en": "The detection is a resolution check, and it is a reader's act: take every name the record files, resolve it, and probe the face that answers. A name that does not resolve names nothing, however clean its form, and a name that resolves but does not answer names an absence. The check needs no one's permission and runs over the record as filed, but it cannot be done from the record alone — it asks the world, which is exactly what the form check cannot do. Run over the rails' records, it flags the BNB entry on sight: the name as filed is dead, and the answering name differs from it by one inserted word.",
+   "mr": "Shodh mhanje resolution check, ani to vachakacha act aahe: record file karte te pratyek naav ghya, te resolve kara, ani uttar denarya face la probe kara. Je naav resolve hot nahi te kahilach naav det nahi, tyacha form kiti hi swachchha asla tari, ani je naav resolve hote pan uttar det nahi te anupasthitila naav dete. Ya chachanila konachihi parwangi lagat nahi ani ti file kelelya record var chalte, pan ti fakt record varun karta yet nahi — ti jagala vicharte, jech form check karu shakat nahi. Rails chya records var chalavli tar ti BNB entry la jagevar pakadte: file kelele naav melele aahe, ani uttar denare naav tyahun ek ghatlelya shabda ne vegale aahe.",
+   "es": "La detección es una comprobación de resolución, y es un acto del lector: toma cada nombre que el registro archiva, resuélvelo, y sondea la cara que responde. Un nombre que no se resuelve no nombra nada, por limpia que sea su forma, y un nombre que se resuelve pero no responde nombra una ausencia. La comprobación no necesita el permiso de nadie y se ejecuta sobre el registro tal como está archivado, pero no puede hacerse desde el registro solo: pregunta al mundo, que es exactamente lo que la comprobación de forma no puede hacer. Ejecutada sobre los registros de los rieles, marca la entrada BNB al instante: el nombre tal como está archivado está muerto, y el nombre que responde difiere de él por una palabra insertada.",
+   "fr": "La détection est un contrôle de résolution, et c'est un acte du lecteur : prenez chaque nom que le registre dépose, résolvez-le, et sondez la face qui répond. Un nom qui ne se résout pas ne nomme rien, quelque propre que soit sa forme, et un nom qui se résout mais ne répond pas nomme une absence. Le contrôle n'exige la permission de personne et s'exécute sur le registre tel qu'il est déposé, mais il ne peut pas se faire à partir du registre seul — il interroge le monde, ce qui est exactement ce que le contrôle de forme ne peut pas faire. Exécuté sur les registres des rails, il signale l'entrée BNB au premier coup d'œil : le nom tel que déposé est mort, et le nom qui répond en diffère par un mot inséré.",
+   "it": "Il rilevamento è un controllo di risoluzione, ed è un atto del lettore: prendi ogni nome che il registro archivia, risolvilo, e sonda la faccia che risponde. Un nome che non si risolve non nomina nulla, per pulita che sia la sua forma, e un nome che si risolve ma non risponde nomina un'assenza. Il controllo non richiede il permesso di nessuno e si esegue sul registro così com'è archiviato, ma non può essere fatto dal registro da solo — chiede al mondo, che è esattamente ciò che il controllo di forma non può fare. Eseguito sui registri delle rotaie, segnala la voce BNB a vista: il nome così com'è archiviato è morto, e il nome che risponde ne differisce per una parola inserita.",
+   "nl": "De detectie is een resolutiecontrole, en ze is een handeling van de lezer: neem elke naam die het record deponeert, los haar op, en peil het gezicht dat antwoordt. Een naam die niet oplost, noemt niets, hoe schoon haar vorm ook is, en een naam die oplost maar niet antwoordt, noemt een afwezigheid. De controle heeft niemands toestemming nodig en loopt over het record zoals het is gedeponeerd, maar ze kan niet uit het record alleen worden gedaan — ze vraagt het aan de wereld, wat precies is wat de vormcontrole niet kan. Over de records van de rails uitgevoerd, markeert ze de BNB-invoer op sight: de naam zoals gedeponeerd is dood, en de naam die antwoordt verschilt ervan door één ingevoegd woord.",
+   "ja": "検出は解決チェックであり、読み手の行為です。記録がファイルするすべての名前を取り、それを解決し、応答するフェイスを調べます。解決されない名前は、その形がどれほどきれいでも何も指しません。解決されても応答しない名前は、不在を指します。このチェックは誰の許可も要らず、ファイルされたままの記録に対して実行できますが、記録だけから行うことはできません。世界に尋ねるのです。それこそが形のチェックにはできないことです。レールの記録に対して実行すれば、BNBのエントリを一目で検出します。ファイルされた名前は死んでおり、応答する名前とは挿入された1語だけが異なります。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kriti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "Two checks, applied to each record in the exhibit, by hand. First the form check of F-02's kind: is the name a well-formed hostname? Then the resolution check, using the resolver table printed in the exhibit: does the name resolve, and does a face answer? Name the verdict of each check for each record, then check your verdicts against the printed results. The resolver table is this lesson's miniature of the live act: in the world, the table is a real DNS lookup and a probe of the answering face.",
+   "mr": "Don chachanya, exhibit madhil pratyek record var, hatane. Pahili F-02 chya prakarchi form check: naav yogya swarupacha hostname aahe ka? Mag resolution check, exhibit madhe chhapleli resolver table vaprun: naav resolve hote ka, ani face uttar deto ka? Pratyek record sathi pratyek chachanicha nikal sanga, mag tumche nikal chhaplelya parinamanshi tapasa. Resolver table ha ya pathacha jivant act cha laghu namuna aahe: jagat, hi table mhanje khari DNS lookup ani uttar denarya face cha probe.",
+   "es": "Dos comprobaciones, aplicadas a cada registro de la exhibición, a mano. Primero la comprobación de forma del tipo de F-02: ¿es el nombre un nombre de host bien formado? Luego la comprobación de resolución, usando la tabla de resolución impresa en la exhibición: ¿se resuelve el nombre, y responde una cara? Nombra el veredicto de cada comprobación para cada registro, y luego comprueba tus veredictos contra los resultados impresos. La tabla de resolución es la miniatura de esta lección del acto en vivo: en el mundo, la tabla es una consulta DNS real y un sondeo de la cara que responde.",
+   "fr": "Deux contrôles, appliqués à chaque enregistrement de la pièce, à la main. D'abord le contrôle de forme du genre de F-02 : le nom est-il un nom d'hôte bien formé ? Puis le contrôle de résolution, à l'aide de la table de résolution imprimée dans la pièce : le nom se résout-il, et une face répond-elle ? Nommez le verdict de chaque contrôle pour chaque enregistrement, puis vérifiez vos verdicts contre les résultats imprimés. La table de résolution est la miniature, dans cette leçon, de l'acte réel : dans le monde, la table est une vraie consultation DNS et un sondage de la face qui répond.",
+   "it": "Due controlli, applicati a ciascun record dell'esposizione, a mano. Prima il controllo di forma del tipo di F-02: il nome è un hostname ben formato? Poi il controllo di risoluzione, usando la tabella di risoluzione stampata nell'esposizione: il nome si risolve, e una faccia risponde? Nomina il verdetto di ciascun controllo per ciascun record, poi confronta i tuoi verdetti con i risultati stampati. La tabella di risoluzione è la miniatura di questa lezione dell'atto dal vivo: nel mondo, la tabella è una vera consultazione DNS e una sonda della faccia che risponde.",
+   "nl": "Twee controles, met de hand toegepast op elk record in het exhibit. Eerst de vormcontrole van de soort van F-02: is de naam een goedgevormde hostnaam? Daarna de resolutiecontrole, met de resolutietabel die in het exhibit is afgedrukt: lost de naam op, en antwoordt er een gezicht? Noem het oordeel van elke controle voor elk record, en controleer daarna je oordelen tegen de afgedrukte resultaten. De resolutietabel is de miniatuur van deze les van de levende handeling: in de wereld is de tabel een echte DNS-opzoeking en een peiling van het gezicht dat antwoordt.",
+   "ja": "展示の各レコードに、手で2つのチェックを適用します。まずF-02の種類の形のチェック：その名前は整ったホスト名ですか。次に、展示に印刷された解決表を使って解決チェック：名前は解決されますか、フェイスは応答しますか。各レコードについて各チェックの判定を述べ、その後、自分の判定を印刷された結果と照合してください。解決表はこのレッスンの、実際の行為のミニチュアです。世界では、この表は本物のDNSルックアップと、応答するフェイスへのプローブです。"
+  },
+  {
+   "en": "Record A is the quieter lesson. Its name is not malformed, misspelled in shape, or short a character; it differs from the answering name by an inserted word that reads as more descriptive, not less, which is why eyes pass it. A check that reads the shape passes it. A check that asks the world does not.",
+   "mr": "Record A ha shant pane mahatvacha paath aahe. Tyache naav akarabaddha nahi, aakarat chukiche lihilele nahi, ani ek akshar kami hi nahi; te uttar denarya navapeksha ek ghatlelya shabdane vegale aahe jo adhik varnanatmak vachla jato, kami nahi, mhanunach dolye tyala sodun detat. Aakar vachnari chachani tyala paas karte. Jagala vicharnari chachani karat nahi.",
+   "es": "El registro A es la lección más silenciosa. Su nombre no está mal formado, ni mal escrito en su forma, ni le falta un carácter; difiere del nombre que responde por una palabra insertada que se lee como más descriptiva, no menos, y por eso los ojos lo pasan. Una comprobación que lee la forma lo pasa. Una comprobación que pregunta al mundo, no.",
+   "fr": "L'enregistrement A est la leçon la plus discrète. Son nom n'est ni mal formé, ni mal orthographié dans sa forme, ni court d'un caractère ; il diffère du nom qui répond par un mot inséré qui se lit comme plus descriptif, non moins, et c'est pourquoi les yeux le laissent passer. Un contrôle qui lit la forme le laisse passer. Un contrôle qui interroge le monde, non.",
+   "it": "Il record A è la lezione più silenziosa. Il suo nome non è mal formato, né scritto male nella forma, né corto di un carattere; differisce dal nome che risponde per una parola inserita che si legge come più descrittiva, non meno, ed è per questo che gli occhi lo lasciano passare. Un controllo che legge la forma lo lascia passare. Un controllo che chiede al mondo, no.",
+   "nl": "Record A is de stillere les. Zijn naam is niet misvormd, niet verkeerd gespeld in vorm, en niet een teken te kort; hij verschilt van de naam die antwoordt door een ingevoegd woord dat als beschrijvender leest, niet minder, en daarom laten ogen hem door. Een controle die de vorm leest, laat hem door. Een controle die het aan de wereld vraagt, niet.",
+   "ja": "レコードAは、より静かな教訓です。その名前は形が崩れているわけでも、形の綴りが間違っているわけでも、1文字足りないわけでもありません。応答する名前とは、挿入された1語だけが異なり、その語はより説明的に読め、より少なくは読めません。だから目がそれを通してしまうのです。形を読むチェックはそれを通します。世界に尋ねるチェックは通しません。"
+  },
+  {
+   "en": "Remediation",
+   "mr": "Upaay",
+   "es": "Remediación",
+   "fr": "Correction",
+   "it": "Rimedio",
+   "nl": "Herstel",
+   "ja": "修復"
+  },
+  {
+   "en": "The remediation stands on both chains, because the defect does. The filed entries are never edited: correction entries (anchor chain 323, with its twin at DCAC 29) bind the answering name, bnb.stegverse.org, and name the defect they correct. A name filed on two chains is corrected on two chains — a correction on one leaves the other chain's record still sending its readers to a name that names nothing. And the standing guard is the reader's check itself: names as filed can be resolved and probed at any time, by anyone, so the next dead name is found by reading, not by a reader's failed visit.",
+   "mr": "Upaay donhi chains var ubha aahe, karan dosh hi donhi var aahe. File kelelya entries kadhihi edit kelya jat nahit: correction entries (anchor chain 323, DCAC 29 var tyachya twin sah) uttar denare naav bandhtat, bnb.stegverse.org, ani tya durust karat asalela dosh naavane sangtat. Don chains var file kelele naav donhi chains var durust karave lagte — eka chain varchi durusti dusrya chain cha record ajunahi tyachya vachakanna kahilach naav na denarya navakade pathavto. Ani ubha rakshak mhanje vachakachi chachani swataha: file keleli naave kadhihi, konihi resolve ani probe karu shakto, mhanje pudche melele naav vachakachya apayshi bhetee ne nahi, tar vachnane sapadte.",
+   "es": "La remediación se sostiene en ambas cadenas, porque el defecto también. Las entradas archivadas nunca se editan: las entradas de corrección (cadena ancla 323, con su gemela en DCAC 29) vinculan el nombre que responde, bnb.stegverse.org, y nombran el defecto que corrigen. Un nombre archivado en dos cadenas se corrige en dos cadenas: una corrección en una deja el registro de la otra cadena aún enviando a sus lectores a un nombre que no nombra nada. Y la guarda permanente es la comprobación del lector misma: los nombres tal como están archivados pueden resolverse y sondearse en cualquier momento, por cualquiera, de modo que el próximo nombre muerto se encuentra leyendo, no por la visita fallida de un lector.",
+   "fr": "La correction tient sur les deux chaînes, parce que le défaut aussi. Les entrées déposées ne sont jamais modifiées : les entrées de correction (chaîne d'ancrage 323, avec sa jumelle à DCAC 29) lient le nom qui répond, bnb.stegverse.org, et nomment le défaut qu'elles corrigent. Un nom déposé sur deux chaînes se corrige sur deux chaînes — une correction sur l'une laisse le registre de l'autre chaîne envoyer encore ses lecteurs vers un nom qui ne nomme rien. Et la garde permanente est le contrôle du lecteur lui-même : les noms tels que déposés peuvent être résolus et sondés à tout moment, par quiconque, si bien que le prochain nom mort se trouve en lisant, et non par la visite échouée d'un lecteur.",
+   "it": "Il rimedio si regge su entrambe le catene, perché il difetto anche. Le voci archiviate non vengono mai modificate: le voci di correzione (catena di ancoraggio 323, con la sua gemella a DCAC 29) vincolano il nome che risponde, bnb.stegverse.org, e nominano il difetto che correggono. Un nome archiviato su due catene si corregge su due catene: una correzione su una lascia il registro dell'altra catena ancora a mandare i suoi lettori a un nome che non nomina nulla. E la guardia permanente è il controllo del lettore stesso: i nomi così come sono archiviati possono essere risolti e sondati in qualsiasi momento, da chiunque, così il prossimo nome morto si trova leggendo, non dalla visita fallita di un lettore.",
+   "nl": "Het herstel staat op beide ketens, omdat het defect dat ook doet. De gedeponeerde invoeren worden nooit bewerkt: correctie-invoeren (ankerketen 323, met haar tweeling bij DCAC 29) binden de naam die antwoordt, bnb.stegverse.org, en noemen het defect dat ze corrigeren. Een naam die op twee ketens is gedeponeerd, wordt op twee ketens gecorrigeerd — een correctie op de ene laat het record van de andere keten haar lezers nog steeds sturen naar een naam die niets noemt. En de staande wacht is de controle van de lezer zelf: namen zoals gedeponeerd kunnen op elk moment, door iedereen, worden opgelost en gepeild, zodat de volgende dode naam wordt gevonden door te lezen, niet door het mislukte bezoek van een lezer.",
+   "ja": "修復は両方のチェーンに立ちます。欠陥もそうだからです。ファイルされたエントリは決して編集されません。訂正エントリ（アンカーチェーン323、DCAC29の双子とともに）が応答する名前 bnb.stegverse.org を結びつけ、それらが訂正する欠陥を名指します。2つのチェーンにファイルされた名前は、2つのチェーンで訂正されます。一方だけの訂正では、もう一方のチェーンの記録は、その読み手を、何も指さない名前へ送り続けます。そして常設のガードは、読み手のチェックそのものです。ファイルされた名前は、いつでも、誰でも解決し調べることができるので、次の死んだ名前は、読み手の失敗した訪問によってではなく、読むことによって見つかります。"
+  },
+  {
+   "en": "Assessment",
+   "mr": "Mulyankan",
+   "es": "Evaluación",
+   "fr": "Évaluation",
+   "it": "Valutazione",
+   "nl": "Beoordeling",
+   "ja": "評価"
+  },
+  {
+   "en": "1. State the form of a hostname, and what a form check over hostnames can and cannot see. 2. Why did both chains replay MATCH while carrying the wrong name? 3. In the exhibit, which check condemns Record A, and why does the other check pass it? 4. The correction stands on both chains: why is one chain's correction not enough, and why is the filed entry itself left standing?",
+   "mr": "1. Hostname cha form sanga, ani hostnames varchi form check kay pahu shakto ani kay pahu shakat nahi te sanga. 2. Chukiche naav gheun donhi chains MATCH ka replay jhalya? 3. Exhibit madhe, Record A la konti chachani doshi tharavte, ani dusri chachani tyala ka paas karte? 4. Durusti donhi chains var ubhi aahe: eka chain chi durusti ka pureshi nahi, ani file keleli entry swataha tashi ka thevli jate?",
+   "es": "1. Enuncia la forma de un nombre de host, y lo que una comprobación de forma sobre nombres de host puede y no puede ver. 2. ¿Por qué ambas cadenas se reprodujeron MATCH llevando el nombre equivocado? 3. En la exhibición, ¿qué comprobación condena el registro A, y por qué la otra lo pasa? 4. La corrección se sostiene en ambas cadenas: ¿por qué no basta la corrección de una cadena, y por qué la entrada archivada misma queda en pie?",
+   "fr": "1. Énoncez la forme d'un nom d'hôte, et ce qu'un contrôle de forme sur les noms d'hôte peut et ne peut pas voir. 2. Pourquoi les deux chaînes se sont-elles rejouées MATCH en portant le faux nom ? 3. Dans la pièce, quel contrôle condamne l'enregistrement A, et pourquoi l'autre le laisse-t-il passer ? 4. La correction tient sur les deux chaînes : pourquoi la correction d'une seule chaîne ne suffit-elle pas, et pourquoi l'entrée déposée elle-même reste-t-elle en place ?",
+   "it": "1. Enuncia la forma di un hostname, e cosa un controllo di forma sugli hostname può e non può vedere. 2. Perché entrambe le catene si sono riprodotte MATCH portando il nome sbagliato? 3. Nell'esposizione, quale controllo condanna il record A, e perché l'altro lo lascia passare? 4. La correzione si regge su entrambe le catene: perché la correzione di una sola catena non basta, e perché la voce archiviata stessa resta in piedi?",
+   "nl": "1. Noem de vorm van een hostnaam, en wat een vormcontrole over hostnamen wel en niet kan zien. 2. Waarom herberekenden beide ketens tot MATCH met de verkeerde naam? 3. Welke controle in het exhibit veroordeelt record A, en waarom laat de andere hem door? 4. De correctie staat op beide ketens: waarom is de correctie van één keten niet genoeg, en waarom blijft de gedeponeerde invoer zelf staan?",
+   "ja": "1. ホスト名の形を述べ、ホスト名に対する形のチェックが見られるものと見られないものを述べてください。2. 間違った名前を持ちながら、両チェーンがMATCHとリプレイしたのはなぜですか。3. 展示では、どのチェックがレコードAを不合格にし、もう一方のチェックはなぜそれを通すのですか。4. 訂正は両方のチェーンに立ちます。一方のチェーンの訂正ではなぜ不十分で、ファイルされたエントリ自体はなぜそのまま残されるのですか。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karte, ani kay siddha karat nahi",
+   "es": "Lo que demuestra, y lo que no demuestra",
+   "fr": "Ce que cela prouve, et ce que cela ne prouve pas",
+   "it": "Cosa dimostra, e cosa non dimostra",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "それが証明することと、証明しないこと"
+  },
+  {
+   "en": "What it proves: a filed name is checkable against the world by any reader, at no cost beyond the lookup, and a correction can bind the answering name on every chain that carried the wrong one. What it does not prove: that a resolving name is the right name. A name can resolve and answer and still be the wrong rail's face, or a face that answers today and is gone tomorrow; resolution is necessary, never sufficient — the binding is proved by the answering face being the face the rest of the record describes, which is a further act of reading.",
+   "mr": "Te kay siddha karte: file kelele naav konatahi vachak jagashi tapasu shakto, lookup peksha adhik kharch nahi, ani durusti chukiche naav asnarya pratyek chain var uttar denare naav bandhu shakto. Te kay siddha karat nahi: resolve honare naav mhanje barobar naav. Ek naav resolve hou shakto ani uttar hi deu shakto tarihi te chukichya rail che face asu shakto, kinva aaj uttar denare ani udya nahise honare face asu shakto; resolution avashyak aahe, kadhihi puresa nahi — bandhan he uttar denare face mhanje record cha urvarit bhag varnan karte tech face aahe yane siddha hote, jo vachanacha pudcha act aahe.",
+   "es": "Lo que demuestra: un nombre archivado lo puede comprobar cualquier lector contra el mundo, sin costo más allá de la consulta, y una corrección puede vincular el nombre que responde en cada cadena que llevó el equivocado. Lo que no demuestra: que un nombre que se resuelve sea el nombre correcto. Un nombre puede resolverse y responder y aun así ser la cara del riel equivocado, o una cara que responde hoy y mañana ya no está; la resolución es necesaria, nunca suficiente: el vínculo se demuestra porque la cara que responde sea la cara que el resto del registro describe, que es un acto posterior de lectura.",
+   "fr": "Ce que cela prouve : un nom déposé peut être vérifié contre le monde par tout lecteur, sans coût au-delà de la consultation, et une correction peut lier le nom qui répond sur chaque chaîne qui a porté le faux. Ce que cela ne prouve pas : qu'un nom qui se résout soit le bon nom. Un nom peut se résoudre et répondre et être pourtant la face du mauvais rail, ou une face qui répond aujourd'hui et a disparu demain ; la résolution est nécessaire, jamais suffisante — le lien se prouve par le fait que la face qui répond est la face que le reste du registre décrit, ce qui est un acte ultérieur de lecture.",
+   "it": "Cosa dimostra: un nome archiviato è verificabile contro il mondo da qualsiasi lettore, senza costo oltre la consultazione, e una correzione può vincolare il nome che risponde su ogni catena che ha portato quello sbagliato. Cosa non dimostra: che un nome che si risolve sia il nome giusto. Un nome può risolversi e rispondere ed essere comunque la faccia della rotaia sbagliata, o una faccia che risponde oggi ed è sparita domani; la risoluzione è necessaria, mai sufficiente — il vincolo si dimostra dal fatto che la faccia che risponde sia la faccia che il resto del registro descrive, che è un ulteriore atto di lettura.",
+   "nl": "Wat het bewijst: een gedeponeerde naam is door elke lezer tegen de wereld te controleren, zonder kosten voorbij de opzoeking, en een correctie kan de naam die antwoordt binden op elke keten die de verkeerde droeg. Wat het niet bewijst: dat een oplossende naam de juiste naam is. Een naam kan oplossen en antwoorden en toch het gezicht van de verkeerde rail zijn, of een gezicht dat vandaag antwoordt en morgen weg is; resolutie is noodzakelijk, nooit voldoende — de binding wordt bewezen doordat het gezicht dat antwoordt het gezicht is dat de rest van het record beschrijft, wat een verdere handeling van lezen is.",
+   "ja": "それが証明すること：ファイルされた名前は、どの読み手でも、ルックアップ以上の費用なしに世界と照合でき、訂正は間違った名前を持ったすべてのチェーンで応答する名前を結びつけることができます。それが証明しないこと：解決される名前が正しい名前であること。名前は解決され応答しても、間違ったレールのフェイスであることがあり、あるいは今日応答して明日には消えているフェイスであることがあります。解決は必要ですが、決して十分ではありません。結びつきは、応答するフェイスが記録の残りが記述するフェイスであることによって証明されます。それは読むことのさらなる行為です。"
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50.",
+   "mr": "Shikshan khule aahe. Padtalni ha gated act aahe, manjur $0.50 var.",
+   "es": "El aprendizaje es abierto. La validación es el acto controlado, al precio ratificado de $0.50.",
+   "fr": "L'apprentissage est ouvert. La validation est l'acte contrôlé, au tarif ratifié de 0,50 $.",
+   "it": "L'apprendimento è aperto. La convalida è l'atto controllato, alla tariffa ratificata di $0.50.",
+   "nl": "Leren is open. Validatie is de gecontroleerde handeling, tegen het bekrachtigde tarief van $0,50.",
+   "ja": "学習は開かれています。検証はゲートされた行為で、批准された$0.50です。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Vishay suchikade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retour à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

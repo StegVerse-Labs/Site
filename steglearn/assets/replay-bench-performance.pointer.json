@@ -1,0 +1,11 @@
+{
+  "asset": "replay-bench-performance.mp4",
+  "served_path": "/replay-bench-performance.mp4",
+  "bytes": 554832,
+  "sha256": "ac1a53877e33c9761603eb369c7d8aaaf1d3fd113ee85dddc6632b31291bdd48",
+  "store": "cloudflare-kv",
+  "namespace_title": "steglearn-state",
+  "namespace_id": "9c17b1967be54b58bb07b30077c501ac",
+  "key": "asset:mp4",
+  "note": "The corpus's one binary rides the edge asset store, not the git carriage (the snapshot push rejects binaries). Seeded by digest-verified fetch from the live public face before the serving switch; served by the steglearn Worker with Range support; the digest is verified at seed time and at readback. PUBLICATION_PROCESS pointer-plus-digest form, with the bytes served from StegVerse's own edge store."
+}

@@ -1,0 +1,115 @@
+{
+ "page": "kv-interface",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "KV Interface",
+   "mr": "KV Interface",
+   "es": "Interfaz KV",
+   "fr": "Interface KV",
+   "it": "Interfaccia KV",
+   "nl": "KV-interface",
+   "ja": "KVインターフェース"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "The KV Interface is the member surface: entry is one card, a handle and a KV class among MyKV, OrgKV, CompanyKV, GovKV, EDUKV, and now DevKV, and the entry stands the member's KV up as a transition, its Assistant resident installed and ledgered in the same act. There is no account creation separate from the standing of the record.",
+   "mr": "KV Interface mhanje sadasya surface: pravesh mhanje ek card, ek handle ani MyKV, OrgKV, CompanyKV, GovKV, EDUKV, ani aata DevKV yapaiki ek KV varg, ani pravesh sadasyachya KV la sankraman mhanun ubhe karto, tyacha Assistant rahivashi tyach krutit install ani ledger madhe nondlela. Record chya stithipeksha vegle khate tayar karne astitvat nahi.",
+   "es": "La Interfaz KV es la superficie del miembro: la entrada es una tarjeta, un identificador y una clase KV entre MyKV, OrgKV, CompanyKV, GovKV, EDUKV, y ahora DevKV, y la entrada levanta el KV del miembro como una transición, su residente Assistant instalado y asentado en el libro en el mismo acto. No hay creación de cuenta separada de la posición del registro.",
+   "fr": "L'Interface KV est la surface du membre : l'entrée est une carte, un identifiant et une classe KV parmi MyKV, OrgKV, CompanyKV, GovKV, EDUKV, et maintenant DevKV, et l'entrée dresse le KV du membre comme une transition, son résident Assistant installé et inscrit au grand livre dans le même acte. Il n'y a pas de création de compte séparée de la position du registre.",
+   "it": "L'Interfaccia KV è la superficie del membro: l'ingresso è una carta, un handle e una classe KV tra MyKV, OrgKV, CompanyKV, GovKV, EDUKV, e ora DevKV, e l'ingresso alza il KV del membro come una transizione, il suo residente Assistant installato e registrato nel libro mastro nello stesso atto. Non esiste creazione di account separata dalla posizione del registro.",
+   "nl": "De KV-interface is het ledenoppervlak: toegang is één kaart, een handle en een KV-klasse onder MyKV, OrgKV, CompanyKV, GovKV, EDUKV, en nu DevKV, en de toegang zet de KV van het lid overeind als een transitie, met haar Assistant-bewoner geïnstalleerd en geboekt in het grootboek in dezelfde handeling. Er is geen accountcreatie los van de standing van het record.",
+   "ja": "KVインターフェースはメンバーの表面です。入口は1枚のカード、ハンドル、そしてMyKV、OrgKV、CompanyKV、GovKV、EDUKV、そして今はDevKVの中のKVクラスであり、入口はメンバーのKVを遷移として立て、そのAssistant常駐者は同じ行為の中でインストールされ台帳に記録されます。記録の立場から分離したアカウント作成は存在しません。"
+  },
+  {
+   "en": "The ask is the interface's discipline: EOS answers over the member's own chain only, the answer cites the receipt it came from, and the query itself is ledgered. An answer that cannot cite its receipt is not given, because on this surface an uncited answer is indistinguishable from an invented one.",
+   "mr": "Vicharne hich interface chi shist ahe: EOS fakt sadasyachya swatachya chain varch uttar dete, uttar je pavativarun ale ticha sandarbha dete, ani prashna swataha ledger madhe nondla jato. Je uttar tyachi pavati sandarbha deu shakat nahi te dile jaat nahi, karan ya surface var sandarbharahit uttar shodhlelya uttarapasun vegle olakhata yet nahi.",
+   "es": "La pregunta es la disciplina de la interfaz: EOS responde solo sobre la propia cadena del miembro, la respuesta cita el recibo del que vino, y la consulta misma se asienta en el libro. Una respuesta que no puede citar su recibo no se da, porque en esta superficie una respuesta sin cita es indistinguible de una inventada.",
+   "fr": "La demande est la discipline de l'interface : EOS répond sur la propre chaîne du membre seulement, la réponse cite le reçu dont elle vient, et la requête elle-même est inscrite au grand livre. Une réponse qui ne peut pas citer son reçu n'est pas donnée, parce que sur cette surface une réponse sans citation est indiscernable d'une réponse inventée.",
+   "it": "La domanda è la disciplina dell'interfaccia: EOS risponde solo sulla catena propria del membro, la risposta cita la ricevuta da cui è venuta, e la interrogazione stessa è registrata nel libro mastro. Una risposta che non può citare la sua ricevuta non viene data, perché su questa superficie una risposta senza citazione è indistinguibile da una inventata.",
+   "nl": "Het vragen is de discipline van de interface: EOS antwoordt alleen over de eigen keten van het lid, het antwoord citeert het ontvangstbewijs waaruit het kwam, en de vraag zelf wordt geboekt in het grootboek. Een antwoord dat zijn ontvangstbewijs niet kan citeren, wordt niet gegeven, omdat op dit oppervlak een ongeciteerd antwoord niet te onderscheiden is van een verzonnen antwoord.",
+   "ja": "尋ねることがインターフェースの規律です。EOSはメンバー自身のチェーン上でのみ答え、答えはそれが来た領収書を引用し、問い合わせ自体が台帳に記録されます。その領収書を引用できない答えは与えられません。この表面では、引用のない答えは作り出された答えと区別できないからです。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "The exercise enters a member, stands the KV, and asks questions whose answers stand in the chain and questions whose answers do not. The student's check is the citation: every given answer names its receipt, and the questions without one are answered as the record answers them, by opening the matter rather than by filling the silence.",
+   "mr": "Ha sarav sadasyala pravesh deto, KV ubhe karto, ani ase prashna vicharto jyanchi uttare chain madhe ubhi ahet ani ase prashna jyanchi uttare ubhi nahit. Vidyarthyachi tapasani mhanje sandarbha: dilele pratyek uttar tyachya pavatache nav dete, ani pavati naslelya prashnanna record jevha uttar dete tasach uttar dile jate, shantata bharnyaivaji vishay ughadun.",
+   "es": "El ejercicio ingresa a un miembro, levanta el KV, y hace preguntas cuyas respuestas están en la cadena y preguntas cuyas respuestas no lo están. La comprobación del estudiante es la cita: cada respuesta dada nombra su recibo, y las preguntas sin uno se responden como el registro las responde, abriendo el asunto en lugar de llenar el silencio.",
+   "fr": "L'exercice fait entrer un membre, dresse le KV, et pose des questions dont les réponses se tiennent dans la chaîne et des questions dont les réponses ne s'y tiennent pas. La vérification de l'étudiant est la citation : chaque réponse donnée nomme son reçu, et les questions sans reçu sont répondues comme le registre les répond, en ouvrant l'affaire plutôt qu'en remplissant le silence.",
+   "it": "L'esercizio fa entrare un membro, alza il KV, e pone domande le cui risposte stanno nella catena e domande le cui risposte non vi stanno. La verifica dello studente è la citazione: ogni risposta data nomina la sua ricevuta, e le domande senza una ricevuta sono risposte come il registro le risponde, aprendo la questione piuttosto che riempiendo il silenzio.",
+   "nl": "De oefening laat een lid binnen, zet de KV overeind, en stelt vragen waarvan de antwoorden in de keten staan en vragen waarvan de antwoorden dat niet doen. De controle van de student is de citatie: elk gegeven antwoord noemt zijn ontvangstbewijs, en de vragen zonder een worden beantwoord zoals het record ze beantwoordt, door de zaak te openen in plaats van de stilte te vullen.",
+   "ja": "この演習は、メンバーを入場させ、KVを立て、その答えがチェーンの中に立つ質問と、答えが立たない質問を尋ねます。学生の確認は引用です。与えられたすべての答えはその領収書を名指し、領収書のない質問は、沈黙を埋めるのではなく案件を開くことによって、記録が答える通りに答えられます。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "The pair at this integration is the ledgered query and the cited receipt. The member holds the citation in the answer they received; the KV holds the query and the entry the answer came from. Either half checks the other, and the citation is what makes the answer portable: it can be shown to a stranger, who can check it against the chain.",
+   "mr": "Ya integration var jodi mhanje ledger madhe nondlela prashna ani sandarbhit pavati. Sadasya tyala milalelya uttarat sandarbha thevto; KV prashna ani uttar jya nonditun ale ti nond thevte. Donhinpaiki konatahi ardha bhag dusryala tapasto, ani sandarbhach uttarala vahanyajoge banavto: te anolakhi vyaktila dakhavta yete, jo te chain viruddha tapasu shakto.",
+   "es": "El par en esta integración es la consulta asentada en el libro y el recibo citado. El miembro guarda la cita en la respuesta que recibió; el KV guarda la consulta y la entrada de la que vino la respuesta. Cualquiera de las mitades comprueba la otra, y la cita es lo que hace portable la respuesta: puede mostrarse a un extraño, que puede comprobarla contra la cadena.",
+   "fr": "La paire à cette intégration est la requête inscrite au grand livre et le reçu cité. Le membre conserve la citation dans la réponse qu'il a reçue ; le KV conserve la requête et l'entrée dont la réponse vient. L'une ou l'autre moitié vérifie l'autre, et la citation est ce qui rend la réponse portable : elle peut être montrée à un étranger, qui peut la vérifier face à la chaîne.",
+   "it": "La coppia in questa integrazione è la interrogazione registrata nel libro mastro e la ricevuta citata. Il membro conserva la citazione nella risposta che ha ricevuto; il KV conserva la interrogazione e la voce da cui la risposta è venuta. Ciascuna metà verifica l'altra, e la citazione è ciò che rende la risposta portabile: può essere mostrata a un estraneo, che può verificarla a confronto con la catena.",
+   "nl": "Het paar bij deze integratie is de in het grootboek geboekte vraag en het geciteerde ontvangstbewijs. Het lid bewaart de citatie in het antwoord dat hij ontving; de KV bewaart de vraag en de post waaruit het antwoord kwam. Elk van beide helften controleert de ander, en de citatie is wat het antwoord draagbaar maakt: het kan aan een vreemde worden getoond, die het tegen de keten kan controleren.",
+   "ja": "この統合におけるペアは、台帳に記録された問い合わせと、引用された領収書です。メンバーは受け取った答えの中に引用を保持し、KVは問い合わせと、答えが来たエントリを保持します。どちらの半分も他方を照合し、引用こそが答えをポータブルにします。それは見知らぬ人に見せることができ、その人はそれをチェーンと照合できます。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: a member surface can admit a person and answer them entirely from their own record, with receipts as the medium. What it does not prove: anything about any other member's KV. The interface's boundary is the member's own chain.",
+   "mr": "Te kay siddha karta: sadasya surface eka vyaktila pravesh deu shakto ani tyala purnapane tyachya swatachya record varun uttar deu shakto, pavtya madhyam mhanun. Te kay siddha karat nahi: dusrya konatyahi sadasyachya KV baddal kahihi. Interface chi seema mhanje sadasyachi swatachi chain.",
+   "es": "Lo que prueba: una superficie de miembro puede admitir a una persona y responderle enteramente desde su propio registro, con los recibos como medio. Lo que no prueba: nada sobre el KV de ningún otro miembro. El límite de la interfaz es la propia cadena del miembro.",
+   "fr": "Ce qu'elle prouve : une surface de membre peut admettre une personne et lui répondre entièrement depuis son propre registre, avec les reçus comme médium. Ce qu'elle ne prouve pas : quoi que ce soit sur le KV d'aucun autre membre. La limite de l'interface est la propre chaîne du membre.",
+   "it": "Cosa prova: una superficie di membro può ammettere una persona e risponderle interamente dal suo proprio registro, con le ricevute come mezzo. Cosa non prova: nulla sul KV di alcun altro membro. Il confine dell'interfaccia è la catena propria del membro.",
+   "nl": "Wat het bewijst: een ledenoppervlak kan een persoon toelaten en hem volledig uit zijn eigen record antwoorden, met ontvangstbewijzen als medium. Wat het niet bewijst: iets over de KV van enig ander lid. De grens van de interface is de eigen keten van het lid.",
+   "ja": "証明すること：メンバーの表面は、人を入場させ、その人自身の記録からのみ完全に答えることができ、領収書が媒体となります。証明しないこと：他のどのメンバーのKVについても何も証明しません。インターフェースの境界は、メンバー自身のチェーンです。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

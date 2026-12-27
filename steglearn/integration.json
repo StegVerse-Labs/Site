@@ -1,0 +1,115 @@
+{
+ "page": "integration",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "Integration",
+   "mr": "Ekikaran",
+   "es": "Integración",
+   "fr": "Intégration",
+   "it": "Integrazione",
+   "nl": "Integratie",
+   "ja": "統合"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "Integration is the ecosystem's carriage proof. The full KV package is carried in a chain surface, reconstructed from the chain alone, and installed from the reconstruction. If the reconstruction installs and stands, the chain was a sufficient carrier: the package traveled as a record, not as a shipment of files whose integrity rests on the transport.",
+   "mr": "Ekikaran mhanje ecosystem cha vahak purava. Purn KV package ek chain surface madhe vahile jate, fakt chain varunach punha bandhale jate, ani tya punarbandhanitun install kele jate. Jar punarbandhani install hote ani ubhi rahate, tar chain puresa vahak hota: package record mhanun pravas karat gele, file chya pathvanuk mhanun nahi jichi akhandata vahatukivar avalambun ahe.",
+   "es": "La integración es la prueba de transporte del ecosistema. El paquete KV completo se lleva en una superficie de cadena, se reconstruye desde la cadena sola, y se instala desde la reconstrucción. Si la reconstrucción se instala y está en pie, la cadena fue un portador suficiente: el paquete viajó como un registro, no como un envío de archivos cuya integridad descansa en el transporte.",
+   "fr": "L'intégration est la preuve de transport de l'écosystème. Le paquet KV complet est porté dans une surface de chaîne, reconstruit depuis la chaîne seule, et installé depuis la reconstruction. Si la reconstruction s'installe et se tient, la chaîne a été un porteur suffisant : le paquet a voyagé comme un registre, pas comme un envoi de fichiers dont l'intégrité repose sur le transport.",
+   "it": "L'integrazione è la prova di trasporto dell'ecosistema. Il pacchetto KV completo è portato in una superficie di catena, ricostruito dalla catena sola, e installato dalla ricostruzione. Se la ricostruzione si installa e sta in piedi, la catena è stata un portatore sufficiente: il pacchetto ha viaggiato come un registro, non come una spedizione di file la cui integrità poggia sul trasporto.",
+   "nl": "Integratie is het vervoerbewijs van het ecosysteem. Het volledige KV-pakket wordt gedragen in een ketenoppervlak, gereconstrueerd uit de keten alleen, en geïnstalleerd uit de reconstructie. Als de reconstructie installeert en staat, was de keten een voldoende drager: het pakket reisde als een record, niet als een zending bestanden waarvan de integriteit op het transport rust.",
+   "ja": "統合は、エコシステムの運搬の証明です。完全なKVパッケージはチェーン表面で運ばれ、チェーンのみから再構築され、その再構築からインストールされます。再構築がインストールされ立てば、チェーンは十分な運搬者でした。パッケージは、その完全性が輸送に依存するファイルの発送としてではなく、記録として移動しました。"
+  },
+  {
+   "en": "The exercise goes further. A second chain carries the first chain's anchor, and the first is verified through it, which is the dual-record shape at the level of whole chains. Crossings stand in both their forms, BOUND and UNBOUND, named as such. And a tampered entry is introduced and caught, because a carriage proof that cannot catch tampering proves only that copying works.",
+   "mr": "Ha sarav pudhe jato. Dusri chain pahilya chain cha anchor vahate, ani pahili tichyadware padtali jate, je purn chain chya patalivar dual-record cha aakar ahe. Crossing tyanchya donhi rupat ubhe ahet, BOUND ani UNBOUND, tasach nav dilele. Ani ek badalleli nond anali jate ani pakadli jate, karan jo vahak purava badal pakadu shakat nahi to fakt nakkal kam karte hevdhach siddha karto.",
+   "es": "El ejercicio va más lejos. Una segunda cadena lleva el ancla de la primera cadena, y la primera se verifica a través de ella, que es la forma de registro dual al nivel de cadenas enteras. Los cruces están en ambas formas, BOUND y UNBOUND, nombrados como tales. Y una entrada alterada se introduce y se atrapa, porque una prueba de transporte que no puede atrapar la alteración prueba solo que copiar funciona.",
+   "fr": "L'exercice va plus loin. Une deuxième chaîne porte l'ancre de la première chaîne, et la première est vérifiée à travers elle, ce qui est la forme de double registre au niveau des chaînes entières. Les croisements se tiennent dans leurs deux formes, BOUND et UNBOUND, nommés comme tels. Et une entrée altérée est introduite et attrapée, parce qu'une preuve de transport qui ne peut pas attraper l'altération prouve seulement que copier fonctionne.",
+   "it": "L'esercizio va oltre. Una seconda catena porta l'ancora della prima catena, e la prima è verificata attraverso essa, che è la forma a doppio registro al livello di catene intere. Gli incroci stanno in entrambe le loro forme, BOUND e UNBOUND, nominati come tali. E una voce alterata viene introdotta e catturata, perché una prova di trasporto che non può catturare l'alterazione prova solo che copiare funziona.",
+   "nl": "De oefening gaat verder. Een tweede keten draagt het anker van de eerste keten, en de eerste wordt erdoor geverifieerd, wat de dual-recordvorm is op het niveau van hele ketens. Kruisingen staan in beide vormen, BOUND en UNBOUND, als zodanig benoemd. En een gemanipuleerde invoer wordt geïntroduceerd en betrapt, omdat een vervoerbewijs dat manipulatie niet kan betrappen, alleen bewijst dat kopiëren werkt.",
+   "ja": "演習はさらに進みます。2番目のチェーンが最初のチェーンのアンカーを運び、最初のチェーンはそれを通して検証されます。これはチェーン全体のレベルでの二重記録の形です。横断は両方の形、BOUNDとUNBOUNDで立ち、そのように名指されます。そして改ざんされたエントリが導入されて捕捉されます。改ざんを捕捉できない運搬の証明は、コピーが機能することだけを証明するからです。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "The exercise runs from the suite's own tree and emits its record: package carried, reconstructed, installed, cross-verified through the second chain, tamper caught. The student's check is the reconstruction: it is built from the chain alone, with the original package nowhere consulted, which is the whole claim.",
+   "mr": "Ha sarav suite chya swatachya vrukshatun chalato ani tyacha record baher takto: package vahilele, punha bandhlele, install kelele, dusrya chain madhun paraspar padtallele, badal pakadlele. Vidyarthyachi tapasani mhanje punarbandhani: ti fakt chain varun bandhli jate, mool package kuthehi sallamaslat na gheta, jo sampurn dava ahe.",
+   "es": "El ejercicio se ejecuta desde el propio árbol de la suite y emite su registro: paquete llevado, reconstruido, instalado, verificado en cruz a través de la segunda cadena, alteración atrapada. La comprobación del estudiante es la reconstrucción: está construida desde la cadena sola, sin consultar el paquete original en ninguna parte, que es toda la afirmación.",
+   "fr": "L'exercice tourne depuis le propre arbre de la suite et émet son registre : paquet porté, reconstruit, installé, vérifié en croix à travers la deuxième chaîne, altération attrapée. La vérification de l'étudiant est la reconstruction : elle est construite depuis la chaîne seule, le paquet original n'étant consulté nulle part, ce qui est toute l'affirmation.",
+   "it": "L'esercizio gira dal proprio albero della suite ed emette il suo registro: pacchetto portato, ricostruito, installato, verificato in croce attraverso la seconda catena, alterazione catturata. La verifica dello studente è la ricostruzione: è costruita dalla catena sola, con il pacchetto originale consultato in nessun luogo, che è l'intera affermazione.",
+   "nl": "De oefening draait vanuit de eigen boom van de suite en zendt haar record uit: pakket gedragen, gereconstrueerd, geïnstalleerd, kruislings geverifieerd door de tweede keten, manipulatie betrapt. De controle van de student is de reconstructie: zij is gebouwd uit de keten alleen, met het originele pakket nergens geraadpleegd, wat de hele claim is.",
+   "ja": "演習はスイート自身のツリーから実行され、その記録を発行します。パッケージが運ばれ、再構築され、インストールされ、2番目のチェーンを通して相互検証され、改ざんが捕捉されます。学生の確認は再構築です。それはチェーンのみから構築され、元のパッケージはどこにも参照されません。それが主張のすべてです。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "The pair at this integration is the carrying chain and the chain that carries its anchor. The first holds the package; the second holds the first's standing. Verification walks the pair: reconstruct from the first, check the reconstruction against the anchor the second holds, and the package's integrity never depends on one record's word.",
+   "mr": "Ya integration var jodi mhanje vahak chain ani ticha anchor vahnari chain. Pahili package thevte; dusri pahilichi stithi thevte. Padtalni jodila chalte: pahilitun punha bandha, punarbandhani dusri thevate tya anchor viruddha tapasa, ani package chi akhandata kadhihi eka record chya shabdavara avalambun naste.",
+   "es": "El par en esta integración es la cadena que lleva y la cadena que lleva su ancla. La primera guarda el paquete; la segunda guarda la posición de la primera. La verificación recorre el par: reconstruir desde la primera, comprobar la reconstrucción contra el ancla que la segunda guarda, y la integridad del paquete nunca depende de la palabra de un solo registro.",
+   "fr": "La paire à cette intégration est la chaîne qui porte et la chaîne qui porte son ancre. La première conserve le paquet ; la deuxième conserve la position de la première. La vérification parcourt la paire : reconstruire depuis la première, vérifier la reconstruction face à l'ancre que la deuxième conserve, et l'intégrité du paquet ne dépend jamais de la parole d'un seul registre.",
+   "it": "La coppia in questa integrazione è la catena che porta e la catena che porta la sua ancora. La prima conserva il pacchetto; la seconda conserva la posizione della prima. La verifica percorre la coppia: ricostruire dalla prima, verificare la ricostruzione a confronto con l'ancora che la seconda conserva, e l'integrità del pacchetto non dipende mai dalla parola di un solo registro.",
+   "nl": "Het paar bij deze integratie is de dragende keten en de keten die haar anker draagt. De eerste bewaart het pakket; de tweede bewaart de standing van de eerste. Verificatie loopt het paar af: reconstrueer uit de eerste, controleer de reconstructie tegen het anker dat de tweede bewaart, en de integriteit van het pakket hangt nooit af van het woord van één record.",
+   "ja": "この統合におけるペアは、運ぶチェーンと、そのアンカーを運ぶチェーンです。最初はパッケージを保持し、2番目は最初のものの立場を保持します。検証はペアをたどります。最初から再構築し、その再構築を2番目が保持するアンカーと照合することで、パッケージの完全性は決して1つの記録の言葉に依存しません。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: a chain can carry a working system whole, and the carried system can be verified through a second record. What it does not prove: that the carried package is current. Carriage proves integrity at the anchor it carries; a newer package is a new carriage, not an update to this one.",
+   "mr": "Te kay siddha karta: ek chain karyarat pranali sampurn vahoon neu shakte, ani vahileli pranali dusrya record madhun padtali jau shakte. Te kay siddha karat nahi: vahilele package sadhyache ahe he. Vahak to vahato tya anchor var akhandata siddha karte; naveen package mhanje naveen vahak, yache adyatan nahi.",
+   "es": "Lo que prueba: una cadena puede llevar un sistema funcionando entero, y el sistema llevado puede verificarse a través de un segundo registro. Lo que no prueba: que el paquete llevado sea actual. El transporte prueba la integridad en el ancla que lleva; un paquete más nuevo es un transporte nuevo, no una actualización de este.",
+   "fr": "Ce qu'elle prouve : une chaîne peut porter un système fonctionnant en entier, et le système porté peut être vérifié à travers un deuxième registre. Ce qu'elle ne prouve pas : que le paquet porté soit actuel. Le transport prouve l'intégrité à l'ancre qu'il porte ; un paquet plus nouveau est un nouveau transport, pas une mise à jour de celui-ci.",
+   "it": "Cosa prova: una catena può portare un sistema funzionante intero, e il sistema portato può essere verificato attraverso un secondo registro. Cosa non prova: che il pacchetto portato sia attuale. Il trasporto prova l'integrità all'ancora che porta; un pacchetto più nuovo è un trasporto nuovo, non un aggiornamento di questo.",
+   "nl": "Wat het bewijst: een keten kan een werkend systeem in zijn geheel dragen, en het gedragen systeem kan worden geverifieerd door een tweede record. Wat het niet bewijst: dat het gedragen pakket actueel is. Vervoer bewijst integriteit bij het anker dat het draagt; een nieuwer pakket is een nieuw vervoer, geen update van dit.",
+   "ja": "証明すること：チェーンは、動作するシステムを丸ごと運ぶことができ、運ばれたシステムは2番目の記録を通して検証できます。証明しないこと：運ばれたパッケージが最新であるということ。運搬は、それが運ぶアンカーにおける完全性を証明します。より新しいパッケージは新しい運搬であり、これの更新ではありません。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

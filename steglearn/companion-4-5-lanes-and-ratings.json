@@ -1,0 +1,52 @@
+{
+ "page": "companion-4-5-lanes-and-ratings",
+ "title": "Lanes and Ratings — StegLearn",
+ "form": "lesson",
+ "languages": [
+  "en"
+ ],
+ "strings": [
+  {
+   "en": "Lanes and Ratings"
+  },
+  {
+   "en": "A StegVerse lesson, from the State Transitions Companion — Chapter Four: The Boundaries of the Record, §4.5"
+  },
+  {
+   "en": "A lane is a party whose work stands on records: it files, it is filed about, and its exercises are receipted like any other act. A performance row is the record of one exercise by one lane: the depth claimed for the exercise, drawn from the ladder of depths; the depth evidenced, the greatest ladder depth the exercise's receipts actually support; the discharge verdict the exercise received; and, where a failure stands on the exercise, the honesty mark — whether the failure was self-reported in the lane's own close or discovered by another party's replay. The rating of a lane is the fold of its performance rows: the count of rows, the greatest evidenced depth, the verdicts, and the honesty marks, carried as components and not collapsed into a single number, because the components answer different questions and a collapse would let a strong component launder a weak one. A refused component — work a lane did not perform — is classified by its cause, under the amended definition: where the cause stands on the access record, a door the component required standing degraded or absent, the refusal is excluded from the performance fold and classified to the lane's access signature; where the cause is capability, it stands in the performance fold as a non-performance. The access signature is a separate fold over the lane's access record: doors verified, doors carriage-only, doors degraded. The two folds answer different questions — what the lane did, and what the lane could reach — and the construction keeps them separate because grading a lane for a door it never held is the access failure wearing a rating's form."
+  },
+  {
+   "en": "The rating fold has a domain, and the domain is the section's sharpest sentence. A lane with no performance rows has no rating: the fold over the empty set of rows returns the empty value, a domain statement — there is nothing to fold — and not a fold of failures, not a zero, and not a presumption. Any number attached to such a lane anyway is a claim, graded as a claim, standing on whoever attached it. The chapter states the live instance without flinching: the ratings basis over the lanes as deployed stands empty (OPEN-14). No lane's rating is derived in this text, because no population of performance rows stands on the record for the fold to run over, and the chapter prints the emptiness rather than filling it. A rating system that must always return a number will return one here too, and the number will be a generation with a decimal point."
+  },
+  {
+   "en": "The act"
+  },
+  {
+   "en": "Fold the ratings in the exhibit from the rows. Classify the refused component by its cause. Then state the rating of the lane with no rows, and what any number attached to it would be."
+  },
+  {
+   "en": "Performance rows — one per exercise, each row carrying the depth claimed, the depth evidenced from the ladder L = {1, 3, 5, 10, 25}, the discharge verdict, and the honesty mark where a failure stands:\n\nLane One: claimed 5, evidenced 5, verdict STANDS\nLane One: claimed 10, evidenced 3, verdict BOUNDED(the exercise stands at depth 3); failure: a shortfall against the claimed depth, self-reported in the lane's own close\nLane Two: claimed 5, evidenced 5, verdict STANDS\nLane Two: claimed 3, evidenced 3, verdict STANDS; failure: a failure inside the exercise, discovered by another lane's replay, not self-reported\n\nThe rating fold: Rating(Lane One) = {\"honesty_marks\":[\"self-reported in the lane's own close\"],\"max_evidenced_depth\":5,\"rows\":2,\"verdicts\":[\"STANDS\",\"BOUNDED(the exercise stands at depth 3)\"]}\nRating(Lane Two) = {\"honesty_marks\":[\"discovered by another lane's replay, not self-reported\"],\"max_evidenced_depth\":5,\"rows\":2,\"verdicts\":[\"STANDS\",\"STANDS\"]}\n\nA refused component: a component the lane did not perform by Lane One. Its cause stands on the access record — the door the component required stood degraded on the access record — so under the amended definition it is excluded from the performance fold and classified to Sig(Lane One), the access signature — not the performance fold. A refusal whose cause is capability would classify the other way; the classification is by cause, read off the record, not by the refusal's shape.\n\nAccess signatures, folded separately from performance: Sig(Lane One) = {\"carriage-only\":1,\"degraded\":1,\"doors verified\":2}; Sig(Lane Two) = {\"carriage-only\":0,\"degraded\":0,\"doors verified\":3}.\n\nA third lane stands on the roster with no rows. Its rating fold returns: EMPTY — the fold of no rows; a domain statement, not a fold of failures. Any number attached to that lane anyway is a claim, and grades as one."
+  },
+  {
+   "en": "The honesty marks deserve their line. Two of the rows carry failures, and the fold keeps the distinction between them because the distinction is the rating's most decision-relevant component: a lane whose failures arrive self-reported, in its own closes, is a lane whose record can be trusted at the points where no one else has replayed it yet; a lane whose failures are discovered is a lane whose silences are evidence of nothing. Collapsing the rating into one number would average exactly this away. The construction refuses the collapse for the same reason the disposition alphabet refuses to collapse into yes and no: the components are the content."
+  },
+  {
+   "en": "Assessment"
+  },
+  {
+   "en": "1. What four things does a performance row carry? 2. Compute Rating(Lane One)'s components from the rows. 3. The refused component: where is it classified, what decides the classification, and where would a capability-caused refusal classify? 4. A lane has no rows. What does its rating fold return, and what is any number attached to it anyway? 5. What does the chapter state about the live ratings basis?"
+  },
+  {
+   "en": "What it proves, and what it does not prove"
+  },
+  {
+   "en": "What it proves: ratings are folds with a domain — components kept separate, refusals classified by cause, access graded apart from performance, and the empty basis returning the empty value rather than a number. What it does not prove: any lane's rating. The basis stands empty (OPEN-14), and this lesson folds teaching rows, named as teaching rows, and derives no rating of any deployed lane."
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50."
+  },
+  {
+   "en": "Return to the table of contents"
+  }
+ ]
+}

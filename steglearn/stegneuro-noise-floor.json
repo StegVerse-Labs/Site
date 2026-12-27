@@ -1,0 +1,169 @@
+{
+ "page": "stegneuro-noise-floor",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "The Noise Floor — StegLearn",
+   "mr": "Noise Floor — StegLearn",
+   "es": "El suelo de ruido — StegLearn",
+   "fr": "Le plancher de bruit — StegLearn",
+   "it": "Il fondo di rumore — StegLearn",
+   "nl": "De ruisvloer — StegLearn",
+   "ja": "ノイズフロア — StegLearn"
+  },
+  {
+   "en": "The Noise Floor",
+   "mr": "Noise Floor",
+   "es": "El suelo de ruido",
+   "fr": "Le plancher de bruit",
+   "it": "Il fondo di rumore",
+   "nl": "De ruisvloer",
+   "ja": "ノイズフロア"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "The neural experiment earned this rule by failing without it. Its overlay compared the two routes' activation digests at a fixed quantization, and graded a segment degraded whenever the digests differed. In the clean arm, with nothing wrong anywhere, the rule marked clean segments DEGRADED: the two routes' arithmetic, one in double precision and one in single, straddled the digest boundary on a handful of samples. Agreement stood at 199 of 200 at the first hidden layer and 197 of 200 at the output, and the first-degraded localization pointed at a healthy segment in both arms, the clean one and the degraded one alike. Binary agreement had graded arithmetic noise as signal loss.",
+   "mr": "Neural experiment la ha rule tyashivay fail hounach midala. Tyachya overlay ne done routes chya activation digests chi fixed quantization var tulna keli, ani jevha kadhi digests vegle aale tevha segment degraded grade kele. Clean arm madhe, kuthehi kahich wrong nasatana, rule ne clean segments DEGRADED mark kele: done routes che arithmetic, ek double precision madhe ani ek single madhe, thodya samples var digest boundary chya donhi bajunna gele. Agreement pahilya hidden layer var 199 of 200 ubhe rahile ani output var 197 of 200, ani first-degraded localization ne donhi arms madhe, clean arm ani degraded arm donhi madhe, healthy segment kade bot dakhavle. Binary agreement ne arithmetic noise la signal loss mhanun grade kele hote.",
+   "es": "El experimento neural se ganó esta regla al fracasar sin ella. Su superposición comparó los resúmenes de activación de las dos rutas con una cuantización fija, y graduó un segmento como degradado siempre que los resúmenes diferían. En el brazo limpio, sin nada mal en ninguna parte, la regla marcó segmentos limpios como DEGRADED: la aritmética de las dos rutas, una en doble precisión y otra en simple, se situó a ambos lados del límite del resumen en un puñado de muestras. La concordancia se situó en 199 of 200 en la primera capa oculta y 197 of 200 en la salida, y la localización del primer degradado apuntó a un segmento sano en ambos brazos, el limpio y el degradado por igual. La concordancia binaria había graduado el ruido aritmético como pérdida de señal.",
+   "fr": "L'expérience neurale a gagné cette règle en échouant sans elle. Sa superposition a comparé les résumés d'activation des deux routes à une quantification fixe, et a gradué un segment comme dégradé chaque fois que les résumés différaient. Dans le bras propre, sans rien d'anormal nulle part, la règle a marqué des segments propres comme DEGRADED : l'arithmétique des deux routes, l'une en double précision et l'autre en simple, chevauchait la limite du résumé sur une poignée d'échantillons. L'accord s'est établi à 199 of 200 à la première couche cachée et 197 of 200 à la sortie, et la localisation du premier dégradé a pointé un segment sain dans les deux bras, le propre et le dégradé également. L'accord binaire avait gradué le bruit arithmétique comme une perte de signal.",
+   "it": "L'esperimento neurale si è guadagnato questa regola fallendo senza di essa. Il suo overlay ha confrontato i digest di attivazione delle due rotte a una quantizzazione fissa, e ha graduato un segmento come degradato ogni volta che i digest differivano. Nel braccio pulito, senza nulla di sbagliato da nessuna parte, la regola ha marcato segmenti puliti come DEGRADED: l'aritmetica delle due rotte, una in doppia precisione e una in singola, si è posta a cavallo del confine del digest su una manciata di campioni. L'accordo si è attestato a 199 of 200 al primo strato nascosto e 197 of 200 all'uscita, e la localizzazione del primo degradato ha puntato a un segmento sano in entrambi i bracci, quello pulito e quello degradato allo stesso modo. L'accordo binario aveva graduato il rumore aritmetico come perdita di segnale.",
+   "nl": "Het neurale experiment verdiende deze regel door zonder haar te falen. De overlay vergeleek de activeringsdigests van de twee routes bij een vaste kwantisering, en gradeerde een segment als gedegradeerd telkens wanneer de digests verschilden. In de schone arm, met nergens iets mis, markeerde de regel schone segmenten als DEGRADED: de rekenkunde van de twee routes, de ene in dubbele precisie en de andere in enkele, overschreed de digestgrens op een handvol monsters. Overeenstemming stond op 199 of 200 bij de eerste verborgen laag en 197 of 200 bij de uitvoer, en de lokalisatie van het eerst gedegradeerde wees naar een gezond segment in beide armen, de schone en de gedegradeerde gelijkelijk. Binaire overeenstemming had rekenkundige ruis gegradeerd als signaalverlies.",
+   "ja": "神経実験は、この規則なしに失敗することでこの規則を獲得した。そのオーバーレイは2つの経路の活性化ダイジェストを固定された量子化で比較し、ダイジェストが異なるたびにセグメントを劣化したと等級付けした。クリーンアームでは、どこにも何も問題がないのに、この規則はクリーンなセグメントをDEGRADEDとマークした。2つの経路の算術は、一方が倍精度で他方が単精度であり、少数のサンプルでダイジェスト境界をまたいだ。一致は最初の隠れ層で199 of 200、出力で197 of 200に立ち、最初に劣化したものの局在化は、クリーンな方と劣化した方の両方のアームで健康なセグメントを指した。二値の一致は算術ノイズを信号損失として等級付けしていた。"
+  },
+  {
+   "en": "The magnitudes told the truth the digests could not. Clean divergence per crossing ran from 0.00000072 to 0.0000084. The injected loss diverged at 0.713, and 1.387 at the output: five orders of magnitude above the noise. Noise and loss are not near each other in any real medium; they only look alike when the grade is taken from a binary comparison that throws the magnitude away.",
+   "mr": "Magnitudes ne te satya sangitle je digests sangu shakle nahi. Clean divergence pratyek crossing var 0.00000072 pasun 0.0000084 paryant gele. Injected loss 0.713 var diverge zale, ani output var 1.387: noise chya var paach orders of magnitude. Noise ani loss konatyahi real medium madhe ekmekanchya jawal nasatat; te fakt tevha sarkhe disatat jevha grade binary comparison madhun ghetla jato jo magnitude fekun deto.",
+   "es": "Las magnitudes dijeron la verdad que los resúmenes no pudieron. La divergencia limpia por cruce fue de 0.00000072 a 0.0000084. La pérdida inyectada divergió en 0.713, y 1.387 en la salida: cinco órdenes de magnitud por encima del ruido. El ruido y la pérdida no están cerca el uno del otro en ningún medio real; solo se parecen cuando la graduación se toma de una comparación binaria que desecha la magnitud.",
+   "fr": "Les magnitudes ont dit la vérité que les résumés ne pouvaient pas. La divergence propre par croisement allait de 0.00000072 à 0.0000084. La perte injectée a divergé à 0.713, et 1.387 à la sortie : cinq ordres de grandeur au-dessus du bruit. Le bruit et la perte ne sont proches l'un de l'autre dans aucun milieu réel ; ils se ressemblent seulement lorsque la graduation est prise d'une comparaison binaire qui jette la magnitude.",
+   "it": "Le magnitudini hanno detto la verità che i digest non potevano. La divergenza pulita per incrocio andava da 0.00000072 a 0.0000084. La perdita iniettata ha divergito a 0.713, e 1.387 all'uscita: cinque ordini di grandezza sopra il rumore. Rumore e perdita non sono vicini l'uno all'altro in nessun mezzo reale; si assomigliano solo quando il grado è preso da un confronto binario che getta via la magnitudine.",
+   "nl": "De magnitudes vertelden de waarheid die de digests niet konden. Schone divergentie per kruising liep van 0.00000072 tot 0.0000084. Het geïnjecteerde verlies divergeerde op 0.713, en 1.387 bij de uitvoer: vijf ordes van grootte boven de ruis. Ruis en verlies liggen in geen enkel echt medium dicht bij elkaar; ze lijken alleen op elkaar wanneer de graad wordt genomen uit een binaire vergelijking die de magnitude weggooit.",
+   "ja": "大きさはダイジェストが語れなかった真実を語った。交差ごとのクリーンな発散は0.00000072から0.0000084まで及んだ。注入された損失は0.713で発散し、出力では1.387であり、ノイズより5桁上だった。ノイズと損失は実際のどの媒体でも互いに近くはない。それらは、大きさを捨て去る二値比較から等級が取られるときにだけ似て見える。"
+  },
+  {
+   "en": "The rule",
+   "mr": "Rule",
+   "es": "La regla",
+   "fr": "La règle",
+   "it": "La regola",
+   "nl": "De regel",
+   "ja": "規則"
+  },
+  {
+   "en": "Where a grade rests on a measured divergence between paired derivations of one crossing, the signal is assigned against a noise floor stated by the instantiation. Divergence at or below the floor is the medium's arithmetic noise and does not degrade the segment. Divergence above it is loss, graded by its magnitude. Digest equality between the pair is evidence; the grade is taken from the divergence against the floor. The floor is a stated setting of the instantiation, set per medium as part of its negative controls, never a property of any one crossing and never chosen after the fact to fit a result.",
+   "mr": "Jithe grade ek crossing chya paired derivations madhil measured divergence var avalambun ahe, tithe signal instantiation ne sangitlelya noise floor chya viruddha assign kele jate. Floor var kinva tyakhali asaleli divergence mhanje medium cha arithmetic noise ahe ani segment la degrade karat nahi. Tyachya var asaleli divergence mhanje loss, tyachya magnitude ne graded. Pair madhil digest equality ha purava ahe; grade floor chya viruddha divergence madhun ghetla jato. Floor mhanje instantiation chi sangitleli setting ahe, pratyek medium sathi tyachya negative controls cha bhag mhanun set keleli, kadhich kontya ek crossing cha property nahi ani result la fit karnyasathi nantar kadhich nivadleli nahi.",
+   "es": "Donde una graduación descansa en una divergencia medida entre derivaciones emparejadas de un cruce, la señal se asigna contra un suelo de ruido declarado por la instanciación. La divergencia en o por debajo del suelo es el ruido aritmético del medio y no degrada el segmento. La divergencia por encima de él es pérdida, graduada por su magnitud. La igualdad de resúmenes entre el par es evidencia; la graduación se toma de la divergencia contra el suelo. El suelo es un ajuste declarado de la instanciación, fijado por medio como parte de sus controles negativos, nunca una propiedad de ningún cruce y nunca elegido después del hecho para ajustarse a un resultado.",
+   "fr": "Là où une graduation repose sur une divergence mesurée entre des dérivations appariées d'un croisement, le signal est assigné par rapport à un plancher de bruit déclaré par l'instanciation. Une divergence au niveau du plancher ou en dessous est le bruit arithmétique du milieu et ne dégrade pas le segment. Une divergence au-dessus est une perte, graduée par sa magnitude. L'égalité des résumés entre la paire est une preuve ; la graduation est prise de la divergence par rapport au plancher. Le plancher est un réglage déclaré de l'instanciation, fixé par milieu comme partie de ses contrôles négatifs, jamais une propriété d'un quelconque croisement et jamais choisi après coup pour s'adapter à un résultat.",
+   "it": "Dove un grado riposa su una divergenza misurata tra derivazioni accoppiate di un incrocio, il segnale è assegnato contro un fondo di rumore dichiarato dall'istanziazione. La divergenza al livello del fondo o al di sotto è il rumore aritmetico del mezzo e non degrada il segmento. La divergenza sopra di esso è perdita, graduata dalla sua magnitudine. L'uguaglianza dei digest tra la coppia è prova; il grado è preso dalla divergenza contro il fondo. Il fondo è un'impostazione dichiarata dell'istanziazione, fissata per mezzo come parte dei suoi controlli negativi, mai una proprietà di alcun incrocio e mai scelta dopo il fatto per adattarsi a un risultato.",
+   "nl": "Waar een graad rust op een gemeten divergentie tussen gepaarde afleidingen van één kruising, wordt het signaal toegewezen tegen een ruisvloer die door de instantiatie is verklaard. Divergentie op of onder de vloer is de rekenkundige ruis van het medium en degradeert het segment niet. Divergentie daarboven is verlies, gegradeerd naar zijn magnitude. Digestgelijkheid tussen het paar is bewijs; de graad wordt genomen uit de divergentie tegen de vloer. De vloer is een verklaarde instelling van de instantiatie, per medium ingesteld als onderdeel van haar negatieve controles, nooit een eigenschap van enige kruising en nooit achteraf gekozen om bij een resultaat te passen.",
+   "ja": "等級が1つの交差のペアになった導出間の測定された発散に依拠する場合、信号はインスタンス化によって述べられたノイズフロアに対して割り当てられる。フロア以下での発散は媒体の算術ノイズであり、セグメントを劣化させない。それより上の発散は損失であり、その大きさによって等級付けられる。ペア間のダイジェストの等しさは証拠である。等級はフロアに対する発散から取られる。フロアはインスタンス化の述べられた設定であり、その陰性対照の一部として媒体ごとに設定され、どの交差の性質でも決してなく、結果に合わせるために事後に選ばれることも決してない。"
+  },
+  {
+   "en": "The EEG exercise ran under the rule from its first design, and shows its working form: the signal assigned on the 95th percentile of per-window relative divergence, against stated bands. At or below 0.10, STANDING. At or below 0.50, DEGRADED. Above 0.50, LOST. Under those bands the clean translations stood at divergence below 0.000001, STANDING everywhere, and the injected control read 0.691 at its segment, LOST, at exactly the segment and no other. The same rule that acquitted the neural experiment's clean arm convicted the EEG control, which is what a grading rule is for.",
+   "mr": "EEG exercise tyachya pahilya design pasun rule khali chalale, ani tyache working form dakhavte: signal per-window relative divergence chya 95th percentile var, sangitlelya bands chya viruddha assign kele. 0.10 var kinva tyakhali, STANDING. 0.50 var kinva tyakhali, DEGRADED. 0.50 chya var, LOST. Tya bands khali clean translations divergence 0.000001 chya khali ubhe rahile, sarvatra STANDING, ani injected control tyachya segment var 0.691 vachle, LOST, nemkya tyach segment var ani itar kuthehi nahi. Toch rule jo neural experiment chya clean arm la nirdosh tharavla, tyane EEG control la doshi tharavle, hetach grading rule che kam ahe.",
+   "es": "El ejercicio de EEG se ejecutó bajo la regla desde su primer diseño, y muestra su forma de trabajo: la señal asignada en el percentil 95 de la divergencia relativa por ventana, contra bandas declaradas. En o por debajo de 0.10, STANDING. En o por debajo de 0.50, DEGRADED. Por encima de 0.50, LOST. Bajo esas bandas las traducciones limpias se situaron con una divergencia por debajo de 0.000001, STANDING en todas partes, y el control inyectado leyó 0.691 en su segmento, LOST, en exactamente ese segmento y en ningún otro. La misma regla que absolvió al brazo limpio del experimento neural condenó al control de EEG, que es para lo que sirve una regla de graduación.",
+   "fr": "L'exercice EEG s'est déroulé sous la règle dès sa première conception, et en montre la forme de travail : le signal assigné sur le 95e percentile de la divergence relative par fenêtre, par rapport à des bandes déclarées. À 0.10 ou en dessous, STANDING. À 0.50 ou en dessous, DEGRADED. Au-dessus de 0.50, LOST. Sous ces bandes, les traductions propres se sont situées à une divergence inférieure à 0.000001, STANDING partout, et le contrôle injecté a lu 0.691 à son segment, LOST, exactement à ce segment et à aucun autre. La même règle qui a acquitté le bras propre de l'expérience neurale a condamné le contrôle EEG, ce qui est le rôle d'une règle de graduation.",
+   "it": "L'esercizio EEG si è svolto sotto la regola fin dal suo primo progetto, e ne mostra la forma operativa: il segnale assegnato sul 95° percentile della divergenza relativa per finestra, contro bande dichiarate. A 0.10 o al di sotto, STANDING. A 0.50 o al di sotto, DEGRADED. Sopra 0.50, LOST. Sotto quelle bande le traduzioni pulite si sono attestate a una divergenza inferiore a 0.000001, STANDING ovunque, e il controllo iniettato ha letto 0.691 al suo segmento, LOST, esattamente a quel segmento e a nessun altro. La stessa regola che ha assolto il braccio pulito dell'esperimento neurale ha condannato il controllo EEG, che è ciò a cui serve una regola di graduazione.",
+   "nl": "De EEG-oefening liep vanaf haar eerste ontwerp onder de regel, en toont haar werkvorm: het signaal toegewezen op het 95e percentiel van de relatieve divergentie per venster, tegen verklaarde banden. Op of onder 0.10, STANDING. Op of onder 0.50, DEGRADED. Boven 0.50, LOST. Onder die banden stonden de schone vertalingen op een divergentie onder 0.000001, overal STANDING, en de geïnjecteerde controle las 0.691 bij haar segment, LOST, op precies dat segment en geen ander. Dezelfde regel die de schone arm van het neurale experiment vrijsprak, veroordeelde de EEG-controle, en dat is waar een graderingsregel voor is.",
+   "ja": "EEG演習は最初の設計からこの規則の下で実行され、その作動形式を示している。信号は、述べられたバンドに対して、ウィンドウごとの相対発散の95パーセンタイルで割り当てられる。0.10以下ではSTANDING。0.50以下ではDEGRADED。0.50を超えるとLOST。これらのバンドの下で、クリーンな翻訳は発散が0.000001未満に立ち、至る所でSTANDINGであり、注入された対照はそのセグメントで0.691を読み、LOSTであり、正確にそのセグメントで他ではなかった。神経実験のクリーンアームを無罪とした同じ規則がEEG対照を有罪とした。それが等級付け規則の役割である。"
+  },
+  {
+   "en": "clean arm, neural activations: divergence 0.00000072 to 0.0000084, noise, five orders below the loss degraded arm: divergence 0.713 at the degraded crossing, 1.387 at the output EEG bands: STANDING at or below 0.10, DEGRADED at or below 0.50, LOST above 0.50 (95th percentile of per-window divergence)",
+   "mr": "clean arm, neural activations: divergence 0.00000072 to 0.0000084, noise, five orders below the loss degraded arm: divergence 0.713 at the degraded crossing, 1.387 at the output EEG bands: STANDING at or below 0.10, DEGRADED at or below 0.50, LOST above 0.50 (95th percentile of per-window divergence)",
+   "es": "clean arm, neural activations: divergence 0.00000072 to 0.0000084, noise, five orders below the loss degraded arm: divergence 0.713 at the degraded crossing, 1.387 at the output EEG bands: STANDING at or below 0.10, DEGRADED at or below 0.50, LOST above 0.50 (95th percentile of per-window divergence)",
+   "fr": "clean arm, neural activations: divergence 0.00000072 to 0.0000084, noise, five orders below the loss degraded arm: divergence 0.713 at the degraded crossing, 1.387 at the output EEG bands: STANDING at or below 0.10, DEGRADED at or below 0.50, LOST above 0.50 (95th percentile of per-window divergence)",
+   "it": "clean arm, neural activations: divergence 0.00000072 to 0.0000084, noise, five orders below the loss degraded arm: divergence 0.713 at the degraded crossing, 1.387 at the output EEG bands: STANDING at or below 0.10, DEGRADED at or below 0.50, LOST above 0.50 (95th percentile of per-window divergence)",
+   "nl": "clean arm, neural activations: divergence 0.00000072 to 0.0000084, noise, five orders below the loss degraded arm: divergence 0.713 at the degraded crossing, 1.387 at the output EEG bands: STANDING at or below 0.10, DEGRADED at or below 0.50, LOST above 0.50 (95th percentile of per-window divergence)",
+   "ja": "clean arm, neural activations: divergence 0.00000072 to 0.0000084, noise, five orders below the loss degraded arm: divergence 0.713 at the degraded crossing, 1.387 at the output EEG bands: STANDING at or below 0.10, DEGRADED at or below 0.50, LOST above 0.50 (95th percentile of per-window divergence)"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "Find a comparison in your own work that is graded binary: two outputs match or they do not, a check passes or fails, a probe answers or times out. Now ask for the magnitude underneath it, and where the floor for that medium honestly sits. Most binary checks are a divergence with its number thrown away. The exercise is to keep the number: a grade taken from a magnitude against a stated floor can be argued with, re-derived, and tightened; a grade taken from a coin flip can only be repeated.",
+   "mr": "Tumchya swatachya kamat ashi comparison shodha ji binary grade keli jate: done outputs match hotat kinva hot nahit, ek check pass hoto kinva fail hoto, ek probe answer deto kinva time out hoto. Ata tyakhali asalela magnitude vichara, ani tya medium sathi floor pramanikpane kuthe basto te vichara. Bahutek binary checks mhanje ek divergence jicha number fekun dila ahe. Exercise mhanje number thevne: sangitlelya floor chya viruddha magnitude madhun ghetlela grade vad ghalta yeto, punha derive karata yeto, ani tight karata yeto; coin flip madhun ghetlela grade fakt punha karata yeto.",
+   "es": "Encuentre una comparación en su propio trabajo que se gradúe de forma binaria: dos salidas coinciden o no, una comprobación pasa o falla, una sonda responde o agota el tiempo. Ahora pregunte por la magnitud que hay debajo, y dónde se sitúa honestamente el suelo para ese medio. La mayoría de las comprobaciones binarias son una divergencia a la que se le ha desechado el número. El ejercicio es conservar el número: una graduación tomada de una magnitud contra un suelo declarado puede discutirse, volver a derivarse y ajustarse; una graduación tomada de un lanzamiento de moneda solo puede repetirse.",
+   "fr": "Trouvez une comparaison dans votre propre travail qui est graduée de façon binaire : deux sorties correspondent ou non, un contrôle réussit ou échoue, une sonde répond ou expire. Maintenant, demandez la magnitude en dessous, et où le plancher pour ce milieu se situe honnêtement. La plupart des contrôles binaires sont une divergence dont le nombre a été jeté. L'exercice est de garder le nombre : une graduation prise d'une magnitude par rapport à un plancher déclaré peut être discutée, re-dérivée et resserrée ; une graduation prise d'un tirage à pile ou face ne peut qu'être répétée.",
+   "it": "Trova un confronto nel tuo lavoro che è graduato in modo binario: due uscite corrispondono o no, un controllo passa o fallisce, una sonda risponde o va in timeout. Ora chiedi la magnitudine sotto di esso, e dove il fondo per quel mezzo si situa onestamente. La maggior parte dei controlli binari è una divergenza il cui numero è stato gettato via. L'esercizio è tenere il numero: un grado preso da una magnitudine contro un fondo dichiarato può essere discusso, ri-derivato e stretto; un grado preso da un lancio di moneta può solo essere ripetuto.",
+   "nl": "Vind een vergelijking in uw eigen werk die binair wordt gegradeerd: twee uitvoer komen overeen of niet, een controle slaagt of faalt, een probe antwoordt of time-out. Vraag nu naar de magnitude eronder, en waar de vloer voor dat medium eerlijk ligt. De meeste binaire controles zijn een divergentie waarvan het getal is weggegooid. De oefening is het getal te behouden: een graad genomen uit een magnitude tegen een verklaarde vloer kan worden betwist, opnieuw afgeleid en aangescherpt; een graad genomen uit een muntworp kan alleen worden herhaald.",
+   "ja": "二値で等級付けされる比較を自分の仕事の中で見つけよ。2つの出力が一致するかしないか、チェックが合格するか不合格か、プローブが応答するかタイムアウトするかである。今度はその下にある大きさを問い、その媒体のフロアが正直にどこにあるかを問え。ほとんどの二値チェックは、数字が捨て去られた発散である。演習は数字を保持することである。述べられたフロアに対する大きさから取られた等級は、議論し、再導出し、厳しくすることができる。コイン投げから取られた等級は繰り返すことしかできない。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "The pair at this integration is the divergence and the floor. A divergence without its floor is an ungraded number; a floor without the divergences it was set against is an assertion. The observation carries both, so the grade can be re-derived and the floor itself can be audited against the medium's history in the corpus.",
+   "mr": "Ya integration var jodi mhanje divergence ani floor. Floor shivay divergence mhanje ungraded number; jya divergences chya viruddha to set kela gela tya shivay floor mhanje ek assertion. Observation donhi ghete, jenekarun grade punha derive karata yeto ani floor swata corpus madhil medium chya history chya viruddha audit karata yeto.",
+   "es": "El par en esta integración es la divergencia y el suelo. Una divergencia sin su suelo es un número sin graduar; un suelo sin las divergencias contra las que se fijó es una afirmación. La observación lleva ambos, para que la graduación pueda volver a derivarse y el propio suelo pueda auditarse contra la historia del medio en el corpus.",
+   "fr": "La paire à cette intégration est la divergence et le plancher. Une divergence sans son plancher est un nombre non gradué ; un plancher sans les divergences par rapport auxquelles il a été fixé est une affirmation. L'observation porte les deux, afin que la graduation puisse être re-dérivée et que le plancher lui-même puisse être audité par rapport à l'histoire du milieu dans le corpus.",
+   "it": "La coppia in questa integrazione è la divergenza e il fondo. Una divergenza senza il suo fondo è un numero non graduato; un fondo senza le divergenze contro cui è stato fissato è un'affermazione. L'osservazione porta entrambi, in modo che il grado possa essere ri-derivato e il fondo stesso possa essere verificato contro la storia del mezzo nel corpus.",
+   "nl": "Het paar bij deze integratie is de divergentie en de vloer. Een divergentie zonder haar vloer is een ongegradeerd getal; een vloer zonder de divergenties waartegen zij is ingesteld is een bewering. De waarneming draagt beide, zodat de graad opnieuw kan worden afgeleid en de vloer zelf kan worden geauditeerd tegen de geschiedenis van het medium in het corpus.",
+   "ja": "この統合におけるペアは、発散とフロアである。フロアのない発散は等級付けされていない数字である。それが設定された相手である発散のないフロアは主張である。観測は両方を担うので、等級は再導出でき、フロア自体はコーパスにおける媒体の履歴に対して監査できる。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: paired derivations can grade a segment's fidelity without convicting the medium's own arithmetic, provided the floor is stated in advance and the grade is taken from magnitude. What it does not prove: that any particular floor is right. A floor is an instantiation's declared judgment about its medium, open to revision by the corpus's accumulated evidence, and a floor set to acquit everything would show in the record as exactly that.",
+   "mr": "Te kay siddha karta: paired derivations segment chi fidelity grade karu shaktat, medium chya swatachya arithmetic la doshi na tharvata, fakta floor aadhi sangitla asel ani grade magnitude madhun ghetla asel tar. Te kay siddha karat nahi: konta tari vishesh floor barobar ahe. Floor mhanje instantiation chi tyachya medium baddal sangitleli judgment, corpus chya jama zalelya puravyane badalnyas mokli, ani saglyanna nirdosh tharvnyasathi set kelela floor record madhe nemka tasach disel.",
+   "es": "Lo que prueba: las derivaciones emparejadas pueden graduar la fidelidad de un segmento sin condenar la propia aritmética del medio, siempre que el suelo se declare por adelantado y la graduación se tome de la magnitud. Lo que no prueba: que un suelo en particular sea correcto. Un suelo es el juicio declarado de una instanciación sobre su medio, abierto a revisión por la evidencia acumulada del corpus, y un suelo fijado para absolver todo se mostraría en el registro exactamente como eso.",
+   "fr": "Ce qu'elle prouve : les dérivations appariées peuvent graduer la fidélité d'un segment sans condamner la propre arithmétique du milieu, à condition que le plancher soit déclaré à l'avance et que la graduation soit prise de la magnitude. Ce qu'elle ne prouve pas : qu'un plancher particulier soit juste. Un plancher est le jugement déclaré d'une instanciation sur son milieu, ouvert à révision par les preuves accumulées du corpus, et un plancher fixé pour tout acquitter apparaîtrait dans le registre exactement comme cela.",
+   "it": "Cosa prova: le derivazioni accoppiate possono graduare la fedeltà di un segmento senza condannare la propria aritmetica del mezzo, a condizione che il fondo sia dichiarato in anticipo e il grado sia preso dalla magnitudine. Cosa non prova: che un particolare fondo sia giusto. Un fondo è il giudizio dichiarato di un'istanziazione sul suo mezzo, aperto a revisione in base alle prove accumulate del corpus, e un fondo fissato per assolvere tutto si mostrerebbe nel registro esattamente come tale.",
+   "nl": "Wat het bewijst: gepaarde afleidingen kunnen de getrouwheid van een segment graderen zonder de eigen rekenkunde van het medium te veroordelen, mits de vloer vooraf wordt verklaard en de graad uit de magnitude wordt genomen. Wat het niet bewijst: dat een bepaalde vloer juist is. Een vloer is het verklaarde oordeel van een instantiatie over haar medium, open voor herziening door het verzamelde bewijs van het corpus, en een vloer die is ingesteld om alles vrij te spreken zou in het record precies als dat verschijnen.",
+   "ja": "何を証明するか：ペアになった導出は、フロアが事前に述べられ、等級が大きさから取られるならば、媒体自身の算術を有罪とすることなくセグメントの忠実度を等級付けできる。何を証明しないか：特定のフロアが正しいということである。フロアは、その媒体についてのインスタンス化の述べられた判断であり、コーパスの蓄積された証拠による改訂に開かれており、すべてを無罪とするために設定されたフロアは、記録においてまさにその通りに現れるであろう。"
+  },
+  {
+   "en": "Back to StegNeuro",
+   "mr": "StegNeuro kade parat",
+   "es": "Volver a StegNeuro",
+   "fr": "Retour à StegNeuro",
+   "it": "Torna a StegNeuro",
+   "nl": "Terug naar StegNeuro",
+   "ja": "StegNeuroに戻る"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

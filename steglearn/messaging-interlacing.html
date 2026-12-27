@@ -1,0 +1,1426 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Messaging: The Interlacing — StegLearn</title>
+<link rel="alternate" type="application/json" href="/messaging-interlacing.json">
+    <style>
+      :root {
+        --bg: #ffffff;
+        --ink: #1a1d21;
+        --muted: #5a6169;
+        --line: #d8dce1;
+        --panel: #f4f6f8;
+        --panel-line: #c9cfd6;
+        --accent: #175cd3;
+        --accent-ink: #ffffff;
+        --good: #067647;
+        --good-bg: #ecfdf3;
+        --good-line: #6ce9a6;
+        --bad: #b42318;
+        --bad-bg: #fef3f2;
+        --bad-line: #fda29b;
+        --warn-bg: #fffaeb;
+        --warn-line: #fedf89;
+        --warn-ink: #93370d;
+        --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #121417;
+          --ink: #eceff2;
+          --muted: #a3abb4;
+          --line: #2e333a;
+          --panel: #1b1f24;
+          --panel-line: #3a4048;
+          --accent: #53b1fd;
+          --accent-ink: #0b1526;
+          --good: #32d583;
+          --good-bg: #0c2b1e;
+          --good-line: #067647;
+          --bad: #f97066;
+          --bad-bg: #3a1512;
+          --bad-line: #912018;
+          --warn-bg: #2e2105;
+          --warn-line: #93370d;
+          --warn-ink: #fec84b;
+        }
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 17px;
+        line-height: 1.55;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 24px 18px 56px;
+      }
+      h1 { font-size: 1.65rem; line-height: 1.2; margin: 0 0 10px; letter-spacing: -0.01em; }
+      h2 { font-size: 1.22rem; line-height: 1.3; margin: 0 0 8px; }
+      h3 { font-size: 1rem; margin: 0 0 6px; }
+      p { margin: 0 0 12px; }
+      .lede { font-size: 1.05rem; }
+      .device-note {
+        color: var(--muted);
+        font-size: 0.92rem;
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+        padding: 10px 0;
+        margin: 16px 0 8px;
+      }
+      section.part {
+        margin-top: 38px;
+        padding-top: 26px;
+        border-top: 2px solid var(--ink);
+      }
+      .part-label {
+        font-size: 0.82rem;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--muted);
+        margin: 0 0 4px;
+      }
+      .recipe, .slip, .limit {
+        background: var(--panel);
+        border: 1px solid var(--panel-line);
+        border-radius: 10px;
+        padding: 14px 16px;
+        margin: 14px 0;
+      }
+      .recipe p:last-child, .slip p:last-child { margin-bottom: 0; }
+      .limit {
+        background: var(--warn-bg);
+        border-color: var(--warn-line);
+        color: var(--warn-ink);
+        font-size: 0.98rem;
+      }
+      .limit p { margin: 0; }
+      code, .hash { font-family: var(--mono); font-size: 0.86em; }
+      .hash { word-break: break-all; overflow-wrap: anywhere; line-height: 1.5; }
+      pre.format-block, pre.receipt-out {
+        font-family: var(--mono);
+        font-size: 0.8rem;
+        line-height: 1.6;
+        white-space: pre-wrap;
+        word-break: break-all;
+        overflow-wrap: anywhere;
+        background: var(--panel);
+        border: 1px solid var(--panel-line);
+        border-radius: 10px;
+        padding: 14px 16px;
+        margin: 12px 0;
+      }
+      pre.receipt-out { margin: 8px 0 10px; }
+      label.field-label { display: block; font-weight: 600; margin: 18px 0 6px; }
+      .field-hint { color: var(--muted); font-size: 0.92rem; margin: 0 0 8px; }
+      textarea, input[type="text"], select {
+        width: 100%;
+        font: inherit;
+        color: var(--ink);
+        background: var(--bg);
+        border: 1px solid var(--panel-line);
+        border-radius: 8px;
+        padding: 10px 12px;
+        min-height: 44px;
+      }
+      textarea:focus, input[type="text"]:focus, select:focus {
+        outline: 2px solid var(--accent);
+        outline-offset: 1px;
+      }
+      .name-grid { display: grid; grid-template-columns: 1fr; gap: 4px 16px; }
+      @media (min-width: 620px) {
+        .name-grid { grid-template-columns: 1fr 1fr; }
+        .name-grid .wide { grid-column: span 2; }
+      }
+      .btn-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0 4px; }
+      button {
+        font: inherit;
+        font-weight: 600;
+        min-height: 44px;
+        padding: 10px 18px;
+        border-radius: 8px;
+        border: 1px solid var(--panel-line);
+        background: var(--panel);
+        color: var(--ink);
+        cursor: pointer;
+      }
+      button.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+      button:active { transform: translateY(1px); }
+      button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+      button:disabled { opacity: 0.45; cursor: not-allowed; transform: none; }
+      .copy-btn { min-height: 40px; padding: 6px 14px; font-size: 0.9rem; white-space: nowrap; }
+      .copied-msg { color: var(--good); font-size: 0.9rem; font-weight: 600; min-height: 1.2em; margin: 4px 0 0; }
+      .error-box {
+        display: none;
+        background: var(--bad-bg);
+        border: 1px solid var(--bad-line);
+        color: var(--bad);
+        border-radius: 10px;
+        padding: 12px 16px;
+        margin: 14px 0;
+        font-weight: 600;
+      }
+      .error-box.show { display: block; }
+      .outcome {
+        font-size: clamp(1.6rem, 7vw, 2.4rem);
+        font-weight: 800;
+        line-height: 1.15;
+        letter-spacing: 0.01em;
+        margin: 14px 0 8px;
+        word-break: break-word;
+      }
+      .outcome.good { color: var(--good); }
+      .outcome.bad { color: var(--bad); }
+      .verdict-line {
+        font-size: clamp(1.2rem, 5vw, 1.7rem);
+        font-weight: 800;
+        line-height: 1.25;
+        margin: 14px 0 8px;
+        word-break: break-word;
+      }
+      .verdict-line.good { color: var(--good); }
+      .verdict-line.bad { color: var(--bad); }
+      .result-block {
+        border: 1px solid var(--panel-line);
+        border-radius: 10px;
+        padding: 16px;
+        margin: 0 0 16px;
+        display: none;
+      }
+      .result-block.show { display: block; }
+      .result-block.good { background: var(--good-bg); border-color: var(--good-line); }
+      .result-block.bad { background: var(--bad-bg); border-color: var(--bad-line); }
+      .result-block p { margin: 0 0 8px; }
+      .result-block p:last-child { margin-bottom: 0; }
+      .cols2 { display: grid; grid-template-columns: 1fr; gap: 16px; margin-top: 10px; }
+      @media (min-width: 620px) { .cols2 { grid-template-columns: 1fr 1fr; } }
+      .panel-box {
+        border: 1px solid var(--panel-line);
+        border-radius: 10px;
+        padding: 14px 16px;
+        margin: 0 0 16px;
+        background: var(--bg);
+      }
+      .panel-box h3 { margin-top: 0; }
+      .panel-box .head-line { margin: 8px 0 0; }
+      .entry-card {
+        border: 1px solid var(--panel-line);
+        border-radius: 8px;
+        padding: 10px 12px;
+        margin: 0 0 10px;
+        background: var(--panel);
+      }
+      .entry-card .entry-num { font-weight: 700; font-size: 0.9rem; margin: 0 0 4px; }
+      .entry-card pre {
+        font-family: var(--mono);
+        font-size: 0.78rem;
+        line-height: 1.55;
+        white-space: pre-wrap;
+        word-break: break-all;
+        overflow-wrap: anywhere;
+        margin: 0 0 6px;
+      }
+      .entry-card .hash { font-size: 0.78rem; }
+      .hash-line { display: flex; align-items: flex-start; gap: 10px; }
+      .hash-line .hash { flex: 1 1 auto; padding-top: 8px; }
+      .hash-line .copy-btn { flex: 0 0 auto; }
+      .hash-label { font-size: 0.82rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); margin: 10px 0 2px; }
+      .notif {
+        background: var(--good-bg);
+        border: 1px solid var(--good-line);
+        border-radius: 10px;
+        padding: 12px 16px;
+        margin: 14px 0;
+        font-weight: 600;
+      }
+      .banner {
+        border: 2px solid var(--accent);
+        border-radius: 10px;
+        padding: 16px;
+        margin: 0 0 12px;
+        text-align: center;
+      }
+      .banner .banner-name { font-size: 0.82rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); margin: 0 0 4px; }
+      .banner .banner-text { font-size: 1.15rem; font-weight: 800; margin: 0 0 6px; }
+      .banner .hash { font-size: 0.75rem; }
+      .seg-row {
+        border: 1px solid var(--panel-line);
+        border-radius: 8px;
+        padding: 9px 12px;
+        margin: 0 0 8px;
+        background: var(--bg);
+        font-size: 0.95rem;
+      }
+      .seg-row .seg-head { font-weight: 700; }
+      .seg-row .hash { font-size: 0.75rem; }
+      .empty-note { color: var(--muted); border: 1px dashed var(--panel-line); border-radius: 8px; padding: 14px; text-align: center; }
+      .exercise { margin-top: 38px; padding-top: 26px; border-top: 2px solid var(--ink); }
+      .exercise blockquote {
+        margin: 14px 0;
+        padding: 14px 16px;
+        border: 1px solid var(--panel-line);
+        border-radius: 10px;
+        background: var(--panel);
+        font-size: 1.03rem;
+      }
+      .exercise blockquote p { margin: 0; }
+      .questions { font-size: 1.05rem; }
+      .questions p { margin: 0 0 6px; }
+      .sendback { font-weight: 600; margin-top: 16px; }
+      footer {
+        margin-top: 44px;
+        padding-top: 16px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+      [hidden] { display: none !important; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>StegLearn — StegApps: Messaging, the Interlacing</h1>
+      <p class="lede">Two frameworks that will not merge can still meet. This lesson performs the meeting. One framework invites; the other's arrival at the address in the invitation establishes a healthy node between the two systems that belongs to neither, and nothing is installed in either. Every crossing at that node produces a dual receipt, one into each framework's custody. The establishment anchors three chains together, and from then on either side can recompute the pair's whole history from its own receipts alone. The two sides fold the crossings into segments at different cadences, so their segments differ, and re-anchoring is the reconciliation that folds the difference. This is the form the StegVerse messaging application takes between frameworks.</p>
+      <p class="device-note">Everything on this page is computed on your own device. Nothing is uploaded, no account is needed, nothing is stored, and the page makes no external requests. Closing the page clears everything on it. On this bench one student plays both frameworks and the witness; in the world, each framework holds its own chain and its own receipts, and no one can write on another's chain.</p>
+
+      <div class="recipe">
+        <h3>The forms</h3>
+        <p>Every chain on this page is built the way Lesson 2 teaches: an entry's hash is the SHA-256 of the previous entry's hash, a newline, and the entry's text, and every chain starts from a first link of 64 zeros. A framework's node ID is the first 16 hex characters of the SHA-256 of the words <code>node identity</code>, a newline, and the framework's name. The pair's ephemeral node ID is the first 16 hex characters of the SHA-256 of the words <code>ephemeral node</code>, a newline, and the invitation's hash.</p>
+        <p>The establishment entry, the first entry of the pair genesis chain, reads:</p>
+        <pre class="format-block">ESTABLISHMENT
+node: &lt;the ephemeral node's ID&gt;
+inviter: &lt;Framework A's name and node ID&gt;
+arriver: &lt;Framework B's name and node ID&gt;
+address: &lt;the messaging application address&gt;
+provenance: &lt;SHA-256 receipts of the prior agreement and the prior examination, hashes only&gt;</pre>
+        <p>The provenance line carries hashes and nothing else. The prior agreement and the prior examination are referenced by their receipts; their content is not imported, and neither framework's records enter the other's system. Each framework then anchors the establishment on its own public chain, in its own form. Framework A writes a four-line anchor entry; Framework B writes a one-line pin. The forms differ because the chains are their own.</p>
+        <p>At a crossing, the node writes one entry on the pair chain and issues a dual receipt: the same crossing, receipted once into each framework's custody, the two receipts differing only in the holder they name. Each framework folds crossings into segments at its own cadence. On this bench Framework A closes a segment every three crossings and Framework B every five, so the two foldings differ by construction. A segment's digest is the SHA-256 of the words <code>segment close</code>, the framework's name, its crossing range, and the hashes of the crossings it covers, one per line.</p>
+        <p>Pinning a chain's close in another party's record is the subject of the External Pinning lesson. Here the pinning is federated and stands at an establishment point, and the anchor set is open: a witness chain that is neither framework's can anchor at the same point.</p>
+      </div>
+
+      <section class="part" aria-labelledby="part1-h">
+        <p class="part-label">Part 1</p>
+        <h2 id="part1-h">The invitation and the establishment</h2>
+        <p>Name the two frameworks, the messaging application address the invitation will carry, each side's banner in its own words, and the two pieces of provenance the genesis entry will reference by receipt. Framework A's public chain already stands with two entries of its own; Framework B's with one. Neither chain mentions the other yet.</p>
+
+        <div class="name-grid">
+          <div>
+            <label class="field-label" for="a-name">Framework A name</label>
+            <input type="text" class="plain-field" id="a-name" value="Meridian" autocomplete="off" />
+          </div>
+          <div>
+            <label class="field-label" for="b-name">Framework B name</label>
+            <input type="text" class="plain-field" id="b-name" value="Kestrel" autocomplete="off" />
+          </div>
+          <div class="wide">
+            <label class="field-label" for="address">Messaging application address</label>
+            <input type="text" class="plain-field" id="address" value="https://messaging.example/app" autocomplete="off" />
+          </div>
+          <div>
+            <label class="field-label" for="a-banner">Framework A's banner, in its own form</label>
+            <input type="text" class="plain-field" id="a-banner" value="MERIDIAN — research in the open" autocomplete="off" />
+          </div>
+          <div>
+            <label class="field-label" for="b-banner">Framework B's banner, in its own form</label>
+            <input type="text" class="plain-field" id="b-banner" value="Kestrel Systems · examined, not endorsed" autocomplete="off" />
+          </div>
+          <div>
+            <label class="field-label" for="prov-1">Provenance, first piece (referenced by receipt only)</label>
+            <input type="text" class="plain-field" id="prov-1" value="the September envelope: neither side populates the other's semantics" autocomplete="off" />
+          </div>
+          <div>
+            <label class="field-label" for="prov-2">Provenance, second piece (referenced by receipt only)</label>
+            <input type="text" class="plain-field" id="prov-2" value="examination PS-0001: preliminary execution completed" autocomplete="off" />
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="primary" id="build-btn">Build the two frameworks</button>
+          <button type="button" id="reset-btn">Start over</button>
+        </div>
+
+        <div class="error-box" id="setup-error" role="alert"></div>
+
+        <div id="setup-result" hidden>
+          <div class="cols2">
+            <div class="panel-box">
+              <h3 id="a-chain-title">Framework A's public chain</h3>
+              <div id="a-chain"></div>
+              <p class="hash-label">Terminal hash</p>
+              <div class="hash-line"><span class="hash" id="a-head"></span><button type="button" class="copy-btn" data-copy-target="a-head">Copy</button></div>
+              <p class="copied-msg" data-copied-for="a-head" aria-live="polite"></p>
+            </div>
+            <div class="panel-box">
+              <h3 id="b-chain-title">Framework B's public chain</h3>
+              <div id="b-chain"></div>
+              <p class="hash-label">Terminal hash</p>
+              <div class="hash-line"><span class="hash" id="b-head"></span><button type="button" class="copy-btn" data-copy-target="b-head">Copy</button></div>
+              <p class="copied-msg" data-copied-for="b-head" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <h3>The invitation</h3>
+          <p>Framework A sends the invitation. It carries the messaging application address and nothing else of substance: no records, no content, no credentials.</p>
+          <div class="btn-row">
+            <button type="button" class="primary" id="invite-btn">Send the invitation (Framework A)</button>
+          </div>
+          <div id="invite-result" hidden>
+            <pre class="receipt-out" id="invite-text"></pre>
+            <p class="hash-label">Invitation hash</p>
+            <div class="hash-line"><span class="hash" id="invite-hash"></span><button type="button" class="copy-btn" data-copy-target="invite-hash">Copy</button></div>
+            <p class="copied-msg" data-copied-for="invite-hash" aria-live="polite"></p>
+          </div>
+
+          <h3>The establishment</h3>
+          <p>Framework B arrives at the address. The arrival itself is the act: a healthy ephemeral node stands between the two frameworks, the pair genesis chain is born with its establishment entry, both frameworks anchor that point on their own chains in their own forms, and the contacts populate from the direction of the invitation.</p>
+          <div class="btn-row">
+            <button type="button" class="primary" id="arrive-btn">Arrive at the address (Framework B)</button>
+          </div>
+          <div class="error-box" id="establish-error" role="alert"></div>
+
+          <div id="node-result" hidden>
+            <div class="panel-box">
+              <h3>The ephemeral node</h3>
+              <p class="hash-label">Node ID</p>
+              <div class="hash-line"><span class="hash" id="node-id"></span><button type="button" class="copy-btn" data-copy-target="node-id">Copy</button></div>
+              <p class="copied-msg" data-copied-for="node-id" aria-live="polite"></p>
+              <p>The node belongs to neither framework. It stands while the connection stands, and the banners of the exchange stand here, at the crossing itself, not on a publication page.</p>
+              <div class="banner">
+                <p class="banner-name" id="banner-a-name">Framework A's banner</p>
+                <p class="banner-text" id="banner-a-text"></p>
+                <p class="hash-label">Banner hash</p>
+                <span class="hash" id="banner-a-hash"></span>
+              </div>
+              <div class="banner">
+                <p class="banner-name" id="banner-b-name">Framework B's banner</p>
+                <p class="banner-text" id="banner-b-text"></p>
+                <p class="hash-label">Banner hash</p>
+                <span class="hash" id="banner-b-hash"></span>
+              </div>
+            </div>
+
+            <div class="notif" id="a-notif" role="status"></div>
+
+            <div class="cols2">
+              <div class="panel-box">
+                <h3 id="a-contacts-title">Framework A's contacts</h3>
+                <div id="a-contacts"></div>
+              </div>
+              <div class="panel-box">
+                <h3 id="b-contacts-title">Framework B's contacts</h3>
+                <div id="b-contacts"></div>
+              </div>
+            </div>
+
+            <div class="panel-box">
+              <h3>The pair genesis chain</h3>
+              <div id="pair-chain"></div>
+              <p class="hash-label">Terminal hash</p>
+              <div class="hash-line"><span class="hash" id="pair-head"></span><button type="button" class="copy-btn" data-copy-target="pair-head">Copy</button></div>
+              <p class="copied-msg" data-copied-for="pair-head" aria-live="polite"></p>
+            </div>
+
+            <div class="btn-row">
+              <button type="button" id="verify-estab-btn">Verify the establishment</button>
+            </div>
+            <div class="result-block" id="estab-block">
+              <p class="verdict-line" id="estab-verdict"></p>
+              <p id="estab-detail"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="part" aria-labelledby="part2-h">
+        <p class="part-label">Part 2</p>
+        <h2 id="part2-h">Crossings, dual receipts, and segments that differ</h2>
+        <p>Write a message and cross it at the node. Each crossing writes one entry on the pair chain and produces a dual receipt: one copy into Framework A's custody, one into Framework B's, the same crossing named in both, differing only in the holder. Framework A closes a segment every three crossings; Framework B every five. Cross six messages and the two foldings will already differ: that difference is the ordinary state of two frameworks at two cadences, not an error.</p>
+
+        <label class="field-label" for="msg-from">From</label>
+        <select id="msg-from">
+          <option value="a">Framework A</option>
+          <option value="b">Framework B</option>
+        </select>
+
+        <label class="field-label" for="msg-body">Message</label>
+        <input type="text" class="plain-field" id="msg-body" value="The draft agreement is ready for your reading." autocomplete="off" />
+
+        <div class="btn-row">
+          <button type="button" class="primary" id="cross-btn">Cross at the node</button>
+          <button type="button" id="cross-five-btn">Cross the five example messages</button>
+        </div>
+
+        <div class="error-box" id="cross-error" role="alert"></div>
+
+        <div id="cross-result" hidden>
+          <h3>The latest crossing's dual receipt</h3>
+          <div class="cols2">
+            <div>
+              <h3 id="receipt-a-label">Framework A's copy</h3>
+              <pre class="receipt-out" id="receipt-a-text"></pre>
+              <p class="hash-label">Receipt hash</p>
+              <span class="hash" id="receipt-a-hash"></span>
+            </div>
+            <div>
+              <h3 id="receipt-b-label">Framework B's copy</h3>
+              <pre class="receipt-out" id="receipt-b-text"></pre>
+              <p class="hash-label">Receipt hash</p>
+              <span class="hash" id="receipt-b-hash"></span>
+            </div>
+          </div>
+          <p>Two receipts, one crossing. Each framework leaves holding its own, and either copy names the crossing's hash on the pair chain.</p>
+        </div>
+
+        <div class="cols2">
+          <div class="panel-box">
+            <h3 id="a-seg-title">Framework A's segments (closes every 3 crossings)</h3>
+            <div id="a-segments"></div>
+          </div>
+          <div class="panel-box">
+            <h3 id="b-seg-title">Framework B's segments (closes every 5 crossings)</h3>
+            <div id="b-segments"></div>
+          </div>
+        </div>
+        <div class="slip">
+          <h3>The difference, as it stands</h3>
+          <p id="diff-standing">No crossings yet. The two foldings stand equal because neither has begun.</p>
+        </div>
+      </section>
+
+      <section class="part" aria-labelledby="part3-h">
+        <p class="part-label">Part 3</p>
+        <h2 id="part3-h">Recompute from either side; re-anchor to reconcile</h2>
+        <p>Each framework holds a copy of every pair entry, delivered by the node's dual receipts. Recompute the pair's history from one side's copies alone, then from the other's: the two recomputations must land on the same terminal hash, because what differs between the frameworks is the folding, never the history.</p>
+        <p>Re-anchoring can happen at any time, by either side, at whatever point completes a segment. The side that re-anchors writes the pair's current head on its own chain, the difference between the two foldings is named, and the side that stands behind folds it: it closes its open segment at that arbitrary point, and the segments stand reconciled.</p>
+
+        <div class="btn-row">
+          <button type="button" class="primary" id="recompute-btn">Recompute from both sides</button>
+        </div>
+        <div class="result-block" id="recompute-block">
+          <p class="hash-label">Recomputed from Framework A's receipts alone</p>
+          <div class="hash-line"><span class="hash" id="recomp-a"></span></div>
+          <p class="hash-label">Recomputed from Framework B's receipts alone</p>
+          <div class="hash-line"><span class="hash" id="recomp-b"></span></div>
+          <p class="hash-label">The pair chain's terminal hash</p>
+          <div class="hash-line"><span class="hash" id="recomp-pair"></span></div>
+          <p class="verdict-line" id="recompute-verdict"></p>
+          <p id="recompute-detail"></p>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" id="reanchor-a-btn">Re-anchor (Framework A)</button>
+          <button type="button" id="reanchor-b-btn">Re-anchor (Framework B)</button>
+        </div>
+        <div class="result-block" id="reanchor-block">
+          <p class="verdict-line" id="reanchor-verdict"></p>
+          <p id="reanchor-detail"></p>
+          <div class="btn-row">
+            <button type="button" class="primary" id="fold-btn" hidden>Fold the difference</button>
+          </div>
+          <p id="fold-detail"></p>
+        </div>
+      </section>
+
+      <section class="part" aria-labelledby="part4-h">
+        <p class="part-label">Part 4</p>
+        <h2 id="part4-h">The open anchor set: a witness anchors at the same point</h2>
+        <p>The three chains anchored at the establishment are not a closed set. Any external chain can anchor at the same point, in its own form, without joining the pair. Name a witness and let its chain anchor the establishment: the witness holds the pair genesis hash on its own chain, and the pair's record gains a witness it did not have to admit. This is the federated form of the pin in the External Pinning lesson: not one chain's close pinned by a stranger, but an establishment point at which any number of chains can stand anchored together.</p>
+
+        <label class="field-label" for="w-name">Witness name</label>
+        <input type="text" class="plain-field" id="w-name" value="Wren" autocomplete="off" />
+
+        <div class="btn-row">
+          <button type="button" class="primary" id="witness-btn">Anchor at this point (external witness)</button>
+        </div>
+        <div class="error-box" id="witness-error" role="alert"></div>
+
+        <div id="witness-result" hidden>
+          <div class="panel-box">
+            <h3>The witness chain</h3>
+            <div id="w-chain"></div>
+            <p class="hash-label">Terminal hash</p>
+            <div class="hash-line"><span class="hash" id="w-head"></span><button type="button" class="copy-btn" data-copy-target="w-head">Copy</button></div>
+            <p class="copied-msg" data-copied-for="w-head" aria-live="polite"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="part" aria-labelledby="part5-h">
+        <p class="part-label">Part 5</p>
+        <h2 id="part5-h">Revocation, receipted like the joining</h2>
+        <p>Either framework may revoke at will. The revocation is not a disappearance: it is an entry on the pair chain, written in the same construction as the establishment, standing in the same list, as plain to read as the joining was. After a revocation the node stands dissolved and no further crossings are made, but the record remains, and it still recomputes from either side's receipts.</p>
+
+        <div class="btn-row">
+          <button type="button" id="revoke-a-btn">Revoke (Framework A)</button>
+          <button type="button" id="revoke-b-btn">Revoke (Framework B)</button>
+        </div>
+        <div class="error-box" id="revoke-error" role="alert"></div>
+        <div class="result-block" id="revoke-block">
+          <p class="verdict-line" id="revoke-verdict"></p>
+          <p id="revoke-detail"></p>
+        </div>
+
+        <div class="limit">
+          <p>What this form does not do: it does not make the two frameworks one system, it does not move either side's records into the other's custody, and it does not let either side write on the other's chain. The node produces receipts; the frameworks keep their own chains; the anchoring is what they share.</p>
+        </div>
+      </section>
+
+      <section class="exercise" aria-labelledby="exercise-h">
+        <h2 id="exercise-h">The exercise</h2>
+        <blockquote>
+          <p>Build the two frameworks, send the invitation, and arrive. Cross six messages. Read the two segment panels and name the difference in your own words before you re-anchor. Then re-anchor from the side that stands behind, fold the difference, and recompute from both sides. Add a witness anchor. Finally, revoke from either side, and recompute once more.</p>
+        </blockquote>
+        <div class="questions">
+          <p>1. What does the pair's record prove, when it recomputes identically from either side's receipts alone?</p>
+          <p>2. What does it NOT prove?</p>
+        </div>
+        <p class="sendback">Send back: the pair chain's terminal hash after your revocation, the named difference between the segments before you folded it, and your two answers in your own words.</p>
+      </section>
+
+<section class="slkv" aria-labelledby="slkv-h-interlacing">
+  <h2 id="slkv-h-interlacing">Your KV — the Interlacing capability, and messaging from your KV</h2>
+  <p class="slkv-adds">This lesson stands open: everything in it is performable by anyone, gated by nothing. What this section stages is a capability of your built KV. When you have performed Part 1's establishment, this act writes the interlacing capability into your KV's chain — the establishment's node, pair head and contact, held in your own record. Your KV, and its Assistant, require this capability for messaging: a message crossing from your KV does not stand without it.</p>
+  <p class="slkv-stands">The capability stands on Stage 6 — The Anchor, and Stage 7 — The Receipt (by closure, the chain beneath them).</p>
+  <p class="slkv-note">The BYOC form, in your terms: your side of any connection lives in the KV you built — your chain, in your custody, under your own credentials. StegVerse's part is the connection itself and, when you ask for it, the graded determination on its rails.</p>
+  <div data-slkv-stage="interlacing"></div>
+  <div data-slkv-msgpanel></div>
+</section>
+      <section class="part" aria-labelledby="part6-h">
+        <p class="part-label">Part 6 — the live act</p>
+        <h2 id="part6-h">Leave the bench: the live node</h2>
+  <p class="slkv-note">The live act, from your own KV: the establishment at the live node specifies a storage location for your side of the connection. For the learner who has built their KV here, that storage is the built KV, keyed under your Node ID — and the requirement on your side is the interlacing capability staged in the Your KV section below, which your KV and its Assistant require for messaging. This lesson itself stands open regardless; the capability requirement binds the KV's messaging function, not the lesson.</p>
+        <p>Everything above was performed on this page, with both frameworks in one student's hands. The form also stands live, and it stands as a general form, not only as this lesson's demonstration. The invitation of Part 1 becomes a standing invitation: a line anyone places in any profile, on any surface, reading <strong>StegVerse Messenger - &lt;URL&gt;</strong>, where the URL is the profile owner's own Messenger address. The line just stands there, the way a profile line stands. Arrival at that address is the establishment, exactly as Framework B's arrival was here: the ephemeral node stands between the visitor's system and the owner's, and the visitor's contacts populate with the profile owner's contact, because the owner's is the invitation the visitor arrived by. No one installs anything, no one creates the contact by hand, and the owner does not have to be present when a visitor arrives.</p>
+        <p>StegVerse's own first instance of the form stands on the StegApp surface, as a demonstration node: <strong>StegVerse Messenger - <a href="https://stegapp.stegverse.org/demo">https://stegapp.stegverse.org/demo</a></strong>. Arriving there receipts Rigel's contact into your own contacts, and from that node you can send real test messages, each crossing with a dual receipt, one into your custody and one into his, on the same construction this page taught.</p>
+        <p>What to check when you arrive: the contact that appears is the profile owner's, not one you created; the node belongs to neither side; and every message you send leaves you holding a receipt you can recompute. This link leaves StegLearn for the live StegApp surface, and it says so here before you follow it.</p>
+      </section>
+
+      <footer>
+        <p>StegLearn, StegApps. The messaging form between frameworks. Earlier lessons it stands on: Lesson 2, Chain Builder (the chain construction); Lesson 7, Crossing Bench (the dual receipt); External Pinning (the pin, and the determination that governs it).</p>
+        <p><a href="/">Return to the table of contents</a></p>
+      </footer>
+    </main>
+
+    <script>
+      /* MI-CORE-BEGIN — pure mechanics, no page access. The lesson's
+         acts are these functions; the page below only renders them. */
+      window.MICore = (function () {
+        "use strict";
+        var GENESIS = "0000000000000000000000000000000000000000000000000000000000000000";
+
+        function sha256Hex(str) {
+          var bytes = new TextEncoder().encode(str);
+          return crypto.subtle.digest("SHA-256", bytes).then(function (buf) {
+            var arr = new Uint8Array(buf);
+            var hex = "";
+            for (var i = 0; i < arr.length; i++) hex += ("0" + arr[i].toString(16)).slice(-2);
+            return hex;
+          });
+        }
+
+        function head(entries) {
+          return entries.length ? entries[entries.length - 1].hash : GENESIS;
+        }
+
+        function appendEntry(entries, text) {
+          var prev = head(entries);
+          return sha256Hex(prev + "\n" + text).then(function (h) {
+            entries.push({ text: text, hash: h });
+            return h;
+          });
+        }
+
+        function replay(texts) {
+          var prev = GENESIS;
+          var chain = Promise.resolve();
+          texts.forEach(function (t) {
+            chain = chain.then(function () {
+              return sha256Hex(prev + "\n" + t).then(function (h) { prev = h; });
+            });
+          });
+          return chain.then(function () { return prev; });
+        }
+
+        function nodeIdFor(name) {
+          return sha256Hex("node identity\n" + name).then(function (h) {
+            return "node-" + h.slice(0, 16);
+          });
+        }
+
+        // cfg: {aName, bName, address, aBanner, bBanner, provenance: [s, s]}
+        function createWorld(cfg) {
+          var st = {
+            cfg: cfg,
+            a: { key: "a", name: cfg.aName, nodeId: null, chain: [], contacts: [], cadence: 3 },
+            b: { key: "b", name: cfg.bName, nodeId: null, chain: [], contacts: [], cadence: 5 },
+            invitation: null,
+            established: false,
+            node: null,
+            bannerHashA: null,
+            bannerHashB: null,
+            pair: [],
+            copiesA: [],
+            copiesB: [],
+            crossings: [],
+            segmentsA: [],
+            segmentsB: [],
+            openA: [],
+            openB: [],
+            witness: [],
+            notificationA: null,
+            revokedBy: null
+          };
+          return Promise.all([nodeIdFor(cfg.aName), nodeIdFor(cfg.bName)]).then(function (ids) {
+            st.a.nodeId = ids[0];
+            st.b.nodeId = ids[1];
+            var chain = Promise.resolve();
+            chain = chain.then(function () {
+              return appendEntry(st.a.chain,
+                "A PUBLIC CHAIN OPENS\nframework: " + cfg.aName + "\nnode: " + st.a.nodeId);
+            });
+            chain = chain.then(function () {
+              return appendEntry(st.a.chain,
+                "A PUBLIC ACT\nframework: " + cfg.aName + "\nact: publishes its standing record");
+            });
+            chain = chain.then(function () {
+              return appendEntry(st.b.chain,
+                "B PUBLIC CHAIN OPENS\nframework: " + cfg.bName + "\nnode: " + st.b.nodeId);
+            });
+            return chain.then(function () { return st; });
+          });
+        }
+
+        function side(st, key) { return key === "a" ? st.a : st.b; }
+        function otherKey(key) { return key === "a" ? "b" : "a"; }
+        function segmentsOf(st, key) { return key === "a" ? st.segmentsA : st.segmentsB; }
+        function openOf(st, key) { return key === "a" ? st.openA : st.openB; }
+        function copiesOf(st, key) { return key === "a" ? st.copiesA : st.copiesB; }
+
+        function sendInvitation(st) {
+          var text = [
+            "INVITATION",
+            "from: " + st.a.name + " " + st.a.nodeId,
+            "to: " + st.b.name,
+            "address: " + st.cfg.address
+          ].join("\n");
+          return sha256Hex(text).then(function (h) {
+            st.invitation = { text: text, hash: h };
+            return st.invitation;
+          });
+        }
+
+        function establish(st) {
+          if (!st.invitation) return Promise.reject(new Error("no invitation"));
+          return sha256Hex("ephemeral node\n" + st.invitation.hash).then(function (nh) {
+            var nodeId = "node-" + nh.slice(0, 16);
+            var provs = [];
+            var chain = Promise.resolve();
+            st.cfg.provenance.forEach(function (label) {
+              chain = chain.then(function () {
+                return sha256Hex("provenance receipt\n" + label).then(function (h) { provs.push(h); });
+              });
+            });
+            return chain.then(function () {
+              var genesisText = [
+                "ESTABLISHMENT",
+                "node: " + nodeId,
+                "inviter: " + st.a.name + " " + st.a.nodeId,
+                "arriver: " + st.b.name + " " + st.b.nodeId,
+                "address: " + st.cfg.address,
+                "provenance: " + provs.join(",")
+              ].join("\n");
+              return appendEntry(st.pair, genesisText).then(function (gHash) {
+                st.node = { id: nodeId };
+                st.established = true;
+                st.copiesA.push(genesisText);
+                st.copiesB.push(genesisText);
+                // Contacts populate from the direction of the invitation.
+                st.b.contacts.push({ name: st.a.name, node: st.a.nodeId });
+                st.a.contacts.push({ name: st.b.name, node: st.b.nodeId });
+                st.notificationA = "New contact: " + st.b.name + " (" + st.b.nodeId + ") arrived at " + nodeId + ". The contact stands in " + st.a.name + "'s contacts.";
+                // Banners stand at the node, each in its own form.
+                return Promise.all([
+                  sha256Hex("banner\n" + st.a.name + "\n" + st.cfg.aBanner),
+                  sha256Hex("banner\n" + st.b.name + "\n" + st.cfg.bBanner)
+                ]).then(function (bh) {
+                  st.bannerHashA = bh[0];
+                  st.bannerHashB = bh[1];
+                  // Anchoring: each framework anchors the point on its own
+                  // chain, in its own form.
+                  return appendEntry(st.a.chain,
+                    "ANCHOR\npoint: establishment\npair_genesis: " + gHash + "\nnode: " + nodeId
+                  ).then(function () {
+                    return appendEntry(st.b.chain,
+                      "pin at establishment — pair genesis " + gHash + " — node " + nodeId
+                    );
+                  }).then(function () {
+                    return { nodeId: nodeId, genesisHash: gHash, genesisText: genesisText, provenanceHashes: provs };
+                  });
+                });
+              });
+            });
+          });
+        }
+
+        function closeSegment(st, key) {
+          var open = openOf(st, key);
+          if (!open.length) return Promise.resolve(null);
+          var fw = side(st, key);
+          var hashes = open.map(function (n) { return st.crossings[n - 1].hash; });
+          var from = open[0];
+          var to = open[open.length - 1];
+          var digestText = "segment close\nframework: " + fw.name + "\ncrossings: " + from + "-" + to + "\n" + hashes.join("\n");
+          return sha256Hex(digestText).then(function (d) {
+            var seg = { index: segmentsOf(st, key).length + 1, from: from, to: to, digest: d };
+            segmentsOf(st, key).push(seg);
+            if (key === "a") st.openA = []; else st.openB = [];
+            return seg;
+          });
+        }
+
+        function cross(st, fromKey, body) {
+          if (!st.established) return Promise.reject(new Error("not established"));
+          if (st.revokedBy) return Promise.reject(new Error("revoked"));
+          var from = side(st, fromKey);
+          var to = side(st, otherKey(fromKey));
+          var n = st.crossings.length + 1;
+          return sha256Hex(body).then(function (bodyHash) {
+            var text = [
+              "CROSSING " + n,
+              "from: " + from.name + " " + from.nodeId,
+              "to: " + to.name + " " + to.nodeId,
+              "body_sha256: " + bodyHash,
+              "body: " + body
+            ].join("\n");
+            return appendEntry(st.pair, text).then(function (h) {
+              st.copiesA.push(text);
+              st.copiesB.push(text);
+              var mk = function (holder) {
+                var rt = [
+                  "DUAL RECEIPT",
+                  "crossing: " + n,
+                  "crossing_hash: " + h,
+                  "holder: " + holder.name,
+                  "node: " + st.node.id
+                ].join("\n");
+                return sha256Hex(rt).then(function (rh) { return { text: rt, hash: rh }; });
+              };
+              return Promise.all([mk(st.a), mk(st.b)]).then(function (rs) {
+                var crossing = { n: n, from: fromKey, body: body, bodyHash: bodyHash, text: text, hash: h, receiptA: rs[0], receiptB: rs[1] };
+                st.crossings.push(crossing);
+                st.openA.push(n);
+                st.openB.push(n);
+                var chain = Promise.resolve();
+                if (st.openA.length >= st.a.cadence) chain = chain.then(function () { return closeSegment(st, "a"); });
+                if (st.openB.length >= st.b.cadence) chain = chain.then(function () { return closeSegment(st, "b"); });
+                return chain.then(function () { return crossing; });
+              });
+            });
+          });
+        }
+
+        function coverage(st, key) {
+          var segs = segmentsOf(st, key);
+          return segs.length ? segs[segs.length - 1].to : 0;
+        }
+
+        function difference(st) {
+          var covA = coverage(st, "a");
+          var covB = coverage(st, "b");
+          var behind = covA === covB ? null : (covA < covB ? "a" : "b");
+          var text;
+          if (!st.crossings.length) {
+            text = "No crossings yet. The two foldings stand equal because neither has begun.";
+          } else if (behind === null) {
+            text = "No difference stands: both sides' closed segments cover crossings 1–" + covA + ". The foldings agree at this point.";
+          } else {
+            var ahead = side(st, otherKey(behind));
+            var back = side(st, behind);
+            var covAhead = coverage(st, otherKey(behind));
+            text = ahead.name + "'s closed segments cover crossings 1–" + covAhead + "; " +
+              back.name + "'s closed segments cover crossings 1–" + coverage(st, behind) + ". Crossings " +
+              (coverage(st, behind) + 1) + "–" + covAhead + " stand closed on " + ahead.name +
+              "'s side and open on " + back.name + "'s side. The histories agree; the folding differs.";
+          }
+          return { covA: covA, covB: covB, openA: st.openA.length, openB: st.openB.length, behind: behind, text: text };
+        }
+
+        function reanchor(st, key) {
+          var fw = side(st, key);
+          var cov = coverage(st, key);
+          var entryText;
+          if (key === "a") {
+            entryText = [
+              "RE-ANCHOR",
+              "framework: " + fw.name,
+              "pair_head: " + head(st.pair),
+              "segments_cover: 1-" + cov,
+              "open: " + st.openA.length
+            ].join("\n");
+          } else {
+            entryText = "re-anchor — " + fw.name + " — pair head " + head(st.pair) +
+              " — closed segments cover crossings 1-" + cov + ", " + st.openB.length + " open";
+          }
+          return appendEntry(fw.chain, entryText).then(function (h) {
+            return { entryHash: h, difference: difference(st) };
+          });
+        }
+
+        function fold(st, key) {
+          var fw = side(st, key);
+          return closeSegment(st, key).then(function (seg) {
+            if (!seg) return null;
+            var entryText;
+            if (key === "a") {
+              entryText = [
+                "RECONCILIATION FOLD",
+                "framework: " + fw.name,
+                "segment: " + seg.index,
+                "crossings: " + seg.from + "-" + seg.to,
+                "digest: " + seg.digest
+              ].join("\n");
+            } else {
+              entryText = "fold — " + fw.name + " — segment " + seg.index + " closes at crossings " +
+                seg.from + "-" + seg.to + " — digest " + seg.digest;
+            }
+            return appendEntry(fw.chain, entryText).then(function () { return seg; });
+          });
+        }
+
+        function witnessAnchor(st, wName) {
+          var gHash = st.pair.length ? st.pair[0].hash : GENESIS;
+          var text = [
+            "WITNESS ANCHOR",
+            "witness: " + wName,
+            "point: establishment",
+            "pair_genesis: " + gHash
+          ].join("\n");
+          return appendEntry(st.witness, text);
+        }
+
+        function revoke(st, key) {
+          var fw = side(st, key);
+          var text = [
+            "REVOCATION",
+            "by: " + fw.name + " " + fw.nodeId,
+            "node: " + st.node.id
+          ].join("\n");
+          return appendEntry(st.pair, text).then(function (h) {
+            st.copiesA.push(text);
+            st.copiesB.push(text);
+            st.revokedBy = key;
+            return appendEntry(fw.chain, "REVOKED THE PAIR\nnode: " + st.node.id).then(function () { return h; });
+          });
+        }
+
+        function recomputeFrom(st, key) {
+          return replay(copiesOf(st, key).slice());
+        }
+
+        function verifyEstablishment(st) {
+          var gHash = st.pair.length ? st.pair[0].hash : null;
+          var aNames = st.a.chain.some(function (e) { return e.text.indexOf("pair_genesis: " + gHash) !== -1 || e.text.indexOf("pair genesis " + gHash) !== -1; });
+          var bNames = st.b.chain.some(function (e) { return e.text.indexOf("pair_genesis: " + gHash) !== -1 || e.text.indexOf("pair genesis " + gHash) !== -1; });
+          return Promise.all([
+            replay(st.a.chain.map(function (e) { return e.text; })),
+            replay(st.b.chain.map(function (e) { return e.text; })),
+            replay(st.pair.map(function (e) { return e.text; }))
+          ]).then(function (terms) {
+            return {
+              aOk: terms[0] === head(st.a.chain),
+              bOk: terms[1] === head(st.b.chain),
+              pairOk: terms[2] === head(st.pair),
+              aNamesGenesis: aNames,
+              bNamesGenesis: bNames,
+              genesisHash: gHash
+            };
+          });
+        }
+
+        return {
+          GENESIS: GENESIS,
+          sha256Hex: sha256Hex,
+          head: head,
+          replay: replay,
+          createWorld: createWorld,
+          sendInvitation: sendInvitation,
+          establish: establish,
+          cross: cross,
+          coverage: coverage,
+          difference: difference,
+          reanchor: reanchor,
+          fold: fold,
+          witnessAnchor: witnessAnchor,
+          revoke: revoke,
+          recomputeFrom: recomputeFrom,
+          verifyEstablishment: verifyEstablishment
+        };
+      })();
+      /* MI-CORE-END */
+    </script>
+
+    <script>
+      (function () {
+        "use strict";
+        var C = window.MICore;
+        var W = null;
+        var pendingFoldKey = null;
+
+        function $(id) { return document.getElementById(id); }
+
+        function showError(el, message) { el.textContent = message; el.classList.add("show"); }
+        function hideError(el) { el.textContent = ""; el.classList.remove("show"); }
+
+        function copyText(text, msgEl) {
+          function done() {
+            if (msgEl) {
+              msgEl.textContent = "Copied.";
+              setTimeout(function () { msgEl.textContent = ""; }, 2500);
+            }
+          }
+          function fallback() {
+            var ta = document.createElement("textarea");
+            ta.value = text;
+            ta.style.position = "fixed";
+            ta.style.opacity = "0";
+            document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand("copy"); } catch (e) { /* leave text selected */ }
+            document.body.removeChild(ta);
+            done();
+          }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(done, fallback);
+          } else {
+            fallback();
+          }
+        }
+
+        var copyButtons = document.querySelectorAll("[data-copy-target]");
+        for (var k = 0; k < copyButtons.length; k++) {
+          (function (btn) {
+            btn.addEventListener("click", function () {
+              var target = $(btn.getAttribute("data-copy-target"));
+              var msg = document.querySelector('[data-copied-for="' + btn.getAttribute("data-copy-target") + '"]');
+              if (target) copyText(target.textContent.trim(), msg);
+            });
+          })(copyButtons[k]);
+        }
+
+        function renderChain(el, entries) {
+          el.innerHTML = "";
+          if (!entries.length) {
+            var p = document.createElement("p");
+            p.className = "empty-note";
+            p.textContent = "No entries yet.";
+            el.appendChild(p);
+            return;
+          }
+          entries.forEach(function (entry, idx) {
+            var card = document.createElement("div");
+            card.className = "entry-card";
+            var num = document.createElement("p");
+            num.className = "entry-num";
+            num.textContent = "Entry " + (idx + 1);
+            var pre = document.createElement("pre");
+            pre.textContent = entry.text;
+            var hash = document.createElement("span");
+            hash.className = "hash";
+            hash.textContent = entry.hash;
+            card.appendChild(num);
+            card.appendChild(pre);
+            card.appendChild(hash);
+            el.appendChild(card);
+          });
+        }
+
+        function renderContacts(el, contacts) {
+          el.innerHTML = "";
+          if (!contacts.length) {
+            var p = document.createElement("p");
+            p.className = "empty-note";
+            p.textContent = "No contacts yet.";
+            el.appendChild(p);
+            return;
+          }
+          contacts.forEach(function (c) {
+            var row = document.createElement("div");
+            row.className = "seg-row";
+            var head = document.createElement("span");
+            head.className = "seg-head";
+            head.textContent = c.name + " — ";
+            var id = document.createElement("span");
+            id.className = "hash";
+            id.textContent = c.node;
+            row.appendChild(head);
+            row.appendChild(id);
+            el.appendChild(row);
+          });
+        }
+
+        function renderSegments(el, segs, open, crossings) {
+          el.innerHTML = "";
+          segs.forEach(function (seg) {
+            var row = document.createElement("div");
+            row.className = "seg-row";
+            var head = document.createElement("div");
+            head.className = "seg-head";
+            head.textContent = "Segment " + seg.index + " — crossings " + seg.from + "–" + seg.to + " (closed)";
+            var d = document.createElement("span");
+            d.className = "hash";
+            d.textContent = seg.digest;
+            row.appendChild(head);
+            row.appendChild(d);
+            el.appendChild(row);
+          });
+          var openRow = document.createElement("div");
+          openRow.className = "seg-row";
+          var oh = document.createElement("div");
+          oh.className = "seg-head";
+          if (open.length) {
+            oh.textContent = "Open segment — crossings " + open[0] + "–" + open[open.length - 1] + " not yet closed (" + open.length + " of the cadence)";
+          } else if (crossings.length) {
+            oh.textContent = "Open segment — empty; the last crossing closed a segment";
+          } else {
+            oh.textContent = "Open segment — no crossings yet";
+          }
+          openRow.appendChild(oh);
+          el.appendChild(openRow);
+        }
+
+        function refresh() {
+          if (!W) return;
+          $("a-chain-title").textContent = W.a.name + "'s public chain";
+          $("b-chain-title").textContent = W.b.name + "'s public chain";
+          renderChain($("a-chain"), W.a.chain);
+          renderChain($("b-chain"), W.b.chain);
+          $("a-head").textContent = C.head(W.a.chain);
+          $("b-head").textContent = C.head(W.b.chain);
+          renderChain($("pair-chain"), W.pair);
+          $("pair-head").textContent = C.head(W.pair);
+          renderContacts($("a-contacts"), W.a.contacts);
+          renderContacts($("b-contacts"), W.b.contacts);
+          $("a-contacts-title").textContent = W.a.name + "'s contacts";
+          $("b-contacts-title").textContent = W.b.name + "'s contacts";
+          renderSegments($("a-segments"), W.segmentsA, W.openA, W.crossings);
+          renderSegments($("b-segments"), W.segmentsB, W.openB, W.crossings);
+          $("a-seg-title").textContent = W.a.name + "'s segments (closes every " + W.a.cadence + " crossings)";
+          $("b-seg-title").textContent = W.b.name + "'s segments (closes every " + W.b.cadence + " crossings)";
+          $("diff-standing").textContent = C.difference(W).text;
+          if (W.witness.length) renderChain($("w-chain"), W.witness);
+          if (W.witness.length) $("w-head").textContent = C.head(W.witness);
+          // Gating
+          $("invite-btn").disabled = !!W.invitation;
+          $("arrive-btn").disabled = !W.invitation || W.established;
+          var live = W.established && !W.revokedBy;
+          $("cross-btn").disabled = !live;
+          $("cross-five-btn").disabled = !live;
+          $("recompute-btn").disabled = !W.established;
+          $("reanchor-a-btn").disabled = !W.established;
+          $("reanchor-b-btn").disabled = !W.established;
+          $("witness-btn").disabled = !W.established;
+          $("revoke-a-btn").disabled = !W.established || !!W.revokedBy;
+          $("revoke-b-btn").disabled = !W.established || !!W.revokedBy;
+        }
+
+        function oneLine(value) { return value.indexOf("\n") === -1 && value.indexOf("\r") === -1; }
+
+        $("build-btn").addEventListener("click", function () {
+          var errEl = $("setup-error");
+          hideError(errEl);
+          if (!window.crypto || !crypto.subtle) {
+            showError(errEl, "This browser cannot compute SHA-256 here, so the frameworks were not built.");
+            return;
+          }
+          var cfg = {
+            aName: $("a-name").value.trim(),
+            bName: $("b-name").value.trim(),
+            address: $("address").value.trim(),
+            aBanner: $("a-banner").value.trim(),
+            bBanner: $("b-banner").value.trim(),
+            provenance: [$("prov-1").value.trim(), $("prov-2").value.trim()]
+          };
+          var all = [cfg.aName, cfg.bName, cfg.address, cfg.aBanner, cfg.bBanner].concat(cfg.provenance);
+          for (var i = 0; i < all.length; i++) {
+            if (all[i] === "" || !oneLine(all[i])) {
+              showError(errEl, "Every field needs a value on one line before the frameworks can be built: the entries on every chain are built line by line. Nothing was built.");
+              return;
+            }
+          }
+          if (cfg.aName === cfg.bName) {
+            showError(errEl, "The two frameworks need different names: a node ID is taken from the name, and one name would make one node. Nothing was built.");
+            return;
+          }
+          var btn = $("build-btn");
+          btn.disabled = true;
+          C.createWorld(cfg).then(function (st) {
+            W = st;
+            $("setup-result").hidden = false;
+            $("invite-result").hidden = true;
+            $("node-result").hidden = true;
+            refresh();
+            btn.disabled = false;
+          }).catch(function () {
+            showError(errEl, "The frameworks could not be built in this browser. Nothing was built.");
+            btn.disabled = false;
+          });
+        });
+
+        $("reset-btn").addEventListener("click", function () { window.location.reload(); });
+
+        $("invite-btn").addEventListener("click", function () {
+          if (!W) return;
+          C.sendInvitation(W).then(function (inv) {
+            $("invite-text").textContent = inv.text;
+            $("invite-hash").textContent = inv.hash;
+            $("invite-result").hidden = false;
+            refresh();
+          });
+        });
+
+        $("arrive-btn").addEventListener("click", function () {
+          var errEl = $("establish-error");
+          hideError(errEl);
+          if (!W || !W.invitation) return;
+          C.establish(W).then(function () {
+            $("node-id").textContent = W.node.id;
+            $("banner-a-name").textContent = W.a.name + "'s banner";
+            $("banner-b-name").textContent = W.b.name + "'s banner";
+            $("banner-a-text").textContent = W.cfg.aBanner;
+            $("banner-b-text").textContent = W.cfg.bBanner;
+            $("banner-a-hash").textContent = W.bannerHashA;
+            $("banner-b-hash").textContent = W.bannerHashB;
+            $("a-notif").textContent = W.notificationA;
+            $("node-result").hidden = false;
+            $("estab-block").classList.remove("show", "good", "bad");
+            refresh();
+          }).catch(function () {
+            showError(errEl, "The establishment could not be performed. Nothing was anchored.");
+          });
+        });
+
+        $("verify-estab-btn").addEventListener("click", function () {
+          if (!W || !W.established) return;
+          C.verifyEstablishment(W).then(function (v) {
+            var block = $("estab-block");
+            var verdict = $("estab-verdict");
+            var detail = $("estab-detail");
+            block.classList.add("show");
+            var failures = [];
+            if (!v.aOk) failures.push(W.a.name + "'s chain does not recompute to its own head");
+            if (!v.bOk) failures.push(W.b.name + "'s chain does not recompute to its own head");
+            if (!v.pairOk) failures.push("the pair chain does not recompute to its own head");
+            if (!v.aNamesGenesis) failures.push(W.a.name + "'s chain carries no anchor naming the pair genesis");
+            if (!v.bNamesGenesis) failures.push(W.b.name + "'s chain carries no anchor naming the pair genesis");
+            if (!failures.length) {
+              block.classList.add("good");
+              block.classList.remove("bad");
+              verdict.textContent = "ANCHORED TOGETHER";
+              verdict.className = "verdict-line good";
+              detail.textContent = "All three chains recompute from their own entries, and each framework's chain names the pair genesis hash " + v.genesisHash + " in its own form. The establishment point holds the three together.";
+            } else {
+              block.classList.add("bad");
+              block.classList.remove("good");
+              verdict.textContent = "THE ESTABLISHMENT DEPARTS";
+              verdict.className = "verdict-line bad";
+              detail.textContent = "The failures: " + failures.join("; ") + ".";
+            }
+          });
+        });
+
+        function showLatestCrossing(crossing) {
+          $("receipt-a-label").textContent = W.a.name + "'s copy";
+          $("receipt-b-label").textContent = W.b.name + "'s copy";
+          $("receipt-a-text").textContent = crossing.receiptA.text;
+          $("receipt-b-text").textContent = crossing.receiptB.text;
+          $("receipt-a-hash").textContent = crossing.receiptA.hash;
+          $("receipt-b-hash").textContent = crossing.receiptB.hash;
+          $("cross-result").hidden = false;
+        }
+
+        function doCross(fromKey, body) {
+          return C.cross(W, fromKey, body).then(function (crossing) {
+            showLatestCrossing(crossing);
+            refresh();
+            return crossing;
+          });
+        }
+
+        $("cross-btn").addEventListener("click", function () {
+          var errEl = $("cross-error");
+          hideError(errEl);
+          if (!W || !W.established) { showError(errEl, "The establishment must stand first: build the frameworks, send the invitation, and arrive."); return; }
+          if (W.revokedBy) { showError(errEl, "The pair stands revoked; the node is dissolved and no further crossings are made. The record above remains, and it still recomputes."); return; }
+          var body = $("msg-body").value.trim();
+          if (body === "" || !oneLine(body)) {
+            showError(errEl, "The message needs a value on one line: a crossing entry is built line by line. Nothing crossed.");
+            return;
+          }
+          var fromKey = $("msg-from").value;
+          doCross(fromKey, body).then(function () {
+            $("msg-from").value = fromKey === "a" ? "b" : "a";
+          }).catch(function () {
+            showError(errEl, "The crossing could not be performed. Nothing crossed.");
+          });
+        });
+
+        $("cross-five-btn").addEventListener("click", function () {
+          var errEl = $("cross-error");
+          hideError(errEl);
+          if (!W || !W.established) { showError(errEl, "The establishment must stand first: build the frameworks, send the invitation, and arrive."); return; }
+          if (W.revokedBy) { showError(errEl, "The pair stands revoked; the node is dissolved and no further crossings are made."); return; }
+          var examples = [
+            ["a", "The draft agreement is ready for your reading."],
+            ["b", "Read and agreed, with one clause to discuss."],
+            ["a", "The clause is the revocation term; the rest stands."],
+            ["b", "Then we anchor again at the next segment close."],
+            ["a", "Anchored. The record shows it."]
+          ];
+          var chain = Promise.resolve();
+          examples.forEach(function (ex) {
+            chain = chain.then(function () { return doCross(ex[0], ex[1]); });
+          });
+          chain.catch(function () {
+            showError(errEl, "The example crossings could not all be performed.");
+          });
+        });
+
+        $("recompute-btn").addEventListener("click", function () {
+          if (!W || !W.established) return;
+          Promise.all([C.recomputeFrom(W, "a"), C.recomputeFrom(W, "b")]).then(function (terms) {
+            $("recomp-a").textContent = terms[0];
+            $("recomp-b").textContent = terms[1];
+            var pairHead = C.head(W.pair);
+            $("recomp-pair").textContent = pairHead;
+            var block = $("recompute-block");
+            var verdict = $("recompute-verdict");
+            var detail = $("recompute-detail");
+            block.classList.add("show");
+            if (terms[0] === pairHead && terms[1] === pairHead) {
+              block.classList.add("good");
+              block.classList.remove("bad");
+              verdict.textContent = "BOTH RECOMPUTATIONS AGREE";
+              verdict.className = "verdict-line good";
+              detail.textContent = "The pair's history, recomputed from " + W.a.name + "'s receipts alone and from " + W.b.name + "'s receipts alone, lands on the same terminal hash. The foldings differ; the history does not.";
+            } else {
+              block.classList.add("bad");
+              block.classList.remove("good");
+              verdict.textContent = "THE RECOMPUTATIONS DEPART";
+              verdict.className = "verdict-line bad";
+              detail.textContent = "At least one side's receipts do not recompute to the pair chain's head. The departure is the finding.";
+            }
+          });
+        });
+
+        function doReanchor(key) {
+          if (!W || !W.established) return;
+          C.reanchor(W, key).then(function (res) {
+            var block = $("reanchor-block");
+            var verdict = $("reanchor-verdict");
+            var detail = $("reanchor-detail");
+            block.classList.add("show", "good");
+            block.classList.remove("bad");
+            verdict.textContent = "RE-ANCHORED";
+            verdict.className = "verdict-line good";
+            $("fold-detail").textContent = "";
+            var d = res.difference;
+            if (d.behind) {
+              var behindName = d.behind === "a" ? W.a.name : W.b.name;
+              detail.textContent = "The difference, named: " + d.text + " " + behindName + " can fold it now, closing its open segment at this point.";
+              pendingFoldKey = d.behind;
+              var foldBtn = $("fold-btn");
+              foldBtn.hidden = false;
+              foldBtn.textContent = "Fold the difference (" + behindName + " closes its open segment now)";
+            } else {
+              detail.textContent = "The difference, named: " + d.text + " Nothing stands to fold.";
+              pendingFoldKey = null;
+              $("fold-btn").hidden = true;
+            }
+            refresh();
+          });
+        }
+
+        $("reanchor-a-btn").addEventListener("click", function () { doReanchor("a"); });
+        $("reanchor-b-btn").addEventListener("click", function () { doReanchor("b"); });
+
+        $("fold-btn").addEventListener("click", function () {
+          if (!W || !pendingFoldKey) return;
+          var key = pendingFoldKey;
+          C.fold(W, key).then(function (seg) {
+            if (!seg) return;
+            var name = key === "a" ? W.a.name : W.b.name;
+            var d = C.difference(W);
+            var text = name + " closed segment " + seg.index + " at crossings " + seg.from + "–" + seg.to + ", digest " + seg.digest + ". ";
+            if (d.behind === null) {
+              text += "RECONCILED — both sides' closed segments now cover crossings 1–" + d.covA + ", and the pair's history was not touched by the folding. Recompute from both sides in Part 3 to see the two recomputations still agree.";
+            } else {
+              text += "A difference still stands: " + d.text;
+            }
+            $("fold-detail").textContent = text;
+            pendingFoldKey = d.behind;
+            $("fold-btn").hidden = !d.behind;
+            refresh();
+          });
+        });
+
+        $("witness-btn").addEventListener("click", function () {
+          var errEl = $("witness-error");
+          hideError(errEl);
+          if (!W || !W.established) { showError(errEl, "The establishment must stand first: there is no point to anchor at until it does."); return; }
+          var wName = $("w-name").value.trim();
+          if (wName === "" || !oneLine(wName)) {
+            showError(errEl, "The witness needs a name on one line. Nothing was anchored.");
+            return;
+          }
+          C.witnessAnchor(W, wName).then(function () {
+            $("witness-result").hidden = false;
+            refresh();
+          });
+        });
+
+        function doRevoke(key) {
+          var errEl = $("revoke-error");
+          hideError(errEl);
+          if (!W || !W.established) { showError(errEl, "The establishment must stand first: there is nothing to revoke until it does."); return; }
+          if (W.revokedBy) { showError(errEl, "The pair already stands revoked. The revocation entry is on the pair chain."); return; }
+          C.revoke(W, key).then(function () {
+            var block = $("revoke-block");
+            block.classList.add("show", "good");
+            block.classList.remove("bad");
+            var name = key === "a" ? W.a.name : W.b.name;
+            $("revoke-verdict").textContent = "REVOKED BY " + name.toUpperCase();
+            $("revoke-verdict").className = "verdict-line good";
+            $("revoke-detail").textContent = "The revocation stands as the last entry of the pair chain above, in the same list and the same construction as the establishment that opened it. The node is dissolved; no further crossings are made. The record remains, and Part 3 still recomputes it from either side's receipts.";
+            refresh();
+            $("pair-chain").scrollIntoView({ block: "nearest", behavior: "smooth" });
+          });
+        }
+
+        $("revoke-a-btn").addEventListener("click", function () { doRevoke("a"); });
+        $("revoke-b-btn").addEventListener("click", function () { doRevoke("b"); });
+      })();
+    </script>
+    <script>
+      window.I18N_EXTRA = {
+        mr: { strings: {}, patterns: [] },
+        es: { strings: {}, patterns: [] },
+        fr: { strings: {}, patterns: [] },
+        it: { strings: {}, patterns: [] },
+        nl: { strings: {}, patterns: [] },
+        ja: { strings: {}, patterns: [] }
+      };
+    </script>
+    <script src="/i18n.js?v=5"></script>
+  <script src="/kv-build.js?v=1"></script>
+</body>
+</html>

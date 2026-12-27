@@ -1,0 +1,52 @@
+{
+ "page": "companion-1-9-what-chapter-one-does-not-derive",
+ "title": "What Chapter One Does Not Derive — StegLearn",
+ "form": "lesson",
+ "languages": [
+  "en"
+ ],
+ "strings": [
+  {
+   "en": "What Chapter One Does Not Derive"
+  },
+  {
+   "en": "A StegVerse lesson, from the State Transitions Companion — Chapter One: The Replay Boundary, §1.9"
+  },
+  {
+   "en": "This lesson teaches the chapter's boundary itself. The derivations of Chapter One close: the digest binds under a named assumption, the chain detects alteration at its address, the fold derives state from the record, the pair gives disagreement an address, replay states exactly what a MATCH proves, and the minimum geometry settles readings. What follows in the chapter is the census of the points at which those derivations stop, each named as an open predicate, in the order the chapter met them. A reader who knows exactly where a construction's proofs run out holds the construction correctly; a reader who does not will eventually be sold the construction as more than it is."
+  },
+  {
+   "en": "The census is not a list of defects in the chapter. It is part of the chapter's statement, in the same way that the non-conclusions of the replay theorem are part of that theorem. Each predicate names a precise gap: the hash assumption is imported, not proved; provenance is an act of signature and anchor, not a derivation; the step rule's completeness is a research program its own source states as unfinished; exclusivity of the receipted path is a property of a system's construction, not of its record; replay preservation in general is supported by exercises, not closed; the transition table's own derivation stands in mixed states; and the language generation the chapter builds on is itself an unfiled working draft whose amendment would oblige re-derivation of everything that depends on its clauses."
+  },
+  {
+   "en": "The act"
+  },
+  {
+   "en": "Take the carried verdict in the exhibit — a MATCH, honestly earned — and, for each of the four claims in the assessment, name the open predicate that governs why the MATCH does not establish it. The exhibit is the derivation carried to its stopping points; nothing past them is derived, and this lesson invents nothing past them."
+  },
+  {
+   "en": "The derivation of the chapter, carried to the point it stops. The chain of §1.6 replays to MATCH under its named rule: well-formed, and the claimed state is the fold. That verdict is the whole of what the chapter's machinery returns for that chain. Against it, the census of what the same machinery does not return:\n\nOPEN-1: COLLISION_RESISTANCE(sha256) — every binding result in the chapter is conditional on a public hash function's resistance, imported from cryptography\nOPEN-2: PROVENANCE(genesis) — replay proves internal agreement, not authorship; a signature binds a chain to a signer, an anchor binds a state to a place and time, and neither is a replay output\nOPEN-3: STEP_CLOSURE(Step) — the fold is proved correct relative to a named rule; that the production rule is complete over arising cases is not proved, and its source does not claim it\nOPEN-4: COMMIT_PATH_EXCLUSIVITY (TT-PC-003) — replay verifies the record presented; it cannot verify that no transition changed the state off the chain\nOPEN-5: REPLAY_PRESERVATION (TT-PC-004) — that receipts as actually kept across the system's surfaces suffice in every case for deterministic replay stands open in general; exercise-grade MATCHes are evidence at their spans, not the theorem\nOPEN-6: THE TABLE'S OWN DERIVATION — the transition table's rows and the aspect structure are taken as given; their derivation candidates stand in mixed states\nOPEN-7: THE STANDING OF GEN 03 — the language generation this chapter uses stands as a working draft, authority NONE, not filed; if its process amends its clauses, the dependent statements are to be re-derived, not assumed to survive\n\nSeven open predicates. Each is a point at which a derivation of Chapter One stops and a named assumption, act, or research program begins. None is hidden, and none is load-bearing in secret: every result that spends one names it in its hypotheses or in this census."
+  },
+  {
+   "en": "Notice the shape of the stopping points. None of them is a place where the mathematics became vague; each is a place where a derivation's hypotheses run out at a named line, with the name of the thing that would have to stand for the derivation to continue: a signature, an anchor, a completed rule, a closed exclusivity proof. That is what makes the census usable. A reader holding it can grade any claim made in the chapter's vocabulary by asking which predicate the claim spends and whether that predicate stands. A claim that spends an open predicate without naming it is the exact overclaim the chapter was written to refuse."
+  },
+  {
+   "en": "Assessment"
+  },
+  {
+   "en": "1. A MATCH stands on a chain. A reader concludes the chain's author is proved. Which predicate governs the gap? 2. A reader concludes the named step rule decides every case that can arise. Which predicate? 3. A reader concludes no transition changed the state off the chain. Which predicate, and what is its filed candidate's name? 4. How many open predicates does Chapter One's census carry, and what is the standing of the language generation recorded in the last of them?"
+  },
+  {
+   "en": "What it proves, and what it does not prove"
+  },
+  {
+   "en": "What it proves: the boundary of Chapter One is itself derivable knowledge — seven named predicates, each located at the section that met it, each stating exactly what would have to stand for the derivation to continue. What it does not prove: any of the seven. This lesson carries the chapter's derivations to their stopping points and stops with them; closing a predicate is work the register assigns elsewhere, at its own receipts."
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50."
+  },
+  {
+   "en": "Return to the table of contents"
+  }
+ ]
+}

@@ -1,0 +1,259 @@
+{
+ "page": "hash-check",
+ "title": "Hash Check",
+ "form": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "Everything is computed on this device. Nothing is uploaded.",
+   "mr": "Sagla ganana yach device var hote. Kahich upload hot nahi.",
+   "es": "Todo se calcula en este dispositivo. No se sube nada.",
+   "fr": "Tout est calculé sur cet appareil. Rien n’est envoyé.",
+   "it": "Tutto viene calcolato su questo dispositivo. Non viene caricato nulla.",
+   "nl": "Alles wordt op dit apparaat berekend. Er wordt niets geüpload.",
+   "ja": "すべてこの端末で計算します。何もアップロードしません。"
+  },
+  {
+   "en": "1 · Type text",
+   "mr": "1 · Text type kara",
+   "es": "1 · Escribe un texto",
+   "fr": "1 · Saisis un texte",
+   "it": "1 · Scrivi un testo",
+   "nl": "1 · Typ tekst",
+   "ja": "1 · テキストを入力します"
+  },
+  {
+   "en": "Type a sentence here",
+   "mr": "Ithe ek vakya type kara",
+   "es": "Escribe una frase aquí",
+   "fr": "Saisis une phrase ici",
+   "it": "Scrivi una frase qui",
+   "nl": "Typ hier een zin",
+   "ja": "ここに文を入力してください"
+  },
+  {
+   "en": "2 · Pick a file",
+   "mr": "2 · File nivda",
+   "es": "2 · Elige un archivo",
+   "fr": "2 · Choisis un fichier",
+   "it": "2 · Scegli un file",
+   "nl": "2 · Kies een bestand",
+   "ja": "2 · ファイルを選びます"
+  },
+  {
+   "en": "Choose a file",
+   "mr": "File nivda",
+   "es": "Elige un archivo",
+   "fr": "Choisis un fichier",
+   "it": "Scegli un file",
+   "nl": "Kies een bestand",
+   "ja": "ファイルを選んでください"
+  },
+  {
+   "en": "No file chosen yet.",
+   "mr": "Ajun file nivadleli nahi.",
+   "es": "Todavía no has elegido ningún archivo.",
+   "fr": "Aucun fichier choisi pour le moment.",
+   "it": "Nessun file scelto ancora.",
+   "nl": "Nog geen bestand gekozen.",
+   "ja": "まだファイルが選ばれていません。"
+  },
+  {
+   "en": "Pick a file to see its hash.",
+   "mr": "Hash pahayla file nivda.",
+   "es": "Elige un archivo para ver su hash.",
+   "fr": "Choisis un fichier pour voir son hash.",
+   "it": "Scegli un file per vedere il suo hash.",
+   "nl": "Kies een bestand om de hash ervan te zien.",
+   "ja": "ファイルを選ぶと、そのハッシュが見られます。"
+  },
+  {
+   "en": "3 · Compare",
+   "mr": "3 · Tulana kara",
+   "es": "3 · Compara",
+   "fr": "3 · Compare",
+   "it": "3 · Confronta",
+   "nl": "3 · Vergelijk",
+   "ja": "3 · 比べます"
+  },
+  {
+   "en": "Expected hash (paste it here)",
+   "mr": "Apekshit hash (ithe paste kara)",
+   "es": "Hash esperado (pégalo aquí)",
+   "fr": "Hash attendu (colle-le ici)",
+   "it": "Hash previsto (incollalo qui)",
+   "nl": "Verwachte hash (plak hem hier)",
+   "ja": "予想するハッシュ（ここに貼り付けます）"
+  },
+  {
+   "en": "Paste a SHA-256 (64 characters) or MD5 (32 characters)",
+   "mr": "SHA-256 (64 akshare) kinva MD5 (32 akshare) paste kara",
+   "es": "Pega un SHA-256 (64 caracteres) o un MD5 (32 caracteres)",
+   "fr": "Colle un SHA-256 (64 caractères) ou un MD5 (32 caractères)",
+   "it": "Incolla uno SHA-256 (64 caratteri) o un MD5 (32 caratteri)",
+   "nl": "Plak een SHA-256 (64 tekens) of een MD5 (32 tekens)",
+   "ja": "SHA-256（64文字）かMD5（32文字）を貼り付けてください"
+  },
+  {
+   "en": "Comparing against: typed text",
+   "mr": "Tulana: type kelelya text sobat",
+   "es": "Comparando con: el texto escrito",
+   "fr": "Comparaison avec : le texte saisi",
+   "it": "Confronto con: il testo scritto",
+   "nl": "Vergelijken met: getypte tekst",
+   "ja": "比較の対象：入力したテキスト"
+  },
+  {
+   "en": "Comparing against: picked file",
+   "mr": "Tulana: nivadlelya file sobat",
+   "es": "Comparando con: el archivo elegido",
+   "fr": "Comparaison avec : le fichier choisi",
+   "it": "Confronto con: il file scelto",
+   "nl": "Vergelijken met: gekozen bestand",
+   "ja": "比較の対象：選んだファイル"
+  },
+  {
+   "en": "Computing…",
+   "mr": "Ganana suru aahe…",
+   "es": "Calculando…",
+   "fr": "Calcul en cours…",
+   "it": "Calcolo in corso…",
+   "nl": "Bezig met berekenen…",
+   "ja": "計算中…"
+  },
+  {
+   "en": "Could not read that file.",
+   "mr": "Ti file vachata ali nahi.",
+   "es": "No se pudo leer ese archivo.",
+   "fr": "Impossible de lire ce fichier.",
+   "it": "Impossibile leggere quel file.",
+   "nl": "Dat bestand kon niet worden gelezen.",
+   "ja": "そのファイルは読み込めませんでした。"
+  },
+  {
+   "en": "Keep pasting",
+   "mr": "Paste karat raha",
+   "es": "Sigue pegando",
+   "fr": "Continue de coller",
+   "it": "Continua a incollare",
+   "nl": "Blijf plakken",
+   "ja": "そのまま貼り続けてください"
+  },
+  {
+   "en": "Not a hash",
+   "mr": "Ha hash nahi",
+   "es": "No es un hash",
+   "fr": "Ce n’est pas un hash",
+   "it": "Non è un hash",
+   "nl": "Geen hash",
+   "ja": "ハッシュではありません"
+  },
+  {
+   "en": "Hashes use only the characters 0–9 and a–f.",
+   "mr": "Hash madhe fakt 0 te 9 ani a te f hi akshare astat.",
+   "es": "Los hashes usan solo los caracteres 0–9 y a–f.",
+   "fr": "Les hash n’utilisent que les caractères 0–9 et a–f.",
+   "it": "Gli hash usano solo i caratteri 0–9 e a–f.",
+   "nl": "Hashes gebruiken alleen de tekens 0–9 en a–f.",
+   "ja": "ハッシュに使える文字は0–9とa–fだけです。"
+  },
+  {
+   "en": "Nothing to compare yet",
+   "mr": "Tulana karayla ajun kahich nahi",
+   "es": "Todavía no hay nada que comparar",
+   "fr": "Rien à comparer pour le moment",
+   "it": "Ancora niente da confrontare",
+   "nl": "Nog niets om te vergelijken",
+   "ja": "まだ比べるものがありません"
+  },
+  {
+   "en": "Pick a file first.",
+   "mr": "Adhi file nivda.",
+   "es": "Primero elige un archivo.",
+   "fr": "Choisis d’abord un fichier.",
+   "it": "Prima scegli un file.",
+   "nl": "Kies eerst een bestand.",
+   "ja": "まずファイルを選んでください。"
+  },
+  {
+   "en": "Type some text first.",
+   "mr": "Adhi thoda text type kara.",
+   "es": "Primero escribe algo de texto.",
+   "fr": "Saisis d’abord un peu de texte.",
+   "it": "Prima scrivi un po’ di testo.",
+   "nl": "Typ eerst wat tekst.",
+   "ja": "まずテキストを入力してください。"
+  },
+  {
+   "en": "The exercise",
+   "mr": "Sarav",
+   "es": "El ejercicio",
+   "fr": "L’exercice",
+   "it": "L’esercizio",
+   "nl": "De oefening",
+   "ja": "練習問題"
+  },
+  {
+   "en": "Type a sentence. Note its SHA-256.",
+   "mr": "Ek vakya type kara. Tyacha SHA-256 lihoon theva.",
+   "es": "Escribe una frase. Anota su SHA-256.",
+   "fr": "Saisis une phrase. Note son SHA-256.",
+   "it": "Scrivi una frase. Segnati il suo SHA-256.",
+   "nl": "Typ een zin. Noteer de SHA-256 ervan.",
+   "ja": "文を入力してください。そのSHA-256をメモしておきましょう。"
+  },
+  {
+   "en": "Change exactly one character. The whole hash changes. That is the point.",
+   "mr": "Fakt ek akshar badla. Sampurna hash badalto. Toch mudda aahe.",
+   "es": "Cambia exactamente un carácter. Todo el hash cambia. De eso se trata.",
+   "fr": "Change exactement un caractère. Le hash entier change. C’est bien le point.",
+   "it": "Cambia esattamente un carattere. L’intero hash cambia. È proprio questo il punto.",
+   "nl": "Verander precies één teken. De hele hash verandert. Dat is precies de bedoeling.",
+   "ja": "1文字だけ変えてみてください。ハッシュ全体が変わります。それがポイントです。"
+  },
+  {
+   "en": "Hash a file. Then have someone send you a hash they computed. Compare.",
+   "mr": "Ek file cha hash kadha. Mag konala tari tyani kadhlela hash pathvayla sanga. Tulana kara.",
+   "es": "Calcula el hash de un archivo. Luego pide a alguien que te envíe un hash que haya calculado. Compara.",
+   "fr": "Calcule le hash d’un fichier. Demande ensuite à quelqu’un de t’envoyer un hash qu’il a calculé. Compare.",
+   "it": "Calcola l’hash di un file. Poi fatti mandare da qualcuno un hash che ha calcolato lui. Confronta.",
+   "nl": "Bereken de hash van een bestand. Laat daarna iemand je een hash sturen die hij heeft berekend. Vergelijk.",
+   "ja": "ファイルのハッシュを計算してください。次に、誰かに計算したハッシュを送ってもらってください。比べてみましょう。"
+  },
+  {
+   "en": "Two questions to answer in your own words:",
+   "mr": "Don prashna, tumchya swatachya shabdat uttare dya:",
+   "es": "Dos preguntas para responder con tus propias palabras:",
+   "fr": "Deux questions à répondre avec tes propres mots :",
+   "it": "Due domande a cui rispondere con parole tue:",
+   "nl": "Twee vragen om in je eigen woorden te beantwoorden:",
+   "ja": "自分の言葉で答える質問が2つあります："
+  },
+  {
+   "en": "What does a matching hash prove?",
+   "mr": "Julnara hash kay siddha karto?",
+   "es": "¿Qué demuestra un hash que coincide?",
+   "fr": "Que prouve un hash qui correspond ?",
+   "it": "Che cosa dimostra un hash che corrisponde?",
+   "nl": "Wat bewijst een hash die overeenkomt?",
+   "ja": "一致するハッシュは何を証明しますか？"
+  },
+  {
+   "en": "What does a matching hash NOT prove?",
+   "mr": "Julnara hash kay siddha karat NAHI?",
+   "es": "¿Qué NO demuestra un hash que coincide?",
+   "fr": "Que ne prouve PAS un hash qui correspond ?",
+   "it": "Che cosa NON dimostra un hash che corrisponde?",
+   "nl": "Wat bewijst een hash die overeenkomt NIET?",
+   "ja": "一致するハッシュが証明しないのは何ですか？"
+  }
+ ]
+}

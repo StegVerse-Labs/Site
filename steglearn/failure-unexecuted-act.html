@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Act Recorded but Not Executed — StegLearn</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1a1a1a; --dim: #5a5a5a; --line: #c9c9c9; --bg: #ffffff; --card: #f4f4f2; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ececec; --dim: #a8a8a8; --line: #3d3d3d; --bg: #161616; --card: #202020; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px 48px; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 24px 0 6px; }
+  p { margin: 0 0 14px; }
+  .byline { color: var(--dim); font-size: 16px; margin-bottom: 18px; }
+  .note { color: var(--dim); font-size: 15px; }
+  .exhibit { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; white-space: pre-line; overflow-wrap: anywhere; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>The Act Recorded but Not Executed</h1>
+  <p class="byline">A StegLearn lesson, from the Failure Series: Detection and Remediation — F-35. The specimen is the refund at 4LPH4 chain sequence 66, closed at anchor chain 344 and DCAC 48, on the public record.</p>
+  <p>Some entries in a record describe the record itself: a close, a designation, a rule. Others claim something about the world outside the record — that funds moved, that a balance changed, that a transfer happened on another chain. The first kind is complete when it is filed correctly. The second kind is complete only when the world agrees. A record entry is evidence about the act it names. It is not the act.</p>
+  <p>The specimen: on the 4LPH4 rail, the Tron chain, entry 66 recorded a refund — the pair 4LPH4-CROSSING-0007 refunded, 15,000 base units of USDT (asset TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t) to be returned to the payer. The entry was well-formed, the chain replayed to MATCH, and the refund stood on the record as done. But the on-chain return of the funds had not actually happened: no transaction on the Tron chain moved the 15,000 back. The record said the act stood; the world had not moved. In cure round 2 the return was executed on-chain, at block 89,141,403 — and only then was the rail closed at its executed head, chain4 standing at 74 entries, the close anchored at anchor chain 344 with its twin at DCAC 48.</p>
+  <h2>Detection</h2>
+  <p>The detection is a check at the act's external referent, and it is a reader's act: for every claim a record makes about the world, go to the world the claim names and look. Here the referent is the Tron chain itself — a balance lookup for the payer's holding of the asset, and a transaction lookup for the return. Replay cannot do this work: replay recomputes the record against itself, and a record can be perfectly consistent while the world it describes has not moved. The two accounts — the record's and the world's — are separate evidence, and a claim that spans both is only as strong as the weaker one.</p>
+  <h2>The act</h2>
+  <p>The exhibit carries the two accounts in miniature: the record's account of the refund, and the world's account as a balance and transaction lookup on the Tron chain returns it, before execution. Check each claim of the record against the world's account and name the divergence. Then read the world's account after execution, and name what changed — and what the close at the new head certifies that a close taken before execution could not.</p>
+  <p class="exhibit">The record's account — the refund entry at 4LPH4 sequence 66:
+Pair refunded: 4LPH4-CROSSING-0007
+Amount: 15,000 base units
+Asset: TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t (USDT)
+Claim: the funds have been returned to the payer.
+
+The world's account, before execution — a balance and transaction lookup on the Tron chain, in miniature:
+Payer's balance of the asset: unchanged. The 15,000 is still absent.
+Transactions returning the refund: none. No return transaction exists.
+
+Printed result: the record claims a return; the world shows neither the balance nor a transaction. The two accounts diverge on the only point that matters — the refund is recorded, not executed.
+
+The world's account, after execution:
+Payer's balance of the asset: increased by 15,000 base units.
+Transactions returning the refund: one return of 15,000 base units, at block 89,141,403.
+
+Printed result: the balance and the transaction now stand in the world. The close taken at the executed head — chain4 at 74 entries — certifies a record whose refund claim the world confirms. A close taken before execution would have certified the same record with the claim unconfirmed, and would have said more than the evidence carried.</p>
+  <p>Nothing in the record was malformed. Every field had its right form, every link recomputed, and replay returned MATCH throughout — because replay's whole jurisdiction is the record. The divergence lived between the record and the world, in the one place replay cannot look. A check that never leaves the record cannot find it.</p>
+  <h2>Remediation</h2>
+  <p>The remediation is an order of operations, and both halves stand on the record. First, execute: the cure round carried the return out on the Tron chain itself, at block 89,141,403, so the act the entry named became an act in the world. Second, close at the head that includes the execution: the rail was closed with chain4 standing at 74 entries, the close anchored at anchor chain 344 with its twin at DCAC 48, so the close certifies the executed state and names its confirmation. The standing rule this leaves: a close over an act with an external referent is taken after the referent confirms, never before — and the filed record is not edited to pretend the execution came first.</p>
+  <h2>Assessment</h2>
+  <p>1. What two accounts must agree before a recorded refund is an executed refund? 2. Why did the chain's replay return MATCH while the refund had not happened? 3. In the exhibit, which two observations in the world's account expose the divergence? 4. Why is the close taken after the execution, and what does the close at the executed head certify that an earlier close could not?</p>
+  <h2>What it proves, and what it does not prove</h2>
+  <p>What it proves: a recorded act can be checked against its external referent by any reader who can reach that referent, and a close can be bound to the head the world confirms, so the divergence between record and world is findable and curable. What it does not prove: that the record's other claims about the world hold. Each claim that reaches outside the record needs its own check at its own referent — and a confirmed execution proves the funds moved, not that the refund was owed; what was owed is the pair's own history, a separate question with its own evidence.</p>
+  <p>Learning is open. Validation is the gated act, at the ratified $0.50.</p>
+  <p class="note"><a href="/">Return to the table of contents</a></p>
+</main>
+<script src="/i18n.js?v=5"></script>
+</body>
+</html>

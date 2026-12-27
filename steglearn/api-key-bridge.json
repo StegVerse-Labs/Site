@@ -1,0 +1,115 @@
+{
+ "page": "api-key-bridge",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "The API Key Bridge",
+   "mr": "API Key Bridge",
+   "es": "El puente de claves API",
+   "fr": "Le pont de clés API",
+   "it": "Il ponte delle chiavi API",
+   "nl": "De API-sleutelbrug",
+   "ja": "APIキーブリッジ"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "All tiers use KV API keys. A KV's provider keys are produced for that KV, owned by that KV, and sealed in the SKAP Vault under that KV; the human owner's one irreducible act is authenticating the provider account at production. StegVerse LLC's own keys follow the same form at the ecosystem's tier: the keys' property sits in KVs in every case, and lane pricing is provider API pricing for token use, carried in the bridge as rate data, not subscription tiers.",
+   "mr": "Sagle tier KV API keys vapartat. Ekha KV chya provider keys tya KV sathi tayar kelya jatat, tya KV chya malkichya astat, ani tya KV antargat SKAP Vault madhe seal kelya jatat; manavi malkachi ekach kami na honari kruti mhanje production chya veli provider account authenticate karne. StegVerse LLC chya swatachya keys ecosystem chya tier var tyach swarupache anusaran kartat: pratyek prakaranat keys chi malmatta KV madhe aste, ani lane pricing mhanje token vaparasaathi provider API pricing, je bridge madhe rate data mhanun nele jate, subscription tier mhanun nahi.",
+   "es": "Todos los niveles usan claves API de KV. Las claves de proveedor de un KV se producen para ese KV, son propiedad de ese KV, y están selladas en la SKAP Vault bajo ese KV; el único acto irreducible del propietario humano es autenticar la cuenta del proveedor en la producción. Las propias claves de StegVerse LLC siguen la misma forma en el nivel del ecosistema: la propiedad de las claves reside en los KV en todos los casos, y el precio de los carriles es el precio de la API del proveedor por el uso de tokens, llevado en el puente como datos de tarifa, no como niveles de suscripción.",
+   "fr": "Tous les niveaux utilisent des clés API de KV. Les clés de fournisseur d'un KV sont produites pour ce KV, appartiennent à ce KV, et sont scellées dans le SKAP Vault sous ce KV ; l'unique acte irréductible du propriétaire humain est d'authentifier le compte du fournisseur lors de la production. Les propres clés de StegVerse LLC suivent la même forme au niveau de l'écosystème : la propriété des clés réside dans les KV dans tous les cas, et la tarification des voies est la tarification API du fournisseur pour l'usage des jetons, portée dans le pont comme données de tarif, non comme niveaux d'abonnement.",
+   "it": "Tutti i livelli usano chiavi API KV. Le chiavi di fornitore di un KV sono prodotte per quel KV, sono di proprietà di quel KV, e sono sigillate nella SKAP Vault sotto quel KV; l'unico atto irriducibile del proprietario umano è autenticare l'account del fornitore alla produzione. Le chiavi proprie di StegVerse LLC seguono la stessa forma al livello dell'ecosistema: la proprietà delle chiavi risiede nei KV in ogni caso, e il prezzo delle corsie è il prezzo API del fornitore per l'uso dei token, portato nel ponte come dati di tariffa, non come livelli di abbonamento.",
+   "nl": "Alle niveaus gebruiken KV API-sleutels. De providersleutels van een KV worden voor die KV geproduceerd, zijn eigendom van die KV, en zijn verzegeld in de SKAP Vault onder die KV; de ene onherleidbare handeling van de menselijke eigenaar is het authenticeren van het provideraccount bij de productie. De eigen sleutels van StegVerse LLC volgen dezelfde vorm op het niveau van het ecosysteem: het eigendom van de sleutels zit in elk geval in KV's, en de laneprijzen zijn provider-API-prijzen voor tokengebruik, in de brug gedragen als tariefgegevens, niet als abonnementsniveaus.",
+   "ja": "すべてのティアはKV APIキーを使用します。KVのプロバイダーキーはそのKVのために生成され、そのKVが所有し、そのKVの下でSKAP Vaultに封印されます。人間の所有者の唯一の削減できない行為は、生成時にプロバイダーアカウントを認証することです。StegVerse LLC自身のキーもエコシステムのティアで同じ形式に従います。キーの財産はあらゆる場合にKVの中にあり、レーンの価格設定はトークン使用に対するプロバイダーAPIの価格設定であり、サブスクリプションのティアではなく、レートデータとしてブリッジに保持されます。"
+  },
+  {
+   "en": "Production runs on a fresh single-use vault entry code: the provider key is deposited into the vault under its ref, the key's hash is ledgered, and the KV receives a bridge key. The bridge is the only enrolled component for those refs. When a call crosses, the bridge releases the KV's key for that act and forwards the call with it; the raw key never crosses to the client side. Use is released. Possession never moves.",
+   "mr": "Production ek tajya ekda-vapra vault entry code var chalate: provider key tichya ref antargat vault madhe jama keli jate, key cha hash ledger var nondavla jato, ani KV la ek bridge key milate. Tya refs saathi bridge ha ekmev nondavlela ghatak aahe. Jevha ek call cross karato, tevha bridge tya krutisaathi KV chi key sodte ani call tyasah pudhe pathavte; kachhi key kadhich client chya bajula cross karat nahi. Vapar sodla jato. Malki kadhich halat nahi.",
+   "es": "La producción funciona con un código de entrada de bóveda fresco y de un solo uso: la clave del proveedor se deposita en la bóveda bajo su ref, el hash de la clave se asienta en el ledger, y el KV recibe una clave puente. El puente es el único componente inscrito para esos refs. Cuando una llamada cruza, el puente libera la clave del KV para ese acto y reenvía la llamada con ella; la clave en bruto nunca cruza al lado del cliente. El uso se libera. La posesión nunca se mueve.",
+   "fr": "La production fonctionne sur un code d'entrée de coffre frais et à usage unique : la clé du fournisseur est déposée dans le coffre sous sa ref, le hachage de la clé est inscrit au ledger, et le KV reçoit une clé pont. Le pont est le seul composant inscrit pour ces refs. Lorsqu'un appel traverse, le pont libère la clé du KV pour cet acte et transmet l'appel avec elle ; la clé brute ne traverse jamais du côté client. L'usage est libéré. La possession ne bouge jamais.",
+   "it": "La produzione gira su un codice di accesso alla vault fresco e monouso: la chiave del fornitore viene depositata nella vault sotto il suo ref, l'hash della chiave viene registrato nel ledger, e il KV riceve una chiave ponte. Il ponte è l'unico componente iscritto per quei ref. Quando una chiamata attraversa, il ponte rilascia la chiave del KV per quell'atto e inoltra la chiamata con essa; la chiave grezza non attraversa mai verso il lato client. L'uso viene rilasciato. Il possesso non si muove mai.",
+   "nl": "De productie draait op een verse eenmalige vault-invoercode: de providersleutel wordt onder haar ref in de vault gestort, de hash van de sleutel wordt in het ledger geboekt, en de KV ontvangt een brugsleutel. De brug is het enige ingeschreven component voor die refs. Wanneer een oproep oversteekt, geeft de brug de sleutel van de KV vrij voor die handeling en stuurt de oproep ermee door; de ruwe sleutel steekt nooit over naar de clientkant. Gebruik wordt vrijgegeven. Bezit beweegt nooit.",
+   "ja": "生成は、新鮮な単回使用のボールト・エントリ・コードで実行されます。プロバイダーキーはそのrefの下でボールトに預けられ、キーのハッシュが台帳に記録され、KVはブリッジキーを受け取ります。ブリッジは、それらのrefについて登録された唯一のコンポーネントです。コールが横断するとき、ブリッジはその行為のためにKVのキーを解放し、そのキーとともにコールを転送します。生のキーがクライアント側に渡ることは決してありません。使用は解放されます。所有が移動することは決してありません。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "The capability's exercise in the Demo Library performs the whole cycle from the suite's own tree: a key produced and deposited, its hash standing on the ledger, calls crossed and metered, and the vault's custody never opened to the caller. The student's check is the shape of the record: the hash stands where the key was deposited, and no entry anywhere carries the key itself.",
+   "mr": "Demo Library madhil capability cha vyayam suite chya swatachya zada pasun sampurn chakr karato: ek key tayar karun jama keli, ticha hash ledger var ubha, calls cross kele ani mojle gele, ani vault chi tabyat kadhich bolavnaryala ughadli nahi. Vidyarthyachi tapas mhanje record cha aakar: hash jithe key jama keli tithhe ubha aahe, ani kutlihi entry kuthehi swataha key gheun jaat nahi.",
+   "es": "El ejercicio de la capacidad en la Demo Library realiza el ciclo completo desde el propio árbol de la suite: una clave producida y depositada, su hash en pie en el ledger, llamadas cruzadas y medidas, y la custodia de la bóveda nunca abierta al llamante. La comprobación del estudiante es la forma del registro: el hash está donde la clave fue depositada, y ninguna entrada en ninguna parte lleva la clave en sí.",
+   "fr": "L'exercice de la capacité dans la Demo Library effectue le cycle complet depuis l'arbre propre de la suite : une clé produite et déposée, son hachage debout sur le ledger, des appels traversés et mesurés, et la garde du coffre jamais ouverte à l'appelant. La vérification de l'étudiant est la forme de l'enregistrement : le hachage se tient où la clé a été déposée, et aucune entrée nulle part ne porte la clé elle-même.",
+   "it": "L'esercizio della capacità nella Demo Library esegue l'intero ciclo dall'albero proprio della suite: una chiave prodotta e depositata, il suo hash in piedi sul ledger, chiamate attraversate e misurate, e la custodia della vault mai aperta al chiamante. La verifica dello studente è la forma del record: l'hash sta dove la chiave è stata depositata, e nessuna voce da nessuna parte porta la chiave stessa.",
+   "nl": "De oefening van de capaciteit in de Demo Library voert de hele cyclus uit vanuit de eigen boom van de suite: een sleutel geproduceerd en gestort, haar hash staand op het ledger, oproepen overgestoken en gemeten, en de bewaring van de vault nooit geopend voor de beller. De controle van de student is de vorm van het record: de hash staat waar de sleutel werd gestort, en geen enkele invoer waar dan ook draagt de sleutel zelf.",
+   "ja": "Demo Libraryにおけるこの能力の演習は、スイート自身のツリーから全サイクルを実行します。キーが生成されて預けられ、そのハッシュが台帳の上に立ち、コールが横断して計測され、ボールトの保管が呼び出し元に開かれることは決してありません。学生の確認は記録の形です。ハッシュはキーが預けられた場所に立ち、どこにもキー自体を保持するエントリはありません。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "The pair at this integration is the vault's deposit and the bridge's release. The vault holds the secret and the ledgered hash; the bridge holds the release for one act, which expires with the act. Either side can be audited without the other being opened, which is the point of the separation: the table holds records, the vault holds secrets, and the bridge is the only door between them.",
+   "mr": "Ya integration var jodi mhanje vault chi jama ani bridge cha sodtapana. Vault kade gupt gosht ani ledger varcha hash asto; bridge kade ekha krutisaathi sodtapana asto, jo krutibarobar samapto hoto. Donhi bajoo ekamekina na ughadata tapasata yetat, ha veglepanacha mudda aahe: table kade records astat, vault kade gupt goshti astat, ani bridge ha tyanchyamadhi ekmev darvaja aahe.",
+   "es": "El par en esta integración es el depósito de la bóveda y la liberación del puente. La bóveda guarda el secreto y el hash asentado; el puente guarda la liberación para un acto, que expira con el acto. Cada lado puede auditarse sin que el otro se abra, que es el punto de la separación: la tabla guarda registros, la bóveda guarda secretos, y el puente es la única puerta entre ellos.",
+   "fr": "La paire à cette intégration est le dépôt du coffre et la libération du pont. Le coffre détient le secret et le hachage inscrit ; le pont détient la libération pour un acte, qui expire avec l'acte. Chaque côté peut être audité sans que l'autre soit ouvert, ce qui est le point de la séparation : la table détient les enregistrements, le coffre détient les secrets, et le pont est la seule porte entre eux.",
+   "it": "La coppia a questa integrazione è il deposito della vault e il rilascio del ponte. La vault detiene il segreto e l'hash registrato; il ponte detiene il rilascio per un atto, che scade con l'atto. Ciascun lato può essere verificato senza che l'altro venga aperto, che è il punto della separazione: la tabella detiene i record, la vault detiene i segreti, e il ponte è l'unica porta tra loro.",
+   "nl": "Het paar bij deze integratie is de storting van de vault en de vrijgave van de brug. De vault houdt het geheim en de geboekte hash; de brug houdt de vrijgave voor één handeling, die met de handeling verloopt. Elke kant kan worden gecontroleerd zonder dat de andere wordt geopend, wat het punt van de scheiding is: de tabel houdt records, de vault houdt geheimen, en de brug is de enige deur tussen hen.",
+   "ja": "この統合におけるペアは、ボールトの預託とブリッジの解放です。ボールトは秘密と台帳に記録されたハッシュを保持し、ブリッジは一つの行為に対する解放を保持し、それは行為とともに失効します。どちらの側も、他方を開くことなく監査できます。それが分離の要点です。テーブルは記録を保持し、ボールトは秘密を保持し、ブリッジはその間の唯一の扉です。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: a key can be used by the KV that owns it, metered and receipted, without any caller ever possessing it. What it does not prove: the security of the provider account itself, which rests on the owner's one act of authenticating it, an act no bridge can perform for them.",
+   "mr": "Te kay siddha karta: ek key tika malak asalelya KV kadun vaparli jau shakate, mojleli ani receipt keleli, ekhadyahi bolavnaryane kadhich ti tabyat na gheta. Te kay siddha karat nahi: swataha provider account chi suraksha, ji malkachya tya ekach authenticate karnyachya krutivar avalambun aahe, ek kruti ji kontahi bridge tyanchyasaathi karu shakat nahi.",
+   "es": "Lo que prueba: una clave puede ser usada por el KV que la posee, medida y con recibo, sin que ningún llamante la posea jamás. Lo que no prueba: la seguridad de la propia cuenta del proveedor, que descansa en el único acto del propietario de autenticarla, un acto que ningún puente puede realizar por él.",
+   "fr": "Ce qu'elle prouve : une clé peut être utilisée par le KV qui la possède, mesurée et reçue, sans qu'aucun appelant ne la possède jamais. Ce qu'elle ne prouve pas : la sécurité du compte du fournisseur lui-même, qui repose sur l'unique acte du propriétaire de l'authentifier, un acte qu'aucun pont ne peut accomplir pour lui.",
+   "it": "Cosa prova: una chiave può essere usata dal KV che la possiede, misurata e con ricevuta, senza che nessun chiamante la possieda mai. Cosa non prova: la sicurezza dell'account del fornitore stesso, che poggia sull'unico atto del proprietario di autenticarlo, un atto che nessun ponte può compiere per lui.",
+   "nl": "Wat het bewijst: een sleutel kan worden gebruikt door de KV die haar bezit, gemeten en met ontvangstbewijs, zonder dat een beller haar ooit bezit. Wat het niet bewijst: de veiligheid van het provideraccount zelf, die rust op de ene handeling van de eigenaar om het te authenticeren, een handeling die geen brug voor hem kan verrichten.",
+   "ja": "証明すること：キーは、それを所有するKVによって、計測され領収書を伴って使用でき、呼び出し元がそれを所有することは決してありません。証明しないこと：プロバイダーアカウント自体のセキュリティ。それは、所有者がそれを認証するという一つの行為に依存しており、その行為をブリッジが代わりに実行することはできません。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

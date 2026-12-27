@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Determinations and the Minimum Geometry — StegLearn</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1a1a1a; --dim: #5a5a5a; --line: #c9c9c9; --bg: #ffffff; --card: #f4f4f2; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ececec; --dim: #a8a8a8; --line: #3d3d3d; --bg: #161616; --card: #202020; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px 48px; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 24px 0 6px; }
+  p { margin: 0 0 14px; }
+  .byline { color: var(--dim); font-size: 16px; margin-bottom: 18px; }
+  .note { color: var(--dim); font-size: 15px; }
+  .exhibit { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; white-space: pre-line; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Determinations and the Minimum Geometry</h1>
+  <p class="byline">A StegVerse lesson, from the State Transitions Companion — Chapter One: The Replay Boundary, §1.7</p>
+  <p>A pair can locate a disagreement. It cannot settle one: the pair construction returns an address, not a reading. A determination is a further act with a precise form: an entry, on some record, whose payload is a verdict tuple — outcome, span, depth, step rule, terminal anchor — together with pointers to the evidence it was derived from, the chains compared, the span, the closes stood on. Being an entry, a determination has a digest, stands in a chain, can be paired, and can itself be re-derived by any later reader from the evidence it points at. Its authority is its recomputability. A determination that pointed at no evidence, or whose pointed evidence did not re-derive its verdict, would fail replay like any other entry, at a named index, for a named reason.</p>
+  <p>The constructions assemble into a minimum geometry of three grades of standing, and no smaller arrangement yields the third. One chain, one custody: a claim — well-formedness and replay give internal consistency, and the keeper grades the kept. Two custodies with comparison: evidence — disagreement becomes possible in a checkable form, and when it occurs it has an address. Comparison with a recorded verdict: a determination — a reader standing outside the pair re-derives what each side claims, records which reading stands under the named rule, and binds that reading back into a record where the next reader can check it in turn. The minimality argument is exact: a verdict either party to the crossing can write is party-controlled, and is a claim one level up, whichever of the two writes it. The third element is therefore not a third chain of the same kind but a different role, the recorded verdict, and nothing fixes who fills the role. And the count is a floor, not a census: three grades are necessary and sufficient for a determination; signed and anchored records may assemble into further grades above the third, and the chapter does not classify them.</p>
+  <h2>The act</h2>
+  <p>From the exhibit's two custodies, re-derive both folds, locate the divergence, and then re-derive the determination's verdict from the evidence it cites. State which grade each element of the exhibit stands at.</p>
+  <p class="exhibit">Custody A folds the shared presentation to 65 at index 2; Custody B's entry at index 2 carries cost 26 and folds to 66. The divergence has an address (the pair construction), but an address is not a reading: the pair locates the disagreement and cannot settle it.
+
+Custody A, entry 2: 54ab0954bf3c7c20fac0306627ff948fcb30076fce8327eaf60ef7b5f62e7ce5
+Custody B, entry 2: 05a37f0da913d4fc50fa2f51426933e3428bdd03dae1fe6064e85192f46da876
+
+The determination, an entry on a third record, outside the pair:
+{"depth":"receipt","evidence":["54ab0954bf3c7c20fac0306627ff948fcb30076fce8327eaf60ef7b5f62e7ce5","05a37f0da913d4fc50fa2f51426933e3428bdd03dae1fe6064e85192f46da876"],"matter":"the state after the second crediting","rule":"a CREDIT from state s with cost c produces s + c","span":"indices 0..2 of both custodies","verdict":"Custody A stands: state 65. Custody B departs from the shared presentation at index 2, cost 26 against the presented 25."}
+Its entry digest: eeee60dc375e289e97dfe1502372e49d7f563519f428d937b961c971332ccde2
+
+The three grades: one chain in one custody is a claim (the keeper grades the kept). Two custodies with comparison are evidence (disagreement becomes checkable and has an address). Comparison with a recorded verdict is a determination. A verdict recorded by one of the two parties is party-controlled, and grades as a claim one level up: the minimum is a floor, not a census of every grade that could stand above it.</p>
+  <p>The determination in the exhibit is deliberately small, and its smallness shows the geometry. The verdict does not rest on the determiner's office; it rests on two entry digests that any reader can recompute, a named rule both folds were performed under, and a span. A reader who doubts the verdict does not appeal to a higher office: they fold the two custodies and arrive where the determination arrived, or they find the index where the determination's derivation departs from the evidence, and the determination fails there, as an entry. Note also what the exhibit's grades are not: the determination does not make Custody A's history true. It settles which reading stands, under the named rule, on the record compared.</p>
+  <h2>Assessment</h2>
+  <p>1. What does a determination's payload carry, beyond its verdict? 2. Name the three grades of the minimum geometry and what each adds. 3. A verdict on the pair's disagreement is recorded by Custody A itself. What grade does it stand at, and why? 4. The determination's cited evidence is re-derived and does not support its verdict. What happens to the determination, and by what procedure?</p>
+  <h2>What it proves, and what it does not prove</h2>
+  <p>What it proves: settlement is a construction with a minimum shape — two custodies and a recorded verdict standing outside the pair — and a determination's authority is exactly its recomputability from the evidence it cites. What it does not prove: that three grades are all the grades there are, or that the settled reading is the true one. The geometry settles readings under named rules; correspondence with the world remains the provenance question, OPEN-2.</p>
+  <p>Learning is open. Validation is the gated act, at the ratified $0.50.</p>
+  <p class="note"><a href="/">Return to the table of contents</a></p>
+</main>
+<script src="/i18n.js?v=5"></script>
+</body>
+</html>

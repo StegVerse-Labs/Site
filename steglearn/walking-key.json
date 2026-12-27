@@ -1,0 +1,133 @@
+{
+ "page": "walking-key",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "The Walking Key",
+   "mr": "Chalnari Key",
+   "es": "La clave caminante",
+   "fr": "La clé marcheuse",
+   "it": "La chiave camminante",
+   "nl": "De lopende sleutel",
+   "ja": "歩く鍵"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "The anchor chain is walked by a key: each new anchor entry is signed as the chain advances, and the signature is what ties an entry to the chain's keeper rather than to anyone who can write bytes. The key is called the walking key because it moves with the chain, entry by entry.",
+   "mr": "Anchor chain ek key ne chalavali jate: chain pudhe jatana pratyek navin anchor entry var sahi keli jate, ani sahi mhanje entry la chain chya rakshakashi jodte, bytes lihu shaknarya konashihi nahi. Key la chalnari key mhanatat karan ti chain barobar halate, entry mage entry.",
+   "es": "La cadena de anclaje es caminada por una clave: cada nueva entrada de anclaje se firma a medida que la cadena avanza, y la firma es lo que ata una entrada al guardián de la cadena en lugar de a cualquiera que pueda escribir bytes. La clave se llama la clave caminante porque se mueve con la cadena, entrada a entrada.",
+   "fr": "La chaîne d'ancrage est parcourue par une clé : chaque nouvelle entrée d'ancrage est signée à mesure que la chaîne avance, et la signature est ce qui lie une entrée au gardien de la chaîne plutôt qu'à quiconque peut écrire des octets. La clé est appelée la clé marcheuse parce qu'elle se déplace avec la chaîne, entrée par entrée.",
+   "it": "La catena di ancoraggio è percorsa da una chiave: ogni nuova voce di ancoraggio viene firmata man mano che la catena avanza, e la firma è ciò che lega una voce al custode della catena invece che a chiunque possa scrivere byte. La chiave è chiamata la chiave camminante perché si muove con la catena, voce per voce.",
+   "nl": "De ankerketen wordt gelopen door een sleutel: elke nieuwe ankerinvoer wordt ondertekend naarmate de keten vordert, en de handtekening is wat een invoer bindt aan de bewaarder van de keten in plaats van aan iedereen die bytes kan schrijven. De sleutel wordt de lopende sleutel genoemd omdat hij met de keten meebeweegt, invoer voor invoer.",
+   "ja": "アンカーチェーンは鍵によって歩かれます。チェーンが進むにつれて、新しいアンカーエントリごとに署名され、その署名こそが、エントリを、バイトを書くことができる誰かではなく、チェーンの番人に結びつけるものです。その鍵は歩く鍵と呼ばれます。なぜなら、それはチェーンとともに、エントリごとに移動するからです。"
+  },
+  {
+   "en": "On 2026-12-11 the virtual machine carrying the round-1 walking key was replaced, and the key was lost with it. Nothing about the chain's past was damaged: every entry already anchored still recomputes and still verifies. What was lost was the ability to extend the chain under the same key.",
+   "mr": "2026-12-11 roji round-1 chalnari key vahana virtual machine badalle gele, ani key tichya barobar haravali. Chain chya bhootkalache kahihi nuksan jhale navhate: aadhich anchored asaleli pratyek entry ajunahi punha mojate ani ajunahi padtalte. Je haravale te mhanje tich tyach key khali chain vadhavanyachi kshamata.",
+   "es": "El 2026-12-11 la máquina virtual que llevaba la clave caminante de la ronda 1 fue reemplazada, y la clave se perdió con ella. Nada del pasado de la cadena fue dañado: cada entrada ya anclada aún se recomputa y aún se verifica. Lo que se perdió fue la capacidad de extender la cadena bajo la misma clave.",
+   "fr": "Le 2026-12-11, la machine virtuelle portant la clé marcheuse du round 1 a été remplacée, et la clé a été perdue avec elle. Rien du passé de la chaîne n'a été endommagé : chaque entrée déjà ancrée se recalcule encore et se vérifie encore. Ce qui a été perdu, c'est la capacité d'étendre la chaîne sous la même clé.",
+   "it": "Il 2026-12-11 la macchina virtuale che portava la chiave camminante del round 1 è stata sostituita, e la chiave è stata persa con essa. Nulla del passato della catena è stato danneggiato: ogni voce già ancorata si ricalcola ancora e si verifica ancora. Ciò che è stato perso è la capacità di estendere la catena sotto la stessa chiave.",
+   "nl": "Op 2026-12-11 werd de virtuele machine die de lopende sleutel van ronde 1 droeg vervangen, en de sleutel ging ermee verloren. Niets van het verleden van de keten werd beschadigd: elke reeds verankerde invoer herberekent nog en verifieert nog. Wat verloren ging was het vermogen om de keten onder dezelfde sleutel uit te breiden.",
+   "ja": "2026-12-11、ラウンド1の歩く鍵を担っていた仮想マシンが交換され、鍵はそれとともに失われました。チェーンの過去については何も損なわれませんでした。すでに固定されたすべてのエントリは、今も再計算され、今も検証されます。失われたのは、同じ鍵の下でチェーンを拡張する能力でした。"
+  },
+  {
+   "en": "The remedy was succession, receipted on the chain itself. A successor key was generated, its address stands on the record as 0xd50c2b6cbefc1f785150b29bed38b202ca111fc4, and the chain continued under it. Entries 73 and 74 of the public chain share the earlier walking key, which is how the loss is visible to a reader at all: a reader recomputing the chain asked why two entries stood under one key, and the answer was already standing in the record.",
+   "mr": "Upay mhanje uttaradhikar, chain varach receipt kelela. Ek uttaradhikari key tayar keli, ticha patta record var 0xd50c2b6cbefc1f785150b29bed38b202ca111fc4 mhanun ubha aahe, ani chain tichya khali pudhe geli. Sarvajanik chain chya entries 73 ani 74 aadhichi chalnari key samayik karatat, jya mule tota vachkala ajibat disato: chain punha mojnarya vachakane vicharle ki don entries ekach key khali ka ubhya aahet, ani uttar aadhich record var ubhe hote.",
+   "es": "El remedio fue la sucesión, recibida en la propia cadena. Se generó una clave sucesora, su dirección está en el registro como 0xd50c2b6cbefc1f785150b29bed38b202ca111fc4, y la cadena continuó bajo ella. Las entradas 73 y 74 de la cadena pública comparten la clave caminante anterior, que es como la pérdida es visible para un lector en absoluto: un lector que recomputaba la cadena preguntó por qué dos entradas estaban bajo una sola clave, y la respuesta ya estaba en el registro.",
+   "fr": "Le remède a été la succession, reçue sur la chaîne elle-même. Une clé successeur a été générée, son adresse se tient sur l'enregistrement comme 0xd50c2b6cbefc1f785150b29bed38b202ca111fc4, et la chaîne a continué sous elle. Les entrées 73 et 74 de la chaîne publique partagent la clé marcheuse antérieure, ce qui est la manière dont la perte est visible pour un lecteur tout court : un lecteur recomputant la chaîne a demandé pourquoi deux entrées se tenaient sous une seule clé, et la réponse se tenait déjà dans l'enregistrement.",
+   "it": "Il rimedio è stato la successione, ricevuta sulla catena stessa. Una chiave successore è stata generata, il suo indirizzo sta sul record come 0xd50c2b6cbefc1f785150b29bed38b202ca111fc4, e la catena è continuata sotto di essa. Le voci 73 e 74 della catena pubblica condividono la chiave camminante precedente, che è il modo in cui la perdita è visibile a un lettore in assoluto: un lettore che ricalcolava la catena ha chiesto perché due voci stavano sotto una sola chiave, e la risposta stava già nel record.",
+   "nl": "De remedie was opvolging, ontvangen op de keten zelf. Een opvolgersleutel werd gegenereerd, zijn adres staat op het record als 0xd50c2b6cbefc1f785150b29bed38b202ca111fc4, en de keten ging eronder verder. Invoeren 73 en 74 van de publieke keten delen de eerdere lopende sleutel, wat is hoe het verlies überhaupt zichtbaar is voor een lezer: een lezer die de keten herberekende vroeg waarom twee invoeren onder één sleutel stonden, en het antwoord stond al in het record.",
+   "ja": "是正策は継承であり、チェーン自体の上で領収されました。後継鍵が生成され、そのアドレスは記録上に0xd50c2b6cbefc1f785150b29bed38b202ca111fc4として立っており、チェーンはその下で続きました。公開チェーンのエントリ73と74は以前の歩く鍵を共有しています。それが、損失が読者にとってそもそも見える理由です。チェーンを再計算していた読者が、なぜ2つのエントリが1つの鍵の下に立っているのかと尋ね、その答えはすでに記録の中に立っていました。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "The exhibit shows the chain's key history in outline. Find the point where the key changes, and name what receipts the change: not an announcement about the chain, but an entry on it.",
+   "mr": "Exhibit chain cha key itihas ruparekhet dakhavato. Key kuthe badalte to bindu shodha, ani badalala kay receipt karte te sanga: chain baddalchi ghoshana nahi, tar tichya varil entry.",
+   "es": "La exhibición muestra el historial de claves de la cadena en esquema. Encuentra el punto donde la clave cambia, y nombra qué recibe el cambio: no un anuncio sobre la cadena, sino una entrada en ella.",
+   "fr": "L'exhibit montre l'historique des clés de la chaîne en schéma. Trouvez le point où la clé change, et nommez ce qui reçoit le changement : pas une annonce sur la chaîne, mais une entrée sur elle.",
+   "it": "L'exhibit mostra la storia delle chiavi della catena in schema. Trova il punto in cui la chiave cambia, e nomina cosa riceve il cambiamento: non un annuncio sulla catena, ma una voce su di essa.",
+   "nl": "Het exhibit toont de sleutelgeschiedenis van de keten in omtrek. Vind het punt waar de sleutel verandert, en noem wat de verandering ontvangt: geen aankondiging over de keten, maar een invoer erop.",
+   "ja": "展示は、チェーンの鍵の履歴を概略で示しています。鍵が変わる地点を見つけ、その変化を何が領収するかを名指してください。チェーンについての発表ではなく、その上のエントリです。"
+  },
+  {
+   "en": "Entries 1 to 73 — walked under the round-1 key. Entry 74 — the successor key's address stands on the record: 0xd50c2b6cbefc1f785150b29bed38b202ca111fc4. Entries from the succession on — walked under the successor key. The chain's hashes and linkage are unchanged across the succession: only the signer changed, and the change is itself an entry.",
+   "mr": "Entries 1 te 73 - round-1 key khali chalavalelya. Entry 74 - uttaradhikari key cha patta record var ubha aahe: 0xd50c2b6cbefc1f785150b29bed38b202ca111fc4. Uttaradhikara pasunchya entries - uttaradhikari key khali chalavalelya. Chain che hashes ani jodani uttaradhikara palikade aparivartit aahet: fakt sahi karnara badalla, ani badal swataha ek entry aahe.",
+   "es": "Entradas 1 a 73 — caminadas bajo la clave de la ronda 1. Entrada 74 — la dirección de la clave sucesora está en el registro: 0xd50c2b6cbefc1f785150b29bed38b202ca111fc4. Entradas desde la sucesión en adelante — caminadas bajo la clave sucesora. Los hashes y la vinculación de la cadena no cambian a través de la sucesión: solo cambió el firmante, y el cambio es en sí mismo una entrada.",
+   "fr": "Entrées 1 à 73 — parcourues sous la clé du round 1. Entrée 74 — l'adresse de la clé successeur se tient sur l'enregistrement : 0xd50c2b6cbefc1f785150b29bed38b202ca111fc4. Entrées à partir de la succession — parcourues sous la clé successeur. Les hachages et la liaison de la chaîne sont inchangés à travers la succession : seul le signataire a changé, et le changement est lui-même une entrée.",
+   "it": "Voci da 1 a 73 — percorse sotto la chiave del round 1. Voce 74 — l'indirizzo della chiave successore sta sul record: 0xd50c2b6cbefc1f785150b29bed38b202ca111fc4. Voci dalla successione in poi — percorse sotto la chiave successore. Gli hash e il collegamento della catena sono invariati attraverso la successione: è cambiato solo il firmatario, e il cambiamento è esso stesso una voce.",
+   "nl": "Invoeren 1 tot 73 — gelopen onder de sleutel van ronde 1. Invoer 74 — het adres van de opvolgersleutel staat op het record: 0xd50c2b6cbefc1f785150b29bed38b202ca111fc4. Invoeren vanaf de opvolging — gelopen onder de opvolgersleutel. De hashes en koppeling van de keten zijn onveranderd over de opvolging heen: alleen de ondertekenaar veranderde, en de verandering is zelf een invoer.",
+   "ja": "エントリ1から73 — ラウンド1の鍵の下で歩かれました。エントリ74 — 後継鍵のアドレスが記録上に立っています：0xd50c2b6cbefc1f785150b29bed38b202ca111fc4。継承以降のエントリ — 後継鍵の下で歩かれました。チェーンのハッシュとリンクは継承を通じて変わりません。変わったのは署名者だけであり、その変化自体がエントリです。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "At this integration the pair is the old key's history and the new key's standing entry. The past is held by the entries the first key signed, which no one can re-sign; the future is held by the succession entry, which names the new key in the old chain's own form. A succession that happened off the record would be a claim. On the record, it is a checkable fact.",
+   "mr": "Ya integration var jodi mhanje junya key cha itihas ani navya key chi ubhi entry. Bhootkal pahilya key ne sahi kelelya entries ni thevlela aahe, jya konihi punha sahi karu shakat nahi; bhavishya uttaradhikar entry ni thevlele aahe, ji navya key la junya chain chya swatachya swarupat nav dete. Record chya baher jhalela uttaradhikar ha ek dava asel. Record var, to tapasata yenara tathya aahe.",
+   "es": "En esta integración, el par es la historia de la clave antigua y la entrada en pie de la clave nueva. El pasado lo guardan las entradas que la primera clave firmó, que nadie puede volver a firmar; el futuro lo guarda la entrada de sucesión, que nombra la nueva clave en la propia forma de la cadena antigua. Una sucesión que ocurriera fuera del registro sería una afirmación. En el registro, es un hecho comprobable.",
+   "fr": "À cette intégration, la paire est l'histoire de l'ancienne clé et l'entrée debout de la nouvelle clé. Le passé est détenu par les entrées que la première clé a signées, que personne ne peut signer de nouveau ; l'avenir est détenu par l'entrée de succession, qui nomme la nouvelle clé dans la propre forme de l'ancienne chaîne. Une succession qui se produirait hors de l'enregistrement serait une affirmation. Sur l'enregistrement, c'est un fait vérifiable.",
+   "it": "A questa integrazione la coppia è la storia della vecchia chiave e la voce in piedi della nuova chiave. Il passato è detenuto dalle voci che la prima chiave ha firmato, che nessuno può firmare di nuovo; il futuro è detenuto dalla voce di successione, che nomina la nuova chiave nella forma propria della vecchia catena. Una successione avvenuta fuori dal record sarebbe un'affermazione. Sul record, è un fatto verificabile.",
+   "nl": "Bij deze integratie is het paar de geschiedenis van de oude sleutel en de staande invoer van de nieuwe sleutel. Het verleden wordt gehouden door de invoeren die de eerste sleutel ondertekende, die niemand opnieuw kan ondertekenen; de toekomst wordt gehouden door de opvolgingsinvoer, die de nieuwe sleutel noemt in de eigen vorm van de oude keten. Een opvolging die buiten het record gebeurde zou een bewering zijn. Op het record is het een controleerbaar feit.",
+   "ja": "この統合では、ペアは古い鍵の履歴と、新しい鍵の立っているエントリです。過去は、最初の鍵が署名したエントリによって保持され、誰もそれらに再署名することはできません。未来は継承エントリによって保持され、それは新しい鍵を古いチェーン自身の形式で名指します。記録の外で起こった継承は、主張でしょう。記録上では、それは確認可能な事実です。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: a chain can survive the loss of its signing key without rewriting its past, provided the succession is receipted on the chain itself. What it does not prove: that the successor key is held by the same party as the first. The record shows continuity of the chain, and the succession's own receipt; who holds a key is a fact the holder proves by using it, not one the chain can assert.",
+   "mr": "Te kay siddha karta: ki chain aapla bhootkal punha na lihtana aaplya sahi key cha tota sahanshil asu shakate, jar uttaradhikar chain varach receipt kelela asel tar. Te kay siddha karat nahi: ki uttaradhikari key pahilya key sarkhyach pakshakade aahe. Record chain chi satatyata dakhavato, ani uttaradhikarachi swatachi pavti; key konakade aahe ha tathya dharkane ti vaparun siddha karava lagto, chain dava karu shakat asalela nahi.",
+   "es": "Lo que prueba: una cadena puede sobrevivir a la pérdida de su clave de firma sin reescribir su pasado, siempre que la sucesión se reciba en la propia cadena. Lo que no prueba: que la clave sucesora la tenga la misma parte que la primera. El registro muestra la continuidad de la cadena, y el propio recibo de la sucesión; quién tiene una clave es un hecho que el titular prueba usándola, no uno que la cadena pueda afirmar.",
+   "fr": "Ce qu'elle prouve : une chaîne peut survivre à la perte de sa clé de signature sans réécrire son passé, à condition que la succession soit reçue sur la chaîne elle-même. Ce qu'elle ne prouve pas : que la clé successeur est détenue par la même partie que la première. L'enregistrement montre la continuité de la chaîne, et le propre reçu de la succession ; qui détient une clé est un fait que le détenteur prouve en l'utilisant, pas un fait que la chaîne peut affirmer.",
+   "it": "Cosa prova: una catena può sopravvivere alla perdita della sua chiave di firma senza riscrivere il suo passato, purché la successione sia ricevuta sulla catena stessa. Cosa non prova: che la chiave successore sia detenuta dalla stessa parte della prima. Il record mostra la continuità della catena, e la ricevuta propria della successione; chi detiene una chiave è un fatto che il detentore prova usandola, non uno che la catena possa affermare.",
+   "nl": "Wat het bewijst: een keten kan het verlies van haar ondertekeningssleutel overleven zonder haar verleden te herschrijven, mits de opvolging op de keten zelf wordt ontvangen. Wat het niet bewijst: dat de opvolgersleutel door dezelfde partij wordt gehouden als de eerste. Het record toont de continuïteit van de keten, en het eigen ontvangstbewijs van de opvolging; wie een sleutel houdt is een feit dat de houder bewijst door haar te gebruiken, niet een dat de keten kan beweren.",
+   "ja": "証明すること：継承がチェーン自体の上で領収されるなら、チェーンは、その過去を書き換えることなく、署名鍵の喪失を生き延びることができます。証明しないこと：後継鍵が最初の鍵と同じ当事者によって保持されていること。記録はチェーンの継続性と、継承自体の領収書を示します。誰が鍵を保持しているかは、保持者がそれを使うことによって証明する事実であり、チェーンが主張できるものではありません。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

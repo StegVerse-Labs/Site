@@ -1,0 +1,52 @@
+{
+ "page": "general-form-of-endurance",
+ "title": "The General Form of Endurance — StegLearn",
+ "form": "lesson",
+ "languages": [
+  "en"
+ ],
+ "strings": [
+  {
+   "en": "The General Form of Endurance"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record"
+  },
+  {
+   "en": "A description tells you what a thing looked like when the description was written. That is useful for a specimen in a drawer. It is not enough for a layer that must survive changes in machines, institutions, laws, markets, and the people who operate it, because descriptions age at exactly the speed of the world they describe. The record therefore states its most general form as imperatives, not descriptions. An imperative does not say what the layer is made of. It says what any form that hopes to endure must do, whatever material it is made of next year. The form stands above its instances. One ecosystem is one instance. Other systems may satisfy the same imperatives in other shapes, and the test is not resemblance. The test is whether the imperative is obeyed in the construction. There are eight, and this lesson carries them whole."
+  },
+  {
+   "en": "Hold imperatives, not descriptions: a rule that names a current mechanism will be obsolete with the mechanism, while a rule that names the obligation can survive the replacement of every part. Be born by the act that needs you: a form is generated for the crossing that requires it and dies when its receipt lands, because a permanent intermediary becomes another actor, with its own memory, its own failure modes, and its own temptation to become a gate. Recognize by relative change: a system need not comprehend the whole world to know its own state has changed; it compares the fold it can derive now with the state that stood before, and the difference is the delta. Assert into existing paths: a new capability enters the paths that already carry work, evidence, and settlement, rather than demanding the world rebuild itself around the newcomer. Stand by evidence, never by comprehension: no participant can honestly claim to comprehend every act that affects them, so standing rests on replayable evidence, which a reader can check without understanding why a complex derivation was proposed. Rank nothing: every disposition is information, and a system that ranks checking below making will eventually make things it can no longer check. Exclude only malicious intent: exclusion is reserved for conduct whose intent detracts from the invariants themselves, fabrication, appropriation, concealment, the deliberate breaking of the record, and even then it governs participation in the act without erasing the excluded party's receipts. Build quality of life into the structure: rest, privacy, exit, attribution, recourse, and the ability to decline must be properties of the construction, not favors granted by whoever currently operates it. Read the eight together and a pattern appears. The form is suspicious of permanence in everything except evidence. What persists is the record, the obligations, and the ability of a later reader to derive what stood. Endurance is not the survival of a particular machine. It is the survival of answerability across replacements."
+  },
+  {
+   "en": "The act"
+  },
+  {
+   "en": "Take the first imperative in its working form, keep the state derivable from receipts, and grade the two constructions in the exhibit against it. For the failing construction, name the exact point of failure: not where its summary happens to be wrong, but where the grading itself stops."
+  },
+  {
+   "en": "THE EIGHT IMPERATIVES (carried whole from the section):\n1. Hold imperatives, not descriptions.\n2. Be born by the act that needs you.\n3. Recognize by relative change.\n4. Assert into existing paths.\n5. Stand by evidence, never by comprehension.\n6. Rank nothing.\n7. Exclude only malicious intent.\n8. Build quality of life into the structure.\n\nTHE GRADING EXERCISE, against imperative 1 in its working form: keep the state derivable from receipts.\n\nConstruction P (built for this lesson): its state is a fold over a receipt chain.\n1 | 17bbb93b5a039b1e7e8d37722252a6d1a234243a574d5b402b99de79cb086b89 | A crossing is presented and receipted.\n2 | 04d5c6c9d9bad9bfa97d277d086d0d786ae70d0fd3e5b126a1e47f9e8315d058 | A second crossing is presented and receipted.\n3 | 7a826f7cd8a9ff71e69a0d41a03e065eaf34a5c43e7991475173b485a499d51c | A determination is entered and receipted. The state of the construction is the fold of these receipts, and nothing else.\nTerminal: 7a826f7cd8a9ff71e69a0d41a03e065eaf34a5c43e7991475173b485a499d51c\nDerivation attempted: the fold runs over three receipts and returns the state. PASS, at every entry.\n\nConstruction F (built for this lesson): its state is a stored summary, written by the construction itself.\nSummary, as stored: \"crossings: 2, determinations: 1, all in order.\"\nReceipts held: NONE.\nDerivation attempted: the fold is given the summary and no receipts. It has nothing to fold. FAIL, at the first step: the derivation has no inputs, and the summary is a story in Book One's sense, however accurate it happens to be."
+  },
+  {
+   "en": "Construction P passes without drama, which is the point: its state is boring to verify because there is nothing to trust. Construction F may be perfectly accurate. Its summary agrees, today, with what its receipts would have shown. It fails anyway, and it fails at the first step of the derivation, because accuracy is a property of an afternoon and derivability is a property of a construction. The imperative does not ask whether the summary is right. It asks whether the state can be derived, and a construction holding no receipts has made that question unanswerable in principle, on its best day as surely as on its worst."
+  },
+  {
+   "en": "Assessment"
+  },
+  {
+   "en": "1. State the eight imperatives, in order, without looking. 2. Recompute Construction P's terminal and run its fold: what state does the derivation return? 3. Construction F's summary is, by stipulation, accurate: state why it fails the imperative anyway, and name the exact step where the failure occurs. 4. A third construction keeps receipts for crossings but stores determinations as summaries: grade it against the same imperative, entry class by entry class."
+  },
+  {
+   "en": "What it proves, and what it does not prove"
+  },
+  {
+   "en": "What it proves: the imperatives are gradable. A construction can be tested against one, in the open, and its failure can be given an exact address, which is what distinguishes an imperative from a description of a admired instance. What it does not prove: that any named system obeys all eight. Each system, and each imperative, is graded on its own record, and the grading of the whole form is a census, not a slogan."
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50."
+  },
+  {
+   "en": "Return to the table of contents"
+  }
+ ]
+}

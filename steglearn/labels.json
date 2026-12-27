@@ -1,0 +1,115 @@
+{
+ "page": "labels",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "Labels",
+   "mr": "Label",
+   "es": "Etiquetas",
+   "fr": "Étiquettes",
+   "it": "Etichette",
+   "nl": "Labels",
+   "ja": "ラベル"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "Labels are the names a user sees for lanes, and they are personal. Defaults ship with the system. Users rename freely. The two layers stay apart by construction: labels resolve from the user's own receipted acts, the latest rename wins, a cleared label falls back to the default, and an unset one falls back to the durable ID.",
+   "mr": "Label mhanje vaparkarta lane sati pahato ti nave, ani ti vaiyaktik ahet. Default pranalisobat yetat. Vaparkarte muktapane nav badaltat. Don thar bandhkamanach vegle rahatat: label vaparkartyachya swatachya pavati asalelya krutinvarun nishchit hotat, sarvat alikadil nav badal jinkto, saaf kelele label default var parat jate, ani na lavlele label tikau ID var parat jate.",
+   "es": "Las etiquetas son los nombres que un usuario ve para las líneas, y son personales. Los valores por defecto vienen con el sistema. Los usuarios renombran libremente. Las dos capas se mantienen apartadas por construcción: las etiquetas se resuelven desde los propios actos recibados del usuario, el renombramiento más reciente gana, una etiqueta borrada cae de vuelta al valor por defecto, y una sin fijar cae de vuelta al ID duradero.",
+   "fr": "Les étiquettes sont les noms qu'un utilisateur voit pour les voies, et elles sont personnelles. Les valeurs par défaut sont livrées avec le système. Les utilisateurs renomment librement. Les deux couches restent séparées par construction : les étiquettes se résolvent depuis les propres actes reçus de l'utilisateur, le renommage le plus récent gagne, une étiquette effacée retombe sur la valeur par défaut, et une étiquette non fixée retombe sur le ID durable.",
+   "it": "Le etichette sono i nomi che un utente vede per le corsie, e sono personali. I valori predefiniti arrivano con il sistema. Gli utenti rinominano liberamente. I due strati restano separati per costruzione: le etichette si risolvono dai propri atti ricevutati dell'utente, la rinomina più recente vince, un'etichetta cancellata ricade sul valore predefinito, e una non impostata ricade sul ID duraturo.",
+   "nl": "Labels zijn de namen die een gebruiker ziet voor banen, en zij zijn persoonlijk. Standaarden worden met het systeem meegeleverd. Gebruikers hernoemen vrij. De twee lagen blijven door constructie uit elkaar: labels lossen op uit de eigen ontvangen handelingen van de gebruiker, de laatste hernoeming wint, een gewist label valt terug op de standaard, en een niet-ingesteld label valt terug op de duurzame ID.",
+   "ja": "ラベルは、ユーザーがレーンに対して見る名前であり、個人的なものです。デフォルトはシステムに付属しています。ユーザーは自由に名前を変更できます。2つの層は構造によって離れたままです。ラベルはユーザー自身の領収された行為から解決され、最新の名前変更が勝ち、クリアされたラベルはデフォルトにフォールバックし、未設定のラベルは永続的なIDにフォールバックします。"
+  },
+  {
+   "en": "A rename changes nothing underneath: the chamber's ratings fold is identical before and after, because the fold never read the label. And one user's labels never reach another user's view, because they are resolved from each user's own acts.",
+   "mr": "Nav badal khali kahich badlat nahi: chamber cha ratings fold aadhi ani nantar eksarkha asto, karan fold ne kadhihi label vachle nahi. Ani eka vaparkartyachi label dusrya vaparkartyachya drishtiparyant kadhihi pohochat nahit, karan ti pratyek vaparkartyachya swatachya krutinvarun nishchit keli jatat.",
+   "es": "Un renombramiento no cambia nada debajo: el pliegue de calificaciones de la cámara es idéntico antes y después, porque el pliegue nunca leyó la etiqueta. Y las etiquetas de un usuario nunca alcanzan la vista de otro usuario, porque se resuelven desde los propios actos de cada usuario.",
+   "fr": "Un renommage ne change rien en dessous : le pli de notations de la chambre est identique avant et après, parce que le pli n'a jamais lu l'étiquette. Et les étiquettes d'un utilisateur n'atteignent jamais la vue d'un autre utilisateur, parce qu'elles se résolvent depuis les propres actes de chaque utilisateur.",
+   "it": "Una rinomina non cambia nulla sotto: la piega delle valutazioni della camera è identica prima e dopo, perché la piega non ha mai letto l'etichetta. E le etichette di un utente non raggiungono mai la vista di un altro utente, perché si risolvono dai propri atti di ciascun utente.",
+   "nl": "Een hernoeming verandert niets eronder: de ratingsvouw van de kamer is identiek voor en na, omdat de vouw het label nooit las. En de labels van één gebruiker bereiken nooit de weergave van een andere gebruiker, omdat zij worden opgelost uit de eigen handelingen van elke gebruiker.",
+   "ja": "名前変更は、その下にあるものを何も変えません。チャンバーのレーティングの折り畳みは前後で同一です。折り畳みはラベルを決して読まなかったからです。そして、1人のユーザーのラベルが別のユーザーのビューに到達することは決してありません。各ユーザー自身の行為から解決されるからです。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "The exercise renames, clears, and unsets labels and folds the ratings at each step, checking the fold's invariance and the views' separation. The student's check is the fold: it is the same bytes before and after a rename, which is the whole separation proven in one comparison.",
+   "mr": "Ha sarav label chi nave badalto, saaf karto, ani kadhun takto ani pratyek payrivar ratings fold karto, fold chi aparivartanshilta ani view che veglepan tapasto. Vidyarthyachi tapasani mhanje fold: nav badallyapurvi ani nantar te tech byte ahet, je eka tulnet sampurn veglepan siddha karte.",
+   "es": "El ejercicio renombra, borra y desfija etiquetas y pliega las calificaciones en cada paso, comprobando la invarianza del pliegue y la separación de las vistas. La comprobación del estudiante es el pliegue: son los mismos bytes antes y después de un renombramiento, que es toda la separación probada en una comparación.",
+   "fr": "L'exercice renomme, efface et défait les étiquettes et plie les notations à chaque étape, en vérifiant l'invariance du pli et la séparation des vues. La vérification de l'étudiant est le pli : ce sont les mêmes octets avant et après un renommage, ce qui est toute la séparation prouvée en une comparaison.",
+   "it": "L'esercizio rinomina, cancella e disimposta le etichette e piega le valutazioni a ogni passo, verificando l'invarianza della piega e la separazione delle viste. La verifica dello studente è la piega: sono gli stessi byte prima e dopo una rinomina, che è l'intera separazione provata in un confronto.",
+   "nl": "De oefening hernoemt, wist en ontstelt labels en vouwt de ratings bij elke stap, waarbij de invariantie van de vouw en de scheiding van de weergaven worden gecontroleerd. De controle van de student is de vouw: het zijn dezelfde bytes voor en na een hernoeming, wat de hele scheiding is, bewezen in één vergelijking.",
+   "ja": "この演習は、ラベルの名前を変更し、クリアし、未設定にし、各ステップでレーティングを折り畳み、折り畳みの不変性とビューの分離を確認します。学生の確認は折り畳みです。名前変更の前後で同じバイトであり、それが1回の比較で証明される分離のすべてです。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "The pair at this integration is the user's label acts and the shared record beneath them. The user holds their names; the record holds the durable IDs and the folds. A name can be checked against the acts that set it, and the record can be read without any user's names at all.",
+   "mr": "Ya integration var jodi mhanje vaparkartyachya label kruti ani tyanchyakhali asalela samayik record. Vaparkarta tyanchi nave thevto; record tikau ID ani fold thevte. Ek nav te lavnarya krutinviruddha tapasle jau shakte, ani record konatyahi vaparkartyachya navanshivay purnapane vachla jau shakto.",
+   "es": "El par en esta integración son los actos de etiqueta del usuario y el registro compartido debajo de ellos. El usuario guarda sus nombres; el registro guarda los ID duraderos y los pliegues. Un nombre puede comprobarse contra los actos que lo fijaron, y el registro puede leerse sin los nombres de ningún usuario en absoluto.",
+   "fr": "La paire à cette intégration est les actes d'étiquette de l'utilisateur et le registre partagé en dessous d'eux. L'utilisateur conserve ses noms ; le registre conserve les ID durables et les plis. Un nom peut être vérifié face aux actes qui l'ont fixé, et le registre peut être lu sans les noms d'aucun utilisateur du tout.",
+   "it": "La coppia in questa integrazione sono gli atti di etichetta dell'utente e il registro condiviso sotto di essi. L'utente conserva i suoi nomi; il registro conserva gli ID duraturi e le pieghe. Un nome può essere verificato a confronto con gli atti che lo hanno impostato, e il registro può essere letto senza i nomi di alcun utente affatto.",
+   "nl": "Het paar bij deze integratie zijn de labelhandelingen van de gebruiker en het gedeelde record eronder. De gebruiker bewaart zijn namen; het record bewaart de duurzame ID's en de vouwen. Een naam kan worden gecontroleerd tegen de handelingen die haar instelden, en het record kan worden gelezen zonder de namen van enige gebruiker überhaupt.",
+   "ja": "この統合におけるペアは、ユーザーのラベル行為と、その下にある共有された記録です。ユーザーは自分の名前を保持し、記録は永続的なIDと折り畳みを保持します。名前は、それを設定した行為と照合でき、記録はどのユーザーの名前もなしに読むことができます。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: presentation can be personal, receipted, and reversible without ever touching the shared record it presents. What it does not prove: identity. The durable ID stands beneath every label, and two users' different names for one lane are both correct, because names are theirs.",
+   "mr": "Te kay siddha karta: sadarikaran vaiyaktik, pavati aslele, ani ulta karnyajoge asu shakte, te sadar karte tya samayik record la kadhihi sparsh na karata. Te kay siddha karat nahi: olakh. Tikau ID pratyek label khali ubha ahe, ani eka lane sati don vaparkartanchi vegli nave donhi barobar ahet, karan nave tyanchi ahet.",
+   "es": "Lo que prueba: la presentación puede ser personal, recibada y reversible sin tocar nunca el registro compartido que presenta. Lo que no prueba: identidad. El ID duradero está debajo de cada etiqueta, y los nombres diferentes de dos usuarios para una línea son ambos correctos, porque los nombres son suyos.",
+   "fr": "Ce qu'elle prouve : la présentation peut être personnelle, reçue et réversible sans jamais toucher le registre partagé qu'elle présente. Ce qu'elle ne prouve pas : l'identité. Le ID durable se tient sous chaque étiquette, et les noms différents de deux utilisateurs pour une voie sont tous deux corrects, parce que les noms sont les leurs.",
+   "it": "Cosa prova: la presentazione può essere personale, ricevutata e reversibile senza mai toccare il registro condiviso che presenta. Cosa non prova: identità. Il ID duraturo sta sotto ogni etichetta, e i nomi diversi di due utenti per una corsia sono entrambi corretti, perché i nomi sono i loro.",
+   "nl": "Wat het bewijst: presentatie kan persoonlijk, ontvangen en omkeerbaar zijn zonder ooit het gedeelde record aan te raken dat zij presenteert. Wat het niet bewijst: identiteit. De duurzame ID staat onder elk label, en de verschillende namen van twee gebruikers voor één baan zijn beide correct, omdat namen van hen zijn.",
+   "ja": "証明すること：表示は、それが提示する共有された記録に決して触れることなく、個人的で、領収され、元に戻すことができます。証明しないこと：アイデンティティ。永続的なIDはすべてのラベルの下に立ち、1つのレーンに対する2人のユーザーの異なる名前は両方とも正しいです。名前は彼らのものだからです。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

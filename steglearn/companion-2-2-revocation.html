@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revocation: Interval Closure by a Receipted Transition — StegLearn</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1a1a1a; --dim: #5a5a5a; --line: #c9c9c9; --bg: #ffffff; --card: #f4f4f2; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ececec; --dim: #a8a8a8; --line: #3d3d3d; --bg: #161616; --card: #202020; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px 48px; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 24px 0 6px; }
+  p { margin: 0 0 14px; }
+  .byline { color: var(--dim); font-size: 16px; margin-bottom: 18px; }
+  .note { color: var(--dim); font-size: 15px; }
+  .exhibit { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; white-space: pre-line; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Revocation: Interval Closure by a Receipted Transition</h1>
+  <p class="byline">A StegVerse lesson, from the State Transitions Companion — Chapter Two: The Seam, §2.2</p>
+  <p>The effective interval of a grant is the set of evaluation points at which the existence clause and the no-closing clause can both hold: from the grant's opening index to its closing index, half open. The interval is half open in the only way the record permits: a derivation at the closing index itself already reads the closing, because the closing entry stands in the prefix through its own index, so the closing index is the first point at which the grant does not stand. Closure is monotone and permanent in the record: once a closing stands at index r, the no-closing clause fails at every point from r forward, for every transition, and this holds for every extension of the chain, because appending entries extends prefixes and does not alter the entries already standing. A revocation governs by being read, not by reaching: appended at r, it changes the outcome of every standing derivation performed at any later point, on any boundary, by any receiver, without any message passing from the revocation to the boundaries.</p>
+  <p>And verdicts are fixed at their points. A standing verdict at point k depends only on the prefix through k; entries appended after k do not change it. This prefix determinacy is what makes 'standing at the moment of the act' a well-formed phrase inside the mathematics: the moment is an evaluation point, and the verdict at that point is fixed forever by the prefix, whatever the record later receives. A later revocation does not rewrite an earlier verdict; it governs later points. A later discovery that an earlier derivation ran over an incomplete record does not change the verdict either; it changes the verdict's grade. History, in this construction, is not revised by the future. It is only ever extended. One check is not among the four clauses and must not be read as one: a possession check over the presenter's key answers that the presenter holds the key. It establishes possession, at the point of presentation, and nothing else; a boundary that substitutes it for the derivation has graded a credential as an authority.</p>
+  <h2>The act</h2>
+  <p>Derive Stand at each point k = 1..7 in the exhibit. State the effective interval, and check the two verdicts after the record is extended.</p>
+  <p class="exhibit">The record of §2.1, extended: a closing of g1, appended by Office A under g0, stands at index 4.
+
+The effective interval of g1 is I(g1) = [opens, closes) = [1, 4): the closing index itself is already outside it, because a derivation at index 4 reads a prefix that contains the closing entry.
+
+Stand(g1, MOVE at cost 40, k), for k = 1..7:
+k = 1: STANDS
+k = 2: STANDS
+k = 3: STANDS
+k = 4: FALLEN (clause 3)
+k = 5: FALLEN (clause 3)
+k = 6: FALLEN (clause 3)
+k = 7: FALLEN (clause 3)
+
+Extension: three further entries are appended, taking the record to index 7 and beyond. The verdict at k = 2 is still STANDS, and the verdict at k = 5 is still FALLEN (clause 3). Appending cannot remove a closing that stands in a prefix, and entries after a point cannot change the verdict at that point.</p>
+  <p>The table is the whole argument against two familiar confusions. The first is the idea that a revocation must be communicated to take effect: nothing travels in this exhibit; the verdicts change at index 4 because derivations at later points read a prefix that contains the closing, and the closing was always going to be read by whoever derived. The second is the idea that a later event revises an earlier verdict: the verdict at k = 2 is STANDS before the extension and STANDS after it, and the verdict at k = 5 is FALLEN before and after. Each verdict stands at its point with its evidence named, and the record's growth changes only which points exist, never what a point returns.</p>
+  <h2>Assessment</h2>
+  <p>1. State g1's effective interval and explain why it is half open at the closing end. 2. At which points does Stand return FALLEN, and at which clause? 3. The record is extended by three entries. Which verdicts change? State the principle. 4. A boundary runs a possession check on the presenter and reports the act as standing. What has it actually established, and what has it substituted?</p>
+  <h2>What it proves, and what it does not prove</h2>
+  <p>What it proves: a closing, once standing, closes permanently and governs every later derivation by being read; and every verdict is a function of its prefix alone, so the past of a record is never revised by its future. What it does not prove: that the closing the derivation read was genuinely issued (OPEN-2), or that no closing stands on a path the authority record does not receipt (OPEN-4) — clause 3 reads the record as presented, and says so.</p>
+  <p>Learning is open. Validation is the gated act, at the ratified $0.50.</p>
+  <p class="note"><a href="/">Return to the table of contents</a></p>
+</main>
+<script src="/i18n.js?v=5"></script>
+</body>
+</html>

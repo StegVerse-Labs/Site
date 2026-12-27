@@ -1,0 +1,842 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Replay Bench — StegLearn Lesson 3</title>
+<link rel="alternate" type="application/json" href="/replay-bench.json">
+    <style>
+      :root {
+        --bg: #ffffff;
+        --ink: #111111;
+        --muted: #4d4d4d;
+        --line: #111111;
+        --soft-line: #b9b9b9;
+        --panel: #f4f4f4;
+        --agree: #0a5c1e;
+        --differ: #a11212;
+        --btn-bg: #111111;
+        --btn-ink: #ffffff;
+        --field-bg: #ffffff;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #101010;
+          --ink: #f2f2f2;
+          --muted: #bdbdbd;
+          --line: #f2f2f2;
+          --soft-line: #555555;
+          --panel: #1b1b1b;
+          --agree: #7ed492;
+          --differ: #ff9a9a;
+          --btn-bg: #f2f2f2;
+          --btn-ink: #101010;
+          --field-bg: #181818;
+        }
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 18px;
+        line-height: 1.5;
+        padding: 20px 16px max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      main { max-width: 720px; margin: 0 auto; }
+      h1 { font-size: 1.55rem; line-height: 1.25; margin: 0 0 6px; font-weight: 700; }
+      h2 { font-size: 1.2rem; margin: 0 0 10px; font-weight: 700; }
+      p { margin: 0 0 12px; }
+      .device-line { font-weight: 600; }
+      .muted { color: var(--muted); }
+      section { border-top: 2px solid var(--line); padding: 20px 0 8px; margin-top: 20px; }
+      section:first-of-type { margin-top: 14px; }
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+        font-size: 0.82rem;
+        overflow-wrap: anywhere;
+        word-break: break-all;
+      }
+      .record-text {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+        font-size: 0.8rem;
+        overflow-wrap: anywhere;
+        white-space: pre-wrap;
+        background: var(--panel);
+        border: 1px solid var(--soft-line);
+        padding: 12px;
+        margin: 0 0 12px;
+      }
+      button {
+        font: inherit;
+        min-height: 48px;
+        padding: 10px 18px;
+        border: 2px solid var(--line);
+        background: var(--bg);
+        color: var(--ink);
+        cursor: pointer;
+        border-radius: 4px;
+      }
+      button:active { opacity: 0.75; }
+      .btn-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 14px; }
+      .btn-primary {
+        background: var(--btn-bg);
+        color: var(--btn-ink);
+        font-weight: 700;
+      }
+      #replayBtn { width: 100%; font-size: 1.3rem; min-height: 60px; margin: 4px 0 14px; }
+      #replayBtn:disabled { opacity: 0.4; cursor: default; }
+      textarea {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+        font-size: 0.85rem;
+        width: 100%;
+        min-height: 170px;
+        padding: 12px;
+        border: 1px solid var(--line);
+        border-radius: 4px;
+        background: var(--field-bg);
+        color: var(--ink);
+        margin: 0 0 12px;
+      }
+      .status { font-weight: 600; min-height: 1.5em; }
+      .error { color: var(--differ); font-weight: 600; }
+      .entry {
+        border: 1px solid var(--soft-line);
+        padding: 12px;
+        margin: 0 0 12px;
+      }
+      .entry-head { font-weight: 700; margin: 0 0 4px; }
+      .entry-text { margin: 0 0 10px; }
+      .hash-label { font-size: 0.85rem; font-weight: 700; margin: 8px 0 2px; }
+      .mark { font-weight: 800; font-size: 1.05rem; margin: 10px 0 0; }
+      .mark.agree { color: var(--agree); }
+      .mark.differ { color: var(--differ); }
+      .terminal {
+        border: 2px solid var(--line);
+        padding: 14px 12px;
+        margin: 0 0 14px;
+      }
+      .terminal .hash-label { margin-top: 12px; }
+      .terminal .hash-label:first-child { margin-top: 0; }
+      .copy-btn { min-height: 44px; margin-top: 8px; font-size: 0.95rem; }
+      .copy-note { font-size: 0.9rem; color: var(--muted); margin-left: 8px; }
+      #verdict {
+        font-size: 2.6rem;
+        font-weight: 800;
+        letter-spacing: 0.02em;
+        text-align: center;
+        margin: 10px 0 6px;
+        line-height: 1.15;
+      }
+      #verdict.match { color: var(--agree); }
+      #verdict.mismatch { color: var(--differ); }
+      #departure { text-align: center; font-weight: 700; font-size: 1.1rem; margin: 0 0 6px; }
+      #count { text-align: center; color: var(--muted); margin: 0 0 8px; }
+      ol.exercise { margin: 0 0 12px; padding-left: 1.4em; }
+      ol.exercise li { margin-bottom: 8px; }
+      .questions p { margin-bottom: 8px; }
+      [hidden] { display: none !important; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>StegLearn — Lesson 3: Replay</h1>
+      <p class="device-line">Everything is computed on this device. Nothing is uploaded.</p>
+      <p>A finished record arrives from outside. This page trusts nothing in it. Replay means: recompute every link from the very start, using only the record's texts, and compare the recomputation against what the record claims — link by link, ending at the record's stated terminal anchor. The verdict is one word.</p>
+
+      <section aria-labelledby="how-h">
+        <h2 id="how-h">How a link is made</h2>
+        <p>Each entry's hash is the SHA-256 of the previous hash, a new line, and the entry's text. The chain starts from a first link of 64 zeros:</p>
+        <p class="mono">0000000000000000000000000000000000000000000000000000000000000000</p>
+        <p>So anyone holding the texts can rebuild every hash from the beginning, without asking the record to be honest about any of them.</p>
+      </section>
+
+      <section aria-labelledby="format-h">
+        <h2 id="format-h">The record format</h2>
+        <p>A record is plain text, in this shape:</p>
+        <p>First line: <span class="mono">anchor:&nbsp;</span> followed by the record's stated terminal hash — 64 hex characters.</p>
+        <p>Then one line per entry: the entry number, then <span class="mono"> | </span>, then the entry's stated hash, then <span class="mono"> | </span>, then the entry's text.</p>
+        <p class="record-text">anchor: &lt;terminal hash&gt;
+1 | &lt;hash of entry 1&gt; | &lt;text of entry 1&gt;
+2 | &lt;hash of entry 2&gt; | &lt;text of entry 2&gt;</p>
+        <p>Spaces around the <span class="mono">|</span> separators may vary and blank lines are ignored. If a line cannot be read, the page says so and stops. It never guesses.</p>
+      </section>
+
+      <section aria-labelledby="load-h">
+        <h2 id="load-h">Load a record</h2>
+        <div class="btn-row">
+          <button type="button" id="loadA">Record A</button>
+          <button type="button" id="loadB">Record B</button>
+        </div>
+        <p>Or paste a record of your own, in the same format:</p>
+        <label for="pasteField" class="muted">Paste a record here</label>
+        <textarea id="pasteField" spellcheck="false" autocomplete="off" autocapitalize="off"></textarea>
+        <div class="btn-row">
+          <button type="button" id="loadPaste">Load pasted record</button>
+        </div>
+        <p id="loadStatus" class="status" role="status"></p>
+        <p id="loadError" class="error" role="alert"></p>
+        <p id="loadedRecord" class="record-text" hidden></p>
+      </section>
+
+      <section aria-labelledby="replay-h">
+        <h2 id="replay-h">Replay</h2>
+        <p>Replay recomputes every link from the genesis link of 64 zeros, using only the texts in the loaded record.</p>
+        <button type="button" id="replayBtn" class="btn-primary" disabled>Replay</button>
+        <div id="results" hidden>
+          <div id="entriesOut"></div>
+          <div class="terminal">
+            <p class="hash-label">Recomputed terminal hash</p>
+            <p class="mono" id="termRecomputed"></p>
+            <button type="button" class="copy-btn" id="copyRecomputed">Copy</button><span class="copy-note" id="noteRecomputed"></span>
+            <p class="hash-label">Record's stated anchor</p>
+            <p class="mono" id="termStated"></p>
+            <button type="button" class="copy-btn" id="copyStated">Copy</button><span class="copy-note" id="noteStated"></span>
+          </div>
+          <p id="verdict"></p>
+          <p id="departure" hidden></p>
+          <p id="count"></p>
+        </div>
+      </section>
+
+      <section aria-labelledby="video-h">
+        <h2 id="video-h">Watch the act performed</h2>
+        <video controls preload="metadata" src="/replay-bench-performance.mp4" style="width:100%; border:1px solid #888; border-radius:8px; background:#000;"></video>
+        <p>This is a recorded performance of the act on this page, made for the camera on the StegLearn origin: Record A replayed to MATCH, then Record B replayed to its first departure. It is receipted on the StegLearn record.</p>
+        <p>SHA-256 of the video file:</p>
+        <p class="mono">ac1a53877e33c9761603eb369c7d8aaaf1d3fd113ee85dddc6632b31291bdd48</p>
+        <p>Hash the video file with Lesson 1's page and compare. The file you watched is the file the record names, or it is not.</p>
+        <p>The experiment: point an LLM at this video and ask for its playback, segment by segment, with its comments. Its playback is a replay of a performance. Where it agrees with the record, and where it first departs, is the result. Playbacks stand attributed to the watcher who produced them, and the record they grade against is the anchor chain.</p>
+      </section>
+
+<section class="slkv" aria-labelledby="slkv-h-3">
+  <h2 id="slkv-h-3">Your KV — Stage 3: Replay</h2>
+  <p class="slkv-adds">This stage adds the replay check over your own chain. The stage act recomputes every link of your KV's chain from its genesis, trusting nothing written in it, and records the verdict in the chain itself — your KV can name its own standing.</p>
+  <p class="slkv-stands">It stands on Stage 2 — The Chain: there is a record to replay.</p>
+  <div data-slkv-stage="3"></div>
+</section>
+      <section aria-labelledby="exercise-h">
+        <h2 id="exercise-h">The exercise</h2>
+        <ol class="exercise">
+          <li>Load Record A and replay it. Take the verdict.</li>
+          <li>Load Record B and replay it. Take the verdict.</li>
+          <li>The two records look almost the same. Your replay, and nothing else, told them apart. No one had to be trusted for that.</li>
+        </ol>
+        <div class="questions">
+          <p><strong>Two questions to answer in your own words:</strong></p>
+          <p>What does a matching replay prove?</p>
+          <p>What does a matching replay <strong>NOT</strong> prove?</p>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      "use strict";
+
+      var GENESIS = "0000000000000000000000000000000000000000000000000000000000000000";
+
+      var RECORD_A = [
+        "anchor: af9d26225bfa1282688a32de557236931b83da243bba22bc0252a67c09cb7f8f",
+        "1 | f67eca4b06c3c8fa37b1ec5cb0b92e5aa3866baf9d4440ae652fb3041f5637ff | The door was opened.",
+        "2 | fd6f1a37fcff5cbe3b999abc84bccd3970565f83ea6d9d6b65757f1c6dc3da49 | A box was placed on the table.",
+        "3 | 47eaffbcb21cb5147f783e6957d6e126cf65a6cb19fb417f41b02c61d1a9ccaf | The box held three keys.",
+        "4 | 5499661c4ee4f8ac24296ae4865c9007fbd7fae1474fa3e8cd7509b2b7ff96a9 | One key was taken out.",
+        "5 | af9d26225bfa1282688a32de557236931b83da243bba22bc0252a67c09cb7f8f | The door was closed."
+      ].join("\n");
+
+      var RECORD_B = [
+        "anchor: af9d26225bfa1282688a32de557236931b83da243bba22bc0252a67c09cb7f8f",
+        "1 | f67eca4b06c3c8fa37b1ec5cb0b92e5aa3866baf9d4440ae652fb3041f5637ff | The door was opened.",
+        "2 | fd6f1a37fcff5cbe3b999abc84bccd3970565f83ea6d9d6b65757f1c6dc3da49 | A box was placed on the table.",
+        "3 | 5499661c4ee4f8ac24296ae4865c9007fbd7fae1474fa3e8cd7509b2b7ff96a9 | One key was taken out.",
+        "4 | af9d26225bfa1282688a32de557236931b83da243bba22bc0252a67c09cb7f8f | The door was closed."
+      ].join("\n");
+
+      var current = null; // { name, anchor, entries: [{n, hash, text}], raw }
+
+      var el = {
+        loadA: document.getElementById("loadA"),
+        loadB: document.getElementById("loadB"),
+        loadPaste: document.getElementById("loadPaste"),
+        pasteField: document.getElementById("pasteField"),
+        loadStatus: document.getElementById("loadStatus"),
+        loadError: document.getElementById("loadError"),
+        loadedRecord: document.getElementById("loadedRecord"),
+        replayBtn: document.getElementById("replayBtn"),
+        results: document.getElementById("results"),
+        entriesOut: document.getElementById("entriesOut"),
+        termRecomputed: document.getElementById("termRecomputed"),
+        termStated: document.getElementById("termStated"),
+        copyRecomputed: document.getElementById("copyRecomputed"),
+        copyStated: document.getElementById("copyStated"),
+        noteRecomputed: document.getElementById("noteRecomputed"),
+        noteStated: document.getElementById("noteStated"),
+        verdict: document.getElementById("verdict"),
+        departure: document.getElementById("departure"),
+        count: document.getElementById("count")
+      };
+
+      function isHex64(s) {
+        return /^[0-9a-f]{64}$/.test(s);
+      }
+
+      // Parse a record. Returns {anchor, entries} or {error: "..."}.
+      // Forgiving: blank lines ignored, spaces around "|" trimmed, hashes lowercased.
+      function parseRecord(raw) {
+        var lines = raw.split(/\r?\n/);
+        var anchor = null;
+        var entries = [];
+        for (var i = 0; i < lines.length; i++) {
+          var line = lines[i].trim();
+          if (line === "") continue;
+          if (anchor === null) {
+            var m = /^anchor\s*:\s*(\S+)\s*$/i.exec(line);
+            if (!m) {
+              return { error: "The first line could not be read. It must be \"anchor: \" followed by the terminal hash (64 hex characters). Nothing was replayed." };
+            }
+            var a = m[1].toLowerCase();
+            if (!isHex64(a)) {
+              return { error: "The anchor on the first line is not 64 hex characters. Nothing was replayed." };
+            }
+            anchor = a;
+          } else {
+            var firstPipe = line.indexOf("|");
+            var secondPipe = firstPipe === -1 ? -1 : line.indexOf("|", firstPipe + 1);
+            if (firstPipe === -1 || secondPipe === -1) {
+              return { error: "This line could not be read: \"" + line + "\". Each entry line must be: entry number, \" | \", the entry's hash, \" | \", the entry's text. Nothing was replayed." };
+            }
+            var numStr = line.slice(0, firstPipe).trim();
+            var hashStr = line.slice(firstPipe + 1, secondPipe).trim().toLowerCase();
+            var text = line.slice(secondPipe + 1).trim();
+            if (!/^\d+$/.test(numStr)) {
+              return { error: "This line could not be read: \"" + line + "\". It does not start with an entry number. Nothing was replayed." };
+            }
+            if (!isHex64(hashStr)) {
+              return { error: "Entry " + numStr + ": the stated hash is not 64 hex characters. Nothing was replayed." };
+            }
+            if (text === "") {
+              return { error: "Entry " + numStr + " has no text. Nothing was replayed." };
+            }
+            entries.push({ n: parseInt(numStr, 10), hash: hashStr, text: text });
+          }
+        }
+        if (anchor === null) {
+          return { error: "The record is empty. Nothing was replayed." };
+        }
+        if (entries.length === 0) {
+          return { error: "The record has an anchor but no entries. Nothing was replayed." };
+        }
+        return { anchor: anchor, entries: entries };
+      }
+
+      function loadRecord(name, raw) {
+        var parsed = parseRecord(raw);
+        el.results.hidden = true;
+        el.noteRecomputed.textContent = "";
+        el.noteStated.textContent = "";
+        if (parsed.error) {
+          current = null;
+          el.loadStatus.textContent = "";
+          el.loadError.textContent = parsed.error;
+          el.loadedRecord.hidden = true;
+          el.loadedRecord.textContent = "";
+          el.replayBtn.disabled = true;
+          return;
+        }
+        current = { name: name, anchor: parsed.anchor, entries: parsed.entries, raw: raw };
+        el.loadError.textContent = "";
+        el.loadStatus.textContent = name + " loaded — " + parsed.entries.length + (parsed.entries.length === 1 ? " entry" : " entries") + ". Press Replay.";
+        el.loadedRecord.textContent = raw;
+        el.loadedRecord.hidden = false;
+        el.replayBtn.disabled = false;
+      }
+
+      function sha256Hex(text) {
+        var bytes = new TextEncoder().encode(text);
+        return crypto.subtle.digest("SHA-256", bytes).then(function (buf) {
+          var arr = new Uint8Array(buf);
+          var out = "";
+          for (var i = 0; i < arr.length; i++) {
+            var h = arr[i].toString(16);
+            if (h.length === 1) h = "0" + h;
+            out += h;
+          }
+          return out;
+        });
+      }
+
+      function replay() {
+        if (!current) return;
+        var prev = GENESIS;
+        var rows = [];
+        var chain = Promise.resolve();
+        current.entries.forEach(function (entry) {
+          chain = chain.then(function () {
+            return sha256Hex(prev + "\n" + entry.text).then(function (recomputed) {
+              rows.push({ entry: entry, recomputed: recomputed, agrees: recomputed === entry.hash });
+              prev = recomputed;
+            });
+          });
+        });
+        chain.then(function () {
+          renderResults(rows, prev);
+        });
+      }
+
+      function renderResults(rows, terminal) {
+        el.entriesOut.innerHTML = "";
+        var firstDeparture = null;
+        rows.forEach(function (row) {
+          if (!row.agrees && firstDeparture === null) firstDeparture = row.entry.n;
+          var div = document.createElement("div");
+          div.className = "entry";
+
+          var head = document.createElement("p");
+          head.className = "entry-head";
+          head.textContent = "Entry " + row.entry.n;
+          div.appendChild(head);
+
+          var text = document.createElement("p");
+          text.className = "entry-text";
+          text.textContent = row.entry.text;
+          div.appendChild(text);
+
+          var l1 = document.createElement("p");
+          l1.className = "hash-label";
+          l1.textContent = "Record's stated hash";
+          div.appendChild(l1);
+          var v1 = document.createElement("p");
+          v1.className = "mono";
+          v1.textContent = row.entry.hash;
+          div.appendChild(v1);
+
+          var l2 = document.createElement("p");
+          l2.className = "hash-label";
+          l2.textContent = "Recomputed hash";
+          div.appendChild(l2);
+          var v2 = document.createElement("p");
+          v2.className = "mono";
+          v2.textContent = row.recomputed;
+          div.appendChild(v2);
+
+          var mark = document.createElement("p");
+          mark.className = "mark " + (row.agrees ? "agree" : "differ");
+          mark.textContent = row.agrees ? "AGREES" : "DIFFERS";
+          div.appendChild(mark);
+
+          el.entriesOut.appendChild(div);
+        });
+
+        el.termRecomputed.textContent = terminal;
+        el.termStated.textContent = current.anchor;
+        el.noteRecomputed.textContent = "";
+        el.noteStated.textContent = "";
+
+        var match = firstDeparture === null && terminal === current.anchor;
+        el.verdict.textContent = match ? "MATCH" : "MISMATCH";
+        el.verdict.className = match ? "match" : "mismatch";
+        if (!match && firstDeparture !== null) {
+          el.departure.textContent = "First departure: Entry " + firstDeparture;
+          el.departure.hidden = false;
+        } else {
+          el.departure.hidden = true;
+          el.departure.textContent = "";
+        }
+        el.count.textContent = rows.length + (rows.length === 1 ? " entry" : " entries") + " replayed";
+        el.results.hidden = false;
+        el.verdict.scrollIntoView({ block: "center" });
+      }
+
+      function copyText(text, noteEl) {
+        function done() { noteEl.textContent = "Copied."; }
+        function failed() { noteEl.textContent = "Copy failed — select the hash and copy it by hand."; }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done, failed);
+        } else {
+          var ta = document.createElement("textarea");
+          ta.value = text;
+          ta.style.position = "fixed";
+          ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.select();
+          try {
+            document.execCommand("copy");
+            done();
+          } catch (e) {
+            failed();
+          }
+          document.body.removeChild(ta);
+        }
+      }
+
+      el.loadA.addEventListener("click", function () { loadRecord("Record A", RECORD_A); });
+      el.loadB.addEventListener("click", function () { loadRecord("Record B", RECORD_B); });
+      el.loadPaste.addEventListener("click", function () { loadRecord("Pasted record", el.pasteField.value); });
+      el.replayBtn.addEventListener("click", replay);
+      el.copyRecomputed.addEventListener("click", function () {
+        copyText(el.termRecomputed.textContent, el.noteRecomputed);
+      });
+      el.copyStated.addEventListener("click", function () {
+        copyText(el.termStated.textContent, el.noteStated);
+      });
+    </script>
+    <script>
+      window.I18N_EXTRA = {
+        mr: {
+          strings: {
+            "Watch the act performed": "Ha act karun dakhavlela bagha",
+            "This is a recorded performance of the act on this page, made for the camera on the StegLearn origin: Record A replayed to MATCH, then Record B replayed to its first departure. It is receipted on the StegLearn record.": "Ya panavaril act cha ha ek recorded performance aahe, StegLearn origin var camera sathi banavlela: Record A replay karun MATCH paryant, mag Record B tyachya pahilya departure paryant. Ha StegLearn record var receipted aahe.",
+            "SHA-256 of the video file:": "Video file cha SHA-256:",
+            "Hash the video file with Lesson 1's page and compare. The file you watched is the file the record names, or it is not.": "Video file la Lesson 1 chya panane hash kara ani tulana kara. Tumhi baghitleli file hi record ne nav dileli file aahe, ki nahi.",
+            "The experiment: point an LLM at this video and ask for its playback, segment by segment, with its comments. Its playback is a replay of a performance. Where it agrees with the record, and where it first departs, is the result. Playbacks stand attributed to the watcher who produced them, and the record they grade against is the anchor chain.": "Prayog: ekhadya LLM la ya video kade dakhavun tyala tyache playback manga, segment by segment, tyachya comments sah. Tyache playback manje ek performance che replay aahe. Te record shi kuthe julte, ani pahilyanda kuthe vegle hote, hech parinam. Playbacks te banavnaaryachya navane ubhe rahatat, ani jya record var te tapasle jatat to anchor chain aahe.",
+            "StegLearn — Lesson 3: Replay": "StegLearn — Paath 3: Punha Padtalni",
+            "Everything is computed on this device. Nothing is uploaded.": "Sagla ganana yach device var hote. Kahich upload hot nahi.",
+            "A finished record arrives from outside. This page trusts nothing in it. Replay means: recompute every link from the very start, using only the record's texts, and compare the recomputation against what the record claims — link by link, ending at the record's stated terminal anchor. The verdict is one word.": "Ek tayar record baherun yeto. He page tyatlya kashavarhi vishwas thevat nahi. Replay mhanje: fakt record che texts vaprun, pratyek link agadi survati pasun punha kadha, ani ti ganana record je sangto tyashi tulana kara — link mage link, shevti record chya sangitlelya terminal anchor paryant. Nikal fakt ekach shabdat yeto.",
+            "How a link is made": "Link kasa tayar hoto",
+            "Each entry's hash is the SHA-256 of the previous hash, a new line, and the entry's text. The chain starts from a first link of 64 zeros:": "Pratyek entry cha hash mhanje aadhichya hash cha, eka navi line cha, ani entry chya text cha SHA-256. Saakhli 64 shunyancha pahila link pasun suru hote:",
+            "So anyone holding the texts can rebuild every hash from the beginning, without asking the record to be honest about any of them.": "Tyamule jyanchyakade he texts aahet, te survati pasun pratyek hash punha banvu shaktat — record tya hash vishayi pramanik aahe ka, he vicharaychi garaj nahi.",
+            "The record format": "Record cha format",
+            "A record is plain text, in this shape:": "Record mhanje plain text, ya swarupat:",
+            "First line:": "Pahili line:",
+            "followed by the record's stated terminal hash — 64 hex characters.": "tyanantar record cha sangitlela terminal hash — 64 hex akshare.",
+            "Then one line per entry: the entry number, then": "Mag pratyek entry sathi ek line: entry number, mag",
+            ", then the entry's stated hash, then": ", mag entry cha sangitlela hash, mag",
+            ", then the entry's text.": ", mag entry cha text.",
+            "Spaces around the": "Separator",
+            "separators may vary and blank lines are ignored. If a line cannot be read, the page says so and stops. It never guesses.": "chya bhovtalche spaces vegvegle asu shakatat ani rikamya lines sodun dilya jatat. Ek line vachata ali nahi, tar page tase sangto ani thambto. Te kadhich andaj lavat nahi.",
+            "Load a record": "Record load kara",
+            "Or paste a record of your own, in the same format:": "Kinva tumcha swatacha record tyach format madhe paste kara:",
+            "Paste a record here": "Ithe record paste kara",
+            "Load pasted record": "Paste kelela record load kara",
+            "Replay": "Punha Padtalni",
+            "Replay recomputes every link from the genesis link of 64 zeros, using only the texts in the loaded record.": "Replay fakt load kelelya record madhle texts vaprun, 64 shunyancha genesis link pasun pratyek link punha kadhto.",
+            "Recomputed terminal hash": "Punha kadhlela terminal hash",
+            "Record's stated anchor": "Record cha sangitlela anchor",
+            "Record's stated hash": "Record cha sangitlela hash",
+            "Recomputed hash": "Punha kadhlela hash",
+            "The exercise": "Sarav",
+            "Load Record A and replay it. Take the verdict.": "Record A load kara ani replay kara. Nikal lihoon theva.",
+            "Load Record B and replay it. Take the verdict.": "Record B load kara ani replay kara. Nikal lihoon theva.",
+            "The two records look almost the same. Your replay, and nothing else, told them apart. No one had to be trusted for that.": "Donhi records jawaljawal sarkhech distat. Tumchya replay ne — ani fakt tyanach — te vegle sangitle. Tyasathi konavarhi vishwas thevava lagla nahi.",
+            "Two questions to answer in your own words:": "Don prashna, tumchya swatachya shabdat uttare dya:",
+            "What does a matching replay prove?": "Julnara replay kay siddha karto?",
+            "What does a matching replay": "Julnara replay kay siddha karat",
+            "NOT": "NAHI",
+            "prove?": "?",
+            "The first line could not be read. It must be \"anchor: \" followed by the terminal hash (64 hex characters). Nothing was replayed.": "Pahili line vachata ali nahi. Ti \"anchor: \" asavi lagte, tyanantar terminal hash (64 hex akshare) asava lagto. Kahich replay zale nahi.",
+            "The anchor on the first line is not 64 hex characters. Nothing was replayed.": "Pahilya line varcha anchor 64 hex akshare nahi. Kahich replay zale nahi.",
+            "The record is empty. Nothing was replayed.": "Record rikama aahe. Kahich replay zale nahi.",
+            "The record has an anchor but no entries. Nothing was replayed.": "Record madhe anchor aahe, pan ekahi entry nahi. Kahich replay zale nahi.",
+            "Copy failed — select the hash and copy it by hand.": "Copy zala nahi — hash nivdun hatane copy kara."
+          },
+          patterns: [
+            [/^Record (A|B) loaded — (\d+) (entry|entries)\. Press Replay\.$/, "Record $1 load zala — $2 $3. Punha Padtalni dabava."],
+            [/^Pasted record loaded — (\d+) (entry|entries)\. Press Replay\.$/, "Paste kelela record load zala — $1 $2. Punha Padtalni dabava."],
+            [/^First departure: Entry (\d+)$/, "Pahila farak: Entry $1"],
+            [/^(\d+) (entry|entries) replayed$/, "$1 $2 replay zale"],
+            [/^Entry (\d+): the stated hash is not 64 hex characters\. Nothing was replayed\.$/, "Entry $1: dilela hash 64 hex akshare nahi. Kahich replay zale nahi."],
+            [/^Entry (\d+) has no text\. Nothing was replayed\.$/, "Entry $1 madhe text nahi. Kahich replay zale nahi."],
+            [/^This line could not be read: "(.*)"\. Each entry line must be: entry number, " \| ", the entry's hash, " \| ", the entry's text\. Nothing was replayed\.$/, "Hi line vachata ali nahi: \"$1\". Pratyek entry line ashi asavi lagte: entry number, \" | \", entry cha hash, \" | \", entry cha text. Kahich replay zale nahi."],
+            [/^This line could not be read: "(.*)"\. It does not start with an entry number\. Nothing was replayed\.$/, "Hi line vachata ali nahi: \"$1\". Ti entry number ne suru hot nahi. Kahich replay zale nahi."]
+          ]
+        },
+        es: {
+          strings: {
+            "Watch the act performed": "Mira el acto realizado",
+            "This is a recorded performance of the act on this page, made for the camera on the StegLearn origin: Record A replayed to MATCH, then Record B replayed to its first departure. It is receipted on the StegLearn record.": "Esto es una grabación del acto de esta página, hecha ante la cámara en el origen de StegLearn: Record A reproducido hasta MATCH, y después Record B reproducido hasta su primera divergencia. Está asentado en el registro de StegLearn.",
+            "SHA-256 of the video file:": "SHA-256 del archivo de video:",
+            "Hash the video file with Lesson 1's page and compare. The file you watched is the file the record names, or it is not.": "Calcula el hash del archivo de video con la página de la Lección 1 y compáralo. El archivo que viste es el archivo que el registro nombra, o no lo es.",
+            "The experiment: point an LLM at this video and ask for its playback, segment by segment, with its comments. Its playback is a replay of a performance. Where it agrees with the record, and where it first departs, is the result. Playbacks stand attributed to the watcher who produced them, and the record they grade against is the anchor chain.": "El experimento: apunta un LLM a este video y pídele su reproducción, segmento a segmento, con sus comentarios. Su reproducción es un replay de una actuación. Dónde coincide con el registro, y dónde se aparta por primera vez, es el resultado. Las reproducciones quedan atribuidas al observador que las produjo, y el registro contra el que se evalúan es la cadena ancla.",
+            "StegLearn — Lesson 3: Replay": "StegLearn — Lección 3: Reproducción",
+            "Everything is computed on this device. Nothing is uploaded.": "Todo se calcula en este dispositivo. No se sube nada.",
+            "A finished record arrives from outside. This page trusts nothing in it. Replay means: recompute every link from the very start, using only the record's texts, and compare the recomputation against what the record claims — link by link, ending at the record's stated terminal anchor. The verdict is one word.": "Un registro terminado llega desde fuera. Esta página no confía en nada de lo que contiene. Reproducir significa: volver a calcular cada enlace desde el principio, usando solo los textos del registro, y comparar ese cálculo con lo que el registro afirma, enlace por enlace, hasta llegar al ancla terminal indicada en el registro. El veredicto es una sola palabra.",
+            "How a link is made": "Cómo se crea un enlace",
+            "Each entry's hash is the SHA-256 of the previous hash, a new line, and the entry's text. The chain starts from a first link of 64 zeros:": "El hash de cada entrada es el SHA-256 del hash anterior, un salto de línea y el texto de la entrada. La cadena empieza con un primer enlace de 64 ceros:",
+            "So anyone holding the texts can rebuild every hash from the beginning, without asking the record to be honest about any of them.": "Así, cualquiera que tenga los textos puede reconstruir cada hash desde el principio, sin tener que pedirle al registro que sea honesto con ninguno de ellos.",
+            "The record format": "El formato del registro",
+            "A record is plain text, in this shape:": "Un registro es texto plano, con esta forma:",
+            "First line:": "Primera línea:",
+            "followed by the record's stated terminal hash — 64 hex characters.": "seguida del hash terminal indicado en el registro: 64 caracteres hexadecimales.",
+            "Then one line per entry: the entry number, then": "Después, una línea por entrada: el número de la entrada, luego",
+            ", then the entry's stated hash, then": ", luego el hash indicado de la entrada, luego",
+            ", then the entry's text.": ", luego el texto de la entrada.",
+            "Spaces around the": "Los espacios alrededor de los",
+            "separators may vary and blank lines are ignored. If a line cannot be read, the page says so and stops. It never guesses.": "separadores pueden variar y las líneas en blanco se ignoran. Si una línea no se puede leer, la página lo dice y se detiene. Nunca adivina.",
+            "Load a record": "Cargar un registro",
+            "Or paste a record of your own, in the same format:": "O pega un registro tuyo, en el mismo formato:",
+            "Paste a record here": "Pega un registro aquí",
+            "Load pasted record": "Cargar el registro pegado",
+            "Replay": "Reproducir",
+            "Replay recomputes every link from the genesis link of 64 zeros, using only the texts in the loaded record.": "Reproducir vuelve a calcular cada enlace desde el enlace génesis de 64 ceros, usando solo los textos del registro cargado.",
+            "Recomputed terminal hash": "Hash terminal recalculado",
+            "Record's stated anchor": "Ancla indicada en el registro",
+            "Record's stated hash": "Hash indicado en el registro",
+            "Recomputed hash": "Hash recalculado",
+            "The exercise": "El ejercicio",
+            "Load Record A and replay it. Take the verdict.": "Carga Record A y reprodúcelo. Anota el veredicto.",
+            "Load Record B and replay it. Take the verdict.": "Carga Record B y reprodúcelo. Anota el veredicto.",
+            "The two records look almost the same. Your replay, and nothing else, told them apart. No one had to be trusted for that.": "Los dos registros se ven casi iguales. Tu reproducción, y nada más, los distinguió. No hizo falta confiar en nadie para eso.",
+            "Two questions to answer in your own words:": "Dos preguntas para responder con tus propias palabras:",
+            "What does a matching replay prove?": "¿Qué demuestra una reproducción que coincide?",
+            "What does a matching replay": "¿Qué es lo que una reproducción que coincide",
+            "NOT": "NO",
+            "prove?": "demuestra?",
+            "The first line could not be read. It must be \"anchor: \" followed by the terminal hash (64 hex characters). Nothing was replayed.": "No se pudo leer la primera línea. Debe ser \"anchor: \" seguida del hash terminal (64 caracteres hexadecimales). No se reprodujo nada.",
+            "The anchor on the first line is not 64 hex characters. Nothing was replayed.": "El ancla de la primera línea no tiene 64 caracteres hexadecimales. No se reprodujo nada.",
+            "The record is empty. Nothing was replayed.": "El registro está vacío. No se reprodujo nada.",
+            "The record has an anchor but no entries. Nothing was replayed.": "El registro tiene un ancla pero ninguna entrada. No se reprodujo nada.",
+            "Copy failed — select the hash and copy it by hand.": "La copia falló: selecciona el hash y cópialo a mano."
+          },
+          patterns: [
+            [/^Record (A|B) loaded — (\d+) (entry|entries)\. Press Replay\.$/, "Record $1 cargado — $2 $3. Pulsa Reproducir."],
+            [/^Pasted record loaded — (\d+) (entry|entries)\. Press Replay\.$/, "Registro pegado cargado — $1 $2. Pulsa Reproducir."],
+            [/^First departure: Entry (\d+)$/, "Primera diferencia: Entrada $1"],
+            [/^(\d+) (entry|entries) replayed$/, "$1 $2 reproducidas"],
+            [/^Entry (\d+): the stated hash is not 64 hex characters\. Nothing was replayed\.$/, "Entrada $1: el hash indicado no tiene 64 caracteres hexadecimales. No se reprodujo nada."],
+            [/^Entry (\d+) has no text\. Nothing was replayed\.$/, "Entrada $1 no tiene texto. No se reprodujo nada."],
+            [/^This line could not be read: "(.*)"\. Each entry line must be: entry number, " \| ", the entry's hash, " \| ", the entry's text\. Nothing was replayed\.$/, "Esta línea no se pudo leer: \"$1\". Cada línea de entrada debe ser: número de entrada, \" | \", el hash de la entrada, \" | \", el texto de la entrada. No se reprodujo nada."],
+            [/^This line could not be read: "(.*)"\. It does not start with an entry number\. Nothing was replayed\.$/, "Esta línea no se pudo leer: \"$1\". No empieza con un número de entrada. No se reprodujo nada."]
+          ]
+        },
+        fr: {
+          strings: {
+            "Watch the act performed": "Regarde l'acte accompli",
+            "This is a recorded performance of the act on this page, made for the camera on the StegLearn origin: Record A replayed to MATCH, then Record B replayed to its first departure. It is receipted on the StegLearn record.": "Ceci est un enregistrement de l'acte de cette page, accompli devant la caméra sur l'origine StegLearn : Record A rejoué jusqu'à MATCH, puis Record B rejoué jusqu'à sa première divergence. Il est consigné dans le registre StegLearn.",
+            "SHA-256 of the video file:": "SHA-256 du fichier vidéo :",
+            "Hash the video file with Lesson 1's page and compare. The file you watched is the file the record names, or it is not.": "Calcule le hash du fichier vidéo avec la page de la Leçon 1 et compare. Le fichier que tu as regardé est le fichier que le registre nomme, ou il ne l'est pas.",
+            "The experiment: point an LLM at this video and ask for its playback, segment by segment, with its comments. Its playback is a replay of a performance. Where it agrees with the record, and where it first departs, is the result. Playbacks stand attributed to the watcher who produced them, and the record they grade against is the anchor chain.": "L'expérience : pointe un LLM vers cette vidéo et demande-lui sa relecture, segment par segment, avec ses commentaires. Sa relecture est un replay d'une exécution. Là où elle s'accorde avec le registre, et là où elle s'en écarte pour la première fois, voilà le résultat. Les relectures restent attribuées à l'observateur qui les a produites, et le registre auquel elles se mesurent est la chaîne d'ancrage.",
+            "StegLearn — Lesson 3: Replay": "StegLearn — Leçon 3 : Rejeu",
+            "Everything is computed on this device. Nothing is uploaded.": "Tout est calculé sur cet appareil. Rien n'est envoyé.",
+            "A finished record arrives from outside. This page trusts nothing in it. Replay means: recompute every link from the very start, using only the record's texts, and compare the recomputation against what the record claims — link by link, ending at the record's stated terminal anchor. The verdict is one word.": "Un enregistrement terminé arrive de l'extérieur. Cette page ne fait confiance à rien de ce qu'il contient. Rejouer veut dire : recalculer chaque lien depuis le tout début, en utilisant uniquement les textes de l'enregistrement, et comparer ce recalcul à ce que l'enregistrement prétend — lien par lien, jusqu'à l'ancre terminale indiquée dans l'enregistrement. Le verdict tient en un seul mot.",
+            "How a link is made": "Comment un lien est fabriqué",
+            "Each entry's hash is the SHA-256 of the previous hash, a new line, and the entry's text. The chain starts from a first link of 64 zeros:": "Le hash de chaque entrée est le SHA-256 du hash précédent, d'un saut de ligne et du texte de l'entrée. La chaîne commence par un premier lien de 64 zéros :",
+            "So anyone holding the texts can rebuild every hash from the beginning, without asking the record to be honest about any of them.": "Ainsi, quiconque détient les textes peut reconstruire chaque hash depuis le début, sans avoir à demander à l'enregistrement d'être honnête sur l'un d'eux.",
+            "The record format": "Le format de l'enregistrement",
+            "A record is plain text, in this shape:": "Un enregistrement est du texte brut, sous cette forme :",
+            "First line:": "Première ligne :",
+            "followed by the record's stated terminal hash — 64 hex characters.": "suivie du hash terminal indiqué dans l'enregistrement — 64 caractères hexadécimaux.",
+            "Then one line per entry: the entry number, then": "Ensuite, une ligne par entrée : le numéro de l'entrée, puis",
+            ", then the entry's stated hash, then": ", puis le hash indiqué de l'entrée, puis",
+            ", then the entry's text.": ", puis le texte de l'entrée.",
+            "Spaces around the": "Les espaces autour des",
+            "separators may vary and blank lines are ignored. If a line cannot be read, the page says so and stops. It never guesses.": "séparateurs peuvent varier et les lignes vides sont ignorées. Si une ligne ne peut pas être lue, la page le dit et s'arrête. Elle ne devine jamais.",
+            "Load a record": "Charger un enregistrement",
+            "Or paste a record of your own, in the same format:": "Ou collez un enregistrement à vous, dans le même format :",
+            "Paste a record here": "Collez un enregistrement ici",
+            "Load pasted record": "Charger l'enregistrement collé",
+            "Replay": "Rejouer",
+            "Replay recomputes every link from the genesis link of 64 zeros, using only the texts in the loaded record.": "Rejouer recalcule chaque lien depuis le lien genèse de 64 zéros, en utilisant uniquement les textes de l'enregistrement chargé.",
+            "Recomputed terminal hash": "Hash terminal recalculé",
+            "Record's stated anchor": "Ancre indiquée dans l'enregistrement",
+            "Record's stated hash": "Hash indiqué dans l'enregistrement",
+            "Recomputed hash": "Hash recalculé",
+            "The exercise": "L'exercice",
+            "Load Record A and replay it. Take the verdict.": "Chargez Record A et rejouez-le. Notez le verdict.",
+            "Load Record B and replay it. Take the verdict.": "Chargez Record B et rejouez-le. Notez le verdict.",
+            "The two records look almost the same. Your replay, and nothing else, told them apart. No one had to be trusted for that.": "Les deux enregistrements se ressemblent presque. Votre rejeu, et rien d'autre, les a distingués. Il n'a fallu faire confiance à personne pour cela.",
+            "Two questions to answer in your own words:": "Deux questions auxquelles répondre avec vos propres mots :",
+            "What does a matching replay prove?": "Qu'est-ce qu'un rejeu qui correspond prouve ?",
+            "What does a matching replay": "Qu'est-ce qu'un rejeu qui correspond",
+            "NOT": "ne prouve",
+            "prove?": "PAS ?",
+            "The first line could not be read. It must be \"anchor: \" followed by the terminal hash (64 hex characters). Nothing was replayed.": "La première ligne n'a pas pu être lue. Elle doit être \"anchor: \" suivie du hash terminal (64 caractères hexadécimaux). Rien n'a été rejoué.",
+            "The anchor on the first line is not 64 hex characters. Nothing was replayed.": "L'ancre de la première ligne ne fait pas 64 caractères hexadécimaux. Rien n'a été rejoué.",
+            "The record is empty. Nothing was replayed.": "L'enregistrement est vide. Rien n'a été rejoué.",
+            "The record has an anchor but no entries. Nothing was replayed.": "L'enregistrement a une ancre mais aucune entrée. Rien n'a été rejoué.",
+            "Copy failed — select the hash and copy it by hand.": "La copie a échoué — sélectionnez le hash et copiez-le à la main."
+          },
+          patterns: [
+            [/^Record (A|B) loaded — (\d+) (entry|entries)\. Press Replay\.$/, "Record $1 chargé — $2 $3. Appuyez sur Rejouer."],
+            [/^Pasted record loaded — (\d+) (entry|entries)\. Press Replay\.$/, "Enregistrement collé chargé — $1 $2. Appuyez sur Rejouer."],
+            [/^First departure: Entry (\d+)$/, "Premier écart : Entrée $1"],
+            [/^(\d+) (entry|entries) replayed$/, "$1 $2 rejoués"],
+            [/^Entry (\d+): the stated hash is not 64 hex characters\. Nothing was replayed\.$/, "Entrée $1 : le hash indiqué ne fait pas 64 caractères hexadécimaux. Rien n'a été rejoué."],
+            [/^Entry (\d+) has no text\. Nothing was replayed\.$/, "L'entrée $1 n'a pas de texte. Rien n'a été rejoué."],
+            [/^This line could not be read: "(.*)"\. Each entry line must be: entry number, " \| ", the entry's hash, " \| ", the entry's text\. Nothing was replayed\.$/, "Cette ligne n'a pas pu être lue : \"$1\". Chaque ligne d'entrée doit être : numéro d'entrée, \" | \", le hash de l'entrée, \" | \", le texte de l'entrée. Rien n'a été rejoué."],
+            [/^This line could not be read: "(.*)"\. It does not start with an entry number\. Nothing was replayed\.$/, "Cette ligne n'a pas pu être lue : \"$1\". Elle ne commence pas par un numéro d'entrée. Rien n'a été rejoué."]
+          ]
+        },
+        it: {
+          strings: {
+            "Watch the act performed": "Guarda l'atto eseguito",
+            "This is a recorded performance of the act on this page, made for the camera on the StegLearn origin: Record A replayed to MATCH, then Record B replayed to its first departure. It is receipted on the StegLearn record.": "Questa è una registrazione dell'atto di questa pagina, eseguito davanti alla camera all'origine StegLearn: Record A riverificato fino a MATCH, poi Record B riverificato fino alla sua prima divergenza. È registrata nel registro di StegLearn.",
+            "SHA-256 of the video file:": "SHA-256 del file video:",
+            "Hash the video file with Lesson 1's page and compare. The file you watched is the file the record names, or it is not.": "Calcola l'hash del file video con la pagina della Lezione 1 e confrontalo. Il file che hai guardato è il file che il registro nomina, oppure non lo è.",
+            "The experiment: point an LLM at this video and ask for its playback, segment by segment, with its comments. Its playback is a replay of a performance. Where it agrees with the record, and where it first departs, is the result. Playbacks stand attributed to the watcher who produced them, and the record they grade against is the anchor chain.": "L'esperimento: punta un LLM a questo video e chiedigli la sua riproduzione, segmento per segmento, con i suoi commenti. La sua riproduzione è un replay di un'esecuzione. Dove concorda con il registro, e dove se ne allontana per la prima volta, è il risultato. Le riproduzioni restano attribuite all'osservatore che le ha prodotte, e il registro rispetto al quale si misurano è la catena di ancoraggio.",
+            "StegLearn — Lesson 3: Replay": "StegLearn — Lezione 3: Riproduzione",
+            "Everything is computed on this device. Nothing is uploaded.": "Tutto viene calcolato su questo dispositivo. Non viene caricato niente.",
+            "A finished record arrives from outside. This page trusts nothing in it. Replay means: recompute every link from the very start, using only the record's texts, and compare the recomputation against what the record claims — link by link, ending at the record's stated terminal anchor. The verdict is one word.": "Un record completo arriva dall'esterno. Questa pagina non si fida di niente di ciò che contiene. Riprodurre significa: ricalcolare ogni collegamento dall'inizio, usando solo i testi del record, e confrontare il ricalcolo con ciò che il record dichiara — collegamento per collegamento, fino all'ancora terminale dichiarata nel record. Il verdetto è una sola parola.",
+            "How a link is made": "Come viene creato un collegamento",
+            "Each entry's hash is the SHA-256 of the previous hash, a new line, and the entry's text. The chain starts from a first link of 64 zeros:": "L'hash di ogni voce è lo SHA-256 dell'hash precedente, di un a capo e del testo della voce. La catena inizia da un primo collegamento di 64 zeri:",
+            "So anyone holding the texts can rebuild every hash from the beginning, without asking the record to be honest about any of them.": "Così chiunque abbia i testi può ricostruire ogni hash dall'inizio, senza dover chiedere al record di essere onesto su nessuno di essi.",
+            "The record format": "Il formato del record",
+            "A record is plain text, in this shape:": "Un record è testo semplice, in questa forma:",
+            "First line:": "Prima riga:",
+            "followed by the record's stated terminal hash — 64 hex characters.": "seguita dall'hash terminale dichiarato nel record — 64 caratteri esadecimali.",
+            "Then one line per entry: the entry number, then": "Poi una riga per ogni voce: il numero della voce, poi",
+            ", then the entry's stated hash, then": ", poi l'hash dichiarato della voce, poi",
+            ", then the entry's text.": ", poi il testo della voce.",
+            "Spaces around the": "Gli spazi intorno ai",
+            "separators may vary and blank lines are ignored. If a line cannot be read, the page says so and stops. It never guesses.": "separatori possono variare e le righe vuote vengono ignorate. Se una riga non può essere letta, la pagina lo dice e si ferma. Non tira mai a indovinare.",
+            "Load a record": "Carica un record",
+            "Or paste a record of your own, in the same format:": "Oppure incolla un record tuo, nello stesso formato:",
+            "Paste a record here": "Incolla un record qui",
+            "Load pasted record": "Carica il record incollato",
+            "Replay": "Riproduci",
+            "Replay recomputes every link from the genesis link of 64 zeros, using only the texts in the loaded record.": "Riproduci ricalcola ogni collegamento dal collegamento genesi di 64 zeri, usando solo i testi del record caricato.",
+            "Recomputed terminal hash": "Hash terminale ricalcolato",
+            "Record's stated anchor": "Ancora dichiarata nel record",
+            "Record's stated hash": "Hash dichiarato nel record",
+            "Recomputed hash": "Hash ricalcolato",
+            "The exercise": "L'esercizio",
+            "Load Record A and replay it. Take the verdict.": "Carica Record A e riproducilo. Prendi nota del verdetto.",
+            "Load Record B and replay it. Take the verdict.": "Carica Record B e riproducilo. Prendi nota del verdetto.",
+            "The two records look almost the same. Your replay, and nothing else, told them apart. No one had to be trusted for that.": "I due record sembrano quasi uguali. La tua riproduzione, e nient'altro, li ha distinti. Non è stato necessario fidarsi di nessuno per questo.",
+            "Two questions to answer in your own words:": "Due domande a cui rispondere con parole tue:",
+            "What does a matching replay prove?": "Cosa dimostra una riproduzione che corrisponde?",
+            "What does a matching replay": "Cosa una riproduzione corrispondente",
+            "NOT": "NON",
+            "prove?": "dimostra?",
+            "The first line could not be read. It must be \"anchor: \" followed by the terminal hash (64 hex characters). Nothing was replayed.": "La prima riga non ha potuto essere letta. Deve essere \"anchor: \" seguita dall'hash terminale (64 caratteri esadecimali). Non è stato riprodotto niente.",
+            "The anchor on the first line is not 64 hex characters. Nothing was replayed.": "L'ancora sulla prima riga non è di 64 caratteri esadecimali. Non è stato riprodotto niente.",
+            "The record is empty. Nothing was replayed.": "Il record è vuoto. Non è stato riprodotto niente.",
+            "The record has an anchor but no entries. Nothing was replayed.": "Il record ha un'ancora ma nessuna voce. Non è stato riprodotto niente.",
+            "Copy failed — select the hash and copy it by hand.": "Copia non riuscita — seleziona l'hash e copialo a mano."
+          },
+          patterns: [
+            [/^Record (A|B) loaded — (\d+) (entry|entries)\. Press Replay\.$/, "Record $1 caricato — $2 $3. Premi Riproduci."],
+            [/^Pasted record loaded — (\d+) (entry|entries)\. Press Replay\.$/, "Record incollato caricato — $1 $2. Premi Riproduci."],
+            [/^First departure: Entry (\d+)$/, "Prima differenza: Voce $1"],
+            [/^(\d+) (entry|entries) replayed$/, "$1 $2 riprodotte"],
+            [/^Entry (\d+): the stated hash is not 64 hex characters\. Nothing was replayed\.$/, "Voce $1: l'hash dichiarato non è di 64 caratteri esadecimali. Non è stato riprodotto niente."],
+            [/^Entry (\d+) has no text\. Nothing was replayed\.$/, "La voce $1 non ha testo. Non è stato riprodotto niente."],
+            [/^This line could not be read: "(.*)"\. Each entry line must be: entry number, " \| ", the entry's hash, " \| ", the entry's text\. Nothing was replayed\.$/, "Questa riga non ha potuto essere letta: \"$1\". Ogni riga di voce deve essere: numero della voce, \" | \", l'hash della voce, \" | \", il testo della voce. Non è stato riprodotto niente."],
+            [/^This line could not be read: "(.*)"\. It does not start with an entry number\. Nothing was replayed\.$/, "Questa riga non ha potuto essere letta: \"$1\". Non inizia con un numero di voce. Non è stato riprodotto niente."]
+          ]
+        },
+        nl: {
+          strings: {
+            "Watch the act performed": "Bekijk de handeling uitgevoerd",
+            "This is a recorded performance of the act on this page, made for the camera on the StegLearn origin: Record A replayed to MATCH, then Record B replayed to its first departure. It is receipted on the StegLearn record.": "Dit is een opgenomen uitvoering van de handeling op deze pagina, voor de camera uitgevoerd op de StegLearn-oorsprong: Record A opnieuw afgespeeld tot MATCH, daarna Record B tot zijn eerste afwijking. Het is vastgelegd in het StegLearn-record.",
+            "SHA-256 of the video file:": "SHA-256 van het videobestand:",
+            "Hash the video file with Lesson 1's page and compare. The file you watched is the file the record names, or it is not.": "Bereken de hash van het videobestand met de pagina van Les 1 en vergelijk. Het bestand dat je bekeek is het bestand dat het record noemt, of het is het niet.",
+            "The experiment: point an LLM at this video and ask for its playback, segment by segment, with its comments. Its playback is a replay of a performance. Where it agrees with the record, and where it first departs, is the result. Playbacks stand attributed to the watcher who produced them, and the record they grade against is the anchor chain.": "Het experiment: richt een LLM op deze video en vraag om zijn weergave, segment voor segment, met zijn commentaar. Zijn weergave is een replay van een uitvoering. Waar die overeenkomt met het record, en waar die er voor het eerst van afwijkt, is het resultaat. Weergaven blijven toegeschreven aan de kijker die ze maakte, en het record waartegen ze worden beoordeeld is de ankerketen.",
+            "StegLearn — Lesson 3: Replay": "StegLearn — Les 3: Opnieuw afspelen",
+            "Everything is computed on this device. Nothing is uploaded.": "Alles wordt op dit apparaat berekend. Er wordt niets geüpload.",
+            "A finished record arrives from outside. This page trusts nothing in it. Replay means: recompute every link from the very start, using only the record's texts, and compare the recomputation against what the record claims — link by link, ending at the record's stated terminal anchor. The verdict is one word.": "Een afgerond record komt van buitenaf binnen. Deze pagina vertrouwt niets ervan. Opnieuw afspelen betekent: bereken elke schakel opnieuw vanaf het allereerste begin, met alleen de teksten uit het record, en vergelijk die herberekening met wat het record beweert — schakel voor schakel, tot aan het opgegeven eindanker van het record. Het oordeel is één woord.",
+            "How a link is made": "Hoe een schakel wordt gemaakt",
+            "Each entry's hash is the SHA-256 of the previous hash, a new line, and the entry's text. The chain starts from a first link of 64 zeros:": "De hash van elke invoer is de SHA-256 van de vorige hash, een nieuwe regel en de tekst van de invoer. De keten begint met een eerste schakel van 64 nullen:",
+            "So anyone holding the texts can rebuild every hash from the beginning, without asking the record to be honest about any of them.": "Dus iedereen die de teksten heeft, kan elke hash vanaf het begin opnieuw opbouwen, zonder het record te hoeven vragen om over ook maar één ervan eerlijk te zijn.",
+            "The record format": "Het formaat van het record",
+            "A record is plain text, in this shape:": "Een record is gewone tekst, in deze vorm:",
+            "First line:": "Eerste regel:",
+            "followed by the record's stated terminal hash — 64 hex characters.": "gevolgd door de opgegeven eindhash van het record — 64 hexadecimale tekens.",
+            "Then one line per entry: the entry number, then": "Daarna één regel per invoer: het invoernummer, dan",
+            ", then the entry's stated hash, then": ", dan de opgegeven hash van de invoer, dan",
+            ", then the entry's text.": ", dan de tekst van de invoer.",
+            "Spaces around the": "Spaties rond de",
+            "separators may vary and blank lines are ignored. If a line cannot be read, the page says so and stops. It never guesses.": "scheidingstekens kunnen verschillen en lege regels worden genegeerd. Als een regel niet gelezen kan worden, zegt de pagina dat en stopt. Ze raadt nooit.",
+            "Load a record": "Laad een record",
+            "Or paste a record of your own, in the same format:": "Of plak een eigen record, in hetzelfde formaat:",
+            "Paste a record here": "Plak hier een record",
+            "Load pasted record": "Geplakt record laden",
+            "Replay": "Opnieuw afspelen",
+            "Replay recomputes every link from the genesis link of 64 zeros, using only the texts in the loaded record.": "Opnieuw afspelen berekent elke schakel opnieuw vanaf de genesis-schakel van 64 nullen, met alleen de teksten in het geladen record.",
+            "Recomputed terminal hash": "Opnieuw berekende eindhash",
+            "Record's stated anchor": "Opgegeven anker van het record",
+            "Record's stated hash": "Opgegeven hash van het record",
+            "Recomputed hash": "Opnieuw berekende hash",
+            "The exercise": "De oefening",
+            "Load Record A and replay it. Take the verdict.": "Laad Record A en speel het opnieuw af. Noteer het oordeel.",
+            "Load Record B and replay it. Take the verdict.": "Laad Record B en speel het opnieuw af. Noteer het oordeel.",
+            "The two records look almost the same. Your replay, and nothing else, told them apart. No one had to be trusted for that.": "De twee records lijken bijna hetzelfde. Jouw herberekening, en niets anders, heeft ze uit elkaar gehouden. Daar hoefde niemand voor vertrouwd te worden.",
+            "Two questions to answer in your own words:": "Twee vragen om in je eigen woorden te beantwoorden:",
+            "What does a matching replay prove?": "Wat bewijst een overeenkomende herberekening?",
+            "What does a matching replay": "Wat bewijst een overeenkomende herberekening",
+            "NOT": "NIET",
+            "prove?": "?",
+            "The first line could not be read. It must be \"anchor: \" followed by the terminal hash (64 hex characters). Nothing was replayed.": "De eerste regel kon niet worden gelezen. Die moet \"anchor: \" zijn, gevolgd door de eindhash (64 hexadecimale tekens). Er is niets opnieuw afgespeeld.",
+            "The anchor on the first line is not 64 hex characters. Nothing was replayed.": "Het anker op de eerste regel is geen 64 hexadecimale tekens. Er is niets opnieuw afgespeeld.",
+            "The record is empty. Nothing was replayed.": "Het record is leeg. Er is niets opnieuw afgespeeld.",
+            "The record has an anchor but no entries. Nothing was replayed.": "Het record heeft een anker maar geen invoer. Er is niets opnieuw afgespeeld.",
+            "Copy failed — select the hash and copy it by hand.": "Kopiëren mislukt — selecteer de hash en kopieer hem met de hand."
+          },
+          patterns: [
+            [/^Record (A|B) loaded — (\d+) (entry|entries)\. Press Replay\.$/, "Record $1 geladen — $2 $3. Druk op Opnieuw afspelen."],
+            [/^Pasted record loaded — (\d+) (entry|entries)\. Press Replay\.$/, "Geplakt record geladen — $1 $2. Druk op Opnieuw afspelen."],
+            [/^First departure: Entry (\d+)$/, "Eerste afwijking: Invoer $1"],
+            [/^(\d+) (entry|entries) replayed$/, "$1 $2 opnieuw afgespeeld"],
+            [/^Entry (\d+): the stated hash is not 64 hex characters\. Nothing was replayed\.$/, "Invoer $1: de opgegeven hash is geen 64 hexadecimale tekens. Er is niets opnieuw afgespeeld."],
+            [/^Entry (\d+) has no text\. Nothing was replayed\.$/, "Invoer $1 heeft geen tekst. Er is niets opnieuw afgespeeld."],
+            [/^This line could not be read: "(.*)"\. Each entry line must be: entry number, " \| ", the entry's hash, " \| ", the entry's text\. Nothing was replayed\.$/, "Deze regel kon niet worden gelezen: \"$1\". Elke invoerregel moet zijn: invoernummer, \" | \", de hash van de invoer, \" | \", de tekst van de invoer. Er is niets opnieuw afgespeeld."],
+            [/^This line could not be read: "(.*)"\. It does not start with an entry number\. Nothing was replayed\.$/, "Deze regel kon niet worden gelezen: \"$1\". Die begint niet met een invoernummer. Er is niets opnieuw afgespeeld."]
+          ]
+        },
+        ja: {
+          strings: {
+            "Watch the act performed": "行為が実行される様子を見る",
+            "This is a recorded performance of the act on this page, made for the camera on the StegLearn origin: Record A replayed to MATCH, then Record B replayed to its first departure. It is receipted on the StegLearn record.": "これはこのページの行為を、StegLearnのオリジンでカメラの前で実行した記録です。Record AをMATCHまで再検証し、続いてRecord Bを最初の分岐まで再検証します。これはStegLearnの記録にreceiptedされています。",
+            "SHA-256 of the video file:": "動画ファイルのSHA-256：",
+            "Hash the video file with Lesson 1's page and compare. The file you watched is the file the record names, or it is not.": "レッスン1のページで動画ファイルのhashを計算し、比較してください。あなたが見たファイルは、記録が名指すファイルか、そうでないかのどちらかです。",
+            "The experiment: point an LLM at this video and ask for its playback, segment by segment, with its comments. Its playback is a replay of a performance. Where it agrees with the record, and where it first departs, is the result. Playbacks stand attributed to the watcher who produced them, and the record they grade against is the anchor chain.": "実験：LLMにこの動画を向け、区間ごとの再生とコメントを求めてください。その再生は、実行のreplayです。記録と一致する箇所、そして最初に離れる箇所が結果です。再生はそれを作った観察者のものとして帰属し、それらが照らされる記録はアンカーチェーンです。",
+            "StegLearn — Lesson 3: Replay": "StegLearn — レッスン3：リプレイ",
+            "Everything is computed on this device. Nothing is uploaded.": "すべてこの端末で計算します。何もアップロードしません。",
+            "A finished record arrives from outside. This page trusts nothing in it. Replay means: recompute every link from the very start, using only the record's texts, and compare the recomputation against what the record claims — link by link, ending at the record's stated terminal anchor. The verdict is one word.": "完成したレコードが外から届きます。このページは、その中の何も信用しません。リプレイとは、レコードのテキストだけを使って、すべてのリンクを最初から計算し直し、その結果をレコードの主張と比べることです。リンクを一つずつ、最後はレコードに書かれた終端アンカーまで比べます。判定は一言です。",
+            "How a link is made": "リンクの作り方",
+            "Each entry's hash is the SHA-256 of the previous hash, a new line, and the entry's text. The chain starts from a first link of 64 zeros:": "各エントリのハッシュは、前のハッシュ、改行、そのエントリのテキストを合わせたものの SHA-256 です。チェーンは、64 個の 0 からなる最初のリンクから始まります：",
+            "So anyone holding the texts can rebuild every hash from the beginning, without asking the record to be honest about any of them.": "だから、テキストを持っている人なら誰でも、レコードに正直さを求めることなく、すべてのハッシュを最初から作り直せます。",
+            "The record format": "レコードの形式",
+            "A record is plain text, in this shape:": "レコードはプレーンテキストで、この形です：",
+            "First line:": "1 行目：",
+            "followed by the record's stated terminal hash — 64 hex characters.": "の後に、レコードに書かれた終端ハッシュ（16 進数 64 文字）が続きます。",
+            "Then one line per entry: the entry number, then": "その後、エントリごとに 1 行：エントリ番号、次に",
+            ", then the entry's stated hash, then": "、次にエントリに書かれたハッシュ、次に",
+            ", then the entry's text.": "、次にエントリのテキスト。",
+            "Spaces around the": "区切り文字の前後の",
+            "separators may vary and blank lines are ignored. If a line cannot be read, the page says so and stops. It never guesses.": "スペースは変わってもよく、空行は無視されます。読めない行があれば、ページはそう言って止まります。推測は決してしません。",
+            "Load a record": "レコードを読み込む",
+            "Or paste a record of your own, in the same format:": "または、同じ形式で自分のレコードを貼り付けてください：",
+            "Paste a record here": "ここにレコードを貼り付け",
+            "Load pasted record": "貼り付けたレコードを読み込む",
+            "Replay": "リプレイ",
+            "Replay recomputes every link from the genesis link of 64 zeros, using only the texts in the loaded record.": "リプレイは、読み込んだレコードのテキストだけを使って、64 個の 0 のジェネシスリンクからすべてのリンクを計算し直します。",
+            "Recomputed terminal hash": "再計算した終端ハッシュ",
+            "Record's stated anchor": "レコードに書かれたアンカー",
+            "Record's stated hash": "レコードに書かれたハッシュ",
+            "Recomputed hash": "再計算したハッシュ",
+            "The exercise": "練習",
+            "Load Record A and replay it. Take the verdict.": "Record A を読み込んでリプレイしてください。判定を書き留めてください。",
+            "Load Record B and replay it. Take the verdict.": "Record B を読み込んでリプレイしてください。判定を書き留めてください。",
+            "The two records look almost the same. Your replay, and nothing else, told them apart. No one had to be trusted for that.": "2 つのレコードはほとんど同じに見えます。あなたのリプレイだけが、その 2 つを見分けました。そのために誰かを信用する必要はありませんでした。",
+            "Two questions to answer in your own words:": "自分の言葉で答える 2 つの質問：",
+            "What does a matching replay prove?": "一致するリプレイは何を証明しますか？",
+            "What does a matching replay": "一致するリプレイが",
+            "NOT": "証明しない",
+            "prove?": "のは何ですか？",
+            "The first line could not be read. It must be \"anchor: \" followed by the terminal hash (64 hex characters). Nothing was replayed.": "1 行目が読めませんでした。\"anchor: \" の後に終端ハッシュ（16 進数 64 文字）が続く形でなければなりません。何もリプレイされませんでした。",
+            "The anchor on the first line is not 64 hex characters. Nothing was replayed.": "1 行目のアンカーは 16 進数 64 文字ではありません。何もリプレイされませんでした。",
+            "The record is empty. Nothing was replayed.": "レコードが空です。何もリプレイされませんでした。",
+            "The record has an anchor but no entries. Nothing was replayed.": "レコードにはアンカーはありますが、エントリがありません。何もリプレイされませんでした。",
+            "Copy failed — select the hash and copy it by hand.": "コピーに失敗しました — ハッシュを選択して手でコピーしてください。"
+          },
+          patterns: [
+            [/^Record (A|B) loaded — (\d+) (entry|entries)\. Press Replay\.$/, "Record $1 を読み込みました — $2 $3。リプレイを押してください。"],
+            [/^Pasted record loaded — (\d+) (entry|entries)\. Press Replay\.$/, "貼り付けたレコードを読み込みました — $1 $2。リプレイを押してください。"],
+            [/^First departure: Entry (\d+)$/, "最初の相違：エントリ $1"],
+            [/^(\d+) (entry|entries) replayed$/, "$1 $2 をリプレイしました"],
+            [/^Entry (\d+): the stated hash is not 64 hex characters\. Nothing was replayed\.$/, "エントリ $1：書かれたハッシュは 16 進数 64 文字ではありません。何もリプレイされませんでした。"],
+            [/^Entry (\d+) has no text\. Nothing was replayed\.$/, "エントリ $1 にはテキストがありません。何もリプレイされませんでした。"],
+            [/^This line could not be read: "(.*)"\. Each entry line must be: entry number, " \| ", the entry's hash, " \| ", the entry's text\. Nothing was replayed\.$/, "この行は読めませんでした：\"$1\"。各エントリ行は、エントリ番号、\" | \"、エントリのハッシュ、\" | \"、エントリのテキスト、の形でなければなりません。何もリプレイされませんでした。"],
+            [/^This line could not be read: "(.*)"\. It does not start with an entry number\. Nothing was replayed\.$/, "この行は読めませんでした：\"$1\"。エントリ番号で始まっていません。何もリプレイされませんでした。"]
+          ]
+        }
+      };
+    </script>
+    <script src="/i18n.js?v=5"></script>
+  <script src="/kv-build.js?v=1"></script>
+</body>
+</html>

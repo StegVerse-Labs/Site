@@ -1,0 +1,378 @@
+{
+ "page": "unsupervised-learning",
+ "title": "Lesson 28: Unsupervised Learning",
+ "form": "lesson",
+ "series": "pay-as-you-go",
+ "phase": "Phase 2",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "Lesson 28: Unsupervised Learning",
+   "mr": "Dhada 28: Unsupervised Learning",
+   "es": "Lección 28: Aprendizaje no supervisado",
+   "fr": "Leçon 28 : Apprentissage non supervisé",
+   "it": "Lezione 28: Apprendimento non supervisionato",
+   "nl": "Les 28: Ongesuperviseerd leren",
+   "ja": "レッスン 28：教師なし学習"
+  },
+  {
+   "en": "This lesson stands in the StegLearn pay-as-you-go series. The reading and the practice on your own device are free. The workstation part stands behind the resource gate described on this page, under the series' boundary rule: as free as it can be up to the point where additional resources must be presented for the lesson. Its subject is unsupervised learning: clustering, dimensionality reduction, and anomaly detection. Its data is the full risk set, SHA-256 da8ca5ad44cd91db9934aa06a8c5249dab048aca96a819e581e5c0f934350835, all 150 rows, and its discipline is stated once and kept throughout: no fit in this lesson reads the flag. The label is read only after fitting, to grade what the structure found, which is the unsupervised analogue of Lesson 08's held-out discipline.",
+   "mr": "Ha dhada StegLearn chya pay-as-you-go series madhe ubha aahe. Vachan aani tumchya swatachya device varil practice mofat aahe. Workstation cha bhag ya page var varnan kelelya resource gate chya mage ubha aahe, series chya boundary rule khali: dhadyasathi additional resources present karave lagtil tya point parant shakya titke mofat. Tyacha vishay unsupervised learning aahe: clustering, dimensionality reduction, aani anomaly detection. Tyacha data sampurna risk set aahe, SHA-256 da8ca5ad44cd91db9934aa06a8c5249dab048aca96a819e581e5c0f934350835, saglya 150 rows, aani tyachi discipline ekda sangitleli aani sampurnapane thevleli aahe: ya dhadyatil ekahi fit flag vachat nahi. Label fakt fitting nantar vachle jate, structure ne kay shodhale te grade karnyasathi, je Lesson 08 chya held-out discipline che unsupervised analogue aahe.",
+   "es": "Esta lección está en la serie pay-as-you-go de StegLearn. La lectura y la práctica en tu propio dispositivo son gratuitas. La parte de la estación de trabajo está detrás de la puerta de recursos descrita en esta página, bajo la regla de límite de la serie: tan gratuita como pueda ser hasta el punto en que deban presentarse recursos adicionales para la lección. Su tema es el aprendizaje no supervisado: agrupamiento, reducción de dimensionalidad y detección de anomalías. Sus datos son el conjunto de riesgo completo, SHA-256 da8ca5ad44cd91db9934aa06a8c5249dab048aca96a819e581e5c0f934350835, las 150 filas, y su disciplina se declara una vez y se mantiene en todo momento: ningún ajuste en esta lección lee la bandera. La etiqueta se lee solo después del ajuste, para calificar lo que la estructura encontró, que es el análogo no supervisado de la disciplina de exclusión de la Lección 08.",
+   "fr": "Cette leçon se tient dans la série pay-as-you-go de StegLearn. La lecture et la pratique sur votre propre appareil sont gratuites. La partie station de travail se tient derrière la porte de ressources décrite sur cette page, sous la règle de limite de la série : aussi gratuite qu'elle puisse l'être jusqu'au point où des ressources supplémentaires doivent être présentées pour la leçon. Son sujet est l'apprentissage non supervisé : le regroupement, la réduction de dimensionnalité et la détection d'anomalies. Ses données sont l'ensemble de risque complet, SHA-256 da8ca5ad44cd91db9934aa06a8c5249dab048aca96a819e581e5c0f934350835, les 150 lignes, et sa discipline est énoncée une fois et gardée tout du long : aucun ajustement dans cette leçon ne lit le drapeau. L'étiquette n'est lue qu'après l'ajustement, pour noter ce que la structure a trouvé, ce qui est l'analogue non supervisé de la discipline de mise à l'écart de la Leçon 08.",
+   "it": "Questa lezione sta nella serie pay-as-you-go di StegLearn. La lettura e la pratica sul tuo dispositivo sono gratuite. La parte della stazione di lavoro sta dietro il gate delle risorse descritto in questa pagina, sotto la regola del limite della serie: gratuita per quanto possa esserlo fino al punto in cui devono essere presentate risorse aggiuntive per la lezione. Il suo argomento è l'apprendimento non supervisionato: clustering, riduzione della dimensionalità e rilevamento di anomalie. I suoi dati sono il risk set completo, SHA-256 da8ca5ad44cd91db9934aa06a8c5249dab048aca96a819e581e5c0f934350835, tutte le 150 righe, e la sua disciplina è dichiarata una volta e mantenuta per tutto: nessun fit in questa lezione legge la flag. L'etichetta viene letta solo dopo il fitting, per valutare ciò che la struttura ha trovato, che è l'analogo non supervisionato della disciplina held-out della Lezione 08.",
+   "nl": "Deze les staat in de pay-as-you-go-serie van StegLearn. Het lezen en het oefenen op je eigen apparaat zijn gratis. Het werkstationdeel staat achter de resourcegate die op deze pagina wordt beschreven, onder de grensregel van de serie: zo gratis als het kan zijn tot het punt waarop aanvullende resources voor de les moeten worden gepresenteerd. Haar onderwerp is ongesuperviseerd leren: clustering, dimensionaliteitsreductie en anomaliedetectie. Haar data is de volledige risk set, SHA-256 da8ca5ad44cd91db9934aa06a8c5249dab048aca96a819e581e5c0f934350835, alle 150 rijen, en haar discipline wordt één keer vermeld en overal behouden: geen fit in deze les leest de flag. Het label wordt pas na het fitten gelezen, om te graderen wat de structuur vond, wat het ongesuperviseerde analogon is van de held-out discipline van Les 08.",
+   "ja": "このレッスンは StegLearn の pay-as-you-go シリーズに立っています。閲覧と自分の端末での練習は無料です。ワークステーション部分はこのページに記載されたリソースゲートの背後に立ち、シリーズの境界ルールのもとにあります。すなわち、レッスンのために追加のリソースを提示しなければならない地点までは可能な限り無料です。その主題は教師なし学習、すなわちクラスタリング、次元削減、異常検知です。そのデータはリスクセット全体であり、SHA-256 da8ca5ad44cd91db9934aa06a8c5249dab048aca96a819e581e5c0f934350835、全 150 行です。そしてその規律は一度述べられ、全体を通して守られます。このレッスンのどの適合もフラグを読みません。ラベルは適合の後にのみ読まれ、構造が見つけたものを採点します。これはレッスン 08 のホールドアウト規律の教師なし版です。"
+  },
+  {
+   "en": "Structure without a label",
+   "mr": "Label shivay structure",
+   "es": "Estructura sin etiqueta",
+   "fr": "Structure sans étiquette",
+   "it": "Struttura senza etichetta",
+   "nl": "Structuur zonder label",
+   "ja": "ラベルなしの構造"
+  },
+  {
+   "en": "K-means with k = 3 over standardized (amount, distance), seeded at 11, converges in 7 iterations to clusters of 44, 27, and 79 rows, inertia 125.6440. Read after the fit, the clusters have characters: the 27-row cluster averages amount 399.75 and flags at 0.4074; the 79-row cluster averages amount 95.00 and flags at 0.1139; the 44-row cluster is the far-flung one, distance averaging 39.77 km. Principal component analysis on the raw scales of (amount, distance, prior) returns a first component of [0.9999, -0.0105, 0.0004] explaining 0.9903 of the variance: the amount axis, essentially alone, because amount's raw variance dwarfs the others'. That is a lesson inside the lesson: on unstandardized scales, PCA reports the units, not the importance. Anomaly scoring closes the set: distance from the record's centre in standard units over all four features names transaction 79 (distance 7.2744, amount 1269.09) the most anomalous row in the set, and four of the five most anomalous rows are flagged, read only after the scoring, against a base rate of 0.2133.",
+   "mr": "Standardized (amount, distance) var k = 3 sah K-means, 11 var seeded, 7 iterations madhe 44, 27, aani 79 rows chya clusters madhe converge hote, inertia 125.6440. Fit nantar vachle, clusters na characters aahet: 27-rows cha cluster sarasari amount 399.75 thevato aani 0.4074 var flag karato; 79-rows cha cluster sarasari amount 95.00 thevato aani 0.1139 var flag karato; 44-rows cha cluster durvar pasarlela aahe, distance sarasari 39.77 km. (amount, distance, prior) chya raw scales var principal component analysis pahila component [0.9999, -0.0105, 0.0004] parat karato jo variance chya 0.9903 spasht karato: amount axis, thodkyat ekta, kaaran amount cha raw variance dusryanchya peksha motha aahe. Ha dhadyachya aat ek dhada aahe: unstandardized scales var, PCA units report karate, mahatva nahi. Anomaly scoring set band karate: charahi features var standard units madhe record chya centre pasun che antar transaction 79 (distance 7.2744, amount 1269.09) la set madhil sarvat anomalous row mhanun naav dete, aani paach sarvat anomalous rows paiki char flagged aahet, fakt scoring nantar vachle, 0.2133 chya base rate viruddha.",
+   "es": "K-means con k = 3 sobre (amount, distance) estandarizados, con semilla 11, converge en 7 iteraciones a conglomerados de 44, 27 y 79 filas, inercia 125.6440. Leídos después del ajuste, los conglomerados tienen caracteres: el conglomerado de 27 filas promedia amount 399.75 y marca a 0.4074; el conglomerado de 79 filas promedia amount 95.00 y marca a 0.1139; el conglomerado de 44 filas es el disperso, con distance promediando 39.77 km. El análisis de componentes principales sobre las escalas brutas de (amount, distance, prior) devuelve un primer componente de [0.9999, -0.0105, 0.0004] que explica 0.9903 de la varianza: el eje amount, esencialmente solo, porque la varianza bruta de amount eclipsa a las demás. Esa es una lección dentro de la lección: en escalas no estandarizadas, PCA reporta las unidades, no la importancia. La puntuación de anomalías cierra el conjunto: la distancia desde el centro del registro en unidades estándar sobre las cuatro características nombra a la transacción 79 (distance 7.2744, amount 1269.09) la fila más anómala del conjunto, y cuatro de las cinco filas más anómalas están marcadas, leído solo después de la puntuación, contra una tasa base de 0.2133.",
+   "fr": "K-means avec k = 3 sur (amount, distance) standardisés, ensemencé à 11, converge en 7 itérations vers des groupes de 44, 27 et 79 lignes, inertie 125.6440. Lus après l'ajustement, les groupes ont des caractères : le groupe de 27 lignes a une moyenne d'amount de 399.75 et signale à 0.4074 ; le groupe de 79 lignes a une moyenne d'amount de 95.00 et signale à 0.1139 ; le groupe de 44 lignes est celui qui s'étend loin, distance en moyenne de 39.77 km. L'analyse en composantes principales sur les échelles brutes de (amount, distance, prior) renvoie une première composante de [0.9999, -0.0105, 0.0004] expliquant 0.9903 de la variance : l'axe amount, essentiellement seul, parce que la variance brute d'amount écrase celle des autres. C'est une leçon dans la leçon : sur des échelles non standardisées, la PCA rapporte les unités, pas l'importance. Le score d'anomalie ferme l'ensemble : la distance depuis le centre du registre en unités standard sur les quatre caractéristiques nomme la transaction 79 (distance 7.2744, amount 1269.09) la ligne la plus anomale de l'ensemble, et quatre des cinq lignes les plus anomales sont signalées, lu seulement après le score, contre un taux de base de 0.2133.",
+   "it": "K-means con k = 3 su (amount, distance) standardizzati, con seme 11, converge in 7 iterazioni a cluster di 44, 27 e 79 righe, inerzia 125.6440. Letti dopo il fit, i cluster hanno caratteri: il cluster di 27 righe ha amount medio 399.75 e segnala a 0.4074; il cluster di 79 righe ha amount medio 95.00 e segnala a 0.1139; il cluster di 44 righe è quello disperso, con distance media 39.77 km. L'analisi delle componenti principali sulle scale grezze di (amount, distance, prior) restituisce una prima componente di [0.9999, -0.0105, 0.0004] che spiega 0.9903 della varianza: l'asse amount, essenzialmente da solo, perché la varianza grezza di amount eclissa quella degli altri. Questa è una lezione dentro la lezione: su scale non standardizzate, la PCA riporta le unità, non l'importanza. Il punteggio di anomalia chiude il set: la distanza dal centro del registro in unità standard su tutte e quattro le caratteristiche nomina la transazione 79 (distance 7.2744, amount 1269.09) la riga più anomala del set, e quattro delle cinque righe più anomale sono segnalate, letto solo dopo il punteggio, contro un tasso base di 0.2133.",
+   "nl": "K-means met k = 3 over gestandaardiseerde (amount, distance), geseed op 11, convergeert in 7 iteraties naar clusters van 44, 27 en 79 rijen, inertia 125.6440. Na de fit gelezen hebben de clusters karakters: het cluster van 27 rijen heeft gemiddeld amount 399.75 en flagt op 0.4074; het cluster van 79 rijen heeft gemiddeld amount 95.00 en flagt op 0.1139; het cluster van 44 rijen is het ver uitgespreide, distance gemiddeld 39.77 km. Principal component analysis op de ruwe schalen van (amount, distance, prior) geeft een eerste component van [0.9999, -0.0105, 0.0004] die 0.9903 van de variantie verklaart: de amount-as, in wezen alleen, omdat de ruwe variantie van amount die van de anderen overschaduwt. Dat is een les in de les: op niet-gestandaardiseerde schalen rapporteert PCA de eenheden, niet het belang. Anomaliescoring sluit de set: afstand van het centrum van het record in standaardeenheden over alle vier de kenmerken noemt transactie 79 (distance 7.2744, amount 1269.09) de meest anomale rij in de set, en vier van de vijf meest anomale rijen zijn geflagd, pas na de scoring gelezen, tegen een basistarief van 0.2133.",
+   "ja": "標準化された (amount, distance) に対する k = 3 の K-means は、11 でシードされ、7 回の反復で 44、27、79 行のクラスタに収束し、慣性は 125.6440 です。適合の後に読むと、クラスタには性格があります。27 行のクラスタは amount の平均が 399.75 で、フラグ率は 0.4074 です。79 行のクラスタは amount の平均が 95.00 で、フラグ率は 0.1139 です。44 行のクラスタは遠くまで広がったもので、distance の平均は 39.77 km です。(amount, distance, prior) の生のスケールに対する主成分分析は、分散の 0.9903 を説明する第一成分 [0.9999, -0.0105, 0.0004] を返します。それは本質的に amount 軸だけです。amount の生の分散が他のものを圧倒しているからです。これはレッスンの中のレッスンです。標準化されていないスケールでは、PCA は重要性ではなく単位を報告します。異常スコアリングがセットを締めくくります。四つの特徴すべてに対する標準単位での記録の中心からの距離が、トランザクション 79 (distance 7.2744、amount 1269.09) をセットで最も異常な行と名指しし、最も異常な五行のうち四行がフラグ付きです。これはスコアリングの後にのみ読まれ、基準率 0.2133 と比較されます。"
+  },
+  {
+   "en": "StegArchitecture form | Traditional-runtime counterpart",
+   "mr": "StegArchitecture form | Traditional-runtime counterpart",
+   "es": "Forma StegArchitecture | Contraparte de runtime tradicional",
+   "fr": "Forme StegArchitecture | Contrepartie de runtime traditionnel",
+   "it": "Forma StegArchitecture | Controparte di runtime tradizionale",
+   "nl": "StegArchitecture-vorm | Tegenhanger in traditionele runtime",
+   "ja": "StegArchitecture の形式 | 従来型ランタイムの対応物"
+  },
+  {
+   "en": "A clustering as a derived partition of a named record, its seed and iteration count in the receipt | A k-means fit in a data stack, the same construction",
+   "mr": "Ek clustering, naav dilelya record cha ek derived partition mhanun, tyacha seed aani iteration count receipt madhe | Ek k-means fit ek data stack madhe, tech construction",
+   "es": "Un agrupamiento como una partición derivada de un registro nombrado, su semilla y su conteo de iteraciones en el recibo | Un ajuste de k-means en una pila de datos, la misma construcción",
+   "fr": "Un regroupement comme une partition dérivée d'un registre nommé, sa graine et son compte d'itérations dans le reçu | Un ajustement k-means dans une pile de données, la même construction",
+   "it": "Un clustering come partizione derivata di un registro nominato, il suo seme e il suo conteggio di iterazioni nella ricevuta | Un fit k-means in una pila di dati, la stessa costruzione",
+   "nl": "Een clustering als een afgeleide partitie van een benoemd record, haar seed en iteratieaantal in de receipt | Een k-meansfit in een datastack, dezelfde constructie",
+   "ja": "名前付き記録の導出された分割としてのクラスタリング。そのシードと反復回数がレシートの中にある | データスタックにおける k-means 適合、同じ構築"
+  },
+  {
+   "en": "A reduction whose components are stated as vectors over the record's own features | A PCA projection in a pipeline",
+   "mr": "Ek reduction jiche components record chya swatachya features varil vectors mhanun sangitlele aahet | Ek PCA projection ek pipeline madhe",
+   "es": "Una reducción cuyas componentes se declaran como vectores sobre las propias características del registro | Una proyección PCA en una canalización",
+   "fr": "Une réduction dont les composantes sont énoncées comme des vecteurs sur les caractéristiques propres du registre | Une projection PCA dans un pipeline",
+   "it": "Una riduzione le cui componenti sono dichiarate come vettori sulle caratteristiche proprie del registro | Una proiezione PCA in una pipeline",
+   "nl": "Een reductie waarvan de componenten worden vermeld als vectoren over de eigen kenmerken van het record | Een PCA-projectie in een pijplijn",
+   "ja": "その成分が記録自身の特徴量に対するベクトルとして述べられる削減 | パイプラインにおける PCA 射影"
+  },
+  {
+   "en": "An anomaly score as a distance from the record's centre, the centre and scales standing in the receipt | An outlier score from a monitoring system",
+   "mr": "Ek anomaly score, record chya centre pasun che ek antar mhanun, centre aani scales receipt madhe ubhe | Ek monitoring system madhun ek outlier score",
+   "es": "Una puntuación de anomalía como una distancia desde el centro del registro, el centro y las escalas constando en el recibo | Una puntuación de atípicos de un sistema de monitoreo",
+   "fr": "Un score d'anomalie comme une distance depuis le centre du registre, le centre et les échelles figurant dans le reçu | Un score d'aberration d'un système de surveillance",
+   "it": "Un punteggio di anomalia come distanza dal centro del registro, il centro e le scale stando nella ricevuta | Un punteggio di outlier da un sistema di monitoraggio",
+   "nl": "Een anomaliescore als een afstand van het centrum van het record, het centrum en de schalen staand in de receipt | Een uitbijterscore van een monitoringsysteem",
+   "ja": "記録の中心からの距離としての異常スコア。その中心とスケールはレシートに立っている | 監視システムからの外れ値スコア"
+  },
+  {
+   "en": "The true number of clusters: the record holds the rows and every k is a choice made over them; no entry settles which k the world used (ABSENT_NAMED) | No counterpart: model selection over k is heuristic in a runtime too; the absence is named here",
+   "mr": "Clusters chi khari sankhya: record rows dharato aani pratyek k tyanchya var keleli ek nivad aahe; ekahi entry tharvat nahi ki jagane konta k vaparla (ABSENT_NAMED) | Counterpart nahi: k varil model selection runtime madhehi heuristic aahe; anupasthiti ithe naav dileli aahe",
+   "es": "El verdadero número de conglomerados: el registro guarda las filas y cada k es una elección hecha sobre ellas; ninguna entrada resuelve qué k usó el mundo (ABSENT_NAMED) | Sin contraparte: la selección de modelo sobre k también es heurística en un runtime; la ausencia se nombra aquí",
+   "fr": "Le vrai nombre de groupes : le registre détient les lignes et chaque k est un choix fait sur elles ; aucune entrée ne règle quel k le monde a utilisé (ABSENT_NAMED) | Pas de contrepartie : la sélection de modèle sur k est heuristique dans un runtime aussi ; l'absence est nommée ici",
+   "it": "Il vero numero di cluster: il registro detiene le righe e ogni k è una scelta fatta su di esse; nessuna voce stabilisce quale k abbia usato il mondo (ABSENT_NAMED) | Nessuna controparte: la selezione del modello su k è euristica anche in un runtime; l'assenza è nominata qui",
+   "nl": "Het ware aantal clusters: het record bevat de rijen en elke k is een keuze die over hen wordt gemaakt; geen entry beslecht welke k de wereld gebruikte (ABSENT_NAMED) | Geen tegenhanger: modelselectie over k is ook in een runtime heuristisch; de afwezigheid wordt hier benoemd",
+   "ja": "クラスタの真の数：記録は行を保持し、すべての k はそれらに対してなされる選択です。世界がどの k を使ったかを決定するエントリはありません (ABSENT_NAMED) | 対応物なし：k に対するモデル選択はランタイムでもヒューリスティックです。ここでは不在が名指されています"
+  },
+  {
+   "en": "The pieces, in words",
+   "mr": "Tukde, shabdat",
+   "es": "Las piezas, en palabras",
+   "fr": "Les pièces, en mots",
+   "it": "I pezzi, a parole",
+   "nl": "De stukken, in woorden",
+   "ja": "各部分を、言葉で"
+  },
+  {
+   "en": "K-means alternates two acts: assign each row to its nearest centre, then move each centre to its rows' mean. Seven iterations sufficed here because the construction is deterministic once the seed fixes the starting centres; another seed can land in a different partition, which is why the seed stands in the receipt. Inertia, the total squared distance to the assigned centres, is the quantity the alternation monotonically reduces; it grades compactness, not correctness, there being no labels in the fit to be correct against.",
+   "mr": "K-means don acts alternate karate: pratyek row la tyachya sarvat javalchya centre la assign kara, mag pratyek centre la tyachya rows chya mean var halva. Saat iterations ithe pure jhalya kaaran seed ne suruvatiche centres fix kelyavar construction deterministic aste; dusra seed veglya partition madhe jau shakto, mhanunach seed receipt madhe ubha aahe. Inertia, assign kelelya centres parant che ekun varg antar, hi ti quantity aahe ji alternation monotonically kami karate; ti compactness grade karate, correctness nahi, kaaran fit madhe barobar asnyasathi labels ch nahit.",
+   "es": "K-means alterna dos actos: asignar cada fila a su centro más cercano, luego mover cada centro a la media de sus filas. Siete iteraciones bastaron aquí porque la construcción es determinista una vez que la semilla fija los centros iniciales; otra semilla puede aterrizar en una partición diferente, por lo que la semilla consta en el recibo. La inercia, la distancia cuadrada total a los centros asignados, es la cantidad que la alternancia reduce monótonamente; califica la compacidad, no la corrección, pues no hay etiquetas en el ajuste contra las que ser correcto.",
+   "fr": "K-means alterne deux actes : assigner chaque ligne à son centre le plus proche, puis déplacer chaque centre vers la moyenne de ses lignes. Sept itérations ont suffi ici parce que la construction est déterministe une fois que la graine fixe les centres de départ ; une autre graine peut atterrir dans une partition différente, c'est pourquoi la graine figure dans le reçu. L'inertie, la distance au carré totale aux centres assignés, est la quantité que l'alternance réduit de façon monotone ; elle note la compacité, pas l'exactitude, car il n'y a pas d'étiquettes dans l'ajustement contre lesquelles être exact.",
+   "it": "K-means alterna due atti: assegna ogni riga al suo centro più vicino, poi sposta ogni centro sulla media delle sue righe. Sette iterazioni sono bastate qui perché la costruzione è deterministica una volta che il seme fissa i centri iniziali; un altro seme può atterrare in una partizione diversa, ed è per questo che il seme sta nella ricevuta. L'inerzia, la distanza quadrata totale dai centri assegnati, è la quantità che l'alternanza riduce monotonicamente; valuta la compattezza, non la correttezza, non essendoci etichette nel fit contro cui essere corretti.",
+   "nl": "K-means wisselt twee handelingen af: wijs elke rij toe aan haar dichtstbijzijnde centrum, verplaats daarna elk centrum naar het gemiddelde van haar rijen. Zeven iteraties volstonden hier omdat de constructie deterministisch is zodra de seed de startcentra vastlegt; een andere seed kan in een andere partitie landen, daarom staat de seed in de receipt. Inertia, de totale gekwadrateerde afstand tot de toegewezen centra, is de hoeveelheid die de afwisseling monotoon vermindert; zij gradeert compactheid, niet correctheid, omdat er geen labels in de fit zijn om correct tegen te zijn.",
+   "ja": "K-means は二つの行為を交互に行います。各行を最も近い中心に割り当て、次に各中心をその行の平均へ移動させます。ここでは七回の反復で十分でした。シードが開始時の中心を固定すれば構築は決定的になるためです。別のシードでは異なる分割に行き着くことがあり、それがシードがレシートに立つ理由です。慣性、すなわち割り当てられた中心までの二乗距離の合計は、交互作用が単調に減少させる量です。それはコンパクトさを採点するものであり、正しさを採点するものではありません。適合の中には、正しさの基準となるラベルが存在しないからです。"
+  },
+  {
+   "en": "PCA is Lesson 19's linear algebra with an ordering: the covariance matrix's eigenvectors, ranked by eigenvalue, are the directions of decreasing variance. Power iteration finds the first by repeated multiplication, and the verification act checks it against NumPy's eigendecomposition: eigenvalue 24791.31, agreement exact at the printed precision. The standardization warning bears repeating as method: Lesson 24 standardized before fitting for a reason, and this lesson deliberately does not, so the failure mode stands receipted where students can see it.",
+   "mr": "PCA mhanje Lesson 19 che linear algebra ek ordering sah: covariance matrix che eigenvectors, eigenvalue ne kram lavlele, he kami honarya variance che directions aahet. Power iteration pahila varanvar multiplication ne shodhate, aani verification act tyala NumPy chya eigendecomposition viruddha tapasate: eigenvalue 24791.31, print kelelya precision var exact agreement. Standardization cha ishara method mhanun punha sangnyajoga aahe: Lesson 24 ne fitting purvi eka karanasathi standardize kele, aani ha dhada janun bujun karat nahi, mhanun failure mode receipted ubha rahato jithe vidyarthi te pahu shaktat.",
+   "es": "PCA es el álgebra lineal de la Lección 19 con un orden: los vectores propios de la matriz de covarianza, ordenados por valor propio, son las direcciones de varianza decreciente. La iteración de potencia encuentra el primero por multiplicación repetida, y el acto de verificación lo comprueba contra la descomposición propia de NumPy: valor propio 24791.31, acuerdo exacto a la precisión impresa. La advertencia de estandarización merece repetirse como método: la Lección 24 estandarizó antes del ajuste por una razón, y esta lección deliberadamente no lo hace, para que el modo de fallo conste con recibo donde los estudiantes puedan verlo.",
+   "fr": "La PCA est l'algèbre linéaire de la Leçon 19 avec un ordre : les vecteurs propres de la matrice de covariance, classés par valeur propre, sont les directions de variance décroissante. L'itération de puissance trouve le premier par multiplication répétée, et l'acte de vérification le contrôle contre la décomposition propre de NumPy : valeur propre 24791.31, accord exact à la précision imprimée. L'avertissement de standardisation mérite d'être répété comme méthode : la Leçon 24 a standardisé avant l'ajustement pour une raison, et cette leçon ne le fait délibérément pas, pour que le mode d'échec se tienne reçu là où les étudiants peuvent le voir.",
+   "it": "La PCA è l'algebra lineare della Lezione 19 con un ordinamento: gli autovettori della matrice di covarianza, ordinati per autovalore, sono le direzioni di varianza decrescente. L'iterazione di potenza trova il primo per moltiplicazione ripetuta, e l'atto di verifica lo controlla contro l'autodecomposizione di NumPy: autovalore 24791.31, accordo esatto alla precisione stampata. L'avvertimento sulla standardizzazione merita di essere ripetuto come metodo: la Lezione 24 ha standardizzato prima del fitting per una ragione, e questa lezione deliberatamente non lo fa, così il modo di fallimento sta con ricevuta dove gli studenti possono vederlo.",
+   "nl": "PCA is de lineaire algebra van Les 19 met een ordening: de eigenvectoren van de covariantiematrix, gerangschikt naar eigenwaarde, zijn de richtingen van afnemende variantie. Machtsiteratie vindt de eerste door herhaalde vermenigvuldiging, en de verificatiehandeling controleert haar tegen de eigendecompositie van NumPy: eigenwaarde 24791.31, overeenkomst exact op de afgedrukte precisie. De standaardisatiewaarschuwing is het waard als methode te worden herhaald: Les 24 standaardiseerde vóór het fitten om een reden, en deze les doet dat bewust niet, zodat de faalwijze gereceipt staat waar studenten haar kunnen zien.",
+   "ja": "PCA は、順序付けを伴うレッスン 19 の線形代数です。共分散行列の固有ベクトルを固有値で順位付けしたものが、分散の減少する方向です。べき乗反復は繰り返しの乗算によって最初のものを見つけ、検証の行為はそれを NumPy の固有分解と照合します。固有値 24791.31、印刷された精度で正確に一致します。標準化の警告は、方法として繰り返す価値があります。レッスン 24 は理由があって適合の前に標準化を行いましたが、このレッスンは意図的にそうしません。そのため、失敗の様式は、学生が見られる場所にレシート付きで立っています。"
+  },
+  {
+   "en": "Anomaly detection is the unsupervised task with the clearest StegArchitecture shape: the record's centre and spread are derived from the record, a row's distance from them is a determination about that row, and the determination is receipted with the centre it was measured from. Four of five is a good score on this set; the fifth, transaction 74, is a large, far transaction the generator did not flag, and the lesson names it rather than tidying it away.",
+   "mr": "Anomaly detection he sarvat spasht StegArchitecture aakar aslele unsupervised task aahe: record che centre aani spread record madhunach derive hotat, ekhadya row che tyanchya pasun che antar mhanje tya row baddal ek determination, aani determination jya centre pasun mojle gele tyasah receipt hote. Paach paiki char ha ya set var changla score aahe; pachva, transaction 74, ek motha, durcha transaction aahe jo generator ne flag kelela navhata, aani dhada tyala lapavun na thevta tyache naav sangato.",
+   "es": "La detección de anomalías es la tarea no supervisada con la forma StegArchitecture más clara: el centro y la dispersión del registro se derivan del registro, la distancia de una fila desde ellos es una determinación sobre esa fila, y la determinación recibe recibo con el centro desde el que se midió. Cuatro de cinco es una buena puntuación en este conjunto; la quinta, la transacción 74, es una transacción grande y lejana que el generador no marcó, y la lección la nombra en lugar de apartarla con orden.",
+   "fr": "La détection d'anomalies est la tâche non supervisée avec la forme StegArchitecture la plus claire : le centre et l'étalement du registre sont dérivés du registre, la distance d'une ligne depuis eux est une détermination sur cette ligne, et la détermination est reçue avec le centre depuis lequel elle a été mesurée. Quatre sur cinq est un bon score sur cet ensemble ; la cinquième, la transaction 74, est une grande transaction lointaine que le générateur n'a pas signalée, et la leçon la nomme plutôt que de la ranger.",
+   "it": "Il rilevamento di anomalie è il compito non supervisionato con la forma StegArchitecture più chiara: il centro e la dispersione del registro sono derivati dal registro, la distanza di una riga da essi è una determinazione su quella riga, e la determinazione viene ricevuta con il centro da cui è stata misurata. Quattro su cinque è un buon punteggio su questo set; la quinta, la transazione 74, è una transazione grande e lontana che il generatore non ha segnalato, e la lezione la nomina invece di metterla da parte in ordine.",
+   "nl": "Anomaliedetectie is de ongesuperviseerde taak met de duidelijkste StegArchitecture-vorm: het centrum en de spreiding van het record worden uit het record afgeleid, de afstand van een rij ervan is een bepaling over die rij, en de bepaling wordt gereceipt met het centrum waarvan zij werd gemeten. Vier van de vijf is een goede score op deze set; de vijfde, transactie 74, is een grote, verre transactie die de generator niet heeft geflagd, en de les noemt haar in plaats van haar netjes weg te stoppen.",
+   "ja": "異常検知は、最も明確な StegArchitecture の形を持つ教師なしタスクです。記録の中心と広がりは記録から導出され、行のそれらからの距離はその行についての決定であり、その決定は、それが測定された中心とともにレシートに記録されます。五件中四件はこのセットでは良いスコアです。五件目、トランザクション 74 は、生成器がフラグを付けなかった大きく遠いトランザクションであり、レッスンはそれを片付けるのではなく名指します。"
+  },
+  {
+   "en": "Practice on your own device",
+   "mr": "Tumchya swatachya device var practice",
+   "es": "Práctica en tu propio dispositivo",
+   "fr": "Pratique sur votre propre appareil",
+   "it": "Pratica sul tuo dispositivo",
+   "nl": "Oefening op je eigen apparaat",
+   "ja": "自分の端末で練習"
+  },
+  {
+   "en": "These five acts run on any machine you already hold. Nothing additional is presented, so under the series' boundary rule they are free.",
+   "mr": "He paach acts tumhi aadhich dharan kelelya konatyahi machine var chaltat. Kahich additional present kele jat nahi, mhanun series chya boundary rule khali te mofat aahet.",
+   "es": "Estos cinco actos se ejecutan en cualquier máquina que ya tengas. No se presenta nada adicional, así que bajo la regla de límite de la serie son gratuitos.",
+   "fr": "Ces cinq actes s'exécutent sur toute machine que vous détenez déjà. Rien de supplémentaire n'est présenté, donc sous la règle de limite de la série ils sont gratuits.",
+   "it": "Questi cinque atti si eseguono su qualsiasi macchina tu già possieda. Non viene presentato nulla di aggiuntivo, quindi sotto la regola del limite della serie sono gratuiti.",
+   "nl": "Deze vijf handelingen draaien op elke machine die je al bezit. Er wordt niets aanvullends gepresenteerd, dus onder de grensregel van de serie zijn ze gratis.",
+   "ja": "これら五つの行為は、あなたがすでに持っているどのマシン上でも実行できます。追加で提示されるものは何もないため、シリーズの境界ルールのもとで無料です。"
+  },
+  {
+   "en": "1. The clusters hold 44, 27, and 79 rows. Confirm they exhaust the set, and state what k-means did with the flag during fitting.",
+   "mr": "1. Clusters 44, 27, aani 79 rows dharatat. Te set sampavtat yachi khaatri kara, aani fitting darmyan k-means ne flag sobat kay kele te sanga.",
+   "es": "1. Los conglomerados contienen 44, 27 y 79 filas. Confirma que agotan el conjunto, y di qué hizo k-means con la bandera durante el ajuste.",
+   "fr": "1. Les groupes contiennent 44, 27 et 79 lignes. Confirmez qu'ils épuisent l'ensemble, et dites ce que k-means a fait du drapeau pendant l'ajustement.",
+   "it": "1. I cluster contengono 44, 27 e 79 righe. Conferma che esauriscono il set, e di' che cosa ha fatto k-means con la flag durante il fitting.",
+   "nl": "1. De clusters bevatten 44, 27 en 79 rijen. Bevestig dat ze de set uitputten, en vermeld wat k-means tijdens het fitten met de flag deed.",
+   "ja": "1. クラスタは 44、27、79 行を含みます。それらがセットを尽くすことを確認し、適合中に k-means がフラグに対して何をしたかを述べてください。"
+  },
+  {
+   "en": "2. The first principal component is [0.9999, -0.0105, 0.0004]. State which feature it is, in effect, and what property of the scales made it so.",
+   "mr": "2. Pahila principal component [0.9999, -0.0105, 0.0004] aahe. To paryayane konta feature aahe, aani scales chya kontya gunadharmane to tasa jhala te sanga.",
+   "es": "2. La primera componente principal es [0.9999, -0.0105, 0.0004]. Di qué característica es, en efecto, y qué propiedad de las escalas lo hizo así.",
+   "fr": "2. La première composante principale est [0.9999, -0.0105, 0.0004]. Dites quelle caractéristique elle est, en effet, et quelle propriété des échelles l'a rendue ainsi.",
+   "it": "2. La prima componente principale è [0.9999, -0.0105, 0.0004]. Di' quale caratteristica è, in effetti, e quale proprietà delle scale l'ha resa tale.",
+   "nl": "2. De eerste principale component is [0.9999, -0.0105, 0.0004]. Vermeld welk kenmerk zij in feite is, en welke eigenschap van de schalen haar zo maakte.",
+   "ja": "2. 第一主成分は [0.9999, -0.0105, 0.0004] です。それが実質的にどの特徴量であるか、そしてスケールのどの性質がそれをそうしたのかを述べてください。"
+  },
+  {
+   "en": "3. Variance explained by the first component is 0.9903. State the two quantities whose ratio that is.",
+   "mr": "3. Pahila component ne spasht kelela variance 0.9903 aahe. Te don konta quantities che ratio aahe te sanga.",
+   "es": "3. La varianza explicada por la primera componente es 0.9903. Di las dos cantidades cuya razón es esa.",
+   "fr": "3. La variance expliquée par la première composante est 0.9903. Énoncez les deux quantités dont c'est le rapport.",
+   "it": "3. La varianza spiegata dalla prima componente è 0.9903. Di' le due quantità di cui essa è il rapporto.",
+   "nl": "3. De door de eerste component verklaarde variantie is 0.9903. Vermeld de twee hoeveelheden waarvan dat de verhouding is.",
+   "ja": "3. 第一成分によって説明される分散は 0.9903 です。それがどの二つの量の比率であるかを述べてください。"
+  },
+  {
+   "en": "4. Four of the five most anomalous rows are flagged, against a base rate of 0.2133. State what the comparison is, and what it is not (it is not a precision; say why).",
+   "mr": "4. Paach sarvat anomalous rows paiki char flagged aahet, 0.2133 chya base rate viruddha. Tulana kay aahe, aani kay nahi (ti precision nahi; ka te sanga) te sanga.",
+   "es": "4. Cuatro de las cinco filas más anómalas están marcadas, contra una tasa base de 0.2133. Di cuál es la comparación, y qué no es (no es una precisión; di por qué).",
+   "fr": "4. Quatre des cinq lignes les plus anomales sont signalées, contre un taux de base de 0.2133. Dites ce qu'est la comparaison, et ce qu'elle n'est pas (ce n'est pas une précision ; dites pourquoi).",
+   "it": "4. Quattro delle cinque righe più anomale sono segnalate, contro un tasso base di 0.2133. Di' qual è il confronto, e che cosa non è (non è una precisione; di' perché).",
+   "nl": "4. Vier van de vijf meest anomale rijen zijn geflagd, tegen een basistarief van 0.2133. Vermeld wat de vergelijking is, en wat zij niet is (zij is geen precisie; zeg waarom).",
+   "ja": "4. 最も異常な五行のうち四行がフラグ付きであり、基準率 0.2133 と比較されます。比較とは何か、そしてそれが何でないか（それは適合率ではありません。その理由を述べてください）を述べてください。"
+  },
+  {
+   "en": "5. Inertia fell monotonically to 125.6440. State what inertia grades and what it cannot grade.",
+   "mr": "5. Inertia monotonically 125.6440 parant padla. Inertia kay grade karato aani kay grade karu shakat nahi te sanga.",
+   "es": "5. La inercia cayó monótonamente hasta 125.6440. Di qué califica la inercia y qué no puede calificar.",
+   "fr": "5. L'inertie est tombée de façon monotone jusqu'à 125.6440. Dites ce que l'inertie note et ce qu'elle ne peut pas noter.",
+   "it": "5. L'inerzia è caduta monotonicamente fino a 125.6440. Di' che cosa valuta l'inerzia e che cosa non può valutare.",
+   "nl": "5. Inertia viel monotoon tot 125.6440. Vermeld wat inertia gradeert en wat zij niet kan graderen.",
+   "ja": "5. 慣性は単調に 125.6440 まで下がりました。慣性が何を採点し、何を採点できないかを述べてください。"
+  },
+  {
+   "en": "The resource gate",
+   "mr": "Resource gate",
+   "es": "La puerta de recursos",
+   "fr": "La porte de ressources",
+   "it": "Il gate delle risorse",
+   "nl": "De resourcegate",
+   "ja": "リソースゲート"
+  },
+  {
+   "en": "Here the lesson changes kind. Everything above ran on a machine you already hold. The workstation part provisions a StegVM for your Node ID: an additional resource, presented for this lesson. Under the boundary rule, as free as it can be up to the point where additional resources must be presented for the lesson, the payment begins exactly here, at the act that provisions the workstation, and the stack it must cover stands on this face, derived, not stipulated.",
+   "mr": "Ithe dhadyacha prakar badalto. Varche sagle tumhi aadhich dharan kelelya machine var challe. Workstation cha bhag tumchya Node ID sathi ek StegVM provision karato: ek additional resource, ya dhadyasathi present kelela. Boundary rule khali, dhadyasathi additional resources present karave lagtil tya point parant shakya titke mofat, payment barobar ithech suru hote, jya act ne workstation provision hote tya act var, aani tyane cover karaycha stack ya face var ubha aahe, derived, stipulated nahi.",
+   "es": "Aquí la lección cambia de clase. Todo lo anterior se ejecutó en una máquina que ya tienes. La parte de la estación de trabajo aprovisiona una StegVM para tu Node ID: un recurso adicional, presentado para esta lección. Bajo la regla de límite, tan gratuita como pueda ser hasta el punto en que deban presentarse recursos adicionales para la lección, el pago comienza exactamente aquí, en el acto que aprovisiona la estación de trabajo, y la pila que debe cubrir está en esta cara, derivada, no estipulada.",
+   "fr": "Ici, la leçon change de nature. Tout ce qui précède s'est exécuté sur une machine que vous détenez déjà. La partie station de travail provisionne une StegVM pour votre Node ID : une ressource supplémentaire, présentée pour cette leçon. Sous la règle de limite, aussi gratuite qu'elle puisse l'être jusqu'au point où des ressources supplémentaires doivent être présentées pour la leçon, le paiement commence exactement ici, à l'acte qui provisionne la station de travail, et la pile qu'il doit couvrir se tient sur cette face, dérivée, non stipulée.",
+   "it": "Qui la lezione cambia genere. Tutto ciò che precede è stato eseguito su una macchina che già possiedi. La parte della stazione di lavoro provisiona una StegVM per il tuo Node ID: una risorsa aggiuntiva, presentata per questa lezione. Sotto la regola del limite, gratuita per quanto possa esserlo fino al punto in cui devono essere presentate risorse aggiuntive per la lezione, il pagamento inizia esattamente qui, all'atto che provisiona la stazione di lavoro, e la pila che deve coprire sta su questa faccia, derivata, non stipulata.",
+   "nl": "Hier verandert de les van soort. Alles hierboven draaide op een machine die je al bezit. Het werkstationdeel provisioneert een StegVM voor je Node ID: een aanvullende resource, gepresenteerd voor deze les. Onder de grensregel, zo gratis als het kan zijn tot het punt waarop aanvullende resources voor de les moeten worden gepresenteerd, begint de betaling precies hier, bij de handeling die het werkstation provisioneert, en de stapel die zij moet dekken staat op deze face, afgeleid, niet vastgelegd.",
+   "ja": "ここでレッスンの種類が変わります。上記のすべては、あなたがすでに持っているマシン上で実行されました。ワークステーション部分は、あなたの Node ID のために StegVM をプロビジョニングします。これは追加のリソースであり、このレッスンのために提示されます。境界ルールのもと、レッスンのために追加のリソースを提示しなければならない地点までは可能な限り無料であり、支払いはちょうどここ、ワークステーションをプロビジョニングする行為から始まります。そしてそれがカバーしなければならないスタックはこの面に立っており、導出されたものであって、規定されたものではありません。"
+  },
+  {
+   "en": "Receipted actions: the workstation part receipts fourteen crossings at the receipt rung of 0.0005 (spin-up, twelve acts, teardown) and one full evaluation at 0.015, the evaluation that folds the lesson's chain and grades its state entire: 14 x 0.0005 + 1 x 0.015 = 0.0220, in USDT on the 4LPH4 rail, mirrored in USDC on the 8374 router.",
+   "mr": "Receipted actions: workstation cha bhag receipt rung 0.0005 var chauda crossings receipt karato (spin-up, bara acts, teardown) aani 0.015 var ek full evaluation, ti evaluation ji dhadyachi chain fold karate aani tichya state la sampurna grade karate: 14 x 0.0005 + 1 x 0.015 = 0.0220, 4LPH4 rail var USDT madhe, 8374 router var USDC madhe mirrored.",
+   "es": "Acciones con recibo: la parte de la estación de trabajo da recibo de catorce cruces en el peldaño de recibo de 0.0005 (puesta en marcha, doce actos, desmontaje) y una evaluación completa a 0.015, la evaluación que pliega la cadena de la lección y califica su estado entero: 14 x 0.0005 + 1 x 0.015 = 0.0220, en USDT en el riel 4LPH4, reflejado en USDC en el enrutador 8374.",
+   "fr": "Actions reçues : la partie station de travail reçoit quatorze franchissements au barreau de reçu de 0.0005 (démarrage, douze actes, démontage) et une évaluation complète à 0.015, l'évaluation qui plie la chaîne de la leçon et note son état entier : 14 x 0.0005 + 1 x 0.015 = 0.0220, en USDT sur le rail 4LPH4, reflété en USDC sur le routeur 8374.",
+   "it": "Azioni con ricevuta: la parte della stazione di lavoro rilascia ricevuta per quattordici attraversamenti al gradino di ricevuta di 0.0005 (avvio, dodici atti, smontaggio) e una valutazione completa a 0.015, la valutazione che ripiega la catena della lezione e ne valuta lo stato intero: 14 x 0.0005 + 1 x 0.015 = 0.0220, in USDT sul binario 4LPH4, rispecchiato in USDC sul router 8374.",
+   "nl": "Acties met receipt: het werkstationdeel receipt veertien crossings aan de receipttrede van 0.0005 (opstarten, twaalf handelingen, afbraak) en één volledige evaluatie aan 0.015, de evaluatie die de keten van de les vouwt en haar staat in zijn geheel gradeert: 14 x 0.0005 + 1 x 0.015 = 0.0220, in USDT op de 4LPH4-rail, gespiegeld in USDC op de 8374-router.",
+   "ja": "レシート付きアクション：ワークステーション部分は、レシート段 0.0005 で十四回の crossing（スピンアップ、十二の行為、ティアダウン）にレシートを発行し、0.015 で一回の完全評価を行います。その評価はレッスンのチェーンを折りたたみ、その状態全体を採点します。14 x 0.0005 + 1 x 0.015 = 0.0220、4LPH4 レール上の USDT で、8374 ルーター上で USDC にミラーされます。"
+  },
+  {
+   "en": "Compute, measured, not priced from a table: on this host, spin-up with replay of the 14 receipts took between 0.146 and 0.172 seconds across three trials, and the full cycle (spin-up, the twelve acts, teardown) between 1.71 and 1.74 seconds (PHASE2__MEASUREMENTS.md, stegvm folder, this series). A production hosting measures the same quantities on its own substrate and derives its compute term from its reconciled payables pool, by the ledger's stated allocation rule.",
+   "mr": "Compute, mojlele, table varun kimmat dileli nahi: ya host var, 14 receipts chya replay sah spin-up teen trials madhe 0.146 aani 0.172 seconds chya darmyan lagla, aani sampurna cycle (spin-up, bara acts, teardown) 1.71 aani 1.74 seconds chya darmyan (PHASE2__MEASUREMENTS.md, stegvm folder, hi series). Production hosting tech praman tyachya swatachya substrate var mojate aani tyacha compute term tyachya reconciled payables pool madhun, ledger chya sangitlelya allocation rule ne, derive karate.",
+   "es": "Cómputo, medido, no tarifado desde una tabla: en este host, la puesta en marcha con reproducción de los 14 recibos tomó entre 0.146 y 0.172 segundos en tres ensayos, y el ciclo completo (puesta en marcha, los doce actos, desmontaje) entre 1.71 y 1.74 segundos (PHASE2__MEASUREMENTS.md, carpeta stegvm, esta serie). Un alojamiento de producción mide las mismas cantidades en su propio sustrato y deriva su término de cómputo desde su fondo de cuentas por pagar reconciliado, por la regla de asignación declarada del ledger.",
+   "fr": "Calcul, mesuré, non tarifé depuis une table : sur cet hôte, le démarrage avec rejeu des 14 reçus a pris entre 0.146 et 0.172 secondes sur trois essais, et le cycle complet (démarrage, les douze actes, démontage) entre 1.71 et 1.74 secondes (PHASE2__MEASUREMENTS.md, dossier stegvm, cette série). Un hébergement de production mesure les mêmes quantités sur son propre substrat et dérive son terme de calcul depuis son pool de dettes reconcilié, par la règle d'allocation énoncée du registre.",
+   "it": "Calcolo, misurato, non prezzato da una tabella: su questo host, l'avvio con riproduzione delle 14 ricevute ha richiesto tra 0.146 e 0.172 secondi in tre prove, e il ciclo completo (avvio, i dodici atti, smontaggio) tra 1.71 e 1.74 secondi (PHASE2__MEASUREMENTS.md, cartella stegvm, questa serie). Un hosting di produzione misura le stesse quantità sul proprio substrato e deriva il suo termine di calcolo dal suo pool di debiti riconciliato, con la regola di allocazione dichiarata del registro.",
+   "nl": "Rekenwerk, gemeten, niet geprijsd uit een tabel: op deze host duurde het opstarten met het opnieuw afspelen van de 14 receipts tussen 0.146 en 0.172 seconden over drie proeven, en de volledige cyclus (opstarten, de twaalf handelingen, afbraak) tussen 1.71 en 1.74 seconden (PHASE2__MEASUREMENTS.md, stegvm-map, deze serie). Een productiehosting meet dezelfde hoeveelheden op haar eigen substraat en leidt haar rekenterm af uit haar verzoende pool van te betalen posten, volgens de vermelde toewijzingsregel van het grootboek.",
+   "ja": "計算は測定されたものであり、表から価格付けされたものではありません。このホストでは、14 件のレシートの再生を伴うスピンアップは三回の試行で 0.146 秒から 0.172 秒の間かかり、完全なサイクル（スピンアップ、十二の行為、ティアダウン）は 1.71 秒から 1.74 秒の間かかりました (PHASE2__MEASUREMENTS.md、stegvm フォルダ、本シリーズ)。本番ホスティングは自らの基盤上で同じ量を測定し、その計算項を、台帳の述べられた配分ルールによって、調整済みの支払債務プールから導出します。"
+  },
+  {
+   "en": "Margin: MARGIN_TERM, a percentage of the derived stack, always collected, covering StegVerse LLC's payables. The percentage is the company's to state; it is not invented on this page. The price you are quoted at the gate is the derived stack with the margin term applied, and the derivation travels with the quote.",
+   "mr": "Margin: MARGIN_TERM, derived stack cha ek percentage, nehmi collect kelela, StegVerse LLC chya payables la cover karnara. Percentage sangane he company che aahe; te ya page var shodhun kadhlele nahi. Gate var tumhala dileli price mhanje margin term lavlela derived stack, aani derivation quote sobat pravas karate.",
+   "es": "Margen: MARGIN_TERM, un porcentaje de la pila derivada, cobrado siempre, que cubre las cuentas por pagar de StegVerse LLC. El porcentaje le corresponde declararlo a la compañía; no se inventa en esta página. El precio que se te cotiza en la puerta es la pila derivada con el término de margen aplicado, y la derivación viaja con la cotización.",
+   "fr": "Marge : MARGIN_TERM, un pourcentage de la pile dérivée, toujours collecté, couvrant les dettes de StegVerse LLC. Le pourcentage appartient à la société de le déclarer ; il n'est pas inventé sur cette page. Le prix qui vous est coté à la porte est la pile dérivée avec le terme de marge appliqué, et la dérivation voyage avec le devis.",
+   "it": "Margine: MARGIN_TERM, una percentuale della pila derivata, sempre riscosso, a copertura dei debiti di StegVerse LLC. La percentuale spetta alla società dichiararla; non è inventata in questa pagina. Il prezzo che ti viene quotato al gate è la pila derivata con il termine di margine applicato, e la derivazione viaggia con il preventivo.",
+   "nl": "Marge: MARGIN_TERM, een percentage van de afgeleide stapel, altijd geïnd, dat de te betalen posten van StegVerse LLC dekt. Het percentage is aan het bedrijf om te vermelden; het wordt niet op deze pagina verzonnen. De prijs die je aan de gate wordt opgegeven is de afgeleide stapel met de margeterm toegepast, en de afleiding reist mee met de offerte.",
+   "ja": "マージン：MARGIN_TERM、導出されたスタックのパーセンテージで、常に徴収され、StegVerse LLC の支払債務をカバーします。パーセンテージを述べるのは会社の役割であり、このページで発明されるものではありません。ゲートで提示される価格は、マージン項が適用された導出スタックであり、その導出は見積もりとともに移動します。"
+  },
+  {
+   "en": "The $0.50 validation act stands separate and optional, as everywhere in this series: a graded determination of the lesson's assessment, receipted against your Node ID, feeding the series' badges. It is not part of the gate stack.",
+   "mr": "$0.50 cha validation act vegla aani optional ubha aahe, ya series madhe sarvatra jasa aahe tasa: dhadyachya assessment cha ek graded determination, tumchya Node ID viruddha receipt kelela, series chya badges la puravatha karnara. To gate stack cha bhag nahi.",
+   "es": "El acto de validación de $0.50 está aparte y es opcional, como en todas partes de esta serie: una determinación calificada de la evaluación de la lección, con recibo contra tu Node ID, que alimenta las insignias de la serie. No forma parte de la pila de la puerta.",
+   "fr": "L'acte de validation de $0.50 se tient à part et en option, comme partout dans cette série : une détermination notée de l'évaluation de la leçon, reçue contre votre Node ID, alimentant les badges de la série. Il ne fait pas partie de la pile de la porte.",
+   "it": "L'atto di validazione da $0.50 sta a parte ed è facoltativo, come ovunque in questa serie: una determinazione con voto della valutazione della lezione, con ricevuta contro il tuo Node ID, che alimenta i badge della serie. Non fa parte della pila del gate.",
+   "nl": "De validatiehandeling van $0.50 staat apart en optioneel, zoals overal in deze serie: een gegradeerde bepaling van de beoordeling van de les, met receipt tegen je Node ID, die de badges van de serie voedt. Ze maakt geen deel uit van de gatestapel.",
+   "ja": "$0.50 のバリデーション行為は独立して任意であり、このシリーズの至る所でそうである通りです。レッスンのアセスメントに対する採点済みの決定であり、あなたの Node ID に対してレシートが発行され、シリーズのバッジに供給されます。それはゲートスタックの一部ではありません。"
+  },
+  {
+   "en": "The workstation: structure found without the label, receipted",
+   "mr": "Workstation: label shivay sapadleli structure, receipted",
+   "es": "La estación de trabajo: estructura encontrada sin la etiqueta, con recibo",
+   "fr": "La station de travail : structure trouvée sans l'étiquette, reçue",
+   "it": "La stazione di lavoro: struttura trovata senza l'etichetta, con ricevuta",
+   "nl": "Het werkstation: structuur gevonden zonder het label, gereceipt",
+   "ja": "ワークステーション：ラベルなしで見つけた構造をレシートに記録する"
+  },
+  {
+   "en": "The workstation is a StegVM: an ephemeral instance provisioned for your Node ID when the gate's crossing settles. Every act inside it is receipted into a hash chain under your Node ID. The instance is stateless; the record is the state. Spin a new instance up and it replays your receipts to the last available receipt and materializes the same folded state; teardown destroys the instance and loses nothing, because nothing lived only in the instance. The twelve acts:",
+   "mr": "Workstation mhanje ek StegVM: gate cha crossing settle jhalyavar tumchya Node ID sathi provision kelela ek ephemeral instance. Tyachya aatil pratyek act tumchya Node ID khali ek hash chain madhe receipt hoto. Instance stateless aahe; record hech state aahe. Navin instance spin up kara aani to tumchya receipts na shevatchya uplabdha receipt parant replay karato aani tech folded state materialize karato; teardown instance nasht karate aani kahich gamavat nahi, kaaran kahich fakt instance madhe jagle navhate. Bara acts:",
+   "es": "La estación de trabajo es una StegVM: una instancia efímera aprovisionada para tu Node ID cuando el cruce de la puerta se liquida. Cada acto dentro de ella recibe recibo en una cadena de hash bajo tu Node ID. La instancia no tiene estado; el registro es el estado. Pon en marcha una instancia nueva y reproduce tus recibos hasta el último recibo disponible y materializa el mismo estado plegado; el desmontaje destruye la instancia y no pierde nada, porque nada vivía solo en la instancia. Los doce actos:",
+   "fr": "La station de travail est une StegVM : une instance éphémère provisionnée pour votre Node ID lorsque le franchissement de la porte se règle. Chaque acte en son sein est reçu dans une chaîne de hash sous votre Node ID. L'instance est sans état ; le registre est l'état. Lancez une nouvelle instance et elle rejoue vos reçus jusqu'au dernier reçu disponible et matérialise le même état plié ; le démontage détruit l'instance et ne perd rien, car rien ne vivait uniquement dans l'instance. Les douze actes :",
+   "it": "La stazione di lavoro è una StegVM: un'istanza effimera provisionata per il tuo Node ID quando l'attraversamento del gate si liquida. Ogni atto al suo interno viene ricevuto in una catena di hash sotto il tuo Node ID. L'istanza è senza stato; il registro è lo stato. Avvia una nuova istanza e riproduce le tue ricevute fino all'ultima ricevuta disponibile e materializza lo stesso stato ripiegato; lo smontaggio distrugge l'istanza e non perde nulla, perché nulla viveva solo nell'istanza. I dodici atti:",
+   "nl": "Het werkstation is een StegVM: een efemere instantie die voor je Node ID wordt geprovisioneerd wanneer de crossing van de gate wordt vereffend. Elke handeling erin wordt gereceipt in een hashketen onder je Node ID. De instantie is stateless; het record is de staat. Start een nieuwe instantie op en zij speelt je receipts opnieuw af tot de laatste beschikbare receipt en materialiseert dezelfde gevouwen staat; afbraak vernietigt de instantie en verliest niets, omdat niets alleen in de instantie leefde. De twaalf handelingen:",
+   "ja": "ワークステーションは StegVM です。ゲートの crossing が決済されると、あなたの Node ID のためにプロビジョニングされる一時的なインスタンスです。その内部のすべての行為は、あなたの Node ID のもとでハッシュチェーンにレシートが発行されます。インスタンスはステートレスであり、記録こそが状態です。新しいインスタンスをスピンアップすると、最後に利用可能なレシートまであなたのレシートを再生し、同じ折りたたまれた状態を具体化します。ティアダウンはインスタンスを破壊しますが、何も失われません。何もインスタンスの中だけで生きていたわけではないからです。十二の行為："
+  },
+  {
+   "en": "1. Write the generator, loader, and model code into the instance.\n2. Generate the set inside the instance and name it: SHA-256 da8ca5ad44cd91db9934aa06a8c5249dab048aca96a819e581e5c0f934350835.\n3. Write cluster.py: k-means at k = 3, seed 11, the label read only after the fit.\n4. Run it: sizes 44, 27, 79; inertia 125.6440; flag rates read after.\n5. Write pca.py: the covariance and the first component by power iteration.\n6. Run it: component [0.9999, -0.0105, 0.0004], variance explained 0.9903.\n7. Write anomaly.py: the distance scores and the five most anomalous rows.\n8. Run it: transaction 79 first at 7.2744; four of the five flagged, read after scoring.\n9. Write verify.py: the eigendecomposition and the clustering recomputed under NumPy.\n10. Run it: eigenvalue 24791.31, cluster sizes agreeing, printed.\n11. Write the lesson's card, unsupervised-card.json, and run it.\n12. Hash the state entire.",
+   "mr": "1. Generator, loader, aani model code instance madhe liha.\n2. Set instance chya aat generate kara aani tyala naav dya: SHA-256 da8ca5ad44cd91db9934aa06a8c5249dab048aca96a819e581e5c0f934350835.\n3. cluster.py liha: k = 3 var k-means, seed 11, label fakt fit nantar vachle.\n4. Te chalva: sizes 44, 27, 79; inertia 125.6440; flag rates nantar vachle.\n5. pca.py liha: covariance aani power iteration ne pahila component.\n6. Te chalva: component [0.9999, -0.0105, 0.0004], variance explained 0.9903.\n7. anomaly.py liha: distance scores aani paach sarvat anomalous rows.\n8. Te chalva: transaction 79 pahila 7.2744 var; paach paiki char flagged, scoring nantar vachle.\n9. verify.py liha: eigendecomposition aani clustering NumPy khali punha calculate kelele.\n10. Te chalva: eigenvalue 24791.31, cluster sizes julatat, print kelele.\n11. Dhadyache card, unsupervised-card.json, liha aani chalva.\n12. State sampurna hash kara.",
+   "es": "1. Escribe el generador, el cargador y el código del modelo en la instancia.\n2. Genera el conjunto dentro de la instancia y nómbralo: SHA-256 da8ca5ad44cd91db9934aa06a8c5249dab048aca96a819e581e5c0f934350835.\n3. Escribe cluster.py: k-means en k = 3, semilla 11, la etiqueta leída solo después del ajuste.\n4. Ejecútalo: tamaños 44, 27, 79; inercia 125.6440; tasas de marca leídas después.\n5. Escribe pca.py: la covarianza y la primera componente por iteración de potencia.\n6. Ejecútalo: componente [0.9999, -0.0105, 0.0004], varianza explicada 0.9903.\n7. Escribe anomaly.py: las puntuaciones de distancia y las cinco filas más anómalas.\n8. Ejecútalo: transacción 79 primero en 7.2744; cuatro de las cinco marcadas, leído después de la puntuación.\n9. Escribe verify.py: la descomposición propia y el agrupamiento recalculados bajo NumPy.\n10. Ejecútalo: valor propio 24791.31, tamaños de conglomerado en acuerdo, impreso.\n11. Escribe la tarjeta de la lección, unsupervised-card.json, y ejecútala.\n12. Haz hash del estado entero.",
+   "fr": "1. Écrivez le générateur, le chargeur et le code du modèle dans l'instance.\n2. Générez l'ensemble à l'intérieur de l'instance et nommez-le : SHA-256 da8ca5ad44cd91db9934aa06a8c5249dab048aca96a819e581e5c0f934350835.\n3. Écrivez cluster.py : k-means à k = 3, graine 11, l'étiquette lue seulement après l'ajustement.\n4. Exécutez-le : tailles 44, 27, 79 ; inertie 125.6440 ; taux de drapeau lus après.\n5. Écrivez pca.py : la covariance et la première composante par itération de puissance.\n6. Exécutez-le : composante [0.9999, -0.0105, 0.0004], variance expliquée 0.9903.\n7. Écrivez anomaly.py : les scores de distance et les cinq lignes les plus anomales.\n8. Exécutez-le : transaction 79 première à 7.2744 ; quatre des cinq signalées, lu après le score.\n9. Écrivez verify.py : la décomposition propre et le regroupement recalculés sous NumPy.\n10. Exécutez-le : valeur propre 24791.31, tailles de groupes en accord, imprimé.\n11. Écrivez la carte de la leçon, unsupervised-card.json, et exécutez-la.\n12. Hashez l'état entier.",
+   "it": "1. Scrivi il generatore, il loader e il codice del modello nell'istanza.\n2. Genera il set dentro l'istanza e dagli un nome: SHA-256 da8ca5ad44cd91db9934aa06a8c5249dab048aca96a819e581e5c0f934350835.\n3. Scrivi cluster.py: k-means a k = 3, seme 11, l'etichetta letta solo dopo il fit.\n4. Eseguilo: dimensioni 44, 27, 79; inerzia 125.6440; tassi di flag letti dopo.\n5. Scrivi pca.py: la covarianza e la prima componente per iterazione di potenza.\n6. Eseguilo: componente [0.9999, -0.0105, 0.0004], varianza spiegata 0.9903.\n7. Scrivi anomaly.py: i punteggi di distanza e le cinque righe più anomale.\n8. Eseguilo: transazione 79 prima a 7.2744; quattro delle cinque segnalate, letto dopo il punteggio.\n9. Scrivi verify.py: l'autodecomposizione e il clustering ricalcolati sotto NumPy.\n10. Eseguilo: autovalore 24791.31, dimensioni dei cluster in accordo, stampato.\n11. Scrivi la scheda della lezione, unsupervised-card.json, ed eseguila.\n12. Esegui l'hash dello stato intero.",
+   "nl": "1. Schrijf de generator, de loader en de modelcode in de instantie.\n2. Genereer de set in de instantie en noem haar: SHA-256 da8ca5ad44cd91db9934aa06a8c5249dab048aca96a819e581e5c0f934350835.\n3. Schrijf cluster.py: k-means bij k = 3, seed 11, het label pas na de fit gelezen.\n4. Voer het uit: groottes 44, 27, 79; inertia 125.6440; flagpercentages daarna gelezen.\n5. Schrijf pca.py: de covariantie en de eerste component door machtsiteratie.\n6. Voer het uit: component [0.9999, -0.0105, 0.0004], verklaarde variantie 0.9903.\n7. Schrijf anomaly.py: de afstandsscores en de vijf meest anomale rijen.\n8. Voer het uit: transactie 79 eerst bij 7.2744; vier van de vijf geflagd, na scoring gelezen.\n9. Schrijf verify.py: de eigendecompositie en de clustering herberekend onder NumPy.\n10. Voer het uit: eigenwaarde 24791.31, clustergroottes in overeenstemming, afgedrukt.\n11. Schrijf de kaart van de les, unsupervised-card.json, en voer haar uit.\n12. Hash de staat in zijn geheel.",
+   "ja": "1. 生成器、ローダー、モデルコードをインスタンスに書き込んでください。\n2. インスタンス内でセットを生成し、名前を付けてください：SHA-256 da8ca5ad44cd91db9934aa06a8c5249dab048aca96a819e581e5c0f934350835。\n3. cluster.py を書いてください：k = 3 の k-means、シード 11、ラベルは適合の後にのみ読む。\n4. それを実行してください：サイズ 44、27、79;慣性 125.6440;フラグ率は後に読む。\n5. pca.py を書いてください：共分散とべき乗反復による第一成分。\n6. それを実行してください：成分 [0.9999, -0.0105, 0.0004]、説明される分散 0.9903。\n7. anomaly.py を書いてください：距離スコアと最も異常な五行。\n8. それを実行してください：トランザクション 79 が 7.2744 で最初;五行のうち四行がフラグ付き、スコアリングの後に読む。\n9. verify.py を書いてください：NumPy のもとで再計算した固有分解とクラスタリング。\n10. それを実行してください：固有値 24791.31、クラスタサイズが一致、印刷。\n11. レッスンのカード unsupervised-card.json を書いて実行してください。\n12. 状態全体をハッシュしてください。"
+  },
+  {
+   "en": "On completion the instance holds the three scripts, the verification, and the card. Your chain stands at 14 receipts, and the folded state is the lab's manifest.",
+   "mr": "Purna jhalyavar instance madhe teen scripts, verification, aani card astate. Tumchi chain 14 receipts var ubhi aahe, aani folded state mhanje lab cha manifest.",
+   "es": "Al completarse, la instancia contiene los tres scripts, la verificación y la tarjeta. Tu cadena está en 14 recibos, y el estado plegado es el manifiesto del laboratorio.",
+   "fr": "À l'achèvement, l'instance contient les trois scripts, la vérification et la carte. Votre chaîne se tient à 14 reçus, et l'état plié est le manifeste du laboratoire.",
+   "it": "Al completamento l'istanza contiene i tre script, la verifica e la scheda. La tua catena sta a 14 ricevute, e lo stato ripiegato è il manifesto del laboratorio.",
+   "nl": "Bij voltooiing bevat de instantie de drie scripts, de verificatie en de kaart. Je keten staat op 14 receipts, en de gevouwen staat is het manifest van het lab.",
+   "ja": "完了時、インスタンスには三つのスクリプト、検証、カードが含まれます。あなたのチェーンは 14 件のレシートに立ち、折りたたまれた状態がラボのマニフェストです。"
+  },
+  {
+   "en": "What this lesson proves, and what it does not prove",
+   "mr": "Ha dhada kay siddha karato, aani kay siddha karat nahi",
+   "es": "Lo que esta lección prueba, y lo que no prueba",
+   "fr": "Ce que cette leçon prouve, et ce qu'elle ne prouve pas",
+   "it": "Ciò che questa lezione dimostra, e ciò che non dimostra",
+   "nl": "Wat deze les bewijst, en wat ze niet bewijst",
+   "ja": "このレッスンが証明すること、そして証明しないこと"
+  },
+  {
+   "en": "It proves that the stated constructions, at their stated seeds, partition and score the hash-bound rows as printed, with PCA and the clustering reproduced under NumPy, and that the label played no part in any fit, which the scripts' order receipts.",
+   "mr": "Te siddha karate ki sangitleli constructions, tyanchya sangitlelya seeds var, hash-bound rows na print kelya pramane partition aani score karatat, PCA aani clustering NumPy khali punha tayar kelele asatana, aani label ne konatyahi fit madhe bhag ghetala nahi, je scripts cha kram receipt karato.",
+   "es": "Prueba que las construcciones declaradas, con sus semillas declaradas, dividen y puntúan las filas ligadas por hash como está impreso, con PCA y el agrupamiento reproducidos bajo NumPy, y que la etiqueta no tomó parte en ningún ajuste, lo cual el orden de los scripts da por recibo.",
+   "fr": "Elle prouve que les constructions énoncées, à leurs graines énoncées, partitionnent et notent les lignes liées par hash comme imprimé, la PCA et le regroupement étant reproduits sous NumPy, et que l'étiquette n'a pris part à aucun ajustement, ce que l'ordre des scripts reçoit.",
+   "it": "Dimostra che le costruzioni dichiarate, ai loro semi dichiarati, partizionano e punteggiano le righe vincolate da hash come stampato, con la PCA e il clustering riprodotti sotto NumPy, e che l'etichetta non ha preso parte ad alcun fit, il che l'ordine degli script rilascia ricevuta.",
+   "nl": "Het bewijst dat de vermelde constructies, bij hun vermelde seeds, de hashgebonden rijen partitioneren en scoren zoals afgedrukt, met PCA en de clustering gereproduceerd onder NumPy, en dat het label aan geen fit deelnam, wat de volgorde van de scripts receipt.",
+   "ja": "それは、述べられた構築が、その述べられたシードにおいて、ハッシュに結び付けられた行を印刷された通りに分割しスコア付けすること、PCA とクラスタリングが NumPy のもとで再現されること、そしてラベルがどの適合にも関与しなかったことを証明します。そのことはスクリプトの順序がレシートに記録します。"
+  },
+  {
+   "en": "It does not prove three is the right number of clusters, or that the anomalous five are the fraudulent five; it proves the scores and names the overlap. It does not prove the first component unimportant; it proves it is the amount axis, which is a fact about units.",
+   "mr": "Te siddha karat nahi ki teen hi clusters chi barobar sankhya aahe, kinva anomalous paach hi fraudulent paach aahet; te scores siddha karate aani overlap che naav sangate. Te siddha karat nahi ki pahila component amahatvacha aahe; te siddha karate ki to amount axis aahe, jo units baddal cha fact aahe.",
+   "es": "No prueba que tres sea el número correcto de conglomerados, ni que los cinco anómalos sean los cinco fraudulentos; prueba las puntuaciones y nombra el solapamiento. No prueba que la primera componente no sea importante; prueba que es el eje amount, lo cual es un hecho sobre las unidades.",
+   "fr": "Elle ne prouve pas que trois est le bon nombre de groupes, ni que les cinq anomales sont les cinq frauduleuses ; elle prouve les scores et nomme le chevauchement. Elle ne prouve pas que la première composante est sans importance ; elle prouve qu'elle est l'axe amount, ce qui est un fait sur les unités.",
+   "it": "Non dimostra che tre sia il numero giusto di cluster, né che le cinque anomale siano le cinque fraudolente; dimostra i punteggi e nomina la sovrapposizione. Non dimostra che la prima componente sia priva di importanza; dimostra che è l'asse amount, il che è un fatto sulle unità.",
+   "nl": "Het bewijst niet dat drie het juiste aantal clusters is, of dat de anomale vijf de frauduleuze vijf zijn; het bewijst de scores en noemt de overlapping. Het bewijst niet dat de eerste component onbelangrijk is; het bewijst dat zij de amount-as is, wat een feit over eenheden is.",
+   "ja": "それは、三がクラスタの正しい数であることや、異常な五件が詐欺の五件であることを証明しません。スコアを証明し、重なりを名指します。それは、第一成分が重要でないことを証明しません。それが amount 軸であることを証明します。それは単位についての事実です。"
+  },
+  {
+   "en": "Assessment",
+   "mr": "Assessment",
+   "es": "Evaluación",
+   "fr": "Évaluation",
+   "it": "Valutazione",
+   "nl": "Beoordeling",
+   "ja": "アセスメント"
+  },
+  {
+   "en": "1. State the cluster sizes and the post-fit flag rate of the 27-row cluster.",
+   "mr": "1. Cluster sizes sanga aani 27-rows chya cluster cha fit-nantarcha flag rate sanga.",
+   "es": "1. Di los tamaños de los conglomerados y la tasa de marca posterior al ajuste del conglomerado de 27 filas.",
+   "fr": "1. Énoncez les tailles des groupes et le taux de drapeau post-ajustement du groupe de 27 lignes.",
+   "it": "1. Di' le dimensioni dei cluster e il tasso di flag post-fit del cluster di 27 righe.",
+   "nl": "1. Vermeld de clustergroottes en het flagpercentage na de fit van het cluster van 27 rijen.",
+   "ja": "1. クラスタサイズと、27 行のクラスタの適合後のフラグ率を述べてください。"
+  },
+  {
+   "en": "2. Why is the first principal component the amount axis here, and what change would give the other features a hearing?",
+   "mr": "2. Pahila principal component ithe amount axis ka aahe, aani kontya badlamule dusrya features na aikat yeyil?",
+   "es": "2. ¿Por qué la primera componente principal es aquí el eje amount, y qué cambio daría audiencia a las demás características?",
+   "fr": "2. Pourquoi la première composante principale est-elle ici l'axe amount, et quel changement donnerait audience aux autres caractéristiques ?",
+   "it": "2. Perché la prima componente principale è qui l'asse amount, e quale cambiamento darebbe udienza alle altre caratteristiche?",
+   "nl": "2. Waarom is de eerste principale component hier de amount-as, en welke verandering zou de andere kenmerken gehoor geven?",
+   "ja": "2. ここで第一主成分が amount 軸であるのはなぜですか。そして、どのような変更が他の特徴量に発言の機会を与えますか。"
+  },
+  {
+   "en": "3. What is inertia, and what does its monotone fall establish?",
+   "mr": "3. Inertia mhanje kay, aani tyacha monotone padane kay sthapit karate?",
+   "es": "3. ¿Qué es la inercia, y qué establece su caída monótona?",
+   "fr": "3. Qu'est-ce que l'inertie, et qu'établit sa chute monotone ?",
+   "it": "3. Che cos'è l'inerzia, e che cosa stabilisce la sua caduta monotona?",
+   "nl": "3. Wat is inertia, en wat stelt haar monotone val vast?",
+   "ja": "3. 慣性とは何ですか。そしてその単調な低下は何を確立しますか。"
+  },
+  {
+   "en": "4. The anomaly list was graded against the flag after scoring. Why does the order matter, in the language of Lesson 08?",
+   "mr": "4. Anomaly list scoring nantar flag viruddha grade keli geli. Lesson 08 chya bhashet, kram ka mahatvacha aahe?",
+   "es": "4. La lista de anomalías se calificó contra la bandera después de la puntuación. ¿Por qué importa el orden, en el lenguaje de la Lección 08?",
+   "fr": "4. La liste d'anomalies a été notée contre le drapeau après le score. Pourquoi l'ordre importe-t-il, dans le langage de la Leçon 08 ?",
+   "it": "4. La lista di anomalie è stata valutata contro la flag dopo il punteggio. Perché l'ordine conta, nel linguaggio della Lezione 08?",
+   "nl": "4. De anomalielijst werd na de scoring tegen de flag gegradeerd. Waarom doet de volgorde ertoe, in de taal van Les 08?",
+   "ja": "4. 異常リストはスコアリングの後にフラグに対して採点されました。レッスン 08 の言葉で、順序がなぜ重要ですか。"
+  },
+  {
+   "en": "5. Which workstation acts receipt the seeds, and what becomes unverifiable about the clustering if its seed is dropped?",
+   "mr": "5. Konte workstation acts seeds na receipt karatat, aani tyacha seed takun dilyavar clustering baddal kay unverifiable hote?",
+   "es": "5. ¿Qué actos de la estación de trabajo dan recibo de las semillas, y qué se vuelve inverificable sobre el agrupamiento si se omite su semilla?",
+   "fr": "5. Quels actes de la station de travail reçoivent les graines, et qu'est-ce qui devient invérifiable sur le regroupement si sa graine est omise ?",
+   "it": "5. Quali atti della stazione di lavoro rilasciano ricevuta dei semi, e che cosa diventa non verificabile sul clustering se il suo seme viene omesso?",
+   "nl": "5. Welke werkstationhandelingen receipten de seeds, en wat wordt onverifieerbaar over de clustering als haar seed wordt weggelaten?",
+   "ja": "5. シードをレシートに記録するワークステーションの行為はどれですか。そして、そのシードが落とされると、クラスタリングについて何が検証不可能になりますか。"
+  },
+  {
+   "en": "6. Name the ABSENT_NAMED row and state what kind of evidence, if any, could ever fill it.",
+   "mr": "6. ABSENT_NAMED row che naav sanga aani kontya prakarcha purava, aslyas, te kadhihi bharu shakel te sanga.",
+   "es": "6. Nombra la fila ABSENT_NAMED y di qué clase de evidencia, si alguna, podría llenarla alguna vez.",
+   "fr": "6. Nommez la ligne ABSENT_NAMED et dites quelle sorte de preuve, s'il en est, pourrait jamais la remplir.",
+   "it": "6. Nomina la riga ABSENT_NAMED e di' quale genere di prova, se ve n'è, potrebbe mai riempirla.",
+   "nl": "6. Noem de ABSENT_NAMED-rij en vermeld welk soort bewijs, als dat er is, haar ooit zou kunnen vullen.",
+   "ja": "6. ABSENT_NAMED の行の名前を述べ、それを埋めることができる証拠があるとすれば、それはどのような種類のものかを述べてください。"
+  }
+ ]
+}

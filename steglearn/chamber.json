@@ -1,0 +1,115 @@
+{
+ "page": "chamber",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "The Chamber",
+   "mr": "Chamber",
+   "es": "La Cámara",
+   "fr": "La Chambre",
+   "it": "La Camera",
+   "nl": "De Kamer",
+   "ja": "チャンバー"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "The chamber is where matters are determined. Its shape was landed on 2026-12-02: the chamber bundle stands as a chain; deliberation sessions are ephemeral, born by the matter and killed between acts, with standing re-derived from the record by each fresh instance. Nothing about a session persists except what it files.",
+   "mr": "Chamber mhanje jithe vishay nishchit kele jatat. Tyacha aakar 2026-12-02 la tharavla gela: chamber bundle ek saakhli mhanun ubhe ahe; vichar-vimarsh satre kshanabhangur ahet, vishayamule janmala yetat ani krutinchya darmyan sampatat, pratyek naveen instance record varun stithi punha derive karte. Satrabaddal kahich tikat nahi, fakt te je file karte tech.",
+   "es": "La cámara es donde se determinan los asuntos. Su forma se fijó el 2026-12-02: el paquete de la cámara se sostiene como una cadena; las sesiones de deliberación son efímeras, nacidas por el asunto y terminadas entre actos, con la posición re-derivada desde el registro por cada instancia nueva. Nada de una sesión persiste excepto lo que archiva.",
+   "fr": "La chambre est l'endroit où les affaires sont déterminées. Sa forme a été fixée le 2026-12-02 : le paquet de la chambre se tient comme une chaîne ; les sessions de délibération sont éphémères, nées par l'affaire et tuées entre les actes, avec la position re-dérivée depuis le registre par chaque instance nouvelle. Rien d'une session ne persiste, sauf ce qu'elle dépose.",
+   "it": "La camera è dove le questioni vengono determinate. La sua forma è stata fissata il 2026-12-02: il pacchetto della camera sta come una catena; le sessioni di deliberazione sono effimere, nate dalla questione e terminate tra gli atti, con la posizione ri-derivata dal registro da ogni istanza nuova. Nulla di una sessione persiste tranne ciò che essa archivia.",
+   "nl": "De kamer is waar zaken worden bepaald. Haar vorm werd op 2026-12-02 vastgelegd: het kamerpakket staat als een keten; beraadslagingsessies zijn vluchtig, geboren door de zaak en gedood tussen handelingen, waarbij de standing door elke nieuwe instantie opnieuw uit het record wordt afgeleid. Niets van een sessie blijft bestaan, behalve wat zij indient.",
+   "ja": "チャンバーは、案件が決定される場所です。その形は2026-12-02に定められました。チャンバーバンドルはチェーンとして立ち、審議セッションは儚く、案件によって生まれ、行為の間に消え、その立場は新しいインスタンスごとに記録から再導出されます。セッションについては、それがファイルするもの以外は何も残りません。"
+  },
+  {
+   "en": "The determination grammar is the discipline: no determination without a position or a named basis on the record, and refusals are receipted like everything else. A determiner who cannot ground a determination in the record does not get to issue one from the session's memory.",
+   "mr": "Nirnayache vyakaran hich shist ahe: record var stithi kinva namankit aadhar aslyashivay konatahi nirnay nahi, ani nakaranna itar saglyanpramanech pavati milte. Jo nirnayakarta record madhe nirnayacha paya ghalu shakat nahi, tyala satrachya aathvanitun nirnay deta yet nahi.",
+   "es": "La gramática de la determinación es la disciplina: ninguna determinación sin una posición o una base nombrada en el registro, y los rechazos se reciban como todo lo demás. Un determinador que no puede fundamentar una determinación en el registro no puede emitir una desde la memoria de la sesión.",
+   "fr": "La grammaire de la détermination est la discipline : aucune détermination sans une position ou une base nommée dans le registre, et les refus sont reçus comme tout le reste. Un déterminateur qui ne peut pas fonder une détermination dans le registre ne peut pas en émettre une depuis la mémoire de la session.",
+   "it": "La grammatica della determinazione è la disciplina: nessuna determinazione senza una posizione o una base nominata nel registro, e i rifiuti sono ricevutati come tutto il resto. Un determinatore che non può fondare una determinazione nel registro non può emetterne una dalla memoria della sessione.",
+   "nl": "De bepalingsgrammatica is de discipline: geen bepaling zonder een positie of een genoemde grondslag in het record, en weigeringen worden net als al het andere ontvangen. Een bepaler die een bepaling niet in het record kan gronden, mag er geen uitgeven uit het geheugen van de sessie.",
+   "ja": "決定の文法が規律です。記録上の立場または名指された根拠なしに決定はなく、拒否も他のすべてと同様に領収されます。記録の中に決定の根拠を置けない決定者は、セッションの記憶から決定を発行することはできません。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "The exercise lands the chamber bundle, proves it MATCH, runs deliberation in sessions that die between acts, and checks the grammar at its edges: a determination attempted without a position fails, a refusal stands receipted, and the chain replays MATCH throughout. The student's check is that every determination in the record names the position or basis it stands on.",
+   "mr": "Ha sarav chamber bundle land karto, te MATCH siddha karto, krutinchya darmyan marnarya satranmadhye vichar-vimarsh chalavto, ani vyakaran tyachya kadela tapasto: stithishivay prayatna kelela nirnay ayashasvi hoto, nakar pavatisah ubha rahato, ani saakhli sampurnapane MATCH replay hote. Vidyarthyachi tapasani mhanje record madhil pratyek nirnay jya stithivar kinva aadharavar ubha ahe tyache nav deto.",
+   "es": "El ejercicio instala el paquete de la cámara, lo prueba MATCH, ejecuta la deliberación en sesiones que mueren entre actos, y comprueba la gramática en sus bordes: una determinación intentada sin una posición fracasa, un rechazo queda recibado, y la cadena se reproduce MATCH en todo momento. La comprobación del estudiante es que cada determinación en el registro nombra la posición o la base sobre la que se sostiene.",
+   "fr": "L'exercice installe le paquet de la chambre, le prouve MATCH, fait tourner la délibération dans des sessions qui meurent entre les actes, et vérifie la grammaire à ses bords : une détermination tentée sans position échoue, un refus se tient reçu, et la chaîne se rejoue MATCH tout du long. La vérification de l'étudiant est que chaque détermination dans le registre nomme la position ou la base sur laquelle elle se tient.",
+   "it": "L'esercizio installa il pacchetto della camera, lo prova MATCH, esegue la deliberazione in sessioni che muoiono tra gli atti, e verifica la grammatica ai suoi bordi: una determinazione tentata senza una posizione fallisce, un rifiuto sta ricevutato, e la catena si riproduce MATCH per tutto il tempo. La verifica dello studente è che ogni determinazione nel registro nomina la posizione o la base su cui sta.",
+   "nl": "De oefening landt het kamerpakket, bewijst het MATCH, draait beraadslaging in sessies die sterven tussen handelingen, en controleert de grammatica aan haar randen: een bepaling die zonder positie wordt geprobeerd, mislukt, een weigering staat ontvangen, en de keten speelt doorlopend MATCH opnieuw af. De controle van de student is dat elke bepaling in het record de positie of grondslag noemt waarop zij staat.",
+   "ja": "この演習は、チャンバーバンドルを着地させ、それがMATCHであることを証明し、行為の間に死ぬセッションで審議を実行し、その端で文法を確認します。立場なしに試みられた決定は失敗し、拒否は領収されて立ち、チェーンは全体を通してMATCHを再生します。学生の確認は、記録の中のすべての決定が、それが立つ立場または根拠を名指すことです。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "The pair at this integration is the position and the determination. A position stands on the record before the determination exists; the determination cites it. Either can be read without the other, and a determination whose cited basis does not stand is visible to any reader, which is what makes the grammar a discipline rather than a custom.",
+   "mr": "Ya integration var jodi mhanje stithi ani nirnay. Nirnay astitvat yenyapurvi stithi record var ubhi aste; nirnay ticha sandarbha deto. Donhinpaiki kontihi dusryashivay vachta yete, ani jya nirnayacha sandarbhit aadhar ubha nahi, to konatyahi vachkala disato, yachmule vyakaran ha rivaj nahi tar shist tharato.",
+   "es": "El par en esta integración es la posición y la determinación. Una posición está en el registro antes de que la determinación exista; la determinación la cita. Cualquiera puede leerse sin la otra, y una determinación cuya base citada no está en pie es visible para cualquier lector, que es lo que hace de la gramática una disciplina en lugar de una costumbre.",
+   "fr": "La paire à cette intégration est la position et la détermination. Une position se tient dans le registre avant que la détermination n'existe ; la détermination la cite. L'une ou l'autre peut se lire sans l'autre, et une détermination dont la base citée ne se tient pas est visible pour tout lecteur, ce qui fait de la grammaire une discipline plutôt qu'une coutume.",
+   "it": "La coppia in questa integrazione è la posizione e la determinazione. Una posizione sta nel registro prima che la determinazione esista; la determinazione la cita. Ciascuna può essere letta senza l'altra, e una determinazione la cui base citata non sta in piedi è visibile a qualsiasi lettore, che è ciò che rende la grammatica una disciplina piuttosto che un'usanza.",
+   "nl": "Het paar bij deze integratie is de positie en de bepaling. Een positie staat in het record voordat de bepaling bestaat; de bepaling citeert haar. Elk kan zonder de ander worden gelezen, en een bepaling waarvan de geciteerde grondslag niet staat, is zichtbaar voor elke lezer, wat de grammatica tot een discipline maakt in plaats van een gewoonte.",
+   "ja": "この統合におけるペアは、立場と決定です。立場は決定が存在する前に記録の上に立ち、決定はそれを引用します。どちらも他方なしに読むことができ、引用された根拠が立っていない決定はどの読者にも見えます。それが文法を慣習ではなく規律にしているのです。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: determinations can be governed so that each one is traceable to the record it claims to stand on, with sessions that carry nothing away. What it does not prove: that any determination is right. The grammar governs form and provenance; the merits are argued on the positions themselves.",
+   "mr": "Te kay siddha karta: nirnay ase niyantrit kele jau shaktat ki pratyek nirnay jya record var ubha aslyacha dava karto tithparyant tyacha magova gheata yeto, ani satre kahich sobat gheun jaat nahit. Te kay siddha karat nahi: konatahi nirnay barobar ahe he. Vyakaran aakar ani mool niyantrit karte; gunavatta sthitinvarach vad ghatli jate.",
+   "es": "Lo que prueba: las determinaciones pueden gobernarse de modo que cada una sea rastreable hasta el registro sobre el que afirma sostenerse, con sesiones que no se llevan nada. Lo que no prueba: que alguna determinación sea correcta. La gramática gobierna la forma y la procedencia; los méritos se argumentan sobre las posiciones mismas.",
+   "fr": "Ce qu'elle prouve : les déterminations peuvent être gouvernées de sorte que chacune soit traçable jusqu'au registre sur lequel elle prétend se tenir, avec des sessions qui n'emportent rien. Ce qu'elle ne prouve pas : qu'une détermination quelconque soit juste. La grammaire gouverne la forme et la provenance ; les mérites se discutent sur les positions elles-mêmes.",
+   "it": "Cosa prova: le determinazioni possono essere governate in modo che ciascuna sia rintracciabile fino al registro su cui afferma di stare, con sessioni che non portano via nulla. Cosa non prova: che una determinazione qualsiasi sia giusta. La grammatica governa la forma e la provenienza; i meriti si discutono sulle posizioni stesse.",
+   "nl": "Wat het bewijst: bepalingen kunnen zo worden bestuurd dat elke bepaling traceerbaar is naar het record waarop zij beweert te staan, met sessies die niets meenemen. Wat het niet bewijst: dat enige bepaling juist is. De grammatica bestuurt vorm en herkomst; de merites worden betwist op de posities zelf.",
+   "ja": "証明すること：決定は、各決定が立つと主張する記録まで追跡できるように統治でき、セッションは何も持ち去りません。証明しないこと：どの決定も正しいということ。文法は形式と由来を統治し、長所は立場そのものについて論じられます。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

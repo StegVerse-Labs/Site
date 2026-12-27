@@ -1,0 +1,52 @@
+{
+ "page": "companion-2-2-revocation",
+ "title": "Revocation: Interval Closure by a Receipted Transition — StegLearn",
+ "form": "lesson",
+ "languages": [
+  "en"
+ ],
+ "strings": [
+  {
+   "en": "Revocation: Interval Closure by a Receipted Transition"
+  },
+  {
+   "en": "A StegVerse lesson, from the State Transitions Companion — Chapter Two: The Seam, §2.2"
+  },
+  {
+   "en": "The effective interval of a grant is the set of evaluation points at which the existence clause and the no-closing clause can both hold: from the grant's opening index to its closing index, half open. The interval is half open in the only way the record permits: a derivation at the closing index itself already reads the closing, because the closing entry stands in the prefix through its own index, so the closing index is the first point at which the grant does not stand. Closure is monotone and permanent in the record: once a closing stands at index r, the no-closing clause fails at every point from r forward, for every transition, and this holds for every extension of the chain, because appending entries extends prefixes and does not alter the entries already standing. A revocation governs by being read, not by reaching: appended at r, it changes the outcome of every standing derivation performed at any later point, on any boundary, by any receiver, without any message passing from the revocation to the boundaries."
+  },
+  {
+   "en": "And verdicts are fixed at their points. A standing verdict at point k depends only on the prefix through k; entries appended after k do not change it. This prefix determinacy is what makes 'standing at the moment of the act' a well-formed phrase inside the mathematics: the moment is an evaluation point, and the verdict at that point is fixed forever by the prefix, whatever the record later receives. A later revocation does not rewrite an earlier verdict; it governs later points. A later discovery that an earlier derivation ran over an incomplete record does not change the verdict either; it changes the verdict's grade. History, in this construction, is not revised by the future. It is only ever extended. One check is not among the four clauses and must not be read as one: a possession check over the presenter's key answers that the presenter holds the key. It establishes possession, at the point of presentation, and nothing else; a boundary that substitutes it for the derivation has graded a credential as an authority."
+  },
+  {
+   "en": "The act"
+  },
+  {
+   "en": "Derive Stand at each point k = 1..7 in the exhibit. State the effective interval, and check the two verdicts after the record is extended."
+  },
+  {
+   "en": "The record of §2.1, extended: a closing of g1, appended by Office A under g0, stands at index 4.\n\nThe effective interval of g1 is I(g1) = [opens, closes) = [1, 4): the closing index itself is already outside it, because a derivation at index 4 reads a prefix that contains the closing entry.\n\nStand(g1, MOVE at cost 40, k), for k = 1..7:\nk = 1: STANDS\nk = 2: STANDS\nk = 3: STANDS\nk = 4: FALLEN (clause 3)\nk = 5: FALLEN (clause 3)\nk = 6: FALLEN (clause 3)\nk = 7: FALLEN (clause 3)\n\nExtension: three further entries are appended, taking the record to index 7 and beyond. The verdict at k = 2 is still STANDS, and the verdict at k = 5 is still FALLEN (clause 3). Appending cannot remove a closing that stands in a prefix, and entries after a point cannot change the verdict at that point."
+  },
+  {
+   "en": "The table is the whole argument against two familiar confusions. The first is the idea that a revocation must be communicated to take effect: nothing travels in this exhibit; the verdicts change at index 4 because derivations at later points read a prefix that contains the closing, and the closing was always going to be read by whoever derived. The second is the idea that a later event revises an earlier verdict: the verdict at k = 2 is STANDS before the extension and STANDS after it, and the verdict at k = 5 is FALLEN before and after. Each verdict stands at its point with its evidence named, and the record's growth changes only which points exist, never what a point returns."
+  },
+  {
+   "en": "Assessment"
+  },
+  {
+   "en": "1. State g1's effective interval and explain why it is half open at the closing end. 2. At which points does Stand return FALLEN, and at which clause? 3. The record is extended by three entries. Which verdicts change? State the principle. 4. A boundary runs a possession check on the presenter and reports the act as standing. What has it actually established, and what has it substituted?"
+  },
+  {
+   "en": "What it proves, and what it does not prove"
+  },
+  {
+   "en": "What it proves: a closing, once standing, closes permanently and governs every later derivation by being read; and every verdict is a function of its prefix alone, so the past of a record is never revised by its future. What it does not prove: that the closing the derivation read was genuinely issued (OPEN-2), or that no closing stands on a path the authority record does not receipt (OPEN-4) — clause 3 reads the record as presented, and says so."
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50."
+  },
+  {
+   "en": "Return to the table of contents"
+  }
+ ]
+}

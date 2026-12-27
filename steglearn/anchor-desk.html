@@ -1,0 +1,1090 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>StegLearn — Lesson 6: The Anchor</title>
+<link rel="alternate" type="application/json" href="/anchor-desk.json">
+    <style>
+      :root {
+        --bg: #ffffff;
+        --ink: #1a1d21;
+        --muted: #5a6169;
+        --line: #d8dce1;
+        --panel: #f4f6f8;
+        --panel-line: #c9cfd6;
+        --accent: #175cd3;
+        --accent-ink: #ffffff;
+        --good: #067647;
+        --good-bg: #ecfdf3;
+        --good-line: #6ce9a6;
+        --bad: #b42318;
+        --bad-bg: #fef3f2;
+        --bad-line: #fda29b;
+        --warn-bg: #fffaeb;
+        --warn-line: #fedf89;
+        --warn-ink: #93370d;
+        --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #121417;
+          --ink: #eceff2;
+          --muted: #a3abb4;
+          --line: #2e333a;
+          --panel: #1b1f24;
+          --panel-line: #3a4048;
+          --accent: #53b1fd;
+          --accent-ink: #0b1526;
+          --good: #32d583;
+          --good-bg: #0c2b1e;
+          --good-line: #067647;
+          --bad: #f97066;
+          --bad-bg: #3a1512;
+          --bad-line: #912018;
+          --warn-bg: #2e2105;
+          --warn-line: #93370d;
+          --warn-ink: #fec84b;
+        }
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 17px;
+        line-height: 1.55;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 24px 18px 56px;
+      }
+      h1 {
+        font-size: 1.65rem;
+        line-height: 1.2;
+        margin: 0 0 10px;
+        letter-spacing: -0.01em;
+      }
+      h2 {
+        font-size: 1.22rem;
+        line-height: 1.3;
+        margin: 0 0 8px;
+      }
+      h3 {
+        font-size: 1rem;
+        margin: 0 0 6px;
+      }
+      p { margin: 0 0 12px; }
+      .lede { font-size: 1.05rem; }
+      .device-note {
+        color: var(--muted);
+        font-size: 0.92rem;
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+        padding: 10px 0;
+        margin: 16px 0 8px;
+      }
+      section.part {
+        margin-top: 38px;
+        padding-top: 26px;
+        border-top: 2px solid var(--ink);
+      }
+      .part-label {
+        font-size: 0.82rem;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--muted);
+        margin: 0 0 4px;
+      }
+      .recipe, .slip, .limit, .anchor-out {
+        background: var(--panel);
+        border: 1px solid var(--panel-line);
+        border-radius: 10px;
+        padding: 14px 16px;
+        margin: 14px 0;
+      }
+      .recipe p:last-child, .slip p:last-child { margin-bottom: 0; }
+      .limit {
+        background: var(--warn-bg);
+        border-color: var(--warn-line);
+        color: var(--warn-ink);
+        font-size: 0.98rem;
+      }
+      .limit p { margin: 0; }
+      code, .hash {
+        font-family: var(--mono);
+        font-size: 0.86em;
+      }
+      .hash {
+        word-break: break-all;
+        overflow-wrap: anywhere;
+        line-height: 1.5;
+      }
+      label.field-label {
+        display: block;
+        font-weight: 600;
+        margin: 18px 0 6px;
+      }
+      .field-hint {
+        color: var(--muted);
+        font-size: 0.92rem;
+        margin: 0 0 8px;
+      }
+      textarea, input[type="text"] {
+        width: 100%;
+        font: inherit;
+        color: var(--ink);
+        background: var(--bg);
+        border: 1px solid var(--panel-line);
+        border-radius: 8px;
+        padding: 10px 12px;
+      }
+      textarea {
+        font-family: var(--mono);
+        font-size: 0.82rem;
+        line-height: 1.55;
+        resize: vertical;
+      }
+      input[type="text"].hash-input { font-size: 0.82rem; }
+      textarea:focus, input[type="text"]:focus {
+        outline: 2px solid var(--accent);
+        outline-offset: 1px;
+      }
+      .btn-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin: 12px 0 4px;
+      }
+      button {
+        font: inherit;
+        font-weight: 600;
+        min-height: 44px;
+        padding: 10px 18px;
+        border-radius: 8px;
+        border: 1px solid var(--panel-line);
+        background: var(--panel);
+        color: var(--ink);
+        cursor: pointer;
+      }
+      button.primary {
+        background: var(--accent);
+        border-color: var(--accent);
+        color: var(--accent-ink);
+      }
+      button:active { transform: translateY(1px); }
+      button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+      .copy-btn {
+        min-height: 40px;
+        padding: 6px 14px;
+        font-size: 0.9rem;
+        white-space: nowrap;
+      }
+      .hash-line {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+      }
+      .hash-line .hash { flex: 1 1 auto; padding-top: 8px; }
+      .hash-line .copy-btn { flex: 0 0 auto; }
+      .copied-msg {
+        color: var(--good);
+        font-size: 0.9rem;
+        font-weight: 600;
+        min-height: 1.2em;
+        margin: 4px 0 0;
+      }
+      .error-box {
+        display: none;
+        background: var(--bad-bg);
+        border: 1px solid var(--bad-line);
+        color: var(--bad);
+        border-radius: 10px;
+        padding: 12px 16px;
+        margin: 14px 0;
+        font-weight: 600;
+      }
+      .error-box.show { display: block; }
+      .results { margin-top: 18px; }
+      .result-block {
+        border: 1px solid var(--panel-line);
+        border-radius: 10px;
+        padding: 16px;
+        margin: 0 0 16px;
+        display: none;
+      }
+      .result-block.show { display: block; }
+      .result-block .verdict {
+        font-size: clamp(1.7rem, 7vw, 2.6rem);
+        font-weight: 800;
+        line-height: 1.1;
+        letter-spacing: 0.01em;
+        margin: 6px 0 8px;
+        word-break: break-word;
+      }
+      .verdict.good { color: var(--good); }
+      .verdict.bad { color: var(--bad); }
+      .result-block.good { background: var(--good-bg); border-color: var(--good-line); }
+      .result-block.bad { background: var(--bad-bg); border-color: var(--bad-line); }
+      .result-block p { margin: 0 0 8px; }
+      .result-block p:last-child { margin-bottom: 0; }
+      .compare-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 12px;
+        margin: 10px 0;
+      }
+      @media (min-width: 620px) {
+        .compare-grid { grid-template-columns: 1fr 1fr; }
+      }
+      .compare-cell {
+        border: 1px solid var(--panel-line);
+        border-radius: 8px;
+        padding: 10px 12px;
+        background: var(--bg);
+      }
+      .compare-cell .cell-label {
+        font-size: 0.82rem;
+        font-weight: 700;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        color: var(--muted);
+        margin: 0 0 6px;
+      }
+      .anchor-out .hash {
+        font-size: 0.95rem;
+        display: block;
+        margin: 6px 0 10px;
+      }
+      .scratch-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 4px 16px;
+      }
+      @media (min-width: 620px) {
+        .scratch-grid { grid-template-columns: 1fr 1fr; }
+      }
+      .scratch-grid input[type="text"] { font-family: inherit; font-size: 1rem; }
+      .exercise {
+        margin-top: 38px;
+        padding-top: 26px;
+        border-top: 2px solid var(--ink);
+      }
+      .exercise blockquote {
+        margin: 14px 0;
+        padding: 14px 16px;
+        border: 1px solid var(--panel-line);
+        border-radius: 10px;
+        background: var(--panel);
+        font-size: 1.03rem;
+      }
+      .exercise blockquote p { margin: 0; }
+      .questions { font-size: 1.05rem; }
+      .questions p { margin: 0 0 6px; }
+      .sendback { font-weight: 600; margin-top: 16px; }
+      footer {
+        margin-top: 44px;
+        padding-top: 16px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>StegLearn — Lesson 6: The Anchor</h1>
+      <p class="lede">A hash chain proves a record matches itself. It does not prove the record you are holding is the record that existed at some earlier time, because anyone who rewrites the chain can reseal it and hand you a new terminal hash that checks out. An anchor closes that gap. You take the chain's terminal hash and place it somewhere public, dated, and outside your control. Later, any copy of the record can be checked against what was placed. If the hashes differ, the copy is not the anchored record, no matter how cleanly it replays.</p>
+      <p class="device-note">Everything on this page is computed on your own device. Nothing is uploaded, no account is needed, nothing is stored, and the page makes no external requests. Closing the page clears everything on it.</p>
+
+      <div class="recipe">
+        <h3>The chain recipe (same as Lessons 2 to 4)</h3>
+        <p>Genesis link: 64 zero characters.</p>
+        <p>Entry hash: SHA-256 of (previous hash + newline + entry text), UTF-8, lowercase hex.</p>
+        <p>Record format (same as Lessons 3 and 4): the first line is <code>anchor: &lt;hash&gt;</code>, then one line per entry: <code>N | hash | text</code>.</p>
+      </div>
+
+      <section class="part" aria-labelledby="part1-h">
+        <p class="part-label">Part 1</p>
+        <h2 id="part1-h">The placed anchor</h2>
+        <p>Below is one hash, fixed in advance. In Part 2 you will check records against it. You can leave it as it stands or paste in a different one.</p>
+
+        <div class="slip">
+          <p>Placed anchor — copied from a public post dated 2026-12-10. The hash below is all that was published.</p>
+          <div class="hash-line">
+            <span class="hash" id="exhibit-hash">af9d26225bfa1282688a32de557236931b83da243bba22bc0252a67c09cb7f8f</span>
+            <button type="button" class="copy-btn" data-copy-target="exhibit-hash">Copy</button>
+          </div>
+          <p class="copied-msg" data-copied-for="exhibit-hash" aria-live="polite"></p>
+        </div>
+
+        <label class="field-label" for="placed-anchor">The placed anchor</label>
+        <input type="text" class="hash-input" id="placed-anchor" value="af9d26225bfa1282688a32de557236931b83da243bba22bc0252a67c09cb7f8f" spellcheck="false" autocomplete="off" autocapitalize="off" />
+        <p class="field-hint">One 64 character hash. This field is what Part 2 checks against.</p>
+      </section>
+
+      <section class="part" aria-labelledby="part2-h">
+        <p class="part-label">Part 2</p>
+        <h2 id="part2-h">Check a record against the placed anchor</h2>
+        <p>Paste a record, or load one of the two supplied records. Checking does two separate things and reports both: it replays the record against its own stated anchor, and it compares the recomputed terminal hash against the placed anchor above. The two results are kept separate on purpose.</p>
+
+        <label class="field-label" for="record-check">Record</label>
+        <textarea id="record-check" rows="9" spellcheck="false" autocomplete="off" autocapitalize="off" placeholder="anchor: &lt;hash&gt;&#10;1 | &lt;hash&gt; | &lt;text&gt;"></textarea>
+        <div class="btn-row">
+          <button type="button" id="load-a">Record A</button>
+          <button type="button" id="load-b">Record B</button>
+          <button type="button" class="primary" id="check-btn">Check</button>
+        </div>
+
+        <div class="error-box" id="check-error" role="alert"></div>
+
+        <div class="results">
+          <div class="result-block" id="replay-block">
+            <h3>Result 1: Replay against the record's own stated anchor</h3>
+            <p class="verdict" id="replay-verdict"></p>
+            <p id="replay-detail"></p>
+          </div>
+
+          <div class="result-block" id="anchor-block">
+            <h3>Result 2: Against the placed anchor</h3>
+            <div class="compare-grid">
+              <div class="compare-cell">
+                <p class="cell-label">Recomputed terminal hash</p>
+                <div class="hash-line">
+                  <span class="hash" id="terminal-hash"></span>
+                  <button type="button" class="copy-btn" data-copy-target="terminal-hash">Copy</button>
+                </div>
+                <p class="copied-msg" data-copied-for="terminal-hash" aria-live="polite"></p>
+              </div>
+              <div class="compare-cell">
+                <p class="cell-label">The placed anchor</p>
+                <div class="hash-line">
+                  <span class="hash" id="placed-hash-shown"></span>
+                  <button type="button" class="copy-btn" data-copy-target="placed-hash-shown">Copy</button>
+                </div>
+                <p class="copied-msg" data-copied-for="placed-hash-shown" aria-live="polite"></p>
+              </div>
+            </div>
+            <p class="verdict" id="anchor-verdict"></p>
+            <p id="anchor-detail"></p>
+          </div>
+          <div class="error-box" id="anchor-error" role="alert"></div>
+        </div>
+
+        <div class="limit">
+          <p>A record can replay MATCH against its own stated anchor and still not be the anchored record. The stated anchor travels with the record, so whoever hands you the record chooses it. The placed anchor was fixed earlier, somewhere the record's holder does not control.</p>
+        </div>
+      </section>
+
+      <section class="part" aria-labelledby="part3-h">
+        <p class="part-label">Part 3</p>
+        <h2 id="part3-h">Place your own anchor</h2>
+        <p>Paste a chain record of your own, for example one you built in Lesson 2. The page replays it and computes its terminal hash. That hash, on its own, is the anchor statement to publish.</p>
+
+        <label class="field-label" for="record-place">Your record</label>
+        <textarea id="record-place" rows="9" spellcheck="false" autocomplete="off" autocapitalize="off" placeholder="anchor: &lt;hash&gt;&#10;1 | &lt;hash&gt; | &lt;text&gt;"></textarea>
+        <div class="btn-row">
+          <button type="button" id="use-above">Use the record above</button>
+          <button type="button" class="primary" id="compute-btn">Compute the anchor</button>
+        </div>
+
+        <div class="error-box" id="place-error" role="alert"></div>
+
+        <div id="place-result" hidden>
+          <p id="place-replay" style="margin-top:14px;"></p>
+          <div class="anchor-out">
+            <h3>Anchor statement</h3>
+            <span class="hash" id="anchor-statement"></span>
+            <button type="button" class="copy-btn" data-copy-target="anchor-statement">Copy the hash</button>
+            <p class="copied-msg" data-copied-for="anchor-statement" aria-live="polite"></p>
+          </div>
+          <p>Place the hash alone in a public place that carries its own date, a public post is enough. Then write down where it stands and when you placed it. The hash is the whole anchor; nothing else needs to be published.</p>
+        </div>
+
+        <div class="scratch-grid">
+          <div>
+            <label class="field-label" for="where-stands">Where it stands</label>
+            <input type="text" id="where-stands" autocomplete="off" placeholder="For example, the post or page where the hash stands" />
+          </div>
+          <div>
+            <label class="field-label" for="when-placed">When placed</label>
+            <input type="text" id="when-placed" autocomplete="off" placeholder="For example, 2026-12-13" />
+          </div>
+        </div>
+        <p class="field-hint">These two fields are a scratch pad for composing your note. Nothing typed here is stored or sent anywhere.</p>
+
+        <div class="limit">
+          <p>This page cannot date anything. The date bound is only as strong as the place the anchor stands in. An anchor dates a record; it does not bless it.</p>
+        </div>
+      </section>
+
+<section class="slkv" aria-labelledby="slkv-h-6">
+  <h2 id="slkv-h-6">Your KV — Stage 6: The Anchor</h2>
+  <p class="slkv-adds">This stage adds the anchor. Your chain's head is anchored in your own anchor chain, in this KV: an anchor record naming the head it anchors, against which any later copy of your record can be checked. What you build here is literally your own anchor chain.</p>
+  <p class="slkv-stands">It stands on Stage 2 — The Chain: there is a head to anchor.</p>
+  <p class="slkv-bridge">One part of this stage's full form is not built here, because it is not yours to build: placing that anchor on the StegVerse Anchor Chain. The native chain is StegVerse's own application, a patented item reached as an external connection through the anchor service, in the API-bridge form the API Key Bridge lesson teaches — what crosses is the head digest alone; your record itself never crosses. The Anchor Service and External Pinning lessons teach that connection. Your own anchor chain is what this stage builds; the native chain is the bridge it can be placed on.</p>
+  <div data-slkv-stage="6"></div>
+</section>
+      <section class="exercise" aria-labelledby="exercise-h">
+        <h2 id="exercise-h">The exercise</h2>
+        <blockquote>
+          <p>Anchor one of your chains. Write down where the anchor stands and when you placed it. Tomorrow, or any day after, recompute the chain's anchor and compare it against what was placed.</p>
+        </blockquote>
+        <div class="questions">
+          <p>1. What does an anchor prove?</p>
+          <p>2. What does it NOT prove?</p>
+        </div>
+        <p class="sendback">Send back: the anchor, where it stands, and your two answers in your own words.</p>
+      </section>
+
+      <footer>
+        <p>StegLearn, Lesson 6 of the hash chain series. Earlier lessons: Hash Check, Chain Builder, Replay Bench, Divergence Finder, Signing Bench.</p>
+      </footer>
+    </main>
+
+    <script>
+      (function () {
+        "use strict";
+
+        var GENESIS = "0000000000000000000000000000000000000000000000000000000000000000";
+        var HEX64 = /^[0-9a-f]{64}$/;
+
+        var RECORD_A = [
+          "anchor: af9d26225bfa1282688a32de557236931b83da243bba22bc0252a67c09cb7f8f",
+          "1 | f67eca4b06c3c8fa37b1ec5cb0b92e5aa3866baf9d4440ae652fb3041f5637ff | The door was opened.",
+          "2 | fd6f1a37fcff5cbe3b999abc84bccd3970565f83ea6d9d6b65757f1c6dc3da49 | A box was placed on the table.",
+          "3 | 47eaffbcb21cb5147f783e6957d6e126cf65a6cb19fb417f41b02c61d1a9ccaf | The box held three keys.",
+          "4 | 5499661c4ee4f8ac24296ae4865c9007fbd7fae1474fa3e8cd7509b2b7ff96a9 | One key was taken out.",
+          "5 | af9d26225bfa1282688a32de557236931b83da243bba22bc0252a67c09cb7f8f | The door was closed."
+        ].join("\n");
+
+        var RECORD_B = [
+          "anchor: 1ccaaa6a34402a1c777946c6db561ad8783caca62eee72e4be4d3c991866d568",
+          "1 | f67eca4b06c3c8fa37b1ec5cb0b92e5aa3866baf9d4440ae652fb3041f5637ff | The door was opened.",
+          "2 | 5a3fa7bfe4949ebe9058c04dfbac680c901ec8a038432cf073b64825c8f85f05 | A box was placed on the table!",
+          "3 | a7519327fb0545a3f52468dc6480433c60511890332e1e48740de6a501033582 | The box held three keys.",
+          "4 | 7f4108f4c32b5c3e6c01f927b272b0867141f16639e0efbea7184c0b6376ea29 | One key was taken out.",
+          "5 | 1ccaaa6a34402a1c777946c6db561ad8783caca62eee72e4be4d3c991866d568 | The door was closed."
+        ].join("\n");
+
+        function $(id) { return document.getElementById(id); }
+
+        function sha256Hex(text) {
+          var data = new TextEncoder().encode(text);
+          return crypto.subtle.digest("SHA-256", data).then(function (buf) {
+            var bytes = new Uint8Array(buf);
+            var out = "";
+            for (var i = 0; i < bytes.length; i++) {
+              out += ("0" + bytes[i].toString(16)).slice(-2);
+            }
+            return out;
+          });
+        }
+
+        // Returns { ok: true, statedAnchor, entries: [{n, hash, text}] }
+        // or { ok: false, message } with a plain refusal and no verdict.
+        function parseRecord(raw) {
+          var lines = String(raw || "").split(/\r?\n/);
+          var clean = [];
+          for (var i = 0; i < lines.length; i++) {
+            var t = lines[i].trim();
+            if (t !== "") clean.push(t);
+          }
+          if (clean.length === 0) {
+            return { ok: false, message: "The record field is empty. Paste a record first, or load Record A or Record B." };
+          }
+          var anchorMatch = clean[0].match(/^anchor:\s*([0-9a-fA-F]{64})$/);
+          if (!anchorMatch) {
+            return { ok: false, message: "The first line could not be read. A record starts with a line in the form: anchor: <hash>" };
+          }
+          var statedAnchor = anchorMatch[1].toLowerCase();
+          if (clean.length < 2) {
+            return { ok: false, message: "The record has an anchor line but no entries. A record needs at least one entry line below the anchor." };
+          }
+          var entries = [];
+          for (var j = 1; j < clean.length; j++) {
+            var m = clean[j].match(/^(\d+)\s*\|\s*([0-9a-fA-F]{64})\s*\|\s*(.*)$/);
+            if (!m) {
+              return { ok: false, message: "Line " + (j + 1) + " of the record could not be read: \"" + clean[j] + "\". Each entry line takes the form: N | hash | text. No verdict was given." };
+            }
+            var n = parseInt(m[1], 10);
+            if (n !== j) {
+              return { ok: false, message: "The entry numbers are out of order at line " + (j + 1) + " of the record. Entries are numbered 1, 2, 3, and so on, in order. No verdict was given." };
+            }
+            entries.push({ n: n, hash: m[2].toLowerCase(), text: m[3] });
+          }
+          return { ok: true, statedAnchor: statedAnchor, entries: entries };
+        }
+
+        // Replays the parsed record from genesis.
+        // Returns { terminal, firstDeparting } where firstDeparting is the
+        // entry number of the first link whose recomputed hash differs from
+        // the hash stated in the record, or 0 if every link matches.
+        function replay(parsed) {
+          var prev = GENESIS;
+          var firstDeparting = 0;
+          var chain = Promise.resolve();
+          var terminal = GENESIS;
+          parsed.entries.forEach(function (entry) {
+            chain = chain.then(function () {
+              return sha256Hex(prev + "\n" + entry.text).then(function (computed) {
+                if (firstDeparting === 0 && computed !== entry.hash) {
+                  firstDeparting = entry.n;
+                }
+                prev = computed;
+                terminal = computed;
+              });
+            });
+          });
+          return chain.then(function () {
+            return { terminal: terminal, firstDeparting: firstDeparting };
+          });
+        }
+
+        function showError(el, message) {
+          el.textContent = message;
+          el.classList.add("show");
+        }
+        function hideError(el) {
+          el.textContent = "";
+          el.classList.remove("show");
+        }
+
+        function copyText(text, msgEl) {
+          function done() {
+            if (msgEl) {
+              msgEl.textContent = "Copied.";
+              setTimeout(function () { msgEl.textContent = ""; }, 2500);
+            }
+          }
+          function fallback() {
+            var ta = document.createElement("textarea");
+            ta.value = text;
+            ta.style.position = "fixed";
+            ta.style.opacity = "0";
+            document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand("copy"); } catch (e) { /* leave text selected */ }
+            document.body.removeChild(ta);
+            done();
+          }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(done, fallback);
+          } else {
+            fallback();
+          }
+        }
+
+        var copyButtons = document.querySelectorAll("[data-copy-target]");
+        for (var k = 0; k < copyButtons.length; k++) {
+          (function (btn) {
+            btn.addEventListener("click", function () {
+              var target = $(btn.getAttribute("data-copy-target"));
+              var msg = document.querySelector('[data-copied-for="' + btn.getAttribute("data-copy-target") + '"]');
+              if (target) copyText(target.textContent.trim(), msg);
+            });
+          })(copyButtons[k]);
+        }
+
+        $("load-a").addEventListener("click", function () {
+          $("record-check").value = RECORD_A;
+          hideError($("check-error"));
+        });
+        $("load-b").addEventListener("click", function () {
+          $("record-check").value = RECORD_B;
+          hideError($("check-error"));
+        });
+
+        $("check-btn").addEventListener("click", function () {
+          var checkError = $("check-error");
+          var anchorError = $("anchor-error");
+          var replayBlock = $("replay-block");
+          var anchorBlock = $("anchor-block");
+          hideError(checkError);
+          hideError(anchorError);
+          replayBlock.classList.remove("show", "good", "bad");
+          anchorBlock.classList.remove("show", "good", "bad");
+
+          if (!window.crypto || !crypto.subtle) {
+            showError(checkError, "This browser cannot compute SHA-256 here, so no check was run. No verdict was given.");
+            return;
+          }
+
+          var parsed = parseRecord($("record-check").value);
+          if (!parsed.ok) {
+            showError(checkError, parsed.message);
+            return;
+          }
+
+          replay(parsed).then(function (result) {
+            // Result 1: replay against the record's own stated anchor.
+            var replayVerdict = $("replay-verdict");
+            var replayDetail = $("replay-detail");
+            replayBlock.classList.add("show");
+            if (result.firstDeparting !== 0) {
+              replayBlock.classList.add("bad");
+              replayVerdict.textContent = "MISMATCH";
+              replayVerdict.className = "verdict bad";
+              replayDetail.textContent = "The chain first departs at entry " + result.firstDeparting + ". Recomputing that entry from the link before it gives a different hash than the one stated in the record.";
+            } else if (result.terminal !== parsed.statedAnchor) {
+              replayBlock.classList.add("bad");
+              replayVerdict.textContent = "MISMATCH";
+              replayVerdict.className = "verdict bad";
+              replayDetail.textContent = "Every entry recomputes to its stated hash, but the recomputed terminal hash does not equal the anchor stated at the top of the record.";
+            } else {
+              replayBlock.classList.add("good");
+              replayVerdict.textContent = "MATCH";
+              replayVerdict.className = "verdict good";
+              replayDetail.textContent = "Every entry recomputes from genesis to the hash stated in the record, and the terminal hash equals the anchor stated at the top of the record.";
+            }
+
+            // Result 2: recomputed terminal hash against the placed anchor.
+            var placed = $("placed-anchor").value.trim().toLowerCase();
+            if (!HEX64.test(placed)) {
+              showError(anchorError, "The placed anchor field does not hold a 64 character hash, so the record could not be checked against it. Fix the placed anchor in Part 1 and check again. The replay result above still stands on its own.");
+              return;
+            }
+            $("terminal-hash").textContent = result.terminal;
+            $("placed-hash-shown").textContent = placed;
+            var anchorVerdict = $("anchor-verdict");
+            var anchorDetail = $("anchor-detail");
+            anchorBlock.classList.add("show");
+            if (result.terminal === placed) {
+              anchorBlock.classList.add("good");
+              anchorVerdict.textContent = "ANCHORED";
+              anchorVerdict.className = "verdict good";
+              anchorDetail.textContent = "The recomputed terminal hash is the placed anchor, character for character. This is the record that was anchored.";
+            } else {
+              anchorBlock.classList.add("bad");
+              anchorVerdict.textContent = "NOT THE ANCHORED RECORD";
+              anchorVerdict.className = "verdict bad";
+              anchorDetail.textContent = "The recomputed terminal hash differs from the placed anchor. Whatever this record is, it is not the record the placed anchor was taken from.";
+            }
+          });
+        });
+
+        $("use-above").addEventListener("click", function () {
+          $("record-place").value = $("record-check").value;
+          hideError($("place-error"));
+        });
+
+        $("compute-btn").addEventListener("click", function () {
+          var placeError = $("place-error");
+          var placeResult = $("place-result");
+          hideError(placeError);
+          placeResult.hidden = true;
+
+          if (!window.crypto || !crypto.subtle) {
+            showError(placeError, "This browser cannot compute SHA-256 here, so no anchor was computed.");
+            return;
+          }
+
+          var parsed = parseRecord($("record-place").value);
+          if (!parsed.ok) {
+            showError(placeError, parsed.message);
+            return;
+          }
+
+          replay(parsed).then(function (result) {
+            var note;
+            if (result.firstDeparting !== 0) {
+              note = "Replay note: this record departs from its own stated hashes at entry " + result.firstDeparting + ". The hash below is the terminal hash recomputed from the entry texts exactly as pasted.";
+            } else if (result.terminal !== parsed.statedAnchor) {
+              note = "Replay note: the entries recompute cleanly, but the recomputed terminal hash differs from the anchor stated at the top of the record. The hash below is the recomputed terminal hash.";
+            } else {
+              note = "Replay note: the record replays MATCH against its own stated anchor. The hash below is its terminal hash.";
+            }
+            $("place-replay").textContent = note;
+            $("anchor-statement").textContent = result.terminal;
+            placeResult.hidden = false;
+          });
+        });
+      })();
+    </script>
+    <script>
+window.I18N_EXTRA = {
+  mr: {
+    strings: {
+      "A hash chain proves a record matches itself. It does not prove the record you are holding is the record that existed at some earlier time, because anyone who rewrites the chain can reseal it and hand you a new terminal hash that checks out. An anchor closes that gap. You take the chain's terminal hash and place it somewhere public, dated, and outside your control. Later, any copy of the record can be checked against what was placed. If the hashes differ, the copy is not the anchored record, no matter how cleanly it replays.": "Hash chain he dakhavte ki record swatahashi julato. Pan tumchya hatatla record mhanje aadhi ekha veli kharach asalela record ch aahe, he ti dakhavat nahi. Karan chain parat lihnara konihi ti parat seal karun tumhala naveen terminal hash deu shakto, jo tapasla tar barobar ch nighato. Anchor hach gap bharato. Tumhi chain cha terminal hash gheun ekha public thikani thevta, jithe tyachi tarikh rahate ani te thikan tumchya niyantrana baher aste. Nantar, record chi kontihi copy thevalelya hash sobat tapasata yete. Hash vegle asle tar ti copy anchored record nahi, ti kiti hi changlya prakare replay hot aso.",
+      "Everything on this page is computed on your own device. Nothing is uploaded, no account is needed, nothing is stored, and the page makes no external requests. Closing the page clears everything on it.": "Ya page varchi sagli ganana tumchya swatachya device var hote. Kahich upload hot nahi, account chi garaj nahi, kahich sathavle jat nahi, ani page baher kontihi request pathvat nahi. Page band kele ki tyavarche sagle nighun jate.",
+      "The chain recipe (same as Lessons 2 to 4)": "Chain chi recipe (Lesson 2 te 4 sarkhich)",
+      "Genesis link: 64 zero characters.": "Genesis link: 64 shunya akshare.",
+      "Entry hash: SHA-256 of (previous hash + newline + entry text), UTF-8, lowercase hex.": "Entry hash: (mageel hash + newline + entry text) cha SHA-256, UTF-8, lowercase hex.",
+      "Record format (same as Lessons 3 and 4): the first line is": "Record format (Lesson 3 ani 4 sarkhach): pahili line ashi aste",
+      ", then one line per entry:": ", mag pratyek entry sathi ek line:",
+      "Part 1": "Bhag 1",
+      "Part 2": "Bhag 2",
+      "Part 3": "Bhag 3",
+      "The placed anchor": "Thevalela anchor",
+      "Below is one hash, fixed in advance. In Part 2 you will check records against it. You can leave it as it stands or paste in a different one.": "Khali ek hash aahe, aadhi pasun fix kelela. Bhag 2 madhe tumhi record yachya sobat tapasal. To aahe tasa thevu shakta, kinva dusra hash paste karu shakta.",
+      "One 64 character hash. This field is what Part 2 checks against.": "Ek 64 aksharancha hash. Bhag 2 chi tapasni yach field sobat hote.",
+      "Check a record against the placed anchor": "Thevalelya anchor sobat record tapasa",
+      "Paste a record, or load one of the two supplied records. Checking does two separate things and reports both: it replays the record against its own stated anchor, and it compares the recomputed terminal hash against the placed anchor above. The two results are kept separate on purpose.": "Ek record paste kara, kinva dilelya don record paiki ek load kara. Tapasni don veglya goshti karte ani donhi sangte: ti record la tyachya swatachya dilelya anchor sobat replay karte, ani parat kadhlelya terminal hash chi varchya thevalelya anchor sobat tulana karte. He don nikaal muddaam vegle thevle aahet.",
+      "Check": "Tapasa",
+      "Result 1: Replay against the record's own stated anchor": "Parinam 1: Record chya swatachya dilelya anchor sobat replay",
+      "Result 2: Against the placed anchor": "Parinam 2: Thevalelya anchor sobat",
+      "Recomputed terminal hash": "Parat kadhlela terminal hash",
+      "A record can replay MATCH against its own stated anchor and still not be the anchored record. The stated anchor travels with the record, so whoever hands you the record chooses it. The placed anchor was fixed earlier, somewhere the record's holder does not control.": "Ek record swatachya dilelya anchor sobat MATCH replay karu shakto, tarihi to anchored record aselach ase nahi. Dilela anchor record sobatach firto, mhanun jo record tumhala deto toch to anchor nivadto. Thevalela anchor yachya aadhi fix kelela hota, ashya thikani jithe record thevnaryache kahich niyantran naste.",
+      "Place your own anchor": "Tumcha swatacha anchor theva",
+      "Paste a chain record of your own, for example one you built in Lesson 2. The page replays it and computes its terminal hash. That hash, on its own, is the anchor statement to publish.": "Tumcha swatacha ek chain record paste kara, udaharanarth Lesson 2 madhe tumhi banavlela. Page to replay karel ani tyacha terminal hash kadhel. Toch hash, ekta, mhanje publish karayche anchor statement aahe.",
+      "Your record": "Tumcha record",
+      "Use the record above": "Varacha record vapra",
+      "Compute the anchor": "Anchor kadha",
+      "Copy the hash": "Hash copy kara",
+      "Place the hash alone in a public place that carries its own date, a public post is enough. Then write down where it stands and when you placed it. The hash is the whole anchor; nothing else needs to be published.": "Hash ekta ekha public thikani theva jithe tyachi swatachi tarikh asel; ek public post purese aahe. Mag to kuthe aahe ani tumhi kadhi thevla te lihoon theva. Hash mhanjech sampurna anchor; dusre kahich publish karaychi garaj nahi.",
+      "Where it stands": "To kuthe aahe",
+      "When placed": "Kadhi thevla",
+      "For example, the post or page where the hash stands": "Udaharanarth, ti post kinva page jithe hash aahe",
+      "These two fields are a scratch pad for composing your note. Nothing typed here is stored or sent anywhere.": "Hi don field mhanje tumchi note lihnyasathi ek scratch pad aahe. Ithe type kelele kahich sathavle jat nahi kinva kuthehi pathavle jat nahi.",
+      "This page cannot date anything. The date bound is only as strong as the place the anchor stands in. An anchor dates a record; it does not bless it.": "He page kashalihi tarikh deu shakat nahi. Tarikh cha bandh fakt titkach majboot asto jitki majboot ti jaga jithe anchor ubha aahe. Anchor record la tarikh deto; to tyala changle tharvat nahi.",
+      "The exercise": "Sarav",
+      "Anchor one of your chains. Write down where the anchor stands and when you placed it. Tomorrow, or any day after, recompute the chain's anchor and compare it against what was placed.": "Tumchya ekha chain cha anchor theva. Anchor kuthe aahe ani tumhi kadhi thevla te lihoon theva. Udya, kinva tyanantarchya konatyahi divshi, chain cha anchor parat kadha ani thevalelya anchor sobat tyachi tulana kara.",
+      "1. What does an anchor prove?": "1. Anchor kay siddha karto?",
+      "2. What does it NOT prove?": "2. To kay siddha karat NAHI?",
+      "Send back: the anchor, where it stands, and your two answers in your own words.": "Parat pathva: anchor, to kuthe aahe, ani tumchi don uttare tumchya swatachya shabdat.",
+      "StegLearn, Lesson 6 of the hash chain series. Earlier lessons: Hash Check, Chain Builder, Replay Bench, Divergence Finder, Signing Bench.": "StegLearn, hash chain series cha Lesson 6. Aadhiche lesson: Hash Check, Chain Builder, Replay Bench, Divergence Finder, Signing Bench.",
+      "The record field is empty. Paste a record first, or load Record A or Record B.": "Record field rikame aahe. Adhi ek record paste kara, kinva Record A kinva Record B load kara.",
+      "The first line could not be read. A record starts with a line in the form: anchor: <hash>": "Pahili line vachata ali nahi. Record chi suruvat asha aakarachya line ne hote: anchor: <hash>",
+      "The record has an anchor line but no entries. A record needs at least one entry line below the anchor.": "Record madhe anchor line aahe pan ekhi entry nahi. Record la anchor chya khali kiman ek entry line lagte.",
+      "This browser cannot compute SHA-256 here, so no check was run. No verdict was given.": "Ha browser ithe SHA-256 kadhu shakat nahi, mhanun tapasni zali nahi. Kuthlachi nikal dila gela nahi.",
+      "Every entry recomputes to its stated hash, but the recomputed terminal hash does not equal the anchor stated at the top of the record.": "Pratyek entry parat kadhlyavar ticha dilela hash ch yeto, pan parat kadhlela terminal hash record chya var dilelya anchor itka nahi.",
+      "Every entry recomputes from genesis to the hash stated in the record, and the terminal hash equals the anchor stated at the top of the record.": "Pratyek entry genesis pasun parat kadhlyavar record madhe dilela hash ch yeto, ani terminal hash record chya var dilelya anchor itkach aahe.",
+      "The placed anchor field does not hold a 64 character hash, so the record could not be checked against it. Fix the placed anchor in Part 1 and check again. The replay result above still stands on its own.": "Thevalelya anchor chya field madhe 64 aksharancha hash nahi, mhanun record tyachya sobat tapasata ala nahi. Bhag 1 madhe thevalela anchor durust kara ani parat tapasa. Varacha replay cha parinam matra tyachya jagi tasanach aahe.",
+      "The recomputed terminal hash is the placed anchor, character for character. This is the record that was anchored.": "Parat kadhlela terminal hash mhanjech thevalela anchor aahe, akshar na akshar. Hach to record aahe jo anchor kelela hota.",
+      "The recomputed terminal hash differs from the placed anchor. Whatever this record is, it is not the record the placed anchor was taken from.": "Parat kadhlela terminal hash thevalelya anchor peksha vegla aahe. Ha record kahihi aso, thevalela anchor jya record pasun ghetala hota to record ha nahi.",
+      "This browser cannot compute SHA-256 here, so no anchor was computed.": "Ha browser ithe SHA-256 kadhu shakat nahi, mhanun anchor kadhla gela nahi.",
+      "Replay note: the entries recompute cleanly, but the recomputed terminal hash differs from the anchor stated at the top of the record. The hash below is the recomputed terminal hash.": "Replay note: entry parat kadhlyavar barobar yetat, pan parat kadhlela terminal hash record chya var dilelya anchor peksha vegla aahe. Khali dilela hash mhanje parat kadhlela terminal hash.",
+      "Replay note: the record replays MATCH against its own stated anchor. The hash below is its terminal hash.": "Replay note: record swatachya dilelya anchor sobat MATCH replay hoto. Khali dilela hash mhanje tyacha terminal hash."
+    },
+    patterns: [
+      [/^Placed anchor — copied from a public post dated (\d{4}-\d{2}-\d{2})\. The hash below is all that was published\.$/, "Thevalela anchor — $1 chya ekha public post madhun copy kelela. Khali dilela hash hech fakt publish jhale hote."],
+      [/^For example, (\d{4}-\d{2}-\d{2})$/, "Udaharanarth, $1"],
+      [/^Line (\d+) of the record could not be read: "([\s\S]*)"\. Each entry line takes the form: N \| hash \| text\. No verdict was given\.$/, "Record chi $1 vi line vachata ali nahi: \"$2\". Pratyek entry line cha aakar asa asto: N | hash | text. Kuthlachi nikal dila gela nahi."],
+      [/^The entry numbers are out of order at line (\d+) of the record\. Entries are numbered 1, 2, 3, and so on, in order\. No verdict was given\.$/, "Record chya $1 vya line var entry che number kramabaher aahet. Entry na 1, 2, 3 asha kramanech number dilele astat. Kuthlachi nikal dila gela nahi."],
+      [/^The chain first departs at entry (\d+)\. Recomputing that entry from the link before it gives a different hash than the one stated in the record\.$/, "Chain pahilyanda entry $1 var vegli padte. Ti entry tichya aadhichya link pasun parat kadhlyavar record madhe dilelya hash peksha vegla hash yeto."],
+      [/^Replay note: this record departs from its own stated hashes at entry (\d+)\. The hash below is the terminal hash recomputed from the entry texts exactly as pasted\.$/, "Replay note: ha record entry $1 var swatachya dilelya hash pasun vegla padto. Khali dilela hash mhanje entry chya text pasun, jase paste kele tasech, parat kadhlela terminal hash aahe."]
+    ]
+  },
+  es: {
+    strings: {
+      "A hash chain proves a record matches itself. It does not prove the record you are holding is the record that existed at some earlier time, because anyone who rewrites the chain can reseal it and hand you a new terminal hash that checks out. An anchor closes that gap. You take the chain's terminal hash and place it somewhere public, dated, and outside your control. Later, any copy of the record can be checked against what was placed. If the hashes differ, the copy is not the anchored record, no matter how cleanly it replays.": "Una cadena de hashes demuestra que un registro coincide consigo mismo. No demuestra que el registro que tienes en la mano sea el registro que existía en algún momento anterior, porque cualquiera que reescriba la cadena puede volver a sellarla y darte un hash terminal nuevo que supera la comprobación. Un anchor cierra esa brecha. Tomas el hash terminal de la cadena y lo colocas en un lugar público, con fecha y fuera de tu control. Más tarde, cualquier copia del registro puede comprobarse contra lo que se colocó. Si los hashes difieren, la copia no es el registro del anchor, por muy limpiamente que se reproduzca.",
+      "Everything on this page is computed on your own device. Nothing is uploaded, no account is needed, nothing is stored, and the page makes no external requests. Closing the page clears everything on it.": "Todo en esta página se calcula en tu propio dispositivo. No se sube nada, no hace falta ninguna cuenta, no se guarda nada y la página no hace ninguna petición externa. Al cerrar la página se borra todo lo que hay en ella.",
+      "The chain recipe (same as Lessons 2 to 4)": "La receta de la cadena (la misma de las lecciones 2 a 4)",
+      "Genesis link: 64 zero characters.": "Genesis link: 64 caracteres cero.",
+      "Entry hash: SHA-256 of (previous hash + newline + entry text), UTF-8, lowercase hex.": "Entry hash: SHA-256 de (previous hash + newline + entry text), UTF-8, lowercase hex.",
+      "Record format (same as Lessons 3 and 4): the first line is": "Formato del registro (el mismo de las lecciones 3 y 4): la primera línea es",
+      ", then one line per entry:": ", luego una línea por cada entrada:",
+      "Part 1": "Parte 1",
+      "Part 2": "Parte 2",
+      "Part 3": "Parte 3",
+      "The placed anchor": "El anchor colocado",
+      "Below is one hash, fixed in advance. In Part 2 you will check records against it. You can leave it as it stands or paste in a different one.": "Abajo hay un hash, fijado de antemano. En la Parte 2 comprobarás registros contra él. Puedes dejarlo como está o pegar otro distinto.",
+      "One 64 character hash. This field is what Part 2 checks against.": "Un hash de 64 caracteres. Este campo es contra lo que comprueba la Parte 2.",
+      "Check a record against the placed anchor": "Comprobar un registro contra el anchor colocado",
+      "Paste a record, or load one of the two supplied records. Checking does two separate things and reports both: it replays the record against its own stated anchor, and it compares the recomputed terminal hash against the placed anchor above. The two results are kept separate on purpose.": "Pega un registro, o carga uno de los dos registros suministrados. La comprobación hace dos cosas por separado y muestra ambas: reproduce el registro contra su propio anchor declarado, y compara el hash terminal recalculado contra el anchor colocado de arriba. Los dos resultados se mantienen separados a propósito.",
+      "Check": "Comprobar",
+      "Result 1: Replay against the record's own stated anchor": "Resultado 1: Replay contra el anchor declarado del propio registro",
+      "Result 2: Against the placed anchor": "Resultado 2: Contra el anchor colocado",
+      "Recomputed terminal hash": "Hash terminal recalculado",
+      "A record can replay MATCH against its own stated anchor and still not be the anchored record. The stated anchor travels with the record, so whoever hands you the record chooses it. The placed anchor was fixed earlier, somewhere the record's holder does not control.": "Un registro puede hacer replay con MATCH contra su propio anchor declarado y aun así no ser el registro del anchor. El anchor declarado viaja con el registro, así que quien te lo entrega es quien lo elige. El anchor colocado se fijó antes, en un lugar fuera del control de quien guarda el registro.",
+      "Place your own anchor": "Coloca tu propio anchor",
+      "Paste a chain record of your own, for example one you built in Lesson 2. The page replays it and computes its terminal hash. That hash, on its own, is the anchor statement to publish.": "Pega un registro de cadena tuyo, por ejemplo uno que construiste en la Lección 2. La página lo reproduce y calcula su hash terminal. Ese hash, por sí solo, es el anchor statement que hay que publicar.",
+      "Your record": "Tu registro",
+      "Use the record above": "Usar el registro de arriba",
+      "Compute the anchor": "Calcular el anchor",
+      "Copy the hash": "Copiar el hash",
+      "Place the hash alone in a public place that carries its own date, a public post is enough. Then write down where it stands and when you placed it. The hash is the whole anchor; nothing else needs to be published.": "Coloca el hash solo en un lugar público que lleve su propia fecha; una publicación pública es suficiente. Luego anota dónde está y cuándo lo colocaste. El hash es todo el anchor; no hace falta publicar nada más.",
+      "Where it stands": "Dónde está",
+      "When placed": "Cuándo se colocó",
+      "For example, the post or page where the hash stands": "Por ejemplo, la publicación o la página donde está el hash",
+      "These two fields are a scratch pad for composing your note. Nothing typed here is stored or sent anywhere.": "Estos dos campos son un borrador para componer tu nota. Nada de lo que escribas aquí se guarda ni se envía a ningún sitio.",
+      "This page cannot date anything. The date bound is only as strong as the place the anchor stands in. An anchor dates a record; it does not bless it.": "Esta página no puede fechar nada. La fuerza de la fecha depende por completo del lugar donde está el anchor. Un anchor fecha un registro; no lo bendice.",
+      "The exercise": "El ejercicio",
+      "Anchor one of your chains. Write down where the anchor stands and when you placed it. Tomorrow, or any day after, recompute the chain's anchor and compare it against what was placed.": "Coloca el anchor de una de tus cadenas. Anota dónde está el anchor y cuándo lo colocaste. Mañana, o cualquier día después, vuelve a calcular el anchor de la cadena y compáralo con lo que se colocó.",
+      "1. What does an anchor prove?": "1. ¿Qué demuestra un anchor?",
+      "2. What does it NOT prove?": "2. ¿Qué NO demuestra?",
+      "Send back: the anchor, where it stands, and your two answers in your own words.": "Envía de vuelta: el anchor, dónde está, y tus dos respuestas con tus propias palabras.",
+      "StegLearn, Lesson 6 of the hash chain series. Earlier lessons: Hash Check, Chain Builder, Replay Bench, Divergence Finder, Signing Bench.": "StegLearn, lección 6 de la serie de la cadena de hashes. Lecciones anteriores: Hash Check, Chain Builder, Replay Bench, Divergence Finder, Signing Bench.",
+      "The record field is empty. Paste a record first, or load Record A or Record B.": "El campo del registro está vacío. Pega primero un registro, o carga el Record A o el Record B.",
+      "The first line could not be read. A record starts with a line in the form: anchor: <hash>": "No se pudo leer la primera línea. Un registro empieza con una línea de la forma: anchor: <hash>",
+      "The record has an anchor line but no entries. A record needs at least one entry line below the anchor.": "El registro tiene una línea de anchor pero ninguna entrada. Un registro necesita al menos una línea de entrada debajo del anchor.",
+      "This browser cannot compute SHA-256 here, so no check was run. No verdict was given.": "Este navegador no puede calcular SHA-256 aquí, así que no se hizo ninguna comprobación. No se dio ningún veredicto.",
+      "Every entry recomputes to its stated hash, but the recomputed terminal hash does not equal the anchor stated at the top of the record.": "Cada entrada se recalcula a su hash declarado, pero el hash terminal recalculado no es igual al anchor declarado al principio del registro.",
+      "Every entry recomputes from genesis to the hash stated in the record, and the terminal hash equals the anchor stated at the top of the record.": "Cada entrada se recalcula desde el génesis hasta el hash declarado en el registro, y el hash terminal es igual al anchor declarado al principio del registro.",
+      "The placed anchor field does not hold a 64 character hash, so the record could not be checked against it. Fix the placed anchor in Part 1 and check again. The replay result above still stands on its own.": "El campo del anchor colocado no contiene un hash de 64 caracteres, así que el registro no pudo comprobarse contra él. Corrige el anchor colocado en la Parte 1 y comprueba de nuevo. El resultado del replay de arriba sigue valiendo por sí mismo.",
+      "The recomputed terminal hash is the placed anchor, character for character. This is the record that was anchored.": "El hash terminal recalculado es el anchor colocado, carácter por carácter. Este es el registro al que se le puso el anchor.",
+      "The recomputed terminal hash differs from the placed anchor. Whatever this record is, it is not the record the placed anchor was taken from.": "El hash terminal recalculado difiere del anchor colocado. Sea lo que sea este registro, no es el registro del que se tomó el anchor colocado.",
+      "This browser cannot compute SHA-256 here, so no anchor was computed.": "Este navegador no puede calcular SHA-256 aquí, así que no se calculó ningún anchor.",
+      "Replay note: the entries recompute cleanly, but the recomputed terminal hash differs from the anchor stated at the top of the record. The hash below is the recomputed terminal hash.": "Replay note: las entradas se recalculan sin problema, pero el hash terminal recalculado difiere del anchor declarado al principio del registro. El hash de abajo es el hash terminal recalculado.",
+      "Replay note: the record replays MATCH against its own stated anchor. The hash below is its terminal hash.": "Replay note: el registro hace replay con MATCH contra su propio anchor declarado. El hash de abajo es su hash terminal."
+    },
+    patterns: [
+      [/^Placed anchor — copied from a public post dated (\d{4}-\d{2}-\d{2})\. The hash below is all that was published\.$/, "Anchor colocado — copiado de una publicación pública con fecha $1. El hash de abajo es todo lo que se publicó."],
+      [/^For example, (\d{4}-\d{2}-\d{2})$/, "Por ejemplo, $1"],
+      [/^Line (\d+) of the record could not be read: "([\s\S]*)"\. Each entry line takes the form: N \| hash \| text\. No verdict was given\.$/, "No se pudo leer la línea $1 del registro: \"$2\". Cada línea de entrada tiene la forma: N | hash | text. No se dio ningún veredicto."],
+      [/^The entry numbers are out of order at line (\d+) of the record\. Entries are numbered 1, 2, 3, and so on, in order\. No verdict was given\.$/, "Los números de entrada están fuera de orden en la línea $1 del registro. Las entradas se numeran 1, 2, 3, y así sucesivamente, en orden. No se dio ningún veredicto."],
+      [/^The chain first departs at entry (\d+)\. Recomputing that entry from the link before it gives a different hash than the one stated in the record\.$/, "La cadena se desvía por primera vez en la entrada $1. Al recalcular esa entrada desde el enlace anterior se obtiene un hash distinto del declarado en el registro."],
+      [/^Replay note: this record departs from its own stated hashes at entry (\d+)\. The hash below is the terminal hash recomputed from the entry texts exactly as pasted\.$/, "Replay note: este registro se desvía de sus propios hashes declarados en la entrada $1. El hash de abajo es el hash terminal recalculado a partir de los textos de las entradas tal como se pegaron."]
+    ]
+  },
+  fr: {
+    strings: {
+      "A hash chain proves a record matches itself. It does not prove the record you are holding is the record that existed at some earlier time, because anyone who rewrites the chain can reseal it and hand you a new terminal hash that checks out. An anchor closes that gap. You take the chain's terminal hash and place it somewhere public, dated, and outside your control. Later, any copy of the record can be checked against what was placed. If the hashes differ, the copy is not the anchored record, no matter how cleanly it replays.": "Une chaîne de hachage prouve qu'un enregistrement correspond à lui-même. Elle ne prouve pas que l'enregistrement que vous tenez est celui qui existait à un moment antérieur, car quiconque réécrit la chaîne peut la resceller et vous remettre un nouveau hash terminal qui passe la vérification. Un anchor comble ce vide. Vous prenez le hash terminal de la chaîne et vous le placez quelque part de public, de daté, et hors de votre contrôle. Plus tard, n'importe quelle copie de l'enregistrement peut être comparée à ce qui a été placé. Si les hashes diffèrent, la copie n'est pas l'enregistrement lié à l'anchor, aussi proprement qu'elle se rejoue.",
+      "Everything on this page is computed on your own device. Nothing is uploaded, no account is needed, nothing is stored, and the page makes no external requests. Closing the page clears everything on it.": "Tout sur cette page est calculé sur votre propre appareil. Rien n'est envoyé, aucun compte n'est nécessaire, rien n'est conservé, et la page ne fait aucune requête externe. Fermer la page efface tout ce qu'elle contient.",
+      "The chain recipe (same as Lessons 2 to 4)": "La recette de la chaîne (la même que dans les leçons 2 à 4)",
+      "Genesis link: 64 zero characters.": "Genesis link: 64 caractères zéro.",
+      "Entry hash: SHA-256 of (previous hash + newline + entry text), UTF-8, lowercase hex.": "Entry hash: SHA-256 de (previous hash + newline + entry text), UTF-8, lowercase hex.",
+      "Record format (same as Lessons 3 and 4): the first line is": "Format de l'enregistrement (le même que dans les leçons 3 et 4): la première ligne est",
+      ", then one line per entry:": ", puis une ligne par entrée:",
+      "Part 1": "Partie 1",
+      "Part 2": "Partie 2",
+      "Part 3": "Partie 3",
+      "The placed anchor": "L'anchor placé",
+      "Below is one hash, fixed in advance. In Part 2 you will check records against it. You can leave it as it stands or paste in a different one.": "Ci-dessous se trouve un hash, fixé à l'avance. Dans la partie 2, vous comparerez des enregistrements à celui-ci. Vous pouvez le laisser tel quel ou en coller un autre.",
+      "One 64 character hash. This field is what Part 2 checks against.": "Un hash de 64 caractères. C'est par rapport à ce champ que la partie 2 vérifie.",
+      "Check a record against the placed anchor": "Vérifier un enregistrement par rapport à l'anchor placé",
+      "Paste a record, or load one of the two supplied records. Checking does two separate things and reports both: it replays the record against its own stated anchor, and it compares the recomputed terminal hash against the placed anchor above. The two results are kept separate on purpose.": "Collez un enregistrement, ou chargez l'un des deux enregistrements fournis. La vérification fait deux choses séparées et rapporte les deux: elle rejoue l'enregistrement par rapport à son propre anchor déclaré, et elle compare le hash terminal recalculé à l'anchor placé ci-dessus. Les deux résultats sont gardés séparés à dessein.",
+      "Check": "Vérifier",
+      "Result 1: Replay against the record's own stated anchor": "Résultat 1: Replay par rapport au propre anchor déclaré de l'enregistrement",
+      "Result 2: Against the placed anchor": "Résultat 2: Par rapport à l'anchor placé",
+      "Recomputed terminal hash": "Hash terminal recalculé",
+      "A record can replay MATCH against its own stated anchor and still not be the anchored record. The stated anchor travels with the record, so whoever hands you the record chooses it. The placed anchor was fixed earlier, somewhere the record's holder does not control.": "Un enregistrement peut rejouer MATCH par rapport à son propre anchor déclaré et ne pas être pour autant l'enregistrement de l'anchor. L'anchor déclaré voyage avec l'enregistrement, donc celui qui vous remet l'enregistrement le choisit. L'anchor placé a été fixé plus tôt, quelque part que le détenteur de l'enregistrement ne contrôle pas.",
+      "Place your own anchor": "Placez votre propre anchor",
+      "Paste a chain record of your own, for example one you built in Lesson 2. The page replays it and computes its terminal hash. That hash, on its own, is the anchor statement to publish.": "Collez un de vos propres enregistrements de chaîne, par exemple un que vous avez construit dans la leçon 2. La page le rejoue et calcule son hash terminal. Ce hash, à lui seul, est l'anchor statement à publier.",
+      "Your record": "Votre enregistrement",
+      "Use the record above": "Utiliser l'enregistrement ci-dessus",
+      "Compute the anchor": "Calculer l'anchor",
+      "Copy the hash": "Copier le hash",
+      "Place the hash alone in a public place that carries its own date, a public post is enough. Then write down where it stands and when you placed it. The hash is the whole anchor; nothing else needs to be published.": "Placez le hash seul dans un endroit public qui porte sa propre date; une publication publique suffit. Notez ensuite où il se trouve et quand vous l'avez placé. Le hash est tout l'anchor; rien d'autre n'a besoin d'être publié.",
+      "Where it stands": "Où il se trouve",
+      "When placed": "Quand il a été placé",
+      "For example, the post or page where the hash stands": "Par exemple, la publication ou la page où se trouve le hash",
+      "These two fields are a scratch pad for composing your note. Nothing typed here is stored or sent anywhere.": "Ces deux champs sont un bloc-notes pour composer votre note. Rien de ce qui est tapé ici n'est conservé ni envoyé quelque part.",
+      "This page cannot date anything. The date bound is only as strong as the place the anchor stands in. An anchor dates a record; it does not bless it.": "Cette page ne peut rien dater. Le lien de la date n'est aussi fort que l'endroit où se tient l'anchor. Un anchor date un enregistrement; il ne le bénit pas.",
+      "The exercise": "L'exercice",
+      "Anchor one of your chains. Write down where the anchor stands and when you placed it. Tomorrow, or any day after, recompute the chain's anchor and compare it against what was placed.": "Placez l'anchor d'une de vos chaînes. Notez où se trouve l'anchor et quand vous l'avez placé. Demain, ou n'importe quel jour après, recalculez l'anchor de la chaîne et comparez-le à ce qui a été placé.",
+      "1. What does an anchor prove?": "1. Que prouve un anchor?",
+      "2. What does it NOT prove?": "2. Que ne prouve-t-il PAS?",
+      "Send back: the anchor, where it stands, and your two answers in your own words.": "Renvoyez: l'anchor, où il se trouve, et vos deux réponses dans vos propres mots.",
+      "StegLearn, Lesson 6 of the hash chain series. Earlier lessons: Hash Check, Chain Builder, Replay Bench, Divergence Finder, Signing Bench.": "StegLearn, leçon 6 de la série sur la chaîne de hachage. Leçons précédentes: Hash Check, Chain Builder, Replay Bench, Divergence Finder, Signing Bench.",
+      "The record field is empty. Paste a record first, or load Record A or Record B.": "Le champ de l'enregistrement est vide. Collez d'abord un enregistrement, ou chargez le Record A ou le Record B.",
+      "The first line could not be read. A record starts with a line in the form: anchor: <hash>": "La première ligne n'a pas pu être lue. Un enregistrement commence par une ligne de la forme: anchor: <hash>",
+      "The record has an anchor line but no entries. A record needs at least one entry line below the anchor.": "L'enregistrement a une ligne d'anchor mais aucune entrée. Un enregistrement a besoin d'au moins une ligne d'entrée sous l'anchor.",
+      "This browser cannot compute SHA-256 here, so no check was run. No verdict was given.": "Ce navigateur ne peut pas calculer SHA-256 ici, donc aucune vérification n'a été faite. Aucun verdict n'a été donné.",
+      "Every entry recomputes to its stated hash, but the recomputed terminal hash does not equal the anchor stated at the top of the record.": "Chaque entrée se recalcule vers son hash déclaré, mais le hash terminal recalculé n'est pas égal à l'anchor déclaré en haut de l'enregistrement.",
+      "Every entry recomputes from genesis to the hash stated in the record, and the terminal hash equals the anchor stated at the top of the record.": "Chaque entrée se recalcule depuis la genèse jusqu'au hash déclaré dans l'enregistrement, et le hash terminal est égal à l'anchor déclaré en haut de l'enregistrement.",
+      "The placed anchor field does not hold a 64 character hash, so the record could not be checked against it. Fix the placed anchor in Part 1 and check again. The replay result above still stands on its own.": "Le champ de l'anchor placé ne contient pas un hash de 64 caractères, donc l'enregistrement n'a pas pu être vérifié par rapport à lui. Corrigez l'anchor placé dans la partie 1 et vérifiez à nouveau. Le résultat du replay ci-dessus tient toujours tout seul.",
+      "The recomputed terminal hash is the placed anchor, character for character. This is the record that was anchored.": "Le hash terminal recalculé est l'anchor placé, caractère pour caractère. C'est l'enregistrement d'où l'anchor placé a été pris.",
+      "The recomputed terminal hash differs from the placed anchor. Whatever this record is, it is not the record the placed anchor was taken from.": "Le hash terminal recalculé diffère de l'anchor placé. Quoi que soit cet enregistrement, ce n'est pas l'enregistrement d'où l'anchor placé a été pris.",
+      "This browser cannot compute SHA-256 here, so no anchor was computed.": "Ce navigateur ne peut pas calculer SHA-256 ici, donc aucun anchor n'a été calculé.",
+      "Replay note: the entries recompute cleanly, but the recomputed terminal hash differs from the anchor stated at the top of the record. The hash below is the recomputed terminal hash.": "Replay note: les entrées se recalculent proprement, mais le hash terminal recalculé diffère de l'anchor déclaré en haut de l'enregistrement. Le hash ci-dessous est le hash terminal recalculé.",
+      "Replay note: the record replays MATCH against its own stated anchor. The hash below is its terminal hash.": "Replay note: l'enregistrement rejoue MATCH par rapport à son propre anchor déclaré. Le hash ci-dessous est son hash terminal."
+    },
+    patterns: [
+      [/^Placed anchor — copied from a public post dated (\d{4}-\d{2}-\d{2})\. The hash below is all that was published\.$/, "Anchor placé — copié d'une publication publique datée du $1. Le hash ci-dessous est tout ce qui a été publié."],
+      [/^For example, (\d{4}-\d{2}-\d{2})$/, "Par exemple, $1"],
+      [/^Line (\d+) of the record could not be read: "([\s\S]*)"\. Each entry line takes the form: N \| hash \| text\. No verdict was given\.$/, "La ligne $1 de l'enregistrement n'a pas pu être lue: \"$2\". Chaque ligne d'entrée prend la forme: N | hash | text. Aucun verdict n'a été donné."],
+      [/^The entry numbers are out of order at line (\d+) of the record\. Entries are numbered 1, 2, 3, and so on, in order\. No verdict was given\.$/, "Les numéros d'entrée sont dans le désordre à la ligne $1 de l'enregistrement. Les entrées sont numérotées 1, 2, 3, et ainsi de suite, dans l'ordre. Aucun verdict n'a été donné."],
+      [/^The chain first departs at entry (\d+)\. Recomputing that entry from the link before it gives a different hash than the one stated in the record\.$/, "La chaîne s'écarte pour la première fois à l'entrée $1. Recalculer cette entrée à partir du lien qui la précède donne un hash différent de celui déclaré dans l'enregistrement."],
+      [/^Replay note: this record departs from its own stated hashes at entry (\d+)\. The hash below is the terminal hash recomputed from the entry texts exactly as pasted\.$/, "Replay note: cet enregistrement s'écarte de ses propres hashes déclarés à l'entrée $1. Le hash ci-dessous est le hash terminal recalculé à partir des textes des entrées exactement tels qu'ils ont été collés."]
+    ]
+  },
+  it: {
+    strings: {
+      "A hash chain proves a record matches itself. It does not prove the record you are holding is the record that existed at some earlier time, because anyone who rewrites the chain can reseal it and hand you a new terminal hash that checks out. An anchor closes that gap. You take the chain's terminal hash and place it somewhere public, dated, and outside your control. Later, any copy of the record can be checked against what was placed. If the hashes differ, the copy is not the anchored record, no matter how cleanly it replays.": "Una catena di hash dimostra che un record corrisponde a se stesso. Non dimostra che il record che hai in mano sia il record che esisteva in un momento precedente, perché chiunque riscriva la catena può risigillarla e darti un nuovo hash terminale che supera la verifica. Un anchor chiude questo vuoto. Prendi l'hash terminale della catena e lo metti in un luogo pubblico, datato e fuori dal tuo controllo. In seguito, qualsiasi copia del record può essere confrontata con ciò che è stato messo. Se gli hash differiscono, la copia non è il record dell'anchor, per quanto pulitamente si riproduca.",
+      "Everything on this page is computed on your own device. Nothing is uploaded, no account is needed, nothing is stored, and the page makes no external requests. Closing the page clears everything on it.": "Tutto in questa pagina viene calcolato sul tuo dispositivo. Non viene caricato niente, non serve nessun account, non viene conservato niente e la pagina non fa nessuna richiesta esterna. Chiudendo la pagina si cancella tutto ciò che contiene.",
+      "The chain recipe (same as Lessons 2 to 4)": "La ricetta della catena (la stessa delle lezioni da 2 a 4)",
+      "Genesis link: 64 zero characters.": "Genesis link: 64 caratteri zero.",
+      "Entry hash: SHA-256 of (previous hash + newline + entry text), UTF-8, lowercase hex.": "Entry hash: SHA-256 di (previous hash + newline + entry text), UTF-8, lowercase hex.",
+      "Record format (same as Lessons 3 and 4): the first line is": "Formato del record (lo stesso delle lezioni 3 e 4): la prima riga è",
+      ", then one line per entry:": ", poi una riga per ogni voce:",
+      "Part 1": "Parte 1",
+      "Part 2": "Parte 2",
+      "Part 3": "Parte 3",
+      "The placed anchor": "L'anchor messo",
+      "Below is one hash, fixed in advance. In Part 2 you will check records against it. You can leave it as it stands or paste in a different one.": "Qui sotto c'è un hash, fissato in anticipo. Nella Parte 2 confronterai i record con esso. Puoi lasciarlo com'è o incollarne un altro.",
+      "One 64 character hash. This field is what Part 2 checks against.": "Un hash di 64 caratteri. Questo campo è quello con cui la Parte 2 confronta.",
+      "Check a record against the placed anchor": "Controllare un record rispetto all'anchor messo",
+      "Paste a record, or load one of the two supplied records. Checking does two separate things and reports both: it replays the record against its own stated anchor, and it compares the recomputed terminal hash against the placed anchor above. The two results are kept separate on purpose.": "Incolla un record, o carica uno dei due record forniti. Il controllo fa due cose separate e le riporta entrambe: riproduce il record rispetto al suo anchor dichiarato, e confronta l'hash terminale ricalcolato con l'anchor messo qui sopra. I due risultati sono tenuti separati di proposito.",
+      "Check": "Controlla",
+      "Result 1: Replay against the record's own stated anchor": "Risultato 1: Replay rispetto all'anchor dichiarato del record stesso",
+      "Result 2: Against the placed anchor": "Risultato 2: Rispetto all'anchor messo",
+      "Recomputed terminal hash": "Hash terminale ricalcolato",
+      "A record can replay MATCH against its own stated anchor and still not be the anchored record. The stated anchor travels with the record, so whoever hands you the record chooses it. The placed anchor was fixed earlier, somewhere the record's holder does not control.": "Un record può riprodursi con MATCH rispetto al suo anchor dichiarato e comunque non essere il record dell'anchor. L'anchor dichiarato viaggia con il record, quindi chi ti consegna il record lo sceglie lui. L'anchor messo è stato fissato prima, in un luogo che chi detiene il record non controlla.",
+      "Place your own anchor": "Metti il tuo anchor",
+      "Paste a chain record of your own, for example one you built in Lesson 2. The page replays it and computes its terminal hash. That hash, on its own, is the anchor statement to publish.": "Incolla un tuo record di catena, per esempio uno che hai costruito nella Lezione 2. La pagina lo riproduce e calcola il suo hash terminale. Quell'hash, da solo, è l'anchor statement da pubblicare.",
+      "Your record": "Il tuo record",
+      "Use the record above": "Usa il record qui sopra",
+      "Compute the anchor": "Calcola l'anchor",
+      "Copy the hash": "Copia l'hash",
+      "Place the hash alone in a public place that carries its own date, a public post is enough. Then write down where it stands and when you placed it. The hash is the whole anchor; nothing else needs to be published.": "Metti l'hash da solo in un luogo pubblico che porta la sua data; un post pubblico basta. Poi annota dove si trova e quando l'hai messo. L'hash è tutto l'anchor; non serve pubblicare nient'altro.",
+      "Where it stands": "Dove si trova",
+      "When placed": "Quando è stato messo",
+      "For example, the post or page where the hash stands": "Per esempio, il post o la pagina dove si trova l'hash",
+      "These two fields are a scratch pad for composing your note. Nothing typed here is stored or sent anywhere.": "Questi due campi sono un blocco per appunti per comporre la tua nota. Niente di ciò che scrivi qui viene conservato o inviato da qualche parte.",
+      "This page cannot date anything. The date bound is only as strong as the place the anchor stands in. An anchor dates a record; it does not bless it.": "Questa pagina non può datare niente. Il vincolo della data è forte solo quanto il luogo in cui sta l'anchor. Un anchor data un record; non lo benedice.",
+      "The exercise": "L'esercizio",
+      "Anchor one of your chains. Write down where the anchor stands and when you placed it. Tomorrow, or any day after, recompute the chain's anchor and compare it against what was placed.": "Metti l'anchor di una delle tue catene. Annota dove sta l'anchor e quando l'hai messo. Domani, o in qualsiasi giorno successivo, ricalcola l'anchor della catena e confrontalo con ciò che è stato messo.",
+      "1. What does an anchor prove?": "1. Che cosa dimostra un anchor?",
+      "2. What does it NOT prove?": "2. Che cosa NON dimostra?",
+      "Send back: the anchor, where it stands, and your two answers in your own words.": "Rimanda indietro: l'anchor, dove si trova, e le tue due risposte con parole tue.",
+      "StegLearn, Lesson 6 of the hash chain series. Earlier lessons: Hash Check, Chain Builder, Replay Bench, Divergence Finder, Signing Bench.": "StegLearn, lezione 6 della serie sulla catena di hash. Lezioni precedenti: Hash Check, Chain Builder, Replay Bench, Divergence Finder, Signing Bench.",
+      "The record field is empty. Paste a record first, or load Record A or Record B.": "Il campo del record è vuoto. Prima incolla un record, o carica il Record A o il Record B.",
+      "The first line could not be read. A record starts with a line in the form: anchor: <hash>": "La prima riga non ha potuto essere letta. Un record inizia con una riga nella forma: anchor: <hash>",
+      "The record has an anchor line but no entries. A record needs at least one entry line below the anchor.": "Il record ha una riga di anchor ma nessuna voce. Un record ha bisogno di almeno una riga di voce sotto l'anchor.",
+      "This browser cannot compute SHA-256 here, so no check was run. No verdict was given.": "Questo browser non può calcolare SHA-256 qui, quindi non è stato fatto nessun controllo. Non è stato dato nessun verdetto.",
+      "Every entry recomputes to its stated hash, but the recomputed terminal hash does not equal the anchor stated at the top of the record.": "Ogni voce si ricalcola al suo hash dichiarato, ma l'hash terminale ricalcolato non è uguale all'anchor dichiarato in cima al record.",
+      "Every entry recomputes from genesis to the hash stated in the record, and the terminal hash equals the anchor stated at the top of the record.": "Ogni voce si ricalcola dalla genesi fino all'hash dichiarato nel record, e l'hash terminale è uguale all'anchor dichiarato in cima al record.",
+      "The placed anchor field does not hold a 64 character hash, so the record could not be checked against it. Fix the placed anchor in Part 1 and check again. The replay result above still stands on its own.": "Il campo dell'anchor messo non contiene un hash di 64 caratteri, quindi il record non ha potuto essere controllato rispetto a esso. Correggi l'anchor messo nella Parte 1 e controlla di nuovo. Il risultato del replay qui sopra resta valido da solo.",
+      "The recomputed terminal hash is the placed anchor, character for character. This is the record that was anchored.": "L'hash terminale ricalcolato è l'anchor messo, carattere per carattere. Questo è il record da cui è stato preso l'anchor.",
+      "The recomputed terminal hash differs from the placed anchor. Whatever this record is, it is not the record the placed anchor was taken from.": "L'hash terminale ricalcolato differisce dall'anchor messo. Qualunque cosa sia questo record, non è il record da cui è stato preso l'anchor messo.",
+      "This browser cannot compute SHA-256 here, so no anchor was computed.": "Questo browser non può calcolare SHA-256 qui, quindi non è stato calcolato nessun anchor.",
+      "Replay note: the entries recompute cleanly, but the recomputed terminal hash differs from the anchor stated at the top of the record. The hash below is the recomputed terminal hash.": "Replay note: le voci si ricalcolano pulitamente, ma l'hash terminale ricalcolato differisce dall'anchor dichiarato in cima al record. L'hash qui sotto è l'hash terminale ricalcolato.",
+      "Replay note: the record replays MATCH against its own stated anchor. The hash below is its terminal hash.": "Replay note: il record si riproduce con MATCH rispetto al suo anchor dichiarato. L'hash qui sotto è il suo hash terminale."
+    },
+    patterns: [
+      [/^Placed anchor — copied from a public post dated (\d{4}-\d{2}-\d{2})\. The hash below is all that was published\.$/, "Anchor messo — copiato da un post pubblico datato $1. L'hash qui sotto è tutto ciò che è stato pubblicato."],
+      [/^For example, (\d{4}-\d{2}-\d{2})$/, "Per esempio, $1"],
+      [/^Line (\d+) of the record could not be read: "([\s\S]*)"\. Each entry line takes the form: N \| hash \| text\. No verdict was given\.$/, "La riga $1 del record non ha potuto essere letta: \"$2\". Ogni riga di voce ha la forma: N | hash | text. Non è stato dato nessun verdetto."],
+      [/^The entry numbers are out of order at line (\d+) of the record\. Entries are numbered 1, 2, 3, and so on, in order\. No verdict was given\.$/, "I numeri delle voci sono fuori ordine alla riga $1 del record. Le voci sono numerate 1, 2, 3, e così via, in ordine. Non è stato dato nessun verdetto."],
+      [/^The chain first departs at entry (\d+)\. Recomputing that entry from the link before it gives a different hash than the one stated in the record\.$/, "La catena si discosta per la prima volta alla voce $1. Ricalcolando quella voce dal collegamento precedente si ottiene un hash diverso da quello dichiarato nel record."],
+      [/^Replay note: this record departs from its own stated hashes at entry (\d+)\. The hash below is the terminal hash recomputed from the entry texts exactly as pasted\.$/, "Replay note: questo record si discosta dai suoi hash dichiarati alla voce $1. L'hash qui sotto è l'hash terminale ricalcolato dai testi delle voci esattamente come sono stati incollati."]
+    ]
+  },
+  nl: {
+    strings: {
+      "A hash chain proves a record matches itself. It does not prove the record you are holding is the record that existed at some earlier time, because anyone who rewrites the chain can reseal it and hand you a new terminal hash that checks out. An anchor closes that gap. You take the chain's terminal hash and place it somewhere public, dated, and outside your control. Later, any copy of the record can be checked against what was placed. If the hashes differ, the copy is not the anchored record, no matter how cleanly it replays.": "Een hashketen bewijst dat een record met zichzelf overeenkomt. Het bewijst niet dat het record dat je vasthoudt het record is dat op een eerder moment bestond, want iedereen die de keten herschrijft kan hem opnieuw verzegelen en je een nieuwe terminal hash geven die de controle doorstaat. Een anchor dicht dat gat. Je neemt de terminal hash van de keten en plaatst die ergens publiek, gedateerd en buiten je controle. Later kan elke kopie van het record worden vergeleken met wat er is geplaatst. Als de hashes verschillen, is de kopie niet het record van de anchor, hoe schoon de replay ook is.",
+      "Everything on this page is computed on your own device. Nothing is uploaded, no account is needed, nothing is stored, and the page makes no external requests. Closing the page clears everything on it.": "Alles op deze pagina wordt berekend op je eigen apparaat. Er wordt niets geüpload, er is geen account nodig, er wordt niets bewaard en de pagina doet geen externe verzoeken. De pagina sluiten wist alles erop.",
+      "The chain recipe (same as Lessons 2 to 4)": "Het ketenrecept (hetzelfde als in les 2 tot en met 4)",
+      "Genesis link: 64 zero characters.": "Genesis link: 64 nultekens.",
+      "Entry hash: SHA-256 of (previous hash + newline + entry text), UTF-8, lowercase hex.": "Entry hash: SHA-256 van (previous hash + newline + entry text), UTF-8, lowercase hex.",
+      "Record format (same as Lessons 3 and 4): the first line is": "Recordformaat (hetzelfde als in les 3 en 4): de eerste regel is",
+      ", then one line per entry:": ", daarna één regel per entry:",
+      "Part 1": "Deel 1",
+      "Part 2": "Deel 2",
+      "Part 3": "Deel 3",
+      "The placed anchor": "De geplaatste anchor",
+      "Below is one hash, fixed in advance. In Part 2 you will check records against it. You can leave it as it stands or paste in a different one.": "Hieronder staat één hash, van tevoren vastgelegd. In Deel 2 controleer je records ertegen. Je kunt hem laten staan zoals hij is, of een andere plakken.",
+      "One 64 character hash. This field is what Part 2 checks against.": "Eén hash van 64 tekens. Dit veld is waar Deel 2 tegen controleert.",
+      "Check a record against the placed anchor": "Een record controleren tegen de geplaatste anchor",
+      "Paste a record, or load one of the two supplied records. Checking does two separate things and reports both: it replays the record against its own stated anchor, and it compares the recomputed terminal hash against the placed anchor above. The two results are kept separate on purpose.": "Plak een record, of laad een van de twee meegeleverde records. De controle doet twee aparte dingen en meldt beide: hij speelt het record opnieuw af tegen zijn eigen opgegeven anchor, en hij vergelijkt de opnieuw berekende terminal hash met de geplaatste anchor hierboven. De twee resultaten worden met opzet apart gehouden.",
+      "Check": "Controleer",
+      "Result 1: Replay against the record's own stated anchor": "Resultaat 1: Replay tegen de eigen opgegeven anchor van het record",
+      "Result 2: Against the placed anchor": "Resultaat 2: Tegen de geplaatste anchor",
+      "Recomputed terminal hash": "Opnieuw berekende terminal hash",
+      "A record can replay MATCH against its own stated anchor and still not be the anchored record. The stated anchor travels with the record, so whoever hands you the record chooses it. The placed anchor was fixed earlier, somewhere the record's holder does not control.": "Een record kan met MATCH afspelen tegen zijn eigen opgegeven anchor en toch niet het record van de anchor zijn. De opgegeven anchor reist met het record mee, dus wie je het record overhandigt, kiest hem. De geplaatste anchor is eerder vastgelegd, ergens waar de houder van het record geen controle over heeft.",
+      "Place your own anchor": "Plaats je eigen anchor",
+      "Paste a chain record of your own, for example one you built in Lesson 2. The page replays it and computes its terminal hash. That hash, on its own, is the anchor statement to publish.": "Plak een eigen ketenrecord, bijvoorbeeld een dat je in les 2 hebt gebouwd. De pagina speelt het opnieuw af en berekent zijn terminal hash. Die hash is op zichzelf het anchor statement om te publiceren.",
+      "Your record": "Jouw record",
+      "Use the record above": "Gebruik het record hierboven",
+      "Compute the anchor": "Bereken de anchor",
+      "Copy the hash": "Kopieer de hash",
+      "Place the hash alone in a public place that carries its own date, a public post is enough. Then write down where it stands and when you placed it. The hash is the whole anchor; nothing else needs to be published.": "Plaats de hash alleen op een publieke plek die zijn eigen datum draagt; een publieke post is genoeg. Schrijf daarna op waar hij staat en wanneer je hem hebt geplaatst. De hash is de hele anchor; er hoeft verder niets te worden gepubliceerd.",
+      "Where it stands": "Waar hij staat",
+      "When placed": "Wanneer geplaatst",
+      "For example, the post or page where the hash stands": "Bijvoorbeeld de post of pagina waar de hash staat",
+      "These two fields are a scratch pad for composing your note. Nothing typed here is stored or sent anywhere.": "Deze twee velden zijn een kladblok om je notitie op te stellen. Niets wat hier wordt getypt, wordt ergens bewaard of naartoe gestuurd.",
+      "This page cannot date anything. The date bound is only as strong as the place the anchor stands in. An anchor dates a record; it does not bless it.": "Deze pagina kan niets dateren. De datumverbinding is alleen zo sterk als de plek waar de anchor staat. Een anchor dateert een record; hij zegent het niet.",
+      "The exercise": "De oefening",
+      "Anchor one of your chains. Write down where the anchor stands and when you placed it. Tomorrow, or any day after, recompute the chain's anchor and compare it against what was placed.": "Plaats de anchor van een van je ketens. Schrijf op waar de anchor staat en wanneer je hem hebt geplaatst. Bereken morgen, of op een willekeurige dag daarna, de anchor van de keten opnieuw en vergelijk hem met wat er is geplaatst.",
+      "1. What does an anchor prove?": "1. Wat bewijst een anchor?",
+      "2. What does it NOT prove?": "2. Wat bewijst hij NIET?",
+      "Send back: the anchor, where it stands, and your two answers in your own words.": "Stuur terug: de anchor, waar hij staat, en je twee antwoorden in je eigen woorden.",
+      "StegLearn, Lesson 6 of the hash chain series. Earlier lessons: Hash Check, Chain Builder, Replay Bench, Divergence Finder, Signing Bench.": "StegLearn, les 6 van de hashketenreeks. Eerdere lessen: Hash Check, Chain Builder, Replay Bench, Divergence Finder, Signing Bench.",
+      "The record field is empty. Paste a record first, or load Record A or Record B.": "Het recordveld is leeg. Plak eerst een record, of laad Record A of Record B.",
+      "The first line could not be read. A record starts with a line in the form: anchor: <hash>": "De eerste regel kon niet worden gelezen. Een record begint met een regel in de vorm: anchor: <hash>",
+      "The record has an anchor line but no entries. A record needs at least one entry line below the anchor.": "Het record heeft een anchorregel maar geen entries. Een record heeft minstens één entryregel onder de anchor nodig.",
+      "This browser cannot compute SHA-256 here, so no check was run. No verdict was given.": "Deze browser kan hier geen SHA-256 berekenen, dus er is geen controle uitgevoerd. Er is geen oordeel gegeven.",
+      "Every entry recomputes to its stated hash, but the recomputed terminal hash does not equal the anchor stated at the top of the record.": "Elke entry berekent opnieuw tot zijn opgegeven hash, maar de opnieuw berekende terminal hash is niet gelijk aan de anchor die bovenaan het record staat opgegeven.",
+      "Every entry recomputes from genesis to the hash stated in the record, and the terminal hash equals the anchor stated at the top of the record.": "Elke entry berekent opnieuw vanaf de genesis tot de hash die in het record staat opgegeven, en de terminal hash is gelijk aan de anchor die bovenaan het record staat opgegeven.",
+      "The placed anchor field does not hold a 64 character hash, so the record could not be checked against it. Fix the placed anchor in Part 1 and check again. The replay result above still stands on its own.": "Het veld van de geplaatste anchor bevat geen hash van 64 tekens, dus het record kon er niet tegen worden gecontroleerd. Corrigeer de geplaatste anchor in Deel 1 en controleer opnieuw. Het replayresultaat hierboven blijft op zichzelf staan.",
+      "The recomputed terminal hash is the placed anchor, character for character. This is the record that was anchored.": "De opnieuw berekende terminal hash is de geplaatste anchor, teken voor teken. Dit is het record waarvan de anchor is genomen.",
+      "The recomputed terminal hash differs from the placed anchor. Whatever this record is, it is not the record the placed anchor was taken from.": "De opnieuw berekende terminal hash verschilt van de geplaatste anchor. Wat dit record ook is, het is niet het record waarvan de geplaatste anchor is genomen.",
+      "This browser cannot compute SHA-256 here, so no anchor was computed.": "Deze browser kan hier geen SHA-256 berekenen, dus er is geen anchor berekend.",
+      "Replay note: the entries recompute cleanly, but the recomputed terminal hash differs from the anchor stated at the top of the record. The hash below is the recomputed terminal hash.": "Replay note: de entries berekenen schoon opnieuw, maar de opnieuw berekende terminal hash verschilt van de anchor die bovenaan het record staat opgegeven. De hash hieronder is de opnieuw berekende terminal hash.",
+      "Replay note: the record replays MATCH against its own stated anchor. The hash below is its terminal hash.": "Replay note: het record speelt met MATCH af tegen zijn eigen opgegeven anchor. De hash hieronder is zijn terminal hash."
+    },
+    patterns: [
+      [/^Placed anchor — copied from a public post dated (\d{4}-\d{2}-\d{2})\. The hash below is all that was published\.$/, "Geplaatste anchor — gekopieerd uit een publieke post gedateerd $1. De hash hieronder is alles wat er is gepubliceerd."],
+      [/^For example, (\d{4}-\d{2}-\d{2})$/, "Bijvoorbeeld, $1"],
+      [/^Line (\d+) of the record could not be read: "([\s\S]*)"\. Each entry line takes the form: N \| hash \| text\. No verdict was given\.$/, "Regel $1 van het record kon niet worden gelezen: \"$2\". Elke entryregel heeft de vorm: N | hash | text. Er is geen oordeel gegeven."],
+      [/^The entry numbers are out of order at line (\d+) of the record\. Entries are numbered 1, 2, 3, and so on, in order\. No verdict was given\.$/, "De entrynummers staan niet op volgorde bij regel $1 van het record. Entries zijn genummerd 1, 2, 3, enzovoort, op volgorde. Er is geen oordeel gegeven."],
+      [/^The chain first departs at entry (\d+)\. Recomputing that entry from the link before it gives a different hash than the one stated in the record\.$/, "De keten wijkt voor het eerst af bij entry $1. Die entry opnieuw berekenen vanaf de link ervoor geeft een andere hash dan de hash die in het record staat opgegeven."],
+      [/^Replay note: this record departs from its own stated hashes at entry (\d+)\. The hash below is the terminal hash recomputed from the entry texts exactly as pasted\.$/, "Replay note: dit record wijkt af van zijn eigen opgegeven hashes bij entry $1. De hash hieronder is de terminal hash, opnieuw berekend uit de entryteksten precies zoals ze zijn geplakt."]
+    ]
+  },
+  ja: {
+    strings: {
+      "A hash chain proves a record matches itself. It does not prove the record you are holding is the record that existed at some earlier time, because anyone who rewrites the chain can reseal it and hand you a new terminal hash that checks out. An anchor closes that gap. You take the chain's terminal hash and place it somewhere public, dated, and outside your control. Later, any copy of the record can be checked against what was placed. If the hashes differ, the copy is not the anchored record, no matter how cleanly it replays.": "ハッシュチェーンは、レコードがそれ自身と一致することを証明します。しかし、あなたが持っているレコードが、以前のある時点で存在したレコードそのものであることは証明しません。チェーンを書き換えた人は、もう一度封をして、検証に通る新しいターミナルハッシュを渡すことができるからです。anchor はその隙間を埋めます。チェーンのターミナルハッシュを取り、日付が付き、自分の管理の及ばない公共の場所に置きます。後から、レコードのどのコピーも、置かれたものと照合できます。ハッシュが違えば、そのコピーは anchor のレコードではありません。どれだけきれいにリプレイできても同じです。",
+      "Everything on this page is computed on your own device. Nothing is uploaded, no account is needed, nothing is stored, and the page makes no external requests. Closing the page clears everything on it.": "このページの計算はすべて、あなた自身のデバイス上で行われます。何もアップロードされず、アカウントは不要で、何も保存されず、ページは外部へのリクエストを一切しません。ページを閉じると、その上のものはすべて消えます。",
+      "The chain recipe (same as Lessons 2 to 4)": "チェーンのレシピ（レッスン2から4までと同じ）",
+      "Genesis link: 64 zero characters.": "Genesis link: 64個のゼロ文字。",
+      "Entry hash: SHA-256 of (previous hash + newline + entry text), UTF-8, lowercase hex.": "Entry hash: (previous hash + newline + entry text) の SHA-256、UTF-8、lowercase hex。",
+      "Record format (same as Lessons 3 and 4): the first line is": "レコードの形式（レッスン3と4と同じ）：最初の行は",
+      ", then one line per entry:": "、続いてエントリごとに1行：",
+      "Part 1": "パート1",
+      "Part 2": "パート2",
+      "Part 3": "パート3",
+      "The placed anchor": "置かれた anchor",
+      "Below is one hash, fixed in advance. In Part 2 you will check records against it. You can leave it as it stands or paste in a different one.": "下にあるのは、あらかじめ固定された1つのハッシュです。パート2では、これとレコードを照合します。そのままにしておいても、別のものを貼り付けても構いません。",
+      "One 64 character hash. This field is what Part 2 checks against.": "64文字のハッシュが1つ。このフィールドが、パート2の照合の相手です。",
+      "Check a record against the placed anchor": "置かれた anchor とレコードを照合する",
+      "Paste a record, or load one of the two supplied records. Checking does two separate things and reports both: it replays the record against its own stated anchor, and it compares the recomputed terminal hash against the placed anchor above. The two results are kept separate on purpose.": "レコードを貼り付けるか、用意された2つのレコードのどちらかを読み込んでください。照合は別々の2つのことを行い、両方を報告します。レコードを、それ自身に書かれた anchor に対してリプレイすること、そして、再計算したターミナルハッシュを上の置かれた anchor と比べることです。この2つの結果は、意図的に分けてあります。",
+      "Check": "照合する",
+      "Result 1: Replay against the record's own stated anchor": "結果1：レコード自身に書かれた anchor に対するリプレイ",
+      "Result 2: Against the placed anchor": "結果2：置かれた anchor に対して",
+      "Recomputed terminal hash": "再計算したターミナルハッシュ",
+      "A record can replay MATCH against its own stated anchor and still not be the anchored record. The stated anchor travels with the record, so whoever hands you the record chooses it. The placed anchor was fixed earlier, somewhere the record's holder does not control.": "レコードは、それ自身に書かれた anchor に対して MATCH とリプレイできても、anchor のレコードであるとは限りません。書かれた anchor はレコードと一緒に移動するので、レコードを渡す人がそれを選びます。置かれた anchor は、それより前に、レコードの持ち主の管理が及ばない場所で固定されました。",
+      "Place your own anchor": "自分の anchor を置く",
+      "Paste a chain record of your own, for example one you built in Lesson 2. The page replays it and computes its terminal hash. That hash, on its own, is the anchor statement to publish.": "自分のチェーンレコードを貼り付けてください。たとえばレッスン2で作ったものなどです。ページはそれをリプレイし、ターミナルハッシュを計算します。そのハッシュ単体が、公開する anchor statement です。",
+      "Your record": "あなたのレコード",
+      "Use the record above": "上のレコードを使う",
+      "Compute the anchor": "anchor を計算する",
+      "Copy the hash": "ハッシュをコピーする",
+      "Place the hash alone in a public place that carries its own date, a public post is enough. Then write down where it stands and when you placed it. The hash is the whole anchor; nothing else needs to be published.": "ハッシュだけを、それ自身の日付を持つ公共の場所に置いてください。公開投稿で十分です。それから、それがどこにあり、いつ置いたかを書き留めてください。ハッシュが anchor のすべてです。他に公開するものは何もありません。",
+      "Where it stands": "置かれている場所",
+      "When placed": "置いた日時",
+      "For example, the post or page where the hash stands": "たとえば、ハッシュが置かれている投稿やページ",
+      "These two fields are a scratch pad for composing your note. Nothing typed here is stored or sent anywhere.": "この2つのフィールドは、メモを書くための下書き用です。ここに入力したものは、どこにも保存されず、送信されません。",
+      "This page cannot date anything. The date bound is only as strong as the place the anchor stands in. An anchor dates a record; it does not bless it.": "このページは、何ものにも日付を付けることはできません。日付の結びつきは、anchor が置かれている場所の強さまでしか強くありません。anchor はレコードに日付を付けますが、太鼓判を押すわけではありません。",
+      "The exercise": "練習",
+      "Anchor one of your chains. Write down where the anchor stands and when you placed it. Tomorrow, or any day after, recompute the chain's anchor and compare it against what was placed.": "自分のチェーンのどれか1つに anchor を置いてください。anchor がどこにあり、いつ置いたかを書き留めてください。明日、またはそれ以降のいつでも、チェーンの anchor を再計算し、置かれたものと比べてください。",
+      "1. What does an anchor prove?": "1. anchor は何を証明しますか？",
+      "2. What does it NOT prove?": "2. 何を証明しませんか？",
+      "Send back: the anchor, where it stands, and your two answers in your own words.": "返送するもの：anchor、それが置かれている場所、そして自分の言葉で書いた2つの答え。",
+      "StegLearn, Lesson 6 of the hash chain series. Earlier lessons: Hash Check, Chain Builder, Replay Bench, Divergence Finder, Signing Bench.": "StegLearn、ハッシュチェーンシリーズのレッスン6。これまでのレッスン：Hash Check、Chain Builder、Replay Bench、Divergence Finder、Signing Bench。",
+      "The record field is empty. Paste a record first, or load Record A or Record B.": "レコードのフィールドが空です。まずレコードを貼り付けるか、Record A か Record B を読み込んでください。",
+      "The first line could not be read. A record starts with a line in the form: anchor: <hash>": "最初の行が読み取れませんでした。レコードは次の形式の行から始まります：anchor: <hash>",
+      "The record has an anchor line but no entries. A record needs at least one entry line below the anchor.": "レコードには anchor の行がありますが、エントリがありません。レコードには anchor の下に少なくとも1行のエントリが必要です。",
+      "This browser cannot compute SHA-256 here, so no check was run. No verdict was given.": "このブラウザはここで SHA-256 を計算できないため、照合は実行されませんでした。判定は出ていません。",
+      "Every entry recomputes to its stated hash, but the recomputed terminal hash does not equal the anchor stated at the top of the record.": "すべてのエントリは、書かれたハッシュに再計算されますが、再計算したターミナルハッシュは、レコードの先頭に書かれた anchor と一致しません。",
+      "Every entry recomputes from genesis to the hash stated in the record, and the terminal hash equals the anchor stated at the top of the record.": "すべてのエントリはジェネシスからレコードに書かれたハッシュまで再計算され、ターミナルハッシュはレコードの先頭に書かれた anchor と一致します。",
+      "The placed anchor field does not hold a 64 character hash, so the record could not be checked against it. Fix the placed anchor in Part 1 and check again. The replay result above still stands on its own.": "置かれた anchor のフィールドには64文字のハッシュが入っていないため、このレコードをそれと照合できませんでした。パート1で置かれた anchor を直して、もう一度照合してください。上のリプレイ結果は、それ単体で有効です。",
+      "The recomputed terminal hash is the placed anchor, character for character. This is the record that was anchored.": "再計算したターミナルハッシュは、置かれた anchor そのもので、文字単位で一致します。これが anchor の元になったレコードです。",
+      "The recomputed terminal hash differs from the placed anchor. Whatever this record is, it is not the record the placed anchor was taken from.": "再計算したターミナルハッシュは、置かれた anchor と異なります。このレコードが何であれ、置かれた anchor が取られたレコードではありません。",
+      "This browser cannot compute SHA-256 here, so no anchor was computed.": "このブラウザはここで SHA-256 を計算できないため、anchor は計算されませんでした。",
+      "Replay note: the entries recompute cleanly, but the recomputed terminal hash differs from the anchor stated at the top of the record. The hash below is the recomputed terminal hash.": "Replay note: エントリはきれいに再計算されますが、再計算したターミナルハッシュは、レコードの先頭に書かれた anchor と異なります。下のハッシュは、再計算したターミナルハッシュです。",
+      "Replay note: the record replays MATCH against its own stated anchor. The hash below is its terminal hash.": "Replay note: レコードは、それ自身に書かれた anchor に対して MATCH とリプレイします。下のハッシュは、そのターミナルハッシュです。"
+    },
+    patterns: [
+      [/^Placed anchor — copied from a public post dated (\d{4}-\d{2}-\d{2})\. The hash below is all that was published\.$/, "置かれた anchor — $1 付けの公開投稿からコピーしたもの。下のハッシュが、公開されたもののすべてです。"],
+      [/^For example, (\d{4}-\d{2}-\d{2})$/, "たとえば、$1"],
+      [/^Line (\d+) of the record could not be read: "([\s\S]*)"\. Each entry line takes the form: N \| hash \| text\. No verdict was given\.$/, "レコードの $1 行目が読み取れませんでした：\"$2\"。各エントリ行の形式は次のとおりです：N | hash | text。判定は出ていません。"],
+      [/^The entry numbers are out of order at line (\d+) of the record\. Entries are numbered 1, 2, 3, and so on, in order\. No verdict was given\.$/, "レコードの $1 行目で、エントリ番号の順序が乱れています。エントリには 1、2、3 のように順番に番号が付いています。判定は出ていません。"],
+      [/^The chain first departs at entry (\d+)\. Recomputing that entry from the link before it gives a different hash than the one stated in the record\.$/, "チェーンはエントリ $1 で初めて外れます。そのエントリを直前のリンクから再計算すると、レコードに書かれたものとは違うハッシュになります。"],
+      [/^Replay note: this record departs from its own stated hashes at entry (\d+)\. The hash below is the terminal hash recomputed from the entry texts exactly as pasted\.$/, "Replay note: このレコードはエントリ $1 で、それ自身に書かれたハッシュから外れています。下のハッシュは、貼り付けられたエントリのテキストそのままから再計算したターミナルハッシュです。"]
+    ]
+  }
+};
+    </script>
+    <script src="/i18n.js?v=5"></script>
+  <script src="/kv-build.js?v=1"></script>
+</body>
+</html>

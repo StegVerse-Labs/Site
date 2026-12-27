@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EOS App Connect — StegLearn</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1a1a1a; --dim: #5a5a5a; --line: #c9c9c9; --bg: #ffffff; --card: #f4f4f2; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ececec; --dim: #a8a8a8; --line: #3d3d3d; --bg: #161616; --card: #202020; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px 48px; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 24px 0 6px; }
+  p { margin: 0 0 14px; }
+  .byline { color: var(--dim); font-size: 16px; margin-bottom: 18px; }
+  .note { color: var(--dim); font-size: 15px; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>EOS App Connect</h1>
+  <p class="byline">A StegVerse lesson, from the StegVerse record</p>
+  <p>Connection requests arrive as references, not addresses: how do I connect my workspace? The connect capability resolves the reference from the deck. When the deck holds several candidates, EOS asks which. Only when the deck holds none does it ask for the KV ID. The asking is part of the protocol, because a guessed connection is a wrong connection that happens to have succeeded.</p>
+  <p>Enablement gates on a standing StegWS node connection: until the node connection stands, the workspace connection does not, and when it lands, the enablement is receipted on both chains, the EOS side and the workspace side.</p>
+  <h2>The act</h2>
+  <p>The exercise resolves references against decks of several, of one, and of none, checks the question asked in each case, and lands an enablement against a standing node connection, verifying the receipts on both chains. The student's check is the several case: the capability asks rather than chooses.</p>
+  <h2>The dual receipt</h2>
+  <p>The pair at this integration is the enablement's two receipts, one on each chain the connection joins. Either side can show the connection standing; neither side's receipt alone is the connection, which is why both are written.</p>
+  <h2>What it proves, and what it does not prove</h2>
+  <p>What it proves: references can be resolved honestly, with ambiguity surfaced as a question and enablement gated on the node beneath it. What it does not prove: that the connected workspace's contents are sound. Connection is admission to ask, not endorsement of what is asked about.</p>
+  <p class="note"><a href="/">Return to the table of contents</a></p>
+</main>
+<script>
+window.I18N_EXTRA = {
+ "mr": {
+  "strings": {
+   "EOS App Connect": "EOS App Connect",
+   "A StegVerse lesson, from the StegVerse record": "Ek StegVerse paath, StegVerse record madhun",
+   "Connection requests arrive as references, not addresses: how do I connect my workspace? The connect capability resolves the reference from the deck. When the deck holds several candidates, EOS asks which. Only when the deck holds none does it ask for the KV ID. The asking is part of the protocol, because a guessed connection is a wrong connection that happens to have succeeded.": "Connection vinantya sandarbha mhanun yetat, patte mhanun nahi: mi maza workspace kasa jodu? Connect kshamata deck madhun sandarbha sodavte. Jevha deck madhe anek umedvar astat, tevha EOS konte te vicharte. Fakt jevha deck madhe ekahi nasto tevhach ti KV ID magte. Vicharne ha protocol cha bhag ahe, karan andaj lavlele connection mhanje chukiche connection je yogayogane yashasvi jhale.",
+   "Enablement gates on a standing StegWS node connection: until the node connection stands, the workspace connection does not, and when it lands, the enablement is receipted on both chains, the EOS side and the workspace side.": "Sakshamta ubhya asalelya StegWS node connection var avalambun ahe: node connection ubhe rahiparyant workspace connection ubhe rahat nahi, ani jevha te land hote, tevha sakshamtechi donhi chain var pavati milte, EOS bajula ani workspace bajula.",
+   "The act": "Kruti",
+   "The exercise resolves references against decks of several, of one, and of none, checks the question asked in each case, and lands an enablement against a standing node connection, verifying the receipts on both chains. The student's check is the several case: the capability asks rather than chooses.": "Ha sarav anek, ek, ani ekahi naslelya deck viruddha sandarbha sodavto, pratyek prakaranat vicharlela prashna tapasto, ani ubhya asalelya node connection viruddha sakshamta land karto, donhi chain varil pavatya padtalto. Vidyarthyachi tapasani mhanje anekancha prakar: kshamata nivadnyaivaji vicharte.",
+   "The dual receipt": "Pavtyanchi jodi",
+   "The pair at this integration is the enablement's two receipts, one on each chain the connection joins. Either side can show the connection standing; neither side's receipt alone is the connection, which is why both are written.": "Ya integration var jodi mhanje sakshamtechi don pavtya, connection jya don chain la jodate tya pratyek chain var ek. Donhi baju connection ubhe aslyache dakhavu shaktat; donhinpaiki konatyahi bajuchi ekati pavati mhanje connection nahi, mhanunch donhi lihilya jatat.",
+   "What it proves, and what it does not prove": "Te kay siddha karta, ani kay siddha karat nahi",
+   "What it proves: references can be resolved honestly, with ambiguity surfaced as a question and enablement gated on the node beneath it. What it does not prove: that the connected workspace's contents are sound. Connection is admission to ask, not endorsement of what is asked about.": "Te kay siddha karta: sandarbha pramanikpane sodavle jau shaktat, sandigdhata prashna mhanun samor yete ani sakshamta tyakhali asalelya node var avalambun aste. Te kay siddha karat nahi: jodlelya workspace chi samagri suudrudh ahe he. Connection mhanje vicharnyachi parvanagi, jyabaddal vicharle jate tyachi pushti nahi.",
+   "Return to the table of contents": "Anukramanikekade parat ja"
+  },
+  "patterns": []
+ },
+ "es": {
+  "strings": {
+   "EOS App Connect": "Conexión de la app EOS",
+   "A StegVerse lesson, from the StegVerse record": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "Connection requests arrive as references, not addresses: how do I connect my workspace? The connect capability resolves the reference from the deck. When the deck holds several candidates, EOS asks which. Only when the deck holds none does it ask for the KV ID. The asking is part of the protocol, because a guessed connection is a wrong connection that happens to have succeeded.": "Las solicitudes de conexión llegan como referencias, no como direcciones: ¿cómo conecto mi espacio de trabajo? La capacidad de conexión resuelve la referencia desde la baraja. Cuando la baraja contiene varios candidatos, EOS pregunta cuál. Solo cuando la baraja no contiene ninguno pide el KV ID. El preguntar es parte del protocolo, porque una conexión adivinada es una conexión equivocada que resulta haber tenido éxito.",
+   "Enablement gates on a standing StegWS node connection: until the node connection stands, the workspace connection does not, and when it lands, the enablement is receipted on both chains, the EOS side and the workspace side.": "La habilitación se compuerta sobre una conexión de nodo StegWS en pie: hasta que la conexión de nodo está en pie, la conexión del espacio de trabajo no lo está, y cuando cae, la habilitación se reciba en ambas cadenas, el lado EOS y el lado del espacio de trabajo.",
+   "The act": "El acto",
+   "The exercise resolves references against decks of several, of one, and of none, checks the question asked in each case, and lands an enablement against a standing node connection, verifying the receipts on both chains. The student's check is the several case: the capability asks rather than chooses.": "El ejercicio resuelve referencias frente a barajas de varios, de uno, y de ninguno, comprueba la pregunta hecha en cada caso, y hace caer una habilitación frente a una conexión de nodo en pie, verificando los recibos en ambas cadenas. La comprobación del estudiante es el caso de varios: la capacidad pregunta en lugar de elegir.",
+   "The dual receipt": "El recibo dual",
+   "The pair at this integration is the enablement's two receipts, one on each chain the connection joins. Either side can show the connection standing; neither side's receipt alone is the connection, which is why both are written.": "El par en esta integración son los dos recibos de la habilitación, uno en cada cadena que la conexión une. Cualquiera de los lados puede mostrar la conexión en pie; el recibo de un solo lado no es la conexión, y por eso se escriben ambos.",
+   "What it proves, and what it does not prove": "Lo que prueba, y lo que no prueba",
+   "What it proves: references can be resolved honestly, with ambiguity surfaced as a question and enablement gated on the node beneath it. What it does not prove: that the connected workspace's contents are sound. Connection is admission to ask, not endorsement of what is asked about.": "Lo que prueba: las referencias pueden resolverse honestamente, con la ambigüedad aflorada como una pregunta y la habilitación comportada sobre el nodo debajo de ella. Lo que no prueba: que los contenidos del espacio de trabajo conectado sean sólidos. La conexión es admisión para preguntar, no respaldo de aquello sobre lo que se pregunta.",
+   "Return to the table of contents": "Volver al índice"
+  },
+  "patterns": []
+ },
+ "fr": {
+  "strings": {
+   "EOS App Connect": "Connexion de l'application EOS",
+   "A StegVerse lesson, from the StegVerse record": "Une leçon StegVerse, tirée du registre StegVerse",
+   "Connection requests arrive as references, not addresses: how do I connect my workspace? The connect capability resolves the reference from the deck. When the deck holds several candidates, EOS asks which. Only when the deck holds none does it ask for the KV ID. The asking is part of the protocol, because a guessed connection is a wrong connection that happens to have succeeded.": "Les demandes de connexion arrivent comme des références, non comme des adresses : comment connecter mon espace de travail ? La capacité de connexion résout la référence depuis le jeu de cartes. Quand le jeu contient plusieurs candidats, EOS demande lequel. Ce n'est que lorsque le jeu n'en contient aucun qu'elle demande le KV ID. Le fait de demander fait partie du protocole, parce qu'une connexion devinée est une mauvaise connexion qui se trouve avoir réussi.",
+   "Enablement gates on a standing StegWS node connection: until the node connection stands, the workspace connection does not, and when it lands, the enablement is receipted on both chains, the EOS side and the workspace side.": "L'activation se verrouille sur une connexion de nœud StegWS debout : tant que la connexion de nœud ne se tient pas, la connexion de l'espace de travail ne se tient pas, et quand elle atterrit, l'activation est reçue sur les deux chaînes, le côté EOS et le côté espace de travail.",
+   "The act": "L'acte",
+   "The exercise resolves references against decks of several, of one, and of none, checks the question asked in each case, and lands an enablement against a standing node connection, verifying the receipts on both chains. The student's check is the several case: the capability asks rather than chooses.": "L'exercice résout les références face à des jeux de plusieurs, d'un seul, et d'aucun, vérifie la question posée dans chaque cas, et fait atterrir une activation face à une connexion de nœud debout, en vérifiant les reçus sur les deux chaînes. La vérification de l'étudiant est le cas de plusieurs : la capacité demande plutôt qu'elle ne choisit.",
+   "The dual receipt": "Le double reçu",
+   "The pair at this integration is the enablement's two receipts, one on each chain the connection joins. Either side can show the connection standing; neither side's receipt alone is the connection, which is why both are written.": "La paire à cette intégration est les deux reçus de l'activation, un sur chaque chaîne que la connexion joint. L'un ou l'autre côté peut montrer la connexion debout ; le reçu d'un seul côté n'est pas la connexion, et c'est pourquoi les deux sont écrits.",
+   "What it proves, and what it does not prove": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "What it proves: references can be resolved honestly, with ambiguity surfaced as a question and enablement gated on the node beneath it. What it does not prove: that the connected workspace's contents are sound. Connection is admission to ask, not endorsement of what is asked about.": "Ce qu'elle prouve : les références peuvent être résolues honnêtement, avec l'ambiguïté remontée comme une question et l'activation verrouillée sur le nœud en dessous d'elle. Ce qu'elle ne prouve pas : que les contenus de l'espace de travail connecté soient sains. La connexion est une admission à demander, pas un aval de ce sur quoi porte la demande.",
+   "Return to the table of contents": "Retourner à la table des matières"
+  },
+  "patterns": []
+ },
+ "it": {
+  "strings": {
+   "EOS App Connect": "Connessione dell'app EOS",
+   "A StegVerse lesson, from the StegVerse record": "Una lezione StegVerse, dal registro StegVerse",
+   "Connection requests arrive as references, not addresses: how do I connect my workspace? The connect capability resolves the reference from the deck. When the deck holds several candidates, EOS asks which. Only when the deck holds none does it ask for the KV ID. The asking is part of the protocol, because a guessed connection is a wrong connection that happens to have succeeded.": "Le richieste di connessione arrivano come riferimenti, non come indirizzi: come collego il mio spazio di lavoro? La capacità di connessione risolve il riferimento dal mazzo. Quando il mazzo contiene diversi candidati, EOS chiede quale. Solo quando il mazzo non ne contiene nessuno chiede il KV ID. Il chiedere è parte del protocollo, perché una connessione indovinata è una connessione sbagliata che si trova ad aver avuto successo.",
+   "Enablement gates on a standing StegWS node connection: until the node connection stands, the workspace connection does not, and when it lands, the enablement is receipted on both chains, the EOS side and the workspace side.": "L'abilitazione si blocca su una connessione di nodo StegWS in piedi: finché la connessione di nodo non sta in piedi, la connessione dello spazio di lavoro non lo sta, e quando atterra, l'abilitazione è ricevutata su entrambe le catene, il lato EOS e il lato dello spazio di lavoro.",
+   "The act": "L'atto",
+   "The exercise resolves references against decks of several, of one, and of none, checks the question asked in each case, and lands an enablement against a standing node connection, verifying the receipts on both chains. The student's check is the several case: the capability asks rather than chooses.": "L'esercizio risolve i riferimenti di fronte a mazzi di diversi, di uno, e di nessuno, verifica la domanda posta in ogni caso, e fa atterrare un'abilitazione di fronte a una connessione di nodo in piedi, verificando le ricevute su entrambe le catene. La verifica dello studente è il caso dei diversi: la capacità chiede piuttosto che scegliere.",
+   "The dual receipt": "La doppia ricevuta",
+   "The pair at this integration is the enablement's two receipts, one on each chain the connection joins. Either side can show the connection standing; neither side's receipt alone is the connection, which is why both are written.": "La coppia in questa integrazione sono le due ricevute dell'abilitazione, una su ciascuna catena che la connessione unisce. Ciascun lato può mostrare la connessione in piedi; la ricevuta di un solo lato non è la connessione, ed è per questo che entrambe sono scritte.",
+   "What it proves, and what it does not prove": "Cosa prova, e cosa non prova",
+   "What it proves: references can be resolved honestly, with ambiguity surfaced as a question and enablement gated on the node beneath it. What it does not prove: that the connected workspace's contents are sound. Connection is admission to ask, not endorsement of what is asked about.": "Cosa prova: i riferimenti possono essere risolti onestamente, con l'ambiguità fatta emergere come una domanda e l'abilitazione bloccata sul nodo sotto di essa. Cosa non prova: che i contenuti dello spazio di lavoro connesso siano solidi. La connessione è ammissione a chiedere, non approvazione di ciò su cui si chiede.",
+   "Return to the table of contents": "Torna all'indice"
+  },
+  "patterns": []
+ },
+ "nl": {
+  "strings": {
+   "EOS App Connect": "EOS-appverbinding",
+   "A StegVerse lesson, from the StegVerse record": "Een StegVerse-les, uit het StegVerse-record",
+   "Connection requests arrive as references, not addresses: how do I connect my workspace? The connect capability resolves the reference from the deck. When the deck holds several candidates, EOS asks which. Only when the deck holds none does it ask for the KV ID. The asking is part of the protocol, because a guessed connection is a wrong connection that happens to have succeeded.": "Verbindingsverzoeken komen aan als referenties, niet als adressen: hoe verbind ik mijn werkruimte? De verbindingscapaciteit lost de referentie op uit het deck. Wanneer het deck meerdere kandidaten bevat, vraagt EOS welke. Alleen wanneer het deck er geen bevat, vraagt zij om de KV ID. Het vragen is deel van het protocol, omdat een geraden verbinding een verkeerde verbinding is die toevallig geslaagd is.",
+   "Enablement gates on a standing StegWS node connection: until the node connection stands, the workspace connection does not, and when it lands, the enablement is receipted on both chains, the EOS side and the workspace side.": "Inschakeling poort op een staande StegWS-nodeverbinding: totdat de nodeverbinding staat, staat de werkruimteverbinding niet, en wanneer zij landt, wordt de inschakeling ontvangen op beide ketens, de EOS-kant en de werkruimtekant.",
+   "The act": "De handeling",
+   "The exercise resolves references against decks of several, of one, and of none, checks the question asked in each case, and lands an enablement against a standing node connection, verifying the receipts on both chains. The student's check is the several case: the capability asks rather than chooses.": "De oefening lost referenties op tegen decks van meerdere, van één, en van geen, controleert de vraag die in elk geval wordt gesteld, en landt een inschakeling tegen een staande nodeverbinding, waarbij de ontvangstbewijzen op beide ketens worden geverifieerd. De controle van de student is het geval van meerdere: de capaciteit vraagt in plaats van te kiezen.",
+   "The dual receipt": "Het dubbele ontvangstbewijs",
+   "The pair at this integration is the enablement's two receipts, one on each chain the connection joins. Either side can show the connection standing; neither side's receipt alone is the connection, which is why both are written.": "Het paar bij deze integratie zijn de twee ontvangstbewijzen van de inschakeling, één op elke keten die de verbinding verbindt. Elk van beide kanten kan de verbinding staande tonen; het ontvangstbewijs van één kant alleen is de verbinding niet, en daarom worden beide geschreven.",
+   "What it proves, and what it does not prove": "Wat het bewijst, en wat het niet bewijst",
+   "What it proves: references can be resolved honestly, with ambiguity surfaced as a question and enablement gated on the node beneath it. What it does not prove: that the connected workspace's contents are sound. Connection is admission to ask, not endorsement of what is asked about.": "Wat het bewijst: referenties kunnen eerlijk worden opgelost, met meerduidigheid die als een vraag naar boven komt en inschakeling die poort op de node eronder. Wat het niet bewijst: dat de inhoud van de verbonden werkruimte deugdelijk is. Verbinding is toelating om te vragen, geen goedkeuring van waarover wordt gevraagd.",
+   "Return to the table of contents": "Terug naar de inhoudsopgave"
+  },
+  "patterns": []
+ },
+ "ja": {
+  "strings": {
+   "EOS App Connect": "EOSアプリ接続",
+   "A StegVerse lesson, from the StegVerse record": "StegVerseの記録から生まれた、StegVerseのレッスン",
+   "Connection requests arrive as references, not addresses: how do I connect my workspace? The connect capability resolves the reference from the deck. When the deck holds several candidates, EOS asks which. Only when the deck holds none does it ask for the KV ID. The asking is part of the protocol, because a guessed connection is a wrong connection that happens to have succeeded.": "接続リクエストは、アドレスではなく参照として届きます。自分のワークスペースをどう接続するのか、というようにです。接続機能はデッキから参照を解決します。デッキに複数の候補がある場合、EOSはどれかを尋ねます。デッキに1つもない場合にのみ、KV IDを尋ねます。尋ねることはプロトコルの一部です。推測された接続は、たまたま成功した間違った接続だからです。",
+   "Enablement gates on a standing StegWS node connection: until the node connection stands, the workspace connection does not, and when it lands, the enablement is receipted on both chains, the EOS side and the workspace side.": "有効化は、立っているStegWSノード接続にゲートされます。ノード接続が立つまで、ワークスペース接続は立たず、それが着地すると、有効化は両方のチェーン、EOS側とワークスペース側で領収されます。",
+   "The act": "行為",
+   "The exercise resolves references against decks of several, of one, and of none, checks the question asked in each case, and lands an enablement against a standing node connection, verifying the receipts on both chains. The student's check is the several case: the capability asks rather than chooses.": "この演習は、複数のデッキ、1つのデッキ、なしのデッキに対して参照を解決し、それぞれの場合に尋ねられた質問を確認し、立っているノード接続に対して有効化を着地させ、両方のチェーンで領収書を検証します。学生の確認は複数のケースです。機能は選択するのではなく尋ねます。",
+   "The dual receipt": "二重の領収書",
+   "The pair at this integration is the enablement's two receipts, one on each chain the connection joins. Either side can show the connection standing; neither side's receipt alone is the connection, which is why both are written.": "この統合におけるペアは、有効化の2つの領収書であり、接続が結ぶ各チェーンに1つずつあります。どちらの側も接続が立っていることを示すことができますが、片側だけの領収書は接続ではありません。だからこそ両方が書かれるのです。",
+   "What it proves, and what it does not prove": "何を証明し、何を証明しないか",
+   "What it proves: references can be resolved honestly, with ambiguity surfaced as a question and enablement gated on the node beneath it. What it does not prove: that the connected workspace's contents are sound. Connection is admission to ask, not endorsement of what is asked about.": "証明すること：参照は正直に解決でき、曖昧さは質問として表面化し、有効化はその下のノードにゲートされます。証明しないこと：接続されたワークスペースの内容が健全であるということ。接続は尋ねるための入場であり、尋ねられる内容への保証ではありません。",
+   "Return to the table of contents": "目次に戻る"
+  },
+  "patterns": []
+ }
+};
+</script>
+<script src="/i18n.js?v=5"></script>
+<script src="/kv-build.js?v=1"></script>
+</body>
+</html>

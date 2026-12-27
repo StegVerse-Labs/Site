@@ -1,0 +1,556 @@
+{
+ "page": "structural-proofs",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "instructional",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "StegVerse Structural Proofs",
+   "mr": "StegVerse Structural Proofs",
+   "es": "Pruebas estructurales de StegVerse",
+   "fr": "Preuves structurelles StegVerse",
+   "it": "Prove strutturali StegVerse",
+   "nl": "StegVerse structurele bewijzen",
+   "ja": "StegVerseの構造的証明"
+  },
+  {
+   "en": "Demonstrations that built structures stand, from the StegVerse record",
+   "mr": "Bandhlelya rachana ubhya aahet yachi pratyakshike, StegVerse record madhun",
+   "es": "Demostraciones de que las estructuras construidas se sostienen, tomadas del registro de StegVerse",
+   "fr": "Démonstrations que les structures construites tiennent, tirées du registre StegVerse",
+   "it": "Dimostrazioni che le strutture costruite stanno in piedi, dal registro StegVerse",
+   "nl": "Demonstraties dat gebouwde structuren staan, uit het StegVerse-record",
+   "ja": "構築された構造が立っていることの実証、StegVerseの記録から"
+  },
+  {
+   "en": "What a structural proof is",
+   "mr": "Structural proof kay asate",
+   "es": "Qué es una prueba estructural",
+   "fr": "Ce qu'est une preuve structurelle",
+   "it": "Cos'è una prova strutturale",
+   "nl": "Wat een structureel bewijs is",
+   "ja": "構造的証明とは何か"
+  },
+  {
+   "en": "A structural proof is a demonstration that a built structure stands, in the only form that counts here: a manifested segment a reader can replay. It is not a description of the structure and it is not a simulation of it. By the ruling the ecosystem builds under, the named capabilities are the capabilities themselves, carried in the same bytes the SDK ships, because a simulated proof surface would make every claim downstream of it a performance.",
+   "mr": "Structural proof mhanje bandhleli rachana ubhi aahe yache pratyakshik, ithe mojnarya ekmev swarupat: vachak replay karu shakel asa manifested segment. Te rachaneche varnan nahi ani tiche simulation nahi. Ecosystem jya nirnayakhali bandhate tya nusar, nav dilelya kshamata mhanje tya kshamata swataha, SDK pathavate tya bytes madhech vahilelya, karan simulated proof surface tichya khalchya pratyek davala ek performance banavel.",
+   "es": "Una prueba estructural es una demostración de que una estructura construida se sostiene, en la única forma que cuenta aquí: un segmento manifestado que un lector puede reproducir. No es una descripción de la estructura y no es una simulación de ella. Por el fallo bajo el cual el ecosistema construye, las capacidades nombradas son las capacidades mismas, llevadas en los mismos bytes que el SDK envía, porque una superficie de prueba simulada convertiría cada afirmación aguas abajo de ella en una actuación.",
+   "fr": "Une preuve structurelle est une démonstration qu'une structure construite tient, dans la seule forme qui compte ici : un segment manifesté qu'un lecteur peut rejouer. Ce n'est pas une description de la structure et ce n'est pas une simulation d'elle. Par la décision sous laquelle l'écosystème construit, les capacités nommées sont les capacités elles-mêmes, portées dans les mêmes octets que le SDK expédie, parce qu'une surface de preuve simulée ferait de chaque affirmation en aval d'elle une performance.",
+   "it": "Una prova strutturale è una dimostrazione che una struttura costruita sta in piedi, nell'unica forma che conta qui: un segmento manifestato che un lettore può riprodurre. Non è una descrizione della struttura e non è una sua simulazione. Per la decisione sotto cui l'ecosistema costruisce, le capacità nominate sono le capacità stesse, portate negli stessi byte che l'SDK spedisce, perché una superficie di prova simulata renderebbe ogni affermazione a valle di essa una performance.",
+   "nl": "Een structureel bewijs is een demonstratie dat een gebouwde structuur staat, in de enige vorm die hier telt: een gemanifesteerd segment dat een lezer kan herspelen. Het is geen beschrijving van de structuur en het is geen simulatie ervan. Volgens de uitspraak waaronder het ecosysteem bouwt, zijn de genoemde capaciteiten de capaciteiten zelf, gedragen in dezelfde bytes die de SDK verzendt, omdat een gesimuleerd bewijsoppervlak elke claim stroomafwaarts ervan tot een performance zou maken.",
+   "ja": "構造的証明とは、構築された構造が立っていることの実証であり、ここで意味を持つ唯一の形式、すなわち読者がリプレイできる顕在化されたセグメントです。それは構造の説明ではなく、そのシミュレーションでもありません。エコシステムが構築の根拠とする決定により、名指された能力は能力そのものであり、SDKが出荷するのと同じバイトの中に運ばれます。なぜなら、シミュレーションされた証明の表面は、それより下流のすべての主張をパフォーマンスにしてしまうからです。"
+  },
+  {
+   "en": "Each proof below names the structure, the demonstration that stands for it, and the record that demonstration produced. Each carries the dual receipt at its own integration: the pair the act produces, who holds each half, and how the pair is checked. And each states plainly what it proves and what it does not prove.",
+   "mr": "Khali dilela pratyek proof rachaneche nav deto, tichyaasaathi ubhe asalela pratyakshik, ani tya pratyakshikane nirman kelela record. Pratyek aaplya swatachya integration var pavtyanchi jodi vahato: kruti nirman karate ti jodi, pratyek ardha bhag kon thevato, ani jodi kashi tapasali jate. Ani pratyek ughadpane sangato te kay siddha karate ani kay siddha karat nahi.",
+   "es": "Cada prueba siguiente nombra la estructura, la demostración que la representa, y el registro que esa demostración produjo. Cada una lleva el recibo dual en su propia integración: el par que el acto produce, quién guarda cada mitad, y cómo se comprueba el par. Y cada una declara llanamente lo que prueba y lo que no prueba.",
+   "fr": "Chaque preuve ci-dessous nomme la structure, la démonstration qui la représente, et l'enregistrement que cette démonstration a produit. Chacune porte le double reçu à sa propre intégration : la paire que l'acte produit, qui détient chaque moitié, et comment la paire est vérifiée. Et chacune énonce clairement ce qu'elle prouve et ce qu'elle ne prouve pas.",
+   "it": "Ogni prova qui sotto nomina la struttura, la dimostrazione che la rappresenta, e il record che quella dimostrazione ha prodotto. Ognuna porta la doppia ricevuta alla propria integrazione: la coppia che l'atto produce, chi detiene ciascuna metà, e come la coppia viene verificata. E ognuna dichiara chiaramente cosa prova e cosa non prova.",
+   "nl": "Elk bewijs hieronder noemt de structuur, de demonstratie die ervoor staat, en het record dat die demonstratie produceerde. Elk draagt het dubbele ontvangstbewijs op zijn eigen integratie: het paar dat de handeling produceert, wie elke helft houdt, en hoe het paar wordt gecontroleerd. En elk vermeldt duidelijk wat het bewijst en wat het niet bewijst.",
+   "ja": "以下の各証明は、構造、そのために立つ実証、そしてその実証が生み出した記録を名指します。各証明は、それ自身の統合において二重の領収書を保持します。行為が生み出すペア、各半分を誰が保持するか、そしてペアがどのように確認されるかです。そして、各証明は、それが何を証明し、何を証明しないかを率直に述べます。"
+  },
+  {
+   "en": "KV: the record structure",
+   "mr": "KV: record rachana",
+   "es": "KV: la estructura de registro",
+   "fr": "KV : la structure d'enregistrement",
+   "it": "KV: la struttura di record",
+   "nl": "KV: de recordstructuur",
+   "ja": "KV：記録構造"
+  },
+  {
+   "en": "A KV is a member's own record, stood up as a transition. Entry is one act: a handle and a KV class, and the KV stands, its Assistant resident installed into its own root and ledgered. From then on the KV answers only from its own chain. An ask is answered from that chain and nowhere else, and the answer cites the receipt it came from.",
+   "mr": "KV mhanje sadasyacha swata cha record, transition mhanun ubha kelela. Pravesh ek kruti aahe: ek handle ani ek KV varg, ani KV ubha rahato, tyacha Assistant rahivasi tyachya swatachya root madhe install kelela ani ledger kelela. Tya pasun KV fakt tyachya swatachya chain varun uttar deto. Vichar mhanje tya chain varun uttar dile jate ani itar kuthehi nahi, ani uttar te jya receipt varun aale tyacha ullekh karate.",
+   "es": "Un KV es el propio registro de un miembro, erigido como una transición. La entrada es un acto: un identificador y una clase de KV, y el KV se levanta, su Assistant residente instalado en su propia raíz y registrado en el libro. Desde entonces el KV responde solo desde su propia cadena. Una pregunta se responde desde esa cadena y desde ningún otro lugar, y la respuesta cita el recibo del que vino.",
+   "fr": "Un KV est le propre enregistrement d'un membre, érigé comme une transition. L'entrée est un acte : un identifiant et une classe de KV, et le KV se tient, son Assistant résident installé dans sa propre racine et inscrit au registre. Dès lors, le KV ne répond que depuis sa propre chaîne. Une demande est répondue depuis cette chaîne et nulle part ailleurs, et la réponse cite le reçu dont elle vient.",
+   "it": "Un KV è il record proprio di un membro, eretto come una transizione. L'ingresso è un atto: un handle e una classe KV, e il KV sta in piedi, il suo Assistant residente installato nella sua propria radice e registrato. Da allora il KV risponde solo dalla sua propria catena. Una richiesta viene risposta da quella catena e da nessun altro luogo, e la risposta cita la ricevuta da cui è venuta.",
+   "nl": "Een KV is het eigen record van een lid, opgericht als een overgang. Toegang is één handeling: een handle en een KV-klasse, en de KV staat, haar Assistant-resident geïnstalleerd in haar eigen wortel en geboekt. Vanaf dan antwoordt de KV alleen uit haar eigen keten. Een vraag wordt beantwoord uit die keten en nergens anders, en het antwoord citeert het ontvangstbewijs waaruit het kwam.",
+   "ja": "KVは、メンバーの自分自身の記録であり、遷移として立てられます。入場は1つの行為です。ハンドルとKVクラスで、KVは立ち、そのAssistant常駐者はその独自のルートにインストールされ、台帳に記録されます。それ以降、KVは自身のチェーンからのみ答えます。問い合わせはそのチェーンから答えられ、他のどこからでもありません。そして答えは、それが由来する領収書を引用します。"
+  },
+  {
+   "en": "The demonstration is the KV Interface member surface and its exercise in the SDK Demo Library: a member enters, the KV stands, asks are answered from its record with their receipts cited. Standing KV chains across the ecosystem replay from their own records, each under its owner's custody.",
+   "mr": "Pratyakshik mhanje SDK Demo Library madhil KV Interface sadasya prushthbhag ani tyacha vyayam: sadasya pravesh karato, KV ubha rahato, vichar tyachya record varun tyanchya receipts chya ullekhasah uttar dile jatat. Ecosystem bhar ubhya asalelya KV chains tyanchya swatachya records varun replay hotat, pratyek tyachya malkachya tabyat.",
+   "es": "La demostración es la superficie de miembro KV Interface y su ejercicio en la SDK Demo Library: un miembro entra, el KV se levanta, las preguntas se responden desde su registro con sus recibos citados. Las cadenas KV en pie a través del ecosistema se reproducen desde sus propios registros, cada una bajo la custodia de su propietario.",
+   "fr": "La démonstration est la surface de membre KV Interface et son exercice dans la SDK Demo Library : un membre entre, le KV se tient, les demandes sont répondues depuis son enregistrement avec leurs reçus cités. Les chaînes KV debout à travers l'écosystème se rejouent depuis leurs propres enregistrements, chacune sous la garde de son propriétaire.",
+   "it": "La dimostrazione è la superficie membro KV Interface e il suo esercizio nella SDK Demo Library: un membro entra, il KV sta in piedi, le richieste vengono risposte dal suo record con le loro ricevute citate. Le catene KV in piedi attraverso l'ecosistema si riproducono dai loro propri record, ognuna sotto la custodia del suo proprietario.",
+   "nl": "De demonstratie is het KV Interface-ledenvlak en haar oefening in de SDK Demo Library: een lid treedt binnen, de KV staat, vragen worden beantwoord uit haar record met hun ontvangstbewijzen geciteerd. Staande KV-ketens door het ecosysteem herspelen uit hun eigen records, elk onder de bewaring van haar eigenaar.",
+   "ja": "実証は、SDK Demo LibraryにおけるKV Interfaceメンバー表面とその演習です。メンバーが入り、KVが立ち、問い合わせはその記録から、その領収書を引用して答えられます。エコシステム全体に立つKVチェーンは、それぞれ所有者の管理の下で、自身の記録からリプレイされます。"
+  },
+  {
+   "en": "The dual receipt at this integration: the query is ledgered in the KV, and the answer the asker receives cites the receipt it came from. The asker holds the citation; the KV holds the ledger entry; either can be checked against the other, and a claim the chain does not carry cannot be cited.",
+   "mr": "Ya integration var pavtyanchi jodi: vichar KV madhe ledger keleli aste, ani vicharnaryala midalele uttar te jya receipt varun aale tyacha ullekh karate. Vicharnara ullekh thevato; KV ledger entry thevate; donhi ekamekaviruddha tapasata yetat, ani chain vahat nasalela dava ullekh karata yet nahi.",
+   "es": "El recibo dual en esta integración: la pregunta se registra en el libro del KV, y la respuesta que el solicitante recibe cita el recibo del que vino. El solicitante guarda la cita; el KV guarda la entrada del libro; cualquiera puede comprobarse contra el otro, y una afirmación que la cadena no lleva no puede citarse.",
+   "fr": "Le double reçu à cette intégration : la demande est inscrite dans le KV, et la réponse que le demandeur reçoit cite le reçu dont elle vient. Le demandeur détient la citation ; le KV détient l'entrée du registre ; chacun peut être vérifié par rapport à l'autre, et une affirmation que la chaîne ne porte pas ne peut pas être citée.",
+   "it": "La doppia ricevuta a questa integrazione: la richiesta viene registrata nel KV, e la risposta che il richiedente riceve cita la ricevuta da cui è venuta. Il richiedente detiene la citazione; il KV detiene la voce del registro; ciascuna può essere verificata rispetto all'altra, e un'affermazione che la catena non porta non può essere citata.",
+   "nl": "Het dubbele ontvangstbewijs bij deze integratie: de vraag wordt geboekt in de KV, en het antwoord dat de vrager ontvangt citeert het ontvangstbewijs waaruit het kwam. De vrager houdt de citatie; de KV houdt de grootboekinvoer; elk kan tegen de andere worden gecontroleerd, en een claim die de keten niet draagt kan niet worden geciteerd.",
+   "ja": "この統合における二重の領収書：質問はKVに台帳記録され、質問者が受け取る答えは、それが由来する領収書を引用します。質問者は引用を保持し、KVは台帳エントリを保持します。どちらも他方に対して確認でき、チェーンが保持していない主張は引用できません。"
+  },
+  {
+   "en": "What it proves: a record can stand under its owner's custody, answer only from itself, and be reconstructed by replay. What it does not prove: anything another surface says about the KV. A KV's standing is its own chain's, read at query time.",
+   "mr": "Te kay siddha karta: ki record tyachya malkachya tabyat ubha rahu shakato, fakt swataha varun uttar deu shakato, ani replay ne punha bandhata yeto. Te kay siddha karat nahi: dusari prushth KV baddal kay sangte te kahihi. KV che sthan mhanje tyachya swatachya chain che, query chya veli vachalele.",
+   "es": "Lo que prueba: un registro puede sostenerse bajo la custodia de su propietario, responder solo desde sí mismo, y ser reconstruido por reproducción. Lo que no prueba: nada de lo que otra superficie diga sobre el KV. La posición de un KV es la de su propia cadena, leída en el momento de la consulta.",
+   "fr": "Ce qu'elle prouve : un enregistrement peut se tenir sous la garde de son propriétaire, répondre seulement depuis lui-même, et être reconstruit par rejeu. Ce qu'elle ne prouve pas : quoi que ce soit qu'une autre surface dise sur le KV. La position d'un KV est celle de sa propre chaîne, lue au moment de la requête.",
+   "it": "Cosa prova: un record può stare sotto la custodia del suo proprietario, rispondere solo da se stesso, ed essere ricostruito per replay. Cosa non prova: qualsiasi cosa un'altra superficie dica sul KV. La posizione di un KV è quella della sua propria catena, letta al momento della query.",
+   "nl": "Wat het bewijst: een record kan staan onder de bewaring van haar eigenaar, alleen uit zichzelf antwoorden, en door herspeling worden gereconstrueerd. Wat het niet bewijst: wat een ander oppervlak ook over de KV zegt. De status van een KV is die van haar eigen keten, gelezen op het moment van de query.",
+   "ja": "証明すること：記録は、その所有者の管理の下に立つことができ、自身からのみ答えることができ、リプレイによって再構築できること。証明しないこと：他の表面がKVについて言うことは何であれ。KVの地位は、その独自のチェーンのものであり、クエリ時に読み取られます。"
+  },
+  {
+   "en": "The capabilities the KV proof holds",
+   "mr": "KV proof thevnarya kshamata",
+   "es": "Las capacidades que guarda la prueba de KV",
+   "fr": "Les capacités que la preuve KV détient",
+   "it": "Le capacità che la prova KV detiene",
+   "nl": "De capaciteiten die het KV-bewijs houdt",
+   "ja": "KV証明が保持する能力"
+  },
+  {
+   "en": "Under the principal's rule that every capability is proven, the KV proof contains the proof of every capability the KV carries, each demonstrated by its exercise in the Demo Library and taught in its own lesson under The KV Capabilities. The set as it stands:",
+   "mr": "Pratyek kshamata siddha keli jate ya principal chya niyamakhali, KV proof madhe KV vahat asalelya pratyek kshamatecha proof samavisht aahe, pratyek Demo Library madhil tichya vyayamane pratyakshit ani The KV Capabilities khali tichya swatachya pathat shikavaleli. Sanch jase ubha aahe:",
+   "es": "Bajo la regla del principal de que cada capacidad se prueba, la prueba de KV contiene la prueba de cada capacidad que el KV lleva, cada una demostrada por su ejercicio en la Demo Library y enseñada en su propia lección bajo The KV Capabilities. El conjunto tal como está:",
+   "fr": "Sous la règle du principal que chaque capacité est prouvée, la preuve KV contient la preuve de chaque capacité que le KV porte, chacune démontrée par son exercice dans la Demo Library et enseignée dans sa propre leçon sous The KV Capabilities. L'ensemble tel qu'il se tient :",
+   "it": "Sotto la regola del principale che ogni capacità è provata, la prova KV contiene la prova di ogni capacità che il KV porta, ognuna dimostrata dal suo esercizio nella Demo Library e insegnata nella sua propria lezione sotto The KV Capabilities. L'insieme come sta:",
+   "nl": "Onder de regel van de principal dat elke capaciteit wordt bewezen, bevat het KV-bewijs het bewijs van elke capaciteit die de KV draagt, elk gedemonstreerd door haar oefening in de Demo Library en onderwezen in haar eigen les onder The KV Capabilities. De verzameling zoals zij staat:",
+   "ja": "すべての能力が証明されるという主要な人物のルールの下で、KV証明には、KVが保持するすべての能力の証明が含まれ、それぞれがDemo Libraryでの演習によって実証され、The KV Capabilitiesの下で独自のレッスンで教えられます。現状のセットは次のとおりです。"
+  },
+  {
+   "en": "The API Key Bridge",
+   "mr": "The API Key Bridge",
+   "es": "The API Key Bridge",
+   "fr": "The API Key Bridge",
+   "it": "The API Key Bridge",
+   "nl": "The API Key Bridge",
+   "ja": "The API Key Bridge"
+  },
+  {
+   "en": "ArtKV",
+   "mr": "ArtKV",
+   "es": "ArtKV",
+   "fr": "ArtKV",
+   "it": "ArtKV",
+   "nl": "ArtKV",
+   "ja": "ArtKV"
+  },
+  {
+   "en": "The Assistant at Work",
+   "mr": "The Assistant at Work",
+   "es": "The Assistant at Work",
+   "fr": "The Assistant at Work",
+   "it": "The Assistant at Work",
+   "nl": "The Assistant at Work",
+   "ja": "The Assistant at Work"
+  },
+  {
+   "en": "The Chamber",
+   "mr": "The Chamber",
+   "es": "The Chamber",
+   "fr": "The Chamber",
+   "it": "The Chamber",
+   "nl": "The Chamber",
+   "ja": "The Chamber"
+  },
+  {
+   "en": "Content",
+   "mr": "Content",
+   "es": "Content",
+   "fr": "Content",
+   "it": "Content",
+   "nl": "Content",
+   "ja": "Content"
+  },
+  {
+   "en": "Device Continuity",
+   "mr": "Device Continuity",
+   "es": "Device Continuity",
+   "fr": "Device Continuity",
+   "it": "Device Continuity",
+   "nl": "Device Continuity",
+   "ja": "Device Continuity"
+  },
+  {
+   "en": "The EOS App",
+   "mr": "The EOS App",
+   "es": "The EOS App",
+   "fr": "The EOS App",
+   "it": "The EOS App",
+   "nl": "The EOS App",
+   "ja": "The EOS App"
+  },
+  {
+   "en": "The EOS App Demo",
+   "mr": "The EOS App Demo",
+   "es": "The EOS App Demo",
+   "fr": "The EOS App Demo",
+   "it": "The EOS App Demo",
+   "nl": "The EOS App Demo",
+   "ja": "The EOS App Demo"
+  },
+  {
+   "en": "EOS App Connect",
+   "mr": "EOS App Connect",
+   "es": "EOS App Connect",
+   "fr": "EOS App Connect",
+   "it": "EOS App Connect",
+   "nl": "EOS App Connect",
+   "ja": "EOS App Connect"
+  },
+  {
+   "en": "First Installation",
+   "mr": "First Installation",
+   "es": "First Installation",
+   "fr": "First Installation",
+   "it": "First Installation",
+   "nl": "First Installation",
+   "ja": "First Installation"
+  },
+  {
+   "en": "Integration",
+   "mr": "Integration",
+   "es": "Integration",
+   "fr": "Integration",
+   "it": "Integration",
+   "nl": "Integration",
+   "ja": "Integration"
+  },
+  {
+   "en": "KV Assistant Capability",
+   "mr": "KV Assistant Capability",
+   "es": "KV Assistant Capability",
+   "fr": "KV Assistant Capability",
+   "it": "KV Assistant Capability",
+   "nl": "KV Assistant Capability",
+   "ja": "KV Assistant Capability"
+  },
+  {
+   "en": "KV Interface",
+   "mr": "KV Interface",
+   "es": "KV Interface",
+   "fr": "KV Interface",
+   "it": "KV Interface",
+   "nl": "KV Interface",
+   "ja": "KV Interface"
+  },
+  {
+   "en": "Labels",
+   "mr": "Labels",
+   "es": "Labels",
+   "fr": "Labels",
+   "it": "Labels",
+   "nl": "Labels",
+   "ja": "Labels"
+  },
+  {
+   "en": "The Lane Engine",
+   "mr": "The Lane Engine",
+   "es": "The Lane Engine",
+   "fr": "The Lane Engine",
+   "it": "The Lane Engine",
+   "nl": "The Lane Engine",
+   "ja": "The Lane Engine"
+  },
+  {
+   "en": "The Local Lane",
+   "mr": "The Local Lane",
+   "es": "The Local Lane",
+   "fr": "The Local Lane",
+   "it": "The Local Lane",
+   "nl": "The Local Lane",
+   "ja": "The Local Lane"
+  },
+  {
+   "en": "Membership",
+   "mr": "Membership",
+   "es": "Membership",
+   "fr": "Membership",
+   "it": "Membership",
+   "nl": "Membership",
+   "ja": "Membership"
+  },
+  {
+   "en": "Projection",
+   "mr": "Projection",
+   "es": "Projection",
+   "fr": "Projection",
+   "it": "Projection",
+   "nl": "Projection",
+   "ja": "Projection"
+  },
+  {
+   "en": "Proof Surfaces",
+   "mr": "Proof Surfaces",
+   "es": "Proof Surfaces",
+   "fr": "Proof Surfaces",
+   "it": "Proof Surfaces",
+   "nl": "Proof Surfaces",
+   "ja": "Proof Surfaces"
+  },
+  {
+   "en": "Ratings",
+   "mr": "Ratings",
+   "es": "Ratings",
+   "fr": "Ratings",
+   "it": "Ratings",
+   "nl": "Ratings",
+   "ja": "Ratings"
+  },
+  {
+   "en": "The Reviewer",
+   "mr": "The Reviewer",
+   "es": "The Reviewer",
+   "fr": "The Reviewer",
+   "it": "The Reviewer",
+   "nl": "The Reviewer",
+   "ja": "The Reviewer"
+  },
+  {
+   "en": "Social",
+   "mr": "Social",
+   "es": "Social",
+   "fr": "Social",
+   "it": "Social",
+   "nl": "Social",
+   "ja": "Social"
+  },
+  {
+   "en": "StegNeuro",
+   "mr": "StegNeuro",
+   "es": "StegNeuro",
+   "fr": "StegNeuro",
+   "it": "StegNeuro",
+   "nl": "StegNeuro",
+   "ja": "StegNeuro"
+  },
+  {
+   "en": "WorkSpace Capability",
+   "mr": "WorkSpace Capability",
+   "es": "WorkSpace Capability",
+   "fr": "WorkSpace Capability",
+   "it": "WorkSpace Capability",
+   "nl": "WorkSpace Capability",
+   "ja": "WorkSpace Capability"
+  },
+  {
+   "en": "KV Assistant: the chamber structure",
+   "mr": "KV Assistant: chamber rachana",
+   "es": "KV Assistant: la estructura de cámara",
+   "fr": "KV Assistant : la structure de chambre",
+   "it": "KV Assistant: la struttura di camera",
+   "nl": "KV Assistant: de kamerstructuur",
+   "ja": "KV Assistant：チャンバー構造"
+  },
+  {
+   "en": "The KV Assistant is the resident that works a KV's record: install as a transition, receipted ingress, determinations and ratings standing in the chamber, evidenced discharge, and refusal receipted with its evidence when an act cannot stand.",
+   "mr": "KV Assistant mhanje KV chya record var kaam karnara rahivasi: transition mhanun install, receipt kelela ingress, chamber madhe ubhya asalelya determinations ani ratings, puravyasah discharge, ani kruti ubhi rahu shakat nasel tevha tichya puravyasah receipt kelela nakar.",
+   "es": "El KV Assistant es el residente que trabaja el registro de un KV: instalación como transición, ingreso recibido, determinaciones y calificaciones en pie en la cámara, descarga evidenciada, y rechazo recibido con su evidencia cuando un acto no puede sostenerse.",
+   "fr": "Le KV Assistant est le résident qui travaille l'enregistrement d'un KV : installation comme transition, ingress reçu, déterminations et évaluations debout dans la chambre, décharge étayée, et refus reçu avec sa preuve lorsqu'un acte ne peut pas tenir.",
+   "it": "Il KV Assistant è il residente che lavora il record di un KV: installazione come transizione, ingress ricevuto, determinazioni e valutazioni in piedi nella camera, scarico evidenziato, e rifiuto ricevuto con la sua prova quando un atto non può stare in piedi.",
+   "nl": "De KV Assistant is de resident die het record van een KV bewerkt: installatie als overgang, ontvangen ingress, determinaties en beoordelingen staand in de kamer, onderbouwde ontlasting, en weigering ontvangen met haar bewijs wanneer een handeling niet kan staan.",
+   "ja": "KV Assistantは、KVの記録を処理する常駐者です。遷移としてのインストール、領収されたイングレス、チャンバーに立つ決定とレーティング、証拠のある解放、そして行為が立つことができない場合、その証拠とともに領収された拒否です。"
+  },
+  {
+   "en": "The demonstration is the KV Assistant capability exercise, run from the SDK suite's own tree: two residents installed into fresh roots and stood up, an act passed through ingress, a manifested hop executed between the standing residents, a bad manifest refused as a defect with the destination untouched, discharge at the destination, then both residents shut down and stood back up from their roots alone. Its record stands in the Demo Library as the capability's run record.",
+   "mr": "Pratyakshik mhanje KV Assistant kshamata vyayam, SDK suite chya swatachya zadavarun chalavalela: don rahivasi navya roots madhe install kelele ani ubhe kelele, ek kruti ingress madhun pathavaleli, ubhya rahivashan darmyan manifested hop amalat aanalela, ek white manifest gantavyala na sparsh karata dosh mhanun nakarlela, gantavyavar discharge, mag donhi rahivasi band ani fakt tyanchya roots varun punha ubhe. Tyacha record Demo Library madhe kshamatecha run record mhanun ubha aahe.",
+   "es": "La demostración es el ejercicio de la capacidad KV Assistant, ejecutado desde el propio árbol de la suite SDK: dos residentes instalados en raíces frescas y levantados, un acto pasado por el ingreso, un salto manifestado ejecutado entre los residentes en pie, un manifiesto malo rechazado como defecto con el destino intacto, descarga en el destino, luego ambos residentes apagados y levantados de nuevo solo desde sus raíces. Su registro está en la Demo Library como el registro de ejecución de la capacidad.",
+   "fr": "La démonstration est l'exercice de la capacité KV Assistant, exécuté depuis le propre arbre de la suite SDK : deux résidents installés dans des racines fraîches et érigés, un acte passé par l'ingress, un saut manifesté exécuté entre les résidents debout, un mauvais manifeste refusé comme défaut avec la destination intacte, décharge à la destination, puis les deux résidents éteints et relevés depuis leurs seules racines. Son enregistrement se tient dans la Demo Library comme l'enregistrement d'exécution de la capacité.",
+   "it": "La dimostrazione è l'esercizio della capacità KV Assistant, eseguito dal proprio albero della suite SDK: due residenti installati in radici fresche e innalzati, un atto passato attraverso l'ingress, un salto manifestato eseguito tra i residenti in piedi, un manifesto cattivo rifiutato come difetto con la destinazione intatta, scarico alla destinazione, poi entrambi i residenti spenti e rialzati solo dalle loro radici. Il suo record sta nella Demo Library come il record di esecuzione della capacità.",
+   "nl": "De demonstratie is de KV Assistant-capaciteitsoefening, uitgevoerd vanuit de eigen boom van de SDK-suite: twee residenten geïnstalleerd in verse wortels en opgericht, een handeling door ingress geleid, een gemanifesteerde hop uitgevoerd tussen de staande residenten, een slecht manifest geweigerd als defect met de bestemming onaangeroerd, ontlasting op de bestemming, daarna beide residenten uitgeschakeld en alleen uit hun wortels weer opgericht. Haar record staat in de Demo Library als het uitvoeringsrecord van de capaciteit.",
+   "ja": "実証はKV Assistant能力演習であり、SDKスイート自身のツリーから実行されます。2人の常駐者が新しいルートにインストールされ、立てられ、行為がイングレスを通過し、立っている常駐者の間で顕在化されたホップが実行され、悪いマニフェストは宛先に触れることなく欠陥として拒否され、宛先で解放され、その後、両方の常駐者がシャットダウンされ、そのルートだけから再び立てられます。その記録は、能力の実行記録としてDemo Libraryに立っています。"
+  },
+  {
+   "en": "The dual receipt at this integration: a hop's receipt is ledgered at the destination and its return is ledgered at the origin. Two ledgers, two custodians, one crossing, and the pair is the proof the crossing happened as receipted.",
+   "mr": "Ya integration var pavtyanchi jodi: hop chi receipt gantavyavar ledger keli jate ani tichi parat mool sthanavar ledger keli jate. Don ledgers, don sanrakshak, ek crossing, ani jodi mhanje crossing receipt kelyapramane jhale yacha proof.",
+   "es": "El recibo dual en esta integración: el recibo de un salto se registra en el destino y su retorno se registra en el origen. Dos libros, dos custodios, un cruce, y el par es la prueba de que el cruce ocurrió como fue recibido.",
+   "fr": "Le double reçu à cette intégration : le reçu d'un saut est inscrit à la destination et son retour est inscrit à l'origine. Deux registres, deux dépositaires, un croisement, et la paire est la preuve que le croisement s'est produit comme reçu.",
+   "it": "La doppia ricevuta a questa integrazione: la ricevuta di un salto viene registrata alla destinazione e il suo ritorno viene registrato all'origine. Due registri, due custodi, un attraversamento, e la coppia è la prova che l'attraversamento è avvenuto come ricevuto.",
+   "nl": "Het dubbele ontvangstbewijs bij deze integratie: het ontvangstbewijs van een hop wordt geboekt op de bestemming en haar terugkeer wordt geboekt op de oorsprong. Twee grootboeken, twee bewaarders, één crossing, en het paar is het bewijs dat de crossing gebeurde zoals ontvangen.",
+   "ja": "この統合における二重の領収書：ホップの領収書は宛先で台帳に記録され、その戻りは出発地で台帳に記録されます。2つの台帳、2人の管理者、1つのクロッシング、そしてそのペアが、クロッシングが領収されたとおりに起こったことの証明です。"
+  },
+  {
+   "en": "What it proves: the assistant structure installs, acts, refuses, discharges, and reconstructs from its ledger alone. What it does not prove: production bindings, which stand on their own records and are not claimed by a capability exercise.",
+   "mr": "Te kay siddha karta: assistant rachana install hote, kruti karte, nakarate, discharge karte, ani fakt tichya ledger varun punha bandhate. Te kay siddha karat nahi: production bindings, jya tyanchya swatachya records var ubhya aahet ani kshamata vyayamane davya kelya jaat nahit.",
+   "es": "Lo que prueba: la estructura de asistente se instala, actúa, rechaza, descarga, y se reconstruye solo desde su libro. Lo que no prueba: los enlaces de producción, que están en sus propios registros y no son reclamados por un ejercicio de capacidad.",
+   "fr": "Ce qu'elle prouve : la structure d'assistant s'installe, agit, refuse, décharge, et se reconstruit depuis son seul registre. Ce qu'elle ne prouve pas : les liaisons de production, qui se tiennent sur leurs propres enregistrements et ne sont pas revendiquées par un exercice de capacité.",
+   "it": "Cosa prova: la struttura dell'assistente si installa, agisce, rifiuta, scarica, e si ricostruisce solo dal suo registro. Cosa non prova: i binding di produzione, che stanno sui loro propri record e non sono reclamati da un esercizio di capacità.",
+   "nl": "Wat het bewijst: de assistentstructuur installeert, handelt, weigert, ontlast, en reconstrueert alleen uit haar grootboek. Wat het niet bewijst: productie-bindingen, die op hun eigen records staan en niet door een capaciteitsoefening worden opgeëist.",
+   "ja": "証明すること：アシスタント構造はインストールし、行為し、拒否し、解放し、その台帳だけから再構築すること。証明しないこと：本番バインディング。それらは独自の記録の上に立ち、能力演習によって主張されることはありません。"
+  },
+  {
+   "en": "WorkSpace: the workspace structure",
+   "mr": "WorkSpace: workspace rachana",
+   "es": "WorkSpace: la estructura de espacio de trabajo",
+   "fr": "WorkSpace : la structure d'espace de travail",
+   "it": "WorkSpace: la struttura di spazio di lavoro",
+   "nl": "WorkSpace: de werkruimtestructuur",
+   "ja": "WorkSpace：ワークスペース構造"
+  },
+  {
+   "en": "The WorkSpace holds a principal's KV relationships and reads them at query time. Nothing is pre-built and nothing polls. When an act's parties span more than one registered KV, a coordination necessity stands in state, and the WorkSpace expresses it. The first expression births EOS coordination; before that expression, coordination is refused, because EOS is born by the act that needs it.",
+   "mr": "WorkSpace principal che KV sambandh thevato ani query chya veli tyana vachato. Kahihi aadhi bandhlele nahi ani kahihi poll karat nahi. Krutiche paksh ekahoon adhik nondani kelelya KV madhe vistarle asatil tevha, samanvayachi garaj sthitit ubhi rahte, ani WorkSpace ti vyakt karato. Pahili abhivyakti EOS samanvay janmala dete; tya abhivyaktichya aadhi, samanvay nakarla jato, karan EOS jya kruticha garaj aste tya krutine janmala yete.",
+   "es": "El WorkSpace guarda las relaciones KV de un principal y las lee en el momento de la consulta. Nada está preconstruido y nada sondea. Cuando las partes de un acto abarcan más de un KV registrado, una necesidad de coordinación se sostiene en el estado, y el WorkSpace la expresa. La primera expresión hace nacer la coordinación EOS; antes de esa expresión, la coordinación se rechaza, porque EOS nace por el acto que la necesita.",
+   "fr": "Le WorkSpace détient les relations KV d'un principal et les lit au moment de la requête. Rien n'est préconstruit et rien ne sonde. Lorsque les parties d'un acte couvrent plus d'un KV enregistré, une nécessité de coordination se tient dans l'état, et le WorkSpace l'exprime. La première expression fait naître la coordination EOS ; avant cette expression, la coordination est refusée, parce qu'EOS naît par l'acte qui en a besoin.",
+   "it": "Il WorkSpace detiene le relazioni KV di un principale e le legge al momento della query. Nulla è precostruito e nulla interroga. Quando le parti di un atto coprono più di un KV registrato, una necessità di coordinamento sta nello stato, e il WorkSpace la esprime. La prima espressione fa nascere il coordinamento EOS; prima di quell'espressione, il coordinamento viene rifiutato, perché EOS nasce dall'atto che ne ha bisogno.",
+   "nl": "De WorkSpace houdt de KV-relaties van een principal en leest ze op het moment van de query. Niets is vooraf gebouwd en niets pollt. Wanneer de partijen van een handeling meer dan één geregistreerde KV omspannen, staat een coördinatienoodzaak in de toestand, en de WorkSpace drukt haar uit. De eerste uitdrukking baart EOS-coördinatie; vóór die uitdrukking wordt coördinatie geweigerd, omdat EOS wordt geboren door de handeling die haar nodig heeft.",
+   "ja": "WorkSpaceは、主要な人物のKV関係を保持し、クエリ時にそれらを読み取ります。何も事前に構築されておらず、何もポーリングしません。行為の当事者が複数の登録済みKVにまたがる場合、調整の必要性が状態の中に立ち、WorkSpaceはそれを表現します。最初の表現がEOS調整を生み出します。その表現の前は、調整は拒否されます。なぜなら、EOSはそれを必要とする行為によって生まれるからです。"
+  },
+  {
+   "en": "The demonstration is the WorkSpace exercise: one KV alone expresses nothing and EOS is not born; a cross-KV act makes the necessity stand; the expression births EOS; a two-branch crossing splits one coordination fee in half, a four-branch crossing quarters it, each branch's own work metered in its own record; covered necessities stay silent; and all chains replay MATCH.",
+   "mr": "Pratyakshik mhanje WorkSpace vyayam: ekte KV kahihi vyakt karat nahi ani EOS janmat nahi; cross-KV kruti garaj ubhi karate; abhivyakti EOS janmala dete; don-shakha crossing ek samanvay fee ardha karate, chaar-shakha crossing ti chaturthansh karate, pratyek shakheche swata che kaam tichya swatachya record madhe mojalele; vyaplelya garja shant rahatat; ani saglya chains replay MATCH hotat.",
+   "es": "La demostración es el ejercicio WorkSpace: un KV solo no expresa nada y EOS no nace; un acto entre KV hace que la necesidad se sostenga; la expresión hace nacer EOS; un cruce de dos ramas divide una tarifa de coordinación por la mitad, un cruce de cuatro ramas la divide en cuartos, el propio trabajo de cada rama medido en su propio registro; las necesidades cubiertas permanecen en silencio; y todas las cadenas reproducen MATCH.",
+   "fr": "La démonstration est l'exercice WorkSpace : un KV seul n'exprime rien et EOS n'est pas né ; un acte inter-KV fait tenir la nécessité ; l'expression fait naître EOS ; un croisement à deux branches divise un frais de coordination en deux, un croisement à quatre branches le divise en quarts, le propre travail de chaque branche mesuré dans son propre enregistrement ; les nécessités couvertes restent silencieuses ; et toutes les chaînes rejouent MATCH.",
+   "it": "La dimostrazione è l'esercizio WorkSpace: un KV da solo non esprime nulla e EOS non nasce; un atto tra KV fa stare la necessità; l'espressione fa nascere EOS; un attraversamento a due rami divide una commissione di coordinamento a metà, un attraversamento a quattro rami la divide in quarti, il lavoro proprio di ogni ramo misurato nel suo proprio record; le necessità coperte restano silenziose; e tutte le catene riproducono MATCH.",
+   "nl": "De demonstratie is de WorkSpace-oefening: één KV alleen drukt niets uit en EOS wordt niet geboren; een cross-KV-handeling doet de noodzaak staan; de uitdrukking baart EOS; een crossing met twee takken splitst één coördinatievergoeding in tweeën, een crossing met vier takken vierendeelt haar, het eigen werk van elke tak gemeten in haar eigen record; gedekte noodzakelijkheden blijven stil; en alle ketens herspelen MATCH.",
+   "ja": "実証はWorkSpace演習です。1つのKVだけでは何も表現されず、EOSは生まれません。KVをまたぐ行為が必要性を立たせます。表現がEOSを生み出します。2分岐のクロッシングは1つの調整手数料を半分に分割し、4分岐のクロッシングはそれを4分の1にし、各分岐自身の作業はその独自の記録で計量されます。カバーされた必要性は沈黙したままで、すべてのチェーンはMATCHをリプレイします。"
+  },
+  {
+   "en": "The dual receipt at this integration: each expression is ledgered as a pair, assistant and workspace, and each coordination is one receipt pair per branch, EOS and the branch KV. The fee is charged once and apportioned across the branches, so the pair shows one act and its split, never a fee multiplied by decomposition.",
+   "mr": "Ya integration var pavtyanchi jodi: pratyek abhivyakti jodi mhanun ledger keli jate, assistant ani workspace, ani pratyek samanvay mhanje pratyek shakhesaathi ek receipt jodi, EOS ani shakha KV. Fee ekdach aakarli jate ani shakhan madhe vibhagali jate, mhanun jodi ek kruti ani tiche vibhajan dakhavte, vighatanane gunileli fee kadhich nahi.",
+   "es": "El recibo dual en esta integración: cada expresión se registra como un par, asistente y espacio de trabajo, y cada coordinación es un par de recibos por rama, EOS y el KV de la rama. La tarifa se cobra una vez y se reparte entre las ramas, así el par muestra un acto y su división, nunca una tarifa multiplicada por la descomposición.",
+   "fr": "Le double reçu à cette intégration : chaque expression est inscrite comme une paire, assistant et espace de travail, et chaque coordination est une paire de reçus par branche, EOS et le KV de la branche. Les frais sont facturés une fois et répartis entre les branches, donc la paire montre un acte et sa division, jamais des frais multipliés par la décomposition.",
+   "it": "La doppia ricevuta a questa integrazione: ogni espressione viene registrata come una coppia, assistente e spazio di lavoro, e ogni coordinamento è una coppia di ricevute per ramo, EOS e il KV del ramo. La commissione viene addebitata una volta e ripartita tra i rami, così la coppia mostra un atto e la sua divisione, mai una commissione moltiplicata per la scomposizione.",
+   "nl": "Het dubbele ontvangstbewijs bij deze integratie: elke uitdrukking wordt geboekt als een paar, assistent en werkruimte, en elke coördinatie is één ontvangstpaar per tak, EOS en de tak-KV. De vergoeding wordt eenmaal in rekening gebracht en over de takken verdeeld, dus het paar toont één handeling en haar splitsing, nooit een vergoeding vermenigvuldigd met ontleding.",
+   "ja": "この統合における二重の領収書：各表現は、アシスタントとワークスペースのペアとして台帳に記録され、各調整は分岐ごとに1つの領収書ペア、EOSと分岐KVです。手数料は一度だけ請求され、分岐全体に配分されるため、ペアは1つの行為とその分割を示し、分解によって増えた手数料を示すことは決してありません。"
+  },
+  {
+   "en": "What it proves: coordination can be born by the act that needs it, receipted in pairs, and priced once across the split. What it does not prove: the fee amounts, which in the exercise are specimen data entered against the public tiers.",
+   "mr": "Te kay siddha karta: samanvay jya kruticha garaj aste tya krutine janmala yeu shakato, jodyan madhe receipt kelela, ani vibhajanavar ekdach kimmat dileli. Te kay siddha karat nahi: fee chya rakma, jya vyayamat sarvajanik tiers viruddha nondavalelya namuna data aahet.",
+   "es": "Lo que prueba: la coordinación puede nacer por el acto que la necesita, recibida en pares, y cotizada una vez a través de la división. Lo que no prueba: los montos de las tarifas, que en el ejercicio son datos espécimen ingresados contra los niveles públicos.",
+   "fr": "Ce qu'elle prouve : la coordination peut naître par l'acte qui en a besoin, reçue en paires, et tarifée une fois à travers la division. Ce qu'elle ne prouve pas : les montants des frais, qui dans l'exercice sont des données spécimen saisies par rapport aux niveaux publics.",
+   "it": "Cosa prova: il coordinamento può nascere dall'atto che ne ha bisogno, ricevuto in coppie, e prezzato una volta attraverso la divisione. Cosa non prova: gli importi delle commissioni, che nell'esercizio sono dati campione inseriti rispetto ai livelli pubblici.",
+   "nl": "Wat het bewijst: coördinatie kan worden geboren door de handeling die haar nodig heeft, ontvangen in paren, en eenmaal geprijsd over de splitsing. Wat het niet bewijst: de bedragen van de vergoedingen, die in de oefening specimendata zijn ingevoerd tegen de publieke niveaus.",
+   "ja": "証明すること：調整は、それを必要とする行為によって生まれ、ペアで領収され、分割全体に対して一度だけ価格が付けられること。証明しないこと：手数料の金額。それらは演習において、公開された階層に対して入力された標本データです。"
+  },
+  {
+   "en": "EOS: the query structure",
+   "mr": "EOS: query rachana",
+   "es": "EOS: la estructura de consulta",
+   "fr": "EOS : la structure de requête",
+   "it": "EOS: la struttura di query",
+   "nl": "EOS: de querystructuur",
+   "ja": "EOS：クエリ構造"
+  },
+  {
+   "en": "EOS is the query face: a question put to receipted history and to lanes standing in KVs, rated in the chamber on work they have actually discharged. A query runs with Hive on, drawing on the shared receipted history at the token rate, or Hive off, fresh, with zero attribution to that history in either direction, and that zero attribution is itself provable from the query's own receipts.",
+   "mr": "EOS mhanje query chehra: receipt kelelya itihasala ani KV madhe ubhya asalelya lanes la vicharlela prashna, tyanni pratyaksh discharge kelelya kamavar chamber madhe mojalelya. Query Hive on theun chalate, token darane samayik receipt kelela itihas vaprun, kinva Hive off, taja, tya itihasala donhi dishani zero attribution sah, ani te zero attribution swataha query chya swatachya receipts varun siddha karata yete.",
+   "es": "EOS es la cara de consulta: una pregunta puesta al historial recibido y a carriles en pie en KVs, calificados en la cámara por trabajo que realmente han descargado. Una consulta corre con Hive encendido, recurriendo al historial recibido compartido a la tasa de tokens, o Hive apagado, fresca, con cero atribución a ese historial en cualquier dirección, y esa cero atribución es en sí misma demostrable desde los propios recibos de la consulta.",
+   "fr": "EOS est le visage de requête : une question posée à l'historique reçu et à des voies debout dans des KVs, notées dans la chambre sur le travail qu'elles ont réellement déchargé. Une requête tourne avec Hive activé, puisant dans l'historique reçu partagé au taux de jetons, ou Hive désactivé, fraîche, avec zéro attribution à cet historique dans les deux sens, et cette zéro attribution est elle-même prouvable depuis les propres reçus de la requête.",
+   "it": "EOS è la faccia di query: una domanda posta alla storia ricevuta e a corsie in piedi nei KV, valutate nella camera sul lavoro che hanno effettivamente scaricato. Una query gira con Hive attivo, attingendo alla storia ricevuta condivisa al tasso di token, o Hive spento, fresca, con zero attribuzione a quella storia in entrambe le direzioni, e quella zero attribuzione è essa stessa provabile dalle ricevute proprie della query.",
+   "nl": "EOS is het querygezicht: een vraag gesteld aan ontvangen geschiedenis en aan lanes die in KVs staan, beoordeeld in de kamer op werk dat zij werkelijk hebben ontlast. Een query draait met Hive aan, puttend uit de gedeelde ontvangen geschiedenis tegen het tokentarief, of Hive uit, vers, met nul attributie aan die geschiedenis in beide richtingen, en die nul-attributie is zelf bewijsbaar uit de eigen ontvangstbewijzen van de query.",
+   "ja": "EOSはクエリの顔です。領収された履歴と、KVの中に立つレーンに投げかけられた質問であり、実際に解放した作業に基づいてチャンバーで評価されます。クエリは、Hiveをオンにして、トークンレートで共有された領収済み履歴を利用して実行することも、Hiveをオフにして、新鮮に、その履歴への帰属をどちらの方向にもゼロにして実行することもできます。そして、その帰属ゼロ自体が、クエリ自身の領収書から証明可能です。"
+  },
+  {
+   "en": "The demonstration is the EOS exercises in the SDK Demo Library, the EOS App, its demo, and its connect exercise, together with the standing EOS service, whose answers stand on chamber determinations and ratings rather than on any model's say-so.",
+   "mr": "Pratyakshik mhanje SDK Demo Library madhil EOS vyayam, EOS App, tyache demo, ani tyache connect vyayam, ubhya asalelya EOS sevesah, jichya uttare kontyahi model chya bolnyavar nahi tar chamber determinations ani ratings var ubhi aahet.",
+   "es": "La demostración son los ejercicios EOS en la SDK Demo Library, la EOS App, su demo, y su ejercicio de conexión, junto con el servicio EOS en pie, cuyas respuestas están sobre determinaciones y calificaciones de la cámara en lugar de sobre la palabra de cualquier modelo.",
+   "fr": "La démonstration est les exercices EOS dans la SDK Demo Library, l'EOS App, sa démo, et son exercice de connexion, avec le service EOS debout, dont les réponses se tiennent sur les déterminations et évaluations de la chambre plutôt que sur la parole de n'importe quel modèle.",
+   "it": "La dimostrazione sono gli esercizi EOS nella SDK Demo Library, la EOS App, la sua demo, e il suo esercizio di connessione, insieme al servizio EOS in piedi, le cui risposte stanno su determinazioni e valutazioni della camera invece che sulla parola di qualsiasi modello.",
+   "nl": "De demonstratie zijn de EOS-oefeningen in de SDK Demo Library, de EOS App, haar demo, en haar verbindingsoefening, samen met de staande EOS-dienst, waarvan de antwoorden staan op kamer-determinaties en beoordelingen in plaats van op het woord van welk model dan ook.",
+   "ja": "実証は、SDK Demo LibraryにおけるEOS演習、EOS App、そのデモ、そしてその接続演習であり、立っているEOSサービスとともに、その答えは、どのモデルの言葉ではなく、チャンバーの決定とレーティングの上に立っています。"
+  },
+  {
+   "en": "The dual receipt at this integration: the query is receipted in the asker's own record, and the answer stands on the answering lane's record and the chamber's ratings. The pair is the question's receipt and the answer's provenance, and a reader holding either half can check what the other claims.",
+   "mr": "Ya integration var pavtyanchi jodi: vichar vicharnaryachya swatachya record madhe receipt keleli aste, ani uttar uttar denarya lane chya record var ani chamber chya ratings var ubhe aste. Jodi mhanje prashnachi receipt ani uttarache mool, ani ek ardha bhag thevnara vachak dusra kay davato te tapasu shakato.",
+   "es": "El recibo dual en esta integración: la consulta se recibe en el propio registro del solicitante, y la respuesta está en el registro del carril que responde y en las calificaciones de la cámara. El par es el recibo de la pregunta y la procedencia de la respuesta, y un lector que tenga cualquiera de las mitades puede comprobar lo que la otra afirma.",
+   "fr": "Le double reçu à cette intégration : la requête est reçue dans le propre enregistrement du demandeur, et la réponse se tient sur l'enregistrement de la voie qui répond et les évaluations de la chambre. La paire est le reçu de la question et la provenance de la réponse, et un lecteur détenant l'une ou l'autre moitié peut vérifier ce que l'autre affirme.",
+   "it": "La doppia ricevuta a questa integrazione: la query viene ricevuta nel record proprio del richiedente, e la risposta sta sul record della corsia che risponde e sulle valutazioni della camera. La coppia è la ricevuta della domanda e la provenienza della risposta, e un lettore che detiene una delle metà può verificare ciò che l'altra afferma.",
+   "nl": "Het dubbele ontvangstbewijs bij deze integratie: de query wordt ontvangen in het eigen record van de vrager, en het antwoord staat op het record van de antwoordende lane en de beoordelingen van de kamer. Het paar is het ontvangstbewijs van de vraag en de herkomst van het antwoord, en een lezer die een van beide helften houdt kan controleren wat de andere beweert.",
+   "ja": "この統合における二重の領収書：クエリは質問者自身の記録に領収され、答えは答えるレーンの記録とチャンバーのレーティングの上に立ちます。ペアは質問の領収書と答えの出所であり、どちらかの半分を持つ読者は、他方が何を主張しているかを確認できます。"
+  },
+  {
+   "en": "What it proves: a query can be answered from receipted history by graded lanes, with its provenance standing. What it does not prove: any single answer's correctness, which is graded from the record, not from the asking.",
+   "mr": "Te kay siddha karta: vichar receipt kelelya itihasa varun mojalelya lanes kadun uttar milu shakato, tyache mool ubhe asalelya. Te kay siddha karat nahi: ekach uttarachi barobari, ji vicharnya varun nahi tar record varun mojali jate.",
+   "es": "Lo que prueba: una consulta puede ser respondida desde el historial recibido por carriles calificados, con su procedencia en pie. Lo que no prueba: la corrección de una sola respuesta, que se califica desde el registro, no desde la pregunta.",
+   "fr": "Ce qu'elle prouve : une requête peut être répondue depuis l'historique reçu par des voies notées, avec sa provenance debout. Ce qu'elle ne prouve pas : l'exactitude d'une seule réponse, qui est notée depuis l'enregistrement, pas depuis la demande.",
+   "it": "Cosa prova: una query può essere risposta dalla storia ricevuta da corsie valutate, con la sua provenienza in piedi. Cosa non prova: la correttezza di una singola risposta, che viene valutata dal record, non dalla domanda.",
+   "nl": "Wat het bewijst: een query kan worden beantwoord uit ontvangen geschiedenis door beoordeelde lanes, met haar herkomst staand. Wat het niet bewijst: de juistheid van één enkel antwoord, die wordt beoordeeld uit het record, niet uit het vragen.",
+   "ja": "証明すること：クエリは、評価されたレーンによって領収された履歴から答えることができ、その出所が立っていること。証明しないこと：単一の答えの正しさ。それは、尋ねることからではなく、記録から評価されます。"
+  },
+  {
+   "en": "The Development Structure",
+   "mr": "Development Structure",
+   "es": "La estructura de desarrollo",
+   "fr": "La structure de développement",
+   "it": "La struttura di sviluppo",
+   "nl": "De ontwikkelingsstructuur",
+   "ja": "開発構造"
+  },
+  {
+   "en": "The Development Structure is development carried in its own KV class, the DevKV, built on 2026-12-08 as a sixth class beside MyKV, OrgKV, CompanyKV, GovKV, and EDUKV. Its structure is the finding: the class was admitted by changing data, not machinery. The machinery was already class-generic, identifiers deriving from the class name, entry the same idempotent install-or-open, the social layer operating across all residents, so no SDK package file was edited to admit it. The DevKV holds its own resident, root, chain, and standing, no record merging across classes, and integrates as a peer through knocks, admissions, the shared feed, and ask-across.",
+   "mr": "Development Structure mhanje development tyachya swatachya KV vargat vahilele, DevKV, 2026-12-08 roji MyKV, OrgKV, CompanyKV, GovKV, ani EDUKV chya bajula sahava varg mhanun bandhlele. Tyachi rachana mhanje shodh: varg data badalun pravesh midala, yantrana nahi. Yantrana aadhich varg-generic hoti, olakhpatre vargachya navavarun yet hoti, pravesh tech idempotent install-or-open, samajik star saglya rahivashan var kaam karat hota, mhanun tyala pravesh denyasaathi ekahi SDK package file edit keli navhati. DevKV tyacha swata cha rahivasi, root, chain, ani sthan thevato, vargan palikade record vilin nahi, ani knocks, pravesh, samayik feed, ani ask-across dware samkaksh mhanun ekatrit hote.",
+   "es": "La Estructura de Desarrollo es el desarrollo llevado en su propia clase KV, la DevKV, construida el 2026-12-08 como una sexta clase junto a MyKV, OrgKV, CompanyKV, GovKV, y EDUKV. Su estructura es el hallazgo: la clase fue admitida cambiando datos, no maquinaria. La maquinaria ya era genérica de clase, los identificadores derivando del nombre de la clase, la entrada el mismo install-or-open idempotente, la capa social operando a través de todos los residentes, así que ningún archivo de paquete SDK fue editado para admitirla. La DevKV guarda su propio residente, raíz, cadena, y posición, sin fusión de registros entre clases, y se integra como par a través de toques, admisiones, el feed compartido, y ask-across.",
+   "fr": "La Structure de Développement est le développement porté dans sa propre classe KV, la DevKV, construite le 2026-12-08 comme une sixième classe à côté de MyKV, OrgKV, CompanyKV, GovKV, et EDUKV. Sa structure est la découverte : la classe a été admise en changeant des données, pas la machinerie. La machinerie était déjà générique de classe, les identifiants dérivant du nom de la classe, l'entrée le même install-or-open idempotent, la couche sociale opérant à travers tous les résidents, donc aucun fichier de paquet SDK n'a été édité pour l'admettre. La DevKV garde son propre résident, racine, chaîne, et position, sans fusion d'enregistrements entre classes, et s'intègre comme paire par des frappes, des admissions, le flux partagé, et ask-across.",
+   "it": "La Struttura di Sviluppo è lo sviluppo portato nella sua propria classe KV, la DevKV, costruita il 2026-12-08 come una sesta classe accanto a MyKV, OrgKV, CompanyKV, GovKV, e EDUKV. La sua struttura è la scoperta: la classe è stata ammessa cambiando dati, non macchinario. Il macchinario era già generico di classe, gli identificatori derivanti dal nome della classe, l'ingresso lo stesso install-or-open idempotente, lo strato sociale operante attraverso tutti i residenti, così nessun file di pacchetto SDK è stato modificato per ammetterla. La DevKV detiene il suo proprio residente, radice, catena, e posizione, nessun record che si fonde tra classi, e si integra come pari attraverso colpi, ammissioni, il feed condiviso, e ask-across.",
+   "nl": "De Ontwikkelingsstructuur is ontwikkeling gedragen in haar eigen KV-klasse, de DevKV, gebouwd op 2026-12-08 als een zesde klasse naast MyKV, OrgKV, CompanyKV, GovKV, en EDUKV. Haar structuur is de bevinding: de klasse werd toegelaten door data te veranderen, niet machinerie. De machinerie was al klasse-generiek, identificatoren afleidend van de klassenaam, toegang dezelfde idempotente install-or-open, de sociale laag opererend over alle residenten, dus geen SDK-pakketbestand werd bewerkt om haar toe te laten. De DevKV houdt haar eigen resident, wortel, keten, en status, geen records die over klassen samenvoegen, en integreert als peer via kloppen, toelatingen, de gedeelde feed, en ask-across.",
+   "ja": "開発構造は、その独自のKVクラスであるDevKVで運ばれる開発であり、2026-12-08に、MyKV、OrgKV、CompanyKV、GovKV、EDUKVと並ぶ6番目のクラスとして構築されました。その構造が発見です。そのクラスは、機構ではなくデータを変更することで認められました。機構はすでにクラス汎用的であり、識別子はクラス名から導かれ、入口は同じ冪等なinstall-or-openであり、ソーシャル層はすべての常駐者にわたって動作していたため、それを認めるためにSDKパッケージファイルは1つも編集されませんでした。DevKVは、独自の常駐者、ルート、チェーン、そして地位を保持し、クラスを超えて記録が融合することはなく、ノック、承認、共有フィード、そしてask-acrossを通じてピアとして統合します。"
+  },
+  {
+   "en": "Its demonstration stands in the build record of 2026-12-08: DevKV-DEMO installed through the service's own entry, chain MATCH, terminal anchor 574cbb04736378edd123d89216ac20e4c28c3f8dc172a9003ac1f83ebc6dbe91; recognition returning it beside MyKV-DEMO; its feed read returning the shared feed including another vault's post; the EOS new-vault path re-entering it end to end.",
+   "mr": "Tyache pratyakshik 2026-12-08 chya build record madhe ubhe aahe: DevKV-DEMO sevechya swatachya praveshadware install kelele, chain MATCH, terminal anchor 574cbb04736378edd123d89216ac20e4c28c3f8dc172a9003ac1f83ebc6dbe91; olakh MyKV-DEMO chya bajula te parat karate; tyache feed vachan dusarya vault chi post samavisht asalela samayik feed parat karate; EOS new-vault marg shevatparyant tyat punha pravesh karato.",
+   "es": "Su demostración está en el registro de construcción del 2026-12-08: DevKV-DEMO instalada a través de la propia entrada del servicio, cadena MATCH, ancla terminal 574cbb04736378edd123d89216ac20e4c28c3f8dc172a9003ac1f83ebc6dbe91; el reconocimiento devolviéndola junto a MyKV-DEMO; su lectura de feed devolviendo el feed compartido incluyendo la publicación de otra bóveda; la ruta de nueva bóveda de EOS reingresándola de principio a fin.",
+   "fr": "Sa démonstration se tient dans l'enregistrement de construction du 2026-12-08 : DevKV-DEMO installée par la propre entrée du service, chaîne MATCH, ancre terminale 574cbb04736378edd123d89216ac20e4c28c3f8dc172a9003ac1f83ebc6dbe91 ; la reconnaissance la retournant à côté de MyKV-DEMO ; sa lecture de flux retournant le flux partagé incluant la publication d'un autre coffre ; le chemin de nouveau coffre d'EOS y rentrant de bout en bout.",
+   "it": "La sua dimostrazione sta nel record di costruzione del 2026-12-08: DevKV-DEMO installata attraverso l'ingresso proprio del servizio, catena MATCH, ancora terminale 574cbb04736378edd123d89216ac20e4c28c3f8dc172a9003ac1f83ebc6dbe91; il riconoscimento che la restituisce accanto a MyKV-DEMO; la sua lettura di feed che restituisce il feed condiviso includendo il post di un altro vault; il percorso new-vault di EOS che vi rientra da capo a fondo.",
+   "nl": "Haar demonstratie staat in het bouwrecord van 2026-12-08: DevKV-DEMO geïnstalleerd via de eigen toegang van de dienst, keten MATCH, terminaal anker 574cbb04736378edd123d89216ac20e4c28c3f8dc172a9003ac1f83ebc6dbe91; herkenning die haar naast MyKV-DEMO teruggeeft; haar feedlezing die de gedeelde feed teruggeeft inclusief de post van een andere vault; het EOS new-vault-pad dat haar van begin tot eind opnieuw binnengaat.",
+   "ja": "その実証は2026-12-08の構築記録の中に立っています。DevKV-DEMOはサービス自身の入口を通じてインストールされ、チェーンMATCH、終端アンカー574cbb04736378edd123d89216ac20e4c28c3f8dc172a9003ac1f83ebc6dbe91。認識はそれをMyKV-DEMOの横に返します。そのフィード読み取りは、別のボールトの投稿を含む共有フィードを返します。EOSの新しいボールトの経路は、最初から最後までそこに再入します。"
+  },
+  {
+   "en": "The dual receipt at the Development Structure",
+   "mr": "Development Structure var pavtyanchi jodi",
+   "es": "El recibo dual en la Estructura de Desarrollo",
+   "fr": "Le double reçu à la Structure de Développement",
+   "it": "La doppia ricevuta alla Struttura di Sviluppo",
+   "nl": "Het dubbele ontvangstbewijs bij de Ontwikkelingsstructuur",
+   "ja": "開発構造における二重の領収書"
+  },
+  {
+   "en": "The pair is the DevKV's own chain and the peer surfaces' recognition of it. The DevKV holds its record, answerable to no other class; the shared feed, the recognition, and the workspace hold its standing among them. A class standing only in its own chain would be a silo; a class standing only in the shared surfaces would be a rumor.",
+   "mr": "Jodi mhanje DevKV chi swatachi chain ani samkaksh prushthanchi tichi olakh. DevKV tyacha record thevato, dusarya kontyahi vargala uttar denara nahi; samayik feed, olakh, ani workspace tyache sthan tyanchya madhe thevtat. Fakt swatachya chain madhe ubha asalela varg ek silo asel; fakt samayik prushthan madhe ubha asalela varg ek afava asel.",
+   "es": "El par es la propia cadena de la DevKV y el reconocimiento de ella por las superficies pares. La DevKV guarda su registro, sin responder a ninguna otra clase; el feed compartido, el reconocimiento, y el espacio de trabajo guardan su posición entre ellos. Una clase que está solo en su propia cadena sería un silo; una clase que está solo en las superficies compartidas sería un rumor.",
+   "fr": "La paire est la propre chaîne de la DevKV et la reconnaissance d'elle par les surfaces paires. La DevKV détient son enregistrement, ne répondant à aucune autre classe ; le flux partagé, la reconnaissance, et l'espace de travail détiennent sa position parmi eux. Une classe se tenant seulement dans sa propre chaîne serait un silo ; une classe se tenant seulement dans les surfaces partagées serait une rumeur.",
+   "it": "La coppia è la catena propria della DevKV e il riconoscimento di essa da parte delle superfici pari. La DevKV detiene il suo record, senza rispondere a nessun'altra classe; il feed condiviso, il riconoscimento, e lo spazio di lavoro detengono la sua posizione tra loro. Una classe che sta solo nella sua propria catena sarebbe un silo; una classe che sta solo nelle superfici condivise sarebbe una voce.",
+   "nl": "Het paar is de eigen keten van de DevKV en de herkenning ervan door de peer-oppervlakken. De DevKV houdt haar record, aan geen andere klasse verantwoording schuldig; de gedeelde feed, de herkenning, en de werkruimte houden haar status onder hen. Een klasse die alleen in haar eigen keten staat zou een silo zijn; een klasse die alleen in de gedeelde oppervlakken staat zou een gerucht zijn.",
+   "ja": "ペアは、DevKV自身のチェーンと、ピア表面によるその認識です。DevKVはその記録を保持し、他のどのクラスにも責任を負いません。共有フィード、認識、そしてワークスペースが、それらの間でのその地位を保持します。自身のチェーンの中にだけ立つクラスはサイロでしょう。共有された表面の中にだけ立つクラスは噂でしょう。"
+  },
+  {
+   "en": "What the Development Structure proves, and what it does not prove",
+   "mr": "Development Structure kay siddha karate, ani kay siddha karat nahi",
+   "es": "Lo que la Estructura de Desarrollo prueba, y lo que no prueba",
+   "fr": "Ce que la Structure de Développement prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova la Struttura di Sviluppo, e cosa non prova",
+   "nl": "Wat de Ontwikkelingsstructuur bewijst, en wat zij niet bewijst",
+   "ja": "開発構造が証明すること、そして証明しないこと"
+  },
+  {
+   "en": "What it proves: a new class of record can be admitted by declaration, stand separate in custody, and integrate as a peer in the same act. What it does not prove: the founder issuance, which has not occurred, or a DevKV price, which has not been asserted.",
+   "mr": "Te kay siddha karta: record cha navin varg ghoshanevarun pravesh milu shakato, tabyat vegla ubha rahu shakato, ani tyach krutit samkaksh mhanun ekatrit hou shakato. Te kay siddha karat nahi: founder jari karane, je ghadlele nahi, kinva DevKV kimmat, ji sangitaleli nahi.",
+   "es": "Lo que prueba: una nueva clase de registro puede ser admitida por declaración, sostenerse separada en custodia, e integrarse como par en el mismo acto. Lo que no prueba: la emisión del fundador, que no ha ocurrido, o un precio de DevKV, que no ha sido afirmado.",
+   "fr": "Ce qu'elle prouve : une nouvelle classe d'enregistrement peut être admise par déclaration, se tenir séparée en garde, et s'intégrer comme paire dans le même acte. Ce qu'elle ne prouve pas : l'émission du fondateur, qui n'a pas eu lieu, ou un prix DevKV, qui n'a pas été affirmé.",
+   "it": "Cosa prova: una nuova classe di record può essere ammessa per dichiarazione, stare separata in custodia, e integrarsi come pari nello stesso atto. Cosa non prova: l'emissione del fondatore, che non è avvenuta, o un prezzo DevKV, che non è stato affermato.",
+   "nl": "Wat het bewijst: een nieuwe klasse van record kan bij verklaring worden toegelaten, gescheiden in bewaring staan, en als peer integreren in dezelfde handeling. Wat het niet bewijst: de oprichtersuitgifte, die niet heeft plaatsgevonden, of een DevKV-prijs, die niet is beweerd.",
+   "ja": "証明すること：記録の新しいクラスは、宣言によって認められ、管理において別々に立ち、同じ行為の中でピアとして統合できること。証明しないこと：創設者の発行、それは起こっていません。あるいはDevKVの価格、それは主張されていません。"
+  },
+  {
+   "en": "Each proof on this page is a first form under the open build standard: demonstrated whole, receipted, and open to recompute. What a proof does not prove stands written beside what it does, and a builder begins by recomputing a proof that stands, then performing their own.",
+   "mr": "Ya panavaril pratyek proof open build standard khali pahile swarup aahe: sampurna pratyakshit, receipt kelele, ani punha mojanyasaathi ughade. Proof kay siddha karat nahi te to kay siddha karato tyachya bajula lihilele ubhe aste, ani builder ubhya asalelya proof la punha mojun suruvat karato, mag tyancha swata cha karato.",
+   "es": "Cada prueba en esta página es una primera forma bajo el estándar de construcción abierta: demostrada entera, recibida, y abierta a recomputación. Lo que una prueba no prueba está escrito junto a lo que sí prueba, y un constructor comienza recomputando una prueba que está en pie, luego realiza la suya propia.",
+   "fr": "Chaque preuve sur cette page est une première forme sous le standard de construction ouverte : démontrée entière, reçue, et ouverte au recalcul. Ce qu'une preuve ne prouve pas se tient écrit à côté de ce qu'elle prouve, et un constructeur commence par recalculer une preuve qui se tient, puis effectue la sienne.",
+   "it": "Ogni prova su questa pagina è una prima forma sotto lo standard di costruzione aperta: dimostrata intera, ricevuta, e aperta al ricalcolo. Ciò che una prova non prova sta scritto accanto a ciò che prova, e un costruttore inizia ricalcolando una prova che sta in piedi, poi esegue la propria.",
+   "nl": "Elk bewijs op deze pagina is een eerste vorm onder de open bouwstandaard: geheel gedemonstreerd, ontvangen, en open voor herberekening. Wat een bewijs niet bewijst staat geschreven naast wat het wel bewijst, en een bouwer begint met het herberekenen van een bewijs dat staat, en voert daarna zijn eigen uit.",
+   "ja": "このページの各証明は、オープンビルド標準の下での最初の形式です。全体が実証され、領収され、再計算に開かれています。証明が証明しないことは、それが証明することの横に書かれて立っており、構築者は、立っている証明を再計算することから始め、次に自分の証明を実行します。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

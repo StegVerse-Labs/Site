@@ -1,0 +1,52 @@
+{
+ "page": "companion-5-2-ingress-unconditional",
+ "title": "Ingress Unconditional, Governance After Input — StegLearn",
+ "form": "lesson",
+ "languages": [
+  "en"
+ ],
+ "strings": [
+  {
+   "en": "Ingress Unconditional, Governance After Input"
+  },
+  {
+   "en": "A StegVerse lesson, from the State Transitions Companion — Chapter Five: OP ID (OPID) = Ownership Proof — Independently Derivable, §5.2"
+  },
+  {
+   "en": "Ingress is a total function: every input is appended. There is no input the chain refuses to record, because recording is not endorsement, admission, or execution — it is the precondition of all three being governable at all. Governance binds after input, at three distinct transitions the construction keeps separate: admission, where an entry is judged against the predicates of its kind and refused under a named predicate if it fails them; execution, where an admitted act's consequences are derived and committed; and release, where value moves against completion. An input can stand on the chain and fail at any of the three, and its standing is what makes the failure receipted, addressable, and answerable — a refused input leaves a refusal; an input refused at the door leaves nothing, and nothing is the one outcome the record cannot grade. Friction at input is therefore a defect in the surface, never a discipline: the governed steps are all downstream, and a surface that governs its door has moved its governance to the one place where its failures are invisible."
+  },
+  {
+   "en": "The countermodel shows the cost of the alternative. Compose ingress with standing — let the door check the filer's standing before appending — and a specific input becomes unrepresentable: the challenge, filed by the very party whose standing is in question. Every other input inconvenienced by the gate can be re-filed by someone else; the challenge cannot, because its content is the filer's own case. A gated door does not merely slow such a filing; it deletes the construction's ability to hear it, and it does so silently, since the unappended input leaves no entry whose absence anyone could audit. The separation of the three governed transitions is what makes the totality safe: because admission, execution, and release are separately derived, an appended fraud executes nothing and releases nothing, and the chain can afford to record everything precisely because recording commits it to nothing. Ingress unconditional is not permissiveness. It is the decision that every act of governance will happen where it can be receipted."
+  },
+  {
+   "en": "The act"
+  },
+  {
+   "en": "Count the appended entries in the exhibit against the inputs. Then trace each input through admission and execution, naming the predicate wherever one is refused."
+  },
+  {
+   "en": "A batch of three inputs arrives at a surface. Ingress appends all three: the chain grows by three entries, and the count of appended entries equals the count of inputs, with no exception for quality, merit, or truth.\n\ninput: a well-formed crossing proposal — admission: ALLOW; the act executes: True\ninput: an entry whose body omits a required field — admission: NOT_ADMITTED (the omitted field is the named predicate); the act executes: False\ninput: a claim asserting a grant that stands nowhere in the record — admission: DENY (the named predicate: no grant in the claim's ancestry); the act executes: False\n\nAppended: 3 of 3 inputs. Governance runs after input, on the standing entries: the malformed entry is refused admission under its named predicate, and the entry stands beside its refusal; the fraudulent claim is denied at admission, its predicate named, and because no grant stands in its ancestry, nothing executes — execution was never reached, and the claim's presence on the chain commits the system to nothing. The well-formed proposal is admitted and executes.\n\nThe countermodel, stated as a type: a surface whose ingress is gated by standing — Ingress composed with Standing — refuses the third input at the door. But the third input is a challenge to a standing question, and under the gated composition the party whose standing is in question cannot file the challenge to it: the input that would test the gate is exactly the input the gate excludes. The gated surface does not merely inconvenience such a party; it makes their challenge unrepresentable."
+  },
+  {
+   "en": "The malformed entry and the fraudulent claim are the exhibit's two teaching cases, and they fail at different transitions for different reasons, which is why the transitions are separate. The malformed entry fails admission on form: a field its kind requires is absent, and the predicate names the field. The fraudulent claim is well-formed and fails on substance: its ancestry contains no grant, and admission reads ancestry. Neither failure required the door to judge anything in advance, and both failures stand receipted beside the entries they refuse — so a later reader can audit not only what the system did, but what it was asked to do and declined, which is the half of governance that gated doors make unrecoverable."
+  },
+  {
+   "en": "Assessment"
+  },
+  {
+   "en": "1. State the totality of ingress, and the three governed transitions in their order. 2. The fraudulent claim stands on the chain. What has the system committed to by appending it? 3. At which transition does each refused input in the exhibit fail, and under what predicate? 4. In the countermodel, which input becomes unrepresentable, and why can no one else file it?"
+  },
+  {
+   "en": "What it proves, and what it does not prove"
+  },
+  {
+   "en": "What it proves: governance and recording are separable, and separating them makes both stronger — everything is recorded, and everything recorded is judged downstream, under named predicates, at receipted addresses. What it does not prove: that any deployed surface's ingress is in fact total. Totality over a named surface is checkable at its door, by presenting inputs and folding what stands; where a surface gates its door, the defect is the surface's, and this section derives the standard it fails."
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50."
+  },
+  {
+   "en": "Return to the table of contents"
+  }
+ ]
+}

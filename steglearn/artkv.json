@@ -1,0 +1,115 @@
+{
+ "page": "artkv",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "ArtKV",
+   "mr": "ArtKV",
+   "es": "ArtKV",
+   "fr": "ArtKV",
+   "it": "ArtKV",
+   "nl": "ArtKV",
+   "ja": "ArtKV"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "ArtKV holds the ecosystem's art in one KV on the ecosystem drive, and it is the destination for art-related gig work. Nothing in it is public by default. The libraries open with their sets named but empty and the permanent note in place; a discharged gig's work deposits with its gig reference and has no public standing until curation, and it cannot be adopted before it stands.",
+   "mr": "ArtKV ecosystem chi kala ecosystem drive varil ek KV madhe thevte, ani te kala-sambandhit gig kamache gantavya ahe. Tyatil kahich mulatah sarvajanik nahi. Library tyanchya set chi nave gheun pan rikamya ughadtat ani kayamchi nond jagi ahe; discharge zalelya gig che kam tyachya gig sandarbhasah jama hote ani curation hoiparyant tyala sarvajanik stithi naste, ani te ubhe rahnyaadhi tyacha sweekar hou shakat nahi.",
+   "es": "ArtKV guarda el arte del ecosistema en un KV en la unidad del ecosistema, y es el destino del trabajo por encargo relacionado con el arte. Nada de lo que contiene es público por defecto. Las bibliotecas se abren con sus conjuntos nombrados pero vacíos y la nota permanente en su lugar; el trabajo de un encargo descargado se deposita con su referencia de encargo y no tiene posición pública hasta la curación, y no puede adoptarse antes de estar en pie.",
+   "fr": "ArtKV conserve l'art de l'écosystème dans un KV sur le disque de l'écosystème, et c'est la destination du travail de mission lié à l'art. Rien de ce qu'il contient n'est public par défaut. Les bibliothèques s'ouvrent avec leurs ensembles nommés mais vides et la note permanente en place ; le travail d'une mission déchargée se dépose avec sa référence de mission et n'a aucune position publique avant la curation, et il ne peut pas être adopté avant d'avoir cette position.",
+   "it": "ArtKV conserva l'arte dell'ecosistema in un KV sul disco dell'ecosistema, ed è la destinazione del lavoro su commissione legato all'arte. Niente di ciò che contiene è pubblico per impostazione predefinita. Le biblioteche si aprono con i loro insiemi nominati ma vuoti e la nota permanente al suo posto; il lavoro di una commissione scaricata si deposita con il suo riferimento di commissione e non ha posizione pubblica fino alla curazione, e non può essere adottato prima di stare in piedi.",
+   "nl": "ArtKV bewaart de kunst van het ecosysteem in één KV op de ecosysteemschijf, en het is de bestemming voor kunstgerelateerd kluswerk. Niets erin is standaard openbaar. De bibliotheken openen met hun sets benoemd maar leeg en de permanente notitie op zijn plaats; het werk van een afgehandelde klus deponeert met zijn klusreferentie en heeft geen openbare standing tot de curatie, en het kan niet worden aangenomen voordat het staat.",
+   "ja": "ArtKVは、エコシステムのアートをエコシステムドライブ上の1つのKVに保持し、アート関連のギグワークの宛先です。その中のものは、デフォルトでは何も公開されません。ライブラリは、セットに名前が付けられながらも空の状態で開き、恒久的なメモが所定の位置にあります。完了したギグの作業は、そのギグ参照とともに預けられ、キュレーションまでは公開上の立場を持たず、それが立つ前に採用されることはありません。"
+  },
+  {
+   "en": "After curation, the art is seen only through projections filtered by the link: by artist, by set, by library, by piece. The filtered projections behave as links, and adoption counts derive at query time from the record, so a fresh session derives identical views.",
+   "mr": "Curation nantar, kala fakt link dware filter kelelya projection madhunach disate: kalakarapramane, set pramane, library pramane, kruti pramane. Filter keleli projection link sarkhi vagatat, ani sweekarachi ganana query chya veli record varun derive hote, mhanun ek naveen session sarkhech view derive karte.",
+   "es": "Después de la curación, el arte se ve solo a través de proyecciones filtradas por el enlace: por artista, por conjunto, por biblioteca, por pieza. Las proyecciones filtradas se comportan como enlaces, y los conteos de adopción se derivan en el momento de la consulta desde el registro, de modo que una sesión nueva deriva vistas idénticas.",
+   "fr": "Après la curation, l'art n'est vu qu'à travers des projections filtrées par le lien : par artiste, par ensemble, par bibliothèque, par pièce. Les projections filtrées se comportent comme des liens, et les comptes d'adoption se dérivent au moment de la requête à partir du registre, de sorte qu'une session nouvelle dérive des vues identiques.",
+   "it": "Dopo la curazione, l'arte si vede solo attraverso proiezioni filtrate dal collegamento: per artista, per insieme, per biblioteca, per pezzo. Le proiezioni filtrate si comportano come collegamenti, e i conteggi di adozione si derivano al momento della interrogazione dal registro, così che una sessione nuova deriva viste identiche.",
+   "nl": "Na curatie wordt de kunst alleen gezien door projecties die door de link zijn gefilterd: op kunstenaar, op set, op bibliotheek, op stuk. De gefilterde projecties gedragen zich als links, en adoptietellingen leiden af op het moment van de vraag uit het record, zodat een nieuwe sessie identieke weergaven afleidt.",
+   "ja": "キュレーションの後、アートはリンクによってフィルタリングされたプロジェクションを通してのみ見られます。アーティスト別、セット別、ライブラリ別、作品別です。フィルタリングされたプロジェクションはリンクとして振る舞い、採用数は問い合わせの時点で記録から導出されるため、新しいセッションは同一のビューを導出します。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "The exercise deposits a discharged gig's work, shows it standing nowhere publicly before curation, curates it, and walks the filtered projections as links, each view derived from the chain, which replays MATCH. The student's check is the order of states: deposit, no standing, curation, standing, and no path in the exercise reaches standing by skipping the curation.",
+   "mr": "Ha sarav discharge zalelya gig che kam jama karto, curation chya aadhi te kuthehi sarvajanikpane ubhe nahiye he dakhavto, tyache curation karto, ani filter keleli projection link mhanun chalto, pratyek view chain varun derive kelele, ji MATCH replay hote. Vidyarthyachi tapasani mhanje sthitincha kram: jama, stithi nahi, curation, stithi, ani saravatil konatahi marg curation vaglun sthitiparyant pohochta nahi.",
+   "es": "El ejercicio deposita el trabajo de un encargo descargado, muestra que no está en pie en ningún lugar público antes de la curación, lo cura, y recorre las proyecciones filtradas como enlaces, cada vista derivada de la cadena, que se reproduce MATCH. La comprobación del estudiante es el orden de los estados: depósito, sin posición, curación, posición, y ningún camino en el ejercicio alcanza la posición saltándose la curación.",
+   "fr": "L'exercice dépose le travail d'une mission déchargée, montre qu'il ne se tient nulle part publiquement avant la curation, le cure, et parcourt les projections filtrées comme des liens, chaque vue dérivée de la chaîne, qui se rejoue MATCH. La vérification de l'étudiant est l'ordre des états : dépôt, aucune position, curation, position, et aucun chemin dans l'exercice n'atteint la position en sautant la curation.",
+   "it": "L'esercizio deposita il lavoro di una commissione scaricata, mostra che non sta in piedi in nessun luogo pubblico prima della curazione, lo cura, e percorre le proiezioni filtrate come collegamenti, ogni vista derivata dalla catena, che si riproduce MATCH. La verifica dello studente è l'ordine degli stati: deposito, nessuna posizione, curazione, posizione, e nessun percorso nell'esercizio raggiunge la posizione saltando la curazione.",
+   "nl": "De oefening deponeert het werk van een afgehandelde klus, toont dat het vóór curatie nergens openbaar staat, cureert het, en loopt de gefilterde projecties als links, elke weergave afgeleid van de keten, die MATCH opnieuw afspeelt. De controle van de student is de volgorde van de toestanden: deponering, geen standing, curatie, standing, en geen pad in de oefening bereikt standing door de curatie over te slaan.",
+   "ja": "この演習は、完了したギグの作業を預け、キュレーション前にそれが公開の場のどこにも立っていないことを示し、それをキュレーションし、フィルタリングされたプロジェクションをリンクとしてたどります。各ビューはチェーンから導出され、チェーンはMATCHを再生します。学生の確認は状態の順序です。預託、立場なし、キュレーション、立場あり、そして演習のどの経路もキュレーションを飛ばして立場に到達しません。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "The pair at this integration is the deposit in ArtKV and the projection a link presents. The KV holds the work and its gig reference; the viewer holds the filtered view the link derives. A view that shows more than its filter selects would be visible against the deposit's own record, because the projection carries its derivation with it.",
+   "mr": "Ya integration var jodi mhanje ArtKV madhil jama ani link sadar karte te projection. KV kam ani tyacha gig sandarbha thevte; pahnaara link derive karte to filter kelela view thevto. Ji view tichya filter ne nivadlyapeksha jaast dakhavte, ti jama chya swatachya record varun disun yeil, karan projection tyachi derivation sobat gheun yete.",
+   "es": "El par en esta integración es el depósito en ArtKV y la proyección que un enlace presenta. El KV guarda el trabajo y su referencia de encargo; el visor guarda la vista filtrada que el enlace deriva. Una vista que mostrara más de lo que su filtro selecciona sería visible contra el propio registro del depósito, porque la proyección lleva su derivación consigo.",
+   "fr": "La paire à cette intégration est le dépôt dans ArtKV et la projection qu'un lien présente. Le KV conserve le travail et sa référence de mission ; le visionneur conserve la vue filtrée que le lien dérive. Une vue qui montrerait plus que ce que son filtre sélectionne serait visible face au propre registre du dépôt, parce que la projection porte sa dérivation avec elle.",
+   "it": "La coppia in questa integrazione è il deposito in ArtKV e la proiezione che un collegamento presenta. Il KV conserva il lavoro e il suo riferimento di commissione; il visualizzatore conserva la vista filtrata che il collegamento deriva. Una vista che mostrasse più di quanto il suo filtro seleziona sarebbe visibile a confronto con il registro proprio del deposito, perché la proiezione porta la sua derivazione con sé.",
+   "nl": "Het paar bij deze integratie is de deponering in ArtKV en de projectie die een link presenteert. De KV bewaart het werk en zijn klusreferentie; de kijker bewaart de gefilterde weergave die de link afleidt. Een weergave die meer toont dan haar filter selecteert, zou zichtbaar zijn tegen het eigen record van de deponering, omdat de projectie haar afleiding met zich meedraagt.",
+   "ja": "この統合におけるペアは、ArtKVへの預託と、リンクが提示するプロジェクションです。KVは作業とそのギグ参照を保持し、ビューアはリンクが導出するフィルタリングされたビューを保持します。フィルタが選択する以上のものを示すビューは、預託自身の記録に照らして見えるはずです。プロジェクションはその導出を伴っているからです。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: creative work can be held under custody, curated before it stands, and shown in filtered views that are recomputable rather than published copies. What it does not prove: anything about the art's quality or rights beyond what the record carries. Curation is a gate on standing, not a judgment of worth.",
+   "mr": "Te kay siddha karta: sarjansheel kam tabyat thevta yete, te ubhe rahnyaadhi tyache curation hou shakte, ani te punha-ganana karnyajogya filter kelelya view madhe dakhavta yete, prakashit prati mhanun nahi. Te kay siddha karat nahi: kaleche gunavatta kinva adhikar yabaddal record je vahate tyapalikade kahihi. Curation mhanje stithivaril praveshdwar ahe, kimmaticha nirnay nahi.",
+   "es": "Lo que prueba: el trabajo creativo puede guardarse bajo custodia, curarse antes de estar en pie, y mostrarse en vistas filtradas que son recomputables en lugar de copias publicadas. Lo que no prueba: nada sobre la calidad del arte o sus derechos más allá de lo que el registro lleva. La curación es una puerta sobre la posición, no un juicio de valor.",
+   "fr": "Ce qu'elle prouve : le travail créatif peut être gardé sous garde, curé avant de se tenir, et montré dans des vues filtrées qui sont recalculables plutôt que des copies publiées. Ce qu'elle ne prouve pas : quoi que ce soit sur la qualité de l'art ou ses droits au-delà de ce que le registre porte. La curation est une porte sur la position, pas un jugement de valeur.",
+   "it": "Cosa prova: il lavoro creativo può essere tenuto in custodia, curato prima di stare in piedi, e mostrato in viste filtrate che sono ricalcolabili piuttosto che copie pubblicate. Cosa non prova: nulla sulla qualità dell'arte o sui suoi diritti oltre ciò che il registro porta. La curazione è un cancello sulla posizione, non un giudizio di valore.",
+   "nl": "Wat het bewijst: creatief werk kan in bewaring worden gehouden, gecureerd voordat het staat, en getoond in gefilterde weergaven die herberekenbaar zijn in plaats van gepubliceerde kopieën. Wat het niet bewijst: iets over de kwaliteit van de kunst of haar rechten voorbij wat het record draagt. Curatie is een poort op standing, geen oordeel over waarde.",
+   "ja": "証明すること：創造的な作業は、保管のもとに保持され、それが立つ前にキュレーションされ、公開されたコピーではなく再計算可能なフィルタリングされたビューで示されることができます。証明しないこと：記録が担う以上の、アートの品質や権利については何も証明しません。キュレーションは立場への門であり、価値の判断ではありません。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

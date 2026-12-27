@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Act Under No Named Rule — StegLearn</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1a1a1a; --dim: #5a5a5a; --line: #c9c9c9; --bg: #ffffff; --card: #f4f4f2; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ececec; --dim: #a8a8a8; --line: #3d3d3d; --bg: #161616; --card: #202020; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px 48px; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 24px 0 6px; }
+  p { margin: 0 0 14px; }
+  .byline { color: var(--dim); font-size: 16px; margin-bottom: 18px; }
+  .note { color: var(--dim); font-size: 15px; }
+  .exhibit { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; white-space: pre-line; overflow-wrap: anywhere; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>The Act Under No Named Rule</h1>
+  <p class="byline">A StegLearn lesson, from the Failure Series: Detection and Remediation — F-31. The specimen is anchor chain entry 292, the CURE-2 adoption, on the public record.</p>
+  <p>An entry is an act, recorded. Three questions a reader must be able to put to any act: under what rule was this written? What does it refer back to? Under what condition may it be reopened? An act is graded against its rule — that is what grading means — so an entry that does not name its rule cannot be graded at all. It can only be believed. The rule may have been followed perfectly; from the record alone, no one can tell, because the record does not say which rule was in force.</p>
+  <p>The specimen: the anchor chain's early payloads carried a digest, a label, and a payment — and nothing else. No governing_rule, no back_reference, no reopening_condition; the fields are simply absent. The writer had a rule, but the rule lived in the writer, not in the record, and a rule that lives in the writer changes when the writer's session does. On 2026-12-18, entry 292 adopted CURE-2: it anchors a dated rule artifact, ANCHOR__WRITER__RULE__01, and is the first entry under the named rule. From that entry on, the writer loads the artifact from its own record and verifies its SHA-256 against its pin before naming it. The 4LPH4 writer still records its governing rule as ABSENT_NAMED, with a note that no dated rule artifact is named in its record — the same silence, standing uncured on a younger chain.</p>
+  <h2>Detection</h2>
+  <p>The detection is an absence check, and it is a reader's act: read the entry for the rule that governs it. Does the payload name its governing rule? Does it carry a back-reference — or state, in the field, that there is none? Does it state its reopening condition? Absence is the finding. Nothing needs to be recomputed and no one needs to be asked: a payload either carries the fields or it does not, and the first 291 anchor payloads do not. The check runs over a whole chain as cheaply as over one entry, and it draws the line exactly where the cure landed: before entry 292, silence; from entry 292, a named rule.</p>
+  <h2>The act</h2>
+  <p>The exhibit shows two entry payloads in miniature. For the first, list the three questions from this lesson's opening — under what rule, referred back to what, reopenable under what condition — and mark each one the payload can answer and each one it cannot. For the second, run the F-02 form check over the rule artifact's digest: is it 64 characters, all lowercase hex? Then check your answers against the printed results.</p>
+  <p class="exhibit">Payload A — an anchor entry in the pre-292 form (fields only):
+digest: (a 64-character hash)
+label: (the entry's text)
+payment: {ref: null, standing: "NONE"}
+— no governing_rule field; no back_reference field; no reopening_condition field.
+
+Payload B — anchor chain entry 292, the CURE-2 adoption (fields only):
+digest: 626b4959a9f953dbe728a7c1c0ac73f8a42f3e9d5f4b18c8505e77c8144070a9
+label: CURE-2 ADOPTION (shortened)
+governing_rule: ANCHOR__WRITER__RULE__01
+back_reference: ABSENT_NO_REFERENT
+reopening_condition: NOT_INDETERMINATE
+payment: {ref: null, standing: "NONE"}
+
+Printed results: A answers none of the three questions — the fields are absent, not empty, and a reader cannot grade the act against a rule the entry does not name. B answers all three: the rule is ANCHOR__WRITER__RULE__01; the back-reference is ABSENT_NO_REFERENT, an absence stated in the field; the reopening condition is NOT_INDETERMINATE. The digest check: 626b4959a9f953dbe728a7c1c0ac73f8a42f3e9d5f4b18c8505e77c8144070a9 is 64 characters, all lowercase hex — PASS.</p>
+  <p>The distinction the exhibit teaches is between a field that states its own absence and a field that is not there. ABSENT_NO_REFERENT is an answer: entry 292 had no referent to name, and it says so, in the field, where a reader can check it. A missing field is a silence: it might mean there was no referent, or that nobody recorded it, and the record cannot distinguish the two. Stated absences are part of the record. Silences are just gaps in it.</p>
+  <h2>Remediation</h2>
+  <p>The remediation is CURE-2's form, and it binds the writer, not the reader. The rule becomes a dated artifact held in the writer's own record. Before an entry names the rule, the writer loads the artifact from that record and verifies its SHA-256 against its pin; an artifact whose hash does not match the pin is not named, and the write does not proceed under an unverified rule. Every entry written under the cure then carries the three fields: the rule it stands under, its back-reference or its stated absence, and its reopening condition. What the cure does not do is reach backwards: the first 291 entries stand as filed, under no named rule, and the reader check is how that stands to be known — the record names the boundary at entry 292 rather than pretending the silence was never there.</p>
+  <h2>Assessment</h2>
+  <p>1. Name the three fields entry 292's payload carries that the pre-292 payloads lack. 2. What must the writer do with the rule artifact before naming it in an entry, and what happens if the check fails? 3. Why is ABSENT_NO_REFERENT an answer while a missing back_reference field is not? 4. The 4LPH4 writer records its governing rule as ABSENT_NAMED: what does the reader check conclude about the entries it writes?</p>
+  <h2>What it proves, and what it does not prove</h2>
+  <p>What it proves: an entry can carry the rule it stands under, and a writer can be made to verify that rule against a pin before it writes — the governance of an act can stand inside the act's own record, where any reader can find it. What it does not prove: that the named rule is a good rule, or that the act complied with it. Naming the rule makes an act gradable; it does not grade it. An entry under a named rule can still break the rule, and entry 292 standing in the chain does not make the 291 entries before it governed retroactively.</p>
+  <p>Learning is open. Validation is the gated act, at the ratified $0.50.</p>
+  <p class="note"><a href="/">Return to the table of contents</a></p>
+</main>
+<script src="/i18n.js?v=5"></script>
+</body>
+</html>

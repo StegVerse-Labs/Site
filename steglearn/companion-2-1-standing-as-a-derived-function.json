@@ -1,0 +1,52 @@
+{
+ "page": "companion-2-1-standing-as-a-derived-function",
+ "title": "Standing as a Derived Function — StegLearn",
+ "form": "lesson",
+ "languages": [
+  "en"
+ ],
+ "strings": [
+  {
+   "en": "Standing as a Derived Function"
+  },
+  {
+   "en": "A StegVerse lesson, from the State Transitions Companion — Chapter Two: The Seam, §2.1"
+  },
+  {
+   "en": "Standing is always standing at a point, and in this mathematics a point is a position in a record, not a reading of a clock. The standing derivation over the prefix of the authority chain through an evaluation point k has four clauses. First, existence and opening: the grant stands in the prefix and has taken effect by the point. Second, scope: the proposed transition is of the kind the grant covers. Third, no closing: no closing of the grant stands in the prefix at or before the point — and, as the amendment states the clause, a closing counts only if its own issuance stands, tested by deriving the closing transition under the grant its source holds, at the closing's own index; a closing condition the grant itself named counts as its own basis; and a closing entry whose issuance does not stand is an entry, not an ending, a defect with an address that this clause does not fail on. Fourth, source standing: the grant's own issuance was itself in standing, derived recursively at the point where the issuance committed, terminating at a root whose basis the record names and the derivation cites rather than derives."
+  },
+  {
+   "en": "The derivation returns one of three values. STANDS, when all four clauses hold. FALLEN, when a clause fails, with the failing clause named. UNRESOLVED, when the prefix does not contain the entries a clause requires: the grant cited is absent, the ancestry runs off the presented span, a closing condition refers to an entry not in evidence. UNRESOLVED is a verdict, not an absence of one, and the act it governs does not commit on it, exactly as it does not commit on FALLEN. The three values prescribe different next acts: FALLEN names a predicate a new proposal can answer; UNRESOLVED names evidence a fuller record can supply. Standing is a function of the record: any two evaluations at the same point, depth, and parameters produce the same verdict. The receiver derives; the actor cites. The actor's own evaluation of its standing is a claim until the receiver performs the derivation."
+  },
+  {
+   "en": "The act"
+  },
+  {
+   "en": "Perform the six derivations in the exhibit clause by clause. In each case name the clause that decides, or the evidence whose absence decides."
+  },
+  {
+   "en": "The authority record: g0, a root grant to Office A (scope: ISSUE, CLOSE, MOVE; cost at most 100), at index 0. g1, Office A's grant to Holder B (scope: MOVE; cost at most 50), at index 1. The transition under test: MOVE at cost 40, proposed under g1. Six derivations:\n\n1. The plain case: g1 stands in the prefix, the transition is in scope, no closing stands, and g1's issuance under g0 stands\n   Stand = STANDS\n2. The transition priced at 60, above g1's scope bound of 50\n   Stand = FALLEN (clause 2)\n3. A closing of g1 stands at index 2, appended by Office A under g0, whose issuance stands\n   Stand = FALLEN (clause 3)\n4. A closing of g1 stands at index 2, appended by Party C under gx, whose scope covers no CLOSE: the closing's own issuance does not stand\n   Stand = STANDS\n5. The transition cites a grant, g-absent, that the record presented does not contain\n   Stand = UNRESOLVED (the cited grant is absent from the record presented)\n6. g1 was issued at index 2 under g0r, and g0r was closed at index 1: the issuance itself was not in standing\n   Stand = FALLEN (clause 4)\n\nA standing verdict carries its tuple: (verdict, grant, transition, point, depth, step rule, authority anchor). Anything shorter is a badge."
+  },
+  {
+   "en": "Case four is the amendment standing in the open. Under the pre-amendment clause, which counted any closing entry standing in the prefix, Party C's closing would have ended g1 although Party C held no power to end it: the entry would have done work its issuer's standing could not support. Under the amended clause the closing is tested before it counts, fails its own derivation because gx's scope covers no closing, and stands on the record as a defect with an address while g1 stands. Case six shows the recursion's teeth in the other direction: nothing about g1's own entry is defective, but its issuance was performed after its source's grant had closed, so the failure is at clause 4, one link up, exactly where the derivation was always going to look for it."
+  },
+  {
+   "en": "Assessment"
+  },
+  {
+   "en": "1. State the four clauses of the standing derivation. 2. In case two, which clause fails, and what fact decides it? 3. In case four, the closing entry stands in the prefix: why does clause 3 not fail, and what is the closing entry, on the record, instead of an ending? 4. Case five returns UNRESOLVED rather than FALLEN. What distinguishes the two values, and what does each prescribe next?"
+  },
+  {
+   "en": "What it proves, and what it does not prove"
+  },
+  {
+   "en": "What it proves: standing is a derivation with named clauses, three-valued, performable by any reader holding the authority record — above all by the receiver of the act, from the citation the act carries. What it does not prove: that the record presented is the authority record, whole and genuinely issued. Clause 3 spends the exclusivity predicate (OPEN-4) every time it reads an absence, and provenance (OPEN-2) stands behind every grant in the walk."
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50."
+  },
+  {
+   "en": "Return to the table of contents"
+  }
+ ]
+}

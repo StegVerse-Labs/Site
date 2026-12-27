@@ -1,0 +1,55 @@
+{
+ "page": "what-a-receipt-is-not",
+ "title": "What a Receipt Is Not — StegLearn",
+ "form": "lesson",
+ "languages": [
+  "en"
+ ],
+ "strings": [
+  {
+   "en": "What a Receipt Is Not"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record"
+  },
+  {
+   "en": "Suppose the replay succeeds. Every receipt is present, every transition follows, the state you derive is the state the record claims, and the paired chains agree at every point you compare. What, exactly, has been proved? Three things, and they are substantial: the entries stand in the order the record claims; the claimed state follows from those entries under the rules; and the copies compared do not diverge. A record that can do that is already unlike a story, a log, or a promise. It can be examined by a stranger, and an error in it can be given an address."
+  },
+  {
+   "en": "Now notice what has not been proved. Replay does not prove who wrote the first entry. It does not prove that the party named as the actor was the origin of the chain. Two copies can agree perfectly because both were copied from the same fabrication, and a chain can be internally flawless while beginning from a false origin. While a chain is unsigned, replay proves internal agreement, not provenance and not authorship. Those are separate questions requiring separate acts: a signature binds a chain to a signer, and an anchor binds a state to a place and time outside the chain itself. Each of those acts can itself be receipted and examined, but neither is produced by replay, and neither may be smuggled into a replay verdict."
+  },
+  {
+   "en": "A receipt is also not a seal of approval. A wrongful act can be perfectly receipted, and so can an unauthorized one; that is much of the point. The record does not make the act right. It makes the act examinable: it prevents the actor from later saying that nothing happened, or that something else happened, or that the question cannot be answered. Nor is a receipt a substitute for judgment. Replay can establish that a state follows from a record; it cannot decide whether the rules were wise or the act was just. A receipt narrows the field on which judgment operates. It does not abolish judgment. This restraint is not a weakness in the idea. It is the idea, kept honest."
+  },
+  {
+   "en": "The act"
+  },
+  {
+   "en": "Replay both chains in the exhibit (each entry's hash is the SHA-256 of the entry before it, a newline, and the entry's text, from sixty-four zeros). Both replay to MATCH. Then state exactly what Chain B lacks that Chain A carries, and name the acts that supply the lack."
+  },
+  {
+   "en": "Chain A and Chain B carry identical entries.\n\nChain A:\n1 | ca77ab2555bd53049ec5798bde18c8e9fef7d70551355d4505578d7fbdf552f4 | A crossing is presented: value moves from the sender side to the receiver side under a stated authority.\n2 | e0492512ed7cbde1994c11c7b90db7114a892dc8984d911276e1294bd7505e51 | The crossing is judged under the named governance and dispositioned ALLOW.\n3 | e6933a5cec88ca86af402a478996dfa88aad6cb55326b56f64b83bbdde1e3d30 | The pair closes: both sides carry the receipt of the same crossing.\n4 | 0b0da0792bad4803635fb9ce24c18a126123f56b67eb4593fe1bf21e7f83852f | The state folds: the receiver side stands credited, the sender side stands debited, by the receipts alone.\nTerminal: 0b0da0792bad4803635fb9ce24c18a126123f56b67eb4593fe1bf21e7f83852f\nSignature over the terminal: fe6e6eceb8e663c00db6f843e998bac781e69b1e69ae3022a1bdbfaf27a7e41d\nAnchor of the terminal, binding the state outside the chain: 2ef74225169e8a9377bed95f861bbb0f4d8e6efa801236677579c3b86d2d0c3a\n\nChain B:\n1 | ca77ab2555bd53049ec5798bde18c8e9fef7d70551355d4505578d7fbdf552f4 | A crossing is presented: value moves from the sender side to the receiver side under a stated authority.\n2 | e0492512ed7cbde1994c11c7b90db7114a892dc8984d911276e1294bd7505e51 | The crossing is judged under the named governance and dispositioned ALLOW.\n3 | e6933a5cec88ca86af402a478996dfa88aad6cb55326b56f64b83bbdde1e3d30 | The pair closes: both sides carry the receipt of the same crossing.\n4 | 0b0da0792bad4803635fb9ce24c18a126123f56b67eb4593fe1bf21e7f83852f | The state folds: the receiver side stands credited, the sender side stands debited, by the receipts alone.\nTerminal: 0b0da0792bad4803635fb9ce24c18a126123f56b67eb4593fe1bf21e7f83852f\nSignature over the terminal: ABSENT\nAnchor of the terminal: ABSENT"
+  },
+  {
+   "en": "The two replays return the same verdict because replay reads only what is inside the chain: order, derivation, and agreement between copies. Chain B's terminal is identical to Chain A's, and Chain B is, for all that, unbound: nothing ties it to a signer, and nothing ties its state to a point outside itself. The signature on Chain A is a separate receipted act, and the anchor is another. A reader who reports Chain B as provenanced has graded a replay as if it were a signature, and the exhibit exists so that substitution can be caught in the act."
+  },
+  {
+   "en": "Assessment"
+  },
+  {
+   "en": "1. State the three things a successful replay proves. 2. The two terminals in the exhibit: do they agree or disagree, and what does that agreement settle? 3. What two bindings does Chain B lack, and which act supplies each? 4. A wrongful act stands perfectly receipted: what has the record done for the person examining it, and what has it not done?"
+  },
+  {
+   "en": "What it proves, and what it does not prove"
+  },
+  {
+   "en": "What it proves: the negative space of a receipt can be taught from the record itself. Two chains can replay identically while standing in different relations to provenance, and the difference is visible, nameable, and checkable from the exhibit alone. What it does not prove: the provenance of any live chain. Binding a real chain to a signer, and a real state to an anchor, are acts performed on those chains, at their own receipts, and graded there."
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50."
+  },
+  {
+   "en": "Return to the table of contents"
+  }
+ ]
+}

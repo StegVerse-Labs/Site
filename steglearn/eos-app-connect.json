@@ -1,0 +1,115 @@
+{
+ "page": "eos-app-connect",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "EOS App Connect",
+   "mr": "EOS App Connect",
+   "es": "Conexión de la app EOS",
+   "fr": "Connexion de l'application EOS",
+   "it": "Connessione dell'app EOS",
+   "nl": "EOS-appverbinding",
+   "ja": "EOSアプリ接続"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "Connection requests arrive as references, not addresses: how do I connect my workspace? The connect capability resolves the reference from the deck. When the deck holds several candidates, EOS asks which. Only when the deck holds none does it ask for the KV ID. The asking is part of the protocol, because a guessed connection is a wrong connection that happens to have succeeded.",
+   "mr": "Connection vinantya sandarbha mhanun yetat, patte mhanun nahi: mi maza workspace kasa jodu? Connect kshamata deck madhun sandarbha sodavte. Jevha deck madhe anek umedvar astat, tevha EOS konte te vicharte. Fakt jevha deck madhe ekahi nasto tevhach ti KV ID magte. Vicharne ha protocol cha bhag ahe, karan andaj lavlele connection mhanje chukiche connection je yogayogane yashasvi jhale.",
+   "es": "Las solicitudes de conexión llegan como referencias, no como direcciones: ¿cómo conecto mi espacio de trabajo? La capacidad de conexión resuelve la referencia desde la baraja. Cuando la baraja contiene varios candidatos, EOS pregunta cuál. Solo cuando la baraja no contiene ninguno pide el KV ID. El preguntar es parte del protocolo, porque una conexión adivinada es una conexión equivocada que resulta haber tenido éxito.",
+   "fr": "Les demandes de connexion arrivent comme des références, non comme des adresses : comment connecter mon espace de travail ? La capacité de connexion résout la référence depuis le jeu de cartes. Quand le jeu contient plusieurs candidats, EOS demande lequel. Ce n'est que lorsque le jeu n'en contient aucun qu'elle demande le KV ID. Le fait de demander fait partie du protocole, parce qu'une connexion devinée est une mauvaise connexion qui se trouve avoir réussi.",
+   "it": "Le richieste di connessione arrivano come riferimenti, non come indirizzi: come collego il mio spazio di lavoro? La capacità di connessione risolve il riferimento dal mazzo. Quando il mazzo contiene diversi candidati, EOS chiede quale. Solo quando il mazzo non ne contiene nessuno chiede il KV ID. Il chiedere è parte del protocollo, perché una connessione indovinata è una connessione sbagliata che si trova ad aver avuto successo.",
+   "nl": "Verbindingsverzoeken komen aan als referenties, niet als adressen: hoe verbind ik mijn werkruimte? De verbindingscapaciteit lost de referentie op uit het deck. Wanneer het deck meerdere kandidaten bevat, vraagt EOS welke. Alleen wanneer het deck er geen bevat, vraagt zij om de KV ID. Het vragen is deel van het protocol, omdat een geraden verbinding een verkeerde verbinding is die toevallig geslaagd is.",
+   "ja": "接続リクエストは、アドレスではなく参照として届きます。自分のワークスペースをどう接続するのか、というようにです。接続機能はデッキから参照を解決します。デッキに複数の候補がある場合、EOSはどれかを尋ねます。デッキに1つもない場合にのみ、KV IDを尋ねます。尋ねることはプロトコルの一部です。推測された接続は、たまたま成功した間違った接続だからです。"
+  },
+  {
+   "en": "Enablement gates on a standing StegWS node connection: until the node connection stands, the workspace connection does not, and when it lands, the enablement is receipted on both chains, the EOS side and the workspace side.",
+   "mr": "Sakshamta ubhya asalelya StegWS node connection var avalambun ahe: node connection ubhe rahiparyant workspace connection ubhe rahat nahi, ani jevha te land hote, tevha sakshamtechi donhi chain var pavati milte, EOS bajula ani workspace bajula.",
+   "es": "La habilitación se compuerta sobre una conexión de nodo StegWS en pie: hasta que la conexión de nodo está en pie, la conexión del espacio de trabajo no lo está, y cuando cae, la habilitación se reciba en ambas cadenas, el lado EOS y el lado del espacio de trabajo.",
+   "fr": "L'activation se verrouille sur une connexion de nœud StegWS debout : tant que la connexion de nœud ne se tient pas, la connexion de l'espace de travail ne se tient pas, et quand elle atterrit, l'activation est reçue sur les deux chaînes, le côté EOS et le côté espace de travail.",
+   "it": "L'abilitazione si blocca su una connessione di nodo StegWS in piedi: finché la connessione di nodo non sta in piedi, la connessione dello spazio di lavoro non lo sta, e quando atterra, l'abilitazione è ricevutata su entrambe le catene, il lato EOS e il lato dello spazio di lavoro.",
+   "nl": "Inschakeling poort op een staande StegWS-nodeverbinding: totdat de nodeverbinding staat, staat de werkruimteverbinding niet, en wanneer zij landt, wordt de inschakeling ontvangen op beide ketens, de EOS-kant en de werkruimtekant.",
+   "ja": "有効化は、立っているStegWSノード接続にゲートされます。ノード接続が立つまで、ワークスペース接続は立たず、それが着地すると、有効化は両方のチェーン、EOS側とワークスペース側で領収されます。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "The exercise resolves references against decks of several, of one, and of none, checks the question asked in each case, and lands an enablement against a standing node connection, verifying the receipts on both chains. The student's check is the several case: the capability asks rather than chooses.",
+   "mr": "Ha sarav anek, ek, ani ekahi naslelya deck viruddha sandarbha sodavto, pratyek prakaranat vicharlela prashna tapasto, ani ubhya asalelya node connection viruddha sakshamta land karto, donhi chain varil pavatya padtalto. Vidyarthyachi tapasani mhanje anekancha prakar: kshamata nivadnyaivaji vicharte.",
+   "es": "El ejercicio resuelve referencias frente a barajas de varios, de uno, y de ninguno, comprueba la pregunta hecha en cada caso, y hace caer una habilitación frente a una conexión de nodo en pie, verificando los recibos en ambas cadenas. La comprobación del estudiante es el caso de varios: la capacidad pregunta en lugar de elegir.",
+   "fr": "L'exercice résout les références face à des jeux de plusieurs, d'un seul, et d'aucun, vérifie la question posée dans chaque cas, et fait atterrir une activation face à une connexion de nœud debout, en vérifiant les reçus sur les deux chaînes. La vérification de l'étudiant est le cas de plusieurs : la capacité demande plutôt qu'elle ne choisit.",
+   "it": "L'esercizio risolve i riferimenti di fronte a mazzi di diversi, di uno, e di nessuno, verifica la domanda posta in ogni caso, e fa atterrare un'abilitazione di fronte a una connessione di nodo in piedi, verificando le ricevute su entrambe le catene. La verifica dello studente è il caso dei diversi: la capacità chiede piuttosto che scegliere.",
+   "nl": "De oefening lost referenties op tegen decks van meerdere, van één, en van geen, controleert de vraag die in elk geval wordt gesteld, en landt een inschakeling tegen een staande nodeverbinding, waarbij de ontvangstbewijzen op beide ketens worden geverifieerd. De controle van de student is het geval van meerdere: de capaciteit vraagt in plaats van te kiezen.",
+   "ja": "この演習は、複数のデッキ、1つのデッキ、なしのデッキに対して参照を解決し、それぞれの場合に尋ねられた質問を確認し、立っているノード接続に対して有効化を着地させ、両方のチェーンで領収書を検証します。学生の確認は複数のケースです。機能は選択するのではなく尋ねます。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "The pair at this integration is the enablement's two receipts, one on each chain the connection joins. Either side can show the connection standing; neither side's receipt alone is the connection, which is why both are written.",
+   "mr": "Ya integration var jodi mhanje sakshamtechi don pavtya, connection jya don chain la jodate tya pratyek chain var ek. Donhi baju connection ubhe aslyache dakhavu shaktat; donhinpaiki konatyahi bajuchi ekati pavati mhanje connection nahi, mhanunch donhi lihilya jatat.",
+   "es": "El par en esta integración son los dos recibos de la habilitación, uno en cada cadena que la conexión une. Cualquiera de los lados puede mostrar la conexión en pie; el recibo de un solo lado no es la conexión, y por eso se escriben ambos.",
+   "fr": "La paire à cette intégration est les deux reçus de l'activation, un sur chaque chaîne que la connexion joint. L'un ou l'autre côté peut montrer la connexion debout ; le reçu d'un seul côté n'est pas la connexion, et c'est pourquoi les deux sont écrits.",
+   "it": "La coppia in questa integrazione sono le due ricevute dell'abilitazione, una su ciascuna catena che la connessione unisce. Ciascun lato può mostrare la connessione in piedi; la ricevuta di un solo lato non è la connessione, ed è per questo che entrambe sono scritte.",
+   "nl": "Het paar bij deze integratie zijn de twee ontvangstbewijzen van de inschakeling, één op elke keten die de verbinding verbindt. Elk van beide kanten kan de verbinding staande tonen; het ontvangstbewijs van één kant alleen is de verbinding niet, en daarom worden beide geschreven.",
+   "ja": "この統合におけるペアは、有効化の2つの領収書であり、接続が結ぶ各チェーンに1つずつあります。どちらの側も接続が立っていることを示すことができますが、片側だけの領収書は接続ではありません。だからこそ両方が書かれるのです。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: references can be resolved honestly, with ambiguity surfaced as a question and enablement gated on the node beneath it. What it does not prove: that the connected workspace's contents are sound. Connection is admission to ask, not endorsement of what is asked about.",
+   "mr": "Te kay siddha karta: sandarbha pramanikpane sodavle jau shaktat, sandigdhata prashna mhanun samor yete ani sakshamta tyakhali asalelya node var avalambun aste. Te kay siddha karat nahi: jodlelya workspace chi samagri suudrudh ahe he. Connection mhanje vicharnyachi parvanagi, jyabaddal vicharle jate tyachi pushti nahi.",
+   "es": "Lo que prueba: las referencias pueden resolverse honestamente, con la ambigüedad aflorada como una pregunta y la habilitación comportada sobre el nodo debajo de ella. Lo que no prueba: que los contenidos del espacio de trabajo conectado sean sólidos. La conexión es admisión para preguntar, no respaldo de aquello sobre lo que se pregunta.",
+   "fr": "Ce qu'elle prouve : les références peuvent être résolues honnêtement, avec l'ambiguïté remontée comme une question et l'activation verrouillée sur le nœud en dessous d'elle. Ce qu'elle ne prouve pas : que les contenus de l'espace de travail connecté soient sains. La connexion est une admission à demander, pas un aval de ce sur quoi porte la demande.",
+   "it": "Cosa prova: i riferimenti possono essere risolti onestamente, con l'ambiguità fatta emergere come una domanda e l'abilitazione bloccata sul nodo sotto di essa. Cosa non prova: che i contenuti dello spazio di lavoro connesso siano solidi. La connessione è ammissione a chiedere, non approvazione di ciò su cui si chiede.",
+   "nl": "Wat het bewijst: referenties kunnen eerlijk worden opgelost, met meerduidigheid die als een vraag naar boven komt en inschakeling die poort op de node eronder. Wat het niet bewijst: dat de inhoud van de verbonden werkruimte deugdelijk is. Verbinding is toelating om te vragen, geen goedkeuring van waarover wordt gevraagd.",
+   "ja": "証明すること：参照は正直に解決でき、曖昧さは質問として表面化し、有効化はその下のノードにゲートされます。証明しないこと：接続されたワークスペースの内容が健全であるということ。接続は尋ねるための入場であり、尋ねられる内容への保証ではありません。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

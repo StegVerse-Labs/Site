@@ -1,0 +1,160 @@
+{
+ "page": "stegneuro-bench",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "Signal Bench — StegLearn",
+   "mr": "Signal Bench — StegLearn",
+   "es": "El banco de señales — StegLearn",
+   "fr": "Le banc de signaux — StegLearn",
+   "it": "Il banco dei segnali — StegLearn",
+   "nl": "De signaalbank — StegLearn",
+   "ja": "信号ベンチ — StegLearn"
+  },
+  {
+   "en": "Signal Bench",
+   "mr": "Signal Bench",
+   "es": "El banco de señales",
+   "fr": "Le banc de signaux",
+   "it": "Il banco dei segnali",
+   "nl": "De signaalbank",
+   "ja": "信号ベンチ"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record. This bench works entirely on your device; nothing you enter is uploaded, and nothing is kept.",
+   "mr": "Ek StegVerse paath, StegVerse record madhun. He bench purnpane tumchya device var kaam karte; tumhi taklele kahich upload hot nahi, ani kahich thevle jaat nahi.",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse. Este banco funciona enteramente en tu dispositivo; nada de lo que introduces se sube, y nada se guarda.",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse. Ce banc fonctionne entièrement sur votre appareil ; rien de ce que vous saisissez n'est envoyé, et rien n'est conservé.",
+   "it": "Una lezione StegVerse, dal registro StegVerse. Questo banco funziona interamente sul tuo dispositivo; niente di ciò che inserisci viene caricato, e niente viene conservato.",
+   "nl": "Een StegVerse-les, uit het StegVerse-record. Deze bank werkt geheel op je apparaat; niets van wat je invoert wordt geüpload, en niets wordt bewaard.",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン。このベンチは完全にあなたの端末で動作します。入力したものは何もアップロードされず、何も保持されません。"
+  },
+  {
+   "en": "Three paths stand below, each with the observations its record carries. Your work is the protocol's own work: derive every segment's state, localize the failure to the first segment where the signal died, and classify one observation. The page checks your answers against the reference derivation rules, the same rules the StegNeuro module runs, implemented here in the page. It does not grade your words. It grades the derivation, which is the part that can be graded.",
+   "mr": "Khali teen marg ubhe ahet, pratyekasobat tyachya record ne vahileli observation. Tumche kaam protocol che swata chech kaam ahe: pratyek segment chi state kadha, signal jithe pratham mela tya pahilya segment paryant apayashache sthan nishchit kara, ani eka observation che vargikaran kara. Page tumchi uttare reference derivation niyamanviruddha tapaste, tech niyam je StegNeuro module chalavte, ithe page madhe amalat aanlele. Te tumchya shabdana grade karat nahi. Te derivation la grade karte, jo bhag grade karata yeto toch.",
+   "es": "Tres caminos están abajo, cada uno con las observaciones que su registro lleva. Tu trabajo es el trabajo propio del protocolo: derivar el estado de cada segmento, localizar el fallo en el primer segmento donde murió la señal, y clasificar una observación. La página comprueba tus respuestas contra las reglas de derivación de referencia, las mismas reglas que ejecuta el módulo StegNeuro, implementadas aquí en la página. No califica tus palabras. Califica la derivación, que es la parte que puede ser calificada.",
+   "fr": "Trois chemins se tiennent ci-dessous, chacun avec les observations que son registre porte. Votre travail est le travail propre du protocole : dériver l'état de chaque segment, localiser l'échec au premier segment où le signal est mort, et classer une observation. La page vérifie vos réponses par rapport aux règles de dérivation de référence, les mêmes règles que le module StegNeuro exécute, mises en œuvre ici dans la page. Elle ne note pas vos mots. Elle note la dérivation, qui est la partie qui peut être notée.",
+   "it": "Tre percorsi stanno sotto, ciascuno con le osservazioni che il suo record porta. Il tuo lavoro è il lavoro proprio del protocollo: derivare lo stato di ogni segmento, localizzare il fallimento al primo segmento in cui il segnale è morto, e classificare un'osservazione. La pagina controlla le tue risposte rispetto alle regole di derivazione di riferimento, le stesse regole che il modulo StegNeuro esegue, implementate qui nella pagina. Non valuta le tue parole. Valuta la derivazione, che è la parte che può essere valutata.",
+   "nl": "Drie paden staan hieronder, elk met de waarnemingen die zijn record draagt. Je werk is het eigen werk van het protocol: leid de staat van elk segment af, lokaliseer de mislukking bij het eerste segment waar het signaal stierf, en classificeer één waarneming. De pagina controleert je antwoorden tegen de referentie-afleidingsregels, dezelfde regels die de StegNeuro-module draait, hier in de pagina geïmplementeerd. Zij beoordeelt je woorden niet. Zij beoordeelt de afleiding, wat het deel is dat beoordeeld kan worden.",
+   "ja": "下に三つの経路があり、それぞれにその記録が持つ観測が伴います。あなたの作業はプロトコル自身の作業です。各セグメントの状態を導出し、信号が死んだ最初のセグメントまで失敗を局所化し、一つの観測を分類することです。ページは、参照導出規則に対してあなたの答えを照合します。それはStegNeuroモジュールが実行するのと同じ規則であり、ここではページに実装されています。あなたの言葉をグレード付けするのではありません。グレード付けできる部分である導出をグレード付けします。"
+  },
+  {
+   "en": "The rules of the derivation",
+   "mr": "Derivation che niyam",
+   "es": "Las reglas de la derivación",
+   "fr": "Les règles de la dérivation",
+   "it": "Le regole della derivazione",
+   "nl": "De regels van de afleiding",
+   "ja": "導出の規則"
+  },
+  {
+   "en": "Evidence classes rank, strongest first: REPLAY, then RECEIPT_PAIR, then CLOSE_RECORD, then PROBE. A weaker class never overrides a stronger class's grade of the same segment. Within the strongest class present, the worst signal governs.",
+   "mr": "Purava varg kramane, sarvat majboot pratham: REPLAY, mag RECEIPT_PAIR, mag CLOSE_RECORD, mag PROBE. Ekach segment chya grade var kamkuvat varg majboot vargachya grade la kadhich override karat nahi. Upasthit asalelya sarvat majboot vargat, sarvat white signal niyantran karte.",
+   "es": "Las clases de evidencia se ordenan, la más fuerte primero: REPLAY, luego RECEIPT_PAIR, luego CLOSE_RECORD, luego PROBE. Una clase más débil nunca anula el grado de una clase más fuerte sobre el mismo segmento. Dentro de la clase más fuerte presente, gobierna la peor señal.",
+   "fr": "Les classes de preuves se classent, la plus forte d'abord : REPLAY, puis RECEIPT_PAIR, puis CLOSE_RECORD, puis PROBE. Une classe plus faible ne l'emporte jamais sur le grade d'une classe plus forte sur le même segment. Au sein de la classe la plus forte présente, le pire signal gouverne.",
+   "it": "Le classi di evidenza si ordinano, la più forte per prima: REPLAY, poi RECEIPT_PAIR, poi CLOSE_RECORD, poi PROBE. Una classe più debole non prevale mai sul grado di una classe più forte dello stesso segmento. All'interno della classe più forte presente, governa il segnale peggiore.",
+   "nl": "Bewijsklassen rangschikken, sterkste eerst: REPLAY, dan RECEIPT_PAIR, dan CLOSE_RECORD, dan PROBE. Een zwakkere klasse overschrijft nooit de graad van een sterkere klasse van hetzelfde segment. Binnen de sterkste aanwezige klasse regeert het slechtste signaal.",
+   "ja": "証拠クラスは強い順に並びます。REPLAY、次に RECEIPT_PAIR、次に CLOSE_RECORD、次に PROBE です。弱いクラスが、同じセグメントに対する強いクラスのグレードを覆すことは決してありません。存在する最強のクラスの中では、最悪の信号が支配します。"
+  },
+  {
+   "en": "Each segment derives one of five states: STANDING, DEGRADED, LOSS, UNOBSERVED (no observation grades it), or SHADOWED (the signal died upstream, so its own state cannot be graded from this path's traffic). A segment downstream of a LOSS derives SHADOWED unless an observation grades the segment itself. Localization names the first segment, in path order, whose state is DEGRADED or LOSS. Where a loss is evidenced but no observation grades any segment of the path, the loss cannot be localized: the result names the missing observation instead.",
+   "mr": "Pratyek segment paach state paiki ek derive karte: STANDING, DEGRADED, LOSS, UNOBSERVED (konatehi observation tiche grade karat nahi), kiwa SHADOWED (signal varchya bajula mela, tyamule ya margachya traffic varun tichi swatachi state grade karata yet nahi). LOSS chya khalchya bajucha segment SHADOWED derive karte, joparyant ek observation swata tya segment la grade karat nahi. Localization margachya kramane pahilya segment che nav sangte jichi state DEGRADED kiwa LOSS ahe. Jithe loss cha purava ahe pan margachya konatyahi segment la konatehi observation grade karat nahi, tithe loss che sthan nishchit karata yet nahi: nikal tyaeivaji haravalelya observation che nav sangto.",
+   "es": "Cada segmento deriva uno de cinco estados: STANDING, DEGRADED, LOSS, UNOBSERVED (ninguna observación lo califica), o SHADOWED (la señal murió aguas arriba, así que su propio estado no puede calificarse desde el tráfico de este camino). Un segmento aguas abajo de un LOSS deriva SHADOWED a menos que una observación califique el segmento mismo. La localización nombra el primer segmento, en orden del camino, cuyo estado es DEGRADED o LOSS. Donde una pérdida está evidenciada pero ninguna observación califica ningún segmento del camino, la pérdida no puede localizarse: el resultado nombra en su lugar la observación que falta.",
+   "fr": "Chaque segment dérive l'un de cinq états : STANDING, DEGRADED, LOSS, UNOBSERVED (aucune observation ne le note), ou SHADOWED (le signal est mort en amont, donc son propre état ne peut pas être noté à partir du trafic de ce chemin). Un segment en aval d'un LOSS dérive SHADOWED sauf si une observation note le segment lui-même. La localisation nomme le premier segment, dans l'ordre du chemin, dont l'état est DEGRADED ou LOSS. Là où une perte est attestée mais où aucune observation ne note aucun segment du chemin, la perte ne peut pas être localisée : le résultat nomme à la place l'observation manquante.",
+   "it": "Ogni segmento deriva uno di cinque stati: STANDING, DEGRADED, LOSS, UNOBSERVED (nessuna osservazione lo valuta), o SHADOWED (il segnale è morto a monte, quindi il suo stesso stato non può essere valutato dal traffico di questo percorso). Un segmento a valle di un LOSS deriva SHADOWED a meno che un'osservazione valuti il segmento stesso. La localizzazione nomina il primo segmento, in ordine di percorso, il cui stato è DEGRADED o LOSS. Dove una perdita è evidenziata ma nessuna osservazione valuta alcun segmento del percorso, la perdita non può essere localizzata: il risultato nomina invece l'osservazione mancante.",
+   "nl": "Elk segment leidt één van vijf staten af: STANDING, DEGRADED, LOSS, UNOBSERVED (geen waarneming beoordeelt het), of SHADOWED (het signaal stierf stroomopwaarts, zodat zijn eigen staat niet kan worden beoordeeld uit het verkeer van dit pad). Een segment stroomafwaarts van een LOSS leidt SHADOWED af, tenzij een waarneming het segment zelf beoordeelt. Lokalisatie benoemt het eerste segment, in padvolgorde, waarvan de staat DEGRADED of LOSS is. Waar een verlies is aangetoond maar geen waarneming enig segment van het pad beoordeelt, kan het verlies niet worden gelokaliseerd: het resultaat benoemt in plaats daarvan de ontbrekende waarneming.",
+   "ja": "各セグメントは五つの状態のうち一つを導出します。STANDING、DEGRADED、LOSS、UNOBSERVED（どの観測もそれをグレード付けしません）、または SHADOWED（信号が上流で死んだため、この経路のトラフィックからはその状態をグレード付けできません）です。LOSS の下流のセグメントは、観測がそのセグメント自体をグレード付けしない限り、SHADOWED を導出します。局所化は、状態が DEGRADED または LOSS である、経路順で最初のセグメントを名指します。損失が証拠付けられているのに、経路のどのセグメントも観測がグレード付けしない場合、その損失は局所化できません。結果は代わりに、欠けている観測を名指します。"
+  },
+  {
+   "en": "Classification: an observation carrying a named artifact shape, or a non-standing report that does not survive derivation because a stronger class graded its segment STANDING, is a TOPOLOGY_ARTIFACT. A non-standing observation that survives derivation is a PHYSICAL_PATH failure. Anything else is UNDETERMINED.",
+   "mr": "Vargikaran: nav dilela artifact aakar vahenari observation, kiwa derivation tikat nahi ashi non-standing report karan majboot vargane tichya segment la STANDING grade kele, ti TOPOLOGY_ARTIFACT ahe. Derivation madhe tiknari non-standing observation hi PHYSICAL_PATH apayash ahe. Dusre kahihi UNDETERMINED ahe.",
+   "es": "Clasificación: una observación que lleva una forma de artefacto nombrada, o un informe no standing que no sobrevive a la derivación porque una clase más fuerte calificó su segmento STANDING, es un TOPOLOGY_ARTIFACT. Una observación no standing que sobrevive a la derivación es un fallo PHYSICAL_PATH. Cualquier otra cosa es UNDETERMINED.",
+   "fr": "Classification : une observation portant une forme d'artefact nommée, ou un rapport non standing qui ne survit pas à la dérivation parce qu'une classe plus forte a noté son segment STANDING, est un TOPOLOGY_ARTIFACT. Une observation non standing qui survit à la dérivation est un échec PHYSICAL_PATH. Tout le reste est UNDETERMINED.",
+   "it": "Classificazione: un'osservazione che porta una forma di artefatto nominata, o un rapporto non standing che non sopravvive alla derivazione perché una classe più forte ha valutato il suo segmento STANDING, è un TOPOLOGY_ARTIFACT. Un'osservazione non standing che sopravvive alla derivazione è un fallimento PHYSICAL_PATH. Qualsiasi altra cosa è UNDETERMINED.",
+   "nl": "Classificatie: een waarneming die een benoemde artefactvorm draagt, of een niet-standing rapport dat de afleiding niet overleeft omdat een sterkere klasse zijn segment STANDING beoordeelde, is een TOPOLOGY_ARTIFACT. Een niet-standing waarneming die de afleiding overleeft is een PHYSICAL_PATH-mislukking. Al het andere is UNDETERMINED.",
+   "ja": "分類。名前付きアーティファクト形状を持つ観測、またはより強いクラスがそのセグメントを STANDING とグレード付けしたために導出を生き残らない非standing報告は、TOPOLOGY_ARTIFACT です。導出を生き残る非standing観測は PHYSICAL_PATH の失敗です。それ以外はすべて UNDETERMINED です。"
+  },
+  {
+   "en": "The exercise",
+   "mr": "Sarav",
+   "es": "El ejercicio",
+   "fr": "L’exercice",
+   "it": "L’esercizio",
+   "nl": "De oefening",
+   "ja": "練習問題"
+  },
+  {
+   "en": "Work Case 1. Notice which observation the precedence rule sets aside, and what the segment it accused derives instead.",
+   "mr": "Work Case 1 kara. Lakshat ghya precedence niyam konati observation bajula thevto, ani tyane aarop kelela segment tyaeivaji kay derive karte.",
+   "es": "Trabaja el Caso 1. Nota qué observación deja de lado la regla de precedencia, y qué deriva en su lugar el segmento al que acusó.",
+   "fr": "Travaillez le Cas 1. Notez quelle observation la règle de précédence met de côté, et ce que le segment qu'elle accusait dérive à la place.",
+   "it": "Lavora sul Caso 1. Nota quale osservazione la regola di precedenza mette da parte, e cosa deriva invece il segmento che essa accusava.",
+   "nl": "Werk Casus 1. Merk op welke waarneming de voorrangsregel opzij zet, en wat het segment dat zij beschuldigde in plaats daarvan afleidt.",
+   "ja": "ワークケース1に取り組んでください。優先規則がどの観測を脇に置くか、そしてそれが非難したセグメントが代わりに何を導出するかに注目してください。"
+  },
+  {
+   "en": "Work Case 2. Notice which segments the record is merely silent about, and which it marks shadowed, and why the last segment stands anyway.",
+   "mr": "Work Case 2 kara. Lakshat ghya record konatya segment baddal fakt gappa ahe, ani konatyana shadowed mhanun chinhankit karte, ani shevatcha segment tarihi ka ubha rahato.",
+   "es": "Trabaja el Caso 2. Nota sobre qué segmentos el registro simplemente guarda silencio, y cuáles marca como shadowed, y por qué el último segmento se mantiene de todos modos.",
+   "fr": "Travaillez le Cas 2. Notez sur quels segments le registre garde simplement le silence, et lesquels il marque comme shadowed, et pourquoi le dernier segment tient quand même.",
+   "it": "Lavora sul Caso 2. Nota su quali segmenti il record semplicemente tace, e quali marca come shadowed, e perché l'ultimo segmento sta comunque.",
+   "nl": "Werk Casus 2. Merk op over welke segmenten het record slechts zwijgt, en welke het als shadowed markeert, en waarom het laatste segment toch staat.",
+   "ja": "ワークケース2に取り組んでください。記録が単に沈黙しているセグメントと、shadowedと印付けているセグメント、そして最後のセグメントがそれでも立つ理由に注目してください。"
+  },
+  {
+   "en": "Work Case 3. Notice what the honest answer is when the record cannot localize a loss, and what would have to be recorded to cure it.",
+   "mr": "Work Case 3 kara. Lakshat ghya jevha record loss che sthan nishchit karu shakat nahi tevha pramanik uttar kay ahe, ani te bare karnyasathi kay record karave lagel.",
+   "es": "Trabaja el Caso 3. Nota cuál es la respuesta honesta cuando el registro no puede localizar una pérdida, y qué tendría que registrarse para curarla.",
+   "fr": "Travaillez le Cas 3. Notez quelle est la réponse honnête lorsque le registre ne peut pas localiser une perte, et ce qu'il faudrait enregistrer pour la guérir.",
+   "it": "Lavora sul Caso 3. Nota qual è la risposta onesta quando il record non può localizzare una perdita, e cosa dovrebbe essere registrato per curarla.",
+   "nl": "Werk Casus 3. Merk op wat het eerlijke antwoord is wanneer het record een verlies niet kan lokaliseren, en wat er geregistreerd zou moeten worden om het te helen.",
+   "ja": "ワークケース3に取り組んでください。記録が損失を局所化できないときの正直な答えが何か、そしてそれを治すために何を記録しなければならないかに注目してください。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: the derivation is mechanical. Given the same path and the same observations, the rules produce the same states, the same localization, and the same classification, in this page as in the reference implementation, which is what makes a diagnosis checkable by a stranger. What it does not prove: that the observations fed to it are complete. The bench hands you a closed record; the live protocol derives over whatever the corpus holds, and says UNOBSERVED where the record is silent.",
+   "mr": "Te kay siddha karta: derivation yantrik ahe. Tech marg ani tich observation dilee, tar niyam tich state, tech sthan-nishchiti, ani tech vargikaran nirman kartat, ya page madhe jase reference implementation madhe, jyamule diagnosis anolakhi vyaktila tapasta yete. Te kay siddha karat nahi: tyala dileli observation purna ahet. Bench tumhala band record dete; live protocol corpus kadey je kahihi ahe tyavar derive karte, ani record gappa asal tithe UNOBSERVED sangte.",
+   "es": "Lo que prueba: la derivación es mecánica. Dados el mismo camino y las mismas observaciones, las reglas producen los mismos estados, la misma localización y la misma clasificación, en esta página como en la implementación de referencia, que es lo que hace que un diagnóstico sea comprobable por un extraño. Lo que no prueba: que las observaciones que se le dan sean completas. El banco te entrega un registro cerrado; el protocolo en vivo deriva sobre lo que sea que el corpus contenga, y dice UNOBSERVED donde el registro guarda silencio.",
+   "fr": "Ce qu'elle prouve : la dérivation est mécanique. Étant donnés le même chemin et les mêmes observations, les règles produisent les mêmes états, la même localisation et la même classification, dans cette page comme dans l'implémentation de référence, ce qui rend un diagnostic vérifiable par un étranger. Ce qu'elle ne prouve pas : que les observations qui lui sont données soient complètes. Le banc vous remet un registre fermé ; le protocole en direct dérive sur tout ce que le corpus contient, et dit UNOBSERVED là où le registre garde le silence.",
+   "it": "Cosa prova: la derivazione è meccanica. Dati lo stesso percorso e le stesse osservazioni, le regole producono gli stessi stati, la stessa localizzazione e la stessa classificazione, in questa pagina come nell'implementazione di riferimento, che è ciò che rende una diagnosi verificabile da un estraneo. Cosa non prova: che le osservazioni che le vengono date siano complete. Il banco ti consegna un record chiuso; il protocollo dal vivo deriva su qualsiasi cosa il corpus contenga, e dice UNOBSERVED dove il record tace.",
+   "nl": "Wat het bewijst: de afleiding is mechanisch. Gegeven hetzelfde pad en dezelfde waarnemingen produceren de regels dezelfde staten, dezelfde lokalisatie en dezelfde classificatie, in deze pagina als in de referentie-implementatie, wat een diagnose controleerbaar maakt door een vreemde. Wat het niet bewijst: dat de waarnemingen die eraan worden gegeven volledig zijn. De bank overhandigt je een gesloten record; het live protocol leidt af over wat het corpus ook bevat, en zegt UNOBSERVED waar het record zwijgt.",
+   "ja": "何を証明するか。導出は機械的です。同じ経路と同じ観測が与えられれば、規則は同じ状態、同じ局所化、同じ分類を生みます。このページでも参照実装でも同様であり、それが診断を見知らぬ人にも検証可能にします。何を証明しないか。それに与えられた観測が完全であることは証明しません。ベンチは閉じた記録をあなたに渡します。ライブプロトコルはコーパスが持つものが何であれその上で導出し、記録が沈黙している箇所では UNOBSERVED と言います。"
+  },
+  {
+   "en": "Back to StegNeuro",
+   "mr": "StegNeuro kade parat",
+   "es": "Volver a StegNeuro",
+   "fr": "Retour à StegNeuro",
+   "it": "Torna a StegNeuro",
+   "nl": "Terug naar StegNeuro",
+   "ja": "StegNeuroに戻る"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

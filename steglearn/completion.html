@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Completion Validation — StegLearn</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1a1a1a; --dim: #5a5a5a; --line: #c9c9c9; --bg: #ffffff; --card: #f4f4f2; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ececec; --dim: #a8a8a8; --line: #3d3d3d; --bg: #161616; --card: #202020; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px 48px; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 26px 0 6px; }
+  p { margin: 0 0 14px; }
+  label { display: block; font-weight: 600; margin: 12px 0 4px; }
+  input[type="text"], textarea { width: 100%; font: inherit; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--ink); }
+  textarea { min-height: 84px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13.5px; }
+  textarea.small { min-height: 48px; font-family: inherit; font-size: 15px; }
+  button { font: inherit; font-weight: 600; padding: 10px 18px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--ink); cursor: pointer; margin: 10px 8px 10px 0; }
+  pre { white-space: pre-wrap; word-break: break-word; border: 1px solid var(--line); border-radius: 8px; background: var(--card); padding: 14px 16px; font-size: 13.5px; }
+  .note { color: var(--dim); font-size: 15px; }
+  .verdict { font-size: 22px; font-weight: 700; margin: 14px 0; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Request validation of your completion</h1>
+  <p>Each lesson ended with an artifact of your act and two answers in your own words. Assemble those eight artifacts into one completion record below, in the formats the lessons printed. When you request validation, the record crosses to this node, and the node recomputes it: every hash recomputed, every chain replayed from the start, every seal and signature verified. Nothing is taken on the record's word.</p>
+  <p>You receive a validation receipt. The validation stands on the <a href="/record">StegLearn record</a> as a segment, and the receipt's key is that segment. Hand anyone the recompute link, your record, and the key, and their node re-derives the same result and checks it against the segment. The proof is the recompute, not this node's word.</p>
+  <p class="note">The node keeps the receipt only. Your record is never stored here; it stays yours, so keep your own copy. Recomputation proves a record sound and complete; it does not prove who performed it. Your two answers in each lesson are presented with the record, not recomputed. Grading words is a reader's act.</p>
+
+  <h2>Your Node ID</h2>
+  <p>If you present a Node ID with your record, the validation segment on the StegLearn record carries it, and each lesson the segment recomputes clean stands Completed under that ID, on the table of contents and on the lesson's own page, for any reader of the chain. Leave it empty and the validation stands as it always has, under the record's key alone. The ID is the attribution you present; the recompute still proves the record, not the person.</p>
+  <label for="node_id">Node ID (optional)</label>
+  <input type="text" id="node_id" autocomplete="off">
+
+  <h2>The three forms of validation</h2>
+  <p><strong>One: independent.</strong> You hold your record and its key yourself. Nothing is published and nothing stands anywhere until you present the key to a reviewer of your choosing; the recompute link below is the door, and the key is the gate. Presenting it is a validation act, receipted and anchored, and the cost of that act is yours to assume when you choose.</p>
+  <p><strong>Two: endpoint evaluation.</strong> The form on this page. The node recomputes your record and issues the evaluation on its own record, as the segment whose hash is your key. It is the proof of concept the railed form is built from.</p>
+  <p><strong>Three: the railed determination.</strong> The determination is issued as a paid crossing on the 8374 rail: the rail evaluates the act and issues its own receipt pair, and this node records the pair on its chain. Your receipt then stands on two records under two custodians. The price of a validation act is $0.50, ratified, denominated in USDC on this rail; the rail collects its own ratified rung inside the crossing. The section below this form works the railed door.</p>
+
+  <h2>Lesson 1 · The Hash</h2>
+  <label for="l1_text">The text you hashed</label>
+  <input type="text" id="l1_text" autocomplete="off">
+  <label for="l1_sha">Its SHA-256, as you computed it</label>
+  <input type="text" id="l1_sha" autocomplete="off">
+
+  <h2>Lesson 2 · The Chain</h2>
+  <label for="l2_record">Your chain record, in the printed format</label>
+  <textarea id="l2_record" spellcheck="false"></textarea>
+
+  <h2>Lesson 3 · Replay</h2>
+  <label for="l3_record">The record you replayed</label>
+  <textarea id="l3_record" spellcheck="false"></textarea>
+  <label for="l3_verdict">The verdict your replay gave (MATCH or MISMATCH)</label>
+  <input type="text" id="l3_verdict" autocomplete="off">
+  <label for="l3_terminal">The terminal hash your replay computed</label>
+  <input type="text" id="l3_terminal" autocomplete="off">
+  <label for="l3_departure">First departure entry, if there was one (optional)</label>
+  <input type="text" id="l3_departure" autocomplete="off">
+
+  <h2>Lesson 4 · The Pair</h2>
+  <label for="l4_a">Copy A</label>
+  <textarea id="l4_a" spellcheck="false"></textarea>
+  <label for="l4_b">Copy B</label>
+  <textarea id="l4_b" spellcheck="false"></textarea>
+  <label for="l4_div">First divergence entry, or the word none</label>
+  <input type="text" id="l4_div" autocomplete="off">
+
+  <h2>Lesson 5 · The Signature</h2>
+  <label for="l5_msg">The message that was signed</label>
+  <input type="text" id="l5_msg" autocomplete="off">
+  <label for="l5_key">The public key</label>
+  <textarea id="l5_key" spellcheck="false"></textarea>
+  <label for="l5_sig">The signature</label>
+  <textarea id="l5_sig" spellcheck="false"></textarea>
+
+  <h2>Lesson 6 · The Anchor</h2>
+  <label for="l6_record">The record you checked</label>
+  <textarea id="l6_record" spellcheck="false"></textarea>
+  <label for="l6_anchor">The placed anchor</label>
+  <input type="text" id="l6_anchor" autocomplete="off">
+
+  <h2>Lesson 7 · The Receipt</h2>
+  <label for="l7_receipt">Your crossing receipt, in the printed format</label>
+  <textarea id="l7_receipt" spellcheck="false"></textarea>
+
+  <h2>Lesson 8 · The Determination</h2>
+  <label for="l8_record">The case record</label>
+  <textarea id="l8_record" spellcheck="false"></textarea>
+  <label for="l8_anchor">The placed anchor</label>
+  <input type="text" id="l8_anchor" autocomplete="off">
+  <label for="l8_r1">Your Governance One disposition receipt</label>
+  <textarea id="l8_r1" spellcheck="false"></textarea>
+  <label for="l8_r2">Your Governance Two disposition receipt</label>
+  <textarea id="l8_r2" spellcheck="false"></textarea>
+
+  <h2>Your answers</h2>
+  <p class="note">For each lesson, your two answers in your own words: what it proves, and what it does not prove. They travel with the record, presented, not recomputed.</p>
+  <div id="answers"></div>
+
+  <h2>Your completion record</h2>
+  <p>Assemble the record from the fields above. What stands in this box is exactly what will be evaluated, and it is yours to keep.</p>
+  <button type="button" id="assembleBtn">Assemble my record</button>
+  <button type="button" id="copyRecordBtn">Copy the record</button>
+  <button type="button" id="downloadBtn">Download the record</button>
+  <textarea id="bundleOut" spellcheck="false" style="min-height:140px"></textarea>
+  <div>
+    <button type="button" id="requestBtn">Request validation</button>
+  </div>
+  <p id="status" class="note" role="status"></p>
+  <div id="receiptWrap" hidden>
+    <div class="verdict">Your validation receipt</div>
+    <pre id="receiptOut"></pre>
+    <button type="button" id="copyReceiptBtn">Copy the receipt</button>
+    <p class="note">Keep the receipt with your record. Its key is the segment your validation stands as on the StegLearn record. To have it recomputed, hand over your record, the key, and this link: <a href="/recompute">steglearn.stegverse.org/recompute</a></p>
+  </div>
+
+  <h2>Railed determination (form three)</h2>
+  <p>Assemble your record above first. Asking the rail for the gate costs nothing and issues nothing: the rail answers with its payment requirements. Presenting an x402 payment authorization (USDC on Base) with your record crosses the gate: the rail settles, evaluates, and issues its pair, and your determination is issued here carrying both records.</p>
+  <div>
+    <button type="button" id="gateBtn">Ask the rail for the gate</button>
+  </div>
+  <p id="gateOut" class="note" role="status"></p>
+  <label for="payField">Your x402 payment authorization (the X-PAYMENT value from your wallet)</label>
+  <textarea id="payField" spellcheck="false" style="min-height:60px"></textarea>
+  <div>
+    <button type="button" id="railedBtn">Present payment and issue the determination</button>
+  </div>
+  <p id="railedStatus" class="note" role="status"></p>
+  <div id="railedWrap" hidden>
+    <div class="verdict">Your railed determination</div>
+    <pre id="railedOut"></pre>
+    <button type="button" id="copyRailedBtn">Copy the determination</button>
+    <p class="note">Keep this with your record. It stands on the StegLearn record as the entry its key names, and on the 8374 rail as the pair it names. Either half can be checked against the other.</p>
+  </div>
+  <p class="note"><a href="/">Return to the table of contents</a></p>
+</main>
+<script>
+(function () {
+  var NAMES = ["The Hash", "The Chain", "Replay", "The Pair", "The Signature", "The Anchor", "The Receipt", "The Determination"];
+  var ansWrap = document.getElementById("answers");
+  NAMES.forEach(function (nm, i) {
+    var n = i + 1;
+    var h = document.createElement("h3");
+    h.textContent = "Lesson " + n + " · " + nm;
+    ansWrap.appendChild(h);
+    [["proves", "What it proves"], ["not", "What it does not prove"]].forEach(function (pair) {
+      var lab = document.createElement("label");
+      lab.textContent = pair[1];
+      lab.setAttribute("for", "a" + n + "_" + pair[0]);
+      var ta = document.createElement("textarea");
+      ta.id = "a" + n + "_" + pair[0];
+      ta.className = "small";
+      ansWrap.appendChild(lab);
+      ansWrap.appendChild(ta);
+    });
+  });
+  function v(id) { return document.getElementById(id).value.trim(); }
+  function answers(n) {
+    return { proves: v("a" + n + "_proves"), not_proves: v("a" + n + "_not") };
+  }
+  function assemble() {
+    var divRaw = v("l4_div");
+    var div = null;
+    if (divRaw !== "") div = (divRaw.toLowerCase() === "none") ? "none" : parseInt(divRaw, 10);
+    var depRaw = v("l3_departure");
+    var bundle = {
+      steglearn_completion: 1,
+      node_id: v("node_id") || undefined,
+      lessons: {
+        "1": { text: v("l1_text"), sha256: v("l1_sha"), answers: answers(1) },
+        "2": { record: v("l2_record"), answers: answers(2) },
+        "3": { record: v("l3_record"), claimed_verdict: v("l3_verdict"), claimed_terminal: v("l3_terminal"),
+               claimed_first_departure: depRaw === "" ? null : parseInt(depRaw, 10), answers: answers(3) },
+        "4": { record_a: v("l4_a"), record_b: v("l4_b"), claimed_first_divergence: div, answers: answers(4) },
+        "5": { message: v("l5_msg"), public_key: v("l5_key"), signature: v("l5_sig"), answers: answers(5) },
+        "6": { record: v("l6_record"), placed_anchor: v("l6_anchor"), answers: answers(6) },
+        "7": { receipt: v("l7_receipt"), answers: answers(7) },
+        "8": { record: v("l8_record"), placed_anchor: v("l8_anchor"), receipt_one: v("l8_r1"), receipt_two: v("l8_r2"), answers: answers(8) }
+      }
+    };
+    document.getElementById("bundleOut").value = JSON.stringify(bundle, null, 2);
+    document.getElementById("status").textContent = "Your record stands assembled below. Check it, keep a copy, then request validation.";
+  }
+  document.getElementById("assembleBtn").addEventListener("click", assemble);
+  function copyText(id, btn) {
+    var el = document.getElementById(id);
+    var done = function () { var old = btn.textContent; btn.textContent = "Copied"; setTimeout(function () { btn.textContent = old; }, 1500); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(el.value || el.textContent).then(done, done);
+    else { el.select(); document.execCommand("copy"); done(); }
+  }
+  document.getElementById("copyRecordBtn").addEventListener("click", function () { copyText("bundleOut", this); });
+  document.getElementById("copyReceiptBtn").addEventListener("click", function () { copyText("receiptOut", this); });
+  document.getElementById("downloadBtn").addEventListener("click", function () {
+    var blob = new Blob([document.getElementById("bundleOut").value], { type: "application/json" });
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "steglearn-completion-record.json";
+    a.click();
+    URL.revokeObjectURL(a.href);
+  });
+  document.getElementById("requestBtn").addEventListener("click", function () {
+    var raw = document.getElementById("bundleOut").value.trim();
+    var status = document.getElementById("status");
+    if (!raw) { status.textContent = "Assemble your record first."; return; }
+    var bundle;
+    try { bundle = JSON.parse(raw); } catch (e) { status.textContent = "The record in the box is not readable as JSON."; return; }
+    status.textContent = "The node is recomputing your record…";
+    fetch("/validate-completion", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(bundle) })
+      .then(function (r) { return r.json(); })
+      .then(function (out) {
+        if (out.error) { status.textContent = out.error; return; }
+        status.textContent = "Validation issued. Machine result: " + out.overall;
+        document.getElementById("receiptOut").textContent = out.receipt;
+        document.getElementById("receiptWrap").hidden = false;
+        document.getElementById("receiptWrap").scrollIntoView({ block: "center" });
+      })
+      .catch(function () { status.textContent = "The validation request did not reach the node."; });
+  });
+  function readBundle(statusEl) {
+    var raw = document.getElementById("bundleOut").value.trim();
+    if (!raw) { statusEl.textContent = "Assemble your record first."; return null; }
+    try { return JSON.parse(raw); } catch (e) { statusEl.textContent = "The record in the box is not readable as JSON."; return null; }
+  }
+  document.getElementById("gateBtn").addEventListener("click", function () {
+    var out = document.getElementById("gateOut");
+    var bundle = readBundle(out);
+    if (!bundle) return;
+    out.textContent = "Asking the rail…";
+    fetch("/validate-railed", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ bundle: bundle }) })
+      .then(function (r) { return r.json(); })
+      .then(function (res) {
+        if (res.error) { out.textContent = res.error; return; }
+        if (!res.gated) { out.textContent = res.reason || "The rail was not asked."; return; }
+        var a = (res.accepts || [])[0] || {};
+        var total = a.maxAmountRequired ? (parseInt(a.maxAmountRequired, 10) / 1000000).toFixed(6) : "?";
+        out.textContent = "The gate stands. Price of record: $" + res.price_of_record + " " + res.price_currency + ". The rail's crossing total right now: " + total + " USDC to " + (a.payTo || "") + " on " + (a.network || "") + ". Present a payment authorization for that entry below to issue the determination.";
+      })
+      .catch(function () { out.textContent = "The request did not reach the node."; });
+  });
+  document.getElementById("railedBtn").addEventListener("click", function () {
+    var status = document.getElementById("railedStatus");
+    var bundle = readBundle(status);
+    if (!bundle) return;
+    var pay = document.getElementById("payField").value.trim();
+    if (!pay) { status.textContent = "Paste your payment authorization first, or ask the rail for the gate to see what it requires."; return; }
+    status.textContent = "Crossing to the rail…";
+    fetch("/validate-railed", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ bundle: bundle, payment: pay }) })
+      .then(function (r) { return r.json(); })
+      .then(function (res) {
+        if (res.error) { status.textContent = res.error; return; }
+        if (!res.issued) { status.textContent = res.reason || "The rail issued no pair for this act."; return; }
+        status.textContent = "Determination issued. Rail pair: " + res.pair_id + ". Machine result: " + res.overall;
+        document.getElementById("railedOut").textContent = res.receipt;
+        document.getElementById("railedWrap").hidden = false;
+        document.getElementById("railedWrap").scrollIntoView({ block: "center" });
+      })
+      .catch(function () { status.textContent = "The request did not reach the node."; });
+  });
+  document.getElementById("copyRailedBtn").addEventListener("click", function () { copyText("railedOut", this); });
+})();
+</script>
+<script src="/i18n.js?v=5"></script>
+</body>
+</html>

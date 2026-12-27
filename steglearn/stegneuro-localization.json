@@ -1,0 +1,187 @@
+{
+ "page": "stegneuro-localization",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "Localization: Where the Signal Died — StegLearn",
+   "mr": "Sthanikikaran: Signal kuthe mela — StegLearn",
+   "es": "Localización: dónde murió la señal — StegLearn",
+   "fr": "Localisation : où le signal est mort — StegLearn",
+   "it": "Localizzazione: dove è morto il segnale — StegLearn",
+   "nl": "Lokalisatie: waar het signaal stierf — StegLearn",
+   "ja": "局在化：信号が死んだ場所 — StegLearn"
+  },
+  {
+   "en": "Localization: Where the Signal Died",
+   "mr": "Sthanikikaran: Signal kuthe mela",
+   "es": "Localización: dónde murió la señal",
+   "fr": "Localisation : où le signal est mort",
+   "it": "Localizzazione: dove è morto il segnale",
+   "nl": "Lokalisatie: waar het signaal stierf",
+   "ja": "局在化：信号が死んだ場所"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "Localization is the derivation read for its first wound. Walk the path in order; the first segment whose derived state is DEGRADED or LOSS is where the signal died. Everything upstream of it stood, by the same derivation. Everything downstream is graded or shadowed, but the failure has an address, and the address is a segment with a plain-words name.",
+   "mr": "Sthanikikaran mhanje derivation tyachya pahilya jakhme sathi vachne. Path kramane chala; jya pahilya segment cha derived state DEGRADED kinva LOSS ahe, tithech signal mela. Tyachya upstream che sagle, tyach derivation ne, ubhe rahile. Tyachya downstream che sagle graded kinva shadowed ahe, pan failure la ek address ahe, ani to address mhanje sadya shabdat nav asalela ek segment.",
+   "es": "La localización es la derivación leída en busca de su primera herida. Recorra el camino en orden; el primer segmento cuyo estado derivado sea DEGRADED o LOSS es donde murió la señal. Todo lo que está aguas arriba de él se mantuvo, por la misma derivación. Todo lo que está aguas abajo está graduado o ensombrecido, pero el fallo tiene una dirección, y la dirección es un segmento con un nombre en palabras sencillas.",
+   "fr": "La localisation est la dérivation lue pour sa première blessure. Parcourez le chemin dans l'ordre ; le premier segment dont l'état dérivé est DEGRADED ou LOSS est l'endroit où le signal est mort. Tout ce qui est en amont de lui a tenu, par la même dérivation. Tout ce qui est en aval est gradué ou masqué, mais la défaillance a une adresse, et l'adresse est un segment portant un nom en mots simples.",
+   "it": "La localizzazione è la derivazione letta per la sua prima ferita. Percorri il percorso in ordine; il primo segmento il cui stato derivato è DEGRADED o LOSS è dove il segnale è morto. Tutto ciò che è a monte di esso è rimasto in piedi, per la stessa derivazione. Tutto ciò che è a valle è graduato o oscurato, ma il guasto ha un indirizzo, e l'indirizzo è un segmento con un nome in parole semplici.",
+   "nl": "Lokalisatie is de afleiding gelezen op haar eerste wond. Loop het pad in volgorde; het eerste segment waarvan de afgeleide staat DEGRADED of LOSS is, is waar het signaal stierf. Alles stroomopwaarts ervan stond, door dezelfde afleiding. Alles stroomafwaarts is gegradeerd of overschaduwd, maar de storing heeft een adres, en het adres is een segment met een naam in gewone woorden.",
+   "ja": "局在化とは、最初の傷を求めて読まれる導出である。経路を順にたどれ。導出された状態がDEGRADEDまたはLOSSである最初のセグメントが、信号が死んだ場所である。その上流にあるものはすべて、同じ導出によって立っていた。その下流にあるものはすべて等級付けされるか覆い隠されるが、障害には住所があり、その住所は平易な言葉の名前を持つセグメントである。"
+  },
+  {
+   "en": "This is the mechanism the general-form filing carries as the signal map, and it is the operating form of the protocol across the fleet: when the ecosystem's public names went dark in December 2026, the question was never whether something had failed, it was which segment. The record answered at the host segment, the single egress path every public name shared, while the services behind it replayed clean. The failure presented as every site down; the localization named one segment.",
+   "mr": "Hi ti mechanism ahe ji general-form filing signal map mhanun ghete, ani hi fleet bhar protocol chi operating form ahe: jevha ecosystem che public names December 2026 madhe andharat gele, tevha prashna kadhich navhta ki kahitari fail zale ahe ka, prashna hota konta segment. Record ne host segment var uttar dile, to ekach egress path jo saglya public names ne share kela hota, tyachya mage asalelya services clean replay karat astana. Failure saglya sites down aslya sarkhe disle; localization ne ek segment nav dile.",
+   "es": "Este es el mecanismo que la presentación de forma general lleva como el mapa de la señal, y es la forma operativa del protocolo en toda la flota: cuando los nombres públicos del ecosistema se apagaron en diciembre de 2026, la pregunta nunca fue si algo había fallado, sino qué segmento. El registro respondió en el segmento anfitrión, la única ruta de salida que compartían todos los nombres públicos, mientras los servicios detrás de él se reproducían sin problemas. El fallo se presentó como todos los sitios caídos; la localización nombró un segmento.",
+   "fr": "C'est le mécanisme que le dépôt de forme générale porte comme la carte du signal, et c'est la forme opérationnelle du protocole dans toute la flotte : lorsque les noms publics de l'écosystème se sont éteints en décembre 2026, la question n'a jamais été de savoir si quelque chose avait échoué, mais quel segment. Le registre a répondu au niveau du segment hôte, la seule voie de sortie que partageaient tous les noms publics, tandis que les services derrière lui se rejouaient proprement. La défaillance se présentait comme tous les sites hors service ; la localisation a nommé un segment.",
+   "it": "Questo è il meccanismo che il deposito in forma generale porta come la mappa del segnale, ed è la forma operativa del protocollo in tutta la flotta: quando i nomi pubblici dell'ecosistema si sono spenti nel dicembre 2026, la domanda non è mai stata se qualcosa fosse guasto, ma quale segmento. Il registro ha risposto al segmento ospitante, l'unico percorso di uscita condiviso da tutti i nomi pubblici, mentre i servizi dietro di esso si riproducevano senza errori. Il guasto si presentava come tutti i siti fuori servizio; la localizzazione ha nominato un segmento.",
+   "nl": "Dit is het mechanisme dat de indiening in algemene vorm draagt als de signaalkaart, en het is de operationele vorm van het protocol in de hele vloot: toen de openbare namen van het ecosysteem in december 2026 donker werden, was de vraag nooit of er iets was misgegaan, maar welk segment. Het record antwoordde bij het hostsegment, het enige uitgaande pad dat alle openbare namen deelden, terwijl de diensten erachter schoon herhaalden. De storing presenteerde zich als alle sites uit de lucht; de lokalisatie noemde één segment.",
+   "ja": "これは、一般形式の提出が信号マップとして担う仕組みであり、艦隊全体におけるプロトコルの運用形式である。2026年12月にエコシステムの公開名が暗くなったとき、問いは何かが失敗したかどうかでは決してなく、どのセグメントかであった。記録はホストセグメントで答えた。それはすべての公開名が共有していた唯一の出口経路であり、その背後のサービスはきれいに再生していた。障害はすべてのサイトがダウンしているように見えたが、局在化は1つのセグメントを名指しした。"
+  },
+  {
+   "en": "The tunnel set",
+   "mr": "Tunnel cha set",
+   "es": "El conjunto de túneles",
+   "fr": "L'ensemble des tunnels",
+   "it": "L'insieme dei tunnel",
+   "nl": "De tunnelset",
+   "ja": "トンネルセット"
+  },
+  {
+   "en": "On 2026-12-07 the public face degraded in a pattern built to mislead a poller: rotating probes dropped on successive runs, each time a different hostname, as if the failure were wandering. The corpus graded the path's segments separately:",
+   "mr": "2026-12-07 la public face asha pattern madhe degraded zale jo poller la fasavnyasathi banavla hota: firnare probes salag runs var padle, pratyek veli vegla hostname, janoo failure firat ahe. Corpus ne path chya segments na vegle graded kele:",
+   "es": "El 2026-12-07 la cara pública se degradó siguiendo un patrón construido para engañar a un sondeador: sondas rotativas que caían en ejecuciones sucesivas, cada vez un nombre de host diferente, como si el fallo estuviera vagando. El corpus graduó los segmentos del camino por separado:",
+   "fr": "Le 2026-12-07, la face publique s'est dégradée selon un schéma conçu pour tromper un sondeur : des sondes rotatives tombaient lors d'exécutions successives, chaque fois un nom d'hôte différent, comme si la défaillance errait. Le corpus a gradué les segments du chemin séparément :",
+   "it": "Il 2026-12-07 la faccia pubblica si è degradata secondo uno schema costruito per ingannare un sondatore: sonde rotanti cadevano in esecuzioni successive, ogni volta un nome host diverso, come se il guasto vagasse. Il corpus ha graduato i segmenti del percorso separatamente:",
+   "nl": "Op 2026-12-07 degradeerde de openbare face in een patroon dat was gebouwd om een poller te misleiden: roterende probes vielen weg op opeenvolgende runs, telkens een andere hostnaam, alsof de storing rondzwierf. Het corpus gradeerde de segmenten van het pad afzonderlijk:",
+   "ja": "2026-12-07、公開面はポーラーを欺くために作られたパターンで劣化した。連続する実行で回転するプローブが落ち、そのたびに異なるホスト名であり、まるで障害がさまよっているかのようだった。コーパスは経路のセグメントを別々に等級付けした："
+  },
+  {
+   "en": "the named tunnel: DEGRADED (PROBE) the public proxy: STANDING (PROBE, on re-verification) the origin services: STANDING (REPLAY, both chains MATCH at their reported anchors)",
+   "mr": "the named tunnel: DEGRADED (PROBE) the public proxy: STANDING (PROBE, on re-verification) the origin services: STANDING (REPLAY, both chains MATCH at their reported anchors)",
+   "es": "the named tunnel: DEGRADED (PROBE) the public proxy: STANDING (PROBE, on re-verification) the origin services: STANDING (REPLAY, both chains MATCH at their reported anchors)",
+   "fr": "the named tunnel: DEGRADED (PROBE) the public proxy: STANDING (PROBE, on re-verification) the origin services: STANDING (REPLAY, both chains MATCH at their reported anchors)",
+   "it": "the named tunnel: DEGRADED (PROBE) the public proxy: STANDING (PROBE, on re-verification) the origin services: STANDING (REPLAY, both chains MATCH at their reported anchors)",
+   "nl": "the named tunnel: DEGRADED (PROBE) the public proxy: STANDING (PROBE, on re-verification) the origin services: STANDING (REPLAY, both chains MATCH at their reported anchors)",
+   "ja": "the named tunnel: DEGRADED (PROBE) the public proxy: STANDING (PROBE, on re-verification) the origin services: STANDING (REPLAY, both chains MATCH at their reported anchors)"
+  },
+  {
+   "en": "The origins never failed; their own records said so at the strongest class. The signal was dying at the tunnel segment, between the origins and the public. Localization did not average the probes into a general gloom; it walked the path and stopped at the first degraded segment.",
+   "mr": "Origins kadhich fail zale nahi; tyanchya swatachya records ne sarvat majboot class ne tase sangitle. Signal tunnel segment var marat hota, origins ani public yanchya darmyan. Localization ne probes na sarasari general dukhat misalle nahi; te path var chalale ani pahilya degraded segment var thamble.",
+   "es": "Los orígenes nunca fallaron; sus propios registros lo dijeron en la clase más fuerte. La señal moría en el segmento del túnel, entre los orígenes y el público. La localización no promedió las sondas en una penumbra general; recorrió el camino y se detuvo en el primer segmento degradado.",
+   "fr": "Les origines n'ont jamais échoué ; leurs propres registres l'ont dit dans la classe la plus forte. Le signal mourait au niveau du segment du tunnel, entre les origines et le public. La localisation n'a pas moyenné les sondes en une morosité générale ; elle a parcouru le chemin et s'est arrêtée au premier segment dégradé.",
+   "it": "Le origini non sono mai fallite; i loro stessi registri lo hanno detto nella classe più forte. Il segnale moriva al segmento del tunnel, tra le origini e il pubblico. La localizzazione non ha mediato le sonde in un'oscurità generale; ha percorso il percorso e si è fermata al primo segmento degradato.",
+   "nl": "De origins faalden nooit; hun eigen records zeiden dat in de sterkste klasse. Het signaal stierf bij het tunnelsegment, tussen de origins en het publiek. Lokalisatie middelde de probes niet tot een algemene somberheid; zij liep het pad en stopte bij het eerste gedegradeerde segment.",
+   "ja": "オリジンは決して失敗しなかった。その自身の記録が最も強いクラスでそう述べていた。信号は、オリジンと公開側の間にあるトンネルセグメントで死んでいた。局在化はプローブを平均して全体的な陰鬱さにはしなかった。経路をたどり、最初に劣化したセグメントで止まった。"
+  },
+  {
+   "en": "The missing-observation branch",
+   "mr": "Haravlelya observation chi shakha",
+   "es": "La rama de la observación faltante",
+   "fr": "La branche de l'observation manquante",
+   "it": "Il ramo dell'osservazione mancante",
+   "nl": "De tak van de ontbrekende waarneming",
+   "ja": "欠けた観測の枝"
+  },
+  {
+   "en": "Localization has a second outcome, and it is the one that keeps the first honest. Where a loss is evidenced but no observation grades any segment of the path, the result does not assert a location. It names the missing observation: the path does not emit the observation that would localize it. A loss known only in aggregate, a lane's close recording that work vanished somewhere on a path whose segments nobody graded, localizes to a gap in the watching, not to a segment. The protocol would rather report its own blindness than invent an address.",
+   "mr": "Sthanikikaran la dusra outcome ahe, ani toch pahilyala pramanik thevto. Jithe loss cha purava ahe pan konati observation path chya kontya hi segment la grade karat nahi, tithe result location sangnyacha dava karat nahi. Te haravleli observation nav dete: path ti observation emit karat nahi ji tyala localize karel. Fakt ekun mahit asalela loss, ek lane cha close jo record karto ki work path var kuthetari nahise zale jya path chya segments na konich grade kele nahi, to watching madhil gap la localize hoto, segment la nahi. Protocol swatacha andhlepan report karel, pan address shodhoon kadhnar nahi.",
+   "es": "La localización tiene un segundo resultado, y es el que mantiene honesto al primero. Donde una pérdida está evidenciada pero ninguna observación gradúa ningún segmento del camino, el resultado no afirma una ubicación. Nombra la observación faltante: el camino no emite la observación que lo localizaría. Una pérdida conocida solo en conjunto, el cierre de una vía que registra que el trabajo desapareció en algún lugar de un camino cuyos segmentos nadie graduó, se localiza en una brecha en la observación, no en un segmento. El protocolo preferiría informar de su propia ceguera antes que inventar una dirección.",
+   "fr": "La localisation a un second résultat, et c'est celui qui garde le premier honnête. Là où une perte est attestée mais où aucune observation ne gradue aucun segment du chemin, le résultat n'affirme pas un emplacement. Il nomme l'observation manquante : le chemin n'émet pas l'observation qui le localiserait. Une perte connue seulement en agrégat, la clôture d'une voie enregistrant que le travail a disparu quelque part sur un chemin dont personne n'a gradué les segments, se localise dans une lacune de l'observation, pas dans un segment. Le protocole préférerait signaler sa propre cécité plutôt que d'inventer une adresse.",
+   "it": "La localizzazione ha un secondo esito, ed è quello che mantiene onesto il primo. Dove una perdita è documentata ma nessuna osservazione gradua alcun segmento del percorso, il risultato non afferma una posizione. Nomina l'osservazione mancante: il percorso non emette l'osservazione che lo localizzerebbe. Una perdita nota solo in aggregato, la chiusura di una corsia che registra che il lavoro è scomparso da qualche parte su un percorso i cui segmenti nessuno ha graduato, si localizza in una lacuna nell'osservazione, non in un segmento. Il protocollo preferirebbe segnalare la propria cecità piuttosto che inventare un indirizzo.",
+   "nl": "Lokalisatie heeft een tweede uitkomst, en dat is degene die de eerste eerlijk houdt. Waar een verlies is aangetoond maar geen waarneming enig segment van het pad gradeert, beweert het resultaat geen locatie. Het noemt de ontbrekende waarneming: het pad zendt de waarneming niet uit die het zou lokaliseren. Een verlies dat alleen in totaal bekend is, een afsluiting van een lane die vastlegt dat werk ergens verdween op een pad waarvan niemand de segmenten gradeerde, lokaliseert naar een gat in het kijken, niet naar een segment. Het protocol rapporteert liever zijn eigen blindheid dan een adres te verzinnen.",
+   "ja": "局在化には第二の結果があり、それが第一の結果を正直に保つ。損失が証拠立てられているが、経路のどのセグメントも等級付ける観測がない場合、その結果は場所を主張しない。それは欠けた観測を名指しする。経路は、それを局在化するであろう観測を発していない。集計でのみ知られる損失、つまり誰もセグメントを等級付けなかった経路のどこかで作業が消えたことを記録するレーンのクローズは、セグメントではなく、観察における隙間に局在化する。プロトコルは住所をでっち上げるよりも、自らの盲目を報告することを選ぶ。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "Localize the last failure you watched someone debug by escalation, where the report traveled from the far end inward, each party clearing itself in turn. Now run it in path order from the record instead: the first degraded segment is the address, and every party downstream of it was answering for a signal that never arrived. The exercise is the order of the questions. Escalation asks who is blamed last; localization asks where the signal died first.",
+   "mr": "Shevatcha failure localize kara jo tumhi konala tari escalation ne debug kartana pahila, jithe report far end kadoon aat pravas karat hota, pratyek party swatala ek ek karoon clear karat hota. Ata te record kadoon path kramane chalva: pahila degraded segment ha address ahe, ani tyachya downstream asalela pratyek party asha signal sathi uttar det hota jo kadhich pohchala nahi. Exercise mhanje prashnancha kram. Escalation vicharte kon shevati doshi tharavla jato; localization vicharte signal pahile kuthe mela.",
+   "es": "Localice el último fallo que vio a alguien depurar por escalación, donde el informe viajó desde el extremo lejano hacia adentro, y cada parte se exculpó por turno. Ahora ejecútelo en orden de camino desde el registro: el primer segmento degradado es la dirección, y cada parte aguas abajo de él respondía por una señal que nunca llegó. El ejercicio es el orden de las preguntas. La escalación pregunta quién es culpado en último lugar; la localización pregunta dónde murió primero la señal.",
+   "fr": "Localisez la dernière défaillance que vous avez vu quelqu'un déboguer par escalade, où le rapport voyageait depuis l'extrémité lointaine vers l'intérieur, chaque partie se disculpant à tour de rôle. Maintenant, exécutez-la dans l'ordre du chemin à partir du registre : le premier segment dégradé est l'adresse, et chaque partie en aval de lui répondait d'un signal qui n'est jamais arrivé. L'exercice est l'ordre des questions. L'escalade demande qui est blâmé en dernier ; la localisation demande où le signal est mort en premier.",
+   "it": "Localizza l'ultimo guasto che hai visto qualcuno debuggare per escalation, dove il rapporto viaggiava dall'estremità lontana verso l'interno, ogni parte che si scagionava a turno. Ora eseguilo in ordine di percorso dal registro: il primo segmento degradato è l'indirizzo, e ogni parte a valle di esso rispondeva di un segnale mai arrivato. L'esercizio è l'ordine delle domande. L'escalation chiede chi viene incolpato per ultimo; la localizzazione chiede dove il segnale è morto per primo.",
+   "nl": "Lokaliseer de laatste storing die u iemand zag debuggen door escalatie, waarbij het rapport van het verre uiteinde naar binnen reisde en elke partij zichzelf om de beurt vrijpleitte. Voer het nu in padvolgorde uit vanuit het record: het eerste gedegradeerde segment is het adres, en elke partij stroomafwaarts ervan verantwoordde zich voor een signaal dat nooit aankwam. De oefening is de volgorde van de vragen. Escalatie vraagt wie als laatste wordt beschuldigd; lokalisatie vraagt waar het signaal het eerst stierf.",
+   "ja": "誰かがエスカレーションによってデバッグするのを見た最後の障害を局在化せよ。そこでは報告が遠い端から内側へ伝わり、各当事者が順に自らの潔白を証明していた。今度は記録から経路の順に実行せよ。最初に劣化したセグメントが住所であり、その下流のすべての当事者は、決して届かなかった信号について答えていた。演習は質問の順序である。エスカレーションは誰が最後に責められるかを問う。局在化は信号が最初にどこで死んだかを問う。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "The pair at this integration is the localization and the governing observation it stands on. The result names the segment, its state, the observation that governed it, and the classification of that observation, so the address can be re-walked by any reader from the same corpus.",
+   "mr": "Ya integration var jodi mhanje localization ani ti jya governing observation var ubhi ahe ti. Result segment, tyacha state, tyala govern karnari observation, ani tya observation che classification sangte, jenekarun to address tyach corpus madhun konatahi vachak punha chaloo shakto.",
+   "es": "El par en esta integración es la localización y la observación rectora sobre la que se apoya. El resultado nombra el segmento, su estado, la observación que lo gobernó y la clasificación de esa observación, para que la dirección pueda ser recorrida de nuevo por cualquier lector desde el mismo corpus.",
+   "fr": "La paire à cette intégration est la localisation et l'observation gouvernante sur laquelle elle repose. Le résultat nomme le segment, son état, l'observation qui l'a gouverné et la classification de cette observation, afin que l'adresse puisse être reparcourue par tout lecteur à partir du même corpus.",
+   "it": "La coppia in questa integrazione è la localizzazione e l'osservazione governante su cui si regge. Il risultato nomina il segmento, il suo stato, l'osservazione che lo ha governato e la classificazione di quella osservazione, in modo che l'indirizzo possa essere ripercorso da qualsiasi lettore dallo stesso corpus.",
+   "nl": "Het paar bij deze integratie is de lokalisatie en de besturende waarneming waarop zij staat. Het resultaat noemt het segment, zijn staat, de waarneming die het bestuurde en de classificatie van die waarneming, zodat het adres door elke lezer opnieuw kan worden gelopen vanuit hetzelfde corpus.",
+   "ja": "この統合におけるペアは、局在化と、それが依拠する統治する観測である。結果はセグメント、その状態、それを統治した観測、およびその観測の分類を名指しするので、住所は同じコーパスからどの読者でも再びたどることができる。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: a failure in a receipted path has a first address, derivable at query time, and the record can distinguish a located failure from an unlocatable one without bluffing. What it does not prove: why the segment failed. Localization names where the signal died. The cause inside the segment is the segment's own record, a different read.",
+   "mr": "Te kay siddha karta: receipt asalelya path madhil failure la pahila address asto, jo query time var derive karata yeto, ani record bluff na karta located failure ani unlocatable failure vegle karu shakto. Te kay siddha karat nahi: segment ka fail zala. Localization signal kuthe mela te sangte. Segment chya aatle karan mhanje segment cha swatacha record, ek vegla read.",
+   "es": "Lo que prueba: un fallo en un camino con recibo tiene una primera dirección, derivable en tiempo de consulta, y el registro puede distinguir un fallo localizado de uno no localizable sin fanfarronear. Lo que no prueba: por qué falló el segmento. La localización nombra dónde murió la señal. La causa dentro del segmento es el propio registro del segmento, una lectura diferente.",
+   "fr": "Ce qu'elle prouve : une défaillance dans un chemin muni de reçus a une première adresse, dérivable au moment de la requête, et le registre peut distinguer une défaillance localisée d'une défaillance non localisable sans bluffer. Ce qu'elle ne prouve pas : pourquoi le segment a échoué. La localisation nomme où le signal est mort. La cause à l'intérieur du segment est le propre registre du segment, une lecture différente.",
+   "it": "Cosa prova: un guasto in un percorso con ricevuta ha un primo indirizzo, derivabile al momento della query, e il registro può distinguere un guasto localizzato da uno non localizzabile senza bluffare. Cosa non prova: perché il segmento si è guastato. La localizzazione nomina dove è morto il segnale. La causa all'interno del segmento è il registro stesso del segmento, una lettura diversa.",
+   "nl": "Wat het bewijst: een storing in een pad met ontvangstbewijs heeft een eerste adres, afleidbaar op het moment van de query, en het record kan een gelokaliseerde storing onderscheiden van een niet-lokaliseerbare zonder te bluffen. Wat het niet bewijst: waarom het segment faalde. Lokalisatie noemt waar het signaal stierf. De oorzaak binnen het segment is het eigen record van het segment, een andere lezing.",
+   "ja": "何を証明するか：領収書のある経路における障害には最初の住所があり、それはクエリ時に導出でき、記録ははったりをかけることなく、局在化された障害と局在化できない障害を区別できる。何を証明しないか：セグメントがなぜ失敗したかである。局在化は信号がどこで死んだかを名指しする。セグメント内部の原因はセグメント自身の記録であり、別の読みである。"
+  },
+  {
+   "en": "Back to StegNeuro",
+   "mr": "StegNeuro kade parat",
+   "es": "Volver a StegNeuro",
+   "fr": "Retour à StegNeuro",
+   "it": "Torna a StegNeuro",
+   "nl": "Terug naar StegNeuro",
+   "ja": "StegNeuroに戻る"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

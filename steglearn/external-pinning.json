@@ -1,0 +1,133 @@
+{
+ "page": "external-pinning",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "External Pinning",
+   "mr": "Bahya Pinning",
+   "es": "Fijación externa",
+   "fr": "Épinglage externe",
+   "it": "Fissaggio esterno",
+   "nl": "Externe pinning",
+   "ja": "外部ピニング"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "A chain's terminal anchor can be pinned outside the chain: written to an external service, a public ledger, or another party's record, so that the chain's state at a moment is witnessed somewhere its keeper cannot rewrite. Pinning is the strongest form of the anchor idea, and it is not free: it costs a transaction, it publishes the anchor, and it binds the chain's close to a schedule the external surface sets.",
+   "mr": "Chain cha shevatcha anchor chain chya baher pin kele jau shakate: ek bahya service var, sarvajanik ledger var, kinva dusrya pakshachya record var lihilela, mhanun ekha kshani chain chi sthiti kuthetari sakshidar ubhi aste jithe ticha thevnara punha lihu shakat nahi. Pinning mhanje anchor kalpneche sarvat majbut swarup, ani te mofat nahi: tyala ek transaction kharcha yeto, te anchor prakashit karte, ani te chain chya close la bahya surface tharavate tya velapatrakashi bandhte.",
+   "es": "El ancla terminal de una cadena puede fijarse fuera de la cadena: escrita en un servicio externo, un ledger público, o el registro de otra parte, de modo que el estado de la cadena en un momento sea atestiguado en algún lugar que su guardián no puede reescribir. La fijación es la forma más fuerte de la idea del ancla, y no es gratis: cuesta una transacción, publica el ancla, y vincula el cierre de la cadena a un horario que la superficie externa establece.",
+   "fr": "L'ancre terminale d'une chaîne peut être épinglée à l'extérieur de la chaîne : écrite sur un service externe, un registre public, ou l'enregistrement d'une autre partie, de sorte que l'état de la chaîne à un moment soit attesté quelque part que son gardien ne peut pas réécrire. L'épinglage est la forme la plus forte de l'idée d'ancre, et il n'est pas gratuit : il coûte une transaction, il publie l'ancre, et il lie la clôture de la chaîne à un calendrier que la surface externe fixe.",
+   "it": "L'ancora terminale di una catena può essere fissata fuori dalla catena: scritta su un servizio esterno, un ledger pubblico, o il record di un'altra parte, così che lo stato della catena in un momento sia testimoniato da qualche parte che il suo custode non può riscrivere. Il fissaggio è la forma più forte dell'idea di ancora, e non è gratuito: costa una transazione, pubblica l'ancora, e vincola la chiusura della catena a un calendario che la superficie esterna stabilisce.",
+   "nl": "Het terminale anker van een keten kan buiten de keten worden gepind: geschreven naar een externe dienst, een publiek ledger, of het record van een andere partij, zodat de toestand van de keten op een moment ergens wordt getuigd waar haar bewaarder haar niet kan herschrijven. Pinning is de sterkste vorm van het ankeridee, en het is niet gratis: het kost een transactie, het publiceert het anker, en het bindt de sluiting van de keten aan een schema dat het externe oppervlak bepaalt.",
+   "ja": "チェーンの終端アンカーはチェーンの外側にピン留めできます。外部サービス、公開台帳、または他者の記録に書き込むことで、ある瞬間のチェーンの状態が、その管理者が書き換えることのできない場所で証言されます。ピニングはアンカーの考え方の最も強い形であり、無料ではありません。トランザクションの費用がかかり、アンカーを公開し、チェーンのクローズを外部の表面が定めるスケジュールに結び付けます。"
+  },
+  {
+   "en": "The question came to the ecosystem from a reader of the anchor chain, and it was determined on the record, attributed at PAIR-000242: the current close will not be implemented, because it is not a necessity. The pin stands OPTIONAL, bound to purpose. Where a purpose names what the external witness is for, pinning serves it. Where no purpose stands, the chain's own receipts carry the record, and an unimplemented pin is not a gap.",
+   "mr": "Prashna ecosystem kade anchor chain chya ek vachakakadun aala, ani to record var tharavla gela, PAIR-000242 var shrey dile gele: sadhyacha close amalat aanla janar nahi, karan ti garaj nahi. Pin OPTIONAL ubha aahe, hetushi bandhlela. Jithe hetu bahya sakshidar kashasaathi aahe te nav deto, tithe pinning tyala seva dete. Jithe kontahi hetu ubha nahi, tithe chain che swata che receipts record gheun jatat, ani amalat na aanlela pin mhanje antar nahi.",
+   "es": "La pregunta llegó al ecosistema desde un lector de la cadena de anclaje, y fue determinada en el registro, atribuida en PAIR-000242: el cierre actual no se implementará, porque no es una necesidad. El pin permanece OPTIONAL, vinculado a un propósito. Donde un propósito nombra para qué es el testigo externo, la fijación le sirve. Donde no hay propósito en pie, los propios recibos de la cadena llevan el registro, y un pin no implementado no es una brecha.",
+   "fr": "La question est venue à l'écosystème d'un lecteur de la chaîne d'ancrage, et elle a été déterminée sur l'enregistrement, attribuée à PAIR-000242 : la clôture actuelle ne sera pas mise en œuvre, parce qu'elle n'est pas une nécessité. L'épingle se tient OPTIONAL, liée à un but. Là où un but nomme à quoi sert le témoin externe, l'épinglage le sert. Là où aucun but ne se tient, les propres reçus de la chaîne portent l'enregistrement, et une épingle non mise en œuvre n'est pas une lacune.",
+   "it": "La domanda è arrivata all'ecosistema da un lettore della catena di ancoraggio, ed è stata determinata sul record, attribuita a PAIR-000242: la chiusura attuale non sarà implementata, perché non è una necessità. Il pin sta OPTIONAL, vincolato a uno scopo. Dove uno scopo nomina a cosa serve il testimone esterno, il fissaggio lo serve. Dove nessuno scopo sta in piedi, i ricevimenti propri della catena portano il record, e un pin non implementato non è una lacuna.",
+   "nl": "De vraag kwam tot het ecosysteem van een lezer van de ankerketen, en zij werd op het record bepaald, toegeschreven bij PAIR-000242: de huidige sluiting zal niet worden geïmplementeerd, omdat zij geen noodzaak is. De pin staat OPTIONAL, gebonden aan doel. Waar een doel noemt waarvoor de externe getuige dient, dient pinning het. Waar geen doel staat, dragen de eigen ontvangstbewijzen van de keten het record, en een niet-geïmplementeerde pin is geen gat.",
+   "ja": "この質問はアンカーチェーンのある読者からエコシステムに寄せられ、記録の上で決定され、PAIR-000242に帰属されました。現在のクローズは実装されません。なぜなら、それは必要ではないからです。ピンはOPTIONALとして立ち、目的に結び付いています。目的が外部の証人が何のためであるかを名指す場所では、ピニングはそれに役立ちます。目的が立っていない場所では、チェーン自身の領収書が記録を保持し、実装されていないピンは欠落ではありません。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "Apply the determination to the two cases below. For each, state whether the pin is called for under the determination, and what purpose does or does not stand.",
+   "mr": "Nirnay khali dilelya don prakarananvar lagu kara. Pratyekasaathi, nirnayakhali pin aavashyak aahe ka te sanga, ani konta hetu ubha aahe kinva nahi.",
+   "es": "Aplica la determinación a los dos casos siguientes. Para cada uno, declara si el pin está llamado bajo la determinación, y qué propósito está o no está en pie.",
+   "fr": "Appliquez la détermination aux deux cas ci-dessous. Pour chacun, dites si l'épingle est appelée sous la détermination, et quel but se tient ou ne se tient pas.",
+   "it": "Applica la determinazione ai due casi qui sotto. Per ciascuno, dichiara se il pin è chiamato sotto la determinazione, e quale scopo sta o non sta in piedi.",
+   "nl": "Pas de bepaling toe op de twee onderstaande gevallen. Vermeld voor elk of de pin onder de bepaling wordt geroepen, en welk doel wel of niet staat.",
+   "ja": "この決定を以下の2つの事例に適用してください。それぞれについて、その決定の下でピンが必要かどうか、そしてどのような目的が立っているか、あるいは立っていないかを述べてください。"
+  },
+  {
+   "en": "Case one: a determination a stranger must be able to verify years from now, against a keeper who may no longer exist. The purpose names the witness and the horizon. Case two: a working chain inside one ecosystem, read daily by its own lanes, its receipts already standing on two surfaces. No external audience is named.",
+   "mr": "Prakaran ek: ek nirnay jo ek anolakhi vyaktila varshannantar padtalta yayla hava, asha thevnaryachya viruddha jo kadachit astitvat nasel. Hetu sakshidar ani kshitij nav deto. Prakaran don: ekha ecosystem chya aat ek kamkaji chain, tichya swatachya lanes kadun darroj vachli jate, tichi receipts aadhich don surfaces var ubhi aahet. Kontahi bahya prekshak nav dilela nahi.",
+   "es": "Caso uno: una determinación que un extraño debe poder verificar años después, contra un guardián que puede ya no existir. El propósito nombra al testigo y el horizonte. Caso dos: una cadena en funcionamiento dentro de un ecosistema, leída a diario por sus propios carriles, sus recibos ya en pie sobre dos superficies. Ninguna audiencia externa es nombrada.",
+   "fr": "Cas un : une détermination qu'un étranger doit pouvoir vérifier des années plus tard, contre un gardien qui peut ne plus exister. Le but nomme le témoin et l'horizon. Cas deux : une chaîne en fonctionnement à l'intérieur d'un écosystème, lue chaque jour par ses propres voies, ses reçus déjà debout sur deux surfaces. Aucun public externe n'est nommé.",
+   "it": "Caso uno: una determinazione che un estraneo deve poter verificare anni dopo, contro un custode che potrebbe non esistere più. Lo scopo nomina il testimone e l'orizzonte. Caso due: una catena funzionante dentro un ecosistema, letta ogni giorno dalle sue proprie corsie, i suoi ricevimenti già in piedi su due superfici. Nessun pubblico esterno è nominato.",
+   "nl": "Geval één: een bepaling die een vreemde jaren later moet kunnen verifiëren, tegen een bewaarder die misschien niet langer bestaat. Het doel noemt de getuige en de horizon. Geval twee: een werkende keten binnen één ecosysteem, dagelijks gelezen door haar eigen lanes, haar ontvangstbewijzen al staand op twee oppervlakken. Er wordt geen extern publiek genoemd.",
+   "ja": "事例1：見知らぬ人が何年も後になって検証できなければならない判定であり、もはや存在しないかもしれない管理者に対するものです。目的は証人と地平線を名指します。事例2：1つのエコシステム内部で機能するチェーンであり、独自のレーンによって毎日読まれ、その領収書はすでに2つの表面の上に立っています。外部の聴衆は名指されていません。"
+  },
+  {
+   "en": "Under the determination, the first case carries its purpose on its face, and pinning is the instrument that purpose names. The second carries none, and the determination leaves the pin unimplemented without leaving the record unwitnessed: its witness is the dual surface it already stands on.",
+   "mr": "Nirnayakhali, pahile prakaran tyacha hetu tyachya chehryavar gheun jate, ani pinning mhanje te sadhan je to hetu nav deto. Dusre kahihi gheun jaat nahi, ani nirnay pin amalat na aanlela sodto, record sakshidar naslela na sodta: tyacha sakshidar mhanje ti dual surface jivar to aadhich ubha aahe.",
+   "es": "Bajo la determinación, el primer caso lleva su propósito en su rostro, y la fijación es el instrumento que ese propósito nombra. El segundo no lleva ninguno, y la determinación deja el pin sin implementar sin dejar el registro sin testigo: su testigo es la superficie dual sobre la que ya está.",
+   "fr": "Sous la détermination, le premier cas porte son but sur son visage, et l'épinglage est l'instrument que ce but nomme. Le second n'en porte aucun, et la détermination laisse l'épingle non mise en œuvre sans laisser l'enregistrement sans témoin : son témoin est la surface duale sur laquelle il se tient déjà.",
+   "it": "Sotto la determinazione, il primo caso porta il suo scopo sul suo volto, e il fissaggio è lo strumento che quello scopo nomina. Il secondo non ne porta nessuno, e la determinazione lascia il pin non implementato senza lasciare il record senza testimone: il suo testimone è la superficie duale su cui già sta.",
+   "nl": "Onder de bepaling draagt het eerste geval zijn doel op zijn gezicht, en pinning is het instrument dat dat doel noemt. Het tweede draagt er geen, en de bepaling laat de pin niet-geïmplementeerd zonder het record ongetuigd te laten: haar getuige is het duale oppervlak waarop zij al staat.",
+   "ja": "この決定の下では、最初の事例はその目的をその表面に保持し、ピニングはその目的が名指す手段です。2番目は目的を何も保持せず、この決定はピンを実装しないままにしますが、記録を証人なしにはしません。その証人は、それがすでに立っている二重の表面です。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "At this integration the pair is the chain's own close and the external pin, when a purpose calls for one. The chain holds its terminal anchor; the external surface holds the pin naming it. The pair is checked by recomputing the chain and comparing its close against the pin, which is exactly the anchor check of the previous lesson, with the anchor held by a stranger.",
+   "mr": "Ya integration var jodi mhanje chain cha swatacha close ani bahya pin, jevha hetu ek magto. Chain ticha shevatcha anchor thevate; bahya surface tyala nav denara pin thevate. Jodi chain punha mojun ani tichya close chi pin sobat tulana karun tapasli jate, je nemke mageel paathache anchor check aahe, anchor ek anolakhi vyaktikade aslelya swarupat.",
+   "es": "En esta integración, el par es el propio cierre de la cadena y el pin externo, cuando un propósito llama a uno. La cadena guarda su ancla terminal; la superficie externa guarda el pin que la nombra. El par se comprueba recomputando la cadena y comparando su cierre con el pin, que es exactamente la verificación de ancla de la lección anterior, con el ancla en manos de un extraño.",
+   "fr": "À cette intégration, la paire est la propre clôture de la chaîne et l'épingle externe, lorsqu'un but en appelle une. La chaîne détient son ancre terminale ; la surface externe détient l'épingle qui la nomme. La paire se vérifie en recomputant la chaîne et en comparant sa clôture à l'épingle, ce qui est exactement la vérification d'ancre de la leçon précédente, avec l'ancre détenue par un étranger.",
+   "it": "A questa integrazione la coppia è la chiusura propria della catena e il pin esterno, quando uno scopo ne chiama uno. La catena detiene la sua ancora terminale; la superficie esterna detiene il pin che la nomina. La coppia si verifica ricalcolando la catena e confrontando la sua chiusura con il pin, che è esattamente la verifica dell'ancora della lezione precedente, con l'ancora detenuta da un estraneo.",
+   "nl": "Bij deze integratie is het paar de eigen sluiting van de keten en de externe pin, wanneer een doel er een roept. De keten houdt haar terminale anker; het externe oppervlak houdt de pin die haar noemt. Het paar wordt gecontroleerd door de keten te herberekenen en haar sluiting te vergelijken met de pin, wat exact de ankercontrole van de vorige les is, met het anker gehouden door een vreemde.",
+   "ja": "この統合では、ペアはチェーン自身のクローズと、目的が求めるときの外部ピンです。チェーンはその終端アンカーを保持し、外部の表面はそれを名指すピンを保持します。ペアは、チェーンを再計算し、そのクローズをピンと比較することで確認されます。それはまさに前のレッスンのアンカー確認であり、アンカーが見知らぬ人によって保持されている形です。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: that a chain's state at its close was witnessed outside its keeper's control, when a pin stands. What it does not prove: anything about the chain's contents beyond its terminal hash, and nothing at all when no pin stands. The absence of a pin is not a defect under the determination; it is the default the determination chose.",
+   "mr": "Te kay siddha karta: ki chain chi sthiti tichya close var tichya thevnaryachya niyantrana baher sakshidar asaleli hoti, jevha pin ubha asto. Te kay siddha karat nahi: chain chya samagri baddal tyachya shevatchya hash chya palikade kahihi, ani pin ubha nasel tevha kahihi nahi. Pin chi anupasthiti nirnayakhali dosh nahi; ti nirnayane nivadleli mulbhut sthiti aahe.",
+   "es": "Lo que prueba: que el estado de una cadena en su cierre fue atestiguado fuera del control de su guardián, cuando un pin está en pie. Lo que no prueba: nada sobre los contenidos de la cadena más allá de su hash terminal, y nada en absoluto cuando no hay pin en pie. La ausencia de un pin no es un defecto bajo la determinación; es el valor por defecto que la determinación eligió.",
+   "fr": "Ce qu'elle prouve : que l'état d'une chaîne à sa clôture a été attesté en dehors du contrôle de son gardien, lorsqu'une épingle se tient. Ce qu'elle ne prouve pas : quoi que ce soit sur les contenus de la chaîne au-delà de son hachage terminal, et rien du tout lorsqu'aucune épingle ne se tient. L'absence d'une épingle n'est pas un défaut sous la détermination ; c'est le défaut que la détermination a choisi.",
+   "it": "Cosa prova: che lo stato di una catena alla sua chiusura è stato testimoniato fuori dal controllo del suo custode, quando un pin sta in piedi. Cosa non prova: alcunché sui contenuti della catena oltre il suo hash terminale, e nulla affatto quando nessun pin sta in piedi. L'assenza di un pin non è un difetto sotto la determinazione; è l'impostazione predefinita che la determinazione ha scelto.",
+   "nl": "Wat het bewijst: dat de toestand van een keten bij haar sluiting buiten de controle van haar bewaarder werd getuigd, wanneer een pin staat. Wat het niet bewijst: iets over de inhoud van de keten voorbij haar terminale hash, en helemaal niets wanneer er geen pin staat. De afwezigheid van een pin is geen gebrek onder de bepaling; het is de standaard die de bepaling koos.",
+   "ja": "証明すること：ピンが立っている場合、チェーンのクローズにおけるその状態が、その管理者の制御の外側で証言されたこと。証明しないこと：その終端ハッシュを超えたチェーンの内容については何も、そしてピンが立っていない場合は何も全く証明しません。ピンが存在しないことは、この決定の下では欠陥ではありません。それはこの決定が選んだ既定です。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

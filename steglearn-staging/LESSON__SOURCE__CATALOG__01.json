@@ -1,0 +1,1356 @@
+{
+ "catalog": "LESSON__SOURCE__CATALOG__01",
+ "generated_from": "StegLearn staging source tree; series entries matched from each lesson's own JSON companion (page slug and Lesson N title are the companion's own fields); anchor and derivation entries from their manuscripts and companions in the same tree",
+ "entries": [
+  {
+   "id": "SERIES-01",
+   "title": "Command Line Foundations",
+   "slug": "command-line-foundations",
+   "status": "PLACED_LIVE",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__01__COMMAND_LINE.md",
+    "bytes": 10713,
+    "sha256": "c3287bafba0a5d5634c529c9ae3424e65ab49bd839aff942fbd21c009aee0d8a"
+   },
+   "page": {
+    "path": "steglearn-staging/series/command-line-foundations.html",
+    "bytes": 142819,
+    "sha256": "b170846f74ded908de1cfa9d289f84eb68a6dda3b170e1fe07118138870eb480"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/command-line-foundations.json",
+    "bytes": 83128,
+    "sha256": "632cb8397b81de3413cce71f16f5808da3c767fcf5462a21a56045bb1d2bdc31"
+   }
+  },
+  {
+   "id": "SERIES-02",
+   "title": "Operating System Basics",
+   "slug": "operating-system-basics",
+   "status": "PLACED_LIVE",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__02__OPERATING_SYSTEM.md",
+    "bytes": 12951,
+    "sha256": "89d67020f7aa055a45756899fd06f0c6ad08350502393f6929c24499745c5436"
+   },
+   "page": {
+    "path": "steglearn-staging/series/operating-system-basics.html",
+    "bytes": 170355,
+    "sha256": "2b24fc20dbef8fb24b16b387011b77b1c487cd561c0abb968154685bf9f9eb10"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/operating-system-basics.json",
+    "bytes": 99586,
+    "sha256": "8bdf3731d973d7695068ab9931960e534dd367ca10da4435fb2999b19d12a939"
+   }
+  },
+  {
+   "id": "SERIES-03",
+   "title": "Networking Basics",
+   "slug": "networking-basics",
+   "status": "PLACED_LIVE",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__03__NETWORKING.md",
+    "bytes": 13582,
+    "sha256": "fc6b8929c3d272f66d81480731474c6b6a30510c61ba8aa9a0ad4793ea83bc4f"
+   },
+   "page": {
+    "path": "steglearn-staging/series/networking-basics.html",
+    "bytes": 178704,
+    "sha256": "4bd83e9ef18948b9b3c2671dc8db4d5b6c46fe0f8e81773ba4dbea989cd08ab3"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/networking-basics.json",
+    "bytes": 103837,
+    "sha256": "18011c5dd5a1099901a78b7aceb293bde24b240fde150d7a635e03c1b66c8cd4"
+   }
+  },
+  {
+   "id": "SERIES-04",
+   "title": "Web Foundations",
+   "slug": "web-foundations",
+   "status": "PLACED_LIVE",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__04__WEB_FOUNDATIONS.md",
+    "bytes": 15831,
+    "sha256": "70e28b83d41b56490f590358624678d59847716c13857fb542427bc6cbfc77a0"
+   },
+   "page": {
+    "path": "steglearn-staging/series/web-foundations.html",
+    "bytes": 190538,
+    "sha256": "7498d6bf29b868d11e5e3c2c6650d7c47166705336305c09f73c58da375de59e"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/web-foundations.json",
+    "bytes": 110461,
+    "sha256": "14a41feddf165811a12269df8d63c2966dc67085814c02f091d236796b8e423e"
+   }
+  },
+  {
+   "id": "SERIES-05",
+   "title": "Developer Workflow: Git and GitHub",
+   "slug": "git-and-github-workflow",
+   "status": "PLACED_LIVE",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__05__GIT_AND_GITHUB.md",
+    "bytes": 15502,
+    "sha256": "0aaa1e43171b741f4f5346a26b89f4f2ca4a82026973d29155857d16045b83ac"
+   },
+   "page": {
+    "path": "steglearn-staging/series/git-and-github-workflow.html",
+    "bytes": 203926,
+    "sha256": "21876d08d9f294807bea520977f88df05a99b69beb5a8948fedc135e0ddec370"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/git-and-github-workflow.json",
+    "bytes": 117503,
+    "sha256": "d1415892df70a33a4cd0410d5caa6659ab79d718303acc2f04fe0dfe5ca50c33"
+   }
+  },
+  {
+   "id": "SERIES-06",
+   "title": "Python Environments",
+   "slug": "python-environments",
+   "status": "PLACED_LIVE",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__06__PYTHON_ENVIRONMENTS.md",
+    "bytes": 15617,
+    "sha256": "8d192e3df3a55b52c33ce868029d166d612e1ab67e502d46b56d200a7f3d468a"
+   },
+   "page": {
+    "path": "steglearn-staging/series/python-environments.html",
+    "bytes": 208352,
+    "sha256": "363d9405beb31ce2fd10c4eab0c7a641d965809b13b73e58135621a9f528a042"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/python-environments.json",
+    "bytes": 119795,
+    "sha256": "6a04d58a19bb1483fc79a7148c23d0f609cd8b1a335190d0d35644da5b4c98cf"
+   }
+  },
+  {
+   "id": "SERIES-07",
+   "title": "Your First Model",
+   "slug": "your-first-model",
+   "status": "PLACED_LIVE",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__07__FIRST__MODEL.md",
+    "bytes": 17592,
+    "sha256": "e169c922881d04c7430684d6f59907cee618d5a1e76a1b93b87c834230f9e471"
+   },
+   "page": {
+    "path": "steglearn-staging/series/your-first-model.html",
+    "bytes": 224908,
+    "sha256": "e4b75dc580fa055de0069aa94dd85230e83f6bfcc64b4c4794f6ec99c0ba4c10"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/your-first-model.json",
+    "bytes": 129841,
+    "sha256": "916e0d1851c8692ebd2137cc0749e282510d4eaf95a2312a48602116bf973161"
+   }
+  },
+  {
+   "id": "SERIES-08",
+   "title": "The Held-Out Days",
+   "slug": "held-out-days",
+   "status": "PLACED_LIVE",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__08__HELD__OUT.md",
+    "bytes": 22389,
+    "sha256": "59df3ac79049c67af2bfc0583b49803bf98f09f6291b769912e6daf1d17de83e"
+   },
+   "page": {
+    "path": "steglearn-staging/series/held-out-days.html",
+    "bytes": 297953,
+    "sha256": "46a21cf47e92ad90463c72485ba00c4c44e806ca1902b42579ca3c601fbad71c"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/held-out-days.json",
+    "bytes": 172296,
+    "sha256": "b22976c6f4d8b7eceb0cf9e71576ba4627a830b1cf1d8c4b571236d024e71023"
+   }
+  },
+  {
+   "id": "SERIES-09",
+   "title": "Core Python: Syntax, Types, and Functions",
+   "slug": "core-python",
+   "status": "PLACED_LIVE",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__09__CORE__PYTHON.md",
+    "bytes": 13953,
+    "sha256": "d61f4d490ebe9102e7e135a8ddc119e633cd3d6a1778bcfecc2db0fcda3fa5d1"
+   },
+   "page": {
+    "path": "steglearn-staging/series/core-python.html",
+    "bytes": 180119,
+    "sha256": "a0fcda172466c4c4d19a4e472f2f1dac3a725466014bc48971c20f4b6069ec45"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/core-python.json",
+    "bytes": 104007,
+    "sha256": "150a6519c02b44d62464acdf052d65e3de7d1708c6b53c5e3b425c2153ccd4ab"
+   }
+  },
+  {
+   "id": "SERIES-10",
+   "title": "Python Data Structures",
+   "slug": "python-data-structures",
+   "status": "PLACED_LIVE",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__10__DATA__STRUCTURES.md",
+    "bytes": 13240,
+    "sha256": "cf781064ca710ad7cd78d6938e281ba04ee037a1a50be8c569f0ceac5bdf8353"
+   },
+   "page": {
+    "path": "steglearn-staging/series/python-data-structures.html",
+    "bytes": 172112,
+    "sha256": "e8d21d6c813271d356469dbc3b0024b0ce3ccaf6ee498376e32c379fb0625be7"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/python-data-structures.json",
+    "bytes": 99448,
+    "sha256": "ca1d4573791888adeaa759b3965d88092e868b49356756ab5fd325eccbbf157f"
+   }
+  },
+  {
+   "id": "SERIES-11",
+   "title": "Intermediate Python: Exceptions, Modules, and Generators",
+   "slug": "intermediate-python",
+   "status": "PLACED_LIVE",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__11__INTERMEDIATE__PYTHON.md",
+    "bytes": 13804,
+    "sha256": "9e10b3ce5e6918e39b463ecd45dabe7c003e576663c820c35426046e7fd34c9a"
+   },
+   "page": {
+    "path": "steglearn-staging/series/intermediate-python.html",
+    "bytes": 178242,
+    "sha256": "1e966064cc8b8e524e600961444285a0786e5bdf16933b7594d99ee2b451ab1c"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/intermediate-python.json",
+    "bytes": 103365,
+    "sha256": "692d0a207b7b9cf8cec2257f6a4ffc83d7b7ee682a1dfcafdb5529fd534a09e7"
+   }
+  },
+  {
+   "id": "SERIES-12",
+   "title": "Object-Oriented Design",
+   "slug": "object-oriented-design",
+   "status": "PLACED_LIVE",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__12__OBJECT__ORIENTED__DESIGN.md",
+    "bytes": 13991,
+    "sha256": "1116b9c9d6226ebbf6a983a946752b8730910e1c23634eae1a2e5faabb6441a7"
+   },
+   "page": {
+    "path": "steglearn-staging/series/object-oriented-design.html",
+    "bytes": 178975,
+    "sha256": "64efb3ddd4507b7c9f5d7bb9948429aad1f0d120dcb3698581beca8ac2ba6de4"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/object-oriented-design.json",
+    "bytes": 103549,
+    "sha256": "5ef8ffb2120f2f89a08c5b8ceb7b307f10d9870c32ea563588d49dc14e9c2dd6"
+   }
+  },
+  {
+   "id": "SERIES-13",
+   "title": "Files and Data",
+   "slug": "files-and-data",
+   "status": "PLACED_LIVE",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__13__FILES__AND__DATA.md",
+    "bytes": 13831,
+    "sha256": "0bf6c27c249978873b5209ff87181e3fd912acb3a71bb61910fbeb1870b98bbd"
+   },
+   "page": {
+    "path": "steglearn-staging/series/files-and-data.html",
+    "bytes": 175881,
+    "sha256": "a93b5e24011c75fc2fac60d01b82144f8378995daa25a3dc7ccc3dcc7e8dc888"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/files-and-data.json",
+    "bytes": 101827,
+    "sha256": "eb0692ad697b191ed32ea73e2ba08bd4243a93f4aa91766192ac3e2229c664ca"
+   }
+  },
+  {
+   "id": "SERIES-14",
+   "title": "Testing and Quality",
+   "slug": "testing-and-quality",
+   "status": "PLACED_LIVE",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__14__TESTING__AND__QUALITY.md",
+    "bytes": 14881,
+    "sha256": "e944817d6911ac568ce5f7af5e036abb413ca853c52c2177d8b13308a435f62d"
+   },
+   "page": {
+    "path": "steglearn-staging/series/testing-and-quality.html",
+    "bytes": 187961,
+    "sha256": "472f0ba918defe2c8e01c91f508692133234e08da232b3a33232f3dc87e71a81"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/testing-and-quality.json",
+    "bytes": 108770,
+    "sha256": "915b145ae13088552e9952caf848887a709cc3368bbc9f5a12fd6c3dbae3330e"
+   }
+  },
+  {
+   "id": "SERIES-15",
+   "title": "Algorithms and Big-O",
+   "slug": "algorithms-and-big-o",
+   "status": "PLACED_LIVE",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__15__ALGORITHMS__AND__BIG__O.md",
+    "bytes": 14040,
+    "sha256": "e8994196bc67b3d9b58b18bb9562d5c2e72a151d06f55e6204815d9e77a53376"
+   },
+   "page": {
+    "path": "steglearn-staging/series/algorithms-and-big-o.html",
+    "bytes": 174894,
+    "sha256": "873f2eaa8f73c9d00f52ec2227c36f0c877125365d12596a273e789623808814"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/algorithms-and-big-o.json",
+    "bytes": 100972,
+    "sha256": "b60b3e955af9df832cf242c037b6b2bc3d3113486ac3f457f40dbd4b7be5ce3e"
+   }
+  },
+  {
+   "id": "SERIES-16",
+   "title": "API Engineering and Databases",
+   "slug": "api-engineering-and-databases",
+   "status": "PLACED_LIVE",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__16__API__ENGINEERING__AND__DATABASES.md",
+    "bytes": 15398,
+    "sha256": "1e3b78af239222c37fc8f5a2674e1ae385e6e716b9fbbc471b228c8ef477835b"
+   },
+   "page": {
+    "path": "steglearn-staging/series/api-engineering-and-databases.html",
+    "bytes": 191194,
+    "sha256": "ec7d90f05d1b718d92ff4be421b024e8f1f0ff249749ce745b5877a3a7c2ba15"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/api-engineering-and-databases.json",
+    "bytes": 109907,
+    "sha256": "0fc2b5575bfc4145000ce911b1d3efd5d757db65c3ccdc7d130ea0283194d792"
+   }
+  },
+  {
+   "id": "SERIES-17",
+   "title": "Concurrency, Delivery, and Secure Coding",
+   "slug": "concurrency-delivery-secure-coding",
+   "status": "PLACED_LIVE",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__17__CONCURRENCY__DELIVERY__AND__SECURE__CODING.md",
+    "bytes": 16742,
+    "sha256": "1c2ed9dd73f912195c7da3bd88067624395dab18370808570bb2c97ad61b6a5e"
+   },
+   "page": {
+    "path": "steglearn-staging/series/concurrency-delivery-secure-coding.html",
+    "bytes": 207128,
+    "sha256": "a1b67412ff181d99974b7dd7f0c82b0ebb0065b709ebd9260543c0c8b0fa2c52"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/concurrency-delivery-secure-coding.json",
+    "bytes": 121076,
+    "sha256": "22022e825e0ec6b8f76b38b79e4d15869d48521c9f85c5900e617b86a596a583"
+   }
+  },
+  {
+   "id": "SERIES-18",
+   "title": "Algebra and Functions",
+   "slug": "algebra-and-functions",
+   "status": "PLACED_LIVE",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__18__ALGEBRA__AND__FUNCTIONS.md",
+    "bytes": 10291,
+    "sha256": "72d4bfc3772b06ff044df4987fd13fe30125163e72d5ec6d7fbfe1ebd3449c73"
+   },
+   "page": {
+    "path": "steglearn-staging/series/algebra-and-functions.html",
+    "bytes": 140663,
+    "sha256": "953dca60eaadccfb26ec2db84c5537df539507307fc86d23260187b6c50b565b"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/algebra-and-functions.json",
+    "bytes": 82095,
+    "sha256": "3484477a51dca8b56d64141b072932b569b26cba35cbfbe25ab5b54d5dbb8481"
+   }
+  },
+  {
+   "id": "SERIES-19",
+   "title": "Linear Algebra",
+   "slug": "linear-algebra",
+   "status": "PLACED_LIVE",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__19__LINEAR__ALGEBRA.md",
+    "bytes": 9206,
+    "sha256": "c2076451303dc901060523fa5a20088ae372d8c032ca0f519036b7da311e49f4"
+   },
+   "page": {
+    "path": "steglearn-staging/series/linear-algebra.html",
+    "bytes": 126172,
+    "sha256": "a7f31e64b3aeaea488f4d4b85c9b900e3b92c38dbec6bbe6ae8d40f681159e2c"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/linear-algebra.json",
+    "bytes": 73601,
+    "sha256": "923a828b6ab460d35bc9dda3f54287a6aadd3b672059efc392cecdf20909daaf"
+   }
+  },
+  {
+   "id": "SERIES-20",
+   "title": "Calculus and Gradients",
+   "slug": "calculus-and-gradients",
+   "status": "PLACED_LIVE",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__20__CALCULUS__AND__GRADIENTS.md",
+    "bytes": 9781,
+    "sha256": "34367cedc66eef471321902286adcdc3e9821c0a52c89349b44121dbb9a0fad3"
+   },
+   "page": {
+    "path": "steglearn-staging/series/calculus-and-gradients.html",
+    "bytes": 133948,
+    "sha256": "b45c6fb553c6c6402ef7543977f8ead2286c017a5bfa27f24b219d50dd42ebb2"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/calculus-and-gradients.json",
+    "bytes": 78128,
+    "sha256": "e73ffcbe14f21ed84fee98a912df132df30d02b1ad1baac7a33fc0506fd42661"
+   }
+  },
+  {
+   "id": "SERIES-21",
+   "title": "Probability and Bayes' Rule",
+   "slug": "probability-and-bayes",
+   "status": "PLACED_LIVE",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__21__PROBABILITY__AND__BAYES.md",
+    "bytes": 9561,
+    "sha256": "6af92f807d34b8a75b53e97a4473b7bb8776e006026f88b996277f7e10031b32"
+   },
+   "page": {
+    "path": "steglearn-staging/series/probability-and-bayes.html",
+    "bytes": 130590,
+    "sha256": "49f938506cf45c06bd46a905dbb7a9a6f9958cc6eeec6ad6002adbb03827f64e"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/probability-and-bayes.json",
+    "bytes": 76068,
+    "sha256": "b9efbdc31000acfcde27959681d0dd5343a8e5e761ed197642dd8bebc1335f6d"
+   }
+  },
+  {
+   "id": "SERIES-22",
+   "title": "Statistics: Means, Spread, and Tests",
+   "slug": "statistics-and-tests",
+   "status": "PLACED_LIVE",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__22__STATISTICS__AND__TESTS.md",
+    "bytes": 8990,
+    "sha256": "dcb919e1f3be7a39ce6cca3e7c53e9e9a642304109487ec46950191c7bb57f8a"
+   },
+   "page": {
+    "path": "steglearn-staging/series/statistics-and-tests.html",
+    "bytes": 122331,
+    "sha256": "4c74fe0ef31d434b7c37eab82f397dc7e5c6c6cb654c8ae8eb9aa8d960d894ea"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/statistics-and-tests.json",
+    "bytes": 71285,
+    "sha256": "67e8b65b15a964dbc1426630cdd155b4f5c6c6f2abae1677381a2d66536cea24"
+   }
+  },
+  {
+   "id": "SERIES-23",
+   "title": "Discrete Mathematics",
+   "slug": "discrete-mathematics",
+   "status": "PLACED_LIVE",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__23__DISCRETE__MATHEMATICS.md",
+    "bytes": 9355,
+    "sha256": "e0e3edbff6fed3342062c176e0e52d5348cdaab40fdc6e16ca05c758b8afcb8c"
+   },
+   "page": {
+    "path": "steglearn-staging/series/discrete-mathematics.html",
+    "bytes": 127695,
+    "sha256": "4a7529591ce5e99336033d1ce100ca8eaf71eb7d6ac8790dffe63b25b60975b0"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/discrete-mathematics.json",
+    "bytes": 74585,
+    "sha256": "f38a2ba1c1c1750e5abef10fddffa6733c215d92c3ceeb2461b73cd986e05fb4"
+   }
+  },
+  {
+   "id": "SERIES-24",
+   "title": "Arrays, Tables, and Plots",
+   "slug": "arrays-tables-and-plots",
+   "status": "PLACED_LIVE",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__24__ARRAYS__TABLES__AND__PLOTS.md",
+    "bytes": 9647,
+    "sha256": "86cefef6dd28c9ad1bf9f2b70933c3ebb9cc8bbdba7987ab52e496a2a81fd2cc"
+   },
+   "page": {
+    "path": "steglearn-staging/series/arrays-tables-and-plots.html",
+    "bytes": 131415,
+    "sha256": "cf70bed4716b761edd5c35c1df9047310a041ce692512368d949ff59e4426ed1"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/arrays-tables-and-plots.json",
+    "bytes": 76498,
+    "sha256": "3f82909fc98c1236fb89498ef64c4f62611e9c3b7c505f66e300d3e2f7fe3480"
+   }
+  },
+  {
+   "id": "SERIES-25",
+   "title": "The Data Lifecycle",
+   "slug": "the-data-lifecycle",
+   "status": "PLACED_LIVE",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__25__THE__DATA__LIFECYCLE.md",
+    "bytes": 10033,
+    "sha256": "fad98ddfb2233087a3c6d77485dd0b04b4f77ddcd826bbe9685695f09b368889"
+   },
+   "page": {
+    "path": "steglearn-staging/series/the-data-lifecycle.html",
+    "bytes": 139148,
+    "sha256": "331232590094af40f5b5257c295b0a0ff03fc24ddd777ff034ef697353b5b180"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/the-data-lifecycle.json",
+    "bytes": 81992,
+    "sha256": "e3769ea49576928d46a9f39a09d22fa193cf1c122157fe899a757c9ad9cc4684"
+   }
+  },
+  {
+   "id": "SERIES-26",
+   "title": "Classification and Decision Trees",
+   "slug": "classification-and-trees",
+   "status": "PLACED_LIVE",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__26__CLASSIFICATION__AND__TREES.md",
+    "bytes": 10398,
+    "sha256": "9ab43242faf37af77393a78d5eabfb58c6a080ed4a7368862d8b3bc04a2a9570"
+   },
+   "page": {
+    "path": "steglearn-staging/series/classification-and-trees.html",
+    "bytes": 143136,
+    "sha256": "e21c9eb5b096c489a27ed1e1a80132ddf175a84c9ef7afb3d7038ca60974f751"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/classification-and-trees.json",
+    "bytes": 83971,
+    "sha256": "5f23670814f29bafd83e8b089d29efcdaf93a2cb6cd964a0a4ab1c49aacf269c"
+   }
+  },
+  {
+   "id": "SERIES-27",
+   "title": "Forests and Boosting",
+   "slug": "forests-and-boosting",
+   "status": "PLACED_LIVE",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__27__FORESTS__AND__BOOSTING.md",
+    "bytes": 9131,
+    "sha256": "5de003ca7e52757d4107567611d56d816474054fb68f5275891066575659c083"
+   },
+   "page": {
+    "path": "steglearn-staging/series/forests-and-boosting.html",
+    "bytes": 127055,
+    "sha256": "d38f129ed13d9f5e9e3805eda8d3814ea9b196293ffc777fc08a88b165168542"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/forests-and-boosting.json",
+    "bytes": 75146,
+    "sha256": "ce54748ddf8a325e5900e330c672609c65cd60f8a89ef32b9639a30a32c446e0"
+   }
+  },
+  {
+   "id": "SERIES-28",
+   "title": "Unsupervised Learning",
+   "slug": "unsupervised-learning",
+   "status": "PLACED_LIVE",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__28__UNSUPERVISED__LEARNING.md",
+    "bytes": 10068,
+    "sha256": "60a1897a88573e5ce78ceccce474b27391baa70b49ac885c529c1cef14148c1e"
+   },
+   "page": {
+    "path": "steglearn-staging/series/unsupervised-learning.html",
+    "bytes": 137944,
+    "sha256": "ed24ee400bdca409c3e4a2e50b6b2a70f62018f72b66e2b3f1a6eb7f6b265ddc"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/unsupervised-learning.json",
+    "bytes": 80879,
+    "sha256": "488b92a22099a5b953b49cb42df019adeb4be91d178c3eb3e0d3f504f73d5450"
+   }
+  },
+  {
+   "id": "SERIES-29",
+   "title": "Evaluation in Full",
+   "slug": "evaluation-in-full",
+   "status": "PLACED_LIVE",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__29__EVALUATION__IN__FULL.md",
+    "bytes": 10123,
+    "sha256": "89d28563ba54ec9a602a8f18fee31c853fd4245edc52248010c414ccbaff5ccd"
+   },
+   "page": {
+    "path": "steglearn-staging/series/evaluation-in-full.html",
+    "bytes": 139536,
+    "sha256": "93b235f6767c98224a3995eed6d1eeaf9640e36a8044ce589369777e436d183d"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/evaluation-in-full.json",
+    "bytes": 81989,
+    "sha256": "2dab6ac23debb4145d7b31f9f34de1a9f628a0c1be5c390b06627a8ce7d45b0a"
+   }
+  },
+  {
+   "id": "SERIES-30",
+   "title": "Neural Network Basics",
+   "slug": "neural-network-basics",
+   "status": "PLACED_LIVE",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__30__NEURAL__NETWORK__BASICS.md",
+    "bytes": 9952,
+    "sha256": "dcc7836976abe0b52803ad96f4883e224d352721ff690562804ebec56cd5dfd2"
+   },
+   "page": {
+    "path": "steglearn-staging/series/neural-network-basics.html",
+    "bytes": 136153,
+    "sha256": "2abead7ebdc95f7a82de7a9a0b353c239fb2d49e8b1b9227021656e3ba3b9f18"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/neural-network-basics.json",
+    "bytes": 79779,
+    "sha256": "93d989e2c75c2fa1dc0508b2fcceeacc977687b8cccbb920589858ad8a346493"
+   }
+  },
+  {
+   "id": "SERIES-31",
+   "title": "Reproducibility",
+   "slug": "reproducibility",
+   "status": "PLACED_LIVE",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__31__REPRODUCIBILITY.md",
+    "bytes": 9584,
+    "sha256": "73db93911ae06dfcf39e5c94555d71930a2426d688e76b438769d265d461abb2"
+   },
+   "page": {
+    "path": "steglearn-staging/series/reproducibility.html",
+    "bytes": 133582,
+    "sha256": "e755cea374e34d43dfe45b0cacd707a721b0b361e034136e0786ca5b5b54e87b"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/reproducibility.json",
+    "bytes": 78946,
+    "sha256": "6298bdd3d39a6ccb9937c46d0d04b6f5199aa2017eb32c30de98a32bc889bf42"
+   }
+  },
+  {
+   "id": "SERIES-32",
+   "title": "Project 2: The Reproducible Risk Classifier",
+   "slug": "project-2-risk-classifier",
+   "status": "PLACED_LIVE",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__32__PROJECT__2__RISK__CLASSIFIER.md",
+    "bytes": 11079,
+    "sha256": "64cd439a8badc75f98c08b156075e56a5c567e8bf1b1a2dd504a109f95b2252f"
+   },
+   "page": {
+    "path": "steglearn-staging/series/project-2-risk-classifier.html",
+    "bytes": 152110,
+    "sha256": "9ccc7bf50f5d2094e55ae97c7c96e7b538d05b202ce3c695e52a20aaee2c4af2"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/project-2-risk-classifier.json",
+    "bytes": 89469,
+    "sha256": "34f9d83bb57b1e50169b9c6fe470d5132d32621c1cc42b379897cbe8145111d1"
+   }
+  },
+  {
+   "id": "SERIES-33",
+   "title": "Security Properties: The CIA Triad and Beyond",
+   "slug": "security-properties-cia",
+   "status": "STAGING_ONLY_NOT_PLACED",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__33__SECURITY__PROPERTIES.md",
+    "bytes": 9948,
+    "sha256": "590490ce77b1ea4638b1f6483b2198ff0261d4326633e615b8922716a3599459"
+   },
+   "page": {
+    "path": "steglearn-staging/series/security-properties-cia.html",
+    "bytes": 10432,
+    "sha256": "3c2b78e24653a8ba97d28621d5fc929c4d4a6d23e84b1ce7bf89ed4a7bdc3615"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/security-properties-cia.json",
+    "bytes": 10575,
+    "sha256": "670474ed2f30e72478667aa38698a28fd8ac17a99cf9e91871179ce2a979a68d"
+   }
+  },
+  {
+   "id": "SERIES-34",
+   "title": "Threat, Vulnerability, and Risk",
+   "slug": "threat-vulnerability-and-risk",
+   "status": "STAGING_ONLY_NOT_PLACED",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__34__THREAT__VULNERABILITY__AND__RISK.md",
+    "bytes": 9044,
+    "sha256": "336e38b667321f83c9c3ef2678b58f6f64637fa57c81d4e901d366e0c94ebaa9"
+   },
+   "page": {
+    "path": "steglearn-staging/series/threat-vulnerability-and-risk.html",
+    "bytes": 9466,
+    "sha256": "5883ab447d446d579c01ef78b2ab9d059dfbd5eda226968bed6e9ca00ab6cc62"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/threat-vulnerability-and-risk.json",
+    "bytes": 9660,
+    "sha256": "97b68bbad818423edb96c71a2d507dd79f8ef3e53aad80fc9dd94b3714d28763"
+   }
+  },
+  {
+   "id": "SERIES-35",
+   "title": "Authentication and Authorisation",
+   "slug": "authentication-and-authorisation",
+   "status": "STAGING_ONLY_NOT_PLACED",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__35__AUTHENTICATION__AND__AUTHORISATION.md",
+    "bytes": 10191,
+    "sha256": "c7f66dd76f3b02ec0ae6fe5260b4aad8be1adb5fc1c92089fdd2114b5d8c683e"
+   },
+   "page": {
+    "path": "steglearn-staging/series/authentication-and-authorisation.html",
+    "bytes": 10536,
+    "sha256": "6eeb5a4926f22ea879cb73e071f79f23721f60f9aca31700a760220ffe6b3a81"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/authentication-and-authorisation.json",
+    "bytes": 10713,
+    "sha256": "74963d949757d14c76a3b03f2d77382922a5b45ab3b8a27d814ee6aaad219ed2"
+   }
+  },
+  {
+   "id": "SERIES-36",
+   "title": "Cryptographic Basics",
+   "slug": "cryptographic-basics",
+   "status": "STAGING_ONLY_NOT_PLACED",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__36__CRYPTOGRAPHIC__BASICS.md",
+    "bytes": 10127,
+    "sha256": "fa1d8ec231c419be93125e41a4511ab4566e5beff32018192e998b285c8f4632"
+   },
+   "page": {
+    "path": "steglearn-staging/series/cryptographic-basics.html",
+    "bytes": 10488,
+    "sha256": "bf4edfa04ec00fed719d2831593b821a43bd4cb9774c0fb0609679ff95169eba"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/cryptographic-basics.json",
+    "bytes": 10633,
+    "sha256": "aff5e3b96555aab7bee42c69b1e56be310cfaa02813149a883aaf38b7356ee10"
+   }
+  },
+  {
+   "id": "SERIES-37",
+   "title": "Web Vulnerabilities I: Injection, Traversal, Deserialisation",
+   "slug": "web-vulnerabilities-input",
+   "status": "STAGING_ONLY_NOT_PLACED",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__37__WEB__VULNERABILITIES__INPUT.md",
+    "bytes": 9915,
+    "sha256": "baafc49da755533623cc7679bb318bf46ccd9ad9e6fb8ed4796b091c6d7dcf21"
+   },
+   "page": {
+    "path": "steglearn-staging/series/web-vulnerabilities-input.html",
+    "bytes": 10303,
+    "sha256": "23e03a254c9b408527b49b8efbf624098987fcc5d48d0b98381b673c51a00572"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/web-vulnerabilities-input.json",
+    "bytes": 10483,
+    "sha256": "335fee98a0b84a3b25cfe24eec8e817db395c7bbd3db3e5d148e856d306528e9"
+   }
+  },
+  {
+   "id": "SERIES-38",
+   "title": "Web Vulnerabilities II: Access Control, XSS, CSRF, SSRF",
+   "slug": "web-vulnerabilities-access",
+   "status": "STAGING_ONLY_NOT_PLACED",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__38__WEB__VULNERABILITIES__ACCESS.md",
+    "bytes": 9777,
+    "sha256": "aa90023a08c6a345321a9de960264731a7382418613e5dd4888cda114f569f37"
+   },
+   "page": {
+    "path": "steglearn-staging/series/web-vulnerabilities-access.html",
+    "bytes": 10266,
+    "sha256": "2637c51a10f7577214a24fd24778013560a48f23a79878344effd1c3f478ae4e"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/web-vulnerabilities-access.json",
+    "bytes": 10377,
+    "sha256": "1e455df029bbecb3b4b7b61f5c386852b29950189c48c75ab72fe47a360762ab"
+   }
+  },
+  {
+   "id": "SERIES-39",
+   "title": "Network Security",
+   "slug": "network-security",
+   "status": "STAGING_ONLY_NOT_PLACED",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__39__NETWORK__SECURITY.md",
+    "bytes": 9746,
+    "sha256": "696ba51450256beb3bb8b0ef0254853e6d3ae2e83e4a5b724bcaf2665ad99983"
+   },
+   "page": {
+    "path": "steglearn-staging/series/network-security.html",
+    "bytes": 10041,
+    "sha256": "c8778486cf452ff529a059c74fc46919fbbb81b3d31152a64dd33148eeed720d"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/network-security.json",
+    "bytes": 10197,
+    "sha256": "cd4acb3f20455de0be4889345ae0eefd3e186f8852b107997b039730c6967f10"
+   }
+  },
+  {
+   "id": "SERIES-40",
+   "title": "The Secure Development Lifecycle",
+   "slug": "secure-development-lifecycle",
+   "status": "STAGING_ONLY_NOT_PLACED",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__40__SECURE__DEVELOPMENT__LIFECYCLE.md",
+    "bytes": 9370,
+    "sha256": "1a9502fd3cf769ca22139b08a6f66a9d53c7b4080e68dedba564e327f7e0c4cf"
+   },
+   "page": {
+    "path": "steglearn-staging/series/secure-development-lifecycle.html",
+    "bytes": 9772,
+    "sha256": "24e5e294f2085c75dfe1bc60cbdc9edd87644f278e8fba527afc6e46d3e5f617"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/secure-development-lifecycle.json",
+    "bytes": 9930,
+    "sha256": "9183988b66b2a97e53547356bf37a35aa3370e0842936093622d09de8de01a39"
+   }
+  },
+  {
+   "id": "SERIES-41",
+   "title": "Frameworks I: NIST CSF 2.0 and the SSDF",
+   "slug": "frameworks-nist-csf-ssdf",
+   "status": "STAGING_ONLY_NOT_PLACED",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__41__FRAMEWORKS__NIST.md",
+    "bytes": 8781,
+    "sha256": "c86946ef9036eba1cf44cd3b12bc295a0ea21d30ab181f2d8446dcc98ebbf2a0"
+   },
+   "page": {
+    "path": "steglearn-staging/series/frameworks-nist-csf-ssdf.html",
+    "bytes": 9216,
+    "sha256": "29118dcdd93f5cc56ce25901479a333f42fbe06a331aeebafdbc12baf091d8ba"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/frameworks-nist-csf-ssdf.json",
+    "bytes": 9366,
+    "sha256": "7e2d7cf77237b00af8b2f33bae510fa8a6ff6a49c850434f16ed6ef107628e42"
+   }
+  },
+  {
+   "id": "SERIES-42",
+   "title": "Frameworks II: OWASP Top 10 and API Security Top 10",
+   "slug": "frameworks-owasp",
+   "status": "STAGING_ONLY_NOT_PLACED",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__42__FRAMEWORKS__OWASP.md",
+    "bytes": 8767,
+    "sha256": "c67c7f1dbfda7a2970debbac9990a761b12b6aa1beeab04fb1dbd54c18a2cbe6"
+   },
+   "page": {
+    "path": "steglearn-staging/series/frameworks-owasp.html",
+    "bytes": 9245,
+    "sha256": "563a010732a04201108f0c019c538a5e286c8b8e060c2c474e3495410f7c7279"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/frameworks-owasp.json",
+    "bytes": 9401,
+    "sha256": "173d03767fb6a74bfeea47fca3b72bdbccacd8690bc9ad9cc23e3c6ad4794205"
+   }
+  },
+  {
+   "id": "SERIES-43",
+   "title": "STRIDE Threat Modelling",
+   "slug": "stride-threat-modelling",
+   "status": "STAGING_ONLY_NOT_PLACED",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__43__STRIDE__THREAT__MODELLING.md",
+    "bytes": 9238,
+    "sha256": "d1d4b6b9eb45574775e709416d641553393b079fcd7b7e6bd15e4557fd1dd230"
+   },
+   "page": {
+    "path": "steglearn-staging/series/stride-threat-modelling.html",
+    "bytes": 9647,
+    "sha256": "b9e6827385d9d978db928061ded9aa7b4384d6f13dc51dbf17a66079f0dd447c"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/stride-threat-modelling.json",
+    "bytes": 9795,
+    "sha256": "9717b70859e14ecefdd9cf96b28432e3fc85aefa14414051152b6215367403ed"
+   }
+  },
+  {
+   "id": "SERIES-44",
+   "title": "Adversary Knowledge: MITRE ATT&CK, CVE and CVSS",
+   "slug": "attack-cve-cvss",
+   "status": "STAGING_ONLY_NOT_PLACED",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__44__ATTACK__CVE__CVSS.md",
+    "bytes": 9976,
+    "sha256": "03fb2c5923178695cd844202c9f252c2046a7c415b690f4be5b3fab7c6a6e90f"
+   },
+   "page": {
+    "path": "steglearn-staging/series/attack-cve-cvss.html",
+    "bytes": 10459,
+    "sha256": "8be9738f3ac164197ee5507e71ce9d94fcc3f8951468caf3f5c1e68f93450564"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/attack-cve-cvss.json",
+    "bytes": 10518,
+    "sha256": "4b9146e728b04ec2b03535412460ff8ab44b9f418cb3d62078921618f2a05556"
+   }
+  },
+  {
+   "id": "SERIES-45",
+   "title": "Project 3: Secure an Intentionally Vulnerable API",
+   "slug": "project-3-secure-the-api",
+   "status": "STAGING_ONLY_NOT_PLACED",
+   "manuscript": {
+    "path": "steglearn-staging/series/LESSON__45__PROJECT__3__SECURE__THE__API.md",
+    "bytes": 10933,
+    "sha256": "734411f546907ecdf50af3e9ff66d8e4af44307df99d8edf3968bb75bcbd2c3c"
+   },
+   "page": {
+    "path": "steglearn-staging/series/project-3-secure-the-api.html",
+    "bytes": 11266,
+    "sha256": "f9464ea36cd4289174a7b295a64b1b9899a061442d2ffadfa0634eeaf582ad4f"
+   },
+   "companion": {
+    "path": "steglearn-staging/series/project-3-secure-the-api.json",
+    "bytes": 11385,
+    "sha256": "999a0eb728f3acb2abec2d75ca98bd804ff2545d764668a359a6f92a9b2441a8"
+   }
+  },
+  {
+   "id": "ANCHOR-A1",
+   "title": "Fork and Rejoin",
+   "slug": "fork-and-rejoin",
+   "status": "STAGING_ONLY_NOT_PLACED",
+   "manuscript": {
+    "path": "steglearn-staging/anchor-lessons/LESSON__A1__FORK__AND__REJOIN.md",
+    "bytes": 9678,
+    "sha256": "c63f2aeb9809d311e8dbdf329a8f82480fc62222fac558d2124d7d7a830b0a9a"
+   },
+   "page": {
+    "path": "steglearn-staging/anchor-lessons/fork-and-rejoin.html",
+    "bytes": 10143,
+    "sha256": "5d0204fbede1f25a8ffa4337375df8667b2def0a9cd76238da518f55acedf1ac"
+   },
+   "companion": {
+    "path": "steglearn-staging/anchor-lessons/fork-and-rejoin.json",
+    "bytes": 10391,
+    "sha256": "016d2be4b51985b6bf03ce0a62cfe5381eec7b9cb2e29c93bd8d6606ccccb862"
+   }
+  },
+  {
+   "id": "ANCHOR-A2",
+   "title": "Keyed Segments",
+   "slug": "keyed-segments",
+   "status": "STAGING_ONLY_NOT_PLACED",
+   "manuscript": {
+    "path": "steglearn-staging/anchor-lessons/LESSON__A2__KEYED__SEGMENTS.md",
+    "bytes": 10150,
+    "sha256": "1462d0e16e95745580ad18167fb5cd67f34713f295c370ed52d2df9bce15207c"
+   },
+   "page": {
+    "path": "steglearn-staging/anchor-lessons/keyed-segments.html",
+    "bytes": 10556,
+    "sha256": "db44d08c114a56ed2fb55597988bbcabb1883736f51c8ddeec1d37a768bc5874"
+   },
+   "companion": {
+    "path": "steglearn-staging/anchor-lessons/keyed-segments.json",
+    "bytes": 10763,
+    "sha256": "b77460d5a108812df61c681ccc206e5533639a645701bb561419895386936d1b"
+   }
+  },
+  {
+   "id": "ANCHOR-A3",
+   "title": "Governed Rejoin",
+   "slug": "governed-rejoin",
+   "status": "STAGING_ONLY_NOT_PLACED",
+   "manuscript": {
+    "path": "steglearn-staging/anchor-lessons/LESSON__A3__GOVERNED__REJOIN.md",
+    "bytes": 10469,
+    "sha256": "9e780f1376561c3c90bd06c5883452a0b1c823985bd3900d34eebf4f6a6ae209"
+   },
+   "page": {
+    "path": "steglearn-staging/anchor-lessons/governed-rejoin.html",
+    "bytes": 10901,
+    "sha256": "374d5f3d1264adb29e23df206bb7395b080629a93a9dfa2b21580c62016b18cd"
+   },
+   "companion": {
+    "path": "steglearn-staging/anchor-lessons/governed-rejoin.json",
+    "bytes": 11059,
+    "sha256": "14a8d4711a15f6ee5f13c554d363af91b5bf33eb11ec58b46f15d7f8de36badf"
+   }
+  },
+  {
+   "id": "ANCHOR-A4",
+   "title": "Distributed Solving",
+   "slug": "distributed-solving",
+   "status": "STAGING_ONLY_NOT_PLACED",
+   "manuscript": {
+    "path": "steglearn-staging/anchor-lessons/LESSON__A4__DISTRIBUTED__SOLVING.md",
+    "bytes": 9994,
+    "sha256": "87838e8abf88e83f351057a696abed79750ecea1c64a1a1b31e9832e23229fd1"
+   },
+   "page": {
+    "path": "steglearn-staging/anchor-lessons/distributed-solving.html",
+    "bytes": 10464,
+    "sha256": "26e058b2d2195bba4ce8c33b0a404519c22a23df3dad812853b0a3b96794740e"
+   },
+   "companion": {
+    "path": "steglearn-staging/anchor-lessons/distributed-solving.json",
+    "bytes": 10686,
+    "sha256": "1a8f92e812597f4616f0860d5b4336bfbd8e4dba14a6b6ee0240e1e0cb6e6bbe"
+   }
+  },
+  {
+   "id": "ANCHOR-A5",
+   "title": "Custody Issuance and the Refusals Anchor",
+   "slug": "custody-issuance",
+   "status": "STAGING_ONLY_NOT_PLACED",
+   "manuscript": {
+    "path": "steglearn-staging/anchor-lessons/LESSON__A5__CUSTODY__ISSUANCE.md",
+    "bytes": 10428,
+    "sha256": "11ff84842733d72ca204c3f2d60a8e66975bc904a7f6f91d0eeb7055b4e8d152"
+   },
+   "page": {
+    "path": "steglearn-staging/anchor-lessons/custody-issuance.html",
+    "bytes": 10899,
+    "sha256": "65ee2902eebf979ee7bdc7b6720aff1d6adab0e6a10bf168eba66be9087ea9dd"
+   },
+   "companion": {
+    "path": "steglearn-staging/anchor-lessons/custody-issuance.json",
+    "bytes": 11108,
+    "sha256": "684b584670f9872a507828c649d76ff69c82f3419fb3696215a256d1583bc7b2"
+   }
+  },
+  {
+   "id": "ANCHOR-A6",
+   "title": "Nested Governed Forks",
+   "slug": "nested-governed-forks",
+   "status": "STAGING_ONLY_NOT_PLACED",
+   "manuscript": {
+    "path": "steglearn-staging/anchor-lessons/LESSON__A6__NESTED__GOVERNED__FORKS.md",
+    "bytes": 10616,
+    "sha256": "68cd5a0094bdf8c7673432a24c321832544e5e939fe7e4ebdce43b6b193a64d1"
+   },
+   "page": {
+    "path": "steglearn-staging/anchor-lessons/nested-governed-forks.html",
+    "bytes": 11071,
+    "sha256": "f856acf685ba5ab5b3574e2648b415a8e4ca0124ae719e80d086a3f26caa65e4"
+   },
+   "companion": {
+    "path": "steglearn-staging/anchor-lessons/nested-governed-forks.json",
+    "bytes": 11270,
+    "sha256": "21d483799b3ec9cf1743e93c38f92fd3a68b27d14bca238e69aac47ccf3642ef"
+   }
+  },
+  {
+   "id": "ANCHOR-A7",
+   "title": "What a Refusal May Carry",
+   "slug": "what-a-refusal-may-carry",
+   "status": "STAGING_ONLY_NOT_PLACED",
+   "manuscript": {
+    "path": "steglearn-staging/anchor-lessons/LESSON__A7__WHAT__A__REFUSAL__MAY__CARRY.md",
+    "bytes": 10987,
+    "sha256": "f55b2aff56f72d41d1632779a2537a9389834da0c38955e40c1aa65ebca08262"
+   },
+   "page": {
+    "path": "steglearn-staging/anchor-lessons/what-a-refusal-may-carry.html",
+    "bytes": 11399,
+    "sha256": "a7bb8e4779abd3a2d8b7dd6aa1ee50b449988a876de1d46dc55ff1e3af7559bb"
+   },
+   "companion": {
+    "path": "steglearn-staging/anchor-lessons/what-a-refusal-may-carry.json",
+    "bytes": 11631,
+    "sha256": "dcb664d98dee77850aa0d1d2a318d7f36632b3069233452af9d66f33f75da5a8"
+   }
+  },
+  {
+   "id": "ANCHOR-A8",
+   "title": "Package Composition Across Levels",
+   "slug": "package-composition",
+   "status": "STAGING_ONLY_NOT_PLACED",
+   "manuscript": {
+    "path": "steglearn-staging/anchor-lessons/LESSON__A8__PACKAGE__COMPOSITION.md",
+    "bytes": 13151,
+    "sha256": "a77cd779cd9b58b4ad51f44caad778dc180ecbd55dcc5341a37dd1867f0318b6"
+   },
+   "page": {
+    "path": "steglearn-staging/anchor-lessons/package-composition.html",
+    "bytes": 13607,
+    "sha256": "d8bec3b78fb3dd0011e0c952e46e0b4d67c877298843cfdd133560ae61cc228f"
+   },
+   "companion": {
+    "path": "steglearn-staging/anchor-lessons/package-composition.json",
+    "bytes": 13719,
+    "sha256": "3831ad5ae3d0feae0d2fbd9eea048f6d595d615d62e669bb6d7694825f5b3ad9"
+   }
+  },
+  {
+   "id": "DERIVATION-01",
+   "title": "One  State  Two  Transitions",
+   "slug": "one-state-two-transitions",
+   "status": "SOURCE_IN_STAGING_TREE",
+   "manuscript": {
+    "path": "steglearn-staging/derivations/DERIVATION__01__ONE__STATE__TWO__TRANSITIONS.md",
+    "bytes": 5336,
+    "sha256": "0fa42a0f29e2ae1919cc41aa332e977be5b3f579b4e902e60bf9f262a3569de4"
+   },
+   "page": {
+    "path": "steglearn-staging/derivations/one-state-two-transitions.html",
+    "bytes": 82979,
+    "sha256": "b4e010a596391c92d6f9e7ae401c8894b47a5b82e9f7a9511039dc56861fa595"
+   },
+   "companion": {
+    "path": "steglearn-staging/derivations/one-state-two-transitions.json",
+    "bytes": 47066,
+    "sha256": "c6b5a56e44cf85e3f63cfda240778e33c861de4ec2e4ff6ad56dffe0010d9b04"
+   }
+  },
+  {
+   "id": "DERIVATION-02",
+   "title": "The  Pair",
+   "slug": "the-pair",
+   "status": "SOURCE_IN_STAGING_TREE",
+   "manuscript": {
+    "path": "steglearn-staging/derivations/DERIVATION__02__THE__PAIR.md",
+    "bytes": 5268,
+    "sha256": "b45c9d1a96f865e809d5ea0dbfec9e48f0d73e937044eedbb14362f1834f3e33"
+   },
+   "page": {
+    "path": "steglearn-staging/derivations/the-pair.html",
+    "bytes": 80818,
+    "sha256": "befb0169152cc0d0dd4ed5282f158995402f5fd5918a9dcc325ca531ff4d32e5"
+   },
+   "companion": {
+    "path": "steglearn-staging/derivations/the-pair.json",
+    "bytes": 45822,
+    "sha256": "df3fbc0a25ccea5971ee7ead48d15a2e236aa234da162c9255140fbfd2dd63e1"
+   }
+  },
+  {
+   "id": "DERIVATION-03",
+   "title": "The  Third  State",
+   "slug": "the-third-state",
+   "status": "SOURCE_IN_STAGING_TREE",
+   "manuscript": {
+    "path": "steglearn-staging/derivations/DERIVATION__03__THE__THIRD__STATE.md",
+    "bytes": 4535,
+    "sha256": "e7bc41d4feb455ab1e5c0d798d1ae34a005b503db70de597954714570f1f3429"
+   },
+   "page": {
+    "path": "steglearn-staging/derivations/the-third-state.html",
+    "bytes": 70314,
+    "sha256": "eaf5bfef3a21e2d00f0a5cf9ceb9003f618b92efe9c046e4fd4fd164f52851ad"
+   },
+   "companion": {
+    "path": "steglearn-staging/derivations/the-third-state.json",
+    "bytes": 39919,
+    "sha256": "9590b7cd99b7b1eb09488a695aba40a93face07a297b034c67c032e2c3eca0b1"
+   }
+  },
+  {
+   "id": "DERIVATION-04",
+   "title": "The  Fourth  State  And  The  Determiner",
+   "slug": "the-fourth-state-and-the-determiner",
+   "status": "SOURCE_IN_STAGING_TREE",
+   "manuscript": {
+    "path": "steglearn-staging/derivations/DERIVATION__04__THE__FOURTH__STATE__AND__THE__DETERMINER.md",
+    "bytes": 5627,
+    "sha256": "e908c3b401096b151db97c699adbb9a2460acb56658d98cb6e7172ddbaa47ea8"
+   },
+   "page": {
+    "path": "steglearn-staging/derivations/the-fourth-state-and-the-determiner.html",
+    "bytes": 85945,
+    "sha256": "87813718a5e090ae4c5cd189739ba2c0dcb88978956a5da66b811a028db9da06"
+   },
+   "companion": {
+    "path": "steglearn-staging/derivations/the-fourth-state-and-the-determiner.json",
+    "bytes": 49109,
+    "sha256": "427cf978c24a5652da04f407e79530fe5354402f32ee482d8dcce4a964e733ed"
+   }
+  },
+  {
+   "id": "DERIVATION-05",
+   "title": "Intent",
+   "slug": "intent",
+   "status": "SOURCE_IN_STAGING_TREE",
+   "manuscript": {
+    "path": "steglearn-staging/derivations/DERIVATION__05__INTENT.md",
+    "bytes": 5982,
+    "sha256": "ba86af1937463f3f037c709af5eb626cf2e6d3303be235df2e66f83fe7f80d6d"
+   },
+   "page": {
+    "path": "steglearn-staging/derivations/intent.html",
+    "bytes": 91706,
+    "sha256": "155bbdd500ed2d31ec9f266da2a6a86374a555563213af7181980a3a7c62641d"
+   },
+   "companion": {
+    "path": "steglearn-staging/derivations/intent.json",
+    "bytes": 52483,
+    "sha256": "8ff3768e4a4005653aa46f7a7c2d80caab2c3cd51ba869e0165c4c0282526cd6"
+   }
+  },
+  {
+   "id": "DERIVATION-06",
+   "title": "The  Levels",
+   "slug": "the-levels",
+   "status": "SOURCE_IN_STAGING_TREE",
+   "manuscript": {
+    "path": "steglearn-staging/derivations/DERIVATION__06__THE__LEVELS.md",
+    "bytes": 4918,
+    "sha256": "d5afe77e0018a68b78a3bdcb686de1112c598c77345f7dee9e77f1c9e83b3d96"
+   },
+   "page": {
+    "path": "steglearn-staging/derivations/the-levels.html",
+    "bytes": 75389,
+    "sha256": "1f06a4be00fd38ea864f236baa152be7e84f7dbe3df40dad130b09c879ab2722"
+   },
+   "companion": {
+    "path": "steglearn-staging/derivations/the-levels.json",
+    "bytes": 42790,
+    "sha256": "33b03da924b9271cef655ce848507dc511021a8e8445c34914e348e02256da9c"
+   }
+  },
+  {
+   "id": "DERIVATION-07",
+   "title": "The  Center",
+   "slug": "the-center",
+   "status": "SOURCE_IN_STAGING_TREE",
+   "manuscript": {
+    "path": "steglearn-staging/derivations/DERIVATION__07__THE__CENTER.md",
+    "bytes": 5127,
+    "sha256": "d85161b45700abc9aca51b95d9df5985f552978dfc16a002badedacdbd7c0725"
+   },
+   "page": {
+    "path": "steglearn-staging/derivations/the-center.html",
+    "bytes": 78863,
+    "sha256": "fcd5930fc8b2407e6b4915d3849cf5c2b713ff1a78012c08efbcfceb7259b608"
+   },
+   "companion": {
+    "path": "steglearn-staging/derivations/the-center.json",
+    "bytes": 44550,
+    "sha256": "d0a6d61cacd3ca43e3f5ca9832df4f5ec2214e3901c0bcc897999ea0197e154e"
+   }
+  },
+  {
+   "id": "DERIVATION-08",
+   "title": "The  Table  And  The  Maths",
+   "slug": "the-table-and-the-maths",
+   "status": "SOURCE_IN_STAGING_TREE",
+   "manuscript": {
+    "path": "steglearn-staging/derivations/DERIVATION__08__THE__TABLE__AND__THE__MATHS.md",
+    "bytes": 7048,
+    "sha256": "add4b1efff9b6da613d596dfbc4ed8f0d2cd68ed3ba17997561d5e8334a71f0b"
+   },
+   "page": {
+    "path": "steglearn-staging/derivations/the-table-and-the-maths.html",
+    "bytes": 105357,
+    "sha256": "429b4e35591902555e8feba2e268779e6895fa3f1c2e143a913f1c66ab271139"
+   },
+   "companion": {
+    "path": "steglearn-staging/derivations/the-table-and-the-maths.json",
+    "bytes": 59812,
+    "sha256": "d70290a5be1922d2cb2cf34023ca128d4293abc2de07bd7d5b8e2c1fbca034a2"
+   }
+  }
+ ],
+ "standalone_root_pages": [
+  "anchor-canonical-form",
+  "anchor-departure",
+  "anchor-desk",
+  "anchor-service",
+  "api-key-bridge",
+  "artkv",
+  "assistant-at-work",
+  "chain-builder",
+  "chamber",
+  "content",
+  "crossing-anatomy",
+  "crossing-bench",
+  "determination-desk",
+  "development-structure",
+  "device",
+  "divergence-finder",
+  "eos-app-connect",
+  "eos-app-demo",
+  "eos-app",
+  "evidence-conjunct",
+  "external-pinning",
+  "first-installation",
+  "hash-check",
+  "index",
+  "inherited-offset",
+  "integration",
+  "kv-assistant-capability",
+  "kv-interface",
+  "labels",
+  "lane-engine",
+  "local-lane",
+  "membership",
+  "placement-refusal",
+  "projection",
+  "proof-surfaces",
+  "rail-changelog",
+  "rail-registration",
+  "ratings",
+  "replay-bench",
+  "reviewer",
+  "settlement",
+  "signing-bench",
+  "social",
+  "stale-head-fork",
+  "stegarchitecture",
+  "stegneuro-attribution",
+  "stegneuro-bench",
+  "stegneuro-classification",
+  "stegneuro-derivation",
+  "stegneuro-localization",
+  "stegneuro-noise-floor",
+  "stegneuro-observation",
+  "stegneuro-overlay",
+  "stegneuro-path",
+  "stegneuro",
+  "structural-proofs",
+  "the-language",
+  "torn-tail",
+  "two-orders",
+  "walking-key",
+  "workspace-capability",
+  "x402"
+ ],
+ "notes": [
+  "Series 01-32 marked PLACED_LIVE and 33-45 STAGING_ONLY_NOT_PLACED per the series bundle/placement reports on record 2026-12-17.",
+  "Anchor A1-A8 STAGING_ONLY_NOT_PLACED per record; placement held behind the governed-forms patent filing.",
+  "Staging-only lessons are named for Copilot per SDK issue #615 as STAGING_SOURCE_NOT_IN_GITHUB; no lesson content is altered by this catalog."
+ ]
+}

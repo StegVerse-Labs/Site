@@ -1,0 +1,196 @@
+{
+ "page": "stegneuro-observation",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "Observation and the Evidence Classes — StegLearn",
+   "mr": "Nirikshan ani Purava Varg — StegLearn",
+   "es": "La observación y las clases de evidencia — StegLearn",
+   "fr": "L'observation et les classes de preuves — StegLearn",
+   "it": "L'osservazione e le classi di prova — StegLearn",
+   "nl": "Observatie en de bewijsklassen — StegLearn",
+   "ja": "観測と証拠クラス — StegLearn"
+  },
+  {
+   "en": "Observation and the Evidence Classes",
+   "mr": "Nirikshan ani Purava Varg",
+   "es": "La observación y las clases de evidencia",
+   "fr": "L'observation et les classes de preuves",
+   "it": "L'osservazione e le classi di prova",
+   "nl": "Observatie en de bewijsklassen",
+   "ja": "観測と証拠クラス"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "An observation names its path, its segment, a graded signal, an evidence class, the replayable evidence references the grade stands on, an optional topology-artifact naming, and its time. The signal is one of three: STANDING, DEGRADED, or LOST. It is an integrity state of a segment, not an event in a history: the observation does not say something happened, it says the segment stands so, on this evidence, at this time.",
+   "mr": "Ek nirikshan tyacha path, tyacha segment, ek graded signal, ek purava varg, jya puravyavar grade ubha aahe tya replay karata yenyajogya purava references, ek paryayi topology-artifact che naav, ani tyachi vel sangte. Signal teen paiki ek asate: STANDING, DEGRADED, kinva LOST. Te ekhadya segment che integrity state aahe, itihasatil ghatana nahi: nirikshan kahi ghadle ase sangat nahi, te sangat ki segment, ya puravyavar, ya veli, tasa ubha aahe.",
+   "es": "Una observación nombra su ruta, su segmento, una señal graduada, una clase de evidencia, las referencias de evidencia reproducibles sobre las que se apoya la calificación, una denominación opcional de artefacto de topología y su momento. La señal es una de tres: STANDING, DEGRADED o LOST. Es un estado de integridad de un segmento, no un evento en una historia: la observación no dice que algo sucedió, dice que el segmento se encuentra así, sobre esta evidencia, en este momento.",
+   "fr": "Une observation nomme son chemin, son segment, un signal gradué, une classe de preuves, les références de preuves rejouables sur lesquelles repose la note, une dénomination facultative d'artefact de topologie, et son heure. Le signal est l'un de ces trois : STANDING, DEGRADED ou LOST. C'est un état d'intégrité d'un segment, et non un événement dans un historique : l'observation ne dit pas que quelque chose s'est produit, elle dit que le segment se tient ainsi, sur cette preuve, à ce moment.",
+   "it": "Un'osservazione nomina il suo percorso, il suo segmento, un segnale graduato, una classe di prova, i riferimenti di prova riproducibili su cui si basa il giudizio, una denominazione facoltativa di artefatto di topologia e il suo momento. Il segnale è uno di tre: STANDING, DEGRADED o LOST. È uno stato di integrità di un segmento, non un evento in una storia: l'osservazione non dice che qualcosa è accaduto, dice che il segmento sta così, su questa prova, in questo momento.",
+   "nl": "Een observatie benoemt haar pad, haar segment, een gegradeerd signaal, een bewijsklasse, de herspeelbare bewijsreferenties waarop het oordeel staat, een optionele benaming als topologie-artefact, en haar tijd. Het signaal is een van drie: STANDING, DEGRADED of LOST. Het is een integriteitstoestand van een segment, geen gebeurtenis in een geschiedenis: de observatie zegt niet dat er iets is gebeurd, zij zegt dat het segment zo staat, op dit bewijs, op dit moment.",
+   "ja": "観測は、その経路、そのセグメント、等級付けされた信号、証拠クラス、その等級が立つ再現可能な証拠参照、任意のトポロジーアーティファクトの命名、およびその時刻を名指します。信号は STANDING、DEGRADED、LOST の3つのうちの1つです。それはセグメントの完全性の状態であり、履歴の中の出来事ではありません。観測は何かが起きたとは言わず、この証拠に基づいて、この時刻に、セグメントがそのように立っていると言います。"
+  },
+  {
+   "en": "The grammar is enforced at recording. An observation missing a required field, its identifier, its path, its segment, its signal, its evidence class, is refused, and the refusal is receipted with the same standing as an acceptance. Recording is idempotent by observation identifier: a second recording of the same observation is refused as already in the corpus, so the record cannot be inflated by repetition. What the corpus holds is what was admitted, once each, under the grammar.",
+   "mr": "Grammar recording chya veli lagoo hote. Jya nirikshanat aavashyak field, tyacha identifier, tyacha path, tyacha segment, tyacha signal, tyacha purava varg nasel, te nakarle jate, ani nakar tyach standing ne pavati karun deela jato jya standing ne swikar deela jato. Recording he observation identifier ne idempotent aahe: toch nirikshan dusryanda record karne he aadhich corpus madhe aahe mhanun nakarle jate, mhanun punaravrutti ne record vadhavta yet nahi. Corpus madhe je aahe tech aahe je swikarle gele, pratyek ekdach, grammar khali.",
+   "es": "La gramática se aplica en el momento del registro. Una observación a la que le falte un campo requerido, su identificador, su ruta, su segmento, su señal o su clase de evidencia es rechazada, y el rechazo se reciba con la misma categoría que una aceptación. El registro es idempotente por identificador de observación: un segundo registro de la misma observación se rechaza por estar ya en el corpus, de modo que el registro no puede inflarse por repetición. Lo que el corpus contiene es lo que fue admitido, una sola vez cada cosa, bajo la gramática.",
+   "fr": "La grammaire est appliquée au moment de l'enregistrement. Une observation à laquelle il manque un champ requis, son identifiant, son chemin, son segment, son signal ou sa classe de preuves est refusée, et le refus est reçu avec le même statut qu'une acceptation. L'enregistrement est idempotent par identifiant d'observation : un second enregistrement de la même observation est refusé comme déjà présent dans le corpus, de sorte que le registre ne peut pas être gonflé par répétition. Ce que le corpus contient, c'est ce qui a été admis, une fois chacun, sous la grammaire.",
+   "it": "La grammatica è applicata al momento della registrazione. Un'osservazione priva di un campo richiesto, del suo identificatore, del suo percorso, del suo segmento, del suo segnale o della sua classe di prova viene rifiutata, e il rifiuto è ricevuto con la stessa posizione di un'accettazione. La registrazione è idempotente per identificatore di osservazione: una seconda registrazione della stessa osservazione viene rifiutata perché già nel corpus, così il registro non può essere gonfiato dalla ripetizione. Ciò che il corpus contiene è ciò che è stato ammesso, una volta ciascuno, sotto la grammatica.",
+   "nl": "De grammatica wordt bij het vastleggen afgedwongen. Een observatie die een vereist veld, haar identificator, haar pad, haar segment, haar signaal of haar bewijsklasse mist, wordt geweigerd, en de weigering wordt met dezelfde status ontvangen als een aanvaarding. Vastleggen is idempotent per observatie-identificator: een tweede vastlegging van dezelfde observatie wordt geweigerd als reeds in het corpus, zodat het record niet door herhaling kan worden opgeblazen. Wat het corpus bevat, is wat is toegelaten, elk eenmaal, onder de grammatica.",
+   "ja": "文法は記録時に強制されます。必須フィールド、その識別子、その経路、そのセグメント、その信号、その証拠クラスを欠く観測は拒否され、その拒否は受諾と同じ地位で領収されます。記録は観測識別子によって冪等です。同じ観測の2回目の記録は、すでにコーパスにあるとして拒否されるため、記録を繰り返しで膨らませることはできません。コーパスが保持するのは、文法の下で、それぞれ一度だけ、認められたものだけです。"
+  },
+  {
+   "en": "The evidence classes",
+   "mr": "Purava varg",
+   "es": "Las clases de evidencia",
+   "fr": "Les classes de preuves",
+   "it": "Le classi di prova",
+   "nl": "De bewijsklassen",
+   "ja": "証拠クラス"
+  },
+  {
+   "en": "Evidence classes rank, strongest first: REPLAY, then RECEIPT_PAIR, then CLOSE_RECORD, then PROBE. A replay is the segment's own record recomputed: the strongest thing the ecosystem can say about anything. A receipt pair is two independent derivations of one crossing agreeing on its identity. A close record is a participant's receipted account of its own work. A probe is a single look from outside, the weakest evidence there is, and the only class that can be manufactured entirely by the way the looking was done.",
+   "mr": "Purava varg kramane, sarvat majboot aadhhi: REPLAY, mag RECEIPT_PAIR, mag CLOSE_RECORD, mag PROBE. Replay mhanje segment chya swatachya record chi punha ganana: ecosystem konatyahi goshtibaddal sangu shakate tyaatli sarvat majboot gosht. Receipt pair mhanje ekach crossing chi done swatantra derivations tyachya identity var sahmat asane. Close record mhanje sahbhagine swatachya kamacha deelela pavati asalela hishob. Probe mhanje baherun ekach vela baghane, astitvat asalela sarvat kamkuvat purava, ani ekmev varg jo purnapane baghanyachi paddhat jashe kele gele tyamule banavta yeto.",
+   "es": "Las clases de evidencia se ordenan, la más fuerte primero: REPLAY, luego RECEIPT_PAIR, luego CLOSE_RECORD, luego PROBE. Una reproducción es el propio registro del segmento recalculado: lo más fuerte que el ecosistema puede decir sobre cualquier cosa. Un par de recibos son dos derivaciones independientes de un mismo cruce que coinciden en su identidad. Un registro de cierre es el relato recibido de un participante sobre su propio trabajo. Una sonda es una sola mirada desde fuera, la evidencia más débil que existe, y la única clase que puede fabricarse enteramente por la forma en que se hizo la mirada.",
+   "fr": "Les classes de preuves se classent, la plus forte d'abord : REPLAY, puis RECEIPT_PAIR, puis CLOSE_RECORD, puis PROBE. Une relecture est le propre registre du segment recalculé : la chose la plus forte que l'écosystème puisse dire sur quoi que ce soit. Une paire de reçus, ce sont deux dérivations indépendantes d'un même croisement qui s'accordent sur son identité. Un registre de clôture est le compte rendu reçu d'un participant sur son propre travail. Une sonde est un seul regard depuis l'extérieur, la preuve la plus faible qui existe, et la seule classe qui peut être entièrement fabriquée par la manière dont le regard a été porté.",
+   "it": "Le classi di prova si ordinano, la più forte per prima: REPLAY, poi RECEIPT_PAIR, poi CLOSE_RECORD, poi PROBE. Una riproduzione è il registro stesso del segmento ricalcolato: la cosa più forte che l'ecosistema possa dire su qualsiasi cosa. Una coppia di ricevute sono due derivazioni indipendenti di uno stesso attraversamento che concordano sulla sua identità. Un registro di chiusura è il resoconto ricevuto di un partecipante sul proprio lavoro. Una sonda è un singolo sguardo dall'esterno, la prova più debole che esista, e l'unica classe che può essere fabbricata interamente dal modo in cui lo sguardo è stato compiuto.",
+   "nl": "Bewijsklassen rangschikken, sterkste eerst: REPLAY, dan RECEIPT_PAIR, dan CLOSE_RECORD, dan PROBE. Een herspeling is het eigen record van het segment, opnieuw berekend: het sterkste dat het ecosysteem over iets kan zeggen. Een ontvangstpaar is twee onafhankelijke afleidingen van één kruising die het eens zijn over haar identiteit. Een afsluitrecord is het ontvangen verslag van een deelnemer over zijn eigen werk. Een probe is één enkele blik van buitenaf, het zwakste bewijs dat er is, en de enige klasse die volledig kan worden vervaardigd door de manier waarop er is gekeken.",
+   "ja": "証拠クラスは強い順にランク付けされます。REPLAY、次に RECEIPT_PAIR、次に CLOSE_RECORD、次に PROBE です。リプレイはセグメント自体の記録を再計算したもので、エコシステムが何についても言える最も強いものです。領収書のペアは、1つの交差について、その同一性で一致する2つの独立した導出です。クローズ記録は、参加者が自身の作業について領収した説明です。プローブは外部からの1回だけの観察であり、存在する最も弱い証拠であり、観察の行われ方そのものによって完全に作り出すことができる唯一のクラスです。"
+  },
+  {
+   "en": "Precedence is the rule that keeps the classes honest. A weaker class never overrides a stronger class's grade of the same segment. Within the strongest class present, the worst signal shown governs: a loss the strongest evidence records is not erased by a standing reading beside it. Both halves matter. The first half stops a probe from outvoting a replay. The second half stops a cheerful reading from outvoting a recorded loss at the same strength.",
+   "mr": "Precedence ha niyam aahe jo vargana pramanik thevto. Kamkuvat varg toch segment chya majboot vargachya grade la kadhihi override karat nahi. Upasthit asalelya sarvat majboot vargachya aat, dislela sarvat white signal niyantran thevto: sarvat majboot puravyane record keleli loss, tyachya shejari asalelya standing reading ne pusun takli jat nahi. Donhi ardhe mahatvache aahet. Pahila ardha probe la replay la mat denyapasun thambavto. Dusra ardha tyach takdichya record kelelya loss la anandi reading ne mat denyapasun thambavto.",
+   "es": "La precedencia es la regla que mantiene honestas a las clases. Una clase más débil nunca anula la calificación de un mismo segmento hecha por una clase más fuerte. Dentro de la clase más fuerte presente, gobierna la peor señal mostrada: una pérdida que registra la evidencia más fuerte no se borra por una lectura de standing junto a ella. Ambas mitades importan. La primera mitad impide que una sonda supere en votos a una reproducción. La segunda mitad impide que una lectura alegre supere en votos a una pérdida registrada con la misma fuerza.",
+   "fr": "La préséance est la règle qui garde les classes honnêtes. Une classe plus faible ne l'emporte jamais sur la note du même segment donnée par une classe plus forte. Au sein de la classe la plus forte présente, c'est le pire signal montré qui gouverne : une perte que la preuve la plus forte enregistre n'est pas effacée par une lecture standing à côté d'elle. Les deux moitiés comptent. La première moitié empêche une sonde de l'emporter sur une relecture. La seconde moitié empêche une lecture joyeuse de l'emporter sur une perte enregistrée à la même force.",
+   "it": "La precedenza è la regola che mantiene oneste le classi. Una classe più debole non prevale mai sul giudizio dello stesso segmento dato da una classe più forte. All'interno della classe più forte presente, governa il peggior segnale mostrato: una perdita registrata dalla prova più forte non è cancellata da una lettura standing accanto ad essa. Entrambe le metà contano. La prima metà impedisce a una sonda di superare una riproduzione. La seconda metà impedisce a una lettura allegra di superare una perdita registrata alla stessa forza.",
+   "nl": "Voorrang is de regel die de klassen eerlijk houdt. Een zwakkere klasse overschrijft nooit het oordeel van een sterkere klasse over hetzelfde segment. Binnen de sterkste aanwezige klasse regeert het slechtste getoonde signaal: een verlies dat het sterkste bewijs vastlegt, wordt niet uitgewist door een standing-lezing ernaast. Beide helften doen ertoe. De eerste helft voorkomt dat een probe een herspeling overstemd. De tweede helft voorkomt dat een vrolijke lezing een vastgelegd verlies van dezelfde sterkte overstemd.",
+   "ja": "優先順位は、クラスを正直に保つ規則です。より弱いクラスが、同じセグメントに対するより強いクラスの等級を覆すことは決してありません。存在する最も強いクラスの中では、示された最も悪い信号が支配します。最も強い証拠が記録した損失は、その隣にあるスタンディングの読み取りによって消されることはありません。両方の半分が重要です。前半はプローブがリプレイに票で勝つことを止めます。後半は、陽気な読み取りが同じ強さで記録された損失に票で勝つことを止めます。"
+  },
+  {
+   "en": "The standing specimen",
+   "mr": "Ubha namuna",
+   "es": "El espécimen vigente",
+   "fr": "Le spécimen en vigueur",
+   "it": "L'esemplare vigente",
+   "nl": "Het staande specimen",
+   "ja": "現行の標本"
+  },
+  {
+   "en": "The fleet's watchdog record is the precedence rule exercised in production. Demand-instantiated services exist when called and dismiss themselves when idle, so a wall-clock probe can catch an empty chair and report a death that never happened. The corpus carries both halves of one such case:",
+   "mr": "Fleet cha watchdog record ha production madhe vaparlela precedence niyam aahe. Demand var tayar honarya seva jevha bolavlya jatat tevha astitvat astat ani rikamya asatana swatahla dismiss kartat, mhanun wall-clock probe ek rikami khurchi pakdu shakto ani kadhihi na ghadlela mrutyu report karu shakto. Corpus madhe asha ekach case che donhi ardhe aahet:",
+   "es": "El registro del watchdog de la flota es la regla de precedencia ejercida en producción. Los servicios instanciados por demanda existen cuando se les llama y se descartan a sí mismos cuando están inactivos, de modo que una sonda de reloj de pared puede atrapar una silla vacía e informar de una muerte que nunca ocurrió. El corpus lleva ambas mitades de uno de esos casos:",
+   "fr": "Le registre du watchdog de la flotte est la règle de préséance exercée en production. Les services instanciés à la demande existent lorsqu'on les appelle et se congédient eux-mêmes lorsqu'ils sont inactifs, de sorte qu'une sonde à horloge murale peut surprendre une chaise vide et signaler une mort qui n'a jamais eu lieu. Le corpus porte les deux moitiés d'un tel cas :",
+   "it": "Il registro del watchdog della flotta è la regola di precedenza esercitata in produzione. I servizi istanziati su domanda esistono quando vengono chiamati e si congedano da soli quando sono inattivi, così una sonda a orologio può cogliere una sedia vuota e segnalare una morte mai avvenuta. Il corpus porta entrambe le metà di un tale caso:",
+   "nl": "Het watchdog-record van de vloot is de voorrangsregel in productie uitgeoefend. Op aanvraag geïnstantieerde diensten bestaan wanneer ze worden aangeroepen en ontslaan zichzelf wanneer ze inactief zijn, zodat een wandklok-probe een lege stoel kan betrappen en een dood kan melden die nooit heeft plaatsgevonden. Het corpus draagt beide helften van één zo'n geval:",
+   "ja": "フリートのウォッチドッグ記録は、本番環境で実行された優先順位規則です。需要に応じてインスタンス化されるサービスは、呼ばれたときに存在し、アイドル状態のときは自らを解散するため、ウォールクロックのプローブは空の椅子を捉え、決して起きなかった死を報告することがあります。コーパスには、そのような事例の両半分が収められています。"
+  },
+  {
+   "en": "watchdog-8374-replay | the endpoint segment | LOST | PROBE | residency_race live-endpoint-replay | the endpoint segment | STANDING | REPLAY",
+   "mr": "watchdog-8374-replay | the endpoint segment | LOST | PROBE | residency_race live-endpoint-replay | the endpoint segment | STANDING | REPLAY",
+   "es": "watchdog-8374-replay | the endpoint segment | LOST | PROBE | residency_race live-endpoint-replay | the endpoint segment | STANDING | REPLAY",
+   "fr": "watchdog-8374-replay | the endpoint segment | LOST | PROBE | residency_race live-endpoint-replay | the endpoint segment | STANDING | REPLAY",
+   "it": "watchdog-8374-replay | the endpoint segment | LOST | PROBE | residency_race live-endpoint-replay | the endpoint segment | STANDING | REPLAY",
+   "nl": "watchdog-8374-replay | the endpoint segment | LOST | PROBE | residency_race live-endpoint-replay | the endpoint segment | STANDING | REPLAY",
+   "ja": "watchdog-8374-replay | the endpoint segment | LOST | PROBE | residency_race live-endpoint-replay | the endpoint segment | STANDING | REPLAY"
+  },
+  {
+   "en": "The probe said the endpoint was lost. The endpoint's own chain replayed MATCH. Under precedence the segment derives STANDING, graded by the replay, and the probe's report is itself classified as an artifact of the watching pattern. Neither observation is deleted. The record keeps the false alarm and its correction side by side, which is what lets the next reader trust the correction.",
+   "mr": "Probe ne sangitle ki endpoint haravla hota. Endpoint chya swatachya chain ne MATCH replay kele. Precedence khali segment STANDING derive hote, replay ne graded, ani probe cha report swatahala watching pattern cha artifact mhanun classify keela jato. Kontehi nirikshan delete kele jat nahi. Record khota alarm ani tyachi durusti shejari shejari thevto, hech pudhchya vachkala durustivar vishwas thevayala lavte.",
+   "es": "La sonda dijo que el endpoint se había perdido. La propia cadena del endpoint reprodujo MATCH. Bajo la precedencia, el segmento deriva STANDING, graduado por la reproducción, y el informe de la sonda se clasifica a su vez como un artefacto del patrón de observación. Ninguna observación se elimina. El registro mantiene la falsa alarma y su corrección una junto a la otra, que es lo que permite al siguiente lector confiar en la corrección.",
+   "fr": "La sonde a dit que le point de terminaison était perdu. La propre chaîne du point de terminaison a rejoué MATCH. Sous la préséance, le segment dérive STANDING, gradué par la relecture, et le rapport de la sonde est lui-même classé comme un artefact du schéma d'observation. Aucune observation n'est supprimée. Le registre garde la fausse alerte et sa correction côte à côte, ce qui permet au lecteur suivant de faire confiance à la correction.",
+   "it": "La sonda ha detto che l'endpoint era perduto. La catena stessa dell'endpoint ha riprodotto MATCH. Sotto la precedenza, il segmento deriva STANDING, graduato dalla riproduzione, e il rapporto della sonda è esso stesso classificato come un artefatto del modello di osservazione. Nessuna osservazione viene eliminata. Il registro mantiene il falso allarme e la sua correzione fianco a fianco, che è ciò che permette al lettore successivo di fidarsi della correzione.",
+   "nl": "De probe zei dat het endpoint verloren was. De eigen keten van het endpoint herspeelde MATCH. Onder voorrang deriveert het segment STANDING, gegradeerd door de herspeling, en het rapport van de probe wordt zelf geclassificeerd als een artefact van het kijkpatroon. Geen van beide observaties wordt verwijderd. Het record houdt het valse alarm en zijn correctie naast elkaar, en dat is wat de volgende lezer de correctie laat vertrouwen.",
+   "ja": "プローブはエンドポイントが失われたと言いました。エンドポイント自体のチェーンは MATCH をリプレイしました。優先順位の下では、セグメントは STANDING を導出し、リプレイによって等級付けされ、プローブの報告自体は観察パターンのアーティファクトとして分類されます。どちらの観測も削除されません。記録は誤報とその訂正を並べて保持し、それが次の読者に訂正を信頼させるものです。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "Grade a claim you have seen a tool make about your own systems, an uptime check, a monitoring dashboard, a single failed load, by its evidence class. Then ask what the strongest class present actually says. If the only evidence is a probe, the honest grade of the segment is the probe's grade held lightly, and the honest next act is to get the segment's own record to speak. The exercise is the demotion: most alarms in traditional operations are PROBE evidence wearing REPLAY clothing.",
+   "mr": "Tumhi tumchya swatachya systems baddal ekhadya tool la kartana pahilelya dav्याला, ek uptime check, ek monitoring dashboard, ekach failed load, tyachya purava vargane grade kara. Mag vichaara ki upasthit asalela sarvat majboot varg kharokhar kay sangto. Jar ekmev purava probe asel, tar segment cha pramanik grade ha probe cha grade halakya pane dharlela aahe, ani pramanik pudhchi kruti mhanje segment chya swatachya record la bolayla lavne. Ha vyayam mhanje demotion aahe: paramparik operations madhil bahutek alarms he REPLAY che kapde ghatlele PROBE purave astat.",
+   "es": "Gradúa, por su clase de evidencia, una afirmación que hayas visto hacer a una herramienta sobre tus propios sistemas, una comprobación de disponibilidad, un panel de monitorización, una sola carga fallida. Luego pregunta qué dice en realidad la clase más fuerte presente. Si la única evidencia es una sonda, la calificación honesta del segmento es la calificación de la sonda sostenida con ligereza, y el siguiente acto honesto es hacer que hable el propio registro del segmento. El ejercicio es la degradación: la mayoría de las alarmas en las operaciones tradicionales son evidencia PROBE con ropa de REPLAY.",
+   "fr": "Graduez, par sa classe de preuves, une affirmation que vous avez vu un outil faire sur vos propres systèmes, un contrôle de disponibilité, un tableau de bord de surveillance, un seul chargement échoué. Puis demandez ce que dit réellement la classe la plus forte présente. Si la seule preuve est une sonde, la note honnête du segment est la note de la sonde tenue légèrement, et le prochain acte honnête est de faire parler le propre registre du segment. L'exercice est la rétrogradation : la plupart des alarmes dans les opérations traditionnelles sont des preuves PROBE portant des vêtements de REPLAY.",
+   "it": "Gradua, per la sua classe di prova, un'affermazione che hai visto uno strumento fare sui tuoi sistemi, un controllo di disponibilità, una dashboard di monitoraggio, un singolo caricamento fallito. Poi chiedi cosa dice davvero la classe più forte presente. Se l'unica prova è una sonda, il giudizio onesto del segmento è il giudizio della sonda tenuto con leggerezza, e il prossimo atto onesto è far parlare il registro stesso del segmento. L'esercizio è la retrocessione: la maggior parte degli allarmi nelle operazioni tradizionali è prova PROBE che indossa abiti da REPLAY.",
+   "nl": "Gradeer, naar haar bewijsklasse, een bewering die je een tool hebt zien maken over je eigen systemen, een uptime-controle, een monitoringdashboard, één mislukte lading. Vraag dan wat de sterkste aanwezige klasse werkelijk zegt. Als het enige bewijs een probe is, is het eerlijke oordeel over het segment het oordeel van de probe, licht vastgehouden, en is de eerlijke volgende handeling het eigen record van het segment te laten spreken. De oefening is de degradatie: de meeste alarmen in traditionele operaties zijn PROBE-bewijs in REPLAY-kleding.",
+   "ja": "自分のシステムについてツールが行うのを見た主張を、その証拠クラスによって等級付けしてください。稼働時間チェック、監視ダッシュボード、1回の読み込み失敗などです。次に、存在する最も強いクラスが実際に何を言っているかを尋ねてください。唯一の証拠がプローブである場合、セグメントの正直な等級はプローブの等級を軽く保持したものであり、正直な次の行為はセグメント自体の記録に語らせることです。この演習は降格です。従来の運用におけるほとんどのアラームは、REPLAY の服を着た PROBE 証拠です。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "The pair at this integration is the observation and its evidence references. The grade travels with the refs it stands on, a chain anchor, a comment identifier, a failed predicate from a lane's close, so the grade can be re-derived by anyone holding the record. An observation whose evidence cannot be replayed is a claim, and the grammar treats it as one.",
+   "mr": "Ya integration var jodi mhanje nirikshan ani tyache purava references. Grade jya refs var ubha aahe tyanchyasobat pravas karto, ek chain anchor, ek comment identifier, ek lane chya close madhun aalela failed predicate, mhanun record dharanara konihi grade punha derive karu shakto. Jyacha purava replay karata yet nahi ase nirikshan ha ek daava aahe, ani grammar tyala tasech vagavte.",
+   "es": "El par en esta integración es la observación y sus referencias de evidencia. La calificación viaja con las referencias sobre las que se apoya, un ancla de cadena, un identificador de comentario, un predicado fallido del cierre de una vía, de modo que la calificación puede volver a derivarse por cualquiera que tenga el registro. Una observación cuya evidencia no puede reproducirse es una afirmación, y la gramática la trata como tal.",
+   "fr": "La paire à cette intégration est l'observation et ses références de preuves. La note voyage avec les références sur lesquelles elle repose, une ancre de chaîne, un identifiant de commentaire, un prédicat échoué issu de la clôture d'une voie, de sorte que la note peut être re-dérivée par quiconque détient le registre. Une observation dont la preuve ne peut pas être rejouée est une affirmation, et la grammaire la traite comme telle.",
+   "it": "La coppia in questa integrazione è l'osservazione e i suoi riferimenti di prova. Il giudizio viaggia con i riferimenti su cui si basa, un'ancora di catena, un identificatore di commento, un predicato fallito dalla chiusura di una corsia, così il giudizio può essere ri-derivato da chiunque detenga il registro. Un'osservazione la cui prova non può essere riprodotta è un'affermazione, e la grammatica la tratta come tale.",
+   "nl": "Het paar bij deze integratie is de observatie en haar bewijsreferenties. Het oordeel reist mee met de referenties waarop het staat, een ketenanker, een commentaar-identificator, een mislukt predicaat uit de afsluiting van een baan, zodat het oordeel opnieuw kan worden afgeleid door iedereen die het record bezit. Een observatie waarvan het bewijs niet kan worden herspeeld, is een bewering, en de grammatica behandelt haar als zodanig.",
+   "ja": "この統合におけるペアは、観測とその証拠参照です。等級は、それが立つ参照、チェーンアンカー、コメント識別子、レーンのクローズからの失敗した述語とともに移動するため、記録を保持する誰もが等級を再導出できます。その証拠をリプレイできない観測は主張であり、文法はそれを主張として扱います。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: signal grades can be admitted under a grammar, ranked by the strength of what they stand on, and corrected by stronger evidence without erasing the weaker. What it does not prove: that the strongest evidence is complete. A replay grades what the record holds; a crossing nobody receipted is invisible to every class, and precedence cannot manufacture the missing observation.",
+   "mr": "Te kay siddha karta: signal grades ekhadya grammar khali swikarle jau shaktat, te jyavar ubhe aahet tyachya takdinusar kramane lavle jau shaktat, ani kamkuvatanna na pusata majboot puravyane durust kele jau shaktat. Te kay siddha karat nahi: ki sarvat majboot purava purn aahe. Replay record madhe je aahe tyala grade karte; jyane konihi pavati dili nahi asa crossing pratyek vargala adrushya aahe, ani precedence haravlele nirikshan banavu shakat nahi.",
+   "es": "Lo que prueba: las calificaciones de señal pueden admitirse bajo una gramática, ordenarse por la fuerza de aquello sobre lo que se apoyan y corregirse con evidencia más fuerte sin borrar la más débil. Lo que no prueba: que la evidencia más fuerte sea completa. Una reproducción califica lo que el registro contiene; un cruce que nadie recibió es invisible para todas las clases, y la precedencia no puede fabricar la observación que falta.",
+   "fr": "Ce qu'elle prouve : les notes de signal peuvent être admises sous une grammaire, classées selon la force de ce sur quoi elles reposent, et corrigées par des preuves plus fortes sans effacer les plus faibles. Ce qu'elle ne prouve pas : que la preuve la plus forte soit complète. Une relecture note ce que le registre contient ; un croisement que personne n'a reçu est invisible pour toutes les classes, et la préséance ne peut pas fabriquer l'observation manquante.",
+   "it": "Cosa prova: i giudizi sui segnali possono essere ammessi sotto una grammatica, ordinati per la forza di ciò su cui si basano, e corretti da prove più forti senza cancellare quelle più deboli. Cosa non prova: che la prova più forte sia completa. Una riproduzione giudica ciò che il registro contiene; un attraversamento che nessuno ha ricevuto è invisibile a ogni classe, e la precedenza non può fabbricare l'osservazione mancante.",
+   "nl": "Wat het bewijst: signaalbeoordelingen kunnen onder een grammatica worden toegelaten, gerangschikt naar de sterkte van waar ze op staan, en gecorrigeerd door sterker bewijs zonder het zwakkere uit te wissen. Wat het niet bewijst: dat het sterkste bewijs volledig is. Een herspeling beoordeelt wat het record bevat; een kruising die niemand heeft ontvangen is onzichtbaar voor elke klasse, en voorrang kan de ontbrekende observatie niet vervaardigen.",
+   "ja": "何を証明するか。信号の等級は文法の下で認められ、それが立つものの強さによってランク付けされ、より弱いものを消すことなくより強い証拠によって訂正できます。何を証明しないか。最も強い証拠が完全であるということではありません。リプレイは記録が保持するものを等級付けします。誰も領収しなかった交差はすべてのクラスにとって見えず、優先順位は欠けている観測を作り出すことはできません。"
+  },
+  {
+   "en": "Back to StegNeuro",
+   "mr": "StegNeuro kade parat",
+   "es": "Volver a StegNeuro",
+   "fr": "Retour à StegNeuro",
+   "it": "Torna a StegNeuro",
+   "nl": "Terug naar StegNeuro",
+   "ja": "StegNeuroに戻る"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "page": "lane-engine",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "The Lane Engine",
+   "mr": "Lane Engine",
+   "es": "El motor de líneas",
+   "fr": "Le moteur de voies",
+   "it": "Il motore di corsie",
+   "nl": "De baanmotor",
+   "ja": "レーンエンジン"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "The lane engine is where EOS external queries become work. A query arrives through the API bridge's door, on a KV-owned key, with the tier's window cap read before any work begins. It is checked out by a seat, worked, and discharged with its evidence and its fee split across the branches it touched.",
+   "mr": "Lane engine mhanje jithe EOS chya bahya query kam banatat. Ek query API bridge chya darvazatun yete, KV chya malkichya key var, kontyahi kamachya aadhi vachleli tier chi window cap gheun. Ti eka seat dware check out keli jate, tichyavar kam kele jate, ani tyachya puravyasah ani tyane sparsh kelelya shakhanmadhye vibhaglelya shulkasah discharge keli jate.",
+   "es": "El motor de líneas es donde las consultas externas de EOS se convierten en trabajo. Una consulta llega a través de la puerta del puente API, con una clave propiedad del KV, con el tope de ventana del nivel leído antes de que comience cualquier trabajo. Un asiento la retira, se trabaja, y se descarga con su evidencia y su tarifa dividida entre las ramas que tocó.",
+   "fr": "Le moteur de voies est l'endroit où les requêtes externes de EOS deviennent du travail. Une requête arrive par la porte du pont API, sur une clé appartenant au KV, avec le plafond de fenêtre du niveau lu avant que tout travail commence. Elle est retirée par un siège, travaillée, et déchargée avec sa preuve et sa redevance partagée entre les branches qu'elle a touchées.",
+   "it": "Il motore di corsie è dove le interrogazioni esterne di EOS diventano lavoro. Una interrogazione arriva attraverso la porta del ponte API, su una chiave di proprietà del KV, con il tetto di finestra del livello letto prima che qualsiasi lavoro cominci. Viene ritirata da un posto, lavorata, e scaricata con la sua evidenza e la sua tariffa divisa tra i rami che ha toccato.",
+   "nl": "De baanmotor is waar externe vragen van EOS werk worden. Een vraag arriveert door de deur van de API-brug, op een sleutel in eigendom van de KV, met de vensterlimiet van het niveau gelezen voordat enig werk begint. Zij wordt uitgecheckt door een zetel, bewerkt, en ontladen met haar bewijs en haar vergoeding verdeeld over de takken die zij aanraakte.",
+   "ja": "レーンエンジンは、EOSの外部クエリが作業になる場所です。クエリはAPIブリッジの扉を通って届き、KVが所有するキーで、作業が始まる前に読み取られたティアのウィンドウ上限を伴います。それはシートによってチェックアウトされ、作業され、その証拠と、それが触れたブランチに分割された料金とともに放電されます。"
+  },
+  {
+   "en": "The engine enforces the settlement discipline mechanically: a discharge without a checkout books as motion, never as work. And the engine is portable: landed at a fresh site, it proves itself against its manifest and answers from its own files, so the discipline travels with the component rather than living in one deployment's habits.",
+   "mr": "Engine settlement shist yantrikpane lagoo karte: checkout shivay discharge motion mhanun nondla jato, kadhihi kam mhanun nahi. Ani engine vahanyajoga ahe: naveen site var land kelyavar, to swatahala tyachya manifest viruddha siddha karto ani swatachya file madhun uttar deto, mhanun shist eka deployment chya savayinmadhye na rahata ghatkasobat pravas karte.",
+   "es": "El motor impone la disciplina de liquidación mecánicamente: una descarga sin una retirada se asienta como movimiento, nunca como trabajo. Y el motor es portable: caído en un sitio nuevo, se prueba a sí mismo contra su manifiesto y responde desde sus propios archivos, de modo que la disciplina viaja con el componente en lugar de vivir en los hábitos de un despliegue.",
+   "fr": "Le moteur impose la discipline de règlement mécaniquement : une décharge sans retrait s'inscrit comme mouvement, jamais comme travail. Et le moteur est portable : atterri sur un site nouveau, il se prouve face à son manifeste et répond depuis ses propres fichiers, de sorte que la discipline voyage avec le composant plutôt que de vivre dans les habitudes d'un déploiement.",
+   "it": "Il motore impone la disciplina di liquidazione meccanicamente: uno scarico senza un ritiro si registra come movimento, mai come lavoro. E il motore è portabile: atterrato in un sito nuovo, si prova a confronto con il suo manifesto e risponde dai suoi propri file, così che la disciplina viaggia con il componente piuttosto che vivere nelle abitudini di un dispiegamento.",
+   "nl": "De motor handhaaft de afwikkelingsdiscipline mechanisch: een ontlading zonder uitcheck boekt als beweging, nooit als werk. En de motor is draagbaar: geland op een nieuwe site, bewijst hij zichzelf tegen zijn manifest en antwoordt hij uit zijn eigen bestanden, zodat de discipline met het component meereist in plaats van te leven in de gewoonten van één uitrol.",
+   "ja": "エンジンは決済の規律を機械的に強制します。チェックアウトなしの放電は、作業としてではなく、動きとして記録されます。そしてエンジンはポータブルです。新しいサイトに着地すると、そのマニフェストに対して自身を証明し、自身のファイルから答えるため、規律は1つのデプロイメントの習慣の中に住むのではなく、コンポーネントとともに移動します。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "The exercise lands the engine at a fresh site, proves it against its manifest, runs a query through checkout and discharge with its fee split, and attempts a discharge with no checkout to watch it book as motion. The student's check is the motion booking: the engine, not a reviewer, refuses the unearned discharge.",
+   "mr": "Ha sarav engine la naveen site var land karto, tyachya manifest viruddha siddha karto, eka query la checkout ani discharge madhun tyachya shulk vibhagnyasah chalavto, ani checkout shivay discharge cha prayatna karto to motion mhanun nondla jatana pahnyasathi. Vidyarthyachi tapasani mhanje motion nond: engine, samikshak nahi, na kamavlela discharge nakarto.",
+   "es": "El ejercicio hace caer el motor en un sitio nuevo, lo prueba contra su manifiesto, ejecuta una consulta a través de retirada y descarga con su tarifa dividida, e intenta una descarga sin retirada para verla asentarse como movimiento. La comprobación del estudiante es el asiento de movimiento: el motor, no un revisor, rechaza la descarga no ganada.",
+   "fr": "L'exercice fait atterrir le moteur sur un site nouveau, le prouve face à son manifeste, fait passer une requête par retrait et décharge avec sa redevance partagée, et tente une décharge sans retrait pour la regarder s'inscrire comme mouvement. La vérification de l'étudiant est l'inscription de mouvement : le moteur, pas un examinateur, refuse la décharge non gagnée.",
+   "it": "L'esercizio fa atterrare il motore in un sito nuovo, lo prova a confronto con il suo manifesto, esegue una interrogazione attraverso ritiro e scarico con la sua tariffa divisa, e tenta uno scarico senza ritiro per guardarlo registrarsi come movimento. La verifica dello studente è la registrazione di movimento: il motore, non un revisore, rifiuta lo scarico non guadagnato.",
+   "nl": "De oefening landt de motor op een nieuwe site, bewijst hem tegen zijn manifest, draait een vraag door uitcheck en ontlading met haar vergoeding verdeeld, en probeert een ontlading zonder uitcheck om haar als beweging te zien boeken. De controle van de student is de bewegingsboeking: de motor, niet een beoordelaar, weigert de onverdiende ontlading.",
+   "ja": "この演習は、エンジンを新しいサイトに着地させ、そのマニフェストに対して証明し、料金を分割しながらクエリをチェックアウトと放電を通して実行し、チェックアウトなしの放電を試みて、それが動きとして記録されるのを見ます。学生の確認は動きの記録です。エンジンが、レビュアーではなく、不当な放電を拒否します。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "The pair at this integration is the checkout and the discharge. The checkout holds the seat's claim and the cap it read; the discharge holds the evidence and the split. Work is the two agreeing. A discharge with no checkout to agree with is exactly what the pair exists to expose.",
+   "mr": "Ya integration var jodi mhanje checkout ani discharge. Checkout seat cha dava ani tyane vachleli cap thevte; discharge purava ani vibhagni thevte. Kam mhanje doghanchi sahmati. Jyashi sahamat vhayala checkout ch nahiye assa discharge mhanje nemke tech je ughad karnyasathi jodi astitvat ahe.",
+   "es": "El par en esta integración es la retirada y la descarga. La retirada guarda la reclamación del asiento y el tope que leyó; la descarga guarda la evidencia y la división. El trabajo es los dos de acuerdo. Una descarga sin retirada con la que acordar es exactamente lo que el par existe para exponer.",
+   "fr": "La paire à cette intégration est le retrait et la décharge. Le retrait conserve la revendication du siège et le plafond qu'il a lu ; la décharge conserve la preuve et le partage. Le travail, c'est les deux d'accord. Une décharge sans retrait avec lequel s'accorder est exactement ce que la paire existe pour exposer.",
+   "it": "La coppia in questa integrazione è il ritiro e lo scarico. Il ritiro conserva la rivendicazione del posto e il tetto che ha letto; lo scarico conserva l'evidenza e la divisione. Il lavoro è i due d'accordo. Uno scarico senza ritiro con cui accordarsi è esattamente ciò che la coppia esiste per esporre.",
+   "nl": "Het paar bij deze integratie is de uitcheck en de ontlading. De uitcheck bewaart de claim van de zetel en de limiet die hij las; de ontlading bewaart het bewijs en de verdeling. Werk is de twee die het eens zijn. Een ontlading zonder uitcheck om mee eens te zijn, is precies wat het paar bestaat om bloot te leggen.",
+   "ja": "この統合におけるペアは、チェックアウトと放電です。チェックアウトはシートの主張と、それが読み取った上限を保持し、放電は証拠と分割を保持します。作業とは両者が一致することです。一致すべきチェックアウトのない放電こそ、このペアが暴くために存在するものです。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: queue discipline, checkout before work, evidence at discharge, fees split by the branches touched, can be a property of the engine rather than of anyone's diligence. What it does not prove: the quality of the work discharged. The evidence carries that question, and the ratings fold grades it over time.",
+   "mr": "Te kay siddha karta: rang shist, kamachya aadhi checkout, discharge chya veli purava, sparsh kelelya shakhanusar vibhaglele shulk, he konachya tari mehenaticha gunadharm nasun engine cha gunadharm asu shakto. Te kay siddha karat nahi: discharge kelelya kamachi gunavatta. Purava to prashna vahato, ani ratings fold kalantarane tyala darja dete.",
+   "es": "Lo que prueba: la disciplina de cola, la retirada antes del trabajo, la evidencia en la descarga, las tarifas divididas por las ramas tocadas, pueden ser una propiedad del motor en lugar de la diligencia de alguien. Lo que no prueba: la calidad del trabajo descargado. La evidencia lleva esa pregunta, y el pliegue de calificaciones la califica con el tiempo.",
+   "fr": "Ce qu'elle prouve : la discipline de file, le retrait avant le travail, la preuve à la décharge, les redevances partagées par les branches touchées, peuvent être une propriété du moteur plutôt que de la diligence de quiconque. Ce qu'elle ne prouve pas : la qualité du travail déchargé. La preuve porte cette question, et le pli de notations la note avec le temps.",
+   "it": "Cosa prova: la disciplina di coda, il ritiro prima del lavoro, l'evidenza allo scarico, le tariffe divise per i rami toccati, possono essere una proprietà del motore piuttosto che della diligenza di chiunque. Cosa non prova: la qualità del lavoro scaricato. L'evidenza porta quella domanda, e la piega delle valutazioni la classifica nel tempo.",
+   "nl": "Wat het bewijst: wachtrijdiscipline, uitcheck vóór werk, bewijs bij ontlading, vergoedingen verdeeld naar de aangeraakte takken, kunnen een eigenschap van de motor zijn in plaats van van iemands ijver. Wat het niet bewijst: de kwaliteit van het ontladen werk. Het bewijs draagt die vraag, en de ratingsvouw beoordeelt haar in de loop van de tijd.",
+   "ja": "証明すること：キューの規律、作業前のチェックアウト、放電時の証拠、触れたブランチによる料金の分割は、誰かの勤勉さではなく、エンジンの特性であることができます。証明しないこと：放電された作業の品質。証拠がその問いを担い、レーティングの折り畳みが時間をかけてそれを格付けします。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

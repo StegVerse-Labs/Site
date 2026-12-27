@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Page That Stands but Does Not Route — StegLearn</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1a1a1a; --dim: #5a5a5a; --line: #c9c9c9; --bg: #ffffff; --card: #f4f4f2; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ececec; --dim: #a8a8a8; --line: #3d3d3d; --bg: #161616; --card: #202020; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px 48px; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 24px 0 6px; }
+  p { margin: 0 0 14px; }
+  .byline { color: var(--dim); font-size: 16px; margin-bottom: 18px; }
+  .note { color: var(--dim); font-size: 15px; }
+  .exhibit { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; white-space: pre-line; overflow-wrap: anywhere; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>The Page That Stands but Does Not Route</h1>
+  <p class="byline">A StegLearn lesson, from the Failure Series: Detection and Remediation — F-38. The specimen is StegLearn chain entry 58, on the face's own record.</p>
+  <p>A face is three things at once. There are the page files, standing on disk. There is the route table, which maps each path a reader can ask for to the page file that answers it. And there is the catalog, which links readers to those paths. A reader never touches a file: a reader asks for a path, and the route table decides what answers — the page, or the face's not-found answer. A page therefore exists for readers only through its route. The file standing on disk, complete and correct, is not yet anything a reader can reach.</p>
+  <p>The specimen stands on this face's own chain, at entry 58: "Correction: the diathesis, assistant demo, and data track routes restored." Three sections of StegLearn — Diathesis, the Assistant Demo, and the Data Track — had lost their routes. Their page files stood on disk the whole time, complete. But the route table no longer carried their paths, so every reader who followed the catalog's links to them received the not-found answer, exactly as if the pages had never been written. The loss and the restoration are both receipted on the face's own chain, which is how this lesson can name its specimen.</p>
+  <h2>Detection</h2>
+  <p>The detection is a walk, and it is a reader's act: take the catalog's links, one by one, and ask the live face for each path, recording the answer. The catalog is the face's promise of what can be read; the walk compares the promise against the serving. A section that answers not-found while its page file stands on disk is an unrouted page, and the walk flags it on sight. Notice what the detection does not do: it never inspects the disk. An inspection of the disk would have certified all three sections present and sound, and missed the failure entirely, because the failure does not live in the files. It lives between the catalog and the route table, and only a reader's question reaches it.</p>
+  <h2>The act</h2>
+  <p>The exhibit is a miniature face, built for this lesson: a catalog of five sections with their paths, a route table carrying only three of them, and all five page files present on disk. Walk each catalog link against the route table, by hand, and name the answer a reader receives for each section: the page, or not-found. Then state the remediation the miniature needs. Check your answers against the printed results.</p>
+  <p class="exhibit">The catalog:
+The Hash — /hash
+The Chain — /chain
+Diathesis — /diathesis
+The Assistant Demo — /assistant-demo
+The Data Track — /data-track
+
+The route table:
+/hash → hash.html
+/chain → chain.html
+/data-track → data-track.html
+
+Page files on disk: hash.html, chain.html, diathesis.html, assistant-demo.html, data-track.html — all five present.
+
+Printed results: /hash — the page. /chain — the page. /diathesis — not-found: the file diathesis.html stands on disk, but no route carries the path. /assistant-demo — not-found, the same way. /data-track — the page. Two of the five sections are unrouted. The remediation: restore the two missing routes to the route table, and receipt the loss and the restoration on the face's own chain.</p>
+  <p>The miniature's quieter lesson is where the failure hides. Every check aimed at the files passes: five pages, all present, all sound. The failure is visible only from the reader's side of the route table. Existence on disk and reachability by a reader are separate predicates, and each needs its own check — the same separation the placeholder lesson teaches for form and linkage, one level up.</p>
+  <h2>Remediation</h2>
+  <p>The remediation restores the routes, and nothing else. The missing paths are entered in the route table again, pointing at the page files that stood there all along; the pages themselves are never rewritten, because the pages were never the defect. And both halves of the event are receipted on the face's own chain: the loss, and the restoration — entry 58 is the restoration's receipt. A route restored silently would leave the record claiming the face had always served what it serves now, and the next lost route would be just as invisible as this one was. The receipt is what makes the failure, and its cure, part of what the face teaches.</p>
+  <h2>Assessment</h2>
+  <p>1. Name the three parts a reader's request passes through, in order. 2. In the specimen, what was wrong with the three sections' pages? 3. In the exhibit, which sections answer not-found, and what distinguishes an unrouted page from a page that was never written? 4. The remediation has two halves: what does each half do, and why is the page file itself left untouched?</p>
+  <h2>What it proves, and what it does not prove</h2>
+  <p>What it proves: reachability is checkable by any reader at no cost, by walking the catalog against the face's own answers, and a lost route is repairable without touching the page it orphaned. What it does not prove: that the page a route serves is the page the catalog means, or that it is current. The walk checks that the door opens. What stands behind the door is a different check, with its own lessons.</p>
+  <p>Learning is open. Validation is the gated act, at the ratified $0.50.</p>
+  <p class="note"><a href="/">Return to the table of contents</a></p>
+</main>
+<script src="/i18n.js?v=5"></script>
+</body>
+</html>

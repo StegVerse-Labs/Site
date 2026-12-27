@@ -1,0 +1,52 @@
+{
+ "page": "companion-4-1-positions",
+ "title": "Positions: Evidence With Its Author on It — StegLearn",
+ "form": "lesson",
+ "languages": [
+  "en"
+ ],
+ "strings": [
+  {
+   "en": "Positions: Evidence With Its Author on It"
+  },
+  {
+   "en": "A StegVerse lesson, from the State Transitions Companion — Chapter Four: The Boundaries of the Record, §4.1"
+  },
+  {
+   "en": "A position on a matter is an entry on the chamber chain whose body carries: the matter identifier; the author's identity; where the position reaches the chain through a carrier other than its author, the carrier's identity and the carriage tag, the tag naming the carriage as carriage and never as authorship; the position's source digest, the digest of the source document as filed, by which the carried text is checked against its origin; the position's content, what its author holds; the evidence it stands on, as pointers by digest; and its bounds, the grade and scope inside which the content is claimed. A position is a receipted filing, an entry like any other: it has a digest, it stands in the chain, and its alteration is detected at its address. As the amendment states the definition, the carriage fields are not optional decoration: a carried position whose tag let the carriage be read as authorship would misattribute the position at exactly the field the determination bars read."
+  },
+  {
+   "en": "A position settles nothing. The appending of a position changes exactly one derived quantity: the matter's position set. It does not change the matter's state, except by adding itself to what a later determination may cite. Positions accumulate without limit and without effect on what is settled, which is why a matter can carry thirty positions and stand exactly as open as a matter carrying one: the count of positions is a fact of the record, not a score, not a vote, and not a gradient toward settlement. Two positions on one matter may contradict; both stand, and the fold does not average them, weight them, or prefer the later — contradiction between standing positions is part of the matter's derived content until a determination settles between them. And a position that turns out to be wrong is not edited: its correction is a new position citing the earlier one, and the earlier filing stands as provenance. A cure that rewrote it in place would be a silent correction, and the chain makes the discipline mechanical rather than moral: the in-place edit is an alteration, detected at its address."
+  },
+  {
+   "en": "The act"
+  },
+  {
+   "en": "Check the exhibit position's source digest against the carried text, and identify its author and its carrier as separate fields. Then trace the position set and the matter's state across the three filings."
+  },
+  {
+   "en": "A position on M-1, with every field of the definition on its face:\n{\"author\":\"Lane Two\",\"bounds\":\"the grade and scope inside which the content is claimed\",\"carriage_tag\":\"CARRIAGE: verbatim seam carriage; the tag names the carriage as carriage, never as authorship\",\"carrier\":\"the coordinator seat\",\"content\":\"the position holds that the matter's question is settled affirmatively inside its stated bounds\",\"evidence\":[\"the entries the position stands on, cited by digest\"],\"matter\":\"M-1\",\"source_sha256\":\"e78754fda6a8c47b1c48c3a67cee060e69e7ca1706d283463a150b88211e533f\"}\n\nThe source check: the carried text, hashed, gives e78754fda6a8c47b1c48c3a67cee060e69e7ca1706d283463a150b88211e533f — the position's source_sha256. The carried text is checked against its origin by the digest, and the carrier's identity stands as a field distinct from the author: the carriage is named as carriage, and the author of the position is Lane Two, not the seat that carried it.\n\nThe position set of M-1 grows, and the matter's state does not move:\nposition 1 by Lane One: position set grows to 1; state(M-1) after it = OPEN\nposition 2 by Lane Two: position set grows to 2; state(M-1) after it = OPEN\nposition 3 by Lane Three: position set grows to 3; state(M-1) after it = OPEN\n\nTwo of the positions contradict. Both stand. The fold does not average them, weight them, or prefer the later."
+  },
+  {
+   "en": "The authorship fields are doing quiet load-bearing work. The determination bars of §4.3 read authorship off the record: who opened the matter, who authored the work under review, who performed the exercise graded. Every one of those reads is only as honest as the fields it reads, and the carried position is the dangerous case, because carriage is the moment authorship is most easily blurred — the seat that carried a filing is visible in the session, while its author may be a lane whose filing arrived by that carriage. The amended definition answers it in the entry's own body: the tag names the carriage as carriage, the source references stand as fields distinct from the author, and the digest checks the carried text against its origin. Authorship survives transport because the entry, not the transport, carries it."
+  },
+  {
+   "en": "Assessment"
+  },
+  {
+   "en": "1. List the fields a position's body carries, including the two the amendment adds for carried positions. 2. The carried text is altered in transit by one word. Which field detects it, and how? 3. Three positions stand on M-1, two of them contradictory. What is state(M-1), and what does the count of positions contribute to it? 4. A position is found wrong. State the only cure the construction admits, and what an in-place edit would be."
+  },
+  {
+   "en": "What it proves, and what it does not prove"
+  },
+  {
+   "en": "What it proves: positions are evidence with their authors on them — attributable through carriage, checkable against their sources, and inert with respect to settlement, by the definition of the fold. What it does not prove: that the named author in fact filed the entry. Authorship as a field is read off the record; binding the entry to its author is a signature's act (OPEN-2), and the chapter's bars are exactly as strong as that binding."
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50."
+  },
+  {
+   "en": "Return to the table of contents"
+  }
+ ]
+}

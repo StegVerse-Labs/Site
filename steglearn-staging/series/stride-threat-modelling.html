@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 43: STRIDE Threat Modelling · StegLearn</title>
+</head>
+<body>
+<main>
+<h1>Lesson 43: STRIDE Threat Modelling</h1>
+<p>This lesson stands in the StegLearn pay-as-you-go series. The reading and the practice on your own device are free. The workstation part stands behind the resource gate described on this page, under the series&#x27; boundary rule: as free as it can be up to the point where additional resources must be presented for the lesson. Its subject is STRIDE threat modelling, the roadmap frameworks table&#x27;s STRIDE row: spoofing, tampering, repudiation, information disclosure, denial of service, and elevation of privilege, brainstormed systematically per component. This is also the full form of the threat-modelling stage Lesson 40&#x27;s manifest carried as one line, a join named on both faces. Its fixture is three components of a synthetic system (browser, API, database) with stated likelihoods and impacts (SHA-256 5eb26acc44658b1d79d46685c3b2082153aa6cc84c28341bcc3fed3935c76219).</p>
+<h2>Six questions asked of every component</h2>
+<p>STRIDE&#x27;s discipline is enumeration: for each component, ask all six category questions, so the threats found are a function of the method and not of the modeller&#x27;s mood. Three components times six categories gives 18 enumerated threats. Each component carries its Lesson 34 risk product: the API at 20 (4 by 5), the browser at 12 (3 by 4), the database at 10 (2 by 5), so the enumeration&#x27;s highest-scored surface is the API at 20, and the ranking act sorts the components in that order. A threat model that cannot state its enumeration rule cannot say what it might have missed; this one can: any component not in the fixture, and any category outside the six.</p>
+<table>
+<tr><th>StegArchitecture form</th><th>Traditional-runtime counterpart</th></tr>
+<tr><td>A threat enumerated at a crossing between a component and a category, standing in the record with its score</td><td>A threat-model document or a modelling tool&#x27;s threat list, the same enumeration</td></tr>
+<tr><td>A control class named per category, so coverage of the six is itself countable</td><td>A mitigations column in a threat-model report, the same naming</td></tr>
+<tr><td>A ranking computed from the record&#x27;s own stated scores, recomputed by the reader</td><td>A risk-ranked threat list in a review, the same product rule</td></tr>
+<tr><td>The threat in none of the six categories: the record holds the enumeration and no entry outside its own six questions (ABSENT_NAMED)</td><td>No counterpart: a method enumerates what it asks; the unasked question is absent from every method&#x27;s output</td></tr>
+</table>
+<h2>The pieces, in words</h2>
+<p>Each category is a question with a grammar. Spoofing asks who else could claim this identity; tampering, what could be changed without detection (Lesson 33&#x27;s integrity check is its answer&#x27;s form); repudiation, what act could later be denied (Lesson 33&#x27;s signed log is the counter-form); information disclosure, what could be read by the wrong party; denial of service, what could be made unavailable; elevation of privilege, who could gain a standing they were not given (Lesson 35&#x27;s matrix is where that standing is stated). The phase&#x27;s earlier lessons are the control vocabulary this method reaches for.</p>
+<p>Mitigation, counted: the lesson names a control class for each of the six categories, strong authentication for spoofing, integrity checks and signatures for tampering, signed audit logs for repudiation, encryption and least privilege for disclosure, rate limits and quotas for denial of service, and authorisation checks with least privilege for elevation: 6 of 6 categories met. Coverage of categories is not coverage of threats, and the face says so: each enumerated threat still needs its own control decision, of which the category&#x27;s class is only the heading.</p>
+<p>A model is also a remainder list: the enumeration&#x27;s output, ranked, with a control class per category, is a set of named next acts, each small enough to be checked out and discharged on its own. That is the use the roadmap intends for the method inside a lifecycle: Lesson 40&#x27;s stage marked done produces, in this lesson&#x27;s full form, work items, not a document to shelve.</p>
+<h2>Practice on your own device</h2>
+<p>These five acts run on any machine you already hold. Nothing additional is presented, so under the series&#x27; boundary rule they are free.</p>
+<p>1. State the six STRIDE categories and the enumeration count for three components.</p>
+<p>2. Compute the three component scores and state the ranking.</p>
+<p>3. For the API, write one concrete threat under each of two categories of your choice.</p>
+<p>4. State the control class named for repudiation and for denial of service.</p>
+<p>5. Category coverage is 6 of 6. State what that does not yet decide, in one sentence.</p>
+<section class="gate">
+<h2>The resource gate</h2>
+<p>Here the lesson changes kind. Everything above ran on a machine you already hold. The workstation part provisions a StegVM for your Node ID: an additional resource, presented for this lesson. Under the boundary rule, as free as it can be up to the point where additional resources must be presented for the lesson, the payment begins exactly here, at the act that provisions the workstation, and the stack it must cover stands on this face, derived, not stipulated.</p>
+<p>Receipted actions: the workstation part receipts fourteen crossings at the receipt rung of 0.0005 (spin-up, twelve acts, teardown) and one full evaluation at 0.015, the evaluation that folds the lesson&#x27;s chain and grades its state entire: 14 x 0.0005 + 1 x 0.015 = 0.0220, in USDT on the 4LPH4 rail, mirrored in USDC on the 8374 router.</p>
+<p>Compute, measured, not priced from a table: on this host, spin-up with replay of the 14 receipts took between 0.139 and 0.163 seconds across three trials, and the full cycle (spin-up, the twelve acts, teardown) between 1.30 and 1.47 seconds (PHASE3__MEASUREMENTS.md, stegvm folder, this series). A production hosting measures the same quantities on its own substrate and derives its compute term from its reconciled payables pool, by the ledger&#x27;s stated allocation rule.</p>
+<p>Margin: MARGIN_TERM, a percentage of the derived stack, always collected, covering StegVerse LLC&#x27;s payables. The percentage is the company&#x27;s to state; it is not invented on this page. The price you are quoted at the gate is the derived stack with the margin term applied, and the derivation travels with the quote.</p>
+<p>The $0.50 validation act stands separate and optional, as everywhere in this series: a graded determination of the lesson&#x27;s assessment, receipted against your Node ID, feeding the series&#x27; badges. It is not part of the gate stack.</p>
+</section>
+<h2>The workstation: a STRIDE model enumerated and met, receipted</h2>
+<p>The workstation is a StegVM: an ephemeral instance provisioned for your Node ID when the gate&#x27;s crossing settles. Every act inside it is receipted into a hash chain under your Node ID. The instance is stateless; the record is the state. Spin a new instance up and it replays your receipts to the last available receipt and materializes the same folded state; teardown destroys the instance and loses nothing, because nothing lived only in the instance. The twelve acts:</p>
+<p>1. Write the fixture, components.txt (three components with scores), into the instance.<br>
+2. Name it: its SHA-256, which must read 5eb26acc44658b1d79d46685c3b2082153aa6cc84c28341bcc3fed3935c76219.<br>
+3. Write stride.py: the six categories applied per component.<br>
+4. Run it: three components, 18 threats enumerated, maximum score 20.<br>
+5. Write rank.py: the components ranked by the risk product.<br>
+6. Run it: api 20, browser 12, db 10.<br>
+7. Write mitigate.py: a control class named per category.<br>
+8. Run it: six categories, six met with a named control class.<br>
+9. Write verify.py: the threat count and the API score recomputed independently.<br>
+10. Run it: recount 18 threats, API 20, agreement printed.<br>
+11. Write the lesson&#x27;s card, stride-card.json, and run it.<br>
+12. Hash the state entire.</p>
+<p>On completion the instance holds the fixture, the three scripts, the verification, and the card. Your chain stands at 14 receipts, and the folded state is the lab&#x27;s manifest.</p>
+<h2>What this lesson proves, and what it does not prove</h2>
+<p>It proves that the stated enumeration over the hash-bound fixture produces 18 threats, the printed ranking, and full category coverage of control classes, recomputed in the verification act.</p>
+<p>It does not prove the three-component fixture is any real system, or that the six categories exhaust what can go wrong with one; the ABSENT_NAMED row is the method&#x27;s own limit, stated.</p>
+<h2>Assessment</h2>
+<p>1. State the enumeration rule and the count it produces here.</p>
+<p>2. State the component ranking with scores.</p>
+<p>3. Which earlier lessons supply the counter-forms for tampering and repudiation? Name the lessons by number.</p>
+<p>4. State the control classes for spoofing and for elevation of privilege.</p>
+<p>5. In the workstation run, which act receipts the enumeration, and what can a reader state about what the model might have missed, from its rule?</p>
+<p>6. Name the ABSENT_NAMED row and why it is a limit of every method, not only this one.</p>
+</main>
+</body>
+</html>

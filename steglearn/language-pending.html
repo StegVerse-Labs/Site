@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conversion to Come — StegLearn</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1a1a1a; --dim: #5a5a5a; --line: #c9c9c9; --bg: #ffffff; --card: #f4f4f2; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ececec; --dim: #a8a8a8; --line: #3d3d3d; --bg: #161616; --card: #202020; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px 48px; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  p { margin: 0 0 14px; }
+  .note { color: var(--dim); font-size: 15px; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Conversion to come</h1>
+  <p>Conversion to <strong id="langname">the requested language</strong> has been requested and stands on record. When the conversion is complete, the language will be added to the list, and this page will be redirected to the table of contents.</p>
+  <p>The two minutes are simply a window for self selection to the table of contents. If this page hasn't redirected after two minutes, select the link below to return to the table of contents. The language conversion may take longer than that. It takes what it takes.</p>
+  <p><a href="/">Return to the table of contents</a></p>
+  <p class="note">This request stands on the <a href="/language-chain">receipt chain page</a>, where its segment shows whether the conversion is still being applied, has been applied, or cannot be applied.</p>
+</main>
+<script>
+(function () {
+  var q = new URLSearchParams(window.location.search);
+  var name = q.get("name") || "";
+  var code = q.get("code") || "";
+  if (name) document.getElementById("langname").textContent = name;
+  if (code) {
+    var timer = setInterval(function () {
+      fetch("/language-status?code=" + encodeURIComponent(code), { cache: "no-store" })
+        .then(function (r) { return r.json(); })
+        .then(function (j) {
+          if (j && j.available) {
+            clearInterval(timer);
+            window.location.href = "/?lang=" + encodeURIComponent(code);
+          }
+        })
+        .catch(function () { /* keep waiting */ });
+    }, 20000);
+  }
+})();
+</script>
+<script src="/i18n.js?v=5"></script>
+</body>
+</html>
