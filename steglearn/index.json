@@ -1,0 +1,2821 @@
+{
+ "page": "index",
+ "title": "StegLearn",
+ "form": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "Eight lessons. Each lesson is one page, one act you perform with your own hands, and two questions you answer in your own words: what it proves, and what it does not prove. The second answer is the grade.",
+   "mr": "Aath paath. Pratyek paath mhanje ek pan, tumhi swatachya hataani karaycha ek kam, ani don prashna jyanchi uttare tumchya swatachya shabdat dyaychi: te kay siddha karta, ani kay siddha karat nahi. Dusra uttar mhanjech grade.",
+   "es": "Ocho lecciones. Cada lección es una página, un acto que realizas con tus propias manos y dos preguntas que respondes con tus propias palabras: qué demuestra y qué no demuestra. La segunda respuesta es la nota.",
+   "fr": "Huit leçons. Chaque leçon, c'est une page, un acte que tu accomplis de tes propres mains, et deux questions auxquelles tu réponds avec tes propres mots : ce que cela prouve, et ce que cela ne prouve pas. La deuxième réponse, c'est la note.",
+   "it": "Otto lezioni. Ogni lezione è una pagina, un atto che compi con le tue mani, e due domande a cui rispondi con parole tue: che cosa dimostra, e che cosa non dimostra. La seconda risposta è il voto.",
+   "nl": "Acht lessen. Elke les is één pagina, één handeling die je met je eigen handen uitvoert, en twee vragen die je in je eigen woorden beantwoordt: wat het bewijst, en wat het niet bewijst. Het tweede antwoord is het cijfer.",
+   "ja": "レッスンは8つ。各レッスンは1ページ、自分自身の手で行う1つの行為、そして自分の言葉で答える2つの質問でできています。何を証明するのか、そして何を証明しないのか。2つ目の答えが成績です。"
+  },
+  {
+   "en": "Lesson 1",
+   "mr": "Paath 1",
+   "es": "Lección 1",
+   "fr": "Leçon 1",
+   "it": "Lezione 1",
+   "nl": "Les 1",
+   "ja": "レッスン 1"
+  },
+  {
+   "en": "Lesson 2",
+   "mr": "Paath 2",
+   "es": "Lección 2",
+   "fr": "Leçon 2",
+   "it": "Lezione 2",
+   "nl": "Les 2",
+   "ja": "レッスン 2"
+  },
+  {
+   "en": "Lesson 3",
+   "mr": "Paath 3",
+   "es": "Lección 3",
+   "fr": "Leçon 3",
+   "it": "Lezione 3",
+   "nl": "Les 3",
+   "ja": "レッスン 3"
+  },
+  {
+   "en": "Lesson 4",
+   "mr": "Paath 4",
+   "es": "Lección 4",
+   "fr": "Leçon 4",
+   "it": "Lezione 4",
+   "nl": "Les 4",
+   "ja": "レッスン 4"
+  },
+  {
+   "en": "Lesson 5",
+   "mr": "Paath 5",
+   "es": "Lección 5",
+   "fr": "Leçon 5",
+   "it": "Lezione 5",
+   "nl": "Les 5",
+   "ja": "レッスン 5"
+  },
+  {
+   "en": "Lesson 6",
+   "mr": "Paath 6",
+   "es": "Lección 6",
+   "fr": "Leçon 6",
+   "it": "Lezione 6",
+   "nl": "Les 6",
+   "ja": "レッスン 6"
+  },
+  {
+   "en": "Lesson 7",
+   "mr": "Paath 7",
+   "es": "Lección 7",
+   "fr": "Leçon 7",
+   "it": "Lezione 7",
+   "nl": "Les 7",
+   "ja": "レッスン 7"
+  },
+  {
+   "en": "Lesson 8",
+   "mr": "Paath 8",
+   "es": "Lección 8",
+   "fr": "Leçon 8",
+   "it": "Lezione 8",
+   "nl": "Les 8",
+   "ja": "レッスン 8"
+  },
+  {
+   "en": "The Chain",
+   "mr": "Saakhli",
+   "es": "La cadena",
+   "fr": "La chaîne",
+   "it": "La catena",
+   "nl": "De keten",
+   "ja": "チェーン"
+  },
+  {
+   "en": "Replay",
+   "mr": "Punha Padtalni",
+   "es": "La reverificación",
+   "fr": "La revérification",
+   "it": "La riverifica",
+   "nl": "De hercontrole",
+   "ja": "再検証"
+  },
+  {
+   "en": "The Pair",
+   "mr": "Jodi",
+   "es": "El par",
+   "fr": "La paire",
+   "it": "La coppia",
+   "nl": "Het paar",
+   "ja": "ペア"
+  },
+  {
+   "en": "The Signature",
+   "mr": "Sahi",
+   "es": "La firma",
+   "fr": "La signature",
+   "it": "La firma",
+   "nl": "De handtekening",
+   "ja": "署名"
+  },
+  {
+   "en": "The Receipt",
+   "mr": "Pavati",
+   "es": "El recibo",
+   "fr": "Le reçu",
+   "it": "La ricevuta",
+   "nl": "Het ontvangstbewijs",
+   "ja": "受領証"
+  },
+  {
+   "en": "The Determination",
+   "mr": "Nirnay",
+   "es": "La determinación",
+   "fr": "La détermination",
+   "it": "La determinazione",
+   "nl": "De bepaling",
+   "ja": "判定"
+  },
+  {
+   "en": "Hash a piece of text or a file. Change one character. Hash it again, and see what changed and what did not.",
+   "mr": "Text cha kinva file cha hash kadha. Ek akshar badla. Punha hash kadha, ani paha kay badalla ani kay badalla nahi.",
+   "es": "Calcula el hash de un texto o de un archivo. Cambia un solo carácter. Calcula el hash otra vez y observa qué cambió y qué no.",
+   "fr": "Calcule le hash d'un texte ou d'un fichier. Change un seul caractère. Recalcule le hash, et regarde ce qui a changé et ce qui n'a pas changé.",
+   "it": "Calcola l'hash di un testo o di un file. Cambia un solo carattere. Calcola di nuovo l'hash e guarda che cosa è cambiato e che cosa no.",
+   "nl": "Bereken de hash van een stuk tekst of een bestand. Verander één teken. Bereken de hash opnieuw en kijk wat er veranderde en wat niet.",
+   "ja": "テキストかファイルのhashを計算してください。1文字だけ変えてください。もう一度hashを計算して、何が変わり、何が変わらなかったかを見てください。"
+  },
+  {
+   "en": "Build a chain entry by entry, each one sealed to the entry before it. Then change a sealed entry and find where the chain breaks.",
+   "mr": "Ek ek entry karun saakhli bandha, pratyek entry magchya entry sobat seal keleli. Mag ek seal keleli entry badla ani saakhli kuthe tutte te shodha.",
+   "es": "Construye una cadena entrada por entrada, cada una sellada a la entrada anterior. Luego cambia una entrada sellada y encuentra dónde se rompe la cadena.",
+   "fr": "Construis une chaîne entrée par entrée, chacune scellée à l'entrée précédente. Puis change une entrée scellée et trouve où la chaîne se rompt.",
+   "it": "Costruisci una catena voce per voce, ognuna sigillata alla voce precedente. Poi cambia una voce sigillata e trova dove si spezza la catena.",
+   "nl": "Bouw een keten invoer voor invoer, elke invoer verzegeld aan de vorige. Verander daarna een verzegelde invoer en vind waar de keten breekt.",
+   "ja": "エントリーを1つずつ積み上げてチェーンを作ってください。各エントリーは前のエントリーに封印されます。それから封印されたエントリーを1つ変えて、チェーンがどこで切れるかを見つけてください。"
+  },
+  {
+   "en": "Take a finished record that arrived from somewhere else and recompute every link from the start, trusting nothing written in it.",
+   "mr": "Baherun alela tayar record ghya ani tyat lihilelya kashavarhi vishwas na thevta, suruvatipasun pratyek kadi punha mojun paha.",
+   "es": "Toma un registro terminado que llegó de otro lugar y vuelve a calcular cada enlace desde el principio, sin confiar en nada de lo que está escrito en él.",
+   "fr": "Prends un enregistrement terminé, arrivé d'ailleurs, et recalcule chaque maillon depuis le début, sans faire confiance à rien de ce qui y est écrit.",
+   "it": "Prendi un registro finito, arrivato da qualche altra parte, e ricalcola ogni anello dall'inizio, senza fidarti di niente di ciò che c'è scritto.",
+   "nl": "Neem een voltooid record dat ergens anders vandaan kwam en bereken elke schakel opnieuw vanaf het begin, zonder iets te vertrouwen van wat erin geschreven staat.",
+   "ja": "よそから届いた完成済みのレコードを取り、そこに書かれたことは何も信用せず、最初のリンクからすべてを再計算してください。"
+  },
+  {
+   "en": "Stand two copies of one record side by side and walk them entry by entry to the first point where they part.",
+   "mr": "Ekach record chya don prati shejari shejari theva ani tya jithe pahilyanda veglya hotat tya bindu paryant entry entry ne chala.",
+   "es": "Pon dos copias de un mismo registro una al lado de la otra y recórrelas entrada por entrada hasta el primer punto en que se separan.",
+   "fr": "Place deux copies d'un même enregistrement côte à côte et parcours-les entrée par entrée jusqu'au premier point où elles se séparent.",
+   "it": "Metti due copie dello stesso registro una accanto all'altra e percorrile voce per voce fino al primo punto in cui si separano.",
+   "nl": "Zet twee kopieën van één record naast elkaar en loop ze invoer voor invoer door tot het eerste punt waar ze uit elkaar gaan.",
+   "ja": "1つのレコードのコピーを2つ並べ、エントリーごとにたどって、2つが最初に分かれる地点まで進んでください。"
+  },
+  {
+   "en": "Make a key pair, sign a message, and verify the signature. Then change one character and watch the same check fail.",
+   "mr": "Ek key jodi banva, sandeshala sahi kara, ani sahi padtala. Mag ek akshar badla ani toch padtala kasa apayshi hoto te paha.",
+   "es": "Crea un par de claves, firma un mensaje y verifica la firma. Luego cambia un carácter y observa cómo la misma comprobación falla.",
+   "fr": "Crée une paire de clés, signe un message et vérifie la signature. Puis change un caractère et regarde la même vérification échouer.",
+   "it": "Crea una coppia di chiavi, firma un messaggio e verifica la firma. Poi cambia un carattere e guarda lo stesso controllo fallire.",
+   "nl": "Maak een sleutelpaar, onderteken een bericht en controleer de handtekening. Verander daarna één teken en kijk hoe dezelfde controle mislukt.",
+   "ja": "鍵ペアを作り、メッセージに署名して、その署名を検証してください。それから1文字変えて、同じ検証が失敗するのを見てください。"
+  },
+  {
+   "en": "Take a chain's terminal hash and place it somewhere public. Later, anyone can check a record against the anchor that was placed.",
+   "mr": "Saakhlicha shevatcha hash ghya ani to kuthe tari sarvajanik thikani theva. Nantar, konihi tya thevlelya anchor sobat record tapasu shakto.",
+   "es": "Toma el hash final de una cadena y colócalo en un lugar público. Después, cualquiera puede comprobar un registro contra el anchor que se colocó.",
+   "fr": "Prends le hash final d'une chaîne et place-le quelque part en public. Plus tard, n'importe qui peut vérifier un enregistrement par rapport à l'anchor qui a été placé.",
+   "it": "Prendi l'hash finale di una catena e mettilo in un posto pubblico. Più tardi, chiunque può controllare un registro rispetto all'anchor che è stato messo.",
+   "nl": "Neem de laatste hash van een keten en plaats die ergens openbaar. Later kan iedereen een record controleren tegen de anchor die is geplaatst.",
+   "ja": "チェーンの最後のhashを取り、公開された場所に置いてください。後から、誰でもその置かれたanchorと照らしてレコードを確認できます。"
+  },
+  {
+   "en": "Two parties perform a small crossing and each leaves holding a receipt for it. A witness changes what the crossing is called.",
+   "mr": "Don paksha ek lahan crossing kartat ani pratyek jan tyachi pavati gheun jato. Sakshidar asla ki tya crossing la kay mhanaycha te badalta.",
+   "es": "Dos partes realizan un pequeño cruce y cada una se va con un recibo en la mano. Un testigo cambia el nombre que recibe el cruce.",
+   "fr": "Deux parties effectuent un petit croisement et chacune repart avec un reçu en main. Un témoin change le nom donné au croisement.",
+   "it": "Due parti compiono un piccolo incrocio e ognuna se ne va con una ricevuta in mano. Un testimone cambia il nome che si dà all'incrocio.",
+   "nl": "Twee partijen voeren een kleine kruising uit en elk vertrekt met een ontvangstbewijs op zak. Een getuige verandert hoe de kruising wordt genoemd.",
+   "ja": "2人の当事者が小さな交わりを行い、それぞれがその受領証を持って去ります。証人がいると、その交わりの呼び名が変わります。"
+  },
+  {
+   "en": "Take one case and run it under two governances. The facts of the case do not move. The dispositions do.",
+   "mr": "Ek case ghya ani to don veglya governance khali chalva. Case chi tathye halat nahit. Nirnay badaltat.",
+   "es": "Toma un caso y ejecútalo bajo dos gobernanzas. Los hechos del caso no se mueven. Las decisiones sí.",
+   "fr": "Prends un cas et fais-le passer sous deux gouvernances. Les faits du cas ne bougent pas. Les décisions, si.",
+   "it": "Prendi un caso e fallo passare sotto due governance. I fatti del caso non si muovono. Le decisioni sì.",
+   "nl": "Neem één zaak en voer die uit onder twee governance. De feiten van de zaak bewegen niet. De beslissingen wel.",
+   "ja": "1つのケースを取り、2つのgovernanceの下で実行してください。ケースの事実は動きません。判定が動きます。"
+  },
+  {
+   "en": "Practice pages work entirely on your device, and you keep your own record of your work. Three acts leave the device, and each says so on its own page before you act: validation receives your record, keeps a receipt, and discards the record; a lesson you submit is kept for evaluation and, if placed, stands publicly under your name; a language request records the language and the time.",
+   "mr": "Saravachi pane purnapane tumchya device var chaltat, ani tumchya kamacha record tumhi swata thevta. Teen kruti device sodun jatat, ani pratyek kruti tumhi karnyapurvi tichya swatachya panavar te sangte: validation tumcha record ghete, receipt thevte, ani record takun dete; tumhi pathavalela paath mulyankanasathi thevla jato ani, thevla gela tar, tumchya navane sarvajanikpane ubha rahato; bhasha vinanti bhasha ani vel nondavate.",
+   "es": "Las páginas de práctica funcionan por completo en tu dispositivo, y tú llevas tu propio registro de tu trabajo. Tres actos salen del dispositivo, y cada uno lo dice en su propia página antes de que actúes: la validación recibe tu registro, guarda un recibo y descarta el registro; una lección que envías se guarda para su evaluación y, si se publica, queda pública bajo tu nombre; una solicitud de idioma registra el idioma y la hora.",
+   "fr": "Les pages d'exercice fonctionnent entièrement sur ton appareil, et tu tiens toi-même le registre de ton travail. Trois actes quittent l'appareil, et chacun le dit sur sa propre page avant que tu agisses : la validation reçoit ton registre, garde un reçu et écarte le registre ; une leçon que tu soumets est gardée pour évaluation et, si elle est placée, paraît publiquement sous ton nom ; une demande de langue enregistre la langue et l'heure.",
+   "it": "Le pagine di esercitazione funzionano interamente sul tuo dispositivo, e il registro del tuo lavoro lo tieni tu. Tre atti lasciano il dispositivo, e ciascuno lo dice sulla propria pagina prima che tu agisca: la convalida riceve il tuo registro, conserva una ricevuta e scarta il registro; una lezione che invii viene conservata per la valutazione e, se viene collocata, sta pubblicamente sotto il tuo nome; una richiesta di lingua registra la lingua e l'ora.",
+   "nl": "Oefenpagina's werken volledig op je eigen apparaat, en je houdt zelf het record van je werk bij. Drie handelingen verlaten het apparaat, en elk zegt dat op haar eigen pagina voordat je handelt: validatie ontvangt je record, bewaart een ontvangstbewijs en verwijdert het record; een les die je indient, wordt bewaard voor evaluatie en staat, als zij wordt geplaatst, openbaar onder je naam; een taalverzoek registreert de taal en de tijd.",
+   "ja": "練習ページはあなたのデバイス上だけで動作し、自分の作業の記録は自分で保持します。三つの行為はデバイスを離れますが、それぞれが、あなたが行為する前に、そのページ自体でそう述べています。検証はあなたの記録を受け取り、受領証を保持し、記録を破棄します。提出したレッスンは評価のために保持され、掲載されればあなたの名前で公開されます。言語リクエストは言語と時刻を記録します。"
+  },
+  {
+   "en": "Adding lessons, changes, everything on this site is receipted on",
+   "mr": "Paath bharne, badal, ya site varche sagle kahi receipted aahe",
+   "es": "Añadir lecciones, cambios, todo en este sitio queda registrado en",
+   "fr": "Ajouts de leçons, modifications, tout sur ce site est consigné dans",
+   "it": "Lezioni aggiunte, modifiche, tutto su questo sito viene registrato",
+   "nl": "Lessen toevoegen, wijzigingen, alles op deze site wordt vastgelegd in",
+   "ja": "レッスンの追加、変更、このサイトのすべては"
+  },
+  {
+   "en": "the StegLearn record",
+   "mr": "StegLearn record var",
+   "es": "el registro de StegLearn",
+   "fr": "le registre StegLearn",
+   "it": "nel registro di StegLearn",
+   "nl": "het StegLearn-record",
+   "ja": "StegLearnの記録"
+  },
+  {
+   "en": "StegVerse Lessons",
+   "mr": "StegVerse Paath",
+   "es": "Lecciones de StegVerse",
+   "fr": "Leçons StegVerse",
+   "it": "Lezioni StegVerse",
+   "nl": "StegVerse-lessen",
+   "ja": "StegVerseレッスン"
+  },
+  {
+   "en": "Lessons specific to StegVerse, drawn from the SDK Demo Library and the Anchor Chain.",
+   "mr": "StegVerse sathi khaas paath, SDK Demo Library ani Anchor Chain madhun ghetlele.",
+   "es": "Lecciones específicas de StegVerse, tomadas de la biblioteca de demostraciones del SDK y de la cadena de anclaje.",
+   "fr": "Des leçons propres à StegVerse, tirées de la bibliothèque de démonstrations du SDK et de la chaîne d'ancrage.",
+   "it": "Lezioni specifiche di StegVerse, tratte dalla libreria demo dell'SDK e dalla catena di ancoraggio.",
+   "nl": "Lessen die specifiek zijn voor StegVerse, afkomstig uit de SDK Demo Library en de Anchor Chain.",
+   "ja": "SDKデモライブラリとアンカーチェーンから引いた、StegVerse固有のレッスン。"
+  },
+  {
+   "en": "On this site",
+   "mr": "Ya site var",
+   "es": "En este sitio",
+   "fr": "Sur ce site",
+   "it": "Su questo sito",
+   "nl": "Op deze site",
+   "ja": "このサイトで"
+  },
+  {
+   "en": "The StegLearn Record",
+   "mr": "StegLearn Record",
+   "es": "El registro de StegLearn",
+   "fr": "Le registre StegLearn",
+   "it": "Il registro di StegLearn",
+   "nl": "Het StegLearn-record",
+   "ja": "StegLearnの記録"
+  },
+  {
+   "en": "The anchor chain of this site. Acts receipted here become lessons in this category.",
+   "mr": "Ya site chi anchor chain. Ithe receipt honare kruti ya vibhagat paath hotat.",
+   "es": "La cadena de anclaje de este sitio. Los actos registrados aquí se convierten en lecciones de esta categoría.",
+   "fr": "La chaîne d'ancrage de ce site. Les actes enregistrés ici deviennent des leçons de cette catégorie.",
+   "it": "La catena di ancoraggio di questo sito. Gli atti registrati qui diventano lezioni di questa categoria.",
+   "nl": "De anchor chain van deze site. Handelingen die hier worden vastgelegd, worden lessen in deze categorie.",
+   "ja": "このサイトのアンカーチェーン。ここに記録された行為が、このカテゴリのレッスンになります。"
+  },
+  {
+   "en": "Records",
+   "mr": "Nondi",
+   "es": "Registros",
+   "fr": "Registres",
+   "it": "Registri",
+   "nl": "Records",
+   "ja": "記録"
+  },
+  {
+   "en": "Bindings",
+   "mr": "Bandhan",
+   "es": "Vínculos",
+   "fr": "Liaisons",
+   "it": "Legami",
+   "nl": "Bindingen",
+   "ja": "結びつき"
+  },
+  {
+   "en": "Determinations",
+   "mr": "Nirnay",
+   "es": "Determinaciones",
+   "fr": "Déterminations",
+   "it": "Determinazioni",
+   "nl": "Bepalingen",
+   "ja": "判定"
+  },
+  {
+   "en": "How a record is built, and how anyone can check it.",
+   "mr": "Record kasa banavtat, ani konihi to kasa tapasu shakto.",
+   "es": "Cómo se construye un registro y cómo cualquiera puede comprobarlo.",
+   "fr": "Comment un registre se construit, et comment n'importe qui peut le vérifier.",
+   "it": "Come si costruisce un registro e come chiunque può verificarlo.",
+   "nl": "Hoe een record wordt opgebouwd en hoe iedereen het kan controleren.",
+   "ja": "記録がどのようにつくられ、誰でもそれを確かめられること。"
+  },
+  {
+   "en": "How words, records, and crossings are bound to keys, places, and each other.",
+   "mr": "Shabda, record ani crossing he key, jaga ani ekamekanashi kase bandhle jatat.",
+   "es": "Cómo las palabras, los registros y los cruces se vinculan a claves, lugares y entre sí.",
+   "fr": "Comment les mots, les registres et les croisements se lient aux clés, aux lieux et entre eux.",
+   "it": "Come parole, registri e attraversamenti si legano a chiavi, luoghi e tra loro.",
+   "nl": "Hoe woorden, records en kruisingen worden gebonden aan sleutels, plaatsen en elkaar.",
+   "ja": "言葉、記録、クロッシングが、鍵、場所、そして互いにどう結ばれるか。"
+  },
+  {
+   "en": "How a record is judged, and how your own completion is judged the same way.",
+   "mr": "Record cha nirnay kasa hoto, ani tuzya swatacha purnatecha nirnay tyach prakare kasa hoto.",
+   "es": "Cómo se juzga un registro, y cómo tu propia finalización se juzga de la misma manera.",
+   "fr": "Comment un registre est jugé, et comment ton propre achèvement est jugé de la même façon.",
+   "it": "Come un registro viene giudicato, e come il tuo completamento viene giudicato allo stesso modo.",
+   "nl": "Hoe een record wordt beoordeeld, en hoe je eigen voltooiing op dezelfde manier wordt beoordeeld.",
+   "ja": "記録がどう判定され、あなた自身の修了も同じように判定されること。"
+  },
+  {
+   "en": "After the lessons",
+   "mr": "Paathan nantar",
+   "es": "Después de las lecciones",
+   "fr": "Après les leçons",
+   "it": "Dopo le lezioni",
+   "nl": "Na de lessen",
+   "ja": "レッスンの後に"
+  },
+  {
+   "en": "Completion Validation",
+   "mr": "Purnatechi Padtalni",
+   "es": "Validación de finalización",
+   "fr": "Validation d'achèvement",
+   "it": "Convalida del completamento",
+   "nl": "Voltooiingsvalidatie",
+   "ja": "修了の検証"
+  },
+  {
+   "en": "Assemble your completion record from the eight lessons and request its evaluation.",
+   "mr": "Aath paathanmadhun tuza purnatecha record ekatra kar ani tyachya mulyankanachi magani kar.",
+   "es": "Reúne tu registro de finalización de las ocho lecciones y solicita su evaluación.",
+   "fr": "Assemble ton registre d'achèvement à partir des huit leçons et demande son évaluation.",
+   "it": "Assembla il tuo registro di completamento dalle otto lezioni e richiedine la valutazione.",
+   "nl": "Stel je voltooiingsrecord samen uit de acht lessen en vraag de evaluatie ervan aan.",
+   "ja": "8つのレッスンから修了記録を組み立て、その評価をリクエストします。"
+  },
+  {
+   "en": "For anyone",
+   "mr": "Konasathi hi",
+   "es": "Para cualquiera",
+   "fr": "Pour n'importe qui",
+   "it": "Per chiunque",
+   "nl": "Voor iedereen",
+   "ja": "どなたでも"
+  },
+  {
+   "en": "Recompute a Completion",
+   "mr": "Purnata Punha Tapas",
+   "es": "Recalcular una finalización",
+   "fr": "Recalculer un achèvement",
+   "it": "Ricalcolare un completamento",
+   "nl": "Een voltooiing opnieuw berekenen",
+   "ja": "修了を再計算する"
+  },
+  {
+   "en": "Check a completion record against the segment it stands as on the record.",
+   "mr": "Purnatecha record to jya segment mhanun record var ubha ahe tyachyashi tapas.",
+   "es": "Comprueba un registro de finalización contra el segmento que ocupa en el registro.",
+   "fr": "Vérifie un registre d'achèvement par rapport au segment qu'il occupe dans le registre.",
+   "it": "Verifica un registro di completamento rispetto al segmento che occupa nel registro.",
+   "nl": "Controleer een voltooiingsrecord tegen het segment dat het inneemt in het record.",
+   "ja": "修了記録を、それが記録の上で占めるセグメントと照合します。"
+  },
+  {
+   "en": "Completed all eight lessons?",
+   "mr": "Aathahi paath purna kele?",
+   "es": "¿Terminaste las ocho lecciones?",
+   "fr": "Tu as terminé les huit leçons ?",
+   "it": "Hai completato tutte e otto le lezioni?",
+   "nl": "Heb je alle acht lessen voltooid?",
+   "ja": "8つのレッスンすべてを終えましたか？"
+  },
+  {
+   "en": "Request validation of your completion",
+   "mr": "Tumchya purnatechi padtalni manga",
+   "es": "Solicita la validación de tu finalización",
+   "fr": "Demande la validation de ton achèvement",
+   "it": "Richiedi la convalida del tuo completamento",
+   "nl": "Vraag validatie van je voltooiing aan",
+   "ja": "修了の検証をリクエスト"
+  },
+  {
+   "en": "— and anyone can",
+   "mr": "— ani konihi",
+   "es": "— y cualquiera puede",
+   "fr": "— et n'importe qui peut",
+   "it": "— e chiunque può",
+   "nl": "— en iedereen kan het",
+   "ja": "— そして誰でも"
+  },
+  {
+   "en": "recompute it",
+   "mr": "te punha tapasu shakto",
+   "es": "recalcularla",
+   "fr": "le recalculer",
+   "it": "ricalcolarla",
+   "nl": "opnieuw berekenen",
+   "ja": "再計算できます"
+  },
+  {
+   "en": "The path",
+   "mr": "Marg",
+   "es": "El camino",
+   "fr": "Le chemin",
+   "it": "Il percorso",
+   "nl": "Het pad",
+   "ja": "経路"
+  },
+  {
+   "en": "The Path and the Crossing",
+   "mr": "Marg ani Crossing",
+   "es": "El camino y el cruce",
+   "fr": "Le chemin et la traversée",
+   "it": "Il percorso e l'attraversamento",
+   "nl": "Het pad en de oversteek",
+   "ja": "経路と横断"
+  },
+  {
+   "en": "Named segments in crossing order, in the owner's own words, with the carrier as a variable of the form.",
+   "mr": "Crossing chya kramane nav dilele segment, malakachya swatachya shabdat, carrier ha form cha variable mhanun.",
+   "es": "Segmentos nombrados en orden de cruce, en las propias palabras del propietario, con el portador como variable de la forma.",
+   "fr": "Des segments nommés dans l'ordre de traversée, dans les propres mots du propriétaire, avec le porteur comme variable de la forme.",
+   "it": "Segmenti nominati in ordine di attraversamento, nelle parole proprie del proprietario, con il vettore come variabile della forma.",
+   "nl": "Benoemde segmenten in kruisingsvolgorde, in de eigen woorden van de eigenaar, met de drager als variabele van de vorm.",
+   "ja": "横断の順序で名付けられたセグメント。持ち主自身の言葉で、キャリアを形式の変数として。"
+  },
+  {
+   "en": "The evidence",
+   "mr": "Purava",
+   "es": "La evidencia",
+   "fr": "La preuve",
+   "it": "La prova",
+   "nl": "Het bewijs",
+   "ja": "証拠"
+  },
+  {
+   "en": "Observation and the Evidence Classes",
+   "mr": "Nirikshan ani Purava Varg",
+   "es": "La observación y las clases de evidencia",
+   "fr": "L'observation et les classes de preuves",
+   "it": "L'osservazione e le classi di prova",
+   "nl": "Observatie en de bewijsklassen",
+   "ja": "観測と証拠クラス"
+  },
+  {
+   "en": "The grammar of an observation, and the precedence that decides which evidence grades a segment.",
+   "mr": "Nirikshanache vyakaran, ani jya segment la konte purava grade karte te tharavnara pradhanya kram.",
+   "es": "La gramática de una observación, y la precedencia que decide qué evidencia califica un segmento.",
+   "fr": "La grammaire d'une observation, et la préséance qui décide quelle preuve note un segment.",
+   "it": "La grammatica di un'osservazione, e la precedenza che decide quale prova valuta un segmento.",
+   "nl": "De grammatica van een observatie, en de voorrang die beslist welk bewijs een segment beoordeelt.",
+   "ja": "観測の文法と、どの証拠がセグメントを採点するかを決定する優先順位。"
+  },
+  {
+   "en": "The derivation",
+   "mr": "Vyutpatti",
+   "es": "La derivación",
+   "fr": "La dérivation",
+   "it": "La derivazione",
+   "nl": "De afleiding",
+   "ja": "導出"
+  },
+  {
+   "en": "Derivation at Query Time",
+   "mr": "Query chya veli Vyutpatti",
+   "es": "Derivación en el momento de la consulta",
+   "fr": "La dérivation au moment de la requête",
+   "it": "Derivazione al momento della richiesta",
+   "nl": "Afleiding op het moment van de vraag",
+   "ja": "クエリ時の導出"
+  },
+  {
+   "en": "Five states folded from the record at the moment of asking, and shadowing past the point where the signal died.",
+   "mr": "Vicharnyachya kshani record madhun fold kelelya paach sthiti, ani signal jithe mela tya binduchya pudhe shadowing.",
+   "es": "Cinco estados plegados desde el registro en el momento de preguntar, y el sombreado más allá del punto donde murió la señal.",
+   "fr": "Cinq états pliés à partir du registre au moment de la demande, et l'ombrage au-delà du point où le signal est mort.",
+   "it": "Cinque stati piegati dal registro al momento della domanda, e l'ombreggiatura oltre il punto in cui è morto il segnale.",
+   "nl": "Vijf toestanden gevouwen uit het record op het moment van vragen, en schaduwvorming voorbij het punt waar het signaal stierf.",
+   "ja": "尋ねる瞬間に記録から折り込まれた5つの状態と、信号が死んだ地点を超えたシャドーイング。"
+  },
+  {
+   "en": "The location",
+   "mr": "Sthan",
+   "es": "La ubicación",
+   "fr": "L'emplacement",
+   "it": "La posizione",
+   "nl": "De locatie",
+   "ja": "場所"
+  },
+  {
+   "en": "Localization: Where the Signal Died",
+   "mr": "Sthanikikaran: Signal kuthe mela",
+   "es": "Localización: dónde murió la señal",
+   "fr": "Localisation : où le signal est mort",
+   "it": "Localizzazione: dove è morto il segnale",
+   "nl": "Lokalisatie: waar het signaal stierf",
+   "ja": "局在化：信号が死んだ場所"
+  },
+  {
+   "en": "The first degraded segment is the address, and the branch that names a missing observation instead.",
+   "mr": "Pahila degrade jhalela segment mhanje patta, ani tyaivaji haravlele nirikshan nav denari shakha.",
+   "es": "El primer segmento degradado es la dirección, y la rama que en su lugar nombra una observación ausente.",
+   "fr": "Le premier segment dégradé est l'adresse, et la branche qui nomme à la place une observation manquante.",
+   "it": "Il primo segmento degradato è l'indirizzo, e il ramo che invece nomina un'osservazione mancante.",
+   "nl": "Het eerste gedegradeerde segment is het adres, en de tak die in plaats daarvan een ontbrekende observatie benoemt.",
+   "ja": "最初に劣化したセグメントが住所であり、その代わりに欠けた観測を名指す分岐。"
+  },
+  {
+   "en": "The class",
+   "mr": "Varg",
+   "es": "La clase",
+   "fr": "La classe",
+   "it": "La classe",
+   "nl": "De klasse",
+   "ja": "クラス"
+  },
+  {
+   "en": "Failure Classification",
+   "mr": "Apayash Vargikaran",
+   "es": "Clasificación de fallos",
+   "fr": "Classification des défaillances",
+   "it": "Classificazione dei guasti",
+   "nl": "Faalclassificatie",
+   "ja": "障害の分類"
+  },
+  {
+   "en": "The failure of the path, the failure of the watching, and the defective run that teaches the difference.",
+   "mr": "Margache apayash, watching che apayash, ani farak shikavnari sadosh dhaav.",
+   "es": "El fallo del camino, el fallo de la observación, y la ejecución defectuosa que enseña la diferencia.",
+   "fr": "La défaillance du chemin, la défaillance de l'observation, et l'exécution défectueuse qui enseigne la différence.",
+   "it": "Il guasto del percorso, il guasto dell'osservazione, e l'esecuzione difettosa che insegna la differenza.",
+   "nl": "Het falen van het pad, het falen van het kijken, en de defecte run die het verschil leert.",
+   "ja": "経路の障害、観察の障害、そして違いを教える欠陥のある実行。"
+  },
+  {
+   "en": "The overlay",
+   "mr": "Overlay",
+   "es": "La superposición",
+   "fr": "La superposition",
+   "it": "La sovrapposizione",
+   "nl": "De overlay",
+   "ja": "オーバーレイ"
+  },
+  {
+   "en": "The Dual Receipt Overlay",
+   "mr": "Don Pavtyancha Overlay",
+   "es": "La superposición del doble recibo",
+   "fr": "La superposition du double reçu",
+   "it": "La sovrapposizione della doppia ricevuta",
+   "nl": "De overlay van het dubbele ontvangstbewijs",
+   "ja": "二重領収書のオーバーレイ"
+  },
+  {
+   "en": "Two independent derivations of one crossing, receipted as a pair: 334 pairs, a trained network, human EEG.",
+   "mr": "Ekach crossing chya don swatantra vyutpatti, jodi mhanun pavati dilelya: 334 jodya, ek prashikshit network, manavi EEG.",
+   "es": "Dos derivaciones independientes de un cruce, registradas como un par: 334 pares, una red entrenada, EEG humano.",
+   "fr": "Deux dérivations indépendantes d'une traversée, consignées comme une paire : 334 paires, un réseau entraîné, EEG humain.",
+   "it": "Due derivazioni indipendenti di un attraversamento, registrate come una coppia: 334 coppie, una rete addestrata, EEG umano.",
+   "nl": "Twee onafhankelijke afleidingen van één kruising, als een paar van een ontvangstbewijs voorzien: 334 paren, een getraind netwerk, menselijk EEG.",
+   "ja": "1つの横断に対する2つの独立した導出が、ペアとして領収されました：334ペア、訓練されたネットワーク、人間のEEG。"
+  },
+  {
+   "en": "The floor",
+   "mr": "Patli",
+   "es": "El suelo",
+   "fr": "Le plancher",
+   "it": "Il fondo",
+   "nl": "De vloer",
+   "ja": "フロア"
+  },
+  {
+   "en": "The Noise Floor",
+   "mr": "Noise Floor",
+   "es": "El suelo de ruido",
+   "fr": "Le plancher de bruit",
+   "it": "Il fondo di rumore",
+   "nl": "De ruisvloer",
+   "ja": "ノイズフロア"
+  },
+  {
+   "en": "Grades taken from divergence against a stated floor, never from digest equality alone.",
+   "mr": "Sangitlelya patli viruddha vichalanavarun ghetlele grade, kadhich fakt digest samanatevarun nahi.",
+   "es": "Calificaciones tomadas de la divergencia frente a un suelo declarado, nunca solo de la igualdad de digest.",
+   "fr": "Des notes prises de la divergence par rapport à un plancher déclaré, jamais de la seule égalité de digest.",
+   "it": "Valutazioni prese dalla divergenza rispetto a un fondo dichiarato, mai dalla sola uguaglianza di digest.",
+   "nl": "Beoordelingen genomen uit divergentie tegen een vermelde vloer, nooit uit alleen digest-gelijkheid.",
+   "ja": "明示されたフロアに対する乖離から取られたグレードであり、ダイジェストの一致だけから取ることは決してありません。"
+  },
+  {
+   "en": "The words",
+   "mr": "Shabd",
+   "es": "Las palabras",
+   "fr": "Les mots",
+   "it": "Le parole",
+   "nl": "De woorden",
+   "ja": "言葉"
+  },
+  {
+   "en": "Attribution in Plain Words",
+   "mr": "Sadhya shabdat shrey",
+   "es": "Atribución en palabras sencillas",
+   "fr": "L'attribution en mots simples",
+   "it": "Attribuzione in parole semplici",
+   "nl": "Toeschrijving in gewone woorden",
+   "ja": "平易な言葉での帰属"
+  },
+  {
+   "en": "The owner's report and the exoneration form, the corpus as comparison set, and the ratings display.",
+   "mr": "Malakacha report ani doshmukti cha form, tulana sanch mhanun corpus, ani ratings display.",
+   "es": "El informe del propietario y el formulario de exoneración, el corpus como conjunto de comparación, y la visualización de calificaciones.",
+   "fr": "Le rapport du propriétaire et le formulaire d'exonération, le corpus comme ensemble de comparaison, et l'affichage des évaluations.",
+   "it": "Il rapporto del proprietario e il modulo di esonero, il corpus come insieme di confronto, e la visualizzazione delle valutazioni.",
+   "nl": "Het rapport van de eigenaar en het vrijpleitingsformulier, het corpus als vergelijkingsset, en de beoordelingsweergave.",
+   "ja": "持ち主のレポートと免責の形式、比較セットとしてのコーパス、そして評価表示。"
+  },
+  {
+   "en": "The bench",
+   "mr": "Bench",
+   "es": "El banco",
+   "fr": "Le banc",
+   "it": "Il banco",
+   "nl": "De bank",
+   "ja": "ベンチ"
+  },
+  {
+   "en": "· Signal Bench",
+   "mr": "· Signal Bench",
+   "es": "· El banco de señales",
+   "fr": "· Le banc de signaux",
+   "it": "· Il banco dei segnali",
+   "nl": "· De signaalbank",
+   "ja": "· 信号ベンチ"
+  },
+  {
+   "en": "Three paths and their observations: derive every segment, localize, classify, checked in the page.",
+   "mr": "Teen marg ani tyanchi nirikshane: pratyek segment derive kara, localize kara, classify kara, panat tapaslele.",
+   "es": "Tres caminos y sus observaciones: deriva cada segmento, localiza, clasifica, comprobado en la página.",
+   "fr": "Trois chemins et leurs observations : dérive chaque segment, localise, classe, vérifié dans la page.",
+   "it": "Tre percorsi e le loro osservazioni: deriva ogni segmento, localizza, classifica, verificato nella pagina.",
+   "nl": "Drie paden en hun observaties: leid elk segment af, lokaliseer, classificeer, gecontroleerd in de pagina.",
+   "ja": "3つの経路とその観測：すべてのセグメントを導出し、局在化し、分類し、ページ内で確認されます。"
+  },
+  {
+   "en": "The refusal",
+   "mr": "Nakar",
+   "es": "El rechazo",
+   "fr": "Le refus",
+   "it": "Il rifiuto",
+   "nl": "De weigering",
+   "ja": "拒否"
+  },
+  {
+   "en": "The Refused Placement",
+   "mr": "Nakarleli Placement",
+   "es": "La colocación rechazada",
+   "fr": "Le placement refusé",
+   "it": "Il posizionamento rifiutato",
+   "nl": "De geweigerde plaatsing",
+   "ja": "拒否された配置"
+  },
+  {
+   "en": "A paid placement refused because the payment's outcome does not yet stand receipted, and the refusal receipted with its cure named.",
+   "mr": "Paise bharleli placement nakarli karan payment cha nikal ajunahi receipt kelela ubha nahi, ani nakar tyachya upayachya nav sah receipt kelela.",
+   "es": "Una colocación pagada rechazada porque el resultado del pago aún no consta recibido, y el rechazo recibido con su cura nombrada.",
+   "fr": "Un placement payé refusé parce que le résultat du paiement ne se tient pas encore reçu, et le refus reçu avec son remède nommé.",
+   "it": "Un posizionamento pagato rifiutato perché l'esito del pagamento non sta ancora ricevuto, e il rifiuto ricevuto con la sua cura nominata.",
+   "nl": "Een betaalde plaatsing geweigerd omdat de uitkomst van de betaling nog niet ontvangen staat, en de weigering ontvangen met haar genezing genoemd.",
+   "ja": "支払われた配置が拒否されました。なぜなら、支払いの結果がまだ領収されて立っておらず、拒否はその是正策を名指して領収されたからです。"
+  },
+  {
+   "en": "The form",
+   "mr": "Swarup",
+   "es": "La forma",
+   "fr": "La forme",
+   "it": "La forma",
+   "nl": "De vorm",
+   "ja": "形式"
+  },
+  {
+   "en": "The Anchor Chain's Canonical Form",
+   "mr": "Anchor Chain che Canonical Form",
+   "es": "La forma canónica de la cadena de anclaje",
+   "fr": "La forme canonique de la chaîne d'ancrage",
+   "it": "La forma canonica della catena di ancoraggio",
+   "nl": "De canonieke vorm van de ankerketen",
+   "ja": "アンカーチェーンの正規形"
+  },
+  {
+   "en": "Which bytes a stranger hashes to check the anchor chain: the four facts, stated, after an outside examiner found them nowhere stated.",
+   "mr": "Anolakhi vyakti anchor chain tapasanyasaathi kontya bytes cha hash karate: chaar tathye, sangitaleli, baherchya parikshakala ti kuthehi sangitaleli sapadli nahit tyanantar.",
+   "es": "Qué bytes hashea un extraño para comprobar la cadena de anclaje: los cuatro hechos, declarados, después de que un examinador externo no los encontrara declarados en ninguna parte.",
+   "fr": "Quels octets un étranger hache pour vérifier la chaîne d'ancrage : les quatre faits, énoncés, après qu'un examinateur extérieur ne les a trouvés énoncés nulle part.",
+   "it": "Quali byte un estraneo hasha per controllare la catena di ancoraggio: i quattro fatti, dichiarati, dopo che un esaminatore esterno non li ha trovati dichiarati da nessuna parte.",
+   "nl": "Welke bytes een vreemde hasht om de ankerketen te controleren: de vier feiten, vermeld, nadat een externe onderzoeker ze nergens vermeld vond.",
+   "ja": "見知らぬ人がアンカーチェーンを確認するためにハッシュするバイト：4つの事実が述べられています。外部の審査官が、それらがどこにも述べられていないことを発見した後のことです。"
+  },
+  {
+   "en": "The orders",
+   "mr": "Kram",
+   "es": "Los órdenes",
+   "fr": "Les ordres",
+   "it": "Gli ordini",
+   "nl": "De volgordes",
+   "ja": "順序"
+  },
+  {
+   "en": "Revocation and Release: The Two Orders",
+   "mr": "Radd Karane aani Release: Don Kram",
+   "es": "Revocación y liberación: los dos órdenes",
+   "fr": "Révocation et libération: les deux ordres",
+   "it": "Revoca e rilascio: i due ordini",
+   "nl": "Herroeping en vrijgave: de twee volgordes",
+   "ja": "取消と解放:二つの順序"
+  },
+  {
+   "en": "One crossing, two orders of the same two acts, and two different folds: what order does to a disposition.",
+   "mr": "Ek crossing, tyach don krutinche don kram, ani don vegle folds: kram disposition la kay karato.",
+   "es": "Un cruce, dos órdenes de los mismos dos actos, y dos pliegues diferentes: lo que el orden le hace a una disposición.",
+   "fr": "Un croisement, deux ordres des mêmes deux actes, et deux plis différents : ce que l'ordre fait à une disposition.",
+   "it": "Un attraversamento, due ordini degli stessi due atti, e due pieghe diverse: cosa fa l'ordine a una disposizione.",
+   "nl": "Eén crossing, twee volgordes van dezelfde twee handelingen, en twee verschillende vouwen: wat volgorde met een dispositie doet.",
+   "ja": "1つのクロッシング、同じ2つの行為の2つの順序、そして2つの異なる折りたたみ。順序がディスポジションに対して何をするか。"
+  },
+  {
+   "en": "Segment stands open",
+   "mr": "Segment ughada ubha aahe",
+   "es": "El segmento permanece abierto",
+   "fr": "Le segment reste ouvert",
+   "it": "Il segmento resta aperto",
+   "nl": "Segment staat open",
+   "ja": "セグメントは開いたまま"
+  },
+  {
+   "en": "Pay-As-You-Go Series",
+   "mr": "Pay-As-You-Go Series",
+   "es": "Serie de pago por uso",
+   "fr": "Série au paiement à l'usage",
+   "it": "Serie a consumo",
+   "nl": "Serie met betalen naar gebruik",
+   "ja": "従量課金シリーズ"
+  },
+  {
+   "en": "Path A lessons, free on a device the learner already holds up to each lesson's resource gate; every gate shows its derived stack.",
+   "mr": "Path A che paath, shikanara aadhich dharun asalelya device var pratyek paathachya resource gate paryant moft; pratyek gate tyacha derived stack dakhavto.",
+   "es": "Lecciones de Path A, gratuitas en un dispositivo que el alumno ya tiene hasta la puerta de recursos de cada lección; cada puerta muestra su pila derivada.",
+   "fr": "Leçons Path A, gratuites sur un appareil que l'apprenant détient déjà jusqu'à la porte de ressources de chaque leçon ; chaque porte montre sa pile dérivée.",
+   "it": "Lezioni di Path A, gratuite su un dispositivo che lo studente già possiede fino al cancello di risorse di ogni lezione; ogni cancello mostra la sua pila derivata.",
+   "nl": "Path A-lessen, gratis op een apparaat dat de leerling al heeft tot aan de resourcepoort van elke les; elke poort toont zijn afgeleide stapel.",
+   "ja": "Path Aのレッスン。各レッスンのリソースゲートまでは、学習者がすでに持っている端末で無料。各ゲートは、その導出されたスタックを表示します。"
+  },
+  {
+   "en": "The series",
+   "mr": "Malika",
+   "es": "La serie",
+   "fr": "La série",
+   "it": "La serie",
+   "nl": "De reeks",
+   "ja": "シリーズ"
+  },
+  {
+   "en": "StegLearn Pay-As-You-Go Series",
+   "mr": "StegLearn Pay-As-You-Go Series",
+   "es": "Serie de pago por uso de StegLearn",
+   "fr": "Série au paiement à l'usage de StegLearn",
+   "it": "Serie a consumo di StegLearn",
+   "nl": "StegLearn-serie met betalen naar gebruik",
+   "ja": "StegLearn の従量課金シリーズ"
+  },
+  {
+   "en": "Phases 0, 1, and 2: thirty-two lessons, each with its free part, its gate, its derived stack, and the completion rule.",
+   "mr": "Tappe 0, 1, aani 2: battis paath, pratyek paathat tyacha moft bhag, tyache gate, tyacha derived stack, aani purnatecha niyam.",
+   "es": "Fases 0, 1 y 2: treinta y dos lecciones, cada una con su parte gratuita, su puerta, su pila derivada y la regla de finalización.",
+   "fr": "Phases 0, 1 et 2 : trente-deux leçons, chacune avec sa partie gratuite, sa porte, sa pile dérivée et la règle d'achèvement.",
+   "it": "Fasi 0, 1 e 2: trentadue lezioni, ciascuna con la sua parte gratuita, il suo cancello, la sua pila derivata e la regola di completamento.",
+   "nl": "Fasen 0, 1 en 2: tweeëndertig lessen, elk met zijn gratis deel, zijn poort, zijn afgeleide stapel en de voltooiingsregel.",
+   "ja": "フェーズ0、1、2: 32のレッスン。それぞれに無料の部分、そのゲート、その導出されたスタック、そして修了のルールがあります。"
+  },
+  {
+   "en": "Lesson 01",
+   "mr": "Paath 01",
+   "es": "Lección 01",
+   "fr": "Leçon 01",
+   "it": "Lezione 01",
+   "nl": "Les 01",
+   "ja": "レッスン 01"
+  },
+  {
+   "en": "Command Line Foundations",
+   "mr": "Command Line Foundations",
+   "es": "Fundamentos de la línea de comandos",
+   "fr": "Fondements de la ligne de commande",
+   "it": "Fondamenti della riga di comando",
+   "nl": "Grondbeginselen van de opdrachtregel",
+   "ja": "コマンドラインの基礎"
+  },
+  {
+   "en": "The full reading, the two-form counterpart table, and five practice acts on your own device, a laptop, a school machine, or Termux on a phone.",
+   "mr": "Purna vachan, two-form counterpart table, aani tumchya swatachya device var paach practice acts, ek laptop, ek school machine, kinva phone var Termux.",
+   "es": "La lectura completa, la tabla de contrapartes de dos formas y cinco actos de práctica en tu propio dispositivo, una computadora portátil, una máquina escolar o Termux en un teléfono.",
+   "fr": "La lecture complète, le tableau des équivalents en deux formes et cinq actes de pratique sur votre propre appareil, un ordinateur portable, une machine d'école, ou Termux sur un téléphone.",
+   "it": "La lettura completa, la tabella delle controparti a due forme e cinque atti di pratica sul tuo dispositivo, un laptop, una macchina scolastica, o Termux su un telefono.",
+   "nl": "De volledige lezing, de tegenhangertabel in twee vormen en vijf oefenhandelingen op je eigen apparaat, een laptop, een schoolmachine, of Termux op een telefoon.",
+   "ja": "完全な読み物、二つの形式の対応表、そして自分の端末での五つの実践行為、ノートパソコン、学校のマシン、または電話の Termux で。"
+  },
+  {
+   "en": "Lesson 02",
+   "mr": "Paath 02",
+   "es": "Lección 02",
+   "fr": "Leçon 02",
+   "it": "Lezione 02",
+   "nl": "Les 02",
+   "ja": "レッスン 02"
+  },
+  {
+   "en": "Operating System Basics",
+   "mr": "Operating System Basics",
+   "es": "Fundamentos del sistema operativo",
+   "fr": "Fondements du système d'exploitation",
+   "it": "Fondamenti del sistema operativo",
+   "nl": "Grondbeginselen van het besturingssysteem",
+   "ja": "オペレーティングシステムの基礎"
+  },
+  {
+   "en": "The full reading, the two-form counterpart table, and five practice acts on your own device: files, processes, memory, permissions, environment, services.",
+   "mr": "Purna vachan, two-form counterpart table, aani tumchya swatachya device var paach practice acts: files, processes, memory, permissions, environment, services.",
+   "es": "La lectura completa, la tabla de contrapartes de dos formas y cinco actos de práctica en tu propio dispositivo: archivos, procesos, memoria, permisos, entorno, servicios.",
+   "fr": "La lecture complète, le tableau des équivalents en deux formes et cinq actes de pratique sur votre propre appareil : fichiers, processus, mémoire, permissions, environnement, services.",
+   "it": "La lettura completa, la tabella delle controparti a due forme e cinque atti di pratica sul tuo dispositivo: file, processi, memoria, permessi, ambiente, servizi.",
+   "nl": "De volledige lezing, de tegenhangertabel in twee vormen en vijf oefenhandelingen op je eigen apparaat: bestanden, processen, geheugen, permissies, omgeving, services.",
+   "ja": "完全な読み物、二つの形式の対応表、そして自分の端末での五つの実践行為: ファイル、プロセス、メモリ、権限、環境、サービス。"
+  },
+  {
+   "en": "Lesson 03",
+   "mr": "Paath 03",
+   "es": "Lección 03",
+   "fr": "Leçon 03",
+   "it": "Lezione 03",
+   "nl": "Les 03",
+   "ja": "レッスン 03"
+  },
+  {
+   "en": "Networking Basics",
+   "mr": "Networking Basics",
+   "es": "Conceptos básicos de redes",
+   "fr": "Notions de base sur les réseaux",
+   "it": "Nozioni di base sulle reti",
+   "nl": "Basisbeginselen van netwerken",
+   "ja": "ネットワーキングの基礎"
+  },
+  {
+   "en": "The full reading, the two-form counterpart table, and five practice acts on your own device: addresses, DNS, ports, transports, HTTP.",
+   "mr": "Purna vachan, two-form counterpart table, aani tumchya swatachya device var paach practice acts: addresses, DNS, ports, transports, HTTP.",
+   "es": "La lectura completa, la tabla de contrapartes de dos formas y cinco actos de práctica en tu propio dispositivo: direcciones, DNS, puertos, transportes, HTTP.",
+   "fr": "La lecture complète, le tableau des équivalents en deux formes et cinq actes de pratique sur votre propre appareil : adresses, DNS, ports, transports, HTTP.",
+   "it": "La lettura completa, la tabella delle controparti a due forme e cinque atti di pratica sul tuo dispositivo: indirizzi, DNS, porte, trasporti, HTTP.",
+   "nl": "De volledige lezing, de tegenhangertabel in twee vormen en vijf oefenhandelingen op je eigen apparaat: adressen, DNS, poorten, transporten, HTTP.",
+   "ja": "完全な読み物、二つの形式の対応表、そして自分の端末での五つの実践行為: アドレス、DNS、ポート、トランスポート、HTTP。"
+  },
+  {
+   "en": "Lesson 04",
+   "mr": "Paath 04",
+   "es": "Lección 04",
+   "fr": "Leçon 04",
+   "it": "Lezione 04",
+   "nl": "Les 04",
+   "ja": "レッスン 04"
+  },
+  {
+   "en": "Web Foundations",
+   "mr": "Web Foundations",
+   "es": "Fundamentos web",
+   "fr": "Fondements du web",
+   "it": "Fondamenti del web",
+   "nl": "Webfundamenten",
+   "ja": "ウェブの基礎"
+  },
+  {
+   "en": "The full reading, the two-form counterpart table, and five practice acts on your own device, including the roadmap practice task: curl a public API and read its JSON and status.",
+   "mr": "Purna vachan, two-form counterpart table, aani tumchya swatachya device var paach practice acts, roadmap practice task sahit: ek public API la curl kara aani tyacha JSON aani status vacha.",
+   "es": "La lectura completa, la tabla de contrapartes de dos formas y cinco actos de práctica en tu propio dispositivo, incluida la tarea de práctica de la hoja de ruta: haz curl a una API pública y lee su JSON y su estado.",
+   "fr": "La lecture complète, le tableau des équivalents en deux formes et cinq actes de pratique sur votre propre appareil, y compris la tâche de pratique de la feuille de route : faites un curl sur une API publique et lisez son JSON et son statut.",
+   "it": "La lettura completa, la tabella delle controparti a due forme e cinque atti di pratica sul tuo dispositivo, incluso il compito di pratica della roadmap: fai curl a un'API pubblica e leggi il suo JSON e il suo stato.",
+   "nl": "De volledige lezing, de tegenhangertabel in twee vormen en vijf oefenhandelingen op je eigen apparaat, inclusief de oefentaak van de routekaart: curl een openbare API en lees zijn JSON en status.",
+   "ja": "完全な読み物、二つの形式の対応表、そして自分の端末での五つの実践行為、ロードマップの実践課題を含みます。公開 API に curl し、その JSON とステータスを読むことです。"
+  },
+  {
+   "en": "Lesson 05",
+   "mr": "Paath 05",
+   "es": "Lección 05",
+   "fr": "Leçon 05",
+   "it": "Lezione 05",
+   "nl": "Les 05",
+   "ja": "レッスン 05"
+  },
+  {
+   "en": "Developer Workflow: Git and GitHub",
+   "mr": "Developer Workflow: Git and GitHub",
+   "es": "Flujo de trabajo del desarrollador: Git y GitHub",
+   "fr": "Flux de travail du développeur : Git et GitHub",
+   "it": "Flusso di lavoro dello sviluppatore: Git e GitHub",
+   "nl": "Ontwikkelaarsworkflow: Git en GitHub",
+   "ja": "開発者ワークフロー：GitとGitHub"
+  },
+  {
+   "en": "The full reading, the two-form counterpart table, and five practice acts on your own device, including the roadmap practice task: a repository with small commits every session.",
+   "mr": "Purna vachan, two-form counterpart table, aani tumchya swatachya device var paach practice acts, roadmap practice task sahit: pratyek session madhe lahan commits asalela ek repository.",
+   "es": "La lectura completa, la tabla de contrapartes de dos formas y cinco actos de práctica en tu propio dispositivo, incluida la tarea de práctica de la hoja de ruta: un repositorio con commits pequeños en cada sesión.",
+   "fr": "La lecture complète, le tableau des équivalents en deux formes et cinq actes de pratique sur votre propre appareil, y compris la tâche de pratique de la feuille de route : un dépôt avec de petits commits à chaque session.",
+   "it": "La lettura completa, la tabella delle controparti a due forme e cinque atti di pratica sul tuo dispositivo, incluso il compito di pratica della roadmap: un repository con piccoli commit a ogni sessione.",
+   "nl": "De volledige lezing, de tegenhangertabel in twee vormen en vijf oefenhandelingen op je eigen apparaat, inclusief de oefentaak van de routekaart: een repository met kleine commits in elke sessie.",
+   "ja": "完全な読み物、二つの形式の対応表、そして自分の端末での五つの実践行為、ロードマップの実践課題を含みます。セッションごとに小さな commit を持つリポジトリです。"
+  },
+  {
+   "en": "Lesson 06",
+   "mr": "Paath 06",
+   "es": "Lección 06",
+   "fr": "Leçon 06",
+   "it": "Lezione 06",
+   "nl": "Les 06",
+   "ja": "レッスン 06"
+  },
+  {
+   "en": "Python Environments",
+   "mr": "Python Environments",
+   "es": "Entornos de Python",
+   "fr": "Environnements Python",
+   "it": "Ambienti Python",
+   "nl": "Python-omgevingen",
+   "ja": "Python Environments"
+  },
+  {
+   "en": "The full reading, the two-form counterpart table, and five practice acts on your own device: installation, pip, venv, requirements, configuration, key hygiene.",
+   "mr": "Purna vachan, two-form counterpart table, aani tumchya swatachya device var paach practice acts: installation, pip, venv, requirements, configuration, key hygiene.",
+   "es": "La lectura completa, la tabla de contrapartes de dos formas y cinco actos de práctica en tu propio dispositivo: instalación, pip, venv, requisitos, configuración, higiene de claves.",
+   "fr": "La lecture complète, le tableau des équivalents en deux formes et cinq actes de pratique sur votre propre appareil : installation, pip, venv, exigences, configuration, hygiène des clés.",
+   "it": "La lettura completa, la tabella delle controparti a due forme e cinque atti di pratica sul tuo dispositivo: installazione, pip, venv, requisiti, configurazione, igiene delle chiavi.",
+   "nl": "De volledige lezing, de tegenhangertabel in twee vormen en vijf oefenhandelingen op je eigen apparaat: installatie, pip, venv, requirements, configuratie, sleutelhygiëne.",
+   "ja": "完全な読み物、二つの形式の対応表、そして自分の端末での五つの実践行為: インストール、pip、venv、requirements、設定、キーの衛生管理。"
+  },
+  {
+   "en": "Lesson 09",
+   "mr": "Paath 09",
+   "es": "Lección 09",
+   "fr": "Leçon 09",
+   "it": "Lezione 09",
+   "nl": "Les 09",
+   "ja": "レッスン 09"
+  },
+  {
+   "en": "Core Python: Syntax, Types, and Functions",
+   "mr": "Core Python: Syntax, Types, ani Functions",
+   "es": "Python básico: sintaxis, tipos y funciones",
+   "fr": "Python de base : syntaxe, types et fonctions",
+   "it": "Python di base: sintassi, tipi e funzioni",
+   "nl": "Kern-Python: syntaxis, typen en functies",
+   "ja": "コア Python：構文、型、関数"
+  },
+  {
+   "en": "The full reading, the two-form counterpart table, and five practice acts on your own device: variables, types, operators, conditions, loops, functions, and scope.",
+   "mr": "Purna vachan, two-form counterpart table, aani tumchya swatachya device var paach practice acts: variables, types, operators, conditions, loops, functions, aani scope.",
+   "es": "La lectura completa, la tabla de contrapartes de dos formas y cinco actos de práctica en tu propio dispositivo: variables, tipos, operadores, condiciones, bucles, funciones y alcance.",
+   "fr": "La lecture complète, le tableau des équivalents en deux formes et cinq actes de pratique sur votre propre appareil : variables, types, opérateurs, conditions, boucles, fonctions et portée.",
+   "it": "La lettura completa, la tabella delle controparti a due forme e cinque atti di pratica sul tuo dispositivo: variabili, tipi, operatori, condizioni, cicli, funzioni e ambito.",
+   "nl": "De volledige lezing, de tegenhangertabel in twee vormen en vijf oefenhandelingen op je eigen apparaat: variabelen, typen, operatoren, voorwaarden, lussen, functies en scope.",
+   "ja": "完全な読み物、二つの形式の対応表、そして自分の端末での五つの実践行為: 変数、型、演算子、条件、ループ、関数とスコープ。"
+  },
+  {
+   "en": "Lesson 10",
+   "mr": "Paath 10",
+   "es": "Lección 10",
+   "fr": "Leçon 10",
+   "it": "Lezione 10",
+   "nl": "Les 10",
+   "ja": "レッスン 10"
+  },
+  {
+   "en": "Python Data Structures",
+   "mr": "Python Data Structures",
+   "es": "Estructuras de datos de Python",
+   "fr": "Structures de données Python",
+   "it": "Strutture dati Python",
+   "nl": "Python-datastructuren",
+   "ja": "Python データ構造"
+  },
+  {
+   "en": "The full reading, the two-form counterpart table, and five practice acts on your own device: strings, lists, tuples, sets, dictionaries, stacks, and queues.",
+   "mr": "Purna vachan, two-form counterpart table, aani tumchya swatachya device var paach practice acts: strings, lists, tuples, sets, dictionaries, stacks, aani queues.",
+   "es": "La lectura completa, la tabla de contrapartes de dos formas y cinco actos de práctica en tu propio dispositivo: cadenas, listas, tuplas, conjuntos, diccionarios, pilas y colas.",
+   "fr": "La lecture complète, le tableau des équivalents en deux formes et cinq actes de pratique sur votre propre appareil : chaînes, listes, tuples, ensembles, dictionnaires, piles et files.",
+   "it": "La lettura completa, la tabella delle controparti a due forme e cinque atti di pratica sul tuo dispositivo: stringhe, liste, tuple, insiemi, dizionari, stack e code.",
+   "nl": "De volledige lezing, de tegenhangertabel in twee vormen en vijf oefenhandelingen op je eigen apparaat: strings, lijsten, tuples, sets, woordenboeken, stacks en wachtrijen.",
+   "ja": "完全な読み物、二つの形式の対応表、そして自分の端末での五つの実践行為: 文字列、リスト、タプル、集合、辞書、スタックとキュー。"
+  },
+  {
+   "en": "Lesson 11",
+   "mr": "Paath 11",
+   "es": "Lección 11",
+   "fr": "Leçon 11",
+   "it": "Lezione 11",
+   "nl": "Les 11",
+   "ja": "レッスン 11"
+  },
+  {
+   "en": "Intermediate Python: Exceptions, Modules, and Generators",
+   "mr": "Intermediate Python: Exceptions, Modules, ani Generators",
+   "es": "Python intermedio: excepciones, módulos y generadores",
+   "fr": "Python intermédiaire : exceptions, modules et générateurs",
+   "it": "Python intermedio: eccezioni, moduli e generatori",
+   "nl": "Python voor gevorderden: uitzonderingen, modules en generatoren",
+   "ja": "中級 Python：例外、モジュール、ジェネレータ"
+  },
+  {
+   "en": "The full reading, the two-form counterpart table, and five practice acts on your own device: exceptions, modules, packages, comprehensions, iterators, and generators.",
+   "mr": "Purna vachan, two-form counterpart table, aani tumchya swatachya device var paach practice acts: exceptions, modules, packages, comprehensions, iterators, aani generators.",
+   "es": "La lectura completa, la tabla de contrapartes de dos formas y cinco actos de práctica en tu propio dispositivo: excepciones, módulos, paquetes, comprensiones, iteradores y generadores.",
+   "fr": "La lecture complète, le tableau des équivalents en deux formes et cinq actes de pratique sur votre propre appareil : exceptions, modules, paquets, compréhensions, itérateurs et générateurs.",
+   "it": "La lettura completa, la tabella delle controparti a due forme e cinque atti di pratica sul tuo dispositivo: eccezioni, moduli, pacchetti, comprehension, iteratori e generatori.",
+   "nl": "De volledige lezing, de tegenhangertabel in twee vormen en vijf oefenhandelingen op je eigen apparaat: exceptions, modules, packages, comprehensions, iterators en generators.",
+   "ja": "完全な読み物、二つの形式の対応表、そして自分の端末での五つの実践行為: 例外、モジュール、パッケージ、内包表記、イテレータとジェネレータ。"
+  },
+  {
+   "en": "Lesson 12",
+   "mr": "Paath 12",
+   "es": "Lección 12",
+   "fr": "Leçon 12",
+   "it": "Lezione 12",
+   "nl": "Les 12",
+   "ja": "レッスン 12"
+  },
+  {
+   "en": "Object-Oriented Design",
+   "mr": "Object-Oriented Design",
+   "es": "Diseño orientado a objetos",
+   "fr": "Conception orientée objet",
+   "it": "Progettazione orientata agli oggetti",
+   "nl": "Objectgeoriënteerd ontwerp",
+   "ja": "オブジェクト指向設計"
+  },
+  {
+   "en": "The full reading, the two-form counterpart table, and five practice acts on your own device: classes, composition, interfaces and protocols, dataclasses, and the SOLID basics.",
+   "mr": "Purna vachan, two-form counterpart table, aani tumchya swatachya device var paach practice acts: classes, composition, interfaces aani protocols, dataclasses, aani SOLID basics.",
+   "es": "La lectura completa, la tabla de contrapartes de dos formas y cinco actos de práctica en tu propio dispositivo: clases, composición, interfaces y protocolos, dataclasses y los fundamentos de SOLID.",
+   "fr": "La lecture complète, le tableau des équivalents en deux formes et cinq actes de pratique sur votre propre appareil : classes, composition, interfaces et protocoles, dataclasses et les bases de SOLID.",
+   "it": "La lettura completa, la tabella delle controparti a due forme e cinque atti di pratica sul tuo dispositivo: classi, composizione, interfacce e protocolli, dataclass e le basi di SOLID.",
+   "nl": "De volledige lezing, de tegenhangertabel in twee vormen en vijf oefenhandelingen op je eigen apparaat: klassen, compositie, interfaces en protocollen, dataclasses en de SOLID-basis.",
+   "ja": "完全な読み物、二つの形式の対応表、そして自分の端末での五つの実践行為: クラス、コンポジション、インターフェースとプロトコル、dataclass と SOLID の基礎。"
+  },
+  {
+   "en": "Lesson 13",
+   "mr": "Paath 13",
+   "es": "Lección 13",
+   "fr": "Leçon 13",
+   "it": "Lezione 13",
+   "nl": "Les 13",
+   "ja": "レッスン 13"
+  },
+  {
+   "en": "Files and Data",
+   "mr": "Files ani Data",
+   "es": "Archivos y datos",
+   "fr": "Fichiers et données",
+   "it": "File e dati",
+   "nl": "Bestanden en gegevens",
+   "ja": "ファイルとデータ"
+  },
+  {
+   "en": "The full reading, the two-form counterpart table, and five practice acts on your own device: CSV, JSON, pathlib, serialization, and SQLite.",
+   "mr": "Purna vachan, two-form counterpart table, aani tumchya swatachya device var paach practice acts: CSV, JSON, pathlib, serialization, aani SQLite.",
+   "es": "La lectura completa, la tabla de contrapartes de dos formas y cinco actos de práctica en tu propio dispositivo: CSV, JSON, pathlib, serialización y SQLite.",
+   "fr": "La lecture complète, le tableau des équivalents en deux formes et cinq actes de pratique sur votre propre appareil : CSV, JSON, pathlib, sérialisation et SQLite.",
+   "it": "La lettura completa, la tabella delle controparti a due forme e cinque atti di pratica sul tuo dispositivo: CSV, JSON, pathlib, serializzazione e SQLite.",
+   "nl": "De volledige lezing, de tegenhangertabel in twee vormen en vijf oefenhandelingen op je eigen apparaat: CSV, JSON, pathlib, serialisatie en SQLite.",
+   "ja": "完全な読み物、二つの形式の対応表、そして自分の端末での五つの実践行為: CSV、JSON、pathlib、シリアル化と SQLite。"
+  },
+  {
+   "en": "Lesson 14",
+   "mr": "Paath 14",
+   "es": "Lección 14",
+   "fr": "Leçon 14",
+   "it": "Lezione 14",
+   "nl": "Les 14",
+   "ja": "レッスン 14"
+  },
+  {
+   "en": "Testing and Quality",
+   "mr": "Testing ani Quality",
+   "es": "Pruebas y calidad",
+   "fr": "Tests et qualité",
+   "it": "Test e qualità",
+   "nl": "Testen en kwaliteit",
+   "ja": "テストと品質"
+  },
+  {
+   "en": "The full reading, the two-form counterpart table, and five practice acts on your own device: the testing pyramid and the quality disciplines, performed with the standard library where the named tools are absent, as the lesson states.",
+   "mr": "Purna vachan, two-form counterpart table, aani tumchya swatachya device var paach practice acts: testing pyramid aani quality disciplines, jithe named tools anupasthit aahet tithe standard library sah kelele, jase dhada sangato.",
+   "es": "La lectura completa, la tabla de contrapartes de dos formas y cinco actos de práctica en tu propio dispositivo: la pirámide de pruebas y las disciplinas de calidad, realizadas con la biblioteca estándar donde las herramientas nombradas están ausentes, como enuncia la lección.",
+   "fr": "La lecture complète, le tableau des équivalents en deux formes et cinq actes de pratique sur votre propre appareil : la pyramide des tests et les disciplines de qualité, réalisées avec la bibliothèque standard là où les outils nommés sont absents, comme l'énonce la leçon.",
+   "it": "La lettura completa, la tabella delle controparti a due forme e cinque atti di pratica sul tuo dispositivo: la piramide dei test e le discipline di qualità, eseguite con la libreria standard dove gli strumenti nominati sono assenti, come enuncia la lezione.",
+   "nl": "De volledige lezing, de tegenhangertabel in twee vormen en vijf oefenhandelingen op je eigen apparaat: de testpiramide en de kwaliteitsdisciplines, uitgevoerd met de standaardbibliotheek waar de genoemde tools afwezig zijn, zoals de les vermeldt.",
+   "ja": "完全な読み物、二つの形式の対応表、そして自分の端末での五つの実践行為: テストピラミッドと品質の規律を、名指されたツールが欠けているところでは標準ライブラリで行い、レッスンが述べる通りにします。"
+  },
+  {
+   "en": "Lesson 15",
+   "mr": "Paath 15",
+   "es": "Lección 15",
+   "fr": "Leçon 15",
+   "it": "Lezione 15",
+   "nl": "Les 15",
+   "ja": "レッスン 15"
+  },
+  {
+   "en": "Algorithms and Big-O",
+   "mr": "Algorithms ani Big-O",
+   "es": "Algoritmos y Big-O",
+   "fr": "Algorithmes et Big-O",
+   "it": "Algoritmi e Big-O",
+   "nl": "Algoritmen en Big-O",
+   "ja": "アルゴリズムとBig-O"
+  },
+  {
+   "en": "The full reading, the two-form counterpart table, and five practice acts on your own device: arrays, hash maps, linked lists, trees, graphs, sorting, searching, recursion, and Big-O, counted in operations.",
+   "mr": "Purna vachan, two-form counterpart table, aani tumchya swatachya device var paach practice acts: arrays, hash maps, linked lists, trees, graphs, sorting, searching, recursion, aani Big-O, operations madhe mojala.",
+   "es": "La lectura completa, la tabla de contrapartes de dos formas y cinco actos de práctica en tu propio dispositivo: arreglos, mapas hash, listas enlazadas, árboles, grafos, ordenación, búsqueda, recursión y Big-O, contado en operaciones.",
+   "fr": "La lecture complète, le tableau des équivalents en deux formes et cinq actes de pratique sur votre propre appareil : tableaux, tables de hachage, listes chaînées, arbres, graphes, tri, recherche, récursion et Big-O, compté en opérations.",
+   "it": "La lettura completa, la tabella delle controparti a due forme e cinque atti di pratica sul tuo dispositivo: array, mappe hash, liste collegate, alberi, grafi, ordinamento, ricerca, ricorsione e Big-O, contati in operazioni.",
+   "nl": "De volledige lezing, de tegenhangertabel in twee vormen en vijf oefenhandelingen op je eigen apparaat: arrays, hash maps, gekoppelde lijsten, bomen, grafen, sorteren, zoeken, recursie en Big-O, geteld in operaties.",
+   "ja": "完全な読み物、二つの形式の対応表、そして自分の端末での五つの実践行為: 配列、ハッシュマップ、連結リスト、木、グラフ、ソート、探索、再帰と Big-O を、演算の数で数えます。"
+  },
+  {
+   "en": "Lesson 16",
+   "mr": "Paath 16",
+   "es": "Lección 16",
+   "fr": "Leçon 16",
+   "it": "Lezione 16",
+   "nl": "Les 16",
+   "ja": "レッスン 16"
+  },
+  {
+   "en": "API Engineering and Databases",
+   "mr": "API Engineering ani Databases",
+   "es": "Ingeniería de API y bases de datos",
+   "fr": "Ingénierie des API et bases de données",
+   "it": "Ingegneria delle API e database",
+   "nl": "API-engineering en databases",
+   "ja": "API EngineeringとDatabases"
+  },
+  {
+   "en": "The full reading, the two-form counterpart table, and five practice acts on your own device: endpoints, validation, authentication, rate limits, and OpenAPI, with SQL, schema design, constraints, indexes, transactions, and migrations.",
+   "mr": "Purna vachan, two-form counterpart table, aani tumchya swatachya device var paach practice acts: endpoints, validation, authentication, rate limits, aani OpenAPI, SQL, schema design, constraints, indexes, transactions, aani migrations sah.",
+   "es": "La lectura completa, la tabla de contrapartes de dos formas y cinco actos de práctica en tu propio dispositivo: extremos, validación, autenticación, límites de tasa y OpenAPI, con SQL, diseño de esquemas, restricciones, índices, transacciones y migraciones.",
+   "fr": "La lecture complète, le tableau des équivalents en deux formes et cinq actes de pratique sur votre propre appareil : points de terminaison, validation, authentification, limites de débit et OpenAPI, avec SQL, conception de schémas, contraintes, index, transactions et migrations.",
+   "it": "La lettura completa, la tabella delle controparti a due forme e cinque atti di pratica sul tuo dispositivo: endpoint, validazione, autenticazione, limiti di frequenza e OpenAPI, con SQL, progettazione di schemi, vincoli, indici, transazioni e migrazioni.",
+   "nl": "De volledige lezing, de tegenhangertabel in twee vormen en vijf oefenhandelingen op je eigen apparaat: endpoints, validatie, authenticatie, rate limits en OpenAPI, met SQL, schemaontwerp, constraints, indexen, transacties en migraties.",
+   "ja": "完全な読み物、二つの形式の対応表、そして自分の端末での五つの実践行為: エンドポイント、検証、認証、レート制限と OpenAPI、そして SQL、スキーマ設計、制約、インデックス、トランザクションとマイグレーション。"
+  },
+  {
+   "en": "Lesson 17",
+   "mr": "Paath 17",
+   "es": "Lección 17",
+   "fr": "Leçon 17",
+   "it": "Lezione 17",
+   "nl": "Les 17",
+   "ja": "レッスン 17"
+  },
+  {
+   "en": "Concurrency, Delivery, and Secure Coding",
+   "mr": "Concurrency, Delivery, aani Secure Coding",
+   "es": "Concurrencia, entrega y codificación segura",
+   "fr": "Concurrence, livraison et codage sécurisé",
+   "it": "Concorrenza, consegna e codifica sicura",
+   "nl": "Gelijktijdigheid, levering en veilig coderen",
+   "ja": "並行性、デリバリー、セキュアコーディング"
+  },
+  {
+   "en": "The full reading, the two-form counterpart table, and five practice acts on your own device: concurrency basics, continuous integration and delivery, and secure coding, closing the delivery side of the phase project.",
+   "mr": "Purna vachan, two-form counterpart table, aani tumchya swatachya device var paach practice acts: concurrency basics, continuous integration aani delivery, aani secure coding, phase project chya delivery bajucha samarop karat.",
+   "es": "La lectura completa, la tabla de contrapartes de dos formas y cinco actos de práctica en tu propio dispositivo: fundamentos de concurrencia, integración y entrega continuas y codificación segura, cerrando el lado de entrega del proyecto de la fase.",
+   "fr": "La lecture complète, le tableau des équivalents en deux formes et cinq actes de pratique sur votre propre appareil : bases de la concurrence, intégration et livraison continues et codage sécurisé, fermant le côté livraison du projet de la phase.",
+   "it": "La lettura completa, la tabella delle controparti a due forme e cinque atti di pratica sul tuo dispositivo: basi della concorrenza, integrazione e consegna continue e codifica sicura, chiudendo il lato di consegna del progetto della fase.",
+   "nl": "De volledige lezing, de tegenhangertabel in twee vormen en vijf oefenhandelingen op je eigen apparaat: concurrency-basis, continue integratie en levering en veilig coderen, waarmee de leveringskant van het faseproject wordt afgesloten.",
+   "ja": "完全な読み物、二つの形式の対応表、そして自分の端末での五つの実践行為: 並行性の基礎、継続的インテグレーションとデリバリー、そしてセキュアコーディングで、フェーズプロジェクトのデリバリー側を締めくくります。"
+  },
+  {
+   "en": "Lesson 07",
+   "mr": "Paath 07",
+   "es": "Lección 07",
+   "fr": "Leçon 07",
+   "it": "Lezione 07",
+   "nl": "Les 07",
+   "ja": "レッスン 07"
+  },
+  {
+   "en": "Your First Model",
+   "mr": "Tumcha Pahila Model",
+   "es": "Tu primer modelo",
+   "fr": "Votre premier modèle",
+   "it": "Il tuo primo modello",
+   "nl": "Je eerste model",
+   "ja": "あなたの最初のモデル"
+  },
+  {
+   "en": "The full reading, the two-form counterpart table, and five practice acts on your own device, recomputing the data track's fit by hand from its hash-bound dataset.",
+   "mr": "Purna vachan, two-form counterpart table, aani tumchya swatachya device var paach practice acts, data track cha fit tyachya hash-bound dataset pasun hatane punha mojat.",
+   "es": "La lectura completa, la tabla de contrapartes de dos formas y cinco actos de práctica en tu propio dispositivo, recalculando a mano el ajuste de la pista de datos a partir de su conjunto de datos ligado por hash.",
+   "fr": "La lecture complète, le tableau des équivalents en deux formes et cinq actes de pratique sur votre propre appareil, en recalculant à la main l'ajustement de la piste de données à partir de son jeu de données lié par hash.",
+   "it": "La lettura completa, la tabella delle controparti a due forme e cinque atti di pratica sul tuo dispositivo, ricalcolando a mano l'adattamento della pista dei dati dal suo dataset legato da hash.",
+   "nl": "De volledige lezing, de tegenhangertabel in twee vormen en vijf oefenhandelingen op je eigen apparaat, waarbij de fit van het datatrack met de hand opnieuw wordt berekend uit zijn hash-gebonden dataset.",
+   "ja": "完全な読み物、二つの形式の対応表、そして自分の端末での五つの実践行為、データトラックの fit を、そのハッシュで結ばれたデータセットから手で再計算します。"
+  },
+  {
+   "en": "Lesson 08",
+   "mr": "Paath 08",
+   "es": "Lección 08",
+   "fr": "Leçon 08",
+   "it": "Lezione 08",
+   "nl": "Les 08",
+   "ja": "レッスン 08"
+  },
+  {
+   "en": "The Held-Out Days",
+   "mr": "Held-Out Days",
+   "es": "Los días reservados",
+   "fr": "Les jours réservés",
+   "it": "I giorni riservati",
+   "nl": "De held-out dagen",
+   "ja": "ホールドアウトされた日々"
+  },
+  {
+   "en": "The full reading, the two-form counterpart table, and five practice acts on your own device: the chronological split, fixed before fitting, each set hash-bound.",
+   "mr": "Purna vachan, two-form counterpart table, aani tumchya swatachya device var paach practice acts: chronological split, fitting chya aadhi fix kelela, pratyek set hash-bound.",
+   "es": "La lectura completa, la tabla de contrapartes de dos formas y cinco actos de práctica en tu propio dispositivo: la división cronológica, fijada antes del ajuste, con cada conjunto ligado por hash.",
+   "fr": "La lecture complète, le tableau des équivalents en deux formes et cinq actes de pratique sur votre propre appareil : le partage chronologique, fixé avant l'ajustement, chaque ensemble lié par hash.",
+   "it": "La lettura completa, la tabella delle controparti a due forme e cinque atti di pratica sul tuo dispositivo: la divisione cronologica, fissata prima dell'adattamento, con ogni insieme legato da hash.",
+   "nl": "De volledige lezing, de tegenhangertabel in twee vormen en vijf oefenhandelingen op je eigen apparaat: de chronologische splitsing, vastgelegd vóór het fitten, elke set hash-gebonden.",
+   "ja": "完全な読み物、二つの形式の対応表、そして自分の端末での五つの実践行為: 時系列の分割は fit の前に固定され、各セットはハッシュで結ばれます。"
+  },
+  {
+   "en": "Lesson 18",
+   "mr": "Paath 18",
+   "es": "Lección 18",
+   "fr": "Leçon 18",
+   "it": "Lezione 18",
+   "nl": "Les 18",
+   "ja": "レッスン 18"
+  },
+  {
+   "en": "Algebra and Functions",
+   "mr": "Algebra aani Functions",
+   "es": "Álgebra y funciones",
+   "fr": "Algèbre et fonctions",
+   "it": "Algebra e funzioni",
+   "nl": "Algebra en functies",
+   "ja": "代数と関数"
+  },
+  {
+   "en": "The full reading, the two-form counterpart table, and five practice acts on your own device: equations, functions, exponents, and logarithms, worked on the mango record, with standardization as a change of units and growth read in doubling periods.",
+   "mr": "Purna vachan, two-form counterpart table, aani tumchya swatachya device var paach practice acts: equations, functions, exponents, aani logarithms, mango record var kelele, standardization he units cha badal mhanun aani growth doubling periods madhe vachali.",
+   "es": "La lectura completa, la tabla de contrapartes de dos formas y cinco actos de práctica en tu propio dispositivo: ecuaciones, funciones, exponentes y logaritmos, trabajados sobre el registro del mango, con la estandarización como un cambio de unidades y el crecimiento leído en periodos de duplicación.",
+   "fr": "La lecture complète, le tableau des équivalents en deux formes et cinq actes de pratique sur votre propre appareil : équations, fonctions, exposants et logarithmes, travaillés sur le registre de la mangue, avec la standardisation comme un changement d'unités et la croissance lue en périodes de doublement.",
+   "it": "La lettura completa, la tabella delle controparti a due forme e cinque atti di pratica sul tuo dispositivo: equazioni, funzioni, esponenti e logaritmi, lavorati sul registro del mango, con la standardizzazione come un cambio di unità e la crescita letta in periodi di raddoppio.",
+   "nl": "De volledige lezing, de tegenhangertabel in twee vormen en vijf oefenhandelingen op je eigen apparaat: vergelijkingen, functies, exponenten en logaritmen, uitgewerkt op het mangorecord, met standaardisatie als een verandering van eenheden en groei gelezen in verdubbelingsperioden.",
+   "ja": "完全な読み物、二つの形式の対応表、そして自分の端末での五つの実践行為: 方程式、関数、指数と対数をマンゴーの記録で扱い、標準化を単位の変更として、成長を倍増期間で読みます。"
+  },
+  {
+   "en": "Lesson 19",
+   "mr": "Paath 19",
+   "es": "Lección 19",
+   "fr": "Leçon 19",
+   "it": "Lezione 19",
+   "nl": "Les 19",
+   "ja": "レッスン 19"
+  },
+  {
+   "en": "Linear Algebra",
+   "mr": "Linear Algebra",
+   "es": "Álgebra lineal",
+   "fr": "Algèbre linéaire",
+   "it": "Algebra lineare",
+   "nl": "Lineaire algebra",
+   "ja": "線形代数"
+  },
+  {
+   "en": "The full reading, the two-form counterpart table, and five practice acts on your own device: vectors, matrices, dot products, and norms, and the normal equations, solving the least squares of Lesson 07 as one matrix identity, with similarity as the cosine of an angle.",
+   "mr": "Purna vachan, two-form counterpart table, aani tumchya swatachya device var paach practice acts: vectors, matrices, dot products, aani norms, aani normal equations, Dhada 07 chya least squares la ek matrix identity mhanun sodavtat, similarity ekhadya angle cha cosine mhanun.",
+   "es": "La lectura completa, la tabla de contrapartes de dos formas y cinco actos de práctica en tu propio dispositivo: vectores, matrices, productos punto y normas, y las ecuaciones normales, resolviendo los mínimos cuadrados de la Lección 07 como una identidad matricial, con la similitud como el coseno de un ángulo.",
+   "fr": "La lecture complète, le tableau des équivalents en deux formes et cinq actes de pratique sur votre propre appareil : vecteurs, matrices, produits scalaires et normes, et les équations normales, résolvant les moindres carrés de la Leçon 07 comme une identité matricielle, avec la similarité comme le cosinus d'un angle.",
+   "it": "La lettura completa, la tabella delle controparti a due forme e cinque atti di pratica sul tuo dispositivo: vettori, matrici, prodotti scalari e norme, e le equazioni normali, risolvendo i minimi quadrati della Lezione 07 come un'identità matriciale, con la somiglianza come il coseno di un angolo.",
+   "nl": "De volledige lezing, de tegenhangertabel in twee vormen en vijf oefenhandelingen op je eigen apparaat: vectoren, matrices, inproducten en normen, en de normaalvergelijkingen, waarmee de kleinste kwadraten van Les 07 als één matrixidentiteit worden opgelost, met similariteit als de cosinus van een hoek.",
+   "ja": "完全な読み物、二つの形式の対応表、そして自分の端末での五つの実践行為: ベクトル、行列、ドット積とノルム、そして正規方程式で、レッスン 07 の最小二乗を一つの行列恒等式として解き、類似度を角度の余弦とします。"
+  },
+  {
+   "en": "Lesson 20",
+   "mr": "Paath 20",
+   "es": "Lección 20",
+   "fr": "Leçon 20",
+   "it": "Lezione 20",
+   "nl": "Les 20",
+   "ja": "レッスン 20"
+  },
+  {
+   "en": "Calculus and Gradients",
+   "mr": "Calculus aani Gradients",
+   "es": "Cálculo y gradientes",
+   "fr": "Calcul et gradients",
+   "it": "Calcolo e gradienti",
+   "nl": "Calculus en gradiënten",
+   "ja": "微積分と勾配"
+  },
+  {
+   "en": "The full reading, the two-form counterpart table, and five practice acts on your own device: derivatives, partial derivatives, the chain rule, and gradients, ending in gradient descent stepping downhill on the mango loss to exactly the closed-form line.",
+   "mr": "Purna vachan, two-form counterpart table, aani tumchya swatachya device var paach practice acts: derivatives, partial derivatives, chain rule, aani gradients, shevati gradient descent mango loss var khali utarat nemkya closed-form line parant.",
+   "es": "La lectura completa, la tabla de contrapartes de dos formas y cinco actos de práctica en tu propio dispositivo: derivadas, derivadas parciales, la regla de la cadena y gradientes, terminando en el descenso de gradiente bajando por la pérdida del mango hasta exactamente la recta de forma cerrada.",
+   "fr": "La lecture complète, le tableau des équivalents en deux formes et cinq actes de pratique sur votre propre appareil : dérivées, dérivées partielles, la règle de la chaîne et gradients, se terminant par la descente de gradient descendant la perte de la mangue jusqu'à exactement la droite en forme fermée.",
+   "it": "La lettura completa, la tabella delle controparti a due forme e cinque atti di pratica sul tuo dispositivo: derivate, derivate parziali, la regola della catena e gradienti, terminando nella discesa del gradiente che scende sulla perdita del mango fino a esattamente la retta in forma chiusa.",
+   "nl": "De volledige lezing, de tegenhangertabel in twee vormen en vijf oefenhandelingen op je eigen apparaat: afgeleiden, partiële afgeleiden, de kettingregel en gradiënten, eindigend in gradient descent die de mango-loss afdaalt tot precies de gesloten-vormlijn.",
+   "ja": "完全な読み物、二つの形式の対応表、そして自分の端末での五つの実践行為: 導関数、偏導関数、連鎖律と勾配で、最後は勾配降下がマンゴーの損失を下ってちょうど閉形式の直線に至ります。"
+  },
+  {
+   "en": "Lesson 21",
+   "mr": "Paath 21",
+   "es": "Lección 21",
+   "fr": "Leçon 21",
+   "it": "Lezione 21",
+   "nl": "Les 21",
+   "ja": "レッスン 21"
+  },
+  {
+   "en": "Probability and Bayes' Rule",
+   "mr": "Probability aani Bayes cha Niyam",
+   "es": "Probabilidad y la regla de Bayes",
+   "fr": "Probabilités et la règle de Bayes",
+   "it": "Probabilità e la regola di Bayes",
+   "nl": "Waarschijnlijkheid en de regel van Bayes",
+   "ja": "確率とベイズの定理"
+  },
+  {
+   "en": "The full reading, the two-form counterpart table, and five practice acts on your own device: events, conditional probability, and Bayes' rule, computed on the risk set's training rows by direct count and by the rule, then the base-rate exhibit.",
+   "mr": "Purna vachan, two-form counterpart table, aani tumchya swatachya device var paach practice acts: events, conditional probability, aani Bayes cha rule, risk set chya training rows var direct count ne aani rule ne mojala, mag base-rate exhibit.",
+   "es": "La lectura completa, la tabla de contrapartes de dos formas y cinco actos de práctica en tu propio dispositivo: eventos, probabilidad condicional y la regla de Bayes, calculados sobre las filas de entrenamiento del conjunto de riesgo por conteo directo y por la regla, luego la exhibición de la tasa base.",
+   "fr": "La lecture complète, le tableau des équivalents en deux formes et cinq actes de pratique sur votre propre appareil : événements, probabilité conditionnelle et règle de Bayes, calculés sur les lignes d'entraînement de l'ensemble de risque par comptage direct et par la règle, puis la pièce du taux de base.",
+   "it": "La lettura completa, la tabella delle controparti a due forme e cinque atti di pratica sul tuo dispositivo: eventi, probabilità condizionata e regola di Bayes, calcolati sulle righe di addestramento dell'insieme di rischio per conteggio diretto e per la regola, poi la prova del tasso di base.",
+   "nl": "De volledige lezing, de tegenhangertabel in twee vormen en vijf oefenhandelingen op je eigen apparaat: gebeurtenissen, voorwaardelijke kans en de regel van Bayes, berekend op de trainingsrijen van de risicoset door directe telling en door de regel, daarna het exhibit van de base rate.",
+   "ja": "完全な読み物、二つの形式の対応表、そして自分の端末での五つの実践行為: 事象、条件付き確率と Bayes のルールを、リスクセットの訓練行について直接の数え方とルールで計算し、その後 base-rate の展示物を示します。"
+  },
+  {
+   "en": "Lesson 22",
+   "mr": "Paath 22",
+   "es": "Lección 22",
+   "fr": "Leçon 22",
+   "it": "Lezione 22",
+   "nl": "Les 22",
+   "ja": "レッスン 22"
+  },
+  {
+   "en": "Statistics: Means, Spread, and Tests",
+   "mr": "Statistics: Means, Spread, aani Tests",
+   "es": "Estadística: medias, dispersión y pruebas",
+   "fr": "Statistiques : moyennes, dispersion et tests",
+   "it": "Statistica: medie, dispersione e test",
+   "nl": "Statistiek: gemiddelden, spreiding en toetsen",
+   "ja": "統計:平均、広がり、検定"
+  },
+  {
+   "en": "The full reading, the two-form counterpart table, and five practice acts on your own device: mean, variance, sampling, confidence intervals, and hypothesis tests over the mango record, including a bootstrap interval and a permutation test whose answer is no difference.",
+   "mr": "Purna vachan, two-form counterpart table, aani tumchya swatachya device var paach practice acts: mean, variance, sampling, confidence intervals, aani hypothesis tests mango record var, ek bootstrap interval aani ek permutation test jyache uttar no difference aahe yasahit.",
+   "es": "La lectura completa, la tabla de contrapartes de dos formas y cinco actos de práctica en tu propio dispositivo: media, varianza, muestreo, intervalos de confianza y pruebas de hipótesis sobre el registro del mango, incluidos un intervalo bootstrap y una prueba de permutación cuya respuesta es ninguna diferencia.",
+   "fr": "La lecture complète, le tableau des équivalents en deux formes et cinq actes de pratique sur votre propre appareil : moyenne, variance, échantillonnage, intervalles de confiance et tests d'hypothèse sur le registre de la mangue, y compris un intervalle bootstrap et un test de permutation dont la réponse est aucune différence.",
+   "it": "La lettura completa, la tabella delle controparti a due forme e cinque atti di pratica sul tuo dispositivo: media, varianza, campionamento, intervalli di confidenza e test di ipotesi sul registro del mango, inclusi un intervallo bootstrap e un test di permutazione la cui risposta è nessuna differenza.",
+   "nl": "De volledige lezing, de tegenhangertabel in twee vormen en vijf oefenhandelingen op je eigen apparaat: gemiddelde, variantie, steekproeven, betrouwbaarheidsintervallen en hypothesetests over het mangorecord, inclusief een bootstrap-interval en een permutatietest waarvan het antwoord geen verschil is.",
+   "ja": "完全な読み物、二つの形式の対応表、そして自分の端末での五つの実践行為: マンゴーの記録に対する平均、分散、サンプリング、信頼区間と仮説検定で、その答えが差なしであるブートストラップ区間と順列検定を含みます。"
+  },
+  {
+   "en": "Lesson 23",
+   "mr": "Paath 23",
+   "es": "Lección 23",
+   "fr": "Leçon 23",
+   "it": "Lezione 23",
+   "nl": "Les 23",
+   "ja": "レッスン 23"
+  },
+  {
+   "en": "Discrete Mathematics",
+   "mr": "Discrete Mathematics",
+   "es": "Matemáticas discretas",
+   "fr": "Mathématiques discrètes",
+   "it": "Matematica discreta",
+   "nl": "Discrete wiskunde",
+   "ja": "離散数学"
+  },
+  {
+   "en": "The full reading, the two-form counterpart table, and five practice acts on your own device: sets, relations, functions, logic, proofs, graphs, and combinatorics, worked on state-name sets, a truth table checked row by row, and a graph of the workstation's own crossings.",
+   "mr": "Purna vachan, two-form counterpart table, aani tumchya swatachya device var paach practice acts: sets, relations, functions, logic, proofs, graphs, aani combinatorics, state-name sets var, ol-ol ne tapasleli truth table, aani workstation chya swatachya crossings cha graph var kelele.",
+   "es": "La lectura completa, la tabla de contrapartes de dos formas y cinco actos de práctica en tu propio dispositivo: conjuntos, relaciones, funciones, lógica, pruebas, grafos y combinatoria, trabajados sobre conjuntos de nombres de estado, una tabla de verdad comprobada fila por fila y un grafo de los propios cruces de la estación de trabajo.",
+   "fr": "La lecture complète, le tableau des équivalents en deux formes et cinq actes de pratique sur votre propre appareil : ensembles, relations, fonctions, logique, preuves, graphes et combinatoire, travaillés sur des ensembles de noms d'états, une table de vérité vérifiée ligne par ligne et un graphe des propres franchissements de la station de travail.",
+   "it": "La lettura completa, la tabella delle controparti a due forme e cinque atti di pratica sul tuo dispositivo: insiemi, relazioni, funzioni, logica, prove, grafi e combinatoria, lavorati su insiemi di nomi di stato, una tabella di verità controllata riga per riga e un grafo dei propri attraversamenti della postazione di lavoro.",
+   "nl": "De volledige lezing, de tegenhangertabel in twee vormen en vijf oefenhandelingen op je eigen apparaat: verzamelingen, relaties, functies, logica, bewijzen, grafen en combinatoriek, uitgewerkt op verzamelingen van staatsnamen, een rij voor rij gecontroleerde waarheidstabel en een graaf van de eigen crossings van het werkstation.",
+   "ja": "完全な読み物、二つの形式の対応表、そして自分の端末での五つの実践行為: 集合、関係、関数、論理、証明、グラフと組合せ論を、状態名の集合、一行ずつ確認された真理値表、そしてワークステーション自身の crossing のグラフで扱います。"
+  },
+  {
+   "en": "Lesson 24",
+   "mr": "Paath 24",
+   "es": "Lección 24",
+   "fr": "Leçon 24",
+   "it": "Lezione 24",
+   "nl": "Les 24",
+   "ja": "レッスン 24"
+  },
+  {
+   "en": "Arrays, Tables, and Plots",
+   "mr": "Arrays, Tables, aani Plots",
+   "es": "Arreglos, tablas y gráficos",
+   "fr": "Tableaux, tables et graphiques",
+   "it": "Array, tabelle e grafici",
+   "nl": "Arrays, tabellen en grafieken",
+   "ja": "配列、テーブル、プロット"
+  },
+  {
+   "en": "The full reading, the two-form counterpart table, and five practice acts on your own device: NumPy arrays, broadcasting, and vectorisation, pandas tables, and a Matplotlib plot drawn from the rows alone, with the libraries' versions named on the face.",
+   "mr": "Purna vachan, two-form counterpart table, aani tumchya swatachya device var paach practice acts: NumPy arrays, broadcasting, aani vectorisation, pandas tables, aani fakt rows varun kadhlela Matplotlib plot, libraries chya versions face var navane sangitlelya.",
+   "es": "La lectura completa, la tabla de contrapartes de dos formas y cinco actos de práctica en tu propio dispositivo: arreglos de NumPy, difusión y vectorización, tablas de pandas y un gráfico de Matplotlib dibujado solo a partir de las filas, con las versiones de las bibliotecas nombradas en la cara.",
+   "fr": "La lecture complète, le tableau des équivalents en deux formes et cinq actes de pratique sur votre propre appareil : tableaux NumPy, diffusion et vectorisation, tables pandas et un tracé Matplotlib dessiné à partir des seules lignes, avec les versions des bibliothèques nommées sur la face.",
+   "it": "La lettura completa, la tabella delle controparti a due forme e cinque atti di pratica sul tuo dispositivo: array NumPy, broadcasting e vettorizzazione, tabelle pandas e un grafico Matplotlib disegnato solo dalle righe, con le versioni delle librerie nominate sulla faccia.",
+   "nl": "De volledige lezing, de tegenhangertabel in twee vormen en vijf oefenhandelingen op je eigen apparaat: NumPy-arrays, broadcasting en vectorisatie, pandas-tabellen en een Matplotlib-plot getekend alleen uit de rijen, met de versies van de bibliotheken bij naam op de voorkant.",
+   "ja": "完全な読み物、二つの形式の対応表、そして自分の端末での五つの実践行為: NumPy の配列、ブロードキャスティングとベクトル化、pandas の表、そして行だけから描かれた Matplotlib のプロットで、ライブラリのバージョンが表面に名指されます。"
+  },
+  {
+   "en": "Lesson 25",
+   "mr": "Paath 25",
+   "es": "Lección 25",
+   "fr": "Leçon 25",
+   "it": "Lezione 25",
+   "nl": "Les 25",
+   "ja": "レッスン 25"
+  },
+  {
+   "en": "The Data Lifecycle",
+   "mr": "Data Lifecycle",
+   "es": "El ciclo de vida de los datos",
+   "fr": "Le cycle de vie des données",
+   "it": "Il ciclo di vita dei dati",
+   "nl": "De levenscyclus van data",
+   "ja": "データのライフサイクル"
+  },
+  {
+   "en": "The full reading, the two-form counterpart table, and five practice acts on your own device: collection, labelling, cleaning, splitting, leakage, lineage, and retention as one lifecycle, with the track's own cleaning recomputed from the collected set to its hash.",
+   "mr": "Purna vachan, two-form counterpart table, aani tumchya swatachya device var paach practice acts: collection, labelling, cleaning, splitting, leakage, lineage, aani retention ek lifecycle mhanun, track che swatacha cleaning collected set pasun tyachya hash parant punha mojlele.",
+   "es": "La lectura completa, la tabla de contrapartes de dos formas y cinco actos de práctica en tu propio dispositivo: recolección, etiquetado, limpieza, división, fuga, linaje y retención como un ciclo de vida, con la propia limpieza de la pista recalculada desde el conjunto recolectado hasta su hash.",
+   "fr": "La lecture complète, le tableau des équivalents en deux formes et cinq actes de pratique sur votre propre appareil : collecte, étiquetage, nettoyage, partage, fuite, lignage et rétention comme un cycle de vie, avec le propre nettoyage de la piste recalculé depuis l'ensemble collecté jusqu'à son hash.",
+   "it": "La lettura completa, la tabella delle controparti a due forme e cinque atti di pratica sul tuo dispositivo: raccolta, etichettatura, pulizia, divisione, perdita, discendenza e conservazione come un ciclo di vita, con la pulizia propria della pista ricalcolata dall'insieme raccolto fino al suo hash.",
+   "nl": "De volledige lezing, de tegenhangertabel in twee vormen en vijf oefenhandelingen op je eigen apparaat: verzameling, labelen, opschonen, splitsen, leakage, afstamming en retentie als één levenscyclus, waarbij het eigen opschonen van het track opnieuw wordt berekend van de verzamelde set tot zijn hash.",
+   "ja": "完全な読み物、二つの形式の対応表、そして自分の端末での五つの実践行為: 収集、ラベリング、クリーニング、分割、リーク、系譜と保持を一つのライフサイクルとして扱い、トラック自身のクリーニングを収集されたセットからそのハッシュまで再計算します。"
+  },
+  {
+   "en": "Lesson 26",
+   "mr": "Paath 26",
+   "es": "Lección 26",
+   "fr": "Leçon 26",
+   "it": "Lezione 26",
+   "nl": "Les 26",
+   "ja": "レッスン 26"
+  },
+  {
+   "en": "Classification and Decision Trees",
+   "mr": "Classification aani Decision Trees",
+   "es": "Clasificación y árboles de decisión",
+   "fr": "Classification et arbres de décision",
+   "it": "Classificazione e alberi decisionali",
+   "nl": "Classificatie en beslissingsbomen",
+   "ja": "分類と決定木"
+  },
+  {
+   "en": "The full reading, the two-form counterpart table, and five practice acts on your own device: logistic regression fitted by the descent of Lesson 20 and a decision tree grown by Gini cost, the majority baseline standing under both, at a threshold chosen on the training rows by a rule stated before the test was scored.",
+   "mr": "Purna vachan, two-form counterpart table, aani tumchya swatachya device var paach practice acts: logistic regression Dhada 20 chya descent ne fit kelele aani Gini cost ne vadhavlela decision tree, majority baseline donhinchya khali ubha, training rows var nivadlelya threshold var, test score honyapurvi sangitlelya rule ne.",
+   "es": "La lectura completa, la tabla de contrapartes de dos formas y cinco actos de práctica en tu propio dispositivo: regresión logística ajustada por el descenso de la Lección 20 y un árbol de decisión crecido por coste de Gini, con la línea base de mayoría bajo ambos, a un umbral elegido sobre las filas de entrenamiento por una regla enunciada antes de que la prueba fuera puntuada.",
+   "fr": "La lecture complète, le tableau des équivalents en deux formes et cinq actes de pratique sur votre propre appareil : régression logistique ajustée par la descente de la Leçon 20 et un arbre de décision grandi par le coût de Gini, la ligne de base de majorité se tenant sous les deux, à un seuil choisi sur les lignes d'entraînement par une règle énoncée avant que le test soit noté.",
+   "it": "La lettura completa, la tabella delle controparti a due forme e cinque atti di pratica sul tuo dispositivo: regressione logistica adattata dalla discesa della Lezione 20 e un albero di decisione cresciuto per costo di Gini, con la linea di base di maggioranza sotto entrambi, a una soglia scelta sulle righe di addestramento da una regola enunciata prima che il test fosse valutato.",
+   "nl": "De volledige lezing, de tegenhangertabel in twee vormen en vijf oefenhandelingen op je eigen apparaat: logistische regressie gefit door de descent van Les 20 en een beslissingsboom gegroeid tegen Gini-kosten, met de meerderheidsbaseline onder beide, bij een drempel gekozen op de trainingsrijen door een regel die werd vermeld voordat de test werd gescoord.",
+   "ja": "完全な読み物、二つの形式の対応表、そして自分の端末での五つの実践行為: ロジスティック回帰をレッスン 20 の降下で fit し、決定木を Gini コストで成長させ、多数派のベースラインが両者の下に立ち、テストが採点される前に述べられたルールによって訓練行で選ばれた閾値で評価します。"
+  },
+  {
+   "en": "Lesson 27",
+   "mr": "Paath 27",
+   "es": "Lección 27",
+   "fr": "Leçon 27",
+   "it": "Lezione 27",
+   "nl": "Les 27",
+   "ja": "レッスン 27"
+  },
+  {
+   "en": "Forests and Boosting",
+   "mr": "Forests aani Boosting",
+   "es": "Bosques y boosting",
+   "fr": "Forêts et boosting",
+   "it": "Foreste e boosting",
+   "nl": "Forests en boosting",
+   "ja": "フォレストとブースティング"
+  },
+  {
+   "en": "The full reading, the two-form counterpart table, and five practice acts on your own device: random forests and gradient boosting fitted on the same risk rows as Lesson 26, and the gap table between their training and test grades as the lesson.",
+   "mr": "Purna vachan, two-form counterpart table, aani tumchya swatachya device var paach practice acts: random forests aani gradient boosting Dhada 26 sarkhyach risk rows var fit kelele, aani tyanchya training aani test grades madhil gap table ha dhada mhanun.",
+   "es": "La lectura completa, la tabla de contrapartes de dos formas y cinco actos de práctica en tu propio dispositivo: bosques aleatorios y gradient boosting ajustados sobre las mismas filas de riesgo que la Lección 26, y la tabla de brechas entre sus calificaciones de entrenamiento y de prueba como la lección.",
+   "fr": "La lecture complète, le tableau des équivalents en deux formes et cinq actes de pratique sur votre propre appareil : forêts aléatoires et gradient boosting ajustés sur les mêmes lignes de risque que la Leçon 26, et le tableau des écarts entre leurs notes d'entraînement et de test comme la leçon.",
+   "it": "La lettura completa, la tabella delle controparti a due forme e cinque atti di pratica sul tuo dispositivo: foreste casuali e gradient boosting adattati sulle stesse righe di rischio della Lezione 26, e la tabella dei divari tra i loro voti di addestramento e di test come la lezione.",
+   "nl": "De volledige lezing, de tegenhangertabel in twee vormen en vijf oefenhandelingen op je eigen apparaat: random forests en gradient boosting gefit op dezelfde risicorijen als Les 26, en de gaptabel tussen hun trainings- en testcijfers als de les.",
+   "ja": "完全な読み物、二つの形式の対応表、そして自分の端末での五つの実践行為: ランダムフォレストと勾配ブースティングをレッスン 26 と同じリスク行で fit し、その訓練成績とテスト成績の間のギャップ表をレッスンとします。"
+  },
+  {
+   "en": "Lesson 28",
+   "mr": "Paath 28",
+   "es": "Lección 28",
+   "fr": "Leçon 28",
+   "it": "Lezione 28",
+   "nl": "Les 28",
+   "ja": "レッスン 28"
+  },
+  {
+   "en": "Unsupervised Learning",
+   "mr": "Unsupervised Learning",
+   "es": "Aprendizaje no supervisado",
+   "fr": "Apprentissage non supervisé",
+   "it": "Apprendimento non supervisionato",
+   "nl": "Ongesuperviseerd leren",
+   "ja": "教師なし学習"
+  },
+  {
+   "en": "The full reading, the two-form counterpart table, and five practice acts on your own device: clustering, dimensionality reduction, and anomaly detection on all 150 risk rows, with the label never read by any fit.",
+   "mr": "Purna vachan, two-form counterpart table, aani tumchya swatachya device var paach practice acts: saglya 150 risk rows var clustering, dimensionality reduction, aani anomaly detection, label konatyahi fit ne kadhihi na vachata.",
+   "es": "La lectura completa, la tabla de contrapartes de dos formas y cinco actos de práctica en tu propio dispositivo: agrupamiento, reducción de dimensionalidad y detección de anomalías sobre las 150 filas de riesgo, sin que ninguna etiqueta sea leída por ningún ajuste.",
+   "fr": "La lecture complète, le tableau des équivalents en deux formes et cinq actes de pratique sur votre propre appareil : regroupement, réduction de dimensionnalité et détection d'anomalies sur les 150 lignes de risque, l'étiquette n'étant jamais lue par aucun ajustement.",
+   "it": "La lettura completa, la tabella delle controparti a due forme e cinque atti di pratica sul tuo dispositivo: clustering, riduzione della dimensionalità e rilevamento di anomalie su tutte le 150 righe di rischio, con l'etichetta mai letta da alcun adattamento.",
+   "nl": "De volledige lezing, de tegenhangertabel in twee vormen en vijf oefenhandelingen op je eigen apparaat: clustering, dimensionaliteitsreductie en anomaliedetectie op alle 150 risicorijen, waarbij het label door geen enkele fit ooit wordt gelezen.",
+   "ja": "完全な読み物、二つの形式の対応表、そして自分の端末での五つの実践行為: すべての 150 件のリスク行に対するクラスタリング、次元削減と異常検出で、ラベルはいかなる fit にも決して読まれません。"
+  },
+  {
+   "en": "Lesson 29",
+   "mr": "Paath 29",
+   "es": "Lección 29",
+   "fr": "Leçon 29",
+   "it": "Lezione 29",
+   "nl": "Les 29",
+   "ja": "レッスン 29"
+  },
+  {
+   "en": "Evaluation in Full",
+   "mr": "Purna Mulyankan",
+   "es": "Evaluación completa",
+   "fr": "Évaluation complète",
+   "it": "Valutazione completa",
+   "nl": "Evaluatie in volle omvang",
+   "ja": "完全な評価"
+  },
+  {
+   "en": "The full reading, the two-form counterpart table, and five practice acts on your own device: cross-validation, the ROC and precision-recall curves, calibration, performance by subgroup, and the cost of the two error kinds priced separately.",
+   "mr": "Purna vachan, two-form counterpart table, aani tumchya swatachya device var paach practice acts: cross-validation, ROC aani precision-recall curves, calibration, subgroup nusar performance, aani don error prakaranchi kimmat vegvegali mojaleli.",
+   "es": "La lectura completa, la tabla de contrapartes de dos formas y cinco actos de práctica en tu propio dispositivo: validación cruzada, las curvas ROC y de precisión-exhaustividad, calibración, rendimiento por subgrupo y el coste de los dos tipos de error tarifado por separado.",
+   "fr": "La lecture complète, le tableau des équivalents en deux formes et cinq actes de pratique sur votre propre appareil : validation croisée, les courbes ROC et précision-rappel, calibration, performance par sous-groupe et le coût des deux sortes d'erreur tarifé séparément.",
+   "it": "La lettura completa, la tabella delle controparti a due forme e cinque atti di pratica sul tuo dispositivo: validazione incrociata, le curve ROC e di precisione-richiamo, calibrazione, prestazione per sottogruppo e il costo dei due tipi di errore prezzato separatamente.",
+   "nl": "De volledige lezing, de tegenhangertabel in twee vormen en vijf oefenhandelingen op je eigen apparaat: cross-validatie, de ROC- en precision-recall-curven, kalibratie, prestatie per subgroep en de kosten van de twee soorten fouten afzonderlijk geprijsd.",
+   "ja": "完全な読み物、二つの形式の対応表、そして自分の端末での五つの実践行為: 交差検証、ROC 曲線と precision-recall 曲線、キャリブレーション、サブグループ別の性能、そして二種類の誤りのコストを別々に価格設定します。"
+  },
+  {
+   "en": "Lesson 30",
+   "mr": "Paath 30",
+   "es": "Lección 30",
+   "fr": "Leçon 30",
+   "it": "Lezione 30",
+   "nl": "Les 30",
+   "ja": "レッスン 30"
+  },
+  {
+   "en": "Neural Network Basics",
+   "mr": "Neural Network Basics",
+   "es": "Fundamentos de las redes neuronales",
+   "fr": "Bases des réseaux de neurones",
+   "it": "Fondamenti delle reti neurali",
+   "nl": "Grondbeginselen van neurale netwerken",
+   "ja": "ニューラルネットワークの基礎"
+  },
+  {
+   "en": "The full reading, the two-form counterpart table, and five practice acts on your own device: tensors, layers, activations, loss, backpropagation, optimisers, and regularisation, built from nothing: a 2-4-1 network learns XOR from a stated seed.",
+   "mr": "Purna vachan, two-form counterpart table, aani tumchya swatachya device var paach practice acts: tensors, layers, activations, loss, backpropagation, optimisers, aani regularisation, kahich nasalyapasun banavlele: ek 2-4-1 network sangitlelya seed pasun XOR shikato.",
+   "es": "La lectura completa, la tabla de contrapartes de dos formas y cinco actos de práctica en tu propio dispositivo: tensores, capas, activaciones, pérdida, retropropagación, optimizadores y regularización, construidos desde la nada: una red 2-4-1 aprende XOR desde una semilla enunciada.",
+   "fr": "La lecture complète, le tableau des équivalents en deux formes et cinq actes de pratique sur votre propre appareil : tenseurs, couches, activations, perte, rétropropagation, optimiseurs et régularisation, construits à partir de rien : un réseau 2-4-1 apprend XOR à partir d'une graine énoncée.",
+   "it": "La lettura completa, la tabella delle controparti a due forme e cinque atti di pratica sul tuo dispositivo: tensori, strati, attivazioni, perdita, retropropagazione, ottimizzatori e regolarizzazione, costruiti dal nulla: una rete 2-4-1 impara XOR da un seme enunciato.",
+   "nl": "De volledige lezing, de tegenhangertabel in twee vormen en vijf oefenhandelingen op je eigen apparaat: tensoren, lagen, activaties, verlies, backpropagation, optimisers en regularisatie, gebouwd uit niets: een 2-4-1-netwerk leert XOR uit een vermelde seed.",
+   "ja": "完全な読み物、二つの形式の対応表、そして自分の端末での五つの実践行為: テンソル、層、活性化、損失、バックプロパゲーション、オプティマイザと正則化を、何もないところから構築します。2-4-1 のネットワークが、述べられたシードから XOR を学習します。"
+  },
+  {
+   "en": "Lesson 31",
+   "mr": "Paath 31",
+   "es": "Lección 31",
+   "fr": "Leçon 31",
+   "it": "Lezione 31",
+   "nl": "Les 31",
+   "ja": "レッスン 31"
+  },
+  {
+   "en": "Reproducibility",
+   "mr": "Punarutpadakta",
+   "es": "Reproducibilidad",
+   "fr": "Reproductibilité",
+   "it": "Riproducibilità",
+   "nl": "Reproduceerbaarheid",
+   "ja": "再現性"
+  },
+  {
+   "en": "The full reading, the two-form counterpart table, and five practice acts on your own device: random seeds, environment lockfiles, dataset versions, model versions, and experiment logs, with sameness and difference made into hashable facts.",
+   "mr": "Purna vachan, two-form counterpart table, aani tumchya swatachya device var paach practice acts: random seeds, environment lockfiles, dataset versions, model versions, aani experiment logs, eksarkhepana aani farak hashable facts madhe banavun.",
+   "es": "La lectura completa, la tabla de contrapartes de dos formas y cinco actos de práctica en tu propio dispositivo: semillas aleatorias, archivos de bloqueo del entorno, versiones del conjunto de datos, versiones del modelo y registros de experimentos, con la igualdad y la diferencia convertidas en hechos hasheables.",
+   "fr": "La lecture complète, le tableau des équivalents en deux formes et cinq actes de pratique sur votre propre appareil : graines aléatoires, fichiers de verrouillage de l'environnement, versions du jeu de données, versions du modèle et journaux d'expériences, l'identité et la différence étant faites faits hashables.",
+   "it": "La lettura completa, la tabella delle controparti a due forme e cinque atti di pratica sul tuo dispositivo: semi casuali, file di blocco dell'ambiente, versioni del dataset, versioni del modello e registri degli esperimenti, con uguaglianza e differenza rese fatti hasciabili.",
+   "nl": "De volledige lezing, de tegenhangertabel in twee vormen en vijf oefenhandelingen op je eigen apparaat: random seeds, environment-lockfiles, datasetversies, modelversies en experimentlogs, waarbij gelijkheid en verschil tot hashbare feiten worden gemaakt.",
+   "ja": "完全な読み物、二つの形式の対応表、そして自分の端末での五つの実践行為: ランダムシード、環境のロックファイル、データセットのバージョン、モデルのバージョンと実験ログで、同一性と差異をハッシュ可能な事実にします。"
+  },
+  {
+   "en": "Lesson 32",
+   "mr": "Paath 32",
+   "es": "Lección 32",
+   "fr": "Leçon 32",
+   "it": "Lezione 32",
+   "nl": "Les 32",
+   "ja": "レッスン 32"
+  },
+  {
+   "en": "Project 2: The Reproducible Risk Classifier",
+   "mr": "Project 2: Punarutpadan Yogya Risk Classifier",
+   "es": "Proyecto 2: el clasificador de riesgo reproducible",
+   "fr": "Projet 2 : le classificateur de risque reproductible",
+   "it": "Progetto 2: il classificatore di rischio riproducibile",
+   "nl": "Project 2: de reproduceerbare risicoclassificator",
+   "ja": "プロジェクト2:再現可能なリスク分類器"
+  },
+  {
+   "en": "The full reading, the two-form counterpart table, and five practice acts on your own device: the Phase 2 project assembled whole: a reproducible pipeline over a hash-bound dataset with documented provenance, leakage checks run as code, two models compared under stated rules, calibration reported, and a model card whose every figure recounts from the pipeline's own scores file.",
+   "mr": "Purna vachan, two-form counterpart table, aani tumchya swatachya device var paach practice acts: Tappa 2 project sampurna ekatra kelela: hash-bound dataset varil ek reproducible pipeline, documented provenance sah, leakage checks code mhanun chalavlele, sangitlelya rules khali tulana kelele don models, calibration report keleli, aani ek model card jyachi pratyek figure pipeline chya swatachya scores file pasun punha mojate.",
+   "es": "La lectura completa, la tabla de contrapartes de dos formas y cinco actos de práctica en tu propio dispositivo: el proyecto de la Fase 2 ensamblado por entero: una canalización reproducible sobre un conjunto de datos ligado por hash con procedencia documentada, comprobaciones de fuga ejecutadas como código, dos modelos comparados bajo reglas enunciadas, calibración informada y una tarjeta de modelo cuya cada cifra se recuenta desde el propio archivo de puntuaciones de la canalización.",
+   "fr": "La lecture complète, le tableau des équivalents en deux formes et cinq actes de pratique sur votre propre appareil : le projet de la Phase 2 assemblé en entier : un pipeline reproductible sur un jeu de données lié par hash avec une provenance documentée, des vérifications de fuite exécutées comme du code, deux modèles comparés sous des règles énoncées, une calibration rapportée et une carte de modèle dont chaque chiffre se recompte depuis le propre fichier de scores du pipeline.",
+   "it": "La lettura completa, la tabella delle controparti a due forme e cinque atti di pratica sul tuo dispositivo: il progetto della Fase 2 assemblato per intero: una pipeline riproducibile su un dataset legato da hash con provenienza documentata, controlli di perdita eseguiti come codice, due modelli confrontati sotto regole enunciate, calibrazione riportata e una scheda del modello la cui ogni cifra si riconta dal file dei punteggi proprio della pipeline.",
+   "nl": "De volledige lezing, de tegenhangertabel in twee vormen en vijf oefenhandelingen op je eigen apparaat: het Fase 2-project in zijn geheel samengesteld: een reproduceerbare pijplijn over een hash-gebonden dataset met gedocumenteerde herkomst, leakagecontroles uitgevoerd als code, twee modellen vergeleken onder vermelde regels, kalibratie gerapporteerd en een modelkaart waarvan elk cijfer opnieuw telt uit het eigen scoresbestand van de pijplijn.",
+   "ja": "完全な読み物、二つの形式の対応表、そして自分の端末での五つの実践行為: フェーズ 2 のプロジェクトを全体として組み立てます。文書化された来歴を持つハッシュで結ばれたデータセット上の再現可能なパイプライン、コードとして実行されるリークチェック、述べられたルールの下で比較される二つのモデル、報告されるキャリブレーション、そしてそのすべての数値がパイプライン自身のスコアファイルから数え直されるモデルカードです。"
+  },
+  {
+   "en": "The Derivations",
+   "mr": "Vyutpattya",
+   "es": "Las derivaciones",
+   "fr": "Les dérivations",
+   "it": "Le derivazioni",
+   "nl": "De afleidingen",
+   "ja": "導出"
+  },
+  {
+   "en": "Eight performed derivations from one drawing: state, pair, witness, determiner, intent, levels, center, table.",
+   "mr": "Ek drawing pasun kelelya aath vyutpatti: state, pair, witness, determiner, intent, levels, center, table.",
+   "es": "Ocho derivaciones realizadas desde un dibujo: estado, par, testigo, determinador, intención, niveles, centro, tabla.",
+   "fr": "Huit dérivations effectuées à partir d'un dessin : état, paire, témoin, déterminateur, intention, niveaux, centre, table.",
+   "it": "Otto derivazioni eseguite da un disegno: stato, coppia, testimone, determinatore, intento, livelli, centro, tabella.",
+   "nl": "Acht uitgevoerde afleidingen uit één tekening: toestand, paar, getuige, bepaler, intentie, niveaus, centrum, tabel.",
+   "ja": "一つの描画から行われた8つの導出:状態、ペア、証人、決定者、意図、階層、中心、テーブル。"
+  },
+  {
+   "en": "The line",
+   "mr": "Ol",
+   "es": "La línea",
+   "fr": "La ligne",
+   "it": "La linea",
+   "nl": "De lijn",
+   "ja": "ライン"
+  },
+  {
+   "en": "The Derivations: From One Drawing to the Table",
+   "mr": "Derivation: Ek Drawing pasun Table paryant",
+   "es": "Las derivaciones: de un dibujo a la tabla",
+   "fr": "Les dérivations : d’un dessin à la table",
+   "it": "Le derivazioni: da un disegno alla tabella",
+   "nl": "De afleidingen: van één tekening naar de tabel",
+   "ja": "導出：一枚の図からテーブルへ"
+  },
+  {
+   "en": "Eight lessons deriving the construction in order, each performing the step it teaches.",
+   "mr": "Kramane rachana derive karnare aath paath, pratyek paath jo tappa shikavto to swata karun dakhavto.",
+   "es": "Ocho lecciones que derivan la construcción en orden, cada una realizando el paso que enseña.",
+   "fr": "Huit leçons qui dérivent la construction dans l'ordre, chacune effectuant l'étape qu'elle enseigne.",
+   "it": "Otto lezioni che derivano la costruzione in ordine, ciascuna eseguendo il passo che insegna.",
+   "nl": "Acht lessen die de constructie in volgorde afleiden, elk de stap uitvoerend die zij onderwijst.",
+   "ja": "構成を順番に導出する8つのレッスン。それぞれが、教えるステップを自ら実行します。"
+  },
+  {
+   "en": "Derivation 1",
+   "mr": "Vyutpatti 1",
+   "es": "Derivación 1",
+   "fr": "Dérivation 1",
+   "it": "Derivazione 1",
+   "nl": "Afleiding 1",
+   "ja": "導出 1"
+  },
+  {
+   "en": "One State, Two Transitions",
+   "mr": "Ek State, Don Transition",
+   "es": "Un estado, dos transiciones",
+   "fr": "Un état, deux transitions",
+   "it": "Uno stato, due transizioni",
+   "nl": "Eén toestand, twee overgangen",
+   "ja": "一つの状態、二つの遷移"
+  },
+  {
+   "en": "A state is existence; one receipt binds two transitions, and a chain folded alone is its own observation.",
+   "mr": "State mhanje astitva; ek pavati don transitions bandhte, ani ektyane fold keleli saakhli mhanje tiche swatache nirikshan.",
+   "es": "Un estado es existencia; un recibo vincula dos transiciones, y una cadena plegada en solitario es su propia observación.",
+   "fr": "Un état est l'existence ; un reçu lie deux transitions, et une chaîne pliée seule est sa propre observation.",
+   "it": "Uno stato è esistenza; una ricevuta lega due transizioni, e una catena ripiegata da sola è la propria osservazione.",
+   "nl": "Een toestand is existentie; één ontvangstbewijs bindt twee overgangen, en een alleen gevouwen keten is zijn eigen observatie.",
+   "ja": "状態とは存在である。1つの領収書が2つの遷移を結び、単独で折り畳まれたチェーンはそれ自体の観測である。"
+  },
+  {
+   "en": "Derivation 2",
+   "mr": "Vyutpatti 2",
+   "es": "Derivación 2",
+   "fr": "Dérivation 2",
+   "it": "Derivazione 2",
+   "nl": "Afleiding 2",
+   "ja": "導出 2"
+  },
+  {
+   "en": "Two states in a vicinity observe one way or both ways; two perspectives must agree, and the agreement makes the pair.",
+   "mr": "Vicinity madhil don state ek dishene kinva donhi dishenni nirikshan kartat; don drishtikon julalech pahijet, ani julani mhanjech jodi banate.",
+   "es": "Dos estados en una vecindad observan en un sentido o en ambos; dos perspectivas deben coincidir, y la coincidencia hace el par.",
+   "fr": "Deux états dans un voisinage observent dans un sens ou dans les deux ; deux perspectives doivent s'accorder, et l'accord fait la paire.",
+   "it": "Due stati in una vicinanza osservano in un senso o in entrambi; due prospettive devono concordare, e l'accordo fa la coppia.",
+   "nl": "Twee toestanden in een nabijheid observeren in één richting of in beide richtingen; twee perspectieven moeten overeenkomen, en de overeenkomst maakt het paar.",
+   "ja": "近傍にある2つの状態は、一方向または双方向に観測する。2つの視点が一致しなければならず、その一致がペアを作る。"
+  },
+  {
+   "en": "Derivation 3",
+   "mr": "Vyutpatti 3",
+   "es": "Derivación 3",
+   "fr": "Dérivation 3",
+   "it": "Derivazione 3",
+   "nl": "Afleiding 3",
+   "ja": "導出 3"
+  },
+  {
+   "en": "The Third State",
+   "mr": "Tisri State",
+   "es": "El tercer estado",
+   "fr": "Le troisième état",
+   "it": "Il terzo stato",
+   "nl": "De derde toestand",
+   "ja": "第三の状態"
+  },
+  {
+   "en": "The witness stands as a third state; two roles are held per crossing, never as identity.",
+   "mr": "Sakshidar tisri state mhanun ubha rahato; pratyek crossing la don bhoomika dharlya jatat, kadhich olakh mhanun nahi.",
+   "es": "El testigo se presenta como un tercer estado; se mantienen dos roles por cruce, nunca como identidad.",
+   "fr": "Le témoin se tient comme un troisième état ; deux rôles sont tenus par traversée, jamais comme identité.",
+   "it": "Il testimone sta come un terzo stato; due ruoli sono tenuti per attraversamento, mai come identità.",
+   "nl": "De getuige staat als een derde toestand; per oversteek worden twee rollen gehouden, nooit als identiteit.",
+   "ja": "証人は第三の状態として立つ。横断ごとに2つの役割が保持されるが、決してアイデンティティとしてではない。"
+  },
+  {
+   "en": "Derivation 4",
+   "mr": "Vyutpatti 4",
+   "es": "Derivación 4",
+   "fr": "Dérivation 4",
+   "it": "Derivazione 4",
+   "nl": "Afleiding 4",
+   "ja": "導出 4"
+  },
+  {
+   "en": "The Fourth State and the Determiner",
+   "mr": "Chauthi State aani Determiner",
+   "es": "El cuarto estado y el determinador",
+   "fr": "Le quatrième état et le déterminateur",
+   "it": "Il quarto stato e il determinatore",
+   "nl": "De vierde toestand en de bepaler",
+   "ja": "第四の状態と決定者"
+  },
+  {
+   "en": "A fourth state holds the triad as one object; the determiner reads it, and entry dispositions stand.",
+   "mr": "Chauthi state triad la ek object mhanun dharte; determiner te vachto, ani entry dispositions ubhe rahatat.",
+   "es": "Un cuarto estado sostiene la tríada como un solo objeto; el determinador lo lee, y las disposiciones de entrada se mantienen.",
+   "fr": "Un quatrième état tient la triade comme un seul objet ; le déterminateur le lit, et les dispositions d'entrée tiennent.",
+   "it": "Un quarto stato tiene la triade come un unico oggetto; il determinatore lo legge, e le disposizioni di ingresso stanno.",
+   "nl": "Een vierde toestand houdt de triade als één object vast; de bepaler leest haar, en de disposities van de invoer staan.",
+   "ja": "第四の状態が三つ組みを一つのオブジェクトとして保持する。決定者がそれを読み、エントリのディスポジションが立つ。"
+  },
+  {
+   "en": "Derivation 5",
+   "mr": "Vyutpatti 5",
+   "es": "Derivación 5",
+   "fr": "Dérivation 5",
+   "it": "Derivazione 5",
+   "nl": "Afleiding 5",
+   "ja": "導出 5"
+  },
+  {
+   "en": "Intent",
+   "mr": "Intent",
+   "es": "Intención",
+   "fr": "Intention",
+   "it": "Intento",
+   "nl": "Intentie",
+   "ja": "意図"
+  },
+  {
+   "en": "Intent exists before the record and is known only by its crossings; determinations judge acts, not claimed motives.",
+   "mr": "Intent record chya aadhi asto ani to fakt tyachya crossing varunach olakhla jato; nirnay krutincha nyay kartat, sangitlelya hetuncha nahi.",
+   "es": "La intención existe antes del registro y se conoce solo por sus cruces; las determinaciones juzgan actos, no motivos declarados.",
+   "fr": "L'intention existe avant le registre et n'est connue que par ses traversées ; les déterminations jugent les actes, non les motifs déclarés.",
+   "it": "L'intento esiste prima del registro ed è conosciuto solo dai suoi attraversamenti; le determinazioni giudicano gli atti, non i motivi dichiarati.",
+   "nl": "Intentie bestaat vóór het record en is alleen bekend door haar oversteken; bepalingen beoordelen handelingen, niet beweerde motieven.",
+   "ja": "意図は記録より前に存在し、その横断によってのみ知られる。判定は行為を裁き、主張された動機は裁かない。"
+  },
+  {
+   "en": "Derivation 6",
+   "mr": "Vyutpatti 6",
+   "es": "Derivación 6",
+   "fr": "Dérivation 6",
+   "it": "Derivazione 6",
+   "nl": "Afleiding 6",
+   "ja": "導出 6"
+  },
+  {
+   "en": "The Levels",
+   "mr": "Level",
+   "es": "Los niveles",
+   "fr": "Les niveaux",
+   "it": "I livelli",
+   "nl": "De niveaus",
+   "ja": "階層"
+  },
+  {
+   "en": "Node, app, and browser as levels: vicinity, two vicinities agreeing, and the fourth state as the tetrahedron.",
+   "mr": "Node, app, aani browser he levels mhanun: vicinity, julnarya don vicinity, aani tetrahedron mhanun chauthi state.",
+   "es": "Node, la aplicación y el navegador como niveles: vecindad, dos vecindades que coinciden, y el cuarto estado como el tetraedro.",
+   "fr": "Node, l'application et le navigateur comme niveaux : voisinage, deux voisinages qui s'accordent, et le quatrième état comme le tétraèdre.",
+   "it": "Node, l'app e il browser come livelli: vicinanza, due vicinanze concordi, e il quarto stato come il tetraedro.",
+   "nl": "Node, app en browser als niveaus: nabijheid, twee overeenkomende nabijheden, en de vierde toestand als de tetraëder.",
+   "ja": "レベルとしてのNode、アプリ、ブラウザ:近傍、一致する2つの近傍、そして四面体としての第四の状態。"
+  },
+  {
+   "en": "Derivation 7",
+   "mr": "Vyutpatti 7",
+   "es": "Derivación 7",
+   "fr": "Dérivation 7",
+   "it": "Derivazione 7",
+   "nl": "Afleiding 7",
+   "ja": "導出 7"
+  },
+  {
+   "en": "The Center",
+   "mr": "Center",
+   "es": "El centro",
+   "fr": "Le centre",
+   "it": "Il centro",
+   "nl": "Het centrum",
+   "ja": "中心"
+  },
+  {
+   "en": "The tetrahedron's center reconciles all four chains and can be occupied by no state; anchoring brings a head to it.",
+   "mr": "Tetrahedron cha center charahi saakhlyancha mel ghalto ani konatihi state tyat basu shakat nahi; anchoring ek head tyachyaparyant anto.",
+   "es": "El centro del tetraedro reconcilia las cuatro cadenas y no puede ser ocupado por ningún estado; el anclaje lleva una cabeza hasta él.",
+   "fr": "Le centre du tétraèdre réconcilie les quatre chaînes et ne peut être occupé par aucun état ; l'ancrage y amène une tête.",
+   "it": "Il centro del tetraedro riconcilia tutte e quattro le catene e non può essere occupato da alcuno stato; l'ancoraggio vi porta una testa.",
+   "nl": "Het centrum van de tetraëder verzoent alle vier de ketens en kan door geen enkele toestand worden bezet; verankering brengt er een kop naartoe.",
+   "ja": "四面体の中心は4つすべてのチェーンを調和させ、どの状態にも占められることはない。アンカリングがそこへヘッドをもたらす。"
+  },
+  {
+   "en": "Derivation 8",
+   "mr": "Vyutpatti 8",
+   "es": "Derivación 8",
+   "fr": "Dérivation 8",
+   "it": "Derivazione 8",
+   "nl": "Afleiding 8",
+   "ja": "導出 8"
+  },
+  {
+   "en": "The Table and the Maths",
+   "mr": "Table aani Maths",
+   "es": "La tabla y las matemáticas",
+   "fr": "La table et les maths",
+   "it": "La tabella e la matematica",
+   "nl": "De tabel en de wiskunde",
+   "ja": "テーブルと数学"
+  },
+  {
+   "en": "The table as TT, a row as an RTG object, GTG as governance, AE as foundation; the class question stands posed.",
+   "mr": "Table ha TT mhanun, row RTG object mhanun, GTG governance mhanun, AE paya mhanun; class cha prashna mandun thevalela aahe.",
+   "es": "La tabla como TT, una fila como un objeto RTG, GTG como gobernanza, AE como fundamento; la pregunta de la clase queda planteada.",
+   "fr": "La table comme TT, une ligne comme un objet RTG, GTG comme gouvernance, AE comme fondation ; la question de la classe reste posée.",
+   "it": "La tabella come TT, una riga come un oggetto RTG, GTG come governance, AE come fondamento; la questione della classe resta posta.",
+   "nl": "De tabel als TT, een rij als een RTG-object, GTG als governance, AE als fundament; de klassevraag staat gesteld.",
+   "ja": "テーブルはTTとして、行はRTGオブジェクトとして、GTGはガバナンスとして、AEは基盤として。クラスの問いは提起されたまま立つ。"
+  },
+  {
+   "en": "Book I §1.2"
+  },
+  {
+   "en": "Stories, Logs, and Promises"
+  },
+  {
+   "en": "The exhibit presents one crossing three ways: as its paired receipt, as a log line, and as a promise."
+  },
+  {
+   "en": "Book I §1.7"
+  },
+  {
+   "en": "What a Receipt Is Not"
+  },
+  {
+   "en": "Replay both chains in the exhibit (each entry's hash is the SHA-256 of the entry before it, a newline, and the entry's text, from sixty-four zeros)."
+  },
+  {
+   "en": "Book V §5.6"
+  },
+  {
+   "en": "The Open Tail"
+  },
+  {
+   "en": "Take the register in the exhibit."
+  },
+  {
+   "en": "Book II §2.5"
+  },
+  {
+   "en": "Standing Is Causal, Not Temporal"
+  },
+  {
+   "en": "Recompute the three traces in the exhibit."
+  },
+  {
+   "en": "Book II §2.6"
+  },
+  {
+   "en": "Liability Follows Standing"
+  },
+  {
+   "en": "Work the frozen failure case in the exhibit."
+  },
+  {
+   "en": "Book IV §4.5"
+  },
+  {
+   "en": "Hive: Shared History as a Mode"
+  },
+  {
+   "en": "The exhibit runs one query twice, Hive off and Hive on, on the determined recombination form."
+  },
+  {
+   "en": "Book V §5.1"
+  },
+  {
+   "en": "The Layer Will Exist"
+  },
+  {
+   "en": "This is a framing lesson, and its exhibit is a comparison, not a mechanism."
+  },
+  {
+   "en": "Book V §5.2"
+  },
+  {
+   "en": "The General Form of Endurance"
+  },
+  {
+   "en": "Take the first imperative in its working form, keep the state derivable from receipts, and grade the two constructions in the exhibit against it."
+  },
+  {
+   "en": "Book V §5.5"
+  },
+  {
+   "en": "What a Person Keeps"
+  },
+  {
+   "en": "Perform the exit exercise in the exhibit."
+  },
+  {
+   "en": "Book III §3.2"
+  },
+  {
+   "en": "The Destination Act"
+  },
+  {
+   "en": "The exhibit is a teaching specimen: a synthetic crossing, built and receipted as a named exhibit for this lesson, labelled as a specimen and not a live record."
+  },
+  {
+   "en": "Book III §3.4"
+  },
+  {
+   "en": "Non-Custodial by Construction"
+  },
+  {
+   "en": "Inspect the crossing's full record in the exhibit and list every point at which custody could have been taken, showing from the record that the construction takes it at none."
+  },
+  {
+   "en": "The Companion"
+  },
+  {
+   "en": "The State Transitions Companion, section by section: the formal treatment in logic and mathematics, each section a lesson with a recomputable exhibit."
+  },
+  {
+   "en": "Companion §1.0"
+  },
+  {
+   "en": "Canonical Form and the Digest"
+  },
+  {
+   "en": "Compute the canonical form and the digest of each object in the exhibit, clause by clause, and check the printed values."
+  },
+  {
+   "en": "Companion §1.1"
+  },
+  {
+   "en": "States, Transitions, Dispositions"
+  },
+  {
+   "en": "Evaluate the step rule of the exhibit on each of the four cases, in order, and check the printed results."
+  },
+  {
+   "en": "Companion §1.2"
+  },
+  {
+   "en": "Entries and the Chain"
+  },
+  {
+   "en": "Recompute the chain in the exhibit from the four transitions, checking each of the four well-formedness conditions."
+  },
+  {
+   "en": "Companion §1.3"
+  },
+  {
+   "en": "The Fold: State as a Derived Quantity"
+  },
+  {
+   "en": "Fold the chain in the exhibit under its stated rule, checking each recorded to-state against the computed state."
+  },
+  {
+   "en": "Companion §1.4"
+  },
+  {
+   "en": "Seals and Derived Identifiers"
+  },
+  {
+   "en": "Recompute the pair_id, the two row digests, the table_digest, and the identity in the exhibit."
+  },
+  {
+   "en": "Companion §1.5"
+  },
+  {
+   "en": "The Pair: Two Custodies, One History"
+  },
+  {
+   "en": "Walk the two custodies in the exhibit side by side, comparing projections index by index."
+  },
+  {
+   "en": "Companion §1.6"
+  },
+  {
+   "en": "Replay: The Derivation Any Reader Can Perform"
+  },
+  {
+   "en": "Perform the replay in the exhibit at receipt depth and state the verdict tuple."
+  },
+  {
+   "en": "Companion §1.7"
+  },
+  {
+   "en": "Determinations and the Minimum Geometry"
+  },
+  {
+   "en": "From the exhibit's two custodies, re-derive both folds, locate the divergence, and then re-derive the determination's verdict from the evidence it cites."
+  },
+  {
+   "en": "Companion §1.8"
+  },
+  {
+   "en": "The Alphabet Has No Sinks"
+  },
+  {
+   "en": "Read the exhibit's chain and, for each disposition it spends, name the candidate next transition the alphabet provides."
+  },
+  {
+   "en": "Companion §1.9"
+  },
+  {
+   "en": "What Chapter One Does Not Derive"
+  },
+  {
+   "en": "Take the carried verdict in the exhibit — a MATCH, honestly earned — and, for each of the four claims in the assessment, name the open predicate that governs why the MATCH does not establish it."
+  },
+  {
+   "en": "Companion §2.0"
+  },
+  {
+   "en": "The Authority Record"
+  },
+  {
+   "en": "Walk the ancestry of g2 in the exhibit to its root."
+  },
+  {
+   "en": "Companion §2.1"
+  },
+  {
+   "en": "Standing as a Derived Function"
+  },
+  {
+   "en": "Perform the six derivations in the exhibit clause by clause."
+  },
+  {
+   "en": "Companion §2.2"
+  },
+  {
+   "en": "Revocation: Interval Closure by a Receipted Transition"
+  },
+  {
+   "en": "Derive Stand at each point k = 1..7 in the exhibit."
+  },
+  {
+   "en": "Companion §2.3"
+  },
+  {
+   "en": "The Pending Act and the Three Answers"
+  },
+  {
+   "en": "Derive the governing verdict under each of the three disciplines on the exhibit's one record."
+  },
+  {
+   "en": "Companion §2.4"
+  },
+  {
+   "en": "The Examination, Stated as Mathematics"
+  },
+  {
+   "en": "Re-derive the three standing verdicts in the exhibit from the record, and state the TS check on the commitment at PAIR-000134."
+  },
+  {
+   "en": "Companion §2.5"
+  },
+  {
+   "en": "The Cure: Derivation Inside the Commitment's Ancestry"
+  },
+  {
+   "en": "On the cured record, state the derivation the boundary entry's ancestry contains and the entry the leg produces."
+  },
+  {
+   "en": "Companion §2.6"
+  },
+  {
+   "en": "The Seam: Where the Derivation Cannot Close from Inside"
+  },
+  {
+   "en": "Work the combined record in the exhibit: state the verdict at the in-system boundary, the verdict at the external commitment's point, and whether Temporal Standing holds of the external commitment."
+  },
+  {
+   "en": "Companion §2.7"
+  },
+  {
+   "en": "Liability, at Its Grade"
+  },
+  {
+   "en": "Perform both walks in the exhibit over the §2.0 record and compare them as lists."
+  },
+  {
+   "en": "Companion §2.8"
+  },
+  {
+   "en": "What Chapter Two Does Not Derive"
+  },
+  {
+   "en": "Take the carried derivations in the exhibit and, for each claim in the assessment, name the predicate that governs why the chapter's machinery does not establish it."
+  },
+  {
+   "en": "Companion §3.0"
+  },
+  {
+   "en": "The Crossing: Presentation and Parties"
+  },
+  {
+   "en": "Grade each crossing in the exhibit: attestation or execution."
+  },
+  {
+   "en": "Companion §3.1"
+  },
+  {
+   "en": "The Disposition Function and Single-Shot Execution"
+  },
+  {
+   "en": "Evaluate the six cases in the exhibit under the stated precedence."
+  },
+  {
+   "en": "Companion §3.2"
+  },
+  {
+   "en": "Segments, the Destination Act, and the Binding of Payment"
+  },
+  {
+   "en": "For each segment in the exhibit, determine completeness from its pair and its destination receipt, then determine which payments stand released and where the failure localizes."
+  },
+  {
+   "en": "Companion §3.3"
+  },
+  {
+   "en": "The Table: What a Record of Evidence Can and Cannot Do"
+  },
+  {
+   "en": "Fold the table in the exhibit, reading every body against the three-kind restriction."
+  },
+  {
+   "en": "Companion §3.4"
+  },
+  {
+   "en": "Exhaustion by Subtraction"
+  },
+  {
+   "en": "Run the subtraction in the exhibit prefix by prefix, checking each contribution against the accounting of its disposition."
+  },
+  {
+   "en": "Companion §3.5"
+  },
+  {
+   "en": "The Specimen: The Endpoint at 8374"
+  },
+  {
+   "en": "Run the teaching day's subtraction in the exhibit at the filed prices, and count its pairs."
+  },
+  {
+   "en": "Companion §3.6"
+  },
+  {
+   "en": "What Chapter Three Does Not Derive"
+  },
+  {
+   "en": "Run the localization in the exhibit and state the address it returns."
+  },
+  {
+   "en": "Companion §4.0"
+  },
+  {
+   "en": "The Matter: A Question With an Address"
+  },
+  {
+   "en": "Extract the record of each matter in the exhibit from the chain, by citation."
+  },
+  {
+   "en": "Companion §4.1"
+  },
+  {
+   "en": "Positions: Evidence With Its Author on It"
+  },
+  {
+   "en": "Check the exhibit position's source digest against the carried text, and identify its author and its carrier as separate fields."
+  },
+  {
+   "en": "Companion §4.2"
+  },
+  {
+   "en": "The State of a Matter Is a Fold"
+  },
+  {
+   "en": "Fold the record of M-1 in the exhibit prefix by prefix, applying the supersession condition."
+  },
+  {
+   "en": "Companion §4.3"
+  },
+  {
+   "en": "Determinations: Verdict Entries Under Two Construction Constraints"
+  },
+  {
+   "en": "Apply the domain test to the three entries in the exhibit."
+  },
+  {
+   "en": "Companion §4.4"
+  },
+  {
+   "en": "The Docket and the Voice"
+  },
+  {
+   "en": "Fold the docket in the exhibit twice and compare."
+  },
+  {
+   "en": "Companion §4.5"
+  },
+  {
+   "en": "Lanes and Ratings"
+  },
+  {
+   "en": "Fold the ratings in the exhibit from the rows."
+  },
+  {
+   "en": "Companion §4.6"
+  },
+  {
+   "en": "The Hive"
+  },
+  {
+   "en": "Recompute the recombination in the exhibit from the segment digests."
+  },
+  {
+   "en": "Companion §4.7"
+  },
+  {
+   "en": "What Chapter Four Does Not Derive"
+  },
+  {
+   "en": "Run the two boundary folds in the exhibit and state what each returns."
+  },
+  {
+   "en": "Companion §5.0"
+  },
+  {
+   "en": "The Bound Layer, One Object"
+  },
+  {
+   "en": "Compute the condition vector of each crossing in the exhibit from its record."
+  },
+  {
+   "en": "Companion §5.1"
+  },
+  {
+   "en": "Endurance: The Absence Test"
+  },
+  {
+   "en": "Perform the absence test in the exhibit: fold the chain, then fold it again from the record alone, and compare every component."
+  },
+  {
+   "en": "Companion §5.2"
+  },
+  {
+   "en": "Ingress Unconditional, Governance After Input"
+  },
+  {
+   "en": "Count the appended entries in the exhibit against the inputs."
+  },
+  {
+   "en": "Companion §5.3"
+  },
+  {
+   "en": "The Structure Principle as a Conformance Criterion"
+  },
+  {
+   "en": "Grade the two surfaces in the exhibit against the clauses, performing the fold and measuring staleness in entries."
+  },
+  {
+   "en": "Companion §5.4"
+  },
+  {
+   "en": "Interlacing"
+  },
+  {
+   "en": "Compute the two recorded totals and Δ in the exhibit, and state Δ's name and grade."
+  },
+  {
+   "en": "Companion §5.5"
+  },
+  {
+   "en": "Compute each keep in the exhibit: the projection fold, the compensation fold with its unroutable receipt named, the authorship check, the decline's disposition and price, and the two ancestry walks."
+  },
+  {
+   "en": "Companion §5.6"
+  },
+  {
+   "en": "Re-derive the register in the exhibit: count the predicates, check the per-chapter minting against the sum, and trace OPEN-8 through the chapters that spend it."
+  },
+  {
+   "en": "Anchor Lessons"
+  },
+  {
+   "en": "Eight lessons from the anchor chain builds: forks and rejoins, keyed segments, governed solving, and what a refusal may carry, each taught from the record."
+  },
+  {
+   "en": "Anchor Lesson 1"
+  },
+  {
+   "en": "Fork and Rejoin"
+  },
+  {
+   "en": "A segment fork is an anchored receipt that declares two or more named segments."
+  },
+  {
+   "en": "Anchor Lesson 2"
+  },
+  {
+   "en": "Keyed Segments"
+  },
+  {
+   "en": "In the fork-join form a segment's close is a digest of its content."
+  },
+  {
+   "en": "Anchor Lesson 3"
+  },
+  {
+   "en": "The Governed Rejoin"
+  },
+  {
+   "en": "A governed fork declares six segments, one for each disposition in the complete set: ALLOW, NOT_ALLOW, DENY, NOT_DENY, NONCE, and FAIL_CLOSED."
+  },
+  {
+   "en": "Anchor Lesson 4"
+  },
+  {
+   "en": "Distributed Solving"
+  },
+  {
+   "en": "In Lesson 3 the six keys were presented together and the solving happened in that act."
+  },
+  {
+   "en": "Anchor Lesson 5"
+  },
+  {
+   "en": "Custody Issuance and the Refusals Anchor"
+  },
+  {
+   "en": "In the earlier lessons the issuer generated the keys and the fork was assembled from them, which means one hand held every key at generation."
+  },
+  {
+   "en": "Anchor Lesson 6"
+  },
+  {
+   "en": "Nested Governed Forks"
+  },
+  {
+   "en": "A nested segment carries, instead of a span and a key, a complete child governed manifest, recursively, to a depth bound of 32."
+  },
+  {
+   "en": "Anchor Lesson 7"
+  },
+  {
+   "en": "What a Refusal May Carry (The AC-13 Cure)"
+  },
+  {
+   "en": "A refusal is a receipt: it binds that a request was presented and turned away, and it names the predicate."
+  },
+  {
+   "en": "Anchor Lesson 8"
+  },
+  {
+   "en": "Package Composition Across Levels"
+  },
+  {
+   "en": "Composition is opt-in, per nested segment, declared on the parent's face at issuance: beside nested, the segment carries compose: true, and its face assignment carries compose: true beside."
+  },
+  {
+   "en": "Detection and Remediation",
+   "mr": "Shodh ani Upaay",
+   "es": "Detección y Remediación",
+   "fr": "Détection et correction",
+   "it": "Rilevamento e rimedio",
+   "nl": "Detectie en herstel",
+   "ja": "検出と修復"
+  },
+  {
+   "en": "The Failure Series: every type of error and failure met on the road to the present record, each lesson teaching its detection from the record and the remediation that stands, from the filed specimen itself.",
+   "mr": "Failure Series: sadya record paryantchya vatevar bhetlela pratyek prakarcha dosh ani apayash, pratyek paath record varun tyacha shodh ani ubha asalela upaay shikavto, file kelelya namunyavarunach.",
+   "es": "La Serie de Fallos: cada tipo de error y fallo encontrado en el camino hasta el registro actual, cada lección enseñando su detección desde el registro y la remediación que permanece, desde el espécimen archivado mismo.",
+   "fr": "La Série des défaillances : chaque type d'erreur et de défaillance rencontré sur la route jusqu'au registre actuel, chaque leçon enseignant sa détection à partir du registre et la correction qui demeure, à partir du spécimen déposé lui-même.",
+   "it": "La Serie dei guasti: ogni tipo di errore e guasto incontrato sulla strada verso il registro attuale, ogni lezione che insegna il suo rilevamento dal registro e il rimedio che rimane, dall'esemplare archiviato stesso.",
+   "nl": "De Foutenserie: elk type fout en mislukking op de weg naar het huidige record, elke les die haar detectie uit het record en het herstel dat standhoudt onderwijst, uit het gedeponeerde specimen zelf.",
+   "ja": "障害シリーズ：現在の記録に至る道で出会ったあらゆる種類のエラーと障害。各レッスンは、ファイルされた標本そのものから、記録からの検出と存続する修復を教えます。"
+  },
+  {
+   "en": "Failure F-02",
+   "mr": "Apayash F-02",
+   "es": "Fallo F-02",
+   "fr": "Défaillance F-02",
+   "it": "Guasto F-02",
+   "nl": "Fout F-02",
+   "ja": "障害 F-02"
+  },
+  {
+   "en": "The Placeholder That Passed",
+   "mr": "Jaagir mhanoon taklela shabd jo paas jhala",
+   "es": "El marcador que pasó",
+   "fr": "Le texte de remplacement qui est passé",
+   "it": "Il segnaposto che è passato",
+   "nl": "De tijdelijke aanduiding die erdoor kwam",
+   "ja": "通過したプレースホルダ"
+  },
+  {
+   "en": "Apply the form check to each hash field in the exhibit, by hand, and name the verdict for each: a field that is not 64 lowercase hex characters is not a hash, whatever it sits in.",
+   "mr": "Exhibit madhil pratyek hash field var form check hatane lava, ani pratyekasathi nikal sanga: je field 64 lowercase hex akshare nahi, te hash nahi, te kashatahi asle tari.",
+   "es": "Aplica la comprobación de forma a cada campo de hash de la exhibición, a mano, y nombra el veredicto para cada uno: un campo que no tiene 64 caracteres hexadecimales en minúscula no es un hash, esté donde esté.",
+   "fr": "Appliquez le contrôle de forme à chaque champ de hash de la pièce, à la main, et nommez le verdict pour chacun : un champ qui n'a pas 64 caractères hexadécimaux minuscules n'est pas un hash, où qu'il se trouve.",
+   "it": "Applica il controllo di forma a ciascun campo hash dell'esposizione, a mano, e nomina il verdetto per ciascuno: un campo che non ha 64 caratteri esadecimali minuscoli non è un hash, ovunque si trovi.",
+   "nl": "Pas de vormcontrole met de hand toe op elk hashveld in het exhibit, en noem het oordeel voor elk: een veld dat geen 64 kleine hex-tekens telt, is geen hash, waar het ook in staat.",
+   "ja": "展示の各ハッシュフィールドに形のチェックを手で適用し、それぞれの判定を述べてください。小文字16進数64文字でないフィールドは、それが何の中にあってもハッシュではありません。"
+  },
+  {
+   "en": "Failure F-28",
+   "mr": "Apayash F-28",
+   "es": "Fallo F-28",
+   "fr": "Défaillance F-28",
+   "it": "Guasto F-28",
+   "nl": "Fout F-28",
+   "ja": "障害 F-28"
+  },
+  {
+   "en": "The Probe Admitted",
+   "mr": "Aat Ghetleli Chachani",
+   "es": "La sonda admitida",
+   "fr": "La sonde admise",
+   "it": "La sonda ammessa",
+   "nl": "De binnengelaten sonde",
+   "ja": "認められてしまったプローブ"
+  },
+  {
+   "en": "Apply the detection to three filed digests and name which a fail-closed door refuses: a value that names nothing, admitted, is a failure standing in the record.",
+   "mr": "Teen nondavlelya digest var detection lava ani sanga konta fail-closed dar nakarto: je mulya kahich nav det nahi, aat ghetle gele, te record madhe ubhe aslele apayash aahe.",
+   "es": "Aplica la detección a tres resúmenes registrados y nombra cuál rechaza una puerta de cierre seguro: un valor que no nombra nada, admitido, es un fallo que permanece en el registro.",
+   "fr": "Appliquez la détection à trois empreintes déposées et nommez celle qu'une porte à fermeture sûre refuse : une valeur qui ne nomme rien, admise, est une défaillance qui demeure dans le registre.",
+   "it": "Applica il rilevamento a tre digest depositati e nomina quale una porta a chiusura sicura rifiuta: un valore che non nomina nulla, ammesso, è un guasto che resta nel registro.",
+   "nl": "Pas de detectie toe op drie gedeponeerde digests en noem welke een fail-closed deur weigert: een waarde die niets benoemt en toch is binnengelaten, is een fout die in het register blijft staan.",
+   "ja": "3つの記録されたダイジェストに検出を適用し、フェイルクローズの扉がどれを拒否するか述べてください。何も指さない値が認められることは、記録に残る障害です。"
+  },
+  {
+   "en": "Failure F-29",
+   "mr": "Apayash F-29",
+   "es": "Fallo F-29",
+   "fr": "Défaillance F-29",
+   "it": "Guasto F-29",
+   "nl": "Fout F-29",
+   "ja": "障害 F-29"
+  },
+  {
+   "en": "The Check That Condemns the Valid Form",
+   "mr": "Vaida form la doshi tharavnari chachani",
+   "es": "La comprobación que condena la forma válida",
+   "fr": "Le contrôle qui condamne la forme valide",
+   "it": "Il controllo che condanna la forma valida",
+   "nl": "De controle die de geldige vorm veroordeelt",
+   "ja": "正しい形式を退けるチェック"
+  },
+  {
+   "en": "Recompute the entry's hash, run the checker's two predicates separately, and name which one is at fault when the data stands intact.",
+   "mr": "Entry cha hash punha moza, checker che don predicate vegle chalva, ani data abadhit asatana konta doshi aahe te sanga.",
+   "es": "Recalcula el hash de la entrada, ejecuta los dos predicados del verificador por separado y nombra cuál tiene la culpa cuando los datos permanecen intactos.",
+   "fr": "Recalculez le hash de l'entrée, exécutez les deux prédicats du contrôleur séparément, et nommez celui qui est en faute lorsque les données restent intactes.",
+   "it": "Ricalcola l'hash della voce, esegui i due predicati del verificatore separatamente e nomina quale è in difetto quando i dati restano intatti.",
+   "nl": "Herbereken de hash van de invoer, voer de twee predicaten van de controleur afzonderlijk uit en noem welke in gebreke is wanneer de gegevens intact blijven.",
+   "ja": "エントリのハッシュを再計算し、チェックの2つの述語を別々に実行して、データが無傷のときにどちらに問題があるか述べてください。"
+  },
+  {
+   "en": "Failure F-30",
+   "mr": "Apayash F-30",
+   "es": "Fallo F-30",
+   "fr": "Défaillance F-30",
+   "it": "Guasto F-30",
+   "nl": "Fout F-30",
+   "ja": "障害 F-30"
+  },
+  {
+   "en": "The Entry a Stranger Cannot Identify",
+   "mr": "Anolakhi vachkala olakhta na yenari entry",
+   "es": "La entrada que un extraño no puede identificar",
+   "fr": "L'entrée qu'un étranger ne peut pas identifier",
+   "it": "La voce che un estraneo non può identificare",
+   "nl": "De invoer die een vreemde niet kan identificeren",
+   "ja": "見知らぬ者には特定できないエントリ"
+  },
+  {
+   "en": "Play the stranger: from each exhibit entry alone, name what it binds, whose act it is, and where its referent stands.",
+   "mr": "Anolakhi bana: pratyek exhibit entry varun ektyane sanga te kay bandhte, to konacha act aahe, ani tyacha referent kuthe ubha aahe.",
+   "es": "Haz de extraño: desde cada entrada de la exhibición, por sí sola, nombra qué vincula, de quién es el acto y dónde se encuentra su referente.",
+   "fr": "Jouez l'étranger : à partir de chaque entrée de la pièce, seule, nommez ce qu'elle lie, à qui est l'acte, et où se trouve son référent.",
+   "it": "Fai lo estraneo: da ciascuna voce dell'esposizione, da sola, nomina cosa lega, di chi è l'atto e dove si trova il suo referente.",
+   "nl": "Speel de vreemde: noem uit elke invoer van het exhibit, op zichzelf, wat hij bindt, wiens handeling het is en waar zijn referent staat.",
+   "ja": "見知らぬ者の立場で、各展示エントリだけから、それが何を結ぶか、誰の行為か、その参照先がどこにあるかを述べてください。"
+  },
+  {
+   "en": "Failure F-31",
+   "mr": "Apayash F-31",
+   "es": "Fallo F-31",
+   "fr": "Défaillance F-31",
+   "it": "Guasto F-31",
+   "nl": "Fout F-31",
+   "ja": "障害 F-31"
+  },
+  {
+   "en": "The Act Under No Named Rule",
+   "mr": "Navachya niyamashivay kelela act",
+   "es": "El acto bajo ninguna regla nombrada",
+   "fr": "L'acte sous aucune règle nommée",
+   "it": "L'atto sotto nessuna regola nominata",
+   "nl": "De handeling onder geen genoemde regel",
+   "ja": "名指された規則のない行為"
+  },
+  {
+   "en": "Read two entry payloads and name which questions each can answer: the rule it was written under, what it refers back to, and when it may be reopened.",
+   "mr": "Don entry payload vacha ani sanga pratyek konta prashna uttaru shakto: to konatya niyamakhali lihila gela, to kashakade parat nirdesh karto, ani to kadhi punha ughadta yeil.",
+   "es": "Lee dos cargas de entrada y nombra qué preguntas puede responder cada una: la regla bajo la que se escribió, a qué se refiere y cuándo puede reabrirse.",
+   "fr": "Lisez deux charges d'entrée et nommez les questions auxquelles chacune peut répondre : la règle sous laquelle elle a été écrite, à quoi elle se réfère, et quand elle peut être rouverte.",
+   "it": "Leggi due payload di voce e nomina a quali domande ciascuno può rispondere: la regola sotto cui fu scritto, a cosa si riferisce e quando può essere riaperto.",
+   "nl": "Lees twee invoerladingen en noem welke vragen elk kan beantwoorden: de regel waaronder hij is geschreven, waarnaar hij terugverwijst en wanneer hij heropend mag worden.",
+   "ja": "2つのエントリのペイロードを読み、それぞれがどの問いに答えられるか述べてください。どの規則の下で書かれたか、何を参照するか、いつ再開できるか。"
+  },
+  {
+   "en": "Failure F-32",
+   "mr": "Apayash F-32",
+   "es": "Fallo F-32",
+   "fr": "Défaillance F-32",
+   "it": "Guasto F-32",
+   "nl": "Fout F-32",
+   "ja": "障害 F-32"
+  },
+  {
+   "en": "The Pin That Binds the Wrong Object",
+   "mr": "Chukicha object bandhnara pin",
+   "es": "El pin que vincula el objeto equivocado",
+   "fr": "L'épingle qui lie le mauvais objet",
+   "it": "Il pin che lega l'oggetto sbagliato",
+   "nl": "De pin die het verkeerde object bindt",
+   "ja": "間違った対象を結ぶピン"
+  },
+  {
+   "en": "Recompute both chains in the miniature and compare the weld's pin against the named chain's own genesis and terminal.",
+   "mr": "Laghu-rupatil donhi chain punha moza ani weld cha pin navachya chain chya swatachya genesis ani terminal shi tulna kara.",
+   "es": "Recalcula ambas cadenas de la miniatura y compara el pin de la soldadura con el génesis y el terminal propios de la cadena nombrada.",
+   "fr": "Recalculez les deux chaînes de la miniature et comparez l'épingle de la soudure avec la genèse et le terminal propres à la chaîne nommée.",
+   "it": "Ricalcola entrambe le catene della miniatura e confronta il pin della saldatura con la genesi e il terminale propri della catena nominata.",
+   "nl": "Herbereken beide ketens in de miniatuur en vergelijk de pin van de las met de eigen genesis en terminal van de genoemde keten.",
+   "ja": "ミニチュアの両チェーンを再計算し、溶接のピンを、名指されたチェーン自身のジェネシスおよびターミナルと比較してください。"
+  },
+  {
+   "en": "Failure F-33",
+   "mr": "Apayash F-33",
+   "es": "Fallo F-33",
+   "fr": "Défaillance F-33",
+   "it": "Guasto F-33",
+   "nl": "Fout F-33",
+   "ja": "障害 F-33"
+  },
+  {
+   "en": "The Field the Builder Dropped",
+   "mr": "Builder ne takun dilele field",
+   "es": "El campo que el constructor dejó caer",
+   "fr": "Le champ que le constructeur a laissé tomber",
+   "it": "Il campo che il costruttore ha lasciato cadere",
+   "nl": "Het veld dat de bouwer liet vallen",
+   "ja": "構築者が落としたフィールド"
+  },
+  {
+   "en": "Run the completeness check before the form check over two closes, and name the verdict each check returns for each close.",
+   "mr": "Don close var form check chya aadhi completeness check chalva, ani pratyek check pratyek close sathi kay nikal deto te sanga.",
+   "es": "Ejecuta la comprobación de integridad antes que la de forma sobre dos cierres, y nombra el veredicto que cada comprobación devuelve para cada cierre.",
+   "fr": "Exécutez le contrôle d'exhaustivité avant le contrôle de forme sur deux clôtures, et nommez le verdict que chaque contrôle rend pour chaque clôture.",
+   "it": "Esegui il controllo di completezza prima del controllo di forma su due chiusure, e nomina il verdetto che ciascun controllo restituisce per ciascuna chiusura.",
+   "nl": "Voer de volledigheidscontrole vóór de vormcontrole uit over twee sluitingen en noem het oordeel dat elke controle voor elke sluiting geeft.",
+   "ja": "2つのクローズに対して、形式チェックの前に完全性チェックを実行し、各チェックが各クローズに返す判定を述べてください。"
+  },
+  {
+   "en": "Failure F-34",
+   "mr": "Apayash F-34",
+   "es": "Fallo F-34",
+   "fr": "Défaillance F-34",
+   "it": "Guasto F-34",
+   "nl": "Fout F-34",
+   "ja": "障害 F-34"
+  },
+  {
+   "en": "The Well-Formed Wrong Name",
+   "mr": "Yogya swarupache chukiche naav",
+   "es": "El nombre bien formado y equivocado",
+   "fr": "Le nom bien formé et faux",
+   "it": "Il nome ben formato e sbagliato",
+   "nl": "De goedgevormde verkeerde naam",
+   "ja": "整った形の間違った名前"
+  },
+  {
+   "en": "Run the form check and then the resolution check over three filed names, and name which check condemns the name that names nothing.",
+   "mr": "Teen nondavlelya navanvar form check ani nantar resolution check chalva, ani sanga konta check tya navala doshi tharavto je kahich nav det nahi.",
+   "es": "Ejecuta la comprobación de forma y luego la de resolución sobre tres nombres registrados, y nombra qué comprobación condena el nombre que no nombra nada.",
+   "fr": "Exécutez le contrôle de forme puis le contrôle de résolution sur trois noms déposés, et nommez le contrôle qui condamne le nom qui ne nomme rien.",
+   "it": "Esegui il controllo di forma e poi quello di risoluzione su tre nomi depositati, e nomina quale controllo condanna il nome che non nomina nulla.",
+   "nl": "Voer de vormcontrole en daarna de resolutiecontrole uit over drie gedeponeerde namen en noem welke controle de naam veroordeelt die niets benoemt.",
+   "ja": "3つの記録された名前に形式チェックと解決チェックを実行し、何も指さない名前を退けるのはどちらのチェックか述べてください。"
+  },
+  {
+   "en": "Failure F-35",
+   "mr": "Apayash F-35",
+   "es": "Fallo F-35",
+   "fr": "Défaillance F-35",
+   "it": "Guasto F-35",
+   "nl": "Fout F-35",
+   "ja": "障害 F-35"
+  },
+  {
+   "en": "The Act Recorded but Not Executed",
+   "mr": "Nondavlela act jo amal jhala nahi",
+   "es": "El acto registrado pero no ejecutado",
+   "fr": "L'acte enregistré mais non exécuté",
+   "it": "L'atto registrato ma non eseguito",
+   "nl": "De geregistreerde maar niet uitgevoerde handeling",
+   "ja": "記録されたが実行されなかった行為"
+  },
+  {
+   "en": "Check the record's account of a refund against the world's account, and name where the two diverge.",
+   "mr": "Refund baddal record cha hishob jagachya hishobashi tapasa, ani don kothe vegle hotat te sanga.",
+   "es": "Comprueba la cuenta que el registro da de un reembolso contra la cuenta del mundo, y nombra dónde divergen las dos.",
+   "fr": "Vérifiez le compte que le registre donne d'un remboursement contre le compte du monde, et nommez où les deux divergent.",
+   "it": "Verifica il conto che il registro dà di un rimborso contro il conto del mondo, e nomina dove i due divergono.",
+   "nl": "Controleer het verslag van het register over een terugbetaling tegen het verslag van de wereld en noem waar de twee uiteenlopen.",
+   "ja": "返金についての記録の説明を世界の説明と照合し、両者がどこで食い違うか述べてください。"
+  },
+  {
+   "en": "Failure F-36",
+   "mr": "Apayash F-36",
+   "es": "Fallo F-36",
+   "fr": "Défaillance F-36",
+   "it": "Guasto F-36",
+   "nl": "Fout F-36",
+   "ja": "障害 F-36"
+  },
+  {
+   "en": "The Copy That Cannot Carry the Check",
+   "mr": "Ji prat tapas gheun jau shakat nahi",
+   "es": "La copia que no puede sostener la comprobación",
+   "fr": "La copie qui ne peut pas porter le contrôle",
+   "it": "La copia che non può sostenere la verifica",
+   "nl": "De kopie die de controle niet kan dragen",
+   "ja": "チェックを担えないコピー"
+  },
+  {
+   "en": "Play the disconnected reader: for each published folder, name whether the check can run to a verdict and exactly which inputs are missing.",
+   "mr": "Vegla padlela vachak bana: pratyek prakashit folder sathi sanga check nikalaparyant chalu shakto ka ani nemke konte input haravle aahet.",
+   "es": "Haz de lector desconectado: para cada carpeta publicada, nombra si la comprobación puede llegar a un veredicto y exactamente qué entradas faltan.",
+   "fr": "Jouez le lecteur déconnecté : pour chaque dossier publié, nommez si le contrôle peut aboutir à un verdict et exactement quelles entrées manquent.",
+   "it": "Fai il lettore disconnesso: per ciascuna cartella pubblicata, nomina se la verifica può giungere a un verdetto e esattamente quali input mancano.",
+   "nl": "Speel de losgekoppelde lezer: noem voor elke gepubliceerde map of de controle tot een oordeel kan komen en precies welke invoer ontbreekt.",
+   "ja": "接続を切った読者の立場で、各公開フォルダについて、チェックが判定まで実行できるか、どの入力が欠けているかを正確に述べてください。"
+  },
+  {
+   "en": "Failure F-37",
+   "mr": "Apayash F-37",
+   "es": "Fallo F-37",
+   "fr": "Défaillance F-37",
+   "it": "Guasto F-37",
+   "nl": "Fout F-37",
+   "ja": "障害 F-37"
+  },
+  {
+   "en": "The Check That Has Never Refused",
+   "mr": "Kadhich nakar na dileli chachani",
+   "es": "La comprobación que nunca ha rechazado",
+   "fr": "Le contrôle qui n'a jamais refusé",
+   "it": "Il controllo che non ha mai rifiutato",
+   "nl": "De controle die nooit heeft geweigerd",
+   "ja": "一度も拒否したことのないチェック"
+  },
+  {
+   "en": "Run two verifiers over an intact chain and three doctored variants, and name each verdict and the check that fired.",
+   "mr": "Ek abadhit chain ani teen badal-lelya prakaranvar don verifier chalva, ani pratyek nikal ani konta check lagla te sanga.",
+   "es": "Ejecuta dos verificadores sobre una cadena intacta y tres variantes alteradas, y nombra cada veredicto y la comprobación que se activó.",
+   "fr": "Exécutez deux vérificateurs sur une chaîne intacte et trois variantes altérées, et nommez chaque verdict et le contrôle qui s'est déclenché.",
+   "it": "Esegui due verificatori su una catena intatta e tre varianti alterate, e nomina ciascun verdetto e il controllo che si è attivato.",
+   "nl": "Voer twee verificateurs uit over een intacte keten en drie vervalste varianten en noem elk oordeel en de controle die afging.",
+   "ja": "無傷のチェーンと3つの改変バリアントに対して2つの検証器を実行し、各判定と作動したチェックを述べてください。"
+  },
+  {
+   "en": "Failure F-38",
+   "mr": "Apayash F-38",
+   "es": "Fallo F-38",
+   "fr": "Défaillance F-38",
+   "it": "Guasto F-38",
+   "nl": "Fout F-38",
+   "ja": "障害 F-38"
+  },
+  {
+   "en": "The Page That Stands but Does Not Route",
+   "es": "La página que está pero no enruta",
+   "fr": "La page qui existe mais n'est pas routée",
+   "it": "La pagina che esiste ma non ha rotta",
+   "ja": "存在するのにルートされないページ",
+   "mr": "Ubhe aslele pan je route hot nahi",
+   "nl": "De pagina die bestaat maar geen route heeft"
+  },
+  {
+   "en": "Walk the catalog's links against the miniature face's route table, and name which sections a reader can reach.",
+   "mr": "Catalog chya link laghu-rupatil face chya route table viruddha chalva, ani sanga vachak konatya vibhagaparyant pohchu shakto.",
+   "es": "Recorre los enlaces del catálogo contra la tabla de rutas de la cara en miniatura, y nombra a qué secciones puede llegar un lector.",
+   "fr": "Parcourez les liens du catalogue contre la table de routes de la face miniature, et nommez les sections qu'un lecteur peut atteindre.",
+   "it": "Percorri i collegamenti del catalogo contro la tabella delle rotte della faccia in miniatura, e nomina quali sezioni un lettore può raggiungere.",
+   "nl": "Loop de koppelingen van de catalogus langs tegen de routetabel van de miniatuurface en noem welke secties een lezer kan bereiken.",
+   "ja": "カタログのリンクをミニチュアのフェイスのルート表と照合して歩き、読者がどのセクションに到達できるか述べてください。"
+  }
+ ]
+}
