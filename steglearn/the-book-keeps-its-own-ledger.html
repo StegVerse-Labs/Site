@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Book Keeps Its Own Ledger — StegLearn</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1a1a1a; --dim: #5a5a5a; --line: #c9c9c9; --bg: #ffffff; --card: #f4f4f2; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ececec; --dim: #a8a8a8; --line: #3d3d3d; --bg: #161616; --card: #202020; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px 48px; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 24px 0 6px; }
+  p { margin: 0 0 14px; }
+  .byline { color: var(--dim); font-size: 16px; margin-bottom: 18px; }
+  .note { color: var(--dim); font-size: 15px; }
+  .exhibit { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; white-space: pre-line; overflow-wrap: anywhere; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>The Book Keeps Its Own Ledger</h1>
+  <p class="byline">A StegLearn lesson in security. The specimens stand on the public record: the State Transitions set and its release design, the prices ratified in Generation 11 of the pricing book of record on 2026-12-27, and the Escrow service's own custody chain, where the custody crossings, the order and payment leg, and booklet delivery already stand exercised.</p>
+  <p>A book is ordinarily sold the way a file is copied: pay once, and from then on nothing in the object itself knows who holds it, what was paid, or what it may still do. Whatever enforcement exists lives in a platform's database and a license text, and it lasts exactly as long as the platform does. This lesson is about a different construction, in which the sold object carries the machinery of its own sale: its own vault, its own ledger, its own terms, and an endowment of prepaid compute that its own acts draw against. The books of the State Transitions set are its first specimen class. The question the lesson answers is how a price, an ownership, and an access right are enforced when there is no platform standing over the artifact to enforce them.</p>
+  <h2>Two sales, two different objects</h2>
+  <p>The set is sold in two forms, and the forms are not two prices for one thing. The download transfers custody of the artifact itself, endowed, transferable, carrying its ledger for life. The key service transfers nothing: the Escrow service sells a key binding a device, a book, and an expiration, and the buyer reads the book through its projection for the term the key carries. The ratified prices stand in Generation 11: the key at $0.99 for a book and $5.99 for the set, for a three-month term; the download at $9.99 for a book and $54.99 for the set, with a one-year minimum lifetime. The spread between the forms is the difference between a view that ends and an artifact that keeps its own books.</p>
+  <h2>Where the money goes</h2>
+  <p>At the moment of purchase the price divides four ways. A margin passes to the work's owner. A fee and margin pass to StegVerse, at the standing margin of record, five cents per priced act. The paying network's costs are taken under that network's own numbers, so the same book at the same price retains differently over the card rails and over the Base rails. What remains is retained by the book itself, denominated in Stegs, the unit of compute paid for in advance: the book's endowment, held in the book's own vault, drawn one Steg per receipted act until it is spent. The platform holds no part of the buyer's money as a balance; each component is bound to the act and receipted with it.</p>
+  <h2>The artifact that holds itself</h2>
+  <p>On settlement of the payment, the issuance completes in three acts: the book's vault position is opened on the SKAP custody machinery and endowed with the retained Stegs; the book's ledger is opened, its first entry naming the book, the manifest hash of the text it issues, its issuance terms, and its endowment; and the book is delivered to the buyer's key as a booklet, the text encrypted to that holder's key, carrying the record it verifies itself against. Before the sale, the release masters stand deposited with the Escrow service under a ref for each book, and the escrow chain, which anyone may read and recompute, is the publication-side record of what was issued and from what bytes. The book's ledger is the artifact-side record of who holds it and what it may still do. Neither record substitutes for the other.</p>
+  <h2>The act</h2>
+  <p>Work the mechanism by hand. A set is downloaded at its ratified $54.99 over the Base rails, and for this exercise the retention derived at purchase is 600 Stegs. A transfer is expected to decompose into three receipted acts: the transfer pair, the ledger entry sealing it, and the governed vault release to the new holder's key. A key for one book is sold the same day and bound to a buyer's node for a three-month term. State: how many funded transfers the set's endowment carries; what a further transfer, presented after the funded count is spent, derives; what a read presented under the key one day after its expiration derives; and what the same key, forwarded and presented from a different node inside its term, derives. Then check your answers against the printed results.</p>
+  <p class="exhibit">The ratified prices (PRICING__OF__RECORD__11):
+Key service — Books I–V $0.99 each; Companion $1.99; set $5.99. Term 3 months; 1 year at 3x the term price.
+Download — Books I–V $9.99 each; Companion $14.99; set $54.99. Three devices per set; 1-year minimum lifetime; renewal, and each device past the third, at 20% of the original price.
+
+The exercise: retention derived at purchase, 600 Stegs (a stated figure for the exercise, not a quoted rate: a real retention derives per transaction, per network, at the moment of purchase). Expected acts per transfer: 3 (an estimate).
+
+Printed results: Funded transfers: 600 / 3 = 200. A further transfer after the funded count is spent: NON-ALLOW, derived from the book's own fold; the book remains held and readable, its proof dormant, until a re-endowment act lands. The read one day after the key's expiration: NON-ALLOW, derived from the binding's record; no revocation exists, and none is needed. The forwarded key presented from a different node inside its term: derives nothing; the binding names the node, and a string presented from another node is not the binding.</p>
+  <p>Notice what did not happen in any of the four answers. No platform was asked, no license was consulted, and no ruling was taken. Each answer was derived from the artifact's own record at the moment of the act: the ledger's fold for the transfers, the binding's record for the reads. That is the whole of the enforcement. There is no other enforcement, and the design does not pretend there is a stronger one hiding behind it.</p>
+  <h2>The key is not a file</h2>
+  <p>The key service's key deserves its own paragraph, because it looks like the thing it is not. A key that is a file can be forwarded, and whatever it opens opens for whoever holds the copy. This key is a binding: one receipted act joining a NodeID, a book, and an expiration. A NodeID is itself an anchored act, recomputed from the anchor chain, as the first lesson of this category establishes; the device is transport, and the string alone is only the form. So the key presented from another node is not the key misused; it is no key at all, and it derives nothing. Expiry is the same shape: no revocation act is issued against an expired key, because none is needed. The term closing is the record's own arithmetic, and a read presented after it derives NON-ALLOW from the same record that derived ALLOW the day before.</p>
+  <h2>The honest bounds</h2>
+  <p>The mechanism stands at two grades, and this lesson keeps them apart. Built and exercised: the Escrow service's custody chain and its deposit, release, read, and verify crossings; its order and payment leg, which verifies a buyer's transfer against the chain itself; and booklet delivery in the standing construction, booklets already issued. Designed, and not yet built: the book-ref scheme on the escrow service; the per-book vault and ledger; the step from a delivered booklet to the self-vaulting artifact; the seam that opens a vault position on settlement; and the key service itself. The three-act decomposition of a transfer is an estimate at the same grade, to be replaced by the built flow's measured count before any sale. No book has been sold, and no purchase route is live. The prices are ratified and of record; the construction that will charge them is the remaining work, and it is named here rather than smoothed over.</p>
+  <h2>Assessment</h2>
+  <p>1. State the two forms of sale and what each actually transfers. 2. A purchase price divides four ways; name the four components, and say which of them stays with the artifact. 3. A book's endowment is spent and a transfer is presented. What derives, what remains true of the book, and what single act restores funded transfers? 4. Why can a forwarded key not be used from another node, and why does an expired key need no revocation?</p>
+  <h2>What it proves, and what it does not prove</h2>
+  <p>What it proves: the enforcement of a book's price, ownership, and access can be carried by the artifact's own record, with every act deriving its answer from that record at the moment of the act, and no platform holding the artifact, the buyer's funds, or a ruling over either. What it does not prove: that the construction yet runs. At this writing the sale machinery stands designed on exercised custody machinery, the transfer count is an estimate, and the first sale is a future act. A reader who is told otherwise, by anyone, is being told more than the record holds.</p>
+  <p>Learning is open. Validation is the gated act, at the ratified $0.50.</p>
+  <p class="note"><a href="/">Return to the table of contents</a></p>
+</main>
+<script src="/i18n.js?v=5"></script>
+</body>
+</html>
