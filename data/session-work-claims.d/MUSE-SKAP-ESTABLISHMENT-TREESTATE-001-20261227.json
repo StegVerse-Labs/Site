@@ -1,0 +1,46 @@
+{
+  "registry_fragment_type": "stegverse_session_work_claim_registry_fragment",
+  "repository": "StegVerse-Labs/Site",
+  "claims": [
+    {
+      "claim_id": "MUSE-SKAP-ESTABLISHMENT-TREESTATE-001-20261227",
+      "session_worker_id": "MUSE:SKAP-TREESTATE:20261227",
+      "task_id": "SKAP-TREE-STATE-READS-001",
+      "originating_goal": "SKAP-TREE-STATE-READS-001 \u2014 the successor record discharging DOOR__CONVERSION__08 Sub-leg B predicate P1 (tree-state reads); offload F08 (OFFLOAD-F08-MACHINE-ECONOMY-ENDPOINT)",
+      "repository": "StegVerse-Labs/Site",
+      "branch": "skap-tree-state-projection-001",
+      "role": "IMPLEMENTATION",
+      "state": "CLAIMED_FOR_IMPLEMENTATION",
+      "normalized_work_key": "skap-tree-state-reads-001-tree-state-projection",
+      "dependency_surface_keys": [
+        "site:skap-custody-establishment"
+      ],
+      "claimed_paths": [
+        "data/session-work-claims.d/MUSE-SKAP-ESTABLISHMENT-TREESTATE-001-20261227.json",
+        "docs/SKAP_SIGNING_ESTABLISHMENT_MIRROR_HANDOFF.md",
+        "skap/custody/data/tree-state-projection.json"
+      ],
+      "handoff": "docs/SKAP_SIGNING_ESTABLISHMENT_MIRROR_HANDOFF.md",
+      "handoff_revision": "21c97d6e00109e07f3ecca58f7c9c2abf37d11a56a5166bdb12c9a931534ec68; standing handoff for the SKAP establishment surface",
+      "claim_created_at": "2026-12-27T03:47:57.849754+00:00",
+      "claim_expires_when": "Terminalize on merge of the establishment PR (the claim terminalized in its own fragment, carrying pull_request, release_commit, claim_released_at); or release by exact six-field disposition without completion claim.",
+      "expected_evidence": [
+        "tree-state projection published at skap/custody/data/tree-state-projection.json and served byte-identical at stegverse.org (SHA-256 a16ea2518bd7ab38ea75096909c956395ef5ea99e6b5fb88ac3ce77241827838; projection_sha256 0e9952f75577f092d80ce35e077fb57f980444a32e2b9db8801d900c600a36be)",
+        "Site Handoff Orchestrator (reconcile) and Ecosystem Heartbeat Orchestration (validate-heartbeat-contract) green on the PR, verified by check-run readback",
+        "skap-custody-establishment.validate green on the PR; published custody manifest unchanged (817 receipts @ 9a68abc6\u2026)"
+      ],
+      "collision_boundaries": [
+        "No claim/orchestration gate relaxation",
+        "One published data file added; no chain data, projection, or receipt modified; no workflow files (ST-002)",
+        "Sealed envelopes carried in sealed form only; no key material in the clear anywhere in the PR"
+      ],
+      "next_task_after_release": "SKAP-TREE-STATE-READS-001 Legs B/C: the executors' read conversion and the proof acts, recorded as an amendment to DOOR__CONVERSION__08",
+      "credential_authority": "TV/TVC",
+      "credential_requirement": "NONE_IN_SITE_SOURCE_OR_CI",
+      "github_token_runtime_authority": "NONE",
+      "non_tv_tvc_secret_or_token_used": false,
+      "authority_effect": false,
+      "activation_effect": false
+    }
+  ]
+}
