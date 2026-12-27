@@ -135,11 +135,15 @@
    * read the held dictionary. A derived language is labeled derived
    * wherever it appears — its selector option and the bar's status
    * line — and never presents as reviewed. The derivable set and the
-   * derivation records are read from the surface at load. */
+   * derivation records are read from the surface at load. A first
+   * derivation takes minutes, not moments: before the steps begin
+   * for a language with no completed derivation, the bar states the
+   * time plainly, so the wait is the reader's informed choice. */
   var DERIVABLE = {};
   var DERIVED = {};
   var langSel = null;
   var deriveStatusEl = null;
+  var deriveNoticeEl = null;
 
   function pageDict() {
     var extra = window.I18N_EXTRA || {};
@@ -281,6 +285,10 @@
     });
     langSel = sel;
     bar.appendChild(sel);
+    deriveNoticeEl = document.createElement("span");
+    deriveNoticeEl.style.cssText = "font-size:14px;opacity:0.85;";
+    deriveNoticeEl.hidden = true;
+    bar.appendChild(deriveNoticeEl);
     deriveStatusEl = document.createElement("span");
     deriveStatusEl.style.cssText = "font-size:14px;opacity:0.85;";
     bar.appendChild(deriveStatusEl);
@@ -330,6 +338,19 @@
     if (deriveStatusEl) deriveStatusEl.textContent = text;
   }
 
+  /* The time notice, stated before a first derivation begins. The
+   * figure is approximate: it rests on the one measured exercise
+   * (German, 2026-12-27, ~10 minutes for the full dictionary). */
+  var DERIVE_NOTICE = "This language is derived on first selection, and a full derivation takes roughly ten minutes. You can keep reading in English meanwhile; once derived, it is held for every later reader.";
+
+  function showDeriveNotice() {
+    if (deriveNoticeEl) { deriveNoticeEl.textContent = DERIVE_NOTICE; deriveNoticeEl.hidden = false; }
+  }
+
+  function clearDeriveNotice() {
+    if (deriveNoticeEl) { deriveNoticeEl.textContent = ""; deriveNoticeEl.hidden = true; }
+  }
+
   function populateDerivedOptions() {
     if (!langSel) return;
     var anchor = null;
@@ -369,6 +390,7 @@
     }
     applyDict(code, dict);
     installObserver(dict);
+    clearDeriveNotice();
     setDeriveStatus(label + " (derived)");
   }
 
@@ -384,23 +406,25 @@
         return;
       }
       if (res.error) { setDeriveStatus("Derivation stopped: " + res.error); return; }
+      showDeriveNotice();
       setDeriveStatus("Deriving " + label + "… " + (res.done || 0) + "/" + (res.total || 0));
       step();
       function step() {
         fetchJson("/i18n-derive-step?lang=" + code, { method: "POST" }).then(function (s) {
-          if (s.error) { setDeriveStatus("Derivation stopped: " + s.error); return; }
+          if (s.error) { clearDeriveNotice(); setDeriveStatus("Derivation stopped: " + s.error); return; }
           if (s.status === "complete") {
             fetchJson("/i18n-derived?lang=" + code).then(function (res2) {
               if (res2.status === "complete" && res2.dict) applyDerived(code, res2.dict, label);
-              else setDeriveStatus("Derivation finished, but its dictionary could not be read back.");
+              else { clearDeriveNotice(); setDeriveStatus("Derivation finished, but its dictionary could not be read back."); }
             }).catch(function () {
+              clearDeriveNotice();
               setDeriveStatus("Derivation finished, but its dictionary could not be read back.");
             });
             return;
           }
           setDeriveStatus("Deriving " + label + "… " + (s.done || 0) + "/" + (s.total || 0));
           step();
-        }).catch(function () { setDeriveStatus("Derivation stopped: the surface did not answer."); });
+        }).catch(function () { clearDeriveNotice(); setDeriveStatus("Derivation stopped: the surface did not answer."); });
       }
     }).catch(function () { setDeriveStatus("The derivation surface did not answer."); });
   }
