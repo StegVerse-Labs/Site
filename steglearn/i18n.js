@@ -21,7 +21,8 @@
     { code: "fr", label: "Français" },
     { code: "it", label: "Italiano" },
     { code: "nl", label: "Nederlands" },
-    { code: "ja", label: "日本語" }
+    { code: "ja", label: "日本語" },
+    { code: "ko", label: "한국어" }
   ];
 
   /* Strings shared by every page (copy buttons and their feedback). */
@@ -107,6 +108,20 @@
         "Copied.": "コピーしました。",
         "Hash selected.": "ハッシュを選択しました。",
         "Hash selected. Use your copy command to copy it.": "ハッシュを選択しました。コピーするには、コピー操作を使ってください。"
+      },
+      patterns: []
+    },
+    ko: {
+      strings: {
+        "Some entries are not yet translated and are shown in English.": "일부 항목은 아직 번역되지 않아 영어로 표시됩니다.",
+        "Copy": "복사",
+        "Copied": "복사됨",
+        "Selected": "선택됨",
+        "Nothing yet": "아직 없음",
+        "Nothing to copy yet.": "아직 복사할 것이 없습니다.",
+        "Copied.": "복사했습니다.",
+        "Hash selected.": "해시를 선택했습니다.",
+        "Hash selected. Use your copy command to copy it.": "해시를 선택했습니다. 복사 명령으로 복사하세요."
       },
       patterns: []
     }
