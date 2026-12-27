@@ -2,13 +2,15 @@
   "schema_version": "2.0.0",
   "season": 2026,
   "phase": "CFP_RANKINGS",
-  "last_updated": "2026-12-26T23:55:15Z",
+  "last_updated": "2026-12-27T00:33:31Z",
   "freshness": {
-    "generated_at": "2026-12-26T23:55:15Z",
+    "generated_at": "2026-12-27T00:33:31Z",
     "current_season_only": true,
     "historical_rankings_carried_forward": false,
     "rankings_state": "PUBLISHED_CURRENT_SEASON",
-    "source_errors": {},
+    "source_errors": {
+      "next_games": "ValueError: ESPN scoreboard payload carries no current week number"
+    },
     "supporting_source_observed": true
   },
   "sources": [
@@ -1006,10 +1008,10 @@
       "home": "Central Mich.",
       "away": "Marshall",
       "home_score": 17,
-      "away_score": 14,
+      "away_score": 21,
       "home_record": "",
       "away_record": "",
-      "status": "2ND 01:52",
+      "status": "3RD 12:45",
       "kickoff": "2026-12-26T22:30:00Z",
       "conference": "mac",
       "note": "Marshall Central Mich."
