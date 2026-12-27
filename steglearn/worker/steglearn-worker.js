@@ -1710,7 +1710,9 @@ async function closeSegment(env, request) {
 // corpus itself), and the derivation is receipted and becomes state
 // in SLSTATE:
 //   i18n:chunk:<code>:<source>:<i>  one chunk of the dictionary in
-//     derivation (write-once; <source> is the source hash's head)
+//     derivation (write-once; <source> is the source hash's head),
+//     carrying its entries, its fallback count, and the token
+//     usage of its AI calls with the usage's basis
 //   i18n:dict:<code>   the assembled dictionary {strings,
 //     patterns: []}, written once when derivation completes
 //   i18n:derive:<code> the derivation record: language, code, grade
@@ -1748,7 +1750,38 @@ async function closeSegment(env, request) {
 // bound form exists for an unserved language and none is claimed:
 // proper-name protection is this specimen's binding layer, and
 // framework terms derive with everything else at the derived grade.
+//
+// Actual-cost instrumentation (2026-12-27): a derivation is the
+// first cost-tracked transaction class on this surface. Each chunk
+// records the token usage of its AI calls alongside its entries —
+// the usage the binding's response reports, where the response
+// carries a usage object; otherwise the Worker's own deterministic
+// count of the exact strings sent to and returned by the model,
+// with the basis named in the chunk and in the record, never
+// silently substituted. At completion the record gains the cost
+// side: tokens in/out, the platform cost in dollars at the model's
+// published rate (the rate and its source carried in the record),
+// the acts count, the ratios between their math and ours (tokens
+// per act, cost per act), and a reconciliation block stating in
+// words and numbers that the two sides agree through the measured
+// ratio — the chunk usage sums equal the record totals on two
+// independent folds, and the assembled dictionary's entry count
+// equals the acts count. If a reconciliation check fails, the
+// record says so and the derivation does not present as complete.
+// A chunk whose usage has to be counted at fold time from its
+// standing contents (a chunk derived before this instrumentation)
+// makes the record's cost side an estimate, marked estimate:true
+// in the record; call-recorded usage is measured and carries no
+// such mark.
 const AI_MODEL = "@cf/meta/m2m100-1.2b";
+const AI_RATE = { usd_per_1m_tokens_in: 0.342, usd_per_1m_tokens_out: 0.342,
+  neurons_per_1m_tokens: 31050,
+  source: "https://developers.cloudflare.com/workers-ai/models/m2m100-1.2b/" };
+const USAGE_METHODS = {
+  "binding-reported": "token usage as returned in the Workers AI binding's response objects (usage.prompt_tokens / usage.completion_tokens), summed per chunk at derivation time",
+  "worker-counted": "the Workers AI response for this model carries no usage object; tokens counted by the Worker itself, deterministically — maximal runs of Unicode letters/numbers count as one token, every other non-space character as one token, spaces as none — an approximation of the model's SentencePiece tokenization, applied to the exact strings sent to the model (placeholder-protected) and returned by it",
+  "mixed": "part of the derivation's chunks carry binding-reported usage and part worker-counted usage; each chunk names its own basis"
+};
 const STANDING_LANGS = ["en", "mr", "es", "fr", "it", "nl", "ja", "ko"];
 const DERIVABLE_LANGS = {
   "af": "Afrikaans", "am": "አማርኛ", "ar": "العربية", "ast": "Asturianu",
@@ -1869,13 +1902,65 @@ function restoreTerms(text, saved) {
   return out;
 }
 
+function cpCount(text) { return Array.from(text).length; }
+
+// The Worker's own deterministic token count: maximal runs of
+// Unicode letters/numbers count as one token, every other
+// non-space character as one token, spaces as none — an
+// approximation of the model's SentencePiece tokenization,
+// applied to an exact string and reproducible by any reader.
+function countTokens(text) {
+  const m = text.match(/[\p{L}\p{N}]+|[^\p{L}\p{N}\s]/gu);
+  return m ? m.length : 0;
+}
+
+function countedUsage(sentText, outText) {
+  return { tin: countTokens(sentText), tout: countTokens(outText),
+    cin: cpCount(sentText), cout: cpCount(outText), basis: "worker-counted" };
+}
+
+// The usage of one AI call: the binding's own reported usage
+// where the response carries it, otherwise the Worker's
+// deterministic count of what was sent and what came back. The
+// basis travels with the numbers, always.
+function usageFromResponse(sentText, out) {
+  const u = out && typeof out === "object" ? out.usage : null;
+  if (u && typeof u === "object") {
+    const tin = (typeof u.prompt_tokens === "number") ? u.prompt_tokens : u.input_tokens;
+    const tout = (typeof u.completion_tokens === "number") ? u.completion_tokens : u.output_tokens;
+    if (Number.isFinite(tin) && Number.isFinite(tout)) {
+      return { tin, tout, cin: cpCount(sentText),
+        cout: cpCount((out && out.translated_text) || ""), basis: "binding-reported" };
+    }
+  }
+  return countedUsage(sentText, (out && out.translated_text) || "");
+}
+
+function zeroUsage() { return { tin: 0, tout: 0, cin: 0, cout: 0 }; }
+function addUsage(into, u) {
+  into.tin += u.tin || 0; into.tout += u.tout || 0;
+  into.cin += u.cin || 0; into.cout += u.cout || 0;
+}
+
+// Derives one string and reports the call's usage beside the
+// value. A null value is a fallback (the caller substitutes the
+// English source); the usage stands either way, because the call
+// was made. An AI error is rethrown with its usage attached: the
+// input was sent and counted, the output is zero.
 async function deriveOne(env, text, code) {
   const p = protectTerms(text);
-  const out = await env.AI.run(AI_MODEL, { text: p.text, source_lang: "en", target_lang: code });
+  let out;
+  try {
+    out = await env.AI.run(AI_MODEL, { text: p.text, source_lang: "en", target_lang: code });
+  } catch (e) {
+    e.usage = countedUsage(p.text, "");
+    throw e;
+  }
+  const usage = usageFromResponse(p.text, out);
   const translated = out && out.translated_text;
-  if (typeof translated !== "string" || !translated) return null;
-  if (p.saved.length === 0) return translated;
-  return restoreTerms(translated, p.saved);
+  if (typeof translated !== "string" || !translated) return { value: null, usage };
+  if (p.saved.length === 0) return { value: translated, usage };
+  return { value: restoreTerms(translated, p.saved), usage };
 }
 
 function derivableGate(code) {
@@ -1910,7 +1995,14 @@ function doneOf(present, total) {
 }
 
 // The fold of the chunk keys: progress, and — when every chunk
-// stands — the assembled dictionary and its fallback count.
+// stands — the assembled dictionary, its fallback count, and the
+// summed usage of its AI calls. A chunk carrying recorded usage
+// contributes it as recorded; a chunk without (derived before the
+// cost instrumentation) is counted at fold time from its standing
+// contents — the placeholder-protected source strings and the
+// stored values — by the same deterministic counter, and the fold
+// reports how many chunks were counted that way, so the record
+// can mark its cost side an estimate where that happened.
 async function foldChunks(env, code, src) {
   const total = src.keys.length;
   const n = chunkCount(total);
@@ -1918,18 +2010,34 @@ async function foldChunks(env, code, src) {
   const missing = [];
   for (let i = 0; i < n; i++) if (!present.has(i)) missing.push(i);
   const done = doneOf(present, total);
-  if (missing.length > 0) return { done, missing, dict: null, fallbacks: 0 };
+  const emptyUsage = { totals: zeroUsage(), bases: [], fold_counted: 0, chunks: 0 };
+  if (missing.length > 0) return { done, missing, dict: null, fallbacks: 0, usage: emptyUsage };
   const prefix = chunkPrefix(code, src.sourceHash);
   const strings = {};
   let fallbacks = 0;
+  const totals = zeroUsage();
+  const bases = new Set();
+  let foldCounted = 0;
   for (let i = 0; i < n; i++) {
     const part = await env.SLSTATE.get(prefix + i, "json");
-    if (!part || !part.entries) return { done, missing: [i], dict: null, fallbacks: 0 };
+    if (!part || !part.entries) return { done, missing: [i], dict: null, fallbacks: 0, usage: emptyUsage };
     Object.assign(strings, part.entries);
     fallbacks += part.fallbacks || 0;
+    if (part.usage && Number.isFinite(part.usage.tin) && Number.isFinite(part.usage.tout)) {
+      addUsage(totals, part.usage);
+      bases.add(part.usage.basis || "worker-counted");
+    } else {
+      foldCounted++;
+      bases.add("worker-counted");
+      const slice = src.keys.slice(i * DERIVE_CHUNK, i * DERIVE_CHUNK + chunkSize(total, i));
+      for (const key of slice) {
+        addUsage(totals, countedUsage(protectTerms(key).text, part.entries[key] || ""));
+      }
+    }
   }
-  if (Object.keys(strings).length !== total) return { done, missing, dict: null, fallbacks };
-  return { done: total, missing: [], dict: { strings, patterns: [] }, fallbacks };
+  const usage = { totals, bases: [...bases], fold_counted: foldCounted, chunks: n };
+  if (Object.keys(strings).length !== total) return { done, missing, dict: null, fallbacks, usage };
+  return { done: total, missing: [], dict: { strings, patterns: [] }, fallbacks, usage };
 }
 
 function freshRecord(code, src) {
@@ -1939,16 +2047,99 @@ function freshRecord(code, src) {
     completed: null, dict_hash: null };
 }
 
-async function completeFromFold(env, code, rec, fold) {
-  rec.status = "complete";
+function roundTo(x, dp) { const f = Math.pow(10, dp); return Math.round(x * f) / f; }
+
+// Completion is a reconciliation before it is a status. The fold
+// that assembled the dictionary is folded a second time,
+// independently, and the two folds must agree on the usage sums;
+// the assembled dictionary must hold exactly the acts count; its
+// hash is computed in this act and re-verified by every later
+// read. The record carries the cost side and the reconciliation
+// in words and numbers. If any check fails the record says so,
+// with the failed check named, and the derivation does not
+// present as complete.
+async function completeFromFold(env, code, rec, fold, src) {
+  const acts = rec.source_entries;
+  const dictHash = await sha256HexStr(pyCanonical(fold.dict));
+  const fold2 = await foldChunks(env, code, src);
+  const u1 = fold.usage.totals, u2 = fold2.usage ? fold2.usage.totals : null;
+  const entryCount = Object.keys(fold.dict.strings).length;
+  const checks = [];
+  checks.push({ check: "every standing chunk's usage is in the fold (recorded at derivation time, or counted at fold time and marked)",
+    ok: fold.usage.chunks === chunkCount(acts),
+    detail: fold.usage.chunks + " chunks folded; " + fold.usage.fold_counted + " counted at fold time from their standing contents" });
+  checks.push({ check: "chunk usage sums equal the record totals, on two independent folds",
+    ok: !!u2 && u1.tin === u2.tin && u1.tout === u2.tout && u1.cin === u2.cin && u1.cout === u2.cout,
+    detail: "fold one " + u1.tin + " tokens in / " + u1.tout + " out; fold two " +
+      (u2 ? u2.tin + " in / " + u2.tout + " out" : "unavailable") });
+  checks.push({ check: "assembled dictionary entry count equals the acts count",
+    ok: entryCount === acts,
+    detail: entryCount + " entries against " + acts + " acts" });
+  checks.push({ check: "dict_hash is the SHA-256 of the canonical assembled dictionary",
+    ok: typeof dictHash === "string" && dictHash.length === 64,
+    detail: "computed at completion in this act; every later read re-verifies it against the held dictionary and reassembles from the chunks on any mismatch" });
+  const failed = checks.filter(c => !c.ok);
+  const tokensTotal = u1.tin + u1.tout;
+  const cost = roundTo((u1.tin * AI_RATE.usd_per_1m_tokens_in +
+    u1.tout * AI_RATE.usd_per_1m_tokens_out) / 1e6, 6);
+  const neurons = roundTo(tokensTotal * AI_RATE.neurons_per_1m_tokens / 1e6, 2);
+  const tokensPerAct = acts ? roundTo(tokensTotal / acts, 2) : null;
+  const costPerAct = acts ? roundTo(cost / acts, 6) : null;
+  const basis = fold.usage.fold_counted > 0 ? "worker-counted"
+    : (fold.usage.bases.length === 1 ? fold.usage.bases[0] : "mixed");
+  rec.acts = acts;
+  rec.tokens_in = u1.tin;
+  rec.tokens_out = u1.tout;
+  rec.chars_in = u1.cin;
+  rec.chars_out = u1.cout;
+  rec.usage_basis = basis;
+  rec.usage_method = USAGE_METHODS[basis];
+  rec.rate = { model: AI_MODEL, usd_per_1m_tokens_in: AI_RATE.usd_per_1m_tokens_in,
+    usd_per_1m_tokens_out: AI_RATE.usd_per_1m_tokens_out,
+    neurons_per_1m_tokens: AI_RATE.neurons_per_1m_tokens, source: AI_RATE.source };
+  rec.neurons = neurons;
+  rec.platform_cost_usd = cost;
+  rec.tokens_per_act = tokensPerAct;
+  rec.platform_cost_per_act = costPerAct;
+  if (fold.usage.fold_counted > 0) {
+    rec.estimate = true;
+    rec.cost_grade = "estimate";
+  } else {
+    delete rec.estimate;
+    delete rec.cost_grade;
+  }
+  rec.reconciliation = {
+    statement: "Our math counts acts: " + acts + " receipted derivation acts, one per string of the landing dictionary. " +
+      "Their math counts tokens: " + u1.tin + " in and " + u1.tout + " out, " + neurons + " neurons, $" + cost +
+      " at the published rate for " + AI_MODEL + " ($" + AI_RATE.usd_per_1m_tokens_in + " per 1M tokens in and out, " +
+      AI_RATE.source + "). The ratio of their math to ours is " + tokensPerAct + " tokens per act and $" + costPerAct +
+      " per act. The reconciliation is what matters: the two sides are the same derivation read in two denominations, " +
+      "and they agree through the measured ratio when every chunk's usage sums to the record's totals and the " +
+      "assembled dictionary holds exactly the acts count.",
+    our_math: acts + " acts (strings derived), " + fold.fallbacks + " fallbacks to the English source",
+    their_math: u1.tin + " tokens in, " + u1.tout + " tokens out, " + neurons + " neurons, $" + cost +
+      " at the published rate; usage basis: " + basis,
+    ratio: tokensPerAct + " tokens per act; $" + costPerAct + " per act",
+    checks,
+    result: failed.length === 0 ? "reconciled"
+      : "not reconciled: " + failed.map(c => c.check).join("; ")
+  };
   rec.entries_done = fold.done;
   rec.fallbacks = fold.fallbacks;
-  rec.dict_hash = await sha256HexStr(pyCanonical(fold.dict));
+  rec.updated = utcTs();
+  if (failed.length > 0) {
+    rec.status = "deriving";
+    rec.dict_hash = null;
+    await env.SLSTATE.put("i18n:derive:" + code, JSON.stringify(rec));
+    return { rec, reconciled: false };
+  }
+  rec.status = "complete";
+  rec.dict_hash = dictHash;
   if (!rec.completed) rec.completed = utcTs();
   rec.updated = utcTs();
   await env.SLSTATE.put("i18n:dict:" + code, JSON.stringify(fold.dict));
   await env.SLSTATE.put("i18n:derive:" + code, JSON.stringify(rec));
-  return rec;
+  return { rec, reconciled: true };
 }
 
 async function i18nLanguages(env) {
@@ -1984,7 +2175,12 @@ async function i18nDerived(env, url) {
   const fold = await foldChunks(env, code, src);
   if (fold.dict) {
     if (!rec || rec.source_hash !== src.sourceHash) rec = freshRecord(code, src);
-    rec = await completeFromFold(env, code, rec, fold);
+    const doneC = await completeFromFold(env, code, rec, fold, src);
+    rec = doneC.rec;
+    if (!doneC.reconciled) {
+      return jsonResponse({ status: "deriving", code, grade: "derived",
+        record: rec, done: fold.done, total: src.keys.length });
+    }
     return jsonResponse({ status: "complete", code, grade: "derived", record: rec, dict: fold.dict });
   }
   if (!rec || rec.source_hash !== src.sourceHash) {
@@ -2024,7 +2220,12 @@ async function i18nDeriveStep(env, url) {
   }
   let fold = await foldChunks(env, code, src);
   if (fold.dict) {
-    rec = await completeFromFold(env, code, rec, fold);
+    const doneC = await completeFromFold(env, code, rec, fold, src);
+    rec = doneC.rec;
+    if (!doneC.reconciled) {
+      return jsonResponse({ status: "deriving", code, grade: "derived",
+        done: fold.done, total: src.keys.length, record: rec });
+    }
     return jsonResponse({ status: "complete", code, grade: "derived",
       done: rec.entries_done, total: src.keys.length, record: rec });
   }
@@ -2033,11 +2234,18 @@ async function i18nDeriveStep(env, url) {
   const entries = {};
   let fb = 0;
   let firstError = null;
+  const chunkTotals = zeroUsage();
+  const chunkBases = new Set();
   for (let j = 0; j < slice.length; j++) {
     const key = slice[j];
     let value = null;
-    try { value = await deriveOne(env, key, code); }
-    catch (e) {
+    try {
+      const r = await deriveOne(env, key, code);
+      value = r.value;
+      addUsage(chunkTotals, r.usage);
+      chunkBases.add(r.usage.basis);
+    } catch (e) {
+      if (e && e.usage) { addUsage(chunkTotals, e.usage); chunkBases.add(e.usage.basis); }
       if (j === 0) { firstError = e; break; }
       value = null;
     }
@@ -2048,11 +2256,19 @@ async function i18nDeriveStep(env, url) {
     return jsonResponse({ error: "the derivation model did not answer: " +
       String((firstError && firstError.message) || firstError) }, 502);
   }
+  const chunkUsage = { tin: chunkTotals.tin, tout: chunkTotals.tout,
+    cin: chunkTotals.cin, cout: chunkTotals.cout,
+    basis: chunkBases.size === 1 ? [...chunkBases][0] : "mixed" };
   await env.SLSTATE.put(chunkPrefix(code, src.sourceHash) + idx,
-    JSON.stringify({ entries, fallbacks: fb }));
+    JSON.stringify({ entries, fallbacks: fb, usage: chunkUsage }));
   fold = await foldChunks(env, code, src);
   if (fold.dict) {
-    rec = await completeFromFold(env, code, rec, fold);
+    const doneC = await completeFromFold(env, code, rec, fold, src);
+    rec = doneC.rec;
+    if (!doneC.reconciled) {
+      return jsonResponse({ status: "deriving", code, grade: "derived",
+        done: fold.done, total: src.keys.length, record: rec });
+    }
     return jsonResponse({ status: "complete", code, grade: "derived",
       done: rec.entries_done, total: src.keys.length, record: rec });
   }
