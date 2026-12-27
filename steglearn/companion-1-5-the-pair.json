@@ -1,0 +1,52 @@
+{
+ "page": "companion-1-5-the-pair",
+ "title": "The Pair: Two Custodies, One History — StegLearn",
+ "form": "lesson",
+ "languages": [
+  "en"
+ ],
+ "strings": [
+  {
+   "en": "The Pair: Two Custodies, One History"
+  },
+  {
+   "en": "A StegVerse lesson, from the State Transitions Companion — Chapter One: The Replay Boundary, §1.5"
+  },
+  {
+   "en": "A single chain in a single custody proves its own continuity and nothing about its own truth: a chain rewritten whole is well-formed. The pair is the smallest construction that escapes the limit. Let the same crossings be receipted twice, once on each side of the crossing, by two parties who do not share custody. The counterpart projection of an entry is the tuple of fields both sides undertake to record identically: the transition's aspect, from, to, and cost, and, where the entry is a pair member, its pair_id. Fields outside the projection, each side's own linkage and local metadata, are each custody's own affair; the undertaking covers exactly the projection. Two custodies agree at an index when their projections are equal as canonical byte strings; they diverge when the projections differ, or when one chain has an entry at an index and the other does not, in which case the absence is itself the datum."
+  },
+  {
+   "en": "If two custodies diverge anywhere, there is a least index at which they diverge: the set of divergence indices is a subset of the natural numbers, and a nonempty subset of the naturals has a least element. They agree at every index below it, and the fault, in at least one custody, lies in the segment beginning there. Pairing also reprices falsification. Altering a lone chain costs a recomputation; altering a paired history requires performing the same alteration in both custodies, producing byte-identical projections at every index, while the honest copy in whichever custody was not altered contradicts the alteration at the first comparison after it. But agreement is not truth. Two copies of one fabrication, distributed to two custodies, agree everywhere and prove nothing about the world. Agreement is a relation between records; correspondence between a record and the world rests on the independence of the custodies' derivations, which is a fact about provenance, and provenance is an open predicate, not a theorem here."
+  },
+  {
+   "en": "The act"
+  },
+  {
+   "en": "Walk the two custodies in the exhibit side by side, comparing projections index by index. Find the least divergence and state what the agreement below it establishes and what it does not."
+  },
+  {
+   "en": "The counterpart projection of an entry is the tuple both sides undertake to record identically: aspect, from, to, cost. Custody A and Custody B receipt the same four crossings.\n\nindex 0: A {\"aspect\":\"OPEN\",\"cost\":0,\"from\":null,\"to\":\"OPEN\"}\n        B {\"aspect\":\"OPEN\",\"cost\":0,\"from\":null,\"to\":\"OPEN\"}   AGREE\nindex 1: A {\"aspect\":\"MOVE\",\"cost\":40,\"from\":\"OPEN\",\"to\":\"MOVED\"}\n        B {\"aspect\":\"MOVE\",\"cost\":40,\"from\":\"OPEN\",\"to\":\"MOVED\"}   AGREE\nindex 2: A {\"aspect\":\"MOVE\",\"cost\":25,\"from\":\"MOVED\",\"to\":\"MOVED\"}\n        B {\"aspect\":\"MOVE\",\"cost\":25,\"from\":\"MOVED\",\"to\":\"MOVED\"}   AGREE\nindex 3: A {\"aspect\":\"MOVE\",\"cost\":25,\"from\":\"MOVED\",\"to\":\"SETTLED\"}\n        B {\"aspect\":\"MOVE\",\"cost\":26,\"from\":\"MOVED\",\"to\":\"SETTLED\"}   DIVERGE\n\nLeast divergence index d = 3. The two custodies agree at every index below 3. The fault, in at least one custody, lies in the segment beginning at 3.\n\nThe length case: had Custody B carried no entry at index 3 at all, the absence would itself be the divergence at index 3, arriving under its own name rather than as a silent shortfall."
+  },
+  {
+   "en": "The divergence is one unit of cost at index 3, and everything the construction promises is visible in how small the finding is: not 'the records disagree', but 'the records agree through index 2 and diverge at index 3, in the cost field of the projection'. The search for the fault is confined to the segment beginning at the address. What the exhibit cannot tell you is which custody is wrong, or whether the agreed prefix happened: agreement through index 2 is a relation between two records, and the common-origin counterexample, two copies of one fabrication, stands against any stronger reading, in the chapter's own statement of it."
+  },
+  {
+   "en": "Assessment"
+  },
+  {
+   "en": "1. Which fields does the counterpart projection cover, and which does it leave to each custody? 2. State the least divergence index in the exhibit and the field that diverges. 3. Why must a least divergence exist whenever two custodies diverge anywhere? 4. Both custodies agree at every index. State exactly what that establishes, and name the counterexample that bounds it."
+  },
+  {
+   "en": "What it proves, and what it does not prove"
+  },
+  {
+   "en": "What it proves: disagreement between two custodies is decidable by byte comparison and always has a first address, and falsifying a paired history costs coordination across both custodies rather than a private recomputation. What it does not prove: that an agreed history happened. Independence of the custodies is a premise about provenance (OPEN-2), not a value any fold computes."
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50."
+  },
+  {
+   "en": "Return to the table of contents"
+  }
+ ]
+}

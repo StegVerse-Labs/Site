@@ -1,0 +1,52 @@
+{
+ "page": "companion-5-3-structure-principle-conformance",
+ "title": "The Structure Principle as a Conformance Criterion — StegLearn",
+ "form": "lesson",
+ "languages": [
+  "en"
+ ],
+ "strings": [
+  {
+   "en": "The Structure Principle as a Conformance Criterion"
+  },
+  {
+   "en": "A StegVerse lesson, from the State Transitions Companion — Chapter Five: OP ID (OPID) = Ownership Proof — Independently Derivable, §5.3"
+  },
+  {
+   "en": "A surface conforms to the structure principle when five clauses hold of it: it is state-transition based, its states the folds of its transition records; its ingress is unconditional, governance binding after input; its state is readable at query time, with the delta between any two points known by relative change — the fold of the segment between them — and not by a maintained copy; its heartbeat, where one exists, is an internal clock and observation only, triggering nothing; and no dedicated runtime polls for change on a wall clock, because a surface whose state is a fold has nothing to poll for: the state is read when asked, from the record, at the depth the question requires. The criterion is a conformance test, not a description of taste: a surface is graded against the clauses, clause by clause, and a failure at any clause is a nonconformance at that clause, with the surface's answers graded accordingly — answers from a surface that does not fold at query time are claims about its record, in the first chapter's grade, however they are presented."
+  },
+  {
+   "en": "The grading procedure is the replay machinery pointed at a surface instead of a chain. Fix the surface's record; perform the fold at query time; measure the staleness of the surface's answer in entries, the distance between the point its answer reflects and the record's head; compute the delta between two points as the fold of the segment between them and compare it with the surface's own account of what changed; and observe an interval in which no entries are appended, in which a conformant surface changes no state and fires no transition, because there is nothing to fold. Each check is a derivation over the record, and the verdict — CONFORMANT, or NONCONFORMANT at named clauses — is a determination over that record, recomputable by any reader who performs it. The polling runtime is the criterion's most recognizable failure, and the chapter is exact about why: a poller exists only where state is not readable at query time, so its presence is not an implementation choice but a confession — the surface's state lives somewhere the fold cannot reach on demand, and the runtime is a bridge over that gap, with the gap still in it."
+  },
+  {
+   "en": "The act"
+  },
+  {
+   "en": "Grade the two surfaces in the exhibit against the clauses, performing the fold and measuring staleness in entries. Name the clauses Surface B fails, and the grade its answers carry."
+  },
+  {
+   "en": "A chain of four entries over one matter: an opening, two positions, and a determination at index 3. Two surfaces answer the query: what is the state of M-1?\n\nSurface A folds the chain at query time: state = DETERMINED; staleness, measured in entries between the answer's fold point and the chain's head: 0 entries. The delta since the last anchored point is the fold of the segment appended since it, and in an interval containing no entries the fold reports no state change, because there is nothing to fold.\n\nSurface B answers from a stored copy taken at entry index 2: state = OPEN; staleness: 1 entry — the determination at index 3, which B's copy predates. B's answer disagrees with the fold at exactly the entry its copy is missing. Under the conformance criterion, B is NONCONFORMANT at the clauses on query-time readability and on the delta: its answers are not the fold at query time and its delta does not recompute. B's answers grade as claims about the chain, whatever their interface calls them.\n\nSurface A is CONFORMANT on the clauses this exhibit exercises: state-transition based; ingress unconditional at its door; state readable at query time, with the delta known by relative change; its heartbeat, if any, an internal clock that observes and triggers nothing; and no runtime of its own polling for change, because there is nothing to poll — the state is read when asked."
+  },
+  {
+   "en": "Surface B is not a villain; it is the ordinary architecture of stored state, and the exhibit's point is what the criterion does to its answers rather than to its intentions. B answered OPEN, fluently and instantly, and its answer was a claim — true at index 2, false at the head, and indistinguishable from a derived answer from inside B's interface. The criterion exists so that the distinction does not depend on the interface's honesty: staleness is measured in entries, from the record, by whoever is asking. One entry of staleness was enough here because the missing entry was a determination; the measure is in entries rather than in seconds precisely because entries are what state is made of."
+  },
+  {
+   "en": "Assessment"
+  },
+  {
+   "en": "1. State the five clauses of the conformance criterion. 2. Measure Surface B's staleness, and name the entry it misses and the clauses it fails. 3. What grade do a nonconformant surface's answers carry? 4. Why is a polling runtime a confession rather than an implementation choice?"
+  },
+  {
+   "en": "What it proves, and what it does not prove"
+  },
+  {
+   "en": "What it proves: conformance to the structure principle is decidable per surface, clause by clause, by derivations over the surface's own record — staleness in entries, deltas by relative change, stillness in entry-free intervals. What it does not prove: that any named surface conforms. Each surface's grade is its own determination, and a surface that has never been graded has no grade — not a passing one."
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50."
+  },
+  {
+   "en": "Return to the table of contents"
+  }
+ ]
+}

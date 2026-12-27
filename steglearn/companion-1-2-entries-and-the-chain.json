@@ -1,0 +1,52 @@
+{
+ "page": "companion-1-2-entries-and-the-chain",
+ "title": "Entries and the Chain — StegLearn",
+ "form": "lesson",
+ "languages": [
+  "en"
+ ],
+ "strings": [
+  {
+   "en": "Entries and the Chain"
+  },
+  {
+   "en": "A StegVerse lesson, from the State Transitions Companion — Chapter One: The Replay Boundary, §1.2"
+  },
+  {
+   "en": "An entry is an object with five fields: seq, prev, transition, disposition, and hash, where the hash is the digest of the entry with its hash field removed, under the strip rule. The entry is the receipt made precise: a transition and the evidence of the transition as one object, born together, neither editable without the other changing its digest. The genesis entry has seq 0 and prev equal to the bottom value: there is no earlier entry for it to point at, and its transition declares the chain's initial state. A chain is well-formed when the sequence numbers run in order, the genesis prev is bottom, each later entry's prev is the recomputed hash of the entry before it, and every recorded hash field equals its recomputation. The head of the chain, the digest of its last entry, is a seal of the whole chain: each entry's prev binds the one before, down to the genesis, so the head is a function of every entry in the chain."
+  },
+  {
+   "en": "Alteration is detected at its address, and the amended statement of the proposition separates two cases the first draft ran together. If a single entry at index k, short of the last, is altered, recomputation detects it at index k, or, if the altered entry's hash is recomputed to match, at index k+1, where the next entry's prev still names the original digest. If the altered entry is the last, recomputation alone detects nothing: every check inside the altered chain passes, and only comparison against an anchored copy of the original head exposes the change. The last entry of a chain is protected by the anchor, not by the chain. And a chain rewritten whole, from the genesis entry, every digest consistently recomputed, is well-formed: well-formedness certifies that the chain observes itself, and cannot certify that the chain was written truly."
+  },
+  {
+   "en": "The act"
+  },
+  {
+   "en": "Recompute the chain in the exhibit from the four transitions, checking each of the four well-formedness conditions. Then work the three alterations and state, for each, where detection occurs and by what check."
+  },
+  {
+   "en": "The chain (hash of each entry = sha256 of the canonical form of the entry with its hash field removed):\nseq 0 | prev null | hash 26529f79d53a159d807e40320c7077541f4a8cb0647c2b3e4bba2ee5910302c6 | {\"aspect\":\"OPEN\",\"body\":\"genesis: the account form is brought into being\",\"cost\":0,\"from\":null,\"to\":\"ACCOUNT-OPEN\"} | ALLOW\nseq 1 | prev 26529f79d53a159d807e40320c7077541f4a8cb0647c2b3e4bba2ee5910302c6 | hash 983f73ebdb60e9b15494fdc23d14fced93e234c42a3347335d9a269383416c76 | {\"aspect\":\"MOVE\",\"body\":\"first crossing credited\",\"cost\":40,\"from\":\"ACCOUNT-OPEN\",\"to\":\"CREDITED-40\"} | ALLOW\nseq 2 | prev 983f73ebdb60e9b15494fdc23d14fced93e234c42a3347335d9a269383416c76 | hash a17c4e6d15c28694db21b8c0737aa6cf016d949d070312178fdcee9d8502fbbd | {\"aspect\":\"MOVE\",\"body\":\"second crossing credited\",\"cost\":25,\"from\":\"CREDITED-40\",\"to\":\"CREDITED-65\"} | ALLOW\nseq 3 | prev a17c4e6d15c28694db21b8c0737aa6cf016d949d070312178fdcee9d8502fbbd | hash d29316b04b24d172d5d08f6cf9c3d25a9b8f5160cd2c965e3647563a4dd2d39c | {\"aspect\":\"MOVE\",\"body\":\"third crossing credited\",\"cost\":25,\"from\":\"CREDITED-65\",\"to\":\"CREDITED-90\"} | ALLOW\nhead(C) = d29316b04b24d172d5d08f6cf9c3d25a9b8f5160cd2c965e3647563a4dd2d39c\n\nAlteration one: entry 1's cost is changed 40 to 41 and its recorded hash field is left as it was. Recomputation of entry 1 gives 4f84ed1e853452e9db8baeff90d13b6a90349e0b6e7e4b7482ee64a5ffd952a9, which differs from the recorded field: detected at index 1.\n\nAlteration two: the same change, with entry 1's hash recomputed to match. Entry 1 now passes its own check, but entry 2's prev names 983f73ebdb60e9b15494fdc23d14fced93e234c42a3347335d9a269383416c76, not 4f84ed1e853452e9db8baeff90d13b6a90349e0b6e7e4b7482ee64a5ffd952a9: detected at index 2.\n\nAlteration three: the last entry's cost is changed 25 to 26 and its hash recomputed. Every check inside the altered chain passes. Its head is 1814d3951d8f8c049bb4751601838a68080b661473abd5a93ea31b1a7581741b, which differs from the anchored head above: detected only where the anchored head is compared."
+  },
+  {
+   "en": "Alteration three is the case the amendment exists for. A reader who replays only the altered chain finds nothing wrong, and a text that said recomputation detects every alteration at its index would be refuted by this exhibit. What detects the change is a value held outside the chain: the anchored head, copied before the alteration, compared after it. That is why anchoring is a separate act with its own standing, and why the provenance question is kept separate from the chain's internal soundness throughout the set."
+  },
+  {
+   "en": "Assessment"
+  },
+  {
+   "en": "1. State the four well-formedness conditions. 2. In alteration one, which condition fails, and at which index? 3. In alteration two, entry 1 passes its own check: which condition fails, and where? 4. In alteration three, every internal check passes. What detects the change, and what does that make anchoring?"
+  },
+  {
+   "en": "What it proves, and what it does not prove"
+  },
+  {
+   "en": "What it proves: a chain's head binds every entry in it through exactly one digest step each, and any single alteration short of the last entry is detected at its address or the next. What it does not prove: that the chain was written truly, or by whom. A wholesale rewrite is well-formed, and provenance is OPEN-2: signatures and anchors are separate acts, not replay outputs."
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50."
+  },
+  {
+   "en": "Return to the table of contents"
+  }
+ ]
+}

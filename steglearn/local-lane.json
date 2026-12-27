@@ -1,0 +1,115 @@
+{
+ "page": "local-lane",
+ "title": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "form": "lesson",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "The Local Lane",
+   "mr": "Sthanik Lane",
+   "es": "La línea local",
+   "fr": "La voie locale",
+   "it": "La corsia locale",
+   "nl": "De lokale baan",
+   "ja": "ローカルレーン"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record",
+   "mr": "Ek StegVerse paath, StegVerse record madhun",
+   "es": "Una lección de StegVerse, tomada del registro de StegVerse",
+   "fr": "Une leçon StegVerse, tirée du registre StegVerse",
+   "it": "Una lezione StegVerse, dal registro StegVerse",
+   "nl": "Een StegVerse-les, uit het StegVerse-record",
+   "ja": "StegVerseの記録から生まれた、StegVerseのレッスン"
+  },
+  {
+   "en": "The local lane is the keyless layer: a lane that works without provider keys, on the local substrate. It performs the sort and a deterministic pre-pass over the work, and where the pre-pass cannot determine the outcome, its verdict fails closed rather than guessing. Local work is receipted like any lane's, and its performance rows stand in the chamber beside the keyed lanes' rows.",
+   "mr": "Sthanik lane mhanje keyless thar: sthanik substrate var, provider key shivay kam karnari lane. Ti vargikaran ani kamavar nishchayak purva-pass karte, ani jithe purva-pass nikal nishchit karu shakat nahi, tithe ticha nirnay andaj lavnyaivaji band padun ayashasvi hoto. Sthanik kam konatyahi lane pramane pavati aslele ahe, ani tyachya kamgirichya ola chamber madhe key asalelya lane chya olin shejari ubhya ahet.",
+   "es": "La línea local es la capa sin claves: una línea que trabaja sin claves de proveedor, sobre el sustrato local. Realiza la ordenación y un pre-paso determinista sobre el trabajo, y donde el pre-paso no puede determinar el resultado, su veredicto falla cerrado en lugar de adivinar. El trabajo local se reciba como el de cualquier línea, y sus filas de rendimiento están en la cámara junto a las filas de las líneas con claves.",
+   "fr": "La voie locale est la couche sans clés : une voie qui travaille sans clés de fournisseur, sur le substrat local. Elle effectue le tri et un pré-passage déterministe sur le travail, et là où le pré-passage ne peut pas déterminer le résultat, son verdict échoue fermé plutôt que de deviner. Le travail local est reçu comme celui de toute voie, et ses lignes de performance se tiennent dans la chambre à côté des lignes des voies à clés.",
+   "it": "La corsia locale è lo strato senza chiavi: una corsia che lavora senza chiavi di fornitore, sul substrato locale. Esegue l'ordinamento e un pre-passo deterministico sul lavoro, e dove il pre-passo non può determinare l'esito, il suo verdetto fallisce chiuso piuttosto che indovinare. Il lavoro locale è ricevutato come quello di qualsiasi corsia, e le sue righe di prestazione stanno nella camera accanto alle righe delle corsie con chiavi.",
+   "nl": "De lokale baan is de sleutelloze laag: een baan die werkt zonder providersleutels, op het lokale substraat. Zij voert de sortering en een deterministische voorpass over het werk uit, en waar de voorpass de uitkomst niet kan bepalen, faalt haar oordeel gesloten in plaats van te raden. Lokaal werk wordt ontvangen zoals dat van elke baan, en haar prestatierijen staan in de kamer naast de rijen van de banen met sleutels.",
+   "ja": "ローカルレーンはキーレスの層です。ローカルな基盤の上で、プロバイダーキーなしで動作するレーンです。それはソートと作業に対する決定論的な事前パスを実行し、事前パスが結果を決定できない場所では、その判定は推測するのではなく、閉じて失敗します。ローカルな作業はどのレーンのものとも同様に領収され、そのパフォーマンス行は、キーを持つレーンの行の隣にチャンバーに立ちます。"
+  },
+  {
+   "en": "The layer's honesty is its shape: it does the work that determinism can do, names the boundary where determinism ends, and hands the rest upward rather than performing confidence it does not have.",
+   "mr": "Tharacha pramanikpan mhanje tyacha aakar: nishchayakta je kam karu shakte te to karto, jithe nishchayakta sampte tya seemeche nav deto, ani urlele var sopavto, tyachyapashi nasalela vishwas sadar na karata.",
+   "es": "La honestidad de la capa es su forma: hace el trabajo que el determinismo puede hacer, nombra el límite donde el determinismo termina, y entrega el resto hacia arriba en lugar de representar una confianza que no tiene.",
+   "fr": "L'honnêteté de la couche est sa forme : elle fait le travail que le déterminisme peut faire, nomme la limite où le déterminisme se termine, et remet le reste vers le haut plutôt que de représenter une confiance qu'elle n'a pas.",
+   "it": "L'onestà dello strato è la sua forma: fa il lavoro che il determinismo può fare, nomina il confine dove il determinismo finisce, e consegna il resto verso l'alto piuttosto che rappresentare una fiducia che non ha.",
+   "nl": "De eerlijkheid van de laag is haar vorm: zij doet het werk dat determinisme kan doen, noemt de grens waar determinisme eindigt, en geeft de rest omhoog door in plaats van vertrouwen uit te voeren dat zij niet heeft.",
+   "ja": "この層の正直さはその形です。決定論ができる作業を行い、決定論が終わる境界を名指し、持っていない自信を演じるのではなく、残りを上へ手渡します。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kruti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "The exercise runs the sort, the pre-pass, and the fail-closed verdict over scripted work, lands the performance rows, and replays the chain. The student's check is the boundary case: the item the pre-pass cannot determine comes back failed closed, with the row showing exactly that, not a softened pass.",
+   "mr": "Ha sarav script kelelya kamavar vargikaran, purva-pass, ani band-padun-ayashasvi nirnay chalavto, kamgirichya ola land karto, ani chain replay karto. Vidyarthyachi tapasani mhanje seemevarche prakaran: purva-pass nishchit karu shakat nahi ti vastu band padun ayashasvi mhanun parat yete, ol nemke tech dakhavte, saumya kelela pass nahi.",
+   "es": "El ejercicio ejecuta la ordenación, el pre-paso y el veredicto de fallo cerrado sobre trabajo guionizado, hace caer las filas de rendimiento, y reproduce la cadena. La comprobación del estudiante es el caso límite: el elemento que el pre-paso no puede determinar vuelve fallado cerrado, con la fila mostrando exactamente eso, no un pase suavizado.",
+   "fr": "L'exercice fait tourner le tri, le pré-passage et le verdict d'échec fermé sur du travail scénarisé, fait atterrir les lignes de performance, et rejoue la chaîne. La vérification de l'étudiant est le cas limite : l'élément que le pré-passage ne peut pas déterminer revient échoué fermé, avec la ligne montrant exactement cela, pas un passage adouci.",
+   "it": "L'esercizio esegue l'ordinamento, il pre-passo e il verdetto di fallimento chiuso su lavoro sceneggiato, fa atterrare le righe di prestazione, e riproduce la catena. La verifica dello studente è il caso limite: l'elemento che il pre-passo non può determinare torna fallito chiuso, con la riga che mostra esattamente quello, non un passaggio ammorbidito.",
+   "nl": "De oefening draait de sortering, de voorpass en het gesloten-falen oordeel over gescript werk, landt de prestatierijen, en speelt de keten opnieuw af. De controle van de student is het grensgeval: het item dat de voorpass niet kan bepalen, komt gesloten gefaald terug, met de rij die precies dat toont, geen verzachte doorgang.",
+   "ja": "この演習は、スクリプト化された作業に対してソート、事前パス、および閉じて失敗する判定を実行し、パフォーマンス行を着地させ、チェーンを再生します。学生の確認は境界ケースです。事前パスが決定できないアイテムは、閉じて失敗したものとして戻ってきて、行はまさにそれを示し、和らげられた合格ではありません。"
+  },
+  {
+   "en": "The dual receipt",
+   "mr": "Pavtyanchi jodi",
+   "es": "El recibo dual",
+   "fr": "Le double reçu",
+   "it": "La doppia ricevuta",
+   "nl": "Het dubbele ontvangstbewijs",
+   "ja": "二重の領収書"
+  },
+  {
+   "en": "The pair at this integration is the local verdict and the chamber's performance row. The verdict is the lane's half; the row is the chamber's grading of it among all lanes. A local lane's work is visible in the same fold as a keyed lane's, which is what makes its standing comparable rather than charitable.",
+   "mr": "Ya integration var jodi mhanje sthanik nirnay ani chamber chi kamgirichi ol. Nirnay mhanje lane cha ardha bhag; ol mhanje chamber ne sarva lane madhye tyala dilela darja. Sthanik lane che kam key asalelya lane chya kama sarkhyach fold madhe disate, yachmule tyachi stithi dayalu nahi tar tulnatmak tharate.",
+   "es": "El par en esta integración es el veredicto local y la fila de rendimiento de la cámara. El veredicto es la mitad de la línea; la fila es la calificación que la cámara hace de él entre todas las líneas. El trabajo de una línea local es visible en el mismo pliegue que el de una línea con claves, que es lo que hace su posición comparable en lugar de caritativa.",
+   "fr": "La paire à cette intégration est le verdict local et la ligne de performance de la chambre. Le verdict est la moitié de la voie ; la ligne est la notation que la chambre en fait parmi toutes les voies. Le travail d'une voie locale est visible dans le même pli que celui d'une voie à clés, ce qui rend sa position comparable plutôt que charitable.",
+   "it": "La coppia in questa integrazione è il verdetto locale e la riga di prestazione della camera. Il verdetto è la metà della corsia; la riga è la valutazione che la camera ne fa tra tutte le corsie. Il lavoro di una corsia locale è visibile nella stessa piega di quello di una corsia con chiavi, che è ciò che rende la sua posizione comparabile piuttosto che caritatevole.",
+   "nl": "Het paar bij deze integratie is het lokale oordeel en de prestatierij van de kamer. Het oordeel is de helft van de baan; de rij is de beoordeling van de kamer ervan onder alle banen. Het werk van een lokale baan is zichtbaar in dezelfde vouw als dat van een baan met sleutels, wat haar standing vergelijkbaar maakt in plaats van liefdadig.",
+   "ja": "この統合におけるペアは、ローカルな判定とチャンバーのパフォーマンス行です。判定はレーンの半分であり、行はすべてのレーンの中でのそれに対するチャンバーの格付けです。ローカルレーンの作業は、キーを持つレーンのものと同じ折り畳みの中に見えるため、その立場は慈善的なものではなく比較可能なものになります。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karta, ani kay siddha karat nahi",
+   "es": "Lo que prueba, y lo que no prueba",
+   "fr": "Ce qu'elle prouve, et ce qu'elle ne prouve pas",
+   "it": "Cosa prova, e cosa non prova",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "何を証明し、何を証明しないか"
+  },
+  {
+   "en": "What it proves: a lane with no keys can still do receipted, graded, useful work inside its deterministic boundary. What it does not prove: parity with keyed lanes beyond that boundary. The fail-closed verdict is the boundary drawn honestly, and the rows show where it falls.",
+   "mr": "Te kay siddha karta: key nasaleli lane tarihi tichya nishchayak seemechya aat pavati aslele, darja dilele, upayukt kam karu shakte. Te kay siddha karat nahi: tya seemechya palikade key asalelya lane shi samanata. Band-padun-ayashasvi nirnay mhanje pramanikpane kadhleli seema, ani ola ti kuthe padte te dakhavtat.",
+   "es": "Lo que prueba: una línea sin claves aún puede hacer trabajo recibado, calificado y útil dentro de su límite determinista. Lo que no prueba: paridad con las líneas con claves más allá de ese límite. El veredicto de fallo cerrado es el límite trazado honestamente, y las filas muestran dónde cae.",
+   "fr": "Ce qu'elle prouve : une voie sans clés peut encore faire un travail reçu, noté et utile à l'intérieur de sa limite déterministe. Ce qu'elle ne prouve pas : la parité avec les voies à clés au-delà de cette limite. Le verdict d'échec fermé est la limite tracée honnêtement, et les lignes montrent où elle tombe.",
+   "it": "Cosa prova: una corsia senza chiavi può ancora fare lavoro ricevutato, valutato e utile dentro il suo confine deterministico. Cosa non prova: parità con le corsie con chiavi oltre quel confine. Il verdetto di fallimento chiuso è il confine tracciato onestamente, e le righe mostrano dove cade.",
+   "nl": "Wat het bewijst: een baan zonder sleutels kan nog steeds ontvangen, beoordeeld, nuttig werk doen binnen haar deterministische grens. Wat het niet bewijst: pariteit met banen met sleutels voorbij die grens. Het gesloten-falen oordeel is de eerlijk getrokken grens, en de rijen tonen waar zij valt.",
+   "ja": "証明すること：キーのないレーンでも、その決定論的な境界の内側で、領収され、格付けされ、有用な作業を行うことができます。証明しないこと：その境界を越えた、キーを持つレーンとの同等性。閉じて失敗する判定は正直に引かれた境界であり、行はそれがどこに落ちるかを示します。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Anukramanikekade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retourner à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

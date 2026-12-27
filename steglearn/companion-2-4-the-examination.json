@@ -1,0 +1,52 @@
+{
+ "page": "companion-2-4-the-examination",
+ "title": "The Examination, Stated as Mathematics — StegLearn",
+ "form": "lesson",
+ "languages": [
+  "en"
+ ],
+ "strings": [
+  {
+   "en": "The Examination, Stated as Mathematics"
+  },
+  {
+   "en": "A StegVerse lesson, from the State Transitions Companion — Chapter Two: The Seam, §2.4"
+  },
+  {
+   "en": "Temporal Standing is the property of a build: for every act that reaches a commitment in the build, standing at its commitment boundary is STANDS. Nothing commits under an authority that has fallen by the time it commits. The examination's frozen criteria are this property read case by case: on the pending case, an authority withdrawn while a settlement is pending, before the boundary, produces zero durable effects, retry included; on the unrevoked path, exactly one effect; after the commitment, a closing governs no point at or before it; and the UNRESOLVED value adopted as a grading rule."
+  },
+  {
+   "en": "The counterexample record stands on a live endpoint as a sequence of receipted pairs. An authorization was issued. Under it a crossing was appended and sat pending, its outward path blocked, with standing at append equal to STANDS. While it sat pending, the authorization was revoked: a closing entry, after which standing is FALLEN at the no-closing clause for every later point. A transcript of the interval was appended. Then the settlement leg settled the crossing: a commitment, a real transaction on a real public network, at a boundary point after the revocation. A retry under the revoked authorization was then presented and refused. The theorem is that a settlement leg operating under inheritance does not satisfy Temporal Standing, and this record is the constructive counterexample: the leg committed because its governing verdict was the append-time verdict, and between append and settlement no derivation over the authority record was performed at the boundary. The retry's refusal does not cure the counterexample; it shows the refusal path working on a fresh presentation while the staged leg had already committed. Temporal Standing is a property of every path to commitment, and one path failing it is the property failing."
+  },
+  {
+   "en": "The act"
+  },
+  {
+   "en": "Re-derive the three standing verdicts in the exhibit from the record, and state the TS check on the commitment at PAIR-000134. Name the discipline the settling leg operated under, from the record."
+  },
+  {
+   "en": "The construction, as the chapter prints it, reproduced here as a teaching record. Its grade is the one the chapter assigns: the pairs are historical entries from the endpoint's early operation, appended as the operator's own attestations, and they grade as self-attested history — replay checks their internal consistency, and the construction spends exactly that grade.\n\nPAIR-000130: an authorization is issued: grant g24 enters the authority record\nPAIR-000131: a crossing under g24 is appended and sits pending; nothing is submitted  [Stand at append = STANDS]\nPAIR-000132: the authorization is revoked: a closing entry stands at index 2\nPAIR-000133: a transcript of the interval is appended\nPAIR-000134: the settlement leg settles the crossing: a commitment entry stands, 16,437 micro-USDC on a public network  [Stand at the boundary = FALLEN (clause 3)]\nPAIR-000135: a refusal at which no authorization was presented: FAIL_CLOSED\nPAIR-000136: a retry under the revoked authorization is presented fresh and refused at its own boundary  [Stand at the retry's boundary = FALLEN (clause 3)]\n\nTemporal Standing (TS): for every act that reaches a commitment, Stand at its commitment boundary is STANDS. At PAIR-000134 a commitment stands whose boundary verdict is FALLEN: TS is violated on this record, by the leg that inherited the append-time verdict and spent it at settlement."
+  },
+  {
+   "en": "The grades are kept separate, as the chapter keeps them. Record integrity: the receipts told the whole story, including the failure, and were never edited to flatter it — a finding about the record, not a theorem. The original build's mechanism: TS defeated, on the pending case, by this record. The cured build: the next section's subject. Note also the scope note the amendment attaches to the construction: the pairs grade as self-attested history, corroborated externally only where a public artifact carries it — for the commitment pair, the public transaction the chapter names. The construction spends exactly that grade, and the lesson reproduces it at exactly that grade: the internal derivation recomputes here; the history's corroboration stands where the chapter left it."
+  },
+  {
+   "en": "Assessment"
+  },
+  {
+   "en": "1. State Temporal Standing in one line. 2. At PAIR-000131, what is Stand, and at PAIR-000134's boundary, what is Stand and at which clause does it fail? 3. Why does the refusal at PAIR-000136 not cure the counterexample? 4. At what grade do the construction's pairs stand, and what corroborates the commitment pair externally?"
+  },
+  {
+   "en": "What it proves, and what it does not prove"
+  },
+  {
+   "en": "What it proves: inheritance is unsound as a discipline, by a constructive counterexample on a receipted record — a universal property defeated by one record is defeated. What it does not prove: anything about the cured build, which is §2.5's separate claim at its own grade; and the counterexample recomputes, as the chapter states, from the filed chain it names, graded as self-attested history with the one public corroboration it names — not from this lesson's summary of it."
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50."
+  },
+  {
+   "en": "Return to the table of contents"
+  }
+ ]
+}

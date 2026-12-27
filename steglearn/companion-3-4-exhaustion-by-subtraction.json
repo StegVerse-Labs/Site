@@ -1,0 +1,52 @@
+{
+ "page": "companion-3-4-exhaustion-by-subtraction",
+ "title": "Exhaustion by Subtraction — StegLearn",
+ "form": "lesson",
+ "languages": [
+  "en"
+ ],
+ "strings": [
+  {
+   "en": "Exhaustion by Subtraction"
+  },
+  {
+   "en": "A StegVerse lesson, from the State Transitions Companion — Chapter Three: Where Action and Consequence Bind, §3.4"
+  },
+  {
+   "en": "A manifest is a named span of a record, the entries that stand under one budget, named by its span and its budget's identity the way a replay verdict names its span: a remainder computed over an unnamed manifest is a number without a question. The spent of a manifest is the sum, over its dispositioned crossings, of the costs those crossings carry. An ALLOW contributes the cost of its transition: the price of what crossed. A refused crossing, DENY or NOT_ALLOW, contributes its refusal cost: the price of the work of judging and refusing, and never more than the remainder standing when it was refused, and zero where the gate's pre-check refuses the crossing before any priced work is performed — a refusal is the budget discipline working, and it cannot itself break the budget. A NONCE contributes the price of the work of posing. A FAIL_CLOSED contributes the price of the work of failing, borne by the manifest the crossing's terms name for it — the gate's own, where the terms so provide — and not by default by the proposer's manifest: the failure was the gate's, and its price follows the terms. Every non-ALLOW contribution is bounded by the remainder standing when it is charged, so spent never exceeds the budget at any prefix and the remainder never goes below zero. The remainder is the budget minus the spent, and both are folds: sums over a record, in record order, of recorded values."
+  },
+  {
+   "en": "The remainder is a function of the record, and monotone: any two computations over the same record agree, and under extension of the record the remainder never increases. Permanence is per threshold: once the remainder stands at or below any value, it stands at or below that value at every later point. The budget is exhausted in two senses the amended text keeps separate. Absolutely, when the remainder over the manifest's prefix is zero: a state, and a permanent one. Relatively, when the remainder is less than the cost of a named crossing: a relation between the remainder and that crossing, not a state of the budget. And where the remainder is less than a presented crossing's cost, the gate's evaluation cannot return ALLOW for it: the budget check is a precondition of admission inside the evaluation, its failure returns the disposition the rule names for an unestablished condition, and the refusal is itself accounted at its refusal cost, bounded by the remainder it reports. Crossings stop when the record shows the budget spent, and not when anyone announces anything; a remainder recorded on a surface is a cache, and the subtraction is the definition."
+  },
+  {
+   "en": "The act"
+  },
+  {
+   "en": "Run the subtraction in the exhibit prefix by prefix, checking each contribution against the accounting of its disposition. Identify the point of absolute exhaustion, and check the remainder sequence for monotonicity and for any negative value."
+  },
+  {
+   "en": "A manifest: a named span of a record standing under one budget, B = 10, in the budget's unit. The subtraction, entry by entry (spent is the sum over the dispositioned crossings of the costs their dispositions carry):\n\na crossing allowed at cost 4: contributes 4; spent = 4; rem = 6. (ALLOW contributes the cost of its transition)\na crossing allowed at cost 1: contributes 1; spent = 5; rem = 5. (ALLOW)\na crossing posed and unanswered: contributes 1; spent = 6; rem = 4. (NONCE contributes the price of the work of posing)\na crossing priced 5, refused: remainder 4 is less than its cost: contributes 1; spent = 7; rem = 3. (the refusal cost, bounded by the remainder standing when it was refused)\na crossing priced 2, presented after the refusal: contributes 2; spent = 9; rem = 1. (ALLOW: relative exhaustion is a relation to a named crossing, not a state of the budget)\npriced refusal work of 4, at a remainder of 1: contributes 0; spent = 9; rem = 1. (a charge the remainder cannot bear is refused at the pre-check, at cost 0)\na crossing priced 1: contributes 1; spent = 10; rem = 0. (ALLOW: the remainder reaches zero — absolute exhaustion)\na crossing priced 0: contributes 0; spent = 10; rem = 0. (admitted at any remainder, zero included: arithmetic alone does not stop what costs nothing)\n\nThe remainder sequence, from the budget forward: 10, 6, 5, 4, 3, 1, 1, 0, 0 — never increasing, and never below zero at any prefix.\n\nThe gate's own manifest: a crossing that fails closed contributes the price of the work of failing, 2, to the manifest its terms name for it — the gate's own, budget 5, remainder 3 — and not by default to the proposer's manifest above, whose remainder the failure does not touch."
+  },
+  {
+   "en": "The exhibit carries the review's own counterexample, and it is the reason the amendment rewrote this section's central proposition. At remainder 4, a crossing priced 5 is refused. A text that called the budget exhausted at that refusal, without qualification, would be refuted two lines later, when a crossing priced 2 is admitted and allowed. Both entries stand, and the arithmetic that holds them both is the amended one: absolute exhaustion is a state of the budget, permanent once reached; relative exhaustion is a relation to the crossing next presented, and a cheaper crossing after it is no contradiction. The priced-1 crossing then takes the remainder to zero, and the zero-cost crossing after it shows the boundary of the arithmetic itself: what costs nothing is admitted at any remainder, unless a named hard-stop rule in the governing terms refuses it on another ground. Arithmetic alone does not stop what costs nothing."
+  },
+  {
+   "en": "Assessment"
+  },
+  {
+   "en": "1. Define spent and rem, and state why a remainder can never go negative under this accounting. 2. At the refusal of the crossing priced 5, what does the crossing contribute, and what bounds that contribution? 3. The crossing priced 2 is allowed after that refusal. Which sense of exhaustion did the refusal establish, and which did it not? 4. A FAIL_CLOSED crossing's price lands on whose manifest, and why not the proposer's by default? 5. A surface displays a remainder that disagrees with the subtraction over the manifest. Which governs?"
+  },
+  {
+   "en": "What it proves, and what it does not prove"
+  },
+  {
+   "en": "What it proves: exhaustion is a derivation, not an announcement — the remainder is a monotone fold over a named manifest, refusals are accounted inside the arithmetic they enforce, and an ALLOW against an insufficient remainder is a disposition whose own ancestry refutes it. What it does not prove: that the governing terms price any particular crossing correctly, or that the manifest presented is the whole of the budget's record (OPEN-4). The subtraction is exact over the record it is given, and names the record it is given."
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50."
+  },
+  {
+   "en": "Return to the table of contents"
+  }
+ ]
+}

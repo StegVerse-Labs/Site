@@ -1,0 +1,52 @@
+{
+ "page": "companion-5-5-what-a-person-keeps-companion",
+ "title": "What a Person Keeps — StegLearn",
+ "form": "lesson",
+ "languages": [
+  "en"
+ ],
+ "strings": [
+  {
+   "en": "What a Person Keeps"
+  },
+  {
+   "en": "A StegVerse lesson, from the State Transitions Companion — Chapter Five: OP ID (OPID) = Ownership Proof — Independently Derivable, §5.5"
+  },
+  {
+   "en": "The reader set's fifth book states five keeps in prose; this chapter states them as compositions of the constructions, one per keep, because a keep that cannot be computed is a promise, and the set's discipline is that promises are the one currency it does not issue. The record of their acts: the person's side of every pair they are party to is a complete basis for their state — the counterpart projection of the layer's record and the person's own receipts are two folds of one quantity, and the exit fold, performed at the boundary of leaving, derives the whole of it without the layer's cooperation, because the pairs were receipted to both sides at the act. Compensation for what they share: the compensation fold runs over usage receipts routed by their attribution field, and a receipt whose attribution is missing is unroutable — excluded from every fold, with the defect named at its address, because an unattributed use is a defect of the receipt, not a windfall for the layer and not a loss silently assigned to the person. The sizes of the shares the fold distributes are unbound (OPEN-20): the routing is derived, the valuation is a further act."
+  },
+  {
+   "en": "Authorship: a person's authored work stands under its digest, alteration is detected at its address, and carriage never becomes authorship — the fields of Chapter Four read as the person's protection, since a system that cannot keep carriage and authorship apart will eventually credit the carrier. The right to decline: a decline is a disposition, receipted and priced like every outcome, so refusing costs the refuser nothing that is not receipted and buys the system nothing it can spend; and the converse construction excludes compulsion — an act whose ancestry contains no grant from the person fails the bound layer's second condition, at its address, by computation. Answerability: for any act attributed to the person, the walk over its ancestry either reaches the person's grant or it does not; attribution is a computation over the record, not a testimony by the surface that presents the act. The five keeps compose because they are one fact in five projections: the person's acts are receipted to them, attributed to them, and derivable by them — and what is derivable by them is theirs in the only sense this construction can make good."
+  },
+  {
+   "en": "The act"
+  },
+  {
+   "en": "Compute each keep in the exhibit: the projection fold, the compensation fold with its unroutable receipt named, the authorship check, the decline's disposition and price, and the two ancestry walks."
+  },
+  {
+   "en": "Keep 1, the record of their acts. The counterpart projection of a layer-side record — the entries whose counterpart is the person — folds to a spent of 5 over the crossings that concern them (costs 2 and 3 of the three crossings shown; the crossing of cost 7 concerns another party and stands outside the projection). The person's own side of the same pairs folds to the same value, because the pair is two receipts of one act: the two folds are two computations of one quantity, and the exit fold — the projection recomputed at the boundary of leaving — returns it again.\n\nKeep 2, compensation for what they share. Usage receipts routed by their attribution field: two receipts attribute to the person, units 2 and 3, and the recorded compensation fold over them is 5 units. A third receipt, units 4, carries no attribution: it is unroutable, excluded from every fold, with the defect named at its address — the receipt's own index — rather than silently dropped or silently assigned. The sizes of shares are unbound (OPEN-20): the fold derives what is attributable, and no share value stands bound to it in this text.\n\nKeep 3, their authorship. The authored text as filed digests to 0672df3cb6dacaf240fbccec8f9306655bf63fac99f0370596481fd1412db811. A copy with one word changed digests otherwise: the alteration is detected at the copy's address, and the filed original stands as provenance.\n\nKeep 4, the right to decline, priced like everything else. A decline stands on the record as a disposition — NOT_ALLOW, at its refusal cost of 1 unit — not as an absence. And a compelled act, one whose ancestry contains no grant from the person, fails condition 2 of the bound layer at its address: it is not an act of theirs, whatever surface presents it as one.\n\nKeep 5, answerability. The walk from a genuine act: the act → the crossing that carries it → the grant → the person — the ancestry reaches the person. The walk from an act falsely attached to them: the act as attached → a crossing under another grant → another party — the ancestry terminates at another party, and the attachment fails at the walk, by computation, not by anyone's testimony."
+  },
+  {
+   "en": "The unroutable receipt is the exhibit's smallest item and its most characteristic. A weaker construction would assign the unattributed use somewhere — to the layer, to a pool, to the nearest account — and every assignment would be a small confiscation or a small gift, performed silently by the fold. This construction does neither: the receipt stands excluded, the defect stands named at the receipt's address, and the fold reports exactly what is attributable and exactly what is not. The person's keep, in each of the five, has the same shape: not a guarantee issued by the layer, but a derivation the person can perform — and where the derivation cannot be performed, a named defect at a named address, which is the form recourse takes in a system built of records."
+  },
+  {
+   "en": "Assessment"
+  },
+  {
+   "en": "1. Keep 1: what two folds must agree, and what does the exit fold add? 2. Keep 2: compute the recorded compensation fold, name the unroutable receipt and its disposition, and state what remains unbound. 3. Keep 4: how does a decline stand on the record, and what happens to a compelled act, at which condition? 4. Keep 5: state the answerability test for an act attributed to the person, and what decides it."
+  },
+  {
+   "en": "What it proves, and what it does not prove"
+  },
+  {
+   "en": "What it proves: the five keeps are compositions of the set's derivations — each is a fold, a check, or a walk that the person can perform from records they hold, and each failure mode is a named defect at a named address. What it does not prove: the value of what is kept. Share sizes are unbound (OPEN-20), and the construction derives ownership and attribution, not prices; a keep states what is the person's, and the market for it is a further construction this set does not build."
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50."
+  },
+  {
+   "en": "Return to the table of contents"
+  }
+ ]
+}

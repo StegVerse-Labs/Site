@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Well-Formed Wrong Name — StegLearn</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1a1a1a; --dim: #5a5a5a; --line: #c9c9c9; --bg: #ffffff; --card: #f4f4f2; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ececec; --dim: #a8a8a8; --line: #3d3d3d; --bg: #161616; --card: #202020; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px 48px; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 24px 0 6px; }
+  p { margin: 0 0 14px; }
+  .byline { color: var(--dim); font-size: 16px; margin-bottom: 18px; }
+  .note { color: var(--dim); font-size: 15px; }
+  .exhibit { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; white-space: pre-line; overflow-wrap: anywhere; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>The Well-Formed Wrong Name</h1>
+  <p class="byline">A StegLearn lesson, from the Failure Series: Detection and Remediation — F-34. The specimen is anchor chain entry 300 and DCAC entry 9, corrected at anchor chain 323 and DCAC 29, on the public record.</p>
+  <p>A rail's record names the hostname at which the rail answers, and a hostname is a different kind of field from a hash. A hash claims a form: 64 lowercase hex characters, checkable from the field alone, as F-02 teaches. A hostname claims a fact about the world: that this name resolves in DNS and that a face answers at it. A hostname also has a form — labels of letters, digits, and hyphens, separated by dots — and the form is all a form check can see. Whether the name names anything is not in the field. It is in the world.</p>
+  <p>The specimen: anchor chain 300 and DCAC 9 named the BNB rail at bnbchain.stegverse.org. The name is perfectly formed: right shape, right suffix, and a plausible reading, since the rail serves the BNB Chain and the word chain sounds like part of its name. But no DNS record stands behind it; nothing resolves, and nothing answers there. The rail answers at bnb.stegverse.org. Both chains replayed to MATCH carrying the wrong name, because replay checks that each entry follows from the entry before it; it does not check that a name inside an entry resolves to anything.</p>
+  <h2>Detection</h2>
+  <p>The detection is a resolution check, and it is a reader's act: take every name the record files, resolve it, and probe the face that answers. A name that does not resolve names nothing, however clean its form, and a name that resolves but does not answer names an absence. The check needs no one's permission and runs over the record as filed, but it cannot be done from the record alone — it asks the world, which is exactly what the form check cannot do. Run over the rails' records, it flags the BNB entry on sight: the name as filed is dead, and the answering name differs from it by one inserted word.</p>
+  <h2>The act</h2>
+  <p>Two checks, applied to each record in the exhibit, by hand. First the form check of F-02's kind: is the name a well-formed hostname? Then the resolution check, using the resolver table printed in the exhibit: does the name resolve, and does a face answer? Name the verdict of each check for each record, then check your verdicts against the printed results. The resolver table is this lesson's miniature of the live act: in the world, the table is a real DNS lookup and a probe of the answering face.</p>
+  <p class="exhibit">Record A — a rail record, as filed:
+{"rail": "bnb", "answers_at": "bnbchain.stegverse.org"}
+
+Record B — a rail record, as filed:
+{"rail": "bnb", "answers_at": "bnb.stegverse.org"}
+
+Record C — a lesson record, as filed:
+{"face": "steglearn", "answers_at": "steglearn.stegverse.org"}
+
+The lesson's miniature resolver table (in the world, this table is a real DNS lookup and a probe of the answering face):
+bnb.stegverse.org — resolves; a face answers.
+steglearn.stegverse.org — resolves; a face answers.
+bnbchain.stegverse.org — does not resolve; nothing answers.
+
+Printed results: Form check — A PASS, B PASS, C PASS: all three names are well-formed hostnames, and the form check condemns none of them. Resolution check — A FAIL: bnbchain.stegverse.org does not resolve, so Record A names nothing. B PASS, C PASS: the names resolve, and faces answer.</p>
+  <p>Record A is the quieter lesson. Its name is not malformed, misspelled in shape, or short a character; it differs from the answering name by an inserted word that reads as more descriptive, not less, which is why eyes pass it. A check that reads the shape passes it. A check that asks the world does not.</p>
+  <h2>Remediation</h2>
+  <p>The remediation stands on both chains, because the defect does. The filed entries are never edited: correction entries (anchor chain 323, with its twin at DCAC 29) bind the answering name, bnb.stegverse.org, and name the defect they correct. A name filed on two chains is corrected on two chains — a correction on one leaves the other chain's record still sending its readers to a name that names nothing. And the standing guard is the reader's check itself: names as filed can be resolved and probed at any time, by anyone, so the next dead name is found by reading, not by a reader's failed visit.</p>
+  <h2>Assessment</h2>
+  <p>1. State the form of a hostname, and what a form check over hostnames can and cannot see. 2. Why did both chains replay MATCH while carrying the wrong name? 3. In the exhibit, which check condemns Record A, and why does the other check pass it? 4. The correction stands on both chains: why is one chain's correction not enough, and why is the filed entry itself left standing?</p>
+  <h2>What it proves, and what it does not prove</h2>
+  <p>What it proves: a filed name is checkable against the world by any reader, at no cost beyond the lookup, and a correction can bind the answering name on every chain that carried the wrong one. What it does not prove: that a resolving name is the right name. A name can resolve and answer and still be the wrong rail's face, or a face that answers today and is gone tomorrow; resolution is necessary, never sufficient — the binding is proved by the answering face being the face the rest of the record describes, which is a further act of reading.</p>
+  <p>Learning is open. Validation is the gated act, at the ratified $0.50.</p>
+  <p class="note"><a href="/">Return to the table of contents</a></p>
+</main>
+<script src="/i18n.js?v=5"></script>
+</body>
+</html>

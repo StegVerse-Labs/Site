@@ -1,0 +1,52 @@
+{
+ "page": "companion-5-0-bound-layer-one-object",
+ "title": "The Bound Layer, One Object — StegLearn",
+ "form": "lesson",
+ "languages": [
+  "en"
+ ],
+ "strings": [
+  {
+   "en": "The Bound Layer, One Object"
+  },
+  {
+   "en": "A StegVerse lesson, from the State Transitions Companion — Chapter Five: OP ID (OPID) = Ownership Proof — Independently Derivable, §5.0"
+  },
+  {
+   "en": "The bound layer is the set of acts whose records satisfy six conditions, one drawn from each derivation of the preceding chapters: the act stands as a receipted pair; its standing is causal, judged from a grant in its ancestry and not from possession or presentation; it receives exactly one disposition from the alphabet; any release in it is receipted against a completion receipt standing in the release's ancestry; every table it touches restricts its entry bodies to the three kinds; and every question the chamber is asked about it is answerable from the records that concern it, in the three grades. An act all of whose records satisfy the six is in the bound layer. An act failing any one of them is outside it, at the condition it fails, and the failure has the address of the condition and of the record that fails it. The definition is a conjunction over derivations already made: it introduces no new machinery, and its content is exactly the content of the chapters it collects."
+  },
+  {
+   "en": "Each condition is independently necessary: for each of the six, the chapter constructs an act satisfying the other five and failing it, and names the consequence the failure carries — a pair with one receipt is an act half of which no record answers for; standing by possession is the failure the seam chapter was written to exclude; two dispositions on one act is the ambiguity the single-shot discipline exists to prevent; a release without a completion receipt in its ancestry is payment unbound from its destination act; a table carrying a fourth kind has taken custody at that entry; and an act the chamber cannot answer about is an act outside the record's voice, whatever its other receipts say. Necessity is shown by countermodel, one per condition, which is why the exhibit carries six failures and not five or seven. Whether the six are jointly sufficient for every purpose a reader brings — whether some seventh condition, underivable from these chapters, is also necessary — is not derived, and stands in the register (OPEN-17). The bound layer as defined is the layer these chapters derive, stated at exactly that strength."
+  },
+  {
+   "en": "The act"
+  },
+  {
+   "en": "Compute the condition vector of each crossing in the exhibit from its record. Name the crossings that stand in the bound layer, and for each other crossing the condition it fails and the consequence the chapter attaches to that failure."
+  },
+  {
+   "en": "Six conditions, one per chapter derivation: (1) the crossing stands as a receipted pair; (2) its standing is causal, judged from a grant in its ancestry; (3) it receives exactly one disposition from the alphabet; (4) any release in it is receipted against a completion receipt in the release's ancestry; (5) every table it touches restricts its entry bodies to the three kinds; (6) every question the chamber is asked about it is answerable from the records that concern it, graded Determined, Position, or Open.\n\nSeven crossings, their condition vectors computed from their records (1 = the condition holds):\n\ncrossing one: [0, 1, 1, 1, 1, 1] — fails condition 1: the pair: one receipt of the two stands\ncrossing two: [1, 0, 1, 1, 1, 1] — fails condition 2: causal standing: judged by possession, not by a grant in its ancestry\ncrossing three: [1, 1, 0, 1, 1, 1] — fails condition 3: exactly one disposition: two verdicts stand on the one act\ncrossing four: [1, 1, 1, 0, 1, 1] — fails condition 4: the release: no completion receipt stands in its ancestry\ncrossing five: [1, 1, 1, 1, 0, 1] — fails condition 5: the table: an entry body carries the package itself\ncrossing six: [1, 1, 1, 1, 1, 0] — fails condition 6: answerability: no chamber answer about this act is derivable from the records that concern it\ncrossing seven: [1, 1, 1, 1, 1, 1] — BOUND: all six conditions hold"
+  },
+  {
+   "en": "The countermodels are the section's honesty mechanism. A definition by conjunction invites the question whether every conjunct earns its place, and the only honest answer is a construction per conjunct: an act that has everything but that one thing, and is visibly the worse for the lack. Crossing four is the one the reader set's readers will recognize first — money moved, work unproven — and crossing five is the one whose failure is quietest, because a table that has taken custody at one entry still folds, still answers, and still looks like a table. The vector makes both visible at the same size, which is the point of computing it: the bound layer is not a reputation, it is six checks."
+  },
+  {
+   "en": "Assessment"
+  },
+  {
+   "en": "1. State the six conditions, one per chapter derivation. 2. Which crossings in the exhibit stand in the bound layer? 3. Crossing five satisfies five conditions. Name the one it fails, and what the platform whose table it is has done at that entry. 4. How is the necessity of each condition shown, and what does the chapter not derive about the six jointly?"
+  },
+  {
+   "en": "What it proves, and what it does not prove"
+  },
+  {
+   "en": "What it proves: the bound layer is one object with six checkable faces — membership is a conjunction of derivations, and non-membership localizes to a condition and an address. What it does not prove: that the six conditions are jointly sufficient for every purpose (OPEN-17), or that any deployed system's acts in fact satisfy them — prevalence over a named system is a determination at receipt depth, not a corollary."
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50."
+  },
+  {
+   "en": "Return to the table of contents"
+  }
+ ]
+}

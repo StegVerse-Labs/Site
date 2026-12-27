@@ -1,0 +1,52 @@
+{
+ "page": "companion-4-4-docket-and-voice",
+ "title": "The Docket and the Voice — StegLearn",
+ "form": "lesson",
+ "languages": [
+  "en"
+ ],
+ "strings": [
+  {
+   "en": "The Docket and the Voice"
+  },
+  {
+   "en": "A StegVerse lesson, from the State Transitions Companion — Chapter Four: The Boundaries of the Record, §4.4"
+  },
+  {
+   "en": "The docket of the chamber at a point is the fold of the chamber chain at that point under the matter-state function, enumerated over every matter the chain opens: for each matter, its state, its governing determination where one stands, and its position set. The docket is derived, and the chapter's claim about derived surfaces is the claim of the whole construction, applied to this one: the docket is a function of the chain, so two computations of it over the same chain agree, and a docket that disagrees with the fold is wrong in the only sense available here — it does not recompute. A maintained docket, a store updated as entries arrive, is a cache of this fold, and stands or falls exactly as the stored copy of the crossing chapter stood or fell: by comparison with the fold, at the depth the purpose requires. And the chamber answers questions about its record in its own voice only when the answer is a fold with its claims graded: a derived answer is an answer to a question about the chamber's record whose every claim is graded Determined, Position, or Open, and carries its standing on its face — the determination it reports, the position it reports, or the openness it reports, with the entries each rests on cited."
+  },
+  {
+   "en": "An answer containing a claim that is none of the three is not a derived answer. It is a generation: text produced about the record, whose ungraded claims grade the whole, because a reader cannot tell from inside the answer which of its sentences the record supports and which the answering process supplied. The grading is therefore not a style the voice adopts; it is the type of the answer, and the answer is of the derived type only when every constituent is. A generation may be fluent, plausible, and mostly right, and none of that moves its grade: the grade names its relation to the record, and the relation is what the voice exists to keep visible. The non-claim of this section, added by the amendment, is stated as plainly as the construction: the deployment of a derived-answer surface over the chamber — an answering surface whose every claim carries the three grades and their citations, in service — is not established by this text (OPEN-21). The construction derives what such an answer is; it does not claim that one is running."
+  },
+  {
+   "en": "The act"
+  },
+  {
+   "en": "Fold the docket in the exhibit twice and compare. Then grade each claim of the derived answer, and state the grade of the answer after the fourth sentence is added."
+  },
+  {
+   "en": "The docket is a fold, performed here over a chamber chain of seven entries and three matters:\n\nM-1: DETERMINED(STANDS)\nM-2: OPEN\nM-3: DETERMINED(NOT_DETERMINABLE(the receiving-boundary derivation is missing))\n\nMatters: 3. DETERMINED: 2. OPEN: 1. A second computation of the same fold over the same chain returns the identical docket: True.\n\nA derived answer to a question about this record, its claims graded and cited:\n\"M-1 is settled affirmatively\" — grade: Determined; standing on the determination entry at index 4.\n\"the position on M-1 holds that the question settles affirmatively inside its bounds\" — grade: Position; standing on the position entry at index 3.\n\"M-2 awaits a determination\" — grade: Open; standing on the record of M-2, entries at indices 1 and 5, in which no determination stands.\n\nA fourth sentence, added to the answer without a citation to any entry: \"the record is complete and current.\" It cites nothing, because nothing in the chain states it. The answer, which contained three graded claims, now grades at its weakest constituent: generation.\n\nThe chapter's printed figure for the live chamber, stated as the chapter states it — a claim as of writing, replaceable by any reader's fold: 1,259 entries; 47 matters; 37 DETERMINED and 10 OPEN."
+  },
+  {
+   "en": "The fourth sentence is the exhibit's whole argument. It is not false — the record may well be complete and current — and its truth is irrelevant to its grade. It is uncited, and an uncited claim inside an answer whose other claims are cited does not merely add an ungraded sentence; it removes the reader's ability to tell which sentences are which, and the answer falls to the grade of its weakest constituent. The voice's discipline is therefore mechanical, not tonal: cite, or the answer is a generation. The chapter's own printed docket figure is carried under the same discipline, as a claim as of writing — the reader's fold over the live chain replaces it, exactly as the specimen chapter's printed count was replaced."
+  },
+  {
+   "en": "Assessment"
+  },
+  {
+   "en": "1. Define the docket, and state what a maintained docket is and how it is graded. 2. Give the docket of the exhibit: the three matters and their states. 3. What three grades may a derived answer's claims carry, and what must each claim carry on its face? 4. The fourth sentence is added. What is the answer's grade now, and why does the sentence's possible truth not matter? 5. Under OPEN-21, what does this section not claim about a derived-answer surface?"
+  },
+  {
+   "en": "What it proves, and what it does not prove"
+  },
+  {
+   "en": "What it proves: the chamber's voice is a type, not a tone — an answer is derived exactly when every claim in it is graded and cited, and generation is what any uncited constituent makes of the whole. What it does not prove: that a derived-answer surface is deployed (OPEN-21), or that the chain the answer folds is the whole record there is (OPEN-4, OPEN-5)."
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50."
+  },
+  {
+   "en": "Return to the table of contents"
+  }
+ ]
+}

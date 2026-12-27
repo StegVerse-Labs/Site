@@ -1,0 +1,191 @@
+{
+ "page": "derivations-index",
+ "title": "The Derivations: From One Drawing to the Table: StegLearn",
+ "form": "index",
+ "line": "derivations",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "lessons": [
+  {
+   "num": 1,
+   "slug": "one-state-two-transitions",
+   "title": "One State, Two Transitions",
+   "html": "one-state-two-transitions.html",
+   "json": "one-state-two-transitions.json",
+   "md": "DERIVATION__01__ONE__STATE__TWO__TRANSITIONS.md"
+  },
+  {
+   "num": 2,
+   "slug": "the-pair",
+   "title": "The Pair",
+   "html": "the-pair.html",
+   "json": "the-pair.json",
+   "md": "DERIVATION__02__THE__PAIR.md"
+  },
+  {
+   "num": 3,
+   "slug": "the-third-state",
+   "title": "The Third State",
+   "html": "the-third-state.html",
+   "json": "the-third-state.json",
+   "md": "DERIVATION__03__THE__THIRD__STATE.md"
+  },
+  {
+   "num": 4,
+   "slug": "the-fourth-state-and-the-determiner",
+   "title": "The Fourth State and the Determiner",
+   "html": "the-fourth-state-and-the-determiner.html",
+   "json": "the-fourth-state-and-the-determiner.json",
+   "md": "DERIVATION__04__THE__FOURTH__STATE__AND__THE__DETERMINER.md"
+  },
+  {
+   "num": 5,
+   "slug": "intent",
+   "title": "Intent",
+   "html": "intent.html",
+   "json": "intent.json",
+   "md": "DERIVATION__05__INTENT.md"
+  },
+  {
+   "num": 6,
+   "slug": "the-levels",
+   "title": "The Levels",
+   "html": "the-levels.html",
+   "json": "the-levels.json",
+   "md": "DERIVATION__06__THE__LEVELS.md"
+  },
+  {
+   "num": 7,
+   "slug": "the-center",
+   "title": "The Center",
+   "html": "the-center.html",
+   "json": "the-center.json",
+   "md": "DERIVATION__07__THE__CENTER.md"
+  },
+  {
+   "num": 8,
+   "slug": "the-table-and-the-maths",
+   "title": "The Table and the Maths",
+   "html": "the-table-and-the-maths.html",
+   "json": "the-table-and-the-maths.json",
+   "md": "DERIVATION__08__THE__TABLE__AND__THE__MATHS.md"
+  }
+ ],
+ "strings": [
+  {
+   "en": "One State, Two Transitions",
+   "mr": "Ek State, Don Transition",
+   "es": "Un estado, dos transiciones",
+   "fr": "Un état, deux transitions",
+   "it": "Uno stato, due transizioni",
+   "nl": "Eén toestand, twee overgangen",
+   "ja": "一つの状態、二つの遷移"
+  },
+  {
+   "en": "The Pair",
+   "mr": "Pair",
+   "es": "El par",
+   "fr": "La paire",
+   "it": "La coppia",
+   "nl": "Het paar",
+   "ja": "ペア"
+  },
+  {
+   "en": "The Third State",
+   "mr": "Tisri State",
+   "es": "El tercer estado",
+   "fr": "Le troisième état",
+   "it": "Il terzo stato",
+   "nl": "De derde toestand",
+   "ja": "第三の状態"
+  },
+  {
+   "en": "The Fourth State and the Determiner",
+   "mr": "Chauthi State aani Determiner",
+   "es": "El cuarto estado y el determinador",
+   "fr": "Le quatrième état et le déterminateur",
+   "it": "Il quarto stato e il determinatore",
+   "nl": "De vierde toestand en de bepaler",
+   "ja": "第四の状態と決定者"
+  },
+  {
+   "en": "Intent",
+   "mr": "Intent",
+   "es": "Intención",
+   "fr": "Intention",
+   "it": "Intento",
+   "nl": "Intentie",
+   "ja": "意図"
+  },
+  {
+   "en": "The Levels",
+   "mr": "Level",
+   "es": "Los niveles",
+   "fr": "Les niveaux",
+   "it": "I livelli",
+   "nl": "De niveaus",
+   "ja": "階層"
+  },
+  {
+   "en": "The Center",
+   "mr": "Center",
+   "es": "El centro",
+   "fr": "Le centre",
+   "it": "Il centro",
+   "nl": "Het centrum",
+   "ja": "中心"
+  },
+  {
+   "en": "The Table and the Maths",
+   "mr": "Table aani Maths",
+   "es": "La tabla y las matemáticas",
+   "fr": "La table et les maths",
+   "it": "La tabella e la matematica",
+   "nl": "De tabel en de wiskunde",
+   "ja": "テーブルと数学"
+  },
+  {
+   "en": "The Derivations: From One Drawing to the Table",
+   "mr": "Derivation: Ek Drawing pasun Table paryant",
+   "es": "Las derivaciones: de un dibujo a la tabla",
+   "fr": "Les dérivations : d’un dessin à la table",
+   "it": "Le derivazioni: da un disegno alla tabella",
+   "nl": "De afleidingen: van één tekening naar de tabel",
+   "ja": "導出：一枚の図からテーブルへ"
+  },
+  {
+   "en": "Eight lessons deriving, in order, the construction the ecosystem is built from: from a single state and two transitions, through the pair, the witness, the determiner, intent, and the levels, to the center, and finally to the table and its mathematics, TT, RTG, GTG, and AE. Each lesson performs the step it teaches: nothing is asserted that the derivation has not constructed in the lessons before it. The line is sourced from the elemental derivation recorded 2026-12-05, from a single drawing the principal made about two years earlier; the drawing is the principal's and is not reproduced. The class question of Lesson 8 stands posed, not determined, on its face.",
+   "mr": "Aath Paath kramane, ecosystem jya pasun bandhlele aahe ti bandhkam derive karatat: ekach state aani don transition pasun, pair, sakshidar, determiner, intent, aani level madhun, center paryant, aani shevti table aani tya che mathematics, TT, RTG, GTG, aani AE paryant. Pratyek Paath te shikavte te paul sadar karte: derivation ne aadhichya Paathanmadhye bandhlelya shivay kahich sangitlele nahi. Hi ol 2026-12-05 roji nondavlelya elemental derivation pasun ghetali aahe, sumare don varshanpurvi principal ne kadhlelya ekach drawing pasun; drawing principal che aahe aani te punha dilele nahi. Paath 8 cha varg prashna tya chya chehryavar mandalela rahate, nirnay dilela nahi.",
+   "es": "Ocho lecciones que derivan, en orden, la construcción a partir de la cual está construido el ecosistema: desde un único estado y dos transiciones, a través del par, el testigo, el determinador, la intención y los niveles, hasta el centro, y finalmente hasta la tabla y sus matemáticas, TT, RTG, GTG y AE. Cada lección realiza el paso que enseña: nada se afirma que la derivación no haya construido en las lecciones anteriores. La línea procede de la derivación elemental registrada el 2026-12-05, a partir de un único dibujo que el principal realizó unos dos años antes; el dibujo es del principal y no se reproduce. La cuestión de clase de la Lección 8 queda planteada, no determinada, en su faz.",
+   "fr": "Huit leçons dérivant, dans l’ordre, la construction à partir de laquelle l’écosystème est bâti : d’un seul état et de deux transitions, à travers la paire, le témoin, le déterminateur, l’intention et les niveaux, jusqu’au centre, et enfin jusqu’à la table et ses mathématiques, TT, RTG, GTG et AE. Chaque leçon accomplit l’étape qu’elle enseigne : rien n’est affirmé que la dérivation n’ait construit dans les leçons qui la précèdent. La ligne est tirée de la dérivation élémentaire enregistrée le 2026-12-05, à partir d’un seul dessin que le principal a réalisé environ deux ans plus tôt ; le dessin appartient au principal et n’est pas reproduit. La question de classe de la Leçon 8 reste posée, non déterminée, sur sa face.",
+   "it": "Otto lezioni che derivano, in ordine, la costruzione da cui è costruito l’ecosistema: da un unico stato e due transizioni, attraverso la coppia, il testimone, il determinatore, l’intento e i livelli, fino al centro, e infine fino alla tabella e alla sua matematica, TT, RTG, GTG e AE. Ogni lezione esegue il passo che insegna: nulla viene affermato che la derivazione non abbia costruito nelle lezioni precedenti. La linea proviene dalla derivazione elementale registrata il 2026-12-05, da un unico disegno che il principal ha realizzato circa due anni prima; il disegno è del principal e non è riprodotto. La questione di classe della Lezione 8 resta posta, non determinata, sulla sua faccia.",
+   "nl": "Acht lessen die, in volgorde, de constructie afleiden waaruit het ecosysteem is opgebouwd: van één toestand en twee overgangen, via het paar, de getuige, de bepaler, de intentie en de niveaus, naar het centrum, en ten slotte naar de tabel en haar wiskunde, TT, RTG, GTG en AE. Elke les voert de stap uit die ze onderwijst: er wordt niets beweerd dat de afleiding niet in de lessen ervoor heeft opgebouwd. De lijn is afkomstig uit de elementaire afleiding vastgelegd op 2026-12-05, uit één tekening die de principal ongeveer twee jaar eerder maakte; de tekening is van de principal en wordt niet gereproduceerd. De klassevraag van Les 8 blijft gesteld, niet bepaald, op haar voorkant.",
+   "ja": "八つのレッスンが、生態系が構築されるもととなる構築を順に導出します。一つの状態と二つの遷移から、ペア、証人、決定者、意図、階層を経て、中心へ、そして最後にテーブルとその数学、TT、RTG、GTG、AE へ。各レッスンは教えるステップ自体を実施します。導出が前のレッスンで構築していないことは何も主張されません。この流れは、2026-12-05 に記録された基本導出に由来し、principal が約二年前に描いた一枚の図から来ています。図は principal のものであり、再現されません。レッスン 8 のクラスの問いは、その表面に提示されたままで、判定されていません。"
+  },
+  {
+   "en": "Placed on the StegLearn face as a lesson line. Translations and independent verification stand as named remainders.",
+   "mr": "StegLearn chehryavar ek Paath ol mhanoon thevalele. Bhashantar aani swatantra padtalani he namankit urlele mhanoon rahatat.",
+   "es": "Colocada en la faz de StegLearn como una línea de lecciones. Las traducciones y la verificación independiente quedan como restos nombrados.",
+   "fr": "Placée sur la face StegLearn comme une ligne de leçons. Les traductions et la vérification indépendante restent comme des restes nommés.",
+   "it": "Collocata sulla faccia StegLearn come una linea di lezioni. Le traduzioni e la verifica indipendente restano come resti nominati.",
+   "nl": "Op de StegLearn-voorkant geplaatst als een leslijn. Vertalingen en onafhankelijke verificatie blijven als benoemde restanten.",
+   "ja": "StegLearn の表面にレッスンの流れとして配置されました。翻訳と独立した検証は、名付けられた残りとして残ります。"
+  },
+  {
+   "en": "A StegLearn lesson line, from the StegVerse record",
+   "mr": "StegVerse record madhun, ek StegLearn Paath ol",
+   "es": "Una línea de lecciones de StegLearn, del registro de StegVerse",
+   "fr": "Une ligne de leçons StegLearn, tirée de l’enregistrement StegVerse",
+   "it": "Una linea di lezioni StegLearn, dal record di StegVerse",
+   "nl": "Een StegLearn-leslijn, uit het StegVerse-record",
+   "ja": "StegVerse のレコードから、StegLearn のレッスンの流れ"
+  }
+ ]
+}

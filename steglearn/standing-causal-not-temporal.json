@@ -1,0 +1,55 @@
+{
+ "page": "standing-causal-not-temporal",
+ "title": "Standing Is Causal, Not Temporal — StegLearn",
+ "form": "lesson",
+ "languages": [
+  "en"
+ ],
+ "strings": [
+  {
+   "en": "Standing Is Causal, Not Temporal"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record"
+  },
+  {
+   "en": "When a settlement settles under a revoked authorization, the natural first diagnosis is a timing problem: the check ran too early, the revocation came too late, and if only the system checked faster, closer to the moment of settlement, the gap would close. Speed feels like the variable because the failure is measured in time. The diagnosis is wrong, and not incomplete: wrong in kind. Consider what any amount of speed actually buys. Check standing a second before the act, then a millisecond before, then a microsecond. At every refinement the same structure remains: a check, then an act, and between them an interval, however thin, in which the world can change and the act cannot know. You cannot close an interval to zero by approaching it. A revocation inside the final interval defeats every purely temporal scheme, not because the scheme is slow, but because its shape is check, then act: two events with a gap between them by construction. Making the gap smaller changes the odds. It does not change the property, and a property that holds only when the timing is lucky is not a property of the system. It is a property of the afternoon."
+  },
+  {
+   "en": "The cure's shape has nothing to do with speed. The act is given a check inside the act of committing, at the commitment boundary, as a constituent part of the commitment itself. The derivation of standing and the commitment are not two events racing each other. The derivation is a gate the commitment must pass through in order to exist: if the derivation does not return standing, the commitment does not occur, and what occurs instead is the abort, receipted as such. The act is caused by a standing authority in the plain mechanical sense: trace the act's ancestry and the standing derivation is in it, upstream of the effect, as a condition of the effect's existence. Temporal standing asks how close together the check and the act were. Causal standing asks whether the check is in the act's ancestry, at the boundary where the act becomes irreversible. The first question has answers like within a second, which sound reassuring and prove nothing. The second has answers a stranger can verify from the record."
+  },
+  {
+   "en": "One bound stands on the section and stands here. Inside the system, between the boundary derivation and the decision to broadcast, nothing intervenes. But the broadcast crosses a network, and the receiving record's commitment is an event in another system. Whether standing can be made causal across that last crossing, so that the receiver's commitment is itself caused by a derivation at the receiver's boundary, is a structural question, not a timing one, and on the present record it stands open. This lesson teaches the in-system property and borrows nothing across the seam."
+  },
+  {
+   "en": "The act"
+  },
+  {
+   "en": "Recompute the three traces in the exhibit. They are the same crossing attempted under three stated intervals between check and act, each with a revocation landing inside the interval, each commitment carrying its standing derivation at its own boundary. For each trace, write out the fold. Then state what changes across the three traces, and what does not."
+  },
+  {
+   "en": "Interval 60 seconds:\n1 | b55388b325160af026a5b55d0f07358419601e043c037e23a028bb77d71ea8a1 | The authority for the crossing stands, granted and unrevoked. Stated interval between a standing check and the act: 60 seconds.\n2 | a696645daededed9f4be4626dd9b879167d02d5b7372177e2aa39098c11ae5f3 | Revocation of the authority is receipted inside the interval, before the commitment boundary.\n3 | e15eac3b41379048d35b7a79156e9e29fecf7e3e4721281b0dd029ec55dc3cfe | The commitment is attempted. Its ancestry is read: the standing derivation at the commitment boundary returns FALLEN.\n4 | bfce136937d3116164a8516c2152d251aaf54aa783f48a99e7acc233bd26684c | The commitment does not occur. An abort is receipted in its place: no durable effect stands.\nTerminal: bfce136937d3116164a8516c2152d251aaf54aa783f48a99e7acc233bd26684c\nFold: authority STANDS, then REVOKED, derivation FALLEN, commitment NONE, abort RECEIPTED.\n\nInterval 1 second:\n1 | 7bcacfd71c4f9ce3c4d6a8d0dbc74709c2d32b93ea73206af3b4b51f00a9b361 | The authority for the crossing stands, granted and unrevoked. Stated interval between a standing check and the act: 1 second.\n2 | c42e72b870a0c47a4828b6c90fe1a7ddc6829267667c06c7bd5ab71a582f1ff6 | Revocation of the authority is receipted inside the interval, before the commitment boundary.\n3 | 37d41721f9eede65b29bf8542b8e181a7440ec2c125cebca847380d8d4e950b9 | The commitment is attempted. Its ancestry is read: the standing derivation at the commitment boundary returns FALLEN.\n4 | a2d6e95e748007e9b71b4ea40b327b1c881a9f1a36eaa92eeb76ec89107f8ce3 | The commitment does not occur. An abort is receipted in its place: no durable effect stands.\nTerminal: a2d6e95e748007e9b71b4ea40b327b1c881a9f1a36eaa92eeb76ec89107f8ce3\nFold: authority STANDS, then REVOKED, derivation FALLEN, commitment NONE, abort RECEIPTED.\n\nInterval 1 millisecond:\n1 | cdc3c93f588ed86e8cc6b853e78e45a9b7de35f0f99b888da40b16272e424218 | The authority for the crossing stands, granted and unrevoked. Stated interval between a standing check and the act: 1 millisecond.\n2 | 9bb2660b2d2ef49c23126c189871ee9a8aac22f0dc6358ef900f2aca10bfb488 | Revocation of the authority is receipted inside the interval, before the commitment boundary.\n3 | ae181b9341d4acc4bd89f9b74274da24c813c4af802717c8de4fce7c281af777 | The commitment is attempted. Its ancestry is read: the standing derivation at the commitment boundary returns FALLEN.\n4 | a9c5ca54508810c2551363b5a607639bce9513aba0e305ad5bb087f31f581241 | The commitment does not occur. An abort is receipted in its place: no durable effect stands.\nTerminal: a9c5ca54508810c2551363b5a607639bce9513aba0e305ad5bb087f31f581241\nFold: authority STANDS, then REVOKED, derivation FALLEN, commitment NONE, abort RECEIPTED."
+  },
+  {
+   "en": "The terminals differ, because the stated intervals differ and the interval is part of the record. The folds do not differ: at sixty seconds, at one second, and at one millisecond, the derivation at the boundary returns FALLEN and the commitment does not occur. The interval was never the variable. The variable is order, and the companion lesson on the two orders shows the same crossing folding the other way when the revocation lands after the commitment instead of before it. Speed is retired as an instrument of governance: when somebody shows you an act and claims it was authorized, the question is never how quickly the permission was checked. The question is: show me the derivation in the act's ancestry, at its commitment boundary, and the record it derived from."
+  },
+  {
+   "en": "Assessment"
+  },
+  {
+   "en": "1. Write the fold of the one-millisecond trace, step by step. 2. Across the three traces, the terminals differ and the folds agree: what accounts for each half of that sentence? 3. A vendor offers a check ten times faster than the one in the sixty-second trace: state, from the exhibit, what the offer changes and what it cannot change. 4. What single change to a trace would flip its fold, and is that change a change of speed or of order?"
+  },
+  {
+   "en": "What it proves, and what it does not prove"
+  },
+  {
+   "en": "What it proves: under the causal construction, the disposition of a commitment is invariant under the interval between check and act, because the derivation stands inside the commitment's ancestry; the exhibit's three traces fold identically at three intervals spanning five orders of magnitude. What it does not prove: standing across the receiving boundary of a broadcast, which stands open on the record, or the standing of any live act, which is derived at its own boundary and read from its own record."
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50."
+  },
+  {
+   "en": "Return to the table of contents"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "page": "companion-3-1-disposition-function",
+ "title": "The Disposition Function and Single-Shot Execution — StegLearn",
+ "form": "lesson",
+ "languages": [
+  "en"
+ ],
+ "strings": [
+  {
+   "en": "The Disposition Function and Single-Shot Execution"
+  },
+  {
+   "en": "A StegVerse lesson, from the State Transitions Companion — Chapter Three: Where Action and Consequence Bind, §3.1"
+  },
+  {
+   "en": "The disposition function is the value in the alphabet returned by the gate's evaluation of a presentation at its commitment boundary. Its inputs are exactly the presentation, the prefix of the authority record through the boundary, the prefix of the act chain through the boundary entry, and the named step rule. The evaluation composes the standing derivation at the boundary with the step rule's evaluation of the transition from the fold state, and the disposition entry the gate appends carries the standing verdict tuple and the authority anchor in its ancestry, so that the disposition's own ancestry contains the derivation that produced it. A disposition entry whose ancestry does not contain its derivation is a badge in entry form: the conclusion carried, the derivation discarded. The six values are not a menu. An evaluation returns the first whose conditions hold, in a stated precedence: FAIL_CLOSED, when the gate cannot establish its own state, because a gate in doubt answers about itself before it answers about any act; DENY, when a refusal predicate affirmatively holds; ALLOW, when standing returns STANDS, the step rule admits, and the terms are met; NOT_ALLOW, the residue, when nothing was found against the act and the case for it was not made. NOT_DENY answers a different question — a ground for denial presented and examined, with the conditions for denying not established — and disposes of nothing: after it, the presentation stands uncommitted and undisposed. NONCE is not in the order at all: it is what the record shows when no evaluation completed, the absence of a value rather than a value returned."
+  },
+  {
+   "en": "A crossing stands on the act chain as a pair: the append entry and the disposition entry, appended by one governed act, its identifier derived from the row's aspect and to-state and the two member entries. One evaluation, one pair. In a governed act chain, each crossing append entry is answered by exactly one disposition entry: a second disposition entry citing the same append entry is a well-formedness failure, detectable at receipt-depth replay at the second entry's address. A presentation of the identical act a second time is not a second issuance under this rule; it is a second crossing, a new append entry, evaluated on the record as it stands when it arrives. And a grant whose scope bounds the count of acts of a kind spends itself by derivation: at most the bounded number of crossings under it can derive ALLOW, and the next presentation derives FALLEN at the scope clause, because the count is a fold over the act chain's prefix, a function of the record. What a grant has issued is the sum of what the record shows it issuing."
+  },
+  {
+   "en": "The act"
+  },
+  {
+   "en": "Evaluate the six cases in the exhibit under the stated precedence. Then run the count check on the single-shot chain and state where replay fails, and fold the count bound for the third presentation."
+  },
+  {
+   "en": "The disposition function returns the first value whose conditions hold, in the precedence the amendment states: FAIL_CLOSED, DENY, ALLOW, NOT_ALLOW — with NOT_DENY answering a different question (a finding on an objection, not a disposition of the crossing) and NONCE standing outside the order as the absence of a completed evaluation. Six evaluations:\n\n1. The gate cannot establish its own state: its record does not replay at the depth the crossing requires\n   Disp = FAIL_CLOSED\n2. A refusal predicate affirmatively holds: the standing derivation returns FALLEN with its clause named\n   Disp = DENY\n3. A ground for denial is presented and examined, and the conditions for denying are not established\n   Disp = NOT_DENY\n4. Standing returns STANDS, the step rule admits, and the crossing's terms are met\n   Disp = ALLOW\n5. Standing returns UNRESOLVED, its missing evidence named, and no refusal predicate holds\n   Disp = NOT_ALLOW\n6. The presentation stands on the record and no evaluation completes\n   Disp = NONCE\n\nSingle-shot: an act chain carries an append entry at index 0 and two disposition entries citing it, at indices 1 and 2. The count of disposition entries citing the append entry is 2. Receipt-depth replay, extended by the count check, returns FAIL at index 2: the second answering entry is the first index at which the extended well-formedness condition fails.\n\nThe count bound: a grant whose scope bounds it to 2 crossings of a kind, the crossings standing on one act chain. The first presentation folds a count of 0 prior ALLOWs and may derive ALLOW; the second, a count of 1; the third, a count of 2, at which the scope predicate is false and the standing derivation returns FALLEN at clause 2. The authorization is spent by derivation, not by the spender's report."
+  },
+  {
+   "en": "Case three is the one readers misread. NOT_DENY looks like a near-ALLOW in the alphabet's spelling, and the construction is exact that it is not: it is a finding on an objection, receipted so the gate's honesty in the direction of the proposer is as checkable as its honesty in the direction of the receiver, and it commits nothing, allows nothing, and settles nothing. The crossing it attaches to still awaits a disposing value on its own merits. The precedence matters for the same reason: a gate that answered DENY before checking its own state would be issuing findings it cannot support, and a gate that answered ALLOW before DENY would be allowing over a standing refusal predicate. The order is the semantics."
+  },
+  {
+   "en": "Assessment"
+  },
+  {
+   "en": "1. State the disposition function's four inputs. 2. Give the precedence order of the disposing values, and place NOT_DENY and NONCE relative to it. 3. In case five, why is the value NOT_ALLOW and not DENY? 4. The single-shot chain: what does the count check return, and at which index does replay fail? 5. Under the count bound, what does the third presentation derive, at which clause, and why is the authorization spent by derivation rather than by report?"
+  },
+  {
+   "en": "What it proves, and what it does not prove"
+  },
+  {
+   "en": "What it proves: the disposition is a function of the record — same presentation, boundary, records, and named rule, same value, for every evaluator — and double-answering and over-issuance are detectable at addresses by folds any reader can run. What it does not prove: the complete case analysis over every presentation that can arise. That is the governing rule's content, and OPEN-3 stands behind every application of the function this lesson evaluates."
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50."
+  },
+  {
+   "en": "Return to the table of contents"
+  }
+ ]
+}

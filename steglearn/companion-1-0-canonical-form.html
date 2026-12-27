@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Canonical Form and the Digest — StegLearn</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1a1a1a; --dim: #5a5a5a; --line: #c9c9c9; --bg: #ffffff; --card: #f4f4f2; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ececec; --dim: #a8a8a8; --line: #3d3d3d; --bg: #161616; --card: #202020; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px 48px; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 24px 0 6px; }
+  p { margin: 0 0 14px; }
+  .byline { color: var(--dim); font-size: 16px; margin-bottom: 18px; }
+  .note { color: var(--dim); font-size: 15px; }
+  .exhibit { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; white-space: pre-line; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Canonical Form and the Digest</h1>
+  <p class="byline">A StegVerse lesson, from the State Transitions Companion — Chapter One: The Replay Boundary, §1.0</p>
+  <p>Everything in the Companion rests on one function that turns objects into bytes, and one function that turns bytes into a short string that binds them. The first is the canonical form: serialize the object as JSON with object keys sorted, with the tight separators and no intervening whitespace, with the text encoded as UTF-8 and non-ASCII characters carried raw, with keys sorted by the Unicode code point order of their key strings, and with numbers serialized by the number rule of RFC 8785, under which every number has exactly one lexeme and 1.0 serializes as 1. The digest of an object is the SHA-256 of its canonical form, and a seal is a digest presented as binding a scope.</p>
+  <p>Each clause is part of the definition, not a detail of it. A specification that fixes key order but leaves the sort order open defines a family of functions, not one function: code-point order places U+FFFF before U+1F600, while UTF-16 code-unit order reverses them, and the two orders emit different bytes, and therefore different digests, for one object with both keys. A number without a lexeme rule is a family too: 0.0005, 5e-4, and 5.0e-4 are one value and three byte strings. An object that carries its own digest does so under the strip rule: the digest is computed over the object with its digest field removed, so the circularity a naive self-reference would create does not arise. And beneath all of it stands one imported assumption, named on the chapter's face: SHA-256 is collision resistant and second-preimage resistant. Every binding result in the set is conditional on it.</p>
+  <h2>The act</h2>
+  <p>Compute the canonical form and the digest of each object in the exhibit, clause by clause, and check the printed values. For Object D, apply the strip rule before digesting.</p>
+  <p class="exhibit">Object A: {"aspect": "RECEIPT", "cost": 0.0005, "unit": "USDC"}
+canon(A) = {"aspect":"RECEIPT","cost":0.0005,"unit":"USDC"}
+digest(A) = sha256(canon(A)) = 668c0360345887bf5475a017aeaa81ba396e93437967e4571a65371949fe6b99
+
+Object B carries two keys: U+FFFF and U+1F600.
+canon(B) = {"￿":"the key at U+FFFF","😀":"the key at U+1F600"}
+digest(B) = 4cf82dde86eb7353b6351ff7070ca742dab704b3d34c0aae3aa5e5bef4f63d3a
+(Code-point order places U+FFFF first. UTF-16 code-unit order, the default sort of a JavaScript surface, reverses them and emits different bytes.)
+
+Object C: {"count": 3, "reading": 1.0}
+canon(C) = {"count":3,"reading":1}
+digest(C) = 7335e661bdf023231488b75a02ce0e8acd48b3579003d0c2f879cce061faa6d7
+(The number 1.0 serializes as 1 under the RFC 8785 number rule: one value, one lexeme.)
+
+Object D carries its own digest field. Under the strip rule the digest is computed over D with the digest field removed:
+canon(D minus digest) = {"scope":"SEGMENT","version":2}
+digest(D) = 7af3209307c8b0669b549317c5a7543b92c98e055d3a17280b33a71fe4bbd3a2</p>
+  <p>Object B is the clause that amendment wrote into the definition. Under the pre-amendment text, which fixed sorting without fixing the sort's order, two honest implementations could digest Object B differently and each claim the definition. The amended definition names code-point order, and the exhibit's bytes follow it: the U+FFFF key stands first. Object C shows the same discipline at the number rule: the value 1.0 enters the digest as the lexeme 1, because the rule leaves it no other form. A digest is only as definite as the serialization beneath it, and the exhibit is four small demonstrations that the serialization here is definite.</p>
+  <h2>Assessment</h2>
+  <p>1. Write out canon(A) from the object alone, then state digest(A). 2. In canon(B), which key stands first, and which clause of the definition puts it there? What order would a UTF-16 code-unit sort have produced? 3. What lexeme does the value 1.0 carry in canon(C), and under which rule? 4. State the strip rule and apply it: over exactly what bytes is digest(D) computed?</p>
+  <h2>What it proves, and what it does not prove</h2>
+  <p>What it proves: the canonical form is a single function, checkable byte by byte, and the digest binds an object exactly to the extent that the function beneath it is one function and the hash assumption holds. What it does not prove: that SHA-256 is collision resistant. That is Assumption 1.0.3, imported from cryptography, named here because every binding result below is conditional on it (OPEN-1).</p>
+  <p>Learning is open. Validation is the gated act, at the ratified $0.50.</p>
+  <p class="note"><a href="/">Return to the table of contents</a></p>
+</main>
+<script src="/i18n.js?v=5"></script>
+</body>
+</html>

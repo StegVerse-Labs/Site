@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Entry a Stranger Cannot Identify — StegLearn</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1a1a1a; --dim: #5a5a5a; --line: #c9c9c9; --bg: #ffffff; --card: #f4f4f2; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ececec; --dim: #a8a8a8; --line: #3d3d3d; --bg: #161616; --card: #202020; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px 48px; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 24px 0 6px; }
+  p { margin: 0 0 14px; }
+  .byline { color: var(--dim); font-size: 16px; margin-bottom: 18px; }
+  .note { color: var(--dim); font-size: 15px; }
+  .exhibit { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; white-space: pre-line; overflow-wrap: anywhere; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>The Entry a Stranger Cannot Identify</h1>
+  <p class="byline">A StegLearn lesson, from the Failure Series: Detection and Remediation — F-30. The specimens are the searchability cures: anchor chain entries 33–64, and the 198 RECORD_SEARCHABILITY_CURE entries on the 8374 endpoint chain, on the public record.</p>
+  <p>An anchor entry binds something into a chain: a document, a chain head, an act. It carries the digest of what it binds, so any later reader can recompute and compare. But a digest alone does not say what it is the digest of. The detail standard — the standard Zhoran 'Kel's examination questions set for this record — is that an entry must carry enough detail for a reader who was not there to identify what it binds: what the bound thing is, whose act the entry records, and where the referent stands so it can be checked. An entry that fails the standard still binds. It just cannot be read.</p>
+  <p>The specimen: the anchor chain's early entries, sequences 1 to 32, were written below that standard — a digest and a few words each. The chain replayed to MATCH; every link recomputed. But a stranger reading the early entries could not say what most of them bound, whose acts they were, or where to check them. Nothing in replay could find this failure, because replay verifies that entries follow from each other, not that they can be read. The failure was found the way it had to be: by an examiner asking the entries what they bound, and the entries not answering.</p>
+  <h2>Detection</h2>
+  <p>The detection is the stranger test, and it is a reader's act: take the entry alone, with no other context, and answer three questions from its text — what does it bind, whose act is it, and where does the referent stand to be checked? Each question the entry cannot answer is a defect, named by the question it fails. It costs nothing, it needs no one's permission, and it runs over the record as filed. Run over the early anchor entries, it fails them in batches: the digest is present and correct, and the identification is absent. A record can be internally perfect and still be a record no stranger can read.</p>
+  <h2>The act</h2>
+  <p>Play the stranger. For each miniature entry in the exhibit — both are constructed for this lesson, and their digests are shown shortened — answer the three questions from the entry's text alone: what does it bind, whose act is it, where does the referent stand? Then check your answers against the printed results.</p>
+  <p class="exhibit">Miniature A — an entry below the standard:
+digest: 3f9a…c41d
+label: weld placed
+
+Miniature B — an entry at the standard:
+digest: 3f9a…c41d
+binds: the genesis record of the example chain
+recorded by: the example lane's writer, at the chain's opening
+referent: the genesis record stands as entry 1 of the example chain; recompute it by replay from the chain's published texts
+governing rule: the example writer rule, version 1
+
+Printed results: A — FAIL on all three questions. The label says a weld was placed, but not what was welded: the digest could be the digest of anything, and the entry does not say. It does not say whose act it was. It does not say where the welded thing stands to be checked. B — PASS on all three: it names the bound thing, names the writer whose act it records, and names where the referent stands and how to recompute it. Both entries carry the same digest. The difference is not the binding; it is the reading.</p>
+  <p>Miniature A is the quieter lesson. Its digest is not wrong, and a chain carrying it would replay to MATCH. Every cryptographic check passes over an entry a stranger cannot identify, because the checks test linkage, and identification is a different predicate. The two miniatures carry the same digest on purpose: the failure was never in the hash.</p>
+  <h2>Remediation</h2>
+  <p>The remediation is a cure program, RECORD-SEARCHABILITY-CURES-001, and it is additive. The filed entries were never edited. On the anchor chain, entries 33 to 64 — thirty-two cure entries, one for each early entry from sequence 1 to 32 — name the entry they cure and supply the detail it lacked: what it binds, whose act it is, where the referent stands. On the 8374 endpoint chain, 198 RECORD_SEARCHABILITY_CURE entries did the same work there. What a reader reads now is the fold: the original as filed, and its cure beside it. The originals stand because the record of what the entries looked like when they failed is itself evidence — an edited original would cure the reading and destroy the proof that the cure was needed.</p>
+  <h2>Assessment</h2>
+  <p>1. State the three questions of the stranger test. 2. Why did replay return MATCH over entries a stranger cannot identify? 3. In the exhibit, which of the three questions does miniature A come closest to answering, and why does it still fail that question? 4. What does a cure entry add, and why is the original entry left standing?</p>
+  <h2>What it proves, and what it does not prove</h2>
+  <p>What it proves: identification is testable by any reader at no cost — the entry either answers the three questions from its own text or it does not — and a deficient entry can be brought to the standard without editing history, by a cure entry that stands beside it. What it does not prove: that the detail a cure supplies is true. A cure entry's claims are themselves claims; they name referents so the reader can go and check them, which is the act the standard exists to make possible. Identification tells the reader where to check. It is not the check.</p>
+  <p>Learning is open. Validation is the gated act, at the ratified $0.50.</p>
+  <p class="note"><a href="/">Return to the table of contents</a></p>
+</main>
+<script src="/i18n.js?v=5"></script>
+</body>
+</html>

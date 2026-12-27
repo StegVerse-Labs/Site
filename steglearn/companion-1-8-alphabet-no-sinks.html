@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Alphabet Has No Sinks — StegLearn</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1a1a1a; --dim: #5a5a5a; --line: #c9c9c9; --bg: #ffffff; --card: #f4f4f2; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ececec; --dim: #a8a8a8; --line: #3d3d3d; --bg: #161616; --card: #202020; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px 48px; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 24px 0 6px; }
+  p { margin: 0 0 14px; }
+  .byline { color: var(--dim); font-size: 16px; margin-bottom: 18px; }
+  .note { color: var(--dim); font-size: 15px; }
+  .exhibit { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; white-space: pre-line; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>The Alphabet Has No Sinks</h1>
+  <p class="byline">A StegVerse lesson, from the State Transitions Companion — Chapter One: The Replay Boundary, §1.8</p>
+  <p>The disposition alphabet has no sinks: for every disposition, the consequence of that disposition is itself a candidate next transition. An ALLOW's consequence crosses onward. A DENY's predicate is a specification a later proposal can meet or a build can cure. FAIL_CLOSED holds its evidence for the crossing that reopens it. NONCE records that nothing crossed, which is itself a state a later transition reads. The transition graph therefore has no terminal node, and two consequences follow for the mathematics of the fold.</p>
+  <p>First, finished-ness is not a fold value. No evaluation of a chain's state, over any chain, yields 'the system is finished', because no disposition terminates the graph. A claim of finished-ness asserted as a state is therefore not derivable; it is a claim about the record, graded as a claim, and a defective record of the same class as a recorded field that disagrees with its recomputation: named, never silently trusted, never silently corrected in place. Second, quiescence is relative to a horizon. The system can be quiescent, but only as a derived property of a chain, a vicinity, and a horizon, evaluated by folding: no standing proposal within the vicinity inside that horizon. Rest is a property of neighborhood density relative to a horizon, not of a state. As density increases, vicinities fill and rest horizons shorten.</p>
+  <h2>The act</h2>
+  <p>Read the exhibit's chain and, for each disposition it spends, name the candidate next transition the alphabet provides. Then evaluate the quiescence predicate over the stated vicinity and horizon from the fold, and state what single append would change its value.</p>
+  <p class="exhibit">For every disposition, a candidate next transition stands (the alphabet has no sinks):
+ALLOW: the consequence crosses onward: the credited state is the premise of the next transition
+DENY: the predicate is a specification: a later proposal can meet it, or a build can cure it
+NOT_ALLOW: the named missing evidence is a list: a fuller record can supply it
+NOT_DENY: the examination stands on the record: the crossing proceeds only on a separate ALLOW
+NONCE: nothing crossed, and that is a state: a later transition reads the unanswered question
+FAIL_CLOSED: the evidence is held: the crossing that reopens it cites the failed one
+
+A chain that spends the alphabet:
+seq 0 | prev null | hash cd063a15b9bbc1685887787897e8a2d727e64e548f5a3509416ef97b9dc19a41 | {"aspect":"OPEN","body":"the form is brought into being","cost":0,"from":null,"to":"OPEN"} | ALLOW
+seq 1 | prev cd063a15b9bbc1685887787897e8a2d727e64e548f5a3509416ef97b9dc19a41 | hash 79fecf927a962b1843727096de6af3bb296ec2f7a3963e52ea88c1f493cd3b9e | {"aspect":"MOVE","body":"a crossing priced above its authority is refused","cost":50,"from":"OPEN","to":"OPEN"} | DENY
+seq 2 | prev 79fecf927a962b1843727096de6af3bb296ec2f7a3963e52ea88c1f493cd3b9e | hash 4c81f6d32576143433f59b74a53a34725eb46bd91e279f1f890e4760530b5579 | {"aspect":"MOVE","body":"the same crossing posed again; no evaluation completes","cost":50,"from":"OPEN","to":"OPEN"} | NONCE
+seq 3 | prev 4c81f6d32576143433f59b74a53a34725eb46bd91e279f1f890e4760530b5579 | hash fda568fa3e9217fa279f6584c1e72a9654c5aa09a96b3da531e152d535486682 | {"aspect":"MOVE","body":"the crossing posed a third time; the gate cannot establish its own state","cost":50,"from":"OPEN","to":"OPEN"} | FAIL_CLOSED
+seq 4 | prev fda568fa3e9217fa279f6584c1e72a9654c5aa09a96b3da531e152d535486682 | hash 5f8757f34e85177f9c8d0e2a55d1a05042ae09dee19828ab0bbfa8f027739a95 | {"aspect":"CURE","body":"the refusal predicate is cured by a build, citing the refused crossing","cost":0,"from":"OPEN","to":"OPEN"} | ALLOW
+seq 5 | prev 5f8757f34e85177f9c8d0e2a55d1a05042ae09dee19828ab0bbfa8f027739a95 | hash 921d3b49eeda36ac8c590bd5190702f2525b77ddcfd173fb82877c1bdd1a5667 | {"aspect":"MOVE","body":"the crossing, its predicate cured, crosses","cost":40,"from":"OPEN","to":"MOVED"} | ALLOW
+
+Quiescence, relative to a horizon: Q(C, V, H) folds the record for proposals standing unanswered within the named vicinity and horizon. Over the vicinity of this chain and the horizon of its six entries, the count of standing unanswered proposals is 0: the chain is quiescent relative to that horizon. The count is a fold output, not a declaration: append one unanswered proposal and the same fold returns 1.</p>
+  <p>The chain in the exhibit is a small economy of refusals: a DENY whose predicate is then cured, a NONCE that stands in the record as an unanswered question at its price, a FAIL_CLOSED whose evidence is held for the crossing that reopens the question. None of the three is an end of anything; each is a premise the next transition reads. That is the constraint the clause places on the fold: the fold accumulates, and nothing it accumulates is an end. A component that announced 'finished' over this chain would be reporting a value the fold cannot return, and the announcement would grade as a claim until folded — and the fold would never arrive at it.</p>
+  <h2>Assessment</h2>
+  <p>1. State the no-sinks clause, and give the successor the alphabet provides for DENY and for FAIL_CLOSED. 2. Can any fold of any chain return 'the system is finished'? Why not? 3. State the three parameters of the quiescence predicate and the exhibit's value for it. 4. A surface announces that the system is at rest. What grade does the announcement carry, and what would derive rest instead?</p>
+  <h2>What it proves, and what it does not prove</h2>
+  <p>What it proves: the disposition graph has no terminal node, so finished-ness is underivable as a state, and rest is a fold over a named vicinity and horizon, never a declaration. What it does not prove: the full theory of the alphabet and the crossings that issue its values — that is Chapter Three's — or the standing of the language generation whose clause this is, which stands as a working draft and is recorded as OPEN-7.</p>
+  <p>Learning is open. Validation is the gated act, at the ratified $0.50.</p>
+  <p class="note"><a href="/">Return to the table of contents</a></p>
+</main>
+<script src="/i18n.js?v=5"></script>
+</body>
+</html>

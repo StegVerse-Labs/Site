@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Field the Builder Dropped — StegLearn</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1a1a1a; --dim: #5a5a5a; --line: #c9c9c9; --bg: #ffffff; --card: #f4f4f2; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ececec; --dim: #a8a8a8; --line: #3d3d3d; --bg: #161616; --card: #202020; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px 48px; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 24px 0 6px; }
+  p { margin: 0 0 14px; }
+  .byline { color: var(--dim); font-size: 16px; margin-bottom: 18px; }
+  .note { color: var(--dim); font-size: 15px; }
+  .exhibit { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; white-space: pre-line; overflow-wrap: anywhere; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>The Field the Builder Dropped</h1>
+  <p class="byline">A StegLearn lesson, from the Failure Series: Detection and Remediation — F-33. The specimen is anchor chain entries 324 and 325, on the public record.</p>
+  <p>A segment close is the entry that seals a span of a chain. It carries a required set of fields: the segment it seals, the span it covers, the segment's head, and manifest_sha256, the SHA-256 of the segment's manifest, the document that lists what the segment contains. The manifest hash is the field a reader checks the segment against: hash the manifest yourself and compare. Before a field can be checked for form, it must be there. A close missing a required field has not made a malformed promise; in the place where the promise belongs, it has made no promise at all.</p>
+  <p>The specimen: the unified close at anchor chain 324 was issued without its segment manifest field at all. The payload builder that assembled the close dropped manifest_sha256, and the close went out carrying the segment, the span, and the head — and nothing a reader could check the segment against. Every field present was well-formed; there was nothing malformed to catch. The binding had to be supplied by the following entry: anchor chain 325, "PQ MANIFEST BINDING (correction of the AC 324 twin close)", which binds the ethereum rail v2 successor manifest, whose hash the DCAC twin carried. The close at 324 was never edited. It stands as issued, and the record carries its binding beside it, one entry later.</p>
+  <h2>Detection</h2>
+  <p>The detection is a completeness check, and it is a reader's act: name the required set, then ask of each member, is it here? It must run before the form check of the F-02 lesson, and the order is the lesson. A form check examines the fields that arrived; run over the close at 324, it finds every present field well-formed and condemns nothing, because the field it most needs to examine never arrived. Completeness is the prior predicate: presence first, form second. A record can pass every form check ever written and still lack the one field that makes it checkable.</p>
+  <h2>The act</h2>
+  <p>Run both checks over the two closes in the exhibit, in order — completeness first, then form — and name the verdict of each check for each close: PASS, or FAIL with the field named. Then check your verdicts against the printed results.</p>
+  <p class="exhibit">Close A — a miniature segment close, complete:
+segment_id: rail-ethereum
+span: 1-5
+head_sha256: e37f676bd7f079e9137e41b93aade90a588bad620ed8adf88b4c4c1902da9a60
+manifest_sha256: 54f91bb0234d347616ca8baf7b954e8fa14062719def27345bc64a39a712d17b
+
+Close B — the same close, as the builder dropped it:
+segment_id: rail-ethereum
+span: 1-5
+head_sha256: e37f676bd7f079e9137e41b93aade90a588bad620ed8adf88b4c4c1902da9a60
+
+Printed results: Close A — completeness PASS (all four required fields present); form PASS (both hash fields are 64 lowercase hex characters). Close B — completeness FAIL (manifest_sha256 absent: three of the four required fields present); form PASS over every field present (the segment, the span, and the head are each well-formed — the form check has no manifest field to examine, and condemns nothing). Only the completeness check condemns Close B.</p>
+  <p>Close B is the quieter lesson. Nothing in it is wrong: every value it carries is the right value, in the right form. It is still not a close a reader can use, because the field the whole entry exists to carry is not in it. A malformed field announces itself to anyone who looks; an absent field is visible only to a reader who knows what should be standing there. That is why the required set must be named before it can be checked.</p>
+  <h2>Remediation</h2>
+  <p>The remediation stands in two halves, and both are on the record. The filed close is never edited: the following entry (anchor chain 325) supplies the binding the close lacks — the ethereum rail v2 successor manifest, whose hash the DCAC twin carried — and names the close it corrects. And the writer now refuses: a close missing any required field is not issued, and the refusal itself is receipted on the chain, so the record shows both the attempts and their dispositions. Detection by readers found the specimen; the writer's schema guard is what keeps the next one from being filed.</p>
+  <h2>Assessment</h2>
+  <p>1. Name the four required fields of a segment close, as the exhibit states them. 2. Why does the form check pass every field of Close B? 3. Why must the completeness check run before the form check — what does each one examine? 4. The remediation has two halves: what does each half do, and why is the filed close itself left standing?</p>
+  <h2>What it proves, and what it does not prove</h2>
+  <p>What it proves: completeness is checkable by any reader at no cost — the required set is finite, named, and presence is decidable at a glance — and a writer can be made to refuse an incomplete close, with the refusal on the record. What it does not prove: that a complete close is a true close. A close can carry every required field, each one well-formed, and still bind the wrong manifest; presence and form are necessary, never sufficient — the binding is proved by hashing the manifest and comparing, which is the act the close exists to invite.</p>
+  <p>Learning is open. Validation is the gated act, at the ratified $0.50.</p>
+  <p class="note"><a href="/">Return to the table of contents</a></p>
+</main>
+<script src="/i18n.js?v=5"></script>
+</body>
+</html>

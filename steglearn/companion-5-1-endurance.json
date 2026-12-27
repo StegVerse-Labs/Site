@@ -1,0 +1,52 @@
+{
+ "page": "companion-5-1-endurance",
+ "title": "Endurance: The Absence Test — StegLearn",
+ "form": "lesson",
+ "languages": [
+  "en"
+ ],
+ "strings": [
+  {
+   "en": "Endurance: The Absence Test"
+  },
+  {
+   "en": "A StegVerse lesson, from the State Transitions Companion — Chapter Five: OP ID (OPID) = Ownership Proof — Independently Derivable, §5.1"
+  },
+  {
+   "en": "An act endures if its state is derivable from its record alone, with its author absent. The absence test is the operational form: remove the author — the person, the session, the presenting system — and fold the record. If the states, the verdicts, and the anchors recompute identically, the act endures; what is lost when the author goes is exactly what the record never held. The test has depths, and they are the replay depths of the first chapter wearing a new question: at head depth it establishes that the head is as claimed, the cheap form, sufficient for liveness; at receipt depth it establishes the states themselves, the form a determination spends. An endurance claim must name its depth, as every claim in this set names its grade. The eight imperatives of the reader set's general form are this chapter's inheritance, and they are imperatives of construction, not of hope: receipt the act; derive, do not store; let refusal be an outcome; let standing be causal; let payment follow the destination act; let the record answer in grades; let absence be named; and let the fold, not the presenter, carry the state."
+  },
+  {
+   "en": "Endurance is the property the whole construction was quietly for. A receipted pair is two records that answer for each other when either party is gone. Causal standing is a verdict a stranger can recompute without interviewing the grantor. The table's restriction is what lets the evidence survive the platform. The chamber's folds are what let a question outlive the session that asked it. None of these is a feature added to the acts; each is the act's own derivation, read under the absence condition. What does not endure is equally derivable: an act whose state stands in a presenter's store, a verdict whose grounds stand in a session's memory, a balance whose fold no one can perform — each fails the test at a named place, and the failure is the same shape in every case: something the act needed was never receipted, and the author's presence was covering for it."
+  },
+  {
+   "en": "The act"
+  },
+  {
+   "en": "Perform the absence test in the exhibit: fold the chain, then fold it again from the record alone, and compare every component. State the depth the exhibit performs, and what the head-depth form would and would not have established."
+  },
+  {
+   "en": "A chain of four entries, folded twice: once in the ordinary way, and once under the absence condition — the computation performed from the record alone, with the act's author removed from the room, the session ended, the presenting system gone.\n\nseq 0 | prev null | hash 982f170f7ad001dc677a797805c001d744e3164be94dbc5fab83fce1fbd3942c | {\"aspect\":\"GRANT\",\"body\":\"scope: MOVE at most 50\",\"cost\":0,\"from\":\"root\",\"to\":\"Office A\"} | ALLOW\nseq 1 | prev 982f170f7ad001dc677a797805c001d744e3164be94dbc5fab83fce1fbd3942c | hash 58b3372ad19b50f778ac2ceb903208fee018690a3851f74b16cfcd8285c3ecef | {\"aspect\":\"MOVE\",\"body\":\"the act\",\"cost\":40,\"from\":\"Office A\",\"to\":\"Holder B\"} | ALLOW\nseq 2 | prev 58b3372ad19b50f778ac2ceb903208fee018690a3851f74b16cfcd8285c3ecef | hash 72b2f5b8e1b8678276a300123b3b8178e2752a0bfabe6ce354f41a21ee8a76ae | {\"aspect\":\"RECEIPT\",\"body\":\"completion\",\"cost\":0,\"from\":\"Holder B\",\"to\":\"Office A\"} | ALLOW\nseq 3 | prev 72b2f5b8e1b8678276a300123b3b8178e2752a0bfabe6ce354f41a21ee8a76ae | hash 0e957d98cb0e612469086f3bf921f0b384a2d205119e088106f6bf2bf6b3c6e6 | {\"aspect\":\"CLOSE\",\"body\":\"the grant closes, its issuance standing\",\"cost\":0,\"from\":\"Office A\",\"to\":\"root\"} | ALLOW\n\nFold with the author present: {\"dispositions\":[\"ALLOW\",\"ALLOW\",\"ALLOW\",\"ALLOW\"],\"entries\":4,\"terminal\":\"0e957d98cb0e612469086f3bf921f0b384a2d205119e088106f6bf2bf6b3c6e6\"}\nFold from the record alone: {\"dispositions\":[\"ALLOW\",\"ALLOW\",\"ALLOW\",\"ALLOW\"],\"entries\":4,\"terminal\":\"0e957d98cb0e612469086f3bf921f0b384a2d205119e088106f6bf2bf6b3c6e6\"}\nThe two folds agree on every component: True. The states, the verdicts, and the terminal anchor are identical, because the fold's inputs are the entries and the rule, and neither names the author's presence.\n\nThe grades of the test: at head depth, the fold establishes that the head is as claimed — the cheap form, sufficient for liveness. At receipt depth, the fold establishes the states themselves — the form a determination spends. The exhibit performs the receipt-depth form: every entry was re-read, not only the head."
+  },
+  {
+   "en": "The test's severity is its kindness. Run while the author is present, it costs a fold. Run for the first time after the author is gone, it costs whatever the record never held, discovered at the moment it can no longer be receipted. The construction's discipline — receipt at the act, derive at the query, name the absence in the answer — is the test applied continuously, at the only time it is cheap. The reader set's framing stands behind the mathematics without entering it: the layer will exist bound or unbound, and endurance is the property that decides whether what a person built into it is still theirs, and still checkable, when they are not in the room."
+  },
+  {
+   "en": "Assessment"
+  },
+  {
+   "en": "1. State the absence test, and what its passing establishes. 2. The exhibit's two folds: on which components must they agree, and do they? 3. Name the two depths of the test and what each establishes. 4. An act's state stands in its presenter's store and nowhere else. Where does it fail the test, and what was covering for the gap?"
+  },
+  {
+   "en": "What it proves, and what it does not prove"
+  },
+  {
+   "en": "What it proves: endurance is decidable per act, at a named depth, by a fold any reader performs — the record either carries the act without its author or it does not, and the test says which. What it does not prove: that the test, run over these teaching entries, has been run over any deployed system's whole record. Generality of the absence test over a named system is a determination (OPEN-18), discharged act by act and surface by surface, never by the definition."
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50."
+  },
+  {
+   "en": "Return to the table of contents"
+  }
+ ]
+}

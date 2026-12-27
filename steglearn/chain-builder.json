@@ -1,0 +1,259 @@
+{
+ "page": "chain-builder",
+ "title": "Chain Builder — StegLearn Lesson 2",
+ "form": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "Everything is computed on this device. Nothing is uploaded.",
+   "mr": "Sagla ganana yach device var hote. Kahich upload hot nahi.",
+   "es": "Todo se calcula en este dispositivo. No se sube nada.",
+   "fr": "Tout est calculé sur cet appareil. Rien n’est envoyé.",
+   "it": "Tutto viene calcolato su questo dispositivo. Non viene caricato niente.",
+   "nl": "Alles wordt op dit apparaat berekend. Er wordt niets geüpload.",
+   "ja": "すべてこの端末で計算されます。何もアップロードされません。"
+  },
+  {
+   "en": "Each entry’s hash is the SHA-256 of the previous hash, a new line, and the entry’s text. The chain starts from a first link of 64 zeros.",
+   "mr": "Pratyek entry cha hash mhanje aadhicha hash, ek navin ol, ani entry cha text yancha SHA-256. Saakhli 64 shunya asalelya pahilya hash pasun suru hote.",
+   "es": "El hash de cada entrada es el SHA-256 del hash anterior, una línea nueva y el texto de la entrada. La cadena empieza con un primer eslabón de 64 ceros.",
+   "fr": "Le hash de chaque entrée est le SHA-256 du hash précédent, d’une nouvelle ligne et du texte de l’entrée. La chaîne commence par un premier maillon de 64 zéros.",
+   "it": "L’hash di ogni voce è lo SHA-256 dell’hash precedente, di una nuova riga e del testo della voce. La catena parte da un primo anello di 64 zeri.",
+   "nl": "De hash van elke invoer is de SHA-256 van de vorige hash, een nieuwe regel en de tekst van de invoer. De keten begint met een eerste schakel van 64 nullen.",
+   "ja": "各エントリのハッシュは、前のハッシュ、改行、そのエントリのテキストを合わせたものの SHA-256 です。チェーンは 64 個の 0 からなる最初のリンクから始まります。"
+  },
+  {
+   "en": "New entry",
+   "mr": "Navin entry",
+   "es": "Nueva entrada",
+   "fr": "Nouvelle entrée",
+   "it": "Nuova voce",
+   "nl": "Nieuwe invoer",
+   "ja": "新しいエントリ"
+  },
+  {
+   "en": "Type the text of the next entry",
+   "mr": "Pudhchya entry cha text type kara",
+   "es": "Escribe el texto de la siguiente entrada",
+   "fr": "Tape le texte de l’entrée suivante",
+   "it": "Scrivi il testo della voce successiva",
+   "nl": "Typ de tekst van de volgende invoer",
+   "ja": "次のエントリのテキストを入力してください"
+  },
+  {
+   "en": "Add entry",
+   "mr": "Entry joda",
+   "es": "Añadir entrada",
+   "fr": "Ajouter l’entrée",
+   "it": "Aggiungi voce",
+   "nl": "Invoer toevoegen",
+   "ja": "エントリを追加"
+  },
+  {
+   "en": "Start with example entries",
+   "mr": "Udaharan entry pasun suruvat kara",
+   "es": "Empezar con las entradas de ejemplo",
+   "fr": "Commencer avec les entrées d’exemple",
+   "it": "Inizia con le voci di esempio",
+   "nl": "Begin met de voorbeeldinvoer",
+   "ja": "例のエントリで始める"
+  },
+  {
+   "en": "Clear all",
+   "mr": "Sagla saaf kara",
+   "es": "Borrar todo",
+   "fr": "Tout effacer",
+   "it": "Cancella tutto",
+   "nl": "Alles wissen",
+   "ja": "すべて消す"
+  },
+  {
+   "en": "The chain",
+   "mr": "Saakhli",
+   "es": "La cadena",
+   "fr": "La chaîne",
+   "it": "La catena",
+   "nl": "De keten",
+   "ja": "チェーン"
+  },
+  {
+   "en": "No entries yet. Add one above, or start with the examples.",
+   "mr": "Ajun ekhi entry nahi. Var ek entry joda, kinva udaharananpasun suruvat kara.",
+   "es": "Todavía no hay entradas. Añade una arriba o empieza con los ejemplos.",
+   "fr": "Aucune entrée pour le moment. Ajoutes-en une ci-dessus, ou commence avec les exemples.",
+   "it": "Ancora nessuna voce. Aggiungine una sopra, oppure inizia con gli esempi.",
+   "nl": "Nog geen invoer. Voeg er hierboven een toe, of begin met de voorbeelden.",
+   "ja": "まだエントリがありません。上で1つ追加するか、例から始めてください。"
+  },
+  {
+   "en": "Verify chain",
+   "mr": "Saakhli tapasa",
+   "es": "Verificar la cadena",
+   "fr": "Vérifier la chaîne",
+   "it": "Verifica la catena",
+   "nl": "Keten controleren",
+   "ja": "チェーンを検証"
+  },
+  {
+   "en": "Rebuild hashes from the texts as they now stand",
+   "mr": "Text aata jase aahet tyavarun hash punha banva",
+   "es": "Reconstruir los hashes a partir de los textos tal como están ahora",
+   "fr": "Reconstruire les hashs à partir des textes tels qu’ils sont maintenant",
+   "it": "Ricostruisci gli hash dai testi così come sono ora",
+   "nl": "Hashes opnieuw opbouwen uit de teksten zoals ze nu zijn",
+   "ja": "今のテキストの状態からハッシュを作り直す"
+  },
+  {
+   "en": "The exercise",
+   "mr": "Sarav",
+   "es": "El ejercicio",
+   "fr": "L’exercice",
+   "it": "L’esercizio",
+   "nl": "De oefening",
+   "ja": "演習"
+  },
+  {
+   "en": "Build a chain of at least five entries (or start with the examples). Verify it. Note the last hash: that is the chain’s terminal hash.",
+   "mr": "Kamit kami paach entry chi saakhli banva (kinva udaharananpasun suruvat kara). Ti tapasa. Shevatcha hash lihoon theva: toch saakhli cha terminal hash aahe.",
+   "es": "Construye una cadena de al menos cinco entradas (o empieza con los ejemplos). Verifícala. Apunta el último hash: ese es el hash terminal de la cadena.",
+   "fr": "Construis une chaîne d’au moins cinq entrées (ou commence avec les exemples). Vérifie-la. Note le dernier hash : c’est le hash terminal de la chaîne.",
+   "it": "Costruisci una catena di almeno cinque voci (oppure inizia con gli esempi). Verificala. Segnati l’ultimo hash: è l’hash terminale della catena.",
+   "nl": "Bouw een keten van minstens vijf invoeren (of begin met de voorbeelden). Controleer hem. Noteer de laatste hash: dat is de eindhash van de keten.",
+   "ja": "少なくとも5つのエントリのチェーンを作ってください（または例から始めてください）。検証して、最後のハッシュを控えてください。それがチェーンのターミナルハッシュです。"
+  },
+  {
+   "en": "Change exactly one character in Entry 2. Do not rebuild. Verify again.",
+   "mr": "Entry 2 madhe fakt ek akshar badla. Punha banvu naka. Parat tapasa.",
+   "es": "Cambia exactamente un carácter en la Entrada 2. No reconstruyas. Verifica otra vez.",
+   "fr": "Change exactement un caractère dans l’Entrée 2. Ne reconstruis pas. Vérifie à nouveau.",
+   "it": "Cambia esattamente un carattere nella Voce 2. Non ricostruire. Verifica di nuovo.",
+   "nl": "Verander precies één teken in Invoer 2. Bouw niet opnieuw op. Controleer opnieuw.",
+   "ja": "エントリ2の文字をちょうど1文字だけ変えてください。作り直さないで、もう一度検証してください。"
+  },
+  {
+   "en": "Read where it breaks. That position is the lesson: the chain does not just say something changed, it says where.",
+   "mr": "Kuthe tutate te vacha. Tech sthan mhanje dhada: saakhli fakt kahitari badalla hech sangate asa nahi, ti kuthe badalla tehi sangate.",
+   "es": "Fíjate en dónde se rompe. Esa posición es la lección: la cadena no solo dice que algo cambió, dice dónde.",
+   "fr": "Regarde où elle se brise. Cette position est la leçon : la chaîne ne dit pas seulement que quelque chose a changé, elle dit où.",
+   "it": "Guarda dove si rompe. Quella posizione è la lezione: la catena non dice solo che qualcosa è cambiato, dice dove.",
+   "nl": "Kijk waar hij breekt. Die plek is de les: de keten zegt niet alleen dat er iets veranderd is, hij zegt ook waar.",
+   "ja": "どこで切れるかを読んでください。その位置こそが教訓です。チェーンは「何かが変わった」だけでなく、「どこが変わったか」まで教えてくれます。"
+  },
+  {
+   "en": "Two questions to answer in your own words:",
+   "mr": "Don prashna, tumchya swatachya shabdat uttare dya:",
+   "es": "Dos preguntas para responder con tus propias palabras:",
+   "fr": "Deux questions auxquelles répondre avec tes propres mots :",
+   "it": "Due domande a cui rispondere con parole tue:",
+   "nl": "Twee vragen om in je eigen woorden te beantwoorden:",
+   "ja": "自分の言葉で答える2つの質問："
+  },
+  {
+   "en": "What does a verifying chain prove?",
+   "mr": "Tapasun yogya tharnari saakhli kay siddha karte?",
+   "es": "¿Qué demuestra una cadena que verifica?",
+   "fr": "Que prouve une chaîne qui vérifie ?",
+   "it": "Che cosa dimostra una catena che verifica?",
+   "nl": "Wat bewijst een keten die de controle doorstaat?",
+   "ja": "検証が通るチェーンは何を証明しますか？"
+  },
+  {
+   "en": "What does a verifying chain NOT prove?",
+   "mr": "Tapasun yogya tharnari saakhli kay siddha karat NAHI?",
+   "es": "¿Qué NO demuestra una cadena que verifica?",
+   "fr": "Que ne prouve PAS une chaîne qui vérifie ?",
+   "it": "Che cosa NON dimostra una catena che verifica?",
+   "nl": "Wat bewijst een keten die de controle doorstaat NIET?",
+   "ja": "検証が通るチェーンは何を証明しませんか？"
+  },
+  {
+   "en": "Text changed since sealing — the sealed hash below no longer matches this text.",
+   "mr": "Seal kelyapasun text badalla aahe — khalcha seal kelela hash aata ya text sobat julat nahi.",
+   "es": "El texto cambió desde que se selló — el hash sellado de abajo ya no coincide con este texto.",
+   "fr": "Le texte a changé depuis le scellement — le hash scellé ci-dessous ne correspond plus à ce texte.",
+   "it": "Il testo è cambiato da quando è stato sigillato — l’hash sigillato qui sotto non corrisponde più a questo testo.",
+   "nl": "De tekst is veranderd sinds het verzegelen — de verzegelde hash hieronder past niet meer bij deze tekst.",
+   "ja": "封印したあとでテキストが変わっています。下の封印ハッシュはもうこのテキストと一致しません。"
+  },
+  {
+   "en": "Sealed against previous hash",
+   "mr": "Aadhichya hash sobat seal kelela",
+   "es": "Sellado contra el hash anterior",
+   "fr": "Scellé contre le hash précédent",
+   "it": "Sigillato contro l’hash precedente",
+   "nl": "Verzegeld tegen de vorige hash",
+   "ja": "前のハッシュに対して封印"
+  },
+  {
+   "en": "Sealed hash",
+   "mr": "Seal kelela hash",
+   "es": "Hash sellado",
+   "fr": "Hash scellé",
+   "it": "Hash sigillato",
+   "nl": "Verzegelde hash",
+   "ja": "封印ハッシュ"
+  },
+  {
+   "en": "Add at least one entry first.",
+   "mr": "Adhi kamit kami ek entry joda.",
+   "es": "Añade primero al menos una entrada.",
+   "fr": "Ajoute d’abord au moins une entrée.",
+   "it": "Aggiungi prima almeno una voce.",
+   "nl": "Voeg eerst minstens één invoer toe.",
+   "ja": "まず少なくとも1つのエントリを追加してください。"
+  },
+  {
+   "en": "Terminal hash (the last entry's sealed hash)",
+   "mr": "Terminal hash (shevatchya entry cha seal kelela hash)",
+   "es": "Hash terminal (el hash sellado de la última entrada)",
+   "fr": "Hash terminal (le hash scellé de la dernière entrée)",
+   "it": "Hash terminale (l’hash sigillato dell’ultima voce)",
+   "nl": "Eindhash (de verzegelde hash van de laatste invoer)",
+   "ja": "ターミナルハッシュ（最後のエントリの封印ハッシュ）"
+  },
+  {
+   "en": "Before and after the rebuild",
+   "mr": "Punha banavnya aadhi ani nantar",
+   "es": "Antes y después de la reconstrucción",
+   "fr": "Avant et après la reconstruction",
+   "it": "Prima e dopo la ricostruzione",
+   "nl": "Voor en na het opnieuw opbouwen",
+   "ja": "作り直す前と後"
+  },
+  {
+   "en": "Terminal hash before the rebuild",
+   "mr": "Punha banavnya aadhicha terminal hash",
+   "es": "Hash terminal antes de la reconstrucción",
+   "fr": "Hash terminal avant la reconstruction",
+   "it": "Hash terminale prima della ricostruzione",
+   "nl": "Eindhash voor het opnieuw opbouwen",
+   "ja": "作り直す前のターミナルハッシュ"
+  },
+  {
+   "en": "Terminal hash after the rebuild",
+   "mr": "Punha banavnya nantarcha terminal hash",
+   "es": "Hash terminal después de la reconstrucción",
+   "fr": "Hash terminal après la reconstruction",
+   "it": "Hash terminale dopo la ricostruzione",
+   "nl": "Eindhash na het opnieuw opbouwen",
+   "ja": "作り直した後のターミナルハッシュ"
+  },
+  {
+   "en": "The chain verifies again, but it is a different chain. Compare the last hash before and after.",
+   "mr": "Saakhli parat tapasun yogya tharte, pan ti vegli saakhli aahe. Aadhicha ani nantarcha shevatcha hash tulana karun paha.",
+   "es": "La cadena verifica de nuevo, pero es una cadena diferente. Compara el último hash de antes y de después.",
+   "fr": "La chaîne vérifie à nouveau, mais c’est une chaîne différente. Compare le dernier hash avant et après.",
+   "it": "La catena verifica di nuovo, ma è una catena diversa. Confronta l’ultimo hash prima e dopo.",
+   "nl": "De keten klopt weer bij controle, maar het is een andere keten. Vergelijk de laatste hash van voor en na.",
+   "ja": "チェーンは再び検証が通りますが、それは別のチェーンです。前と後の最後のハッシュを比べてください。"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "page": "companion-4-3-determinations",
+ "title": "Determinations: Verdict Entries Under Two Construction Constraints — StegLearn",
+ "form": "lesson",
+ "languages": [
+  "en"
+ ],
+ "strings": [
+  {
+   "en": "Determinations: Verdict Entries Under Two Construction Constraints"
+  },
+  {
+   "en": "A StegVerse lesson, from the State Transitions Companion — Chapter Four: The Boundaries of the Record, §4.3"
+  },
+  {
+   "en": "A determination on a matter is an entry whose body carries the matter identifier, the determiner, a verdict from the verdict space, the evidence the verdict is derived from as pointers to the positions it settles among and any other entries it stands on, and the verdict's bounds. The verdict space is wider than yes and no, and the width is load-bearing: STANDS, DOES_NOT_STAND, NOT_ADMITTED with its refusing predicate named, NOT_DETERMINABLE with the missing evidence or construction named and its effect on the matter stated, and any of these bounded to a named scope. A determination function whose codomain were yes and no would be forced, on a record that cannot settle a question, to return one of two values neither of which the record supports: a defect of the function's type, detectable in its statement. The determination function is defined only where two domain constraints hold, each decidable from the record: the determiner is not an author of the matter — did not open it, and is not the author of the work it reviews — and, where the determination grades an exercise or any work product, the determiner is not the party that performed the work graded. Outside this domain the function does not return a weaker determination; it is undefined, and an entry standing there reclassifies as a position of its author, carrying no determining effect, by the same mechanism as the supersession discipline: grade-three standing requires a verdict that neither party to the question controls, and a verdict by the matter's author, or by the performer grading its own performance, is a claim wearing a determination's form."
+  },
+  {
+   "en": "The bars are narrow, and the narrowness is derived. They exclude exactly two configurations; they do not exclude the author from the matter, who files positions on its own matter like any party, argues for its work in the open, and answers other positions. Advocacy is open to everyone; settlement and self-grading are closed to exactly the configurations where the verdict would be the claimant grading the claim. Any wider exemption is not derivable from the two bars and does not exist in this construction. A determination's authority is its recomputability: its verdict binds later derivations exactly to the extent that a reader, folding the matter's record and re-performing the derivation it cites under the named rule, arrives at the verdict. Where the cited evidence does not re-derive it, the determination fails at a named step, for a named reason, and its verdict grades thereafter as the position of its determiner. And a determination is complete only when it is converted: each consequence its verdict states standing as a receipted, claimable work item, with its discharge form, on a surface where workers take work. A stated consequence with no corresponding item is an unconverted consequence, and it has an address. A settlement that changes nothing downstream has the same standing here as a release without a completion receipt had in the crossing chapter: the entry stands, the act it names does not, and the gap between them is a named, locatable state of the record."
+  },
+  {
+   "en": "The act"
+  },
+  {
+   "en": "Apply the domain test to the three entries in the exhibit. Then re-perform the standing determination's derivation from its cited evidence, and state the conversion status of each of its consequences."
+  },
+  {
+   "en": "The verdict space is wider than yes and no: STANDS; DOES_NOT_STAND; NOT_ADMITTED, with the refusing predicate named; NOT_DETERMINABLE(missing), naming the missing evidence or construction and stating its effect on the matter; and BOUNDED(v, bounds), any of the above restricted to a named scope, with the restriction stated.\n\nThe determination function is defined only inside its domain — the determiner is not an author of the matter, and not the performer of the work graded. Three entries:\n\n1. Where the determiner opened the matter: Det is UNDEFINED — the entry reclassifies as a position of its author; state(M) is unchanged.\n2. Where the determiner performed the exercise the determination grades: Det is UNDEFINED — the entry reclassifies as a position of its author; state(M) is unchanged.\n3. Where the determiner is neither the matter's author nor the performer of the work graded: Det is DEFINED — the determination stands; state(M) = DETERMINED(STANDS, the determiner).\n\nRecomputability: the standing determination cites its evidence by digest — the position at 361d0653c29ae61caa36ae6bbcf3cc6842cf2372d25a4be6c553e9db91fba756 and the record fold at f47635013c611250f3a2049673aa417e8a55dd6d302210d3276053e184cbdfe1. Re-performing the derivation from the filed position and the fold arrives at the same two digests and at the verdict: the determination stands as derived. A second entry cites a position digest of 64e105d8966a73dcb7aa30ea1ed24f37f8c159752ff3b05f7256e6f661e5460e, which the filed position does not recompute to: its verdict does not re-derive from its cited evidence, and it grades thereafter as the position of its determiner.\n\nConversion: the standing determination states two consequences. The work surface the determination cites carries a claimable item, with its discharge form, for the first, and no item for the second. The first consequence is converted; the second is an unconverted consequence, with its address: this determination entry, the stated consequence, and the absence of the item."
+  },
+  {
+   "en": "The second barred entry is the one the set's own history teaches. A lane that performs an exercise and then grades it has produced, in the construction's terms, not a determination but a position — however careful the grading was — because the domain constraint reads the performer's identity off the exercise's own receipts, not off the grader's intentions. The reclassification is not a penalty imposed by an overseer; it is the output of the fold, performed identically by every reader, which is what makes the bars construction constraints rather than etiquette: no one's permission is involved in their enforcement, and no one's displeasure is required. The unconverted consequence completes the section's arc: a determination binds by being read, and it is finished only when the work it mints stands where workers can take it. Between the verdict and the work there is no courtesy step the record presumes."
+  },
+  {
+   "en": "Assessment"
+  },
+  {
+   "en": "1. Name the five verdict forms. 2. State the two bars, and what an entry outside the domain becomes. 3. The standing determination's evidence is re-performed: what must the reader arrive at, and what happens to a determination whose cited evidence does not re-derive its verdict? 4. When is a determination complete, and what is an unconverted consequence's address composed of?"
+  },
+  {
+   "en": "What it proves, and what it does not prove"
+  },
+  {
+   "en": "What it proves: determination is a typed, domain-restricted, recomputable act — its bars are decidable from the record, its authority is its re-derivation, and its completeness is a fold over the work surfaces it cites. What it does not prove: who, among the eligible parties, will determine any given matter. Selection is not derived (OPEN-13); the construction derives eligibility and requires only that the outcome be receipted."
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50."
+  },
+  {
+   "en": "Return to the table of contents"
+  }
+ ]
+}

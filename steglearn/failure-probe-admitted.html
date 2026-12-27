@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Probe Admitted — StegLearn</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1a1a1a; --dim: #5a5a5a; --line: #c9c9c9; --bg: #ffffff; --card: #f4f4f2; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ececec; --dim: #a8a8a8; --line: #3d3d3d; --bg: #161616; --card: #202020; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px 48px; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 24px 0 6px; }
+  p { margin: 0 0 14px; }
+  .byline { color: var(--dim); font-size: 16px; margin-bottom: 18px; }
+  .note { color: var(--dim); font-size: 15px; }
+  .exhibit { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; white-space: pre-line; overflow-wrap: anywhere; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>The Probe Admitted</h1>
+  <p class="byline">A StegLearn lesson, from the Failure Series: Detection and Remediation — F-28. The specimens are anchor chain entries 9 and 11, on the public record.</p>
+  <p>An anchor entry binds a digest: the SHA-256 of some content, filed so the content can be proved against it later. The digest is the entry's whole claim — everything else in the entry is commentary on it. One digest is special: 64 zero characters, the null digest. It is the value a writer uses when there is nothing to write, and no content hashes to it. An entry carrying the null digest binds nothing. It occupies a position in the chain and proves nothing at all.</p>
+  <p>The specimen: on 2026-12-05, at 12:16:57Z, the anchor writer filed entry 9 carrying the null digest under the label "route probe - invalid digest, must refuse", with payment standing NONE. The label said what the door was supposed to do. The door admitted it anyway, because fail-closed input validation did not yet stand: nothing at the door tested what arrived before it entered the chain. A finding by CC-A caught it, and entry 11, filed at 12:30:12Z the same day, is the additive correction. Entry 9 stands as filed. The chain is append-only, and a correction does not reach back and edit — it appends.</p>
+  <h2>Detection</h2>
+  <p>The detection is a census, and it is a reader's act: scan the record for entries whose own terms condemn them. A digest that is the null digest. A label carrying a probe marker, or the entry's own refusal instruction. An empty referent standing where a value should be. None of this needs the writer's cooperation or anyone's trust: the entry condemns itself out of its own fields. Replay will not find it — replay verifies that each entry's hash follows from the entry before it, and entry 9's linkage is honestly computed. The defect is not in how the entry links. It is in the fact that it was admitted at all.</p>
+  <h2>The act</h2>
+  <p>Apply the detection to each value in the exhibit. For each one ask: could this value name real content? Is it the digest of nothing? Does the entry's own label condemn it? Then name the verdict a fail-closed door gives at the door: ADMIT, or REFUSE with the reason. Check your verdicts against the printed results.</p>
+  <p class="exhibit">Field A — the digest carried by anchor chain entry 9:
+0000000000000000000000000000000000000000000000000000000000000000
+
+Field B — the digest carried by anchor chain entry 11:
+58177d9d787ff6c770f9905f3935862fe30788f570142aa268771f4979fd7d41
+
+Field C — a value found standing in a digest's place:
+ABSENT_NO_REFERENT
+
+Printed results: A — REFUSE at the door: the value is 64 lowercase hex characters, so it passes the form check, but it is the null digest; it names no content, and entry 9's own label carries the instruction "must refuse". B — ADMIT: 64 lowercase hex characters, and not the null digest; it is the digest entry 11 itself carries, the correction's own binding. C — REFUSE as a digest: ABSENT_NO_REFERENT is a marker stating that no referent exists; in its proper field it states an absence honestly, but standing in a digest's place it names nothing, and a fail-closed door does not admit it as a digest.</p>
+  <p>Field A is the harder lesson. It passes the form check of Lesson F-02 — 64 characters, all lowercase hex — and it must still be refused, because form is only one of the door's predicates and emptiness is another. A door that tests shape alone admits the null digest every time it is offered.</p>
+  <h2>Remediation</h2>
+  <p>The remediation stands in two halves. The first is the door: validation at the point of entry, fail-closed, standing from the first entry a writer ever files — the writer tests what arrives for form and for emptiness, refuses what fails either, and receipts the refusal, so the record shows the attempt and its disposition. Had that door stood on 2026-12-05, entry 9 would be a refusal receipt instead of an entry. The second half is for the probe already admitted: it is corrected additively. Entry 11 names the defect in entry 9 and stands as its correction, and entry 9 itself is never edited out — a chain that can erase its mistakes can erase anything, and the correction is only worth trusting because the mistake remains beside it.</p>
+  <h2>Assessment</h2>
+  <p>1. What is the null digest, and why can it bind no content? 2. Why did replay not catch entry 9? 3. In the exhibit, which value passes the form check and must still be refused, and which value honestly states an absence in its proper place but is not a digest? 4. The remediation has two halves: what does each half do, and why is entry 9 left standing?</p>
+  <h2>What it proves, and what it does not prove</h2>
+  <p>What it proves: a record can be censused by any reader for entries that condemn themselves, and a door can refuse emptiness as well as malformation, with the refusals on the record. What it does not prove: that every admitted digest binds the content its label claims. A well-formed, non-null digest can still name the wrong thing; admission checks refuse what is empty or malformed, and they cannot certify what is true.</p>
+  <p>Learning is open. Validation is the gated act, at the ratified $0.50.</p>
+  <p class="note"><a href="/">Return to the table of contents</a></p>
+</main>
+<script src="/i18n.js?v=5"></script>
+</body>
+</html>

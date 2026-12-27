@@ -1,0 +1,52 @@
+{
+ "page": "companion-1-6-replay",
+ "title": "Replay: The Derivation Any Reader Can Perform — StegLearn",
+ "form": "lesson",
+ "languages": [
+  "en"
+ ],
+ "strings": [
+  {
+   "en": "Replay: The Derivation Any Reader Can Perform"
+  },
+  {
+   "en": "A StegVerse lesson, from the State Transitions Companion — Chapter One: The Replay Boundary, §1.6"
+  },
+  {
+   "en": "Replay of a chain under a step rule against a claimed terminal state is a procedure any reader can perform from the record alone: recompute each entry's hash and check it against the recorded field; check the linkage, each entry's prev against the recomputed hash of the entry before it; fold the chain under the named rule; and compare the fold's terminal state to the claimed one, recording the terminal anchor. Replay returns MATCH when every check passes, and otherwise FAIL at the first failing index, with the reason named: digest, linkage, fold step, or terminal comparison. What MATCH proves is exactly two things: the chain is well-formed, and the claimed state is the fold of the recorded transitions under the named step rule. The theorem is deliberately unglamorous, and its unglamour is the point: a verdict asserts exactly the conjunction of the checks actually performed, under the rule actually named, over the span actually covered, and nothing else."
+  },
+  {
+   "en": "Replay can be performed at three depths, which are three different predicates and must not be confused. At receipt depth every entry in the span is checked, digests, linkage, and the fold step by step. At segment depth the span is checked close to close, standing on recorded segment closes; the verdict inherits the receipt-depth work recorded in those closes and must name that reliance. At head depth the presented head is compared to an anchored copy of the head, and no entry below the head has been examined. A complete verdict is therefore a tuple: outcome, span, depth, step rule, terminal anchor. The purpose of the act sets the depth: a determination, a payment, a claim of authorization must stand at the depth its consequence requires, and must not borrow the shallowness of a casual reading. Nothing in the procedure requires the reader to hold any office, credential, or trust relationship with the chain's keeper. The witness is simply whoever performs the derivation."
+  },
+  {
+   "en": "The act"
+  },
+  {
+   "en": "Perform the replay in the exhibit at receipt depth and state the verdict tuple. Then perform the segment-depth replay from the standing closes, and the tampered copy's replay, and state its verdict."
+  },
+  {
+   "en": "The chain of the fold lesson, replayed at receipt depth under its named step rule (a CREDIT from state s with cost c produces s + c) against the claimed terminal state 90.\n\nseq 0 | prev null | hash 0bb746ada1a560dac697fb53dc1864498cd842c0d6b9eb88a7dd86615e66ecc3 | {\"aspect\":\"OPEN\",\"body\":\"genesis: the balance stands at zero\",\"cost\":0,\"from\":null,\"to\":0} | ALLOW\nseq 1 | prev 0bb746ada1a560dac697fb53dc1864498cd842c0d6b9eb88a7dd86615e66ecc3 | hash 6b2cd8bbc4959b394bbccf1e448f5073168f996951e949565c7c23303add10ba | {\"aspect\":\"CREDIT\",\"body\":\"a crossing credited\",\"cost\":40,\"from\":0,\"to\":40} | ALLOW\nseq 2 | prev 6b2cd8bbc4959b394bbccf1e448f5073168f996951e949565c7c23303add10ba | hash 54ab0954bf3c7c20fac0306627ff948fcb30076fce8327eaf60ef7b5f62e7ce5 | {\"aspect\":\"CREDIT\",\"body\":\"a crossing credited\",\"cost\":25,\"from\":40,\"to\":65} | ALLOW\nseq 3 | prev 54ab0954bf3c7c20fac0306627ff948fcb30076fce8327eaf60ef7b5f62e7ce5 | hash 2a6f2923410c7187fe8680fc96333f363e64100b307252755a7f7f26354fdf63 | {\"aspect\":\"CREDIT\",\"body\":\"a crossing credited\",\"cost\":25,\"from\":65,\"to\":90} | ALLOW\nseq 4 | prev 2a6f2923410c7187fe8680fc96333f363e64100b307252755a7f7f26354fdf63 | hash 67f38f0a9b040e4c07993196b4439966ee2e671fd907c15e82e8fb369101d371 | {\"aspect\":\"DEBIT\",\"body\":\"a reading of the standing state\",\"cost\":0,\"from\":90,\"to\":90} | ALLOW\n\nVerdict: (MATCH, span 0..4, receipt depth, Step as stated, terminal anchor 67f38f0a9b040e4c07993196b4439966ee2e671fd907c15e82e8fb369101d371)\n\nSegment closes standing on the chain: (0, 0), (2, 65), (4, 90). Segment-depth replay checks close to close: fold from 0 reaches 65 at index 2; fold from 65 reaches 90 at index 4. A head-depth check compares only the presented head to an anchored copy of it and examines no entry below the head.\n\nThe tampered copy: entry 2's cost changed 25 to 26, recorded hash left standing. Replay returns FAIL(2, digest): the recomputed digest differs from the recorded field. The record stands verified through index 1, and the fault lies in the segment after the last verified point."
+  },
+  {
+   "en": "The two verdicts are the lesson. The first is a MATCH with its depth and rule on its face: it claims well-formedness and one fold equality, and it would be an overclaim to hear provenance, authorship, or truth in it. The second is a FAIL with an address and a reason: not 'the record is bad' but 'the record verifies through index 1, and at index 2 the recorded digest is not the digest of the entry's content'. Failure, like success, is stated at exactly the size of the checks performed, and the search for the fault is narrowed from the whole record to the segment after the last verified point."
+  },
+  {
+   "en": "Assessment"
+  },
+  {
+   "en": "1. State the four steps of replay, in order. 2. State the exhibit's MATCH verdict as a complete tuple. 3. What two things, exactly, does that MATCH prove? 4. The tampered copy returns FAIL at which index, for which reason, and through which index does the record stand verified?"
+  },
+  {
+   "en": "What it proves, and what it does not prove"
+  },
+  {
+   "en": "What it proves: replay is a derivation a stranger can perform, and its verdicts, in both directions, are exact: MATCH is a named conjunction of checks, FAIL is an address and a reason. What it does not prove: the list is part of the theorem's statement, not a caveat appended to it — not provenance (OPEN-2), not the rule's completeness (OPEN-3), not that the record replayed is the whole record (OPEN-4), and not that receipts as kept on every surface suffice for replay in general (OPEN-5)."
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50."
+  },
+  {
+   "en": "Return to the table of contents"
+  }
+ ]
+}

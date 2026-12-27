@@ -1,0 +1,52 @@
+{
+ "page": "companion-1-4-seals-and-derived-identifiers",
+ "title": "Seals and Derived Identifiers — StegLearn",
+ "form": "lesson",
+ "languages": [
+  "en"
+ ],
+ "strings": [
+  {
+   "en": "Seals and Derived Identifiers"
+  },
+  {
+   "en": "A StegVerse lesson, from the State Transitions Companion — Chapter One: The Replay Boundary, §1.4"
+  },
+  {
+   "en": "A pair is two receipts standing together, appended by one governed act: an act and its evidence, a source and its rendering. The pair's identifier is derived, never minted: the first sixteen hexadecimal characters of the digest of the canonical form of the list whose elements are the row's aspect, its to-state, and the two member objects exactly as they stand in the two entries. The second entry additionally carries the first entry's hash as its pair anchor, and the anchor is not an input to the derivation: change the first entry, and the pair_id over the same members does not change. A transition table's digest is derived the same way, from its aspects, their initial and terminal states, and the ordered digests of its rows, each row's digest computed under the strip rule. And an identity is derived from a table digest and a birth act, by a stated concatenation and a hash."
+  },
+  {
+   "en": "Truncation is a change of kind: the sixteen characters of a pair_id keep 64 bits of the digest, enough to distinguish the pairs a table actually holds, and not enough to rest a commitment on. Commitments rest on full digests. Over all of these derivations stands one field discipline: a recorded digest is a record of a recomputation, never an input. Any reader who needs the value recomputes it, and the recomputation governs. A recorded field that disagrees with its recomputation is a defective record: the defect is named, never silently trusted and never silently corrected in place. Whenever a value is both recorded and derivable, the derivation is the definition and the recording is a cache; a mismatch between them is a defect with an address, not a tie to be broken by preference."
+  },
+  {
+   "en": "The act"
+  },
+  {
+   "en": "Recompute the pair_id, the two row digests, the table_digest, and the identity in the exhibit. Then derive the identity from the defective recorded field and compare."
+  },
+  {
+   "en": "The pair derivation (Definition 1.4.1): pair_id = the first 16 hexadecimal characters of sha256(canon([aspect, to, [m0, m1]])).\n\nMembers: m0 = {\"index_in_pair\":0,\"kind\":\"BIRTH\",\"receipt\":\"the birth receipt of the teaching chain\"}\nm1 = {\"index_in_pair\":1,\"kind\":\"BINDING\",\"receipt\":\"the identity binding of the teaching chain\"}\npair_id = a848cae6013b000b\nThe second entry carries pair_anchor, the first entry's hash: 52f382fe8399d46d0b22e388356689d619d0e2cbfd3a92fae8fb050d05dec70c\nThe anchor is not an input to the derivation: a later generation's first entry, hash a605ce310ff5892f20bde4dcd8d76061c9f64bf72082cee82bbea50d55fb05c6, over the same members derives the same pair_id, a848cae6013b000b.\n\nThe table derivation (Definition 1.4.4): row digests 9ffed0f7568477df771f2b5730f9e7742bc439e90542b70b10e9fcfdef34b195 and 3e3642974c9975aca584afd168cf4bfe6454155dd66a3c393eb6ea3a9704fa3f, each the digest of its row with the digest field stripped.\ntable_digest = sha256:8aecf141688f70c4040b9db57c10550d8fb79c0a2369678b0cbeff0093bac23c\nidentity = sha256(table_digest + \"|\" + birth act) = 531c8be632619ad139c921035b3ffa865fd1f24635917d502c1d1faf2ba42bf7\n\nThe recorded-field defect: a packaged copy carries the table_digest field with one character dropped, sha256:8aef141688f70c4040b9db57c10550d8fb79c0a2369678b0cbeff0093bac23c (63 hexadecimal characters after the prefix, not 64). The identity derived from the recorded field is 5a626d2c86db1b16e879830ce9401b848dc92b566d9776d8782740ee5786a764, which is not the identity above. The recomputation governs."
+  },
+  {
+   "en": "The defective field is the worked example of the discipline, in miniature. The packaged copy's field is one character short, and nothing about the copy announces it: the field looks like a digest, sits where a digest sits, and would be trusted by any reader who treated recordings as inputs. The recomputation exposes it in one step, because the identity the recomputed digest yields is the identity that stands, and the identity the recorded field yields stands nowhere. The cure, in the chapter's discipline, is a new package generation carrying the recomputed value, never a silent edit of the filed one: the defect stays on the record, named, so that the history of the error is itself checkable."
+  },
+  {
+   "en": "Assessment"
+  },
+  {
+   "en": "1. State the pair_id derivation, including which three elements enter it and what is truncated. 2. Is the pair anchor an input to the pair_id? Show it from the exhibit. 3. Recompute the table_digest from the row digests. 4. The packaged field disagrees with the recomputation. Which governs, what is the field called, and what is the cure?"
+  },
+  {
+   "en": "What it proves, and what it does not prove"
+  },
+  {
+   "en": "What it proves: identifiers in this construction are derivations, reproducible from their inputs by any reader, and a recorded value's disagreement with its derivation is detectable mechanically. What it does not prove: that 64 bits distinguish pairs in every conceivable table — the pair_id is an identifier, not a seal — or that the objects the identifiers name are genuine. Derivation settles what a value is; provenance, OPEN-2, settles whose it is."
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50."
+  },
+  {
+   "en": "Return to the table of contents"
+  }
+ ]
+}

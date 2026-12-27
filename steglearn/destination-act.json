@@ -1,0 +1,52 @@
+{
+ "page": "destination-act",
+ "title": "The Destination Act — StegLearn",
+ "form": "lesson",
+ "languages": [
+  "en"
+ ],
+ "strings": [
+  {
+   "en": "The Destination Act"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record"
+  },
+  {
+   "en": "Here is a way to lose money that has been perfected over centuries: pay for the departure and call it paying for the journey. A courier collects your parcel, and the collection is real, receipted, undeniable. Somewhere between the depot and the door at the far end, the parcel stops existing in any record you can reach. You paid at the moment of maximum confidence, which is the moment of pickup, when everyone is present and everything is promised, and your payment purchased the one act that was never in doubt. The act you actually wanted, the arrival, was never paid for at all. It was merely expected, and expectations are not a mechanism. The principle is stated in one sentence on the record, as a general form: no delivery is fully paid until the destination action is reached. Payment binds to the destination act, the act the payment is for, and not to the acts along the way, however well attested those acts are. The departure is evidence. The arrival is the purchase."
+  },
+  {
+   "en": "The machinery that makes the principle mechanical is segmentation. A long crossing is not one act. It is a chain of crossings, segments, each executed in the governed manner: presented, judged, dispositioned, receipted. Each segment's destination receipt does two jobs at once. It closes that segment, and it is the trigger that releases the payment for that segment and arms the next one. Money moves at the speed of evidence, one segment behind the proof, never one promise ahead of it. Watch what this does to failure. If the parcel vanishes, there is no mystery and no general suspicion of the whole chain. There is a last good receipt, and there is the segment after it, and the loss lives in that segment with an address. Everything before the last good receipt stands: executed, paid, closed. The failed segment was never paid, because its destination receipt never arrived, and the payment for it is still exactly where it started, unspent, because the transition that would have released it had a precondition that never occurred. A segment, like an authority, also has a budget, fixed in its terms; what it has spent is the sum of its receipts, and its exhaustion is derived, not asserted: anyone may add the receipts and compute what remains. The spender's own assertion about its remaining budget is a story. The subtraction is a derivation, and derivations are what this construction trusts."
+  },
+  {
+   "en": "The act"
+  },
+  {
+   "en": "The exhibit is a teaching specimen: a synthetic crossing, built and receipted as a named exhibit for this lesson, labelled as a specimen and not a live record. Recompute both phases. In phase one, every segment receipt that stands is genuine and the destination act has not occurred. Fold the payment standing. Then the destination act lands; fold again."
+  },
+  {
+   "en": "TEACHING SPECIMEN (synthetic; built and receipted as a named exhibit for this lesson; not a live record).\n\nPhase one: every segment receipt that stands, stands; the destination act does not.\n1 | 2121ccf3e6c05a245b9234f67218c8c32fac508a8e85d960a6608948d34a2ccb | Crossing presented: a parcel journey of three segments. A payment of 100 units is bound to the destination act, the arrival at the door, and to no earlier act.\n2 | 5055b9d7221f846e44e61ec4f432406e9ab781b36ac12fa06512c48f68986055 | Segment S1 (sender to depot), destination receipt stands: the segment is paid 30 units on its destination receipt, and the payment for S2 is armed.\n3 | ae925b3456bdbfed45e41624cc94468e76145dcd5103a4e0ab44edfcaf358834 | Segment S2 (depot to carrier), destination receipt stands: the segment is paid 40 units on its destination receipt, and the payment for S3 is armed.\n4 | ac40202b3dc5b518208db8760483e5b0d78445c828c034c393aad7498e55bdce | Segment S3 (carrier to door): no destination receipt stands. The fold is taken here.\nTerminal: ac40202b3dc5b518208db8760483e5b0d78445c828c034c393aad7498e55bdce\nFold at phase one: paid 70 of 100; unpaid 30; destination act NOT REACHED; payment NOT DISCHARGED.\n\nPhase two: the destination act lands.\n5 | b60f303599f212f79d6209f7acb89fed06e4619fb8b9e05ffe183430cbcacaef | Segment S3 (carrier to door), destination receipt stands: the segment is paid 30 units on its destination receipt.\n6 | c5483b2e539c597fc5eb5d13ce2a07293189ecc45e36d360e8ca50143d786342 | The destination act is reached. The fold is taken again.\nTerminal: c5483b2e539c597fc5eb5d13ce2a07293189ecc45e36d360e8ca50143d786342\nFold at phase two: paid 100 of 100; unpaid 0; destination act REACHED; payment DISCHARGED."
+  },
+  {
+   "en": "Phase one's fold is the whole doctrine in one line of arithmetic. Seventy units stand paid, on destination receipts, and the payment as a whole stands NOT DISCHARGED, because the act the payment is for has not happened. Nothing in phase one is dishonest, incomplete, or badly attested; the segments are simply not the purchase. Phase two changes exactly one fact, the arrival, and the same fold discharges. Note also where a failure would live if phase two never came: in segment S3, after the last good receipt, with its 30 units unspent where they started. The specimen is synthetic, and the lesson says so on its face; the segment machinery it exercises stands on the live record elsewhere, and what the specimen teaches is the binding of payment to destination, which no live record was frozen to teach."
+  },
+  {
+   "en": "Assessment"
+  },
+  {
+   "en": "1. Recompute both phase terminals. 2. At phase one, how much stands paid, how much unpaid, and what is the payment's standing? Show the subtraction. 3. Which single event changes between phase one and phase two, and what does it change in the fold? 4. Suppose segment S2's destination receipt had never stood: where does the loss live, which segments stand paid and closed, and where is the money for the unpaid segments?"
+  },
+  {
+   "en": "What it proves, and what it does not prove"
+  },
+  {
+   "en": "What it proves: on a segmented crossing with payment bound to destination receipts, the payment's standing is a fold any reader can recompute, partial completion pays partially and discharges never, and failure localizes to the segment after the last good receipt with the unpaid money unmoved. What it does not prove: that any live crossing is segmented completely, with no unreceipted stretch between one segment's destination and the next segment's origin. That completeness is a property of the governing presentation's construction, and it stands open on the record as its own predicate."
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50."
+  },
+  {
+   "en": "Return to the table of contents"
+  }
+ ]
+}

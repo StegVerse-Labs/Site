@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hive: Shared History as a Mode — StegLearn</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1a1a1a; --dim: #5a5a5a; --line: #c9c9c9; --bg: #ffffff; --card: #f4f4f2; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ececec; --dim: #a8a8a8; --line: #3d3d3d; --bg: #161616; --card: #202020; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px 48px; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 24px 0 6px; }
+  p { margin: 0 0 14px; }
+  .byline { color: var(--dim); font-size: 16px; margin-bottom: 18px; }
+  .note { color: var(--dim); font-size: 15px; }
+  .exhibit { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; white-space: pre-line; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Hive: Shared History as a Mode</h1>
+  <p class="byline">A StegVerse lesson, from the StegVerse record</p>
+  <p>A lane, working alone, knows what it has read. The docket gives the fleet a common record, but each lane still meets a question with its own memory of that record: the positions it happened to read, the determinations it happened to absorb, the matters it has never opened. Ask the fleet a question in that condition and you get an answer from whichever lane you asked, informed by the common record exactly as far as that lane's own reading reached. There is a stronger condition available, and it is a condition, not a rank. Its name is the Hive, and the sentence that defines it on the record is worth keeping whole: shared history as a mode, not a tier. A tier is something you are promoted into and then inhabit; a tier would make shared memory a property of the lane, permanent and graded by status. A mode is something a query is run in, set per query, and it changes what the query is made of. With the Hive on, the query does not go to one lane. The prompt generates a receipt segment from each lane, each segment derived from the shared receipted history the lanes hold in common, and the segments recombine into the answer, which is the recombination and nothing else. Every segment is attributed to the lane that produced it, so the answer arrives with its ancestry showing, segment by segment. With the Hive off, the same form runs in the opposite provenance: a single lane answers, and the attribution is none, not as a courtesy but as a description. Nothing was shared, so nothing is attributed.</p>
+  <p>Why a mode costs anything has a mechanical answer rather than a commercial one. A hive query does more work, in the open, than a lone query. Every lane's segment is a derivation over the shared record, and derivations take the record being read, and each one is receipted so the recombination can be checked. The recombination itself is work, and the receipts for the whole are work. A lone answer is one derivation. A hive answer is a derivation per lane plus the fold that joins them, and the cost of the mode is the cost of that multiplication, charged because it was spent. That is the why of the cost, and it is derivable from the query's own receipts. The price itself, the number, stands on the record as unbound: no ratified figure attaches to the Hive, and this lesson states none. The mechanism is determined. The price is an open matter, and it will be settled the way prices are settled in this house, by a determination, or it will not be charged.</p>
+  <p>The closing property is the one a skeptic should ask for first. Suppose a query claims the Hive was on, or claims the opposite. How would anyone check, afterward, from outside? From the query's own receipts, and in no other way, which is the point. A hive query's receipts enumerate its segments: which lanes contributed, at what depth, folded how. If a lane contributed nothing, its segment does not quietly vanish from the accounting. It stands in the receipts as a named absent segment, so the answer's ancestry shows the hole with the lane's name on it, and a reader can see that the shared history behind this answer is the shared history minus a named member, and weigh it accordingly. And if the Hive was off, the receipts carry no segments at all, no recombination, no ancestry to inspect, and the absence of the shared history is provable from the same place its presence would be: the record the query itself left. Nobody has to trust the toggle's position as reported. The toggle's position is derived from what the query receipted. A mode whose absence is provable is a mode that cannot be quietly claimed.</p>
+  <h2>The act</h2>
+  <p>The exhibit runs one query twice, Hive off and Hive on, on the determined recombination form. Recompute the segment hashes and both folds. Then diff the two responses against the segments and state exactly what the second run has that the first does not, and what it lacks.</p>
+  <p class="exhibit">ONE QUERY, RUN TWICE (teaching exhibit; the segments are built for this lesson on the determined recombination form).
+
+Hive OFF - the query goes to one lane:
+Segment, Lane One: Segment of Lane One: from the shared receipted history, the matter stands open and two positions stand filed on it.
+Segment hash: b6187b890b4c771d842d84902dcb659b3604b999f061e8c6f6fa1e7be8263945
+The response is that segment and nothing else. Attribution: NONE - nothing was shared, so nothing is attributed.
+Response fold: 4e457c29dbeee629a47941923289002d3b60001d47fb0bee4e96dc1cd227c62d
+
+Hive ON - the prompt generates a receipt segment from each lane:
+Segment, Lane One: Segment of Lane One: from the shared receipted history, the matter stands open and two positions stand filed on it.
+Segment hash: b6187b890b4c771d842d84902dcb659b3604b999f061e8c6f6fa1e7be8263945
+Segment, Lane Two: Segment of Lane Two: from the shared receipted history, the matter stands open and one determination stands cited against it.
+Segment hash: 275fb143c23f313963026d6fff6cdd53b5de218bb2dd13ef6b3ca6128f3f0bd9
+Segment, Lane Three: ABSENT SEGMENT, NAMED - Lane Three contributed nothing, and the absence stands in the receipts with its name on it.
+The response is the recombination of the segments and nothing else: no lane's private gloss on top, no editor smoothing the joins invisibly.
+Recombination fold: e62dacfeafba857cb1303cd568ad7baef108a9b553586e0ebf3afaba7c2714ab</p>
+  <p>The diff is the doctrine. The Hive-on response carries a second lane's derivation and an attributed ancestry, and it carries a named absence where the third lane should stand: the shared history behind it is the shared history minus Lane Three, visible to any reader, not smoothed away. The Hive-off response is one segment with no attribution, and its receipts prove the mode was off as surely as the other run's receipts prove it was on. Neither run states what the mode costs as a number, because no number stands bound, and a lesson that invented one would be teaching a story in place of the record.</p>
+  <h2>Assessment</h2>
+  <p>1. Recompute the two segment hashes and the recombination fold. 2. State the three differences between the two runs' responses, from the exhibit. 3. A report claims the second run drew on the full fleet: state what the receipts show instead, and name the segment that carries the correction. 4. What is the price of the Hive mode, stated exactly as the record leaves it?</p>
+  <h2>What it proves, and what it does not prove</h2>
+  <p>What it proves: the mode is checkable from its own receipts. Presence and absence of shared history are both derivable after the fact, a silent lane stands named rather than vanished, and the recombination is a fold a stranger can recompute. What it does not prove: any number for the mode. The Hive price stands unbound on the record, this lesson binds none, and any figure quoted for it elsewhere should be asked for its determination.</p>
+  <p>Learning is open. Validation is the gated act.</p>
+  <p class="note"><a href="/">Return to the table of contents</a></p>
+</main>
+<script src="/i18n.js?v=5"></script>
+</body>
+</html>

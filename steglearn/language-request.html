@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request a Language — StegLearn</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1a1a1a; --dim: #5a5a5a; --line: #c9c9c9; --bg: #ffffff; --card: #f4f4f2; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ececec; --dim: #a8a8a8; --line: #3d3d3d; --bg: #161616; --card: #202020; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px 48px; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  p { margin: 0 0 14px; }
+  label { display: block; font-weight: 600; margin: 20px 0 6px; }
+  input[type="text"] { width: 100%; font-size: 17px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--ink); }
+  button { margin-top: 16px; font-size: 17px; padding: 10px 20px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--ink); cursor: pointer; }
+  .note { color: var(--dim); font-size: 15px; margin-top: 20px; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Request a language</h1>
+  <p>StegLearn is carried in the languages in the list at the top of every page. If yours is not there, name it here.</p>
+  <p>If it matches a language we already carry, you will be taken straight to it. If it is a language we do not carry yet, your request stands on record and the conversion will be done. When the conversion is complete, the language is added to the list.</p>
+  <form method="post" action="/language-request">
+    <label for="language">Language name</label>
+    <input type="text" id="language" name="language" placeholder="Language name" autocomplete="off">
+    <button type="submit">Submit</button>
+  </form>
+  <p class="note">Only the language name and the time are recorded. Nothing else is kept.</p>
+  <p class="note">Every request stands on the <a href="/language-chain">receipt chain page</a>, where its segment expands with the result.</p>
+  <p class="note"><a href="/">Return to the table of contents</a></p>
+</main>
+<script src="/i18n.js?v=5"></script>
+</body>
+</html>

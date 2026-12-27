@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Machine's Language, Displayed — StegLearn</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1a1a1a; --dim: #5a5a5a; --line: #c9c9c9; --bg: #ffffff; --card: #f4f4f2; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ececec; --dim: #a8a8a8; --line: #3d3d3d; --bg: #161616; --card: #202020; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px 48px; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  p { margin: 0 0 14px; }
+  .note { color: var(--dim); font-size: 15px; }
+  .pick { margin: 0 0 18px; }
+  .pick a { display: inline-block; margin: 0 10px 8px 0; }
+  .group { border: 1px solid var(--line); border-radius: 8px; background: var(--card); padding: 12px 14px; margin: 0 0 12px; }
+  .group .group { background: var(--bg); }
+  .field { margin: 6px 0; }
+  .fname { font-weight: 700; font-size: 13.5px; color: var(--dim); text-transform: uppercase; letter-spacing: 0.04em; }
+  .fval { margin-top: 1px; }
+  .mono { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13px; word-break: break-all; }
+  .en { font-size: 17px; }
+  .itemnum { font-weight: 700; color: var(--dim); font-size: 13.5px; margin-bottom: 4px; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>The machine's language, displayed</h1>
+  <p>Machines do not read pages. They read data: named fields, each holding a value, in a fixed order. This display shows you the same content a machine receives from this site, laid out so a person can follow it. Nothing is translated away and nothing is simplified. The block a machine reads and the words you read are the same content in two forms, and following the block is learning to read over the machine's shoulder. You do not need to be a programmer to read it. You only need to see that every piece stands under a name.</p>
+  <div class="pick" id="pick"></div>
+  <h2 id="docTitle"></h2>
+  <p id="docForm"></p>
+  <div id="docBody"></div>
+  <p class="note" id="rawLine"></p>
+  <p class="note"><a href="/">Return to the table of contents</a></p>
+</main>
+<script>
+(function () {
+  var SURFACES = [
+    ["index", "Table of contents"], ["hash-check", "Lesson 1 · The Hash"],
+    ["chain-builder", "Lesson 2 · The Chain"], ["replay-bench", "Lesson 3 · Replay"],
+    ["divergence-finder", "Lesson 4 · The Pair"], ["signing-bench", "Lesson 5 · The Signature"],
+    ["anchor-desk", "Lesson 6 · The Anchor"], ["crossing-bench", "Lesson 7 · The Receipt"],
+    ["determination-desk", "Lesson 8 · The Determination"],
+    ["stegarchitecture", "The StegArchitecture"], ["structural-proofs", "StegVerse Structural Proofs"], ["anchor-service", "The Anchor Service"], ["walking-key", "The Walking Key"], ["anchor-departure", "When a Record Departs From Its Anchor"], ["external-pinning", "External Pinning"], ["x402", "What x402 Is"], ["rail-registration", "Registering With the Rail"], ["crossing-anatomy", "Anatomy of a Crossing"], ["evidence-conjunct", "Payment Verified, Evaluation Refused"], ["stale-head-fork", "The Stale-Head Fork"], ["torn-tail", "The Torn Tail"], ["inherited-offset", "The Inherited Offset"], ["settlement", "Settlement"], ["rail-changelog", "The Changelog"], ["api-key-bridge", "The API Key Bridge"], ["artkv", "ArtKV"], ["assistant-at-work", "The Assistant at Work"], ["chamber", "The Chamber"], ["content", "Content"], ["device", "Device Continuity"], ["eos-app", "The EOS App"], ["eos-app-demo", "The EOS App Demo"], ["eos-app-connect", "EOS App Connect"], ["first-installation", "First Installation"], ["integration", "Integration"], ["kv-assistant-capability", "KV Assistant Capability"], ["kv-interface", "KV Interface"], ["labels", "Labels"], ["lane-engine", "The Lane Engine"], ["local-lane", "The Local Lane"], ["membership", "Membership"], ["projection", "Projection"], ["proof-surfaces", "Proof Surfaces"], ["ratings", "Ratings"], ["reviewer", "The Reviewer"], ["social", "Social"], ["stegneuro", "StegNeuro"], ["workspace-capability", "WorkSpace Capability"], ["development-structure", "The Development Structure"], ["the-language", "The Language"], ["record", "The StegLearn record"], ["language-chain", "Language requests"]
+  ];
+  var qs = new URLSearchParams(location.search);
+  var page = qs.get("page") || "record";
+  if (!SURFACES.some(function (s) { return s[0] === page; })) page = "record";
+  var pick = document.getElementById("pick");
+  SURFACES.forEach(function (s) {
+    var a = document.createElement("a");
+    a.href = "/machine?page=" + s[0];
+    a.textContent = s[1];
+    if (s[0] === page) a.style.fontWeight = "700";
+    pick.appendChild(a);
+  });
+  var url = page === "record" ? "/record.json" : page === "language-chain" ? "/language-chain.json" : "/" + page + ".json";
+  document.getElementById("rawLine").innerHTML = "The raw machine form of this surface, the exact bytes a machine receives: <a href=\"" + url + "\">" + url.replace("/", "") + "</a>.";
+
+  function isHash(s) { return typeof s === "string" && /^[0-9a-f]{64}$/.test(s); }
+  function renderValue(v) {
+    if (v === null || v === undefined) return document.createTextNode("—");
+    if (Array.isArray(v)) {
+      var wrap = document.createElement("div");
+      v.forEach(function (item, i) {
+        var g = document.createElement("div");
+        g.className = "group";
+        var n = document.createElement("div");
+        n.className = "itemnum";
+        n.textContent = "Item " + (i + 1) + " of " + v.length;
+        g.appendChild(n);
+        g.appendChild(renderValue(item));
+        wrap.appendChild(g);
+      });
+      return wrap;
+    }
+    if (typeof v === "object") {
+      var box = document.createElement("div");
+      var keys = Object.keys(v);
+      if (keys.indexOf("en") !== -1) { keys.splice(keys.indexOf("en"), 1); keys.unshift("en"); }
+      keys.forEach(function (k) {
+        var f = document.createElement("div");
+        f.className = "field";
+        var fn = document.createElement("div");
+        fn.className = "fname";
+        fn.textContent = k;
+        var fv = document.createElement("div");
+        fv.className = "fval" + (k === "en" ? " en" : "");
+        if (typeof v[k] === "string" && isHash(v[k])) fv.classList.add("mono");
+        fv.appendChild(renderValue(v[k]));
+        f.appendChild(fn);
+        f.appendChild(fv);
+        box.appendChild(f);
+      });
+      return box;
+    }
+    return document.createTextNode(String(v));
+  }
+
+  fetch(url).then(function (r) { return r.json(); }).then(function (doc) {
+    document.getElementById("docTitle").textContent = doc.title || doc.record || page;
+    document.getElementById("docForm").textContent = doc.form || "";
+    var body = document.getElementById("docBody");
+    Object.keys(doc).forEach(function (k) {
+      if (k === "title" || k === "record" || k === "form" || k === "page") return;
+      var h = document.createElement("h3");
+      h.textContent = k.charAt(0).toUpperCase() + k.slice(1);
+      body.appendChild(h);
+      body.appendChild(renderValue(doc[k]));
+    });
+  }).catch(function () {
+    document.getElementById("docForm").textContent = "The machine form of this surface could not be read just now.";
+  });
+})();
+</script>
+<script src="/i18n.js?v=5"></script>
+</body>
+</html>

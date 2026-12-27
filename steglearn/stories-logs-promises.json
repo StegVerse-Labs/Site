@@ -1,0 +1,52 @@
+{
+ "page": "stories-logs-promises",
+ "title": "Stories, Logs, and Promises — StegLearn",
+ "form": "lesson",
+ "languages": [
+  "en"
+ ],
+ "strings": [
+  {
+   "en": "Stories, Logs, and Promises"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record"
+  },
+  {
+   "en": "Start with something small enough to hold in one hand. A payment leaves your account on a Tuesday. On Wednesday the money is not where it was supposed to arrive, and you call the bank. The bank is not lying to you; that is the first thing to understand. The bank looks at its screens and tells you, honestly, what its screens say: a transfer was initiated, a confirmation was issued, the funds were released. Every word of that may be true, and none of it is the payment. It is the bank's story of the payment, a story the bank's systems tell the bank, which the bank now tells you. Somewhere between your account and the other end, something crossed or did not cross, in some amount, under somebody's authority. The story and the crossing are two different things, and when they disagree, it is always the story you are shown and the crossing you are missing."
+  },
+  {
+   "en": "This is not a defect of banks. It is the ordinary condition of every system that acts and then describes its actions afterward, in a separate step, from memory. A log is a memory. When a program finishes doing something, it writes down what it believes it did, and the writing happens after the act, in different code, under different pressures, and it can be edited, rotated, truncated, or lost without the act itself changing in the slightest. A promise is the same shape pointed the other way: a statement about an act that has not happened yet, kept separately from the act, so that when the time comes the two may or may not meet. Notice what story, log, promise, and evidence assembled afterward all have in common. The act is one event. The evidence of the act is another event, later, elsewhere, in somebody's custody. Everything we call accountability is an attempt to stitch those two events back together after the fact, and the stitching is where the trouble lives. The record is kept by the actor, about the actor, and offered by the actor in the actor's defense. A machine act leaves exactly what it was built to leave, no more, and what it was built to leave is a story. The question the books open with is whether the evidence can be made part of the crossing instead of a report about the crossing, so that the two cannot come apart, cannot be edited separately, cannot be lost separately, and do not have to be trusted separately. It can, and the receipt is the form it takes."
+  },
+  {
+   "en": "The act"
+  },
+  {
+   "en": "The exhibit presents one crossing three ways: as its paired receipt, as a log line, and as a promise. The log line and the promise are renderings, built for this lesson and labelled as renderings; the receipt is a chain you can recompute. For each of the three, state whether a stranger can replay it, and what exactly the stranger would be holding if they tried."
+  },
+  {
+   "en": "THE RECEIPT (the crossing itself, paired):\n1 | ff0ae0c17e015500600b52c065de6826b7cc5b9a0337e8a7adb2a4459ebd21c7 | A crossing is presented: a payment of 40 units from the sender side to the receiver side, under a stated authority.\n2 | fed2ef75ae8a97376d7f7c7d0506f2cb05e073b6fce6858698e0d7e5408b162a | The crossing is judged under the named governance and dispositioned ALLOW; the payment settles and the pair closes, both sides carrying the receipt.\nTerminal: fed2ef75ae8a97376d7f7c7d0506f2cb05e073b6fce6858698e0d7e5408b162a\n\nRENDERING - A LOG LINE (built for this lesson; a description written after the act):\n2026-12-19 03:12:07 INFO payment-service: transfer of 40 units completed successfully, ref 8841.\n\nRENDERING - A PROMISE (built for this lesson; a statement made before the act):\n\"We will deliver the 40 units to the receiver by Friday, as agreed.\""
+  },
+  {
+   "en": "The log line asserts completion and offers nothing to check: no authority, no disposition, no hash, no other side. It could be edited tonight and nothing anywhere would disagree with the edit. The promise asserts an intention and is separated from the act by everything that has not happened yet. The receipt is neither a description nor an intention. It is constitutive of the act: the crossing is not complete without its pair, the pair's entries hash one to the next, and a stranger can recompute the terminal from the entries alone and hold the result against any copy. When the story and the crossing disagree, the story is what you are shown and the crossing is what you are missing. The exhibit is built so you can feel the difference in your hands: two of its three parts cannot be replayed at all, and the third cannot be edited without the edit acquiring an address."
+  },
+  {
+   "en": "Assessment"
+  },
+  {
+   "en": "1. Recompute the receipt's terminal from its two entries. Does it match the exhibit? 2. Which of the three parts of the exhibit can be replayed, and what property makes replay possible for that part and impossible for the other two? 3. The log line is edited after the fact to read 400 units instead of 40: what, anywhere, contradicts the edit? 4. The promise is kept and the payment settles exactly as promised: state what the promise contributed to the evidence of the act."
+  },
+  {
+   "en": "What it proves, and what it does not prove"
+  },
+  {
+   "en": "What it proves: the difference between a description of an act and the act's own evidence is mechanical, not rhetorical, and can be exhibited on a single crossing: replayability, pairing, and resistance to silent edit are properties one of the three forms carries and the other two structurally lack. What it does not prove: that any particular live log is false, or that any particular promise will be broken. Stories and promises are graded case by case, against crossings, which is precisely the arrangement this lesson exists to make possible."
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50."
+  },
+  {
+   "en": "Return to the table of contents"
+  }
+ ]
+}

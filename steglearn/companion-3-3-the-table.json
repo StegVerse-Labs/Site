@@ -1,0 +1,52 @@
+{
+ "page": "companion-3-3-the-table",
+ "title": "The Table: What a Record of Evidence Can and Cannot Do — StegLearn",
+ "form": "lesson",
+ "languages": [
+  "en"
+ ],
+ "strings": [
+  {
+   "en": "The Table: What a Record of Evidence Can and Cannot Do"
+  },
+  {
+   "en": "A StegVerse lesson, from the State Transitions Companion — Chapter Three: Where Action and Consequence Bind, §3.3"
+  },
+  {
+   "en": "A table is a chain whose entries' bodies are restricted to three kinds of content and no other: hashes, digests of a package by which a presented copy is checked against the package as deposited; references, pointers to where the package lives, the identity of its holder and the address of its custody; and states, the package's administrative states, each a receipted transition derived by folding the table's receipts. The restriction is on the bodies of the entries, and it is the whole construction. The package — the document, the key, the sum, the instrument the arrangement is about — is never an entry body on the table. It lives in the custody of a holder, named by the table's references, and it moves only when the crossing governing it completes: the holder is presented with the completion receipt, and the holder's move of the package is receipted back onto the table as a state transition. The package's own movements are acts in the world and on the holder's record; the table's part in them is the evidence, before and after."
+  },
+  {
+   "en": "No transition constructible from the table's entries alone delivers the package. The table's state at any point is the fold of its entries, and its entries' bodies are digests, references, and states. None of the three is the package: a state names the package's condition, a reference names its location, and a digest binds its content without containing it, since recovering the package from its digest is a preimage computation, infeasible under the chapter's named assumption. The only party whose acts can move the package is the party holding it, and the holder is not the table. Every release therefore decomposes into the holder's act, performed on presentation of the table's completion receipt, and the table's receipting of the resulting state. The reader set's consequence stands at its record grade: a platform built on the table takes no deposits, keeps no balances in custody, carries no float, and is non-custodial — a determination about the construction, not a policy and not an observation. What is proved here is the conditional: if a platform's table contains only the three kinds of entry over its history, and its packages live only in their holders' custodies, then the platform holds evidence and cannot hand over what the evidence concerns. That any named platform's table in fact satisfies the antecedent over its whole history is a determination's standing, checkable by a replay at receipt depth over the table, and it falls at the first entry that carries a fourth kind."
+  },
+  {
+   "en": "The act"
+  },
+  {
+   "en": "Fold the table in the exhibit, reading every body against the three-kind restriction. Check the presented copy against the deposited digest. Then locate the failure in the failure case, at its index."
+  },
+  {
+   "en": "The package of this exhibit is a short text, held by its holder. Its digest: dcb447c24bb2f0eea476a13cf980eeb830e821816975d146895861c4cffab253\n\nThe table over it — every entry body of exactly three kinds:\nindex 0: HASH — digest of the package as deposited: dcb447c24bb2f0eea476a13cf980eeb830e821816975d146895861c4cffab253\nindex 1: REFERENCE — the package lives with its holder, at the custody address the reference names\nindex 2: STATE — deposited\nindex 3: STATE — in transit\nindex 4: STATE — released, on presentation of the completion receipt\n\nThe state fold runs deposited, in transit, released: the package's administrative states, each a receipted transition on the table's record.\n\nA presented copy of the package is checked against the deposited digest in the manner of replay: the copy as deposited returns MATCH. A copy with one word changed returns a different digest: no match, and the divergence is at the digest, before any question of custody arises.\n\nThe failure case: an entry carrying a fourth kind of content, the package itself, appended at index 5. It is not a table entry with extra content; it is a failure of the construction at that entry's address, detectable by any reader who folds the table and reads its bodies against the restriction."
+  },
+  {
+   "en": "What a compromise of the table exposes is the converse of the construction, and the chapter grades it exactly: fingerprints, from which nothing about the package's content is recoverable beyond confirmation of a presented copy; references, which disclose what was where, a real loss of confidentiality about the arrangement's shape; and states, which are the fold and are recomputable in any case. The loss is the map, not the library, and the conditional is the digest assumption, named. A displayed balance on such a platform is the same construction with a user interface: a projection, the fold over the record of the crossings that concern the viewer, standing only while it replays against the record it projects. And exit is the projection read toward departure: the departing holder carries their complete side of every pair, sufficient to re-derive their entire state under any other roof, and derives its completeness themselves, at the boundary of leaving, rather than accepting the platform's certification of it."
+  },
+  {
+   "en": "Assessment"
+  },
+  {
+   "en": "1. Name the three kinds of content a table entry's body may carry, and the fourth that fails the construction. 2. Why can no transition over the table's entries deliver the package? Name the assumption the digest half of the argument spends. 3. The presented copy with one word changed: what check fails, and at what value? 4. State the non-custodial claim at its exact grade: what is proved, what is a determination, and what check does the determination stand or fall by?"
+  },
+  {
+   "en": "What it proves, and what it does not prove"
+  },
+  {
+   "en": "What it proves: the table construction cannot transfer what it does not hold — the conditional is a theorem, and the antecedent is checkable by any party the table concerns, at receipt depth, entry by entry. What it does not prove: that any named platform satisfies the antecedent over its whole history, or that no custody is taken on a path outside the table. Those are a determination's standing (OPEN-12) and the exclusivity predicate (OPEN-4), and the chapter asserts the conditional and names the grades, and observes no platform."
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50."
+  },
+  {
+   "en": "Return to the table of contents"
+  }
+ ]
+}

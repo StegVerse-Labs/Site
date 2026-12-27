@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Check That Has Never Refused — StegLearn</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1a1a1a; --dim: #5a5a5a; --line: #c9c9c9; --bg: #ffffff; --card: #f4f4f2; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ececec; --dim: #a8a8a8; --line: #3d3d3d; --bg: #161616; --card: #202020; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px 48px; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 24px 0 6px; }
+  p { margin: 0 0 14px; }
+  .byline { color: var(--dim); font-size: 16px; margin-bottom: 18px; }
+  .note { color: var(--dim); font-size: 15px; }
+  .exhibit { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; white-space: pre-line; overflow-wrap: anywhere; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>The Check That Has Never Refused</h1>
+  <p class="byline">A StegLearn lesson, from the Failure Series: Detection and Remediation — F-37. The specimen is assessment round 3, finding R3-02, on the public record; the cure stands at anchor chain 351, with its twin.</p>
+  <p>A verifier is a program that takes a record and returns a verdict: the record stands, or it does not. Its check list is the whole of what its verdict means. If the list checks that every entry's hash follows from the entry before it, the verdict means exactly that — no more. It does not mean the record is complete, that it begins where records begin, or that it ends where its author says it ends, unless the list says those things too, in so many checks.</p>
+  <p>The specimen: the published recheck verifier, the program a stranger runs to check the anchor chains and the Base endpoint chain from the published copies. In assessment round 3, finding R3-02 (with the verifier_coverage finding beside it) showed what its check list did not say. It replayed the Base chain's middle and checked the links, but it was blind to the chain's genesis termination — where the replay should bottom out — and blind to its entry count; and its file mode could exit 0, the success code, over gaps in the record it was handed. A shortened Base chain, a re-based one, a copy with pieces missing: each could pass, because the verifier had never been built to refuse them. Its verdicts on whole records were true. Its silence about the ends was the defect.</p>
+  <h2>Detection</h2>
+  <p>The detection is negative testing, and it is a reader's act as much as a builder's: do not ask only what the checker accepts — ask what it has ever refused. Take the record and shorten it. Drop its genesis. Doctor its manifest. Feed each doctored copy to the checker and require two things: a refusal, and the refusal for the stated reason — a refusal that fires on the wrong defect proves nothing about the one you planted. A checker that has never been seen to refuse a shortened record is not known to check length, whatever its documentation claims. Coverage is demonstrated by refusals, not asserted by checklists.</p>
+  <h2>The act</h2>
+  <p>Work the miniature by hand. The record below is a chain of six entries under the rule: each entry's hash is the SHA-256 of the previous entry's hash, a newline, and the entry's text, starting from a genesis link of 64 zeros. The record states its count (6) and its terminal anchor (the sixth hash). Two verifiers are described by their check lists. Verifier M checks links only: every entry's stated hash recomputes from the previous entry's stated hash and its text. Verifier E checks links, and genesis termination (the first entry hangs from the genesis link and recomputes from it), and count (the entries number what the record states), and head (the last recomputed hash is the stated anchor). For each of the three doctored variants, name the verdict of each verifier — PASS or REFUSE — and why. Then check your verdicts against the printed results.</p>
+  <p class="exhibit">The record as filed — count: 6 — anchor: 6594b118aff6163c0f2f3a2c11ea0864281301a16ddf253c0591b834b43ea2d8
+
+1  e381c9236cc565cbee7a3ee0714ae3c9f3e463c17f9d53469b98d6bac0e75441  the record opens
+2  d6f4698bf0c62199da4e0759d9db1be50f8d232d65f8c32742baf7fff85eba3b  a crossing is proposed
+3  400cf5ea3146b3b78b98c33232277644dc7b51aba852848cca5d5c517398a8ae  the crossing is allowed
+4  b10e29bf2a187dcc54e5c8e5d97c75c6486a867c590360b6e2556103a7fd822e  a receipt is issued
+5  879a5539a0c715def172e0cdfba12b767a6e84615a7391a91d3ce02a896847a3  the receipt is anchored
+6  6594b118aff6163c0f2f3a2c11ea0864281301a16ddf253c0591b834b43ea2d8  the record closes
+
+Variant 1: entry 6 is removed. The record's statements are unchanged.
+Variant 2: entry 1 is removed. The record's statements are unchanged.
+Variant 3: entry 4's text is altered to read: a receipt is issued twice. Every stated hash is left as filed.
+
+Printed results: Variant 1 — M: PASS (every remaining link recomputes; M never counted, and never looked at the end). E: REFUSE (the count is 5 against a stated 6, and the last recomputed hash, 879a5539…, is not the stated anchor). Variant 2 — M: PASS (M takes the first hash it is handed as its starting point and checks the links after it; it never asks what the chain hangs from). E: REFUSE (the first entry's previous link is the first hash, e381c923…, not the genesis of 64 zeros — the chain does not terminate at genesis; the count is also 5 against 6). Variant 3 — M: REFUSE (entry 4's stated hash does not recompute from entry 3's hash and the altered text — the recomputation gives e347a690…, not the filed b10e29bf…; the link breaks). E: REFUSE (the same link break).</p>
+  <p>Verifier M is not a broken program. It does exactly what its check list says, and its PASS over variants 1 and 2 is a true statement — about the middle. The failure is the distance between what its verdict was taken to mean (the record stands) and what its list ever tested (the links). That distance is invisible until someone feeds it a record that is wrong in a way its list does not cover. Which is to say: until someone runs the negative test, nobody knows whether the checker checks the ends — not the builder, and not the reader who trusts its exit code.</p>
+  <h2>Remediation</h2>
+  <p>The remediation is the wave C form, and it stands on the record at the twin close AC 351 / DCAC 54. The verifier was rebuilt (its published hash moved from e60a442b… to 09fc573f292f202a6cce149404e52459126d9c7c650cc46ac93776acba5180a6) with the ends inside the verdict: genesis termination and branch reachability for the endpoint chain, close-span floors, twin presence, and published-manifest consistency, with the live chains verified in full. And the cure was proved the way this lesson teaches: a negative suite of eight doctored inputs — the Base chain with one entry removed, with 600 removed, with its last five removed, with its genesis removed, with its branch removed, the DCAC copy truncated, the manifest altered, and a doctored live export — each refused, exit code 1, for its intended reason, while the genuine runs, live and from files, exit 0. The negative suite is not a test of the record. It is the verifier's own proof that it checks what it claims to check.</p>
+  <h2>Assessment</h2>
+  <p>1. What does a verifier's verdict mean, exactly? 2. In the specimen, which two properties of the Base chain was the verifier blind to, and what could its file mode do over gaps? 3. Variants 1 and 2 both pass Verifier M and are refused by Verifier E: what does each variant show that the other does not? 4. Why must a negative test require the refusal to fire for the stated reason, and not merely to fire?</p>
+  <h2>What it proves, and what it does not prove</h2>
+  <p>What it proves: a checker's coverage can be demonstrated, by feeding it records that are wrong in named ways and watching it refuse each one for its reason; and a verdict can be rebuilt so the ends — genesis, count, head — are inside it, not assumed around it. What it does not prove: that the negative suite is complete. Eight doctored inputs refuse for eight reasons; a ninth way for a record to be wrong, untested, is still untested. The suite bounds what the checker is known to check. It does not bound what can go wrong.</p>
+  <p>Learning is open. Validation is the gated act, at the ratified $0.50.</p>
+  <p class="note"><a href="/">Return to the table of contents</a></p>
+</main>
+<script src="/i18n.js?v=5"></script>
+</body>
+</html>

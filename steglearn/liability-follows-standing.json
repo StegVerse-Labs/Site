@@ -1,0 +1,52 @@
+{
+ "page": "liability-follows-standing",
+ "title": "Liability Follows Standing — StegLearn",
+ "form": "lesson",
+ "languages": [
+  "en"
+ ],
+ "strings": [
+  {
+   "en": "Liability Follows Standing"
+  },
+  {
+   "en": "A StegVerse lesson, from the StegVerse record"
+  },
+  {
+   "en": "One question remains wherever standing has been built, and it is the reason standing matters to people who will never read a receipt chain for pleasure. When an act goes wrong, who answers for it? The ordinary arrangement answers badly, and it answers badly in a pattern regular enough to state as a mechanism. An act is performed by a system. The system was configured by a vendor, operated by a company, directed by a manager, owned through a holding structure, and insured by a carrier, and when the injured party comes looking for the owner of the act, each layer points at another. The vendor says it merely supplied a tool. The operator says it merely followed the configuration. The company says the decision was the system's. The system, being software, says nothing at all, which in practice is the most effective answer of the five. Liability, which is supposed to attach to whoever had the authority and took the act, instead flows downhill and pools wherever resistance is least: on whoever cannot afford to argue. The shell, the nominee, the automation layer, and the deciding system are all, functionally, devices for holding an act at arm's length from its owner."
+  },
+  {
+   "en": "Standing closes those exits one by one, not by moral argument but by construction. Every committed act cites the authority it acted under. The authority record names its source, and the source's own standing derives from a grant above it, and so on up a chain the record keeps whole. The act's ancestry, which defines its standing, is simultaneously a chain of answerability. To ask who answers for this act is to walk the same derivation as under what authority did it commit, and to arrive at the body whose grant stands at the head of it and whose standing was in force at the boundary. The record does not let that body say the act was not theirs: their grant is in its ancestry, receipted, with its scope, and the act is inside the scope. That is what the grant meant. A shell cannot absorb the liability, because the derivation does not stop at the shell; it stops where the record says the granting power actually sat. An automation layer cannot absorb it, because a layer is an instrument in the act's ancestry, not a source in the authority's ancestry. And a deciding system cannot absorb it, for the plainest reason of all: such a system holds no authority and can receive none. Authority is granted by sources that can answer for it. An SI system, however capable, can be granted scope to act, and every act it commits under that scope derives its standing from the grant, which means its acts land, by construction, on the granter's ledger of answerability. Capability does not dilute liability in this construction. It concentrates it, upward, along the very chain that made the capability usable. The general form, rendered at exactly its grade: only the real liability is applied to the real owner. Whether a particular grant was real, and whether a particular act fell inside its scope, are determinations, made case by case from the record. The principle says the record is where the answer lives."
+  },
+  {
+   "en": "The act"
+  },
+  {
+   "en": "Work the frozen failure case in the exhibit. From the record alone, walk the failed act's ancestry and name who answers for it. Then read the log-only rendering of the same failure and state which questions it leaves unanswerable."
+  },
+  {
+   "en": "THE WORKED FAILURE CASE (frozen for this lesson; a teaching case built on the record form):\n1 | c1dc9838fb6c29ad21cfaa4bb896338c0dc390ce2adf5255d78bf0602c4a15e3 | The root grant stands: the granting body grants the operator authority over crossings of this class, scope stated, on the record. (The root is cited, not derived: every chain of standing terminates at a root whose power stands otherwise than by a grant in the record.)\n2 | 6349daf91828809bc2182a5f6da567c7d0592f6f56d47031e45e0b466880f713 | The operator grants an SI system scope to act inside the operator authority: the system is an instrument in the act ancestry, never a source in the authority ancestry.\n3 | bcb514386baebae1301f66a063d4091f19e26f9f4958fa40c795c69ea1d538a0 | The SI system commits a crossing under the granted scope; the act cites the operator grant in its ancestry.\n4 | fb2d53d0c2573b4a1c11d0e429faf7fadaf9b59bdd6756ee68b7247a7320364e | The crossing fails at its destination: failed predicate DESTINATION_UNREACHED. The failure is receipted, naming the actor, the authority cited, and the predicate that failed.\nTerminal: fb2d53d0c2573b4a1c11d0e429faf7fadaf9b59bdd6756ee68b7247a7320364e\n\nTHE SAME FAILURE AS A LOG-ONLY RECORD (rendering, built for this lesson):\nERROR 03:12:07 settlement failed at destination; the system decided to retry; no further information is available."
+  },
+  {
+   "en": "The record answers in four steps. The failure names its actor and its failed predicate. The act cites the operator's grant. The operator's grant derives from the root grant, which the record cites at its head. The answer to who answers is the operator, under the root grant, for an act inside the granted scope, committed by an instrument that holds no authority of its own and can absorb none of the answerability. The log-only rendering answers none of this: it names no actor with an address, cites no authority, states no scope, and offers a decision attributed to the one party in the arrangement that cannot answer for anything. Everything the log leaves open, the record closes, and it closes it with the same entries that established the act's standing. Liability follows standing because both are read off one ancestry."
+  },
+  {
+   "en": "Assessment"
+  },
+  {
+   "en": "1. Recompute the case chain's terminal. 2. Name, from the record alone, who answers for the failed crossing, and walk the ancestry in order. 3. The SI system is proposed as the party that answers, since it committed the act: state, from the exhibit, the two reasons the record refuses that answer. 4. List the questions the log-only rendering leaves unanswerable that the record answers."
+  },
+  {
+   "en": "What it proves, and what it does not prove"
+  },
+  {
+   "en": "What it proves: on a receipted standing record, the question who answers is a derivation, performable by a stranger from the exhibit, and the four customary exits (shell, nominee, automation layer, deciding system) each fail against the record for a stated reason. What it does not prove: the disposition of any real case. Grants, scopes, and the chains that governed them are determined case by case, by whoever holds the determining role, from the record of that case."
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50."
+  },
+  {
+   "en": "Return to the table of contents"
+  }
+ ]
+}

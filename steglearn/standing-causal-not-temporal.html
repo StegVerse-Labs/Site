@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Standing Is Causal, Not Temporal — StegLearn</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1a1a1a; --dim: #5a5a5a; --line: #c9c9c9; --bg: #ffffff; --card: #f4f4f2; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ececec; --dim: #a8a8a8; --line: #3d3d3d; --bg: #161616; --card: #202020; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px 48px; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 24px 0 6px; }
+  p { margin: 0 0 14px; }
+  .byline { color: var(--dim); font-size: 16px; margin-bottom: 18px; }
+  .note { color: var(--dim); font-size: 15px; }
+  .exhibit { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; white-space: pre-line; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Standing Is Causal, Not Temporal</h1>
+  <p class="byline">A StegVerse lesson, from the StegVerse record</p>
+  <p>When a settlement settles under a revoked authorization, the natural first diagnosis is a timing problem: the check ran too early, the revocation came too late, and if only the system checked faster, closer to the moment of settlement, the gap would close. Speed feels like the variable because the failure is measured in time. The diagnosis is wrong, and not incomplete: wrong in kind. Consider what any amount of speed actually buys. Check standing a second before the act, then a millisecond before, then a microsecond. At every refinement the same structure remains: a check, then an act, and between them an interval, however thin, in which the world can change and the act cannot know. You cannot close an interval to zero by approaching it. A revocation inside the final interval defeats every purely temporal scheme, not because the scheme is slow, but because its shape is check, then act: two events with a gap between them by construction. Making the gap smaller changes the odds. It does not change the property, and a property that holds only when the timing is lucky is not a property of the system. It is a property of the afternoon.</p>
+  <p>The cure's shape has nothing to do with speed. The act is given a check inside the act of committing, at the commitment boundary, as a constituent part of the commitment itself. The derivation of standing and the commitment are not two events racing each other. The derivation is a gate the commitment must pass through in order to exist: if the derivation does not return standing, the commitment does not occur, and what occurs instead is the abort, receipted as such. The act is caused by a standing authority in the plain mechanical sense: trace the act's ancestry and the standing derivation is in it, upstream of the effect, as a condition of the effect's existence. Temporal standing asks how close together the check and the act were. Causal standing asks whether the check is in the act's ancestry, at the boundary where the act becomes irreversible. The first question has answers like within a second, which sound reassuring and prove nothing. The second has answers a stranger can verify from the record.</p>
+  <p>One bound stands on the section and stands here. Inside the system, between the boundary derivation and the decision to broadcast, nothing intervenes. But the broadcast crosses a network, and the receiving record's commitment is an event in another system. Whether standing can be made causal across that last crossing, so that the receiver's commitment is itself caused by a derivation at the receiver's boundary, is a structural question, not a timing one, and on the present record it stands open. This lesson teaches the in-system property and borrows nothing across the seam.</p>
+  <h2>The act</h2>
+  <p>Recompute the three traces in the exhibit. They are the same crossing attempted under three stated intervals between check and act, each with a revocation landing inside the interval, each commitment carrying its standing derivation at its own boundary. For each trace, write out the fold. Then state what changes across the three traces, and what does not.</p>
+  <p class="exhibit">Interval 60 seconds:
+1 | b55388b325160af026a5b55d0f07358419601e043c037e23a028bb77d71ea8a1 | The authority for the crossing stands, granted and unrevoked. Stated interval between a standing check and the act: 60 seconds.
+2 | a696645daededed9f4be4626dd9b879167d02d5b7372177e2aa39098c11ae5f3 | Revocation of the authority is receipted inside the interval, before the commitment boundary.
+3 | e15eac3b41379048d35b7a79156e9e29fecf7e3e4721281b0dd029ec55dc3cfe | The commitment is attempted. Its ancestry is read: the standing derivation at the commitment boundary returns FALLEN.
+4 | bfce136937d3116164a8516c2152d251aaf54aa783f48a99e7acc233bd26684c | The commitment does not occur. An abort is receipted in its place: no durable effect stands.
+Terminal: bfce136937d3116164a8516c2152d251aaf54aa783f48a99e7acc233bd26684c
+Fold: authority STANDS, then REVOKED, derivation FALLEN, commitment NONE, abort RECEIPTED.
+
+Interval 1 second:
+1 | 7bcacfd71c4f9ce3c4d6a8d0dbc74709c2d32b93ea73206af3b4b51f00a9b361 | The authority for the crossing stands, granted and unrevoked. Stated interval between a standing check and the act: 1 second.
+2 | c42e72b870a0c47a4828b6c90fe1a7ddc6829267667c06c7bd5ab71a582f1ff6 | Revocation of the authority is receipted inside the interval, before the commitment boundary.
+3 | 37d41721f9eede65b29bf8542b8e181a7440ec2c125cebca847380d8d4e950b9 | The commitment is attempted. Its ancestry is read: the standing derivation at the commitment boundary returns FALLEN.
+4 | a2d6e95e748007e9b71b4ea40b327b1c881a9f1a36eaa92eeb76ec89107f8ce3 | The commitment does not occur. An abort is receipted in its place: no durable effect stands.
+Terminal: a2d6e95e748007e9b71b4ea40b327b1c881a9f1a36eaa92eeb76ec89107f8ce3
+Fold: authority STANDS, then REVOKED, derivation FALLEN, commitment NONE, abort RECEIPTED.
+
+Interval 1 millisecond:
+1 | cdc3c93f588ed86e8cc6b853e78e45a9b7de35f0f99b888da40b16272e424218 | The authority for the crossing stands, granted and unrevoked. Stated interval between a standing check and the act: 1 millisecond.
+2 | 9bb2660b2d2ef49c23126c189871ee9a8aac22f0dc6358ef900f2aca10bfb488 | Revocation of the authority is receipted inside the interval, before the commitment boundary.
+3 | ae181b9341d4acc4bd89f9b74274da24c813c4af802717c8de4fce7c281af777 | The commitment is attempted. Its ancestry is read: the standing derivation at the commitment boundary returns FALLEN.
+4 | a9c5ca54508810c2551363b5a607639bce9513aba0e305ad5bb087f31f581241 | The commitment does not occur. An abort is receipted in its place: no durable effect stands.
+Terminal: a9c5ca54508810c2551363b5a607639bce9513aba0e305ad5bb087f31f581241
+Fold: authority STANDS, then REVOKED, derivation FALLEN, commitment NONE, abort RECEIPTED.</p>
+  <p>The terminals differ, because the stated intervals differ and the interval is part of the record. The folds do not differ: at sixty seconds, at one second, and at one millisecond, the derivation at the boundary returns FALLEN and the commitment does not occur. The interval was never the variable. The variable is order, and the companion lesson on the two orders shows the same crossing folding the other way when the revocation lands after the commitment instead of before it. Speed is retired as an instrument of governance: when somebody shows you an act and claims it was authorized, the question is never how quickly the permission was checked. The question is: show me the derivation in the act's ancestry, at its commitment boundary, and the record it derived from.</p>
+  <h2>Assessment</h2>
+  <p>1. Write the fold of the one-millisecond trace, step by step. 2. Across the three traces, the terminals differ and the folds agree: what accounts for each half of that sentence? 3. A vendor offers a check ten times faster than the one in the sixty-second trace: state, from the exhibit, what the offer changes and what it cannot change. 4. What single change to a trace would flip its fold, and is that change a change of speed or of order?</p>
+  <h2>What it proves, and what it does not prove</h2>
+  <p>What it proves: under the causal construction, the disposition of a commitment is invariant under the interval between check and act, because the derivation stands inside the commitment's ancestry; the exhibit's three traces fold identically at three intervals spanning five orders of magnitude. What it does not prove: standing across the receiving boundary of a broadcast, which stands open on the record, or the standing of any live act, which is derived at its own boundary and read from its own record.</p>
+  <p>Learning is open. Validation is the gated act, at the ratified $0.50.</p>
+  <p class="note"><a href="/">Return to the table of contents</a></p>
+</main>
+<script src="/i18n.js?v=5"></script>
+</body>
+</html>

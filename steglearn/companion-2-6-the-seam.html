@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Seam: Where the Derivation Cannot Close from Inside — StegLearn</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1a1a1a; --dim: #5a5a5a; --line: #c9c9c9; --bg: #ffffff; --card: #f4f4f2; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ececec; --dim: #a8a8a8; --line: #3d3d3d; --bg: #161616; --card: #202020; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px 48px; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 24px 0 6px; }
+  p { margin: 0 0 14px; }
+  .byline { color: var(--dim); font-size: 16px; margin-bottom: 18px; }
+  .note { color: var(--dim); font-size: 15px; }
+  .exhibit { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; white-space: pre-line; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>The Seam: Where the Derivation Cannot Close from Inside</h1>
+  <p class="byline">A StegVerse lesson, from the State Transitions Companion — Chapter Two: The Seam, §2.6</p>
+  <p>A commitment entry on the act chain makes the act irreversible within the system that keeps the chain. Some acts take their effect on a second record: a public ledger, another party's chain, a network whose entries this system does not keep. The act reaches that record by a broadcast, after which the receiving record may append its own commitment entry, the external commitment, under its own rule, in its own order. Between the boundary derivation and the external commitment there stand, in order: the in-system commitment entry, the broadcast, and the receiving record's own evaluation, if any, before its commitment.</p>
+  <p>The in-system derivation does not govern the external commitment. Extend the authority record by a closing entry after the in-system boundary point and before the receiving record appends its commitment. The in-system commitment is already appended; prefix determinacy fixes its verdict at its boundary, and nothing in the construction reaches forward to the receiving record, whose append is governed by its own rule over its own inputs. If the receiving record's rule commits on the strength of the broadcast alone, inheriting the sender's determination, the external commitment stands under an authority that has fallen by the time it commits: inheritance, reappearing one level up, across the seam between the two records. What would close it has the same shape as the cure at the boundary, applied one record further out: the receiving record's commitment must itself have causal standing, its ancestry containing a standing derivation performed at the receiving boundary, over the authority record as it stands at that point. Whether a given receiving ledger's construction admits such a derivation is a structural question about the receiving system. No faster sender-side check answers it: any sender-side derivation stands at a point strictly before the receiving commitment, and the closing that lands between them defeats it in the combined record. Temporal Standing across the remaining interval therefore stands UNRESOLVED, under the direction preserved in the chapter: no further spend on inconclusive timing results at the seam; a further examination, if one is run, is structural and includes the receiving boundary.</p>
+  <h2>The act</h2>
+  <p>Work the combined record in the exhibit: state the verdict at the in-system boundary, the verdict at the external commitment's point, and whether Temporal Standing holds of the external commitment. Name what is missing from the external commitment's ancestry.</p>
+  <p class="exhibit">The combined record. An act under grant ga reaches its in-system commitment boundary at point kb = 3. The boundary derivation stands in the commitment's ancestry and returns STANDS: the in-system commitment c is appended, with causal standing. The act's effect requires an external commitment on a receiving record, reached by a broadcast.
+
+A closing of ga is appended at index 5, after the boundary and before the receiving record appends its commitment. The receiving record's rule commits on the strength of the broadcast alone, inheriting the sender's determination.
+
+Stand(ga, the transition, at the external commitment's point, index 6) = FALLEN (clause 3).
+
+The external commitment stands. Temporal Standing, as a property of the external commitment, does not follow from the in-system theorem: the derivation that would have to govern it, at the receiving boundary, over the authority record as it stands at that point, is not in the external commitment's ancestry. Inheritance has reappeared one level up, across the seam between the two records. The exhibit stops here: what would close the seam is named in the analysis, and is not built by this lesson.</p>
+  <p>The exhibit is a counterexample construction, and it should be read as one: it does not report that any particular receiving ledger fails; it shows that the in-system cure, by itself, does not settle the property at the receiving boundary, on any combined record of this shape. The failure is located with the same precision as every other failure in the set: not 'the seam is risky', but 'the closing at index 5 stands between the boundary at 3 and the external commitment at 6, the verdict at 6 is FALLEN, and the commitment stands anyway, because its ancestry contains a broadcast and no derivation'. The seam is the final check challenge of the examination, listed open in the chapter's census, and this lesson derives nothing across it.</p>
+  <h2>Assessment</h2>
+  <p>1. Name the three things that stand, in order, between the boundary derivation and the external commitment. 2. In the exhibit, state the two verdicts and the index of the closing that separates them. 3. What shape must the cure at the seam take, and whose derivation must it be? 4. Why can no sender-side check, however fresh, close the seam?</p>
+  <h2>What it proves, and what it does not prove</h2>
+  <p>What it proves: the in-system theorem's boundary is exact — Temporal Standing does not extend across a broadcast to a receiving record whose commitment contains no boundary derivation of its own, and the counterexample is a construction on the combined record. What it does not prove: that the seam cannot be closed. The closing construction is shaped in the chapter and stands as OPEN-8, UNRESOLVED, under a preserved direction about what kind of examination may spend on it.</p>
+  <p>Learning is open. Validation is the gated act, at the ratified $0.50.</p>
+  <p class="note"><a href="/">Return to the table of contents</a></p>
+</main>
+<script src="/i18n.js?v=5"></script>
+</body>
+</html>

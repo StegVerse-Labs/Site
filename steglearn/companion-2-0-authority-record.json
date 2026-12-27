@@ -1,0 +1,52 @@
+{
+ "page": "companion-2-0-authority-record",
+ "title": "The Authority Record — StegLearn",
+ "form": "lesson",
+ "languages": [
+  "en"
+ ],
+ "strings": [
+  {
+   "en": "The Authority Record"
+  },
+  {
+   "en": "A StegVerse lesson, from the State Transitions Companion — Chapter Two: The Seam, §2.0"
+  },
+  {
+   "en": "Some transitions do a second kind of work: they create, delimit, or end the power to perform other transitions. A grant is a transition whose body carries an authority object: source, holder, scope, opens, closing. The source is the party granting, the holder the party granted to, the scope a decidable predicate over transitions — true when the transition is of the kind the grant covers — the opens the index at which the grant takes effect, and the closing either nothing yet or a closing condition. A scope must be decidable, not decorative: a scope that cannot be evaluated cannot be derived against, and a derivation that cannot be performed is a story in mathematical dress. An authority chain is a chain whose entries are grants, closings, and the derivations recorded under the standing function. A grant whose source is itself a holder under an earlier grant forms a link, and a grant's ancestry is the path from it back to a grant whose source holds its power otherwise than by a grant in the chain: a root."
+  },
+  {
+   "en": "A grant ends in one of two ways: its terms carry a closing condition, a predicate over the record whose satisfaction ends it, or it is ended by a closing entry appended by a source with the power to end it. A revocation is a closing entry whose effect is immediate at its own index. The ancestry is finite or the grant is defective: authority derived in a circle derives nothing, and a derivation that meets a cycle reports the cycle as its failure, at the link where the path revisits a grant. And nothing in the definition places authority inside the acts it authorizes. An act cites a grant, by digest, the way an entry cites its predecessor: the citation is a pointer, and the authority is the pointed record. The badge is the opposite construction, a conclusion carried inside the actor's own presentation; here, the receiver grades the citation against the record."
+  },
+  {
+   "en": "The act"
+  },
+  {
+   "en": "Walk the ancestry of g2 in the exhibit to its root. Then walk the defective record's ancestry and state where the derivation reports its failure."
+  },
+  {
+   "en": "The authority record of this exhibit: three grants standing as entries in one chain.\nseq 0 | prev null | hash 4d9d70d067be256b51b4de52ff434028e2fe413228360b3d5603fb68bd20ec0b | {\"aspect\":\"GRANT\",\"body\":\"grant g0: source the root (an owner acting on its own account)\",\"cost\":0,\"from\":null,\"to\":\"Office A\"} | ALLOW\nseq 1 | prev 4d9d70d067be256b51b4de52ff434028e2fe413228360b3d5603fb68bd20ec0b | hash 453d045e7c78772f8c4cd1dbfc80ea48b655ff4981ed7eabd3aa9e9c7a11b0cc | {\"aspect\":\"GRANT\",\"body\":\"grant g1: source Office A\",\"cost\":0,\"from\":null,\"to\":\"Holder B\"} | ALLOW\nseq 2 | prev 453d045e7c78772f8c4cd1dbfc80ea48b655ff4981ed7eabd3aa9e9c7a11b0cc | hash f85f2cecc53d1ea4ab7e1768f731f6325b3fae86a7a041e03e0830b249dd095f | {\"aspect\":\"GRANT\",\"body\":\"grant g2: source Holder B\",\"cost\":0,\"from\":null,\"to\":\"Holder C\"} | ALLOW\n\nThe ancestry of g2, walked link by link: g2 -> g1 -> g0 -> the root. The walk terminates: the ancestry is finite, and clause 4 of the standing derivation has somewhere to stop — at a root whose basis the record names and the derivation cites rather than derives.\n\nThe defective record: g3 is issued under g4, and g4 is issued under g3. The walk runs g3 -> g4 -> g3, and meets g3 a second time. The derivation reports the cycle as its failure, at the link where the path revisits a grant: authority derived in a circle derives nothing."
+  },
+  {
+   "en": "The two walks are the whole section in miniature. The first terminates, and because it terminates, every later derivation in this chapter has a clause 4 that can be discharged: each link checked, and the last link a citation. The second walk never terminates, and the construction's answer is not to average it or to trust it but to report it, at the link where the path revisits a grant. Note what the record does not contain: no entry asserts that any holder is powerful. The grants are entries like any others, with digests and positions, and everything about authority in the chapters that follow is derived from them and from nothing else."
+  },
+  {
+   "en": "Assessment"
+  },
+  {
+   "en": "1. State the five fields of a grant's authority object. 2. What must be true of a scope, and why? 3. Walk g2's ancestry: name the path, and state what stands at its end and how the derivation treats it. 4. In the defective record, where does the derivation report its failure, and what does a circular ancestry derive?"
+  },
+  {
+   "en": "What it proves, and what it does not prove"
+  },
+  {
+   "en": "What it proves: authority is a record before it is a conclusion — grants are entries, ancestry is a walk any reader can perform, and a circular ancestry is a detectable failure at a named link. What it does not prove: that any grant was genuinely issued by its named source. That is provenance, OPEN-2, applied to the authority record, where its stakes are highest: a provenance failure there does not merely falsify a history, it manufactures standing."
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50."
+  },
+  {
+   "en": "Return to the table of contents"
+  }
+ ]
+}
