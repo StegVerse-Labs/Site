@@ -53,10 +53,26 @@
      "title": "Anchor chain and interlacing",
      "body": "There is a real cause for a WikSI anchor chain, interlaced to as many other knowledge repositories as are available: the new method for generating, maintaining, and progressing knowledge. Topic chains fold into the corpus chain, corpus heads anchor into the main anchor chain, and other repositories interlace by holding each other's tips, with no content copied and no custody surrendered.",
      "hash": "9e411d1fb1ac529b36be2cc9b6345e7a921ffbd778fce5434d14843debe62ad2"
+    },
+    {
+     "seq": 7,
+     "timestamp": "2026-12-27T19:14:00-06:00",
+     "author": "Rigel Randolph",
+     "title": "The record and its preservation",
+     "body": "The record, as the term is used here, is the sources that exist today in whichever form they are publicly reviewable. A trained model publishes a curated version of what is available, through user interaction, but it cannot be called a source of record, because the sources used by any LLM cannot be publicly reviewed: the companies that own the models do not publicly display this information. That curation of knowledge is controlled by corporations, for financial gain. This endeavor must possess the opposite structure, in as much as it is possible to preserve the publicly reviewable knowledge that exists before it dissipates into a region where the knowledge is necessarily missing from current available resources. It aims to interface on both sides: within any LLM structure as a source of knowledge, and external to any LLM as a verifiable form of knowledge provenance.",
+     "hash": "114a9a7d3833e053e1d19788ffd94e38640254a22501fbb760661f316d418e8c"
+    },
+    {
+     "seq": 8,
+     "timestamp": "2026-12-27T19:15:00-06:00",
+     "author": "Rigel Randolph",
+     "title": "An extension of Wikipedia",
+     "body": "This makes the aim an extension of Wikipedia. WikSI does not replace the corpus Wikipedia's editors built, and it does not compete with it. It extends it: the same knowledge, in the same form, with the update governed, the provenance derivable, and the record preserved in a form that can stand inside any LLM structure as a source of knowledge and outside any LLM as a verifiable form of knowledge provenance.",
+     "hash": "40e85ed9e82ec430728fc5ff7f76bce2ab3517dfbb5d06abf78c4abd561d3d08"
     }
    ],
-   "head": "9e411d1fb1ac529b36be2cc9b6345e7a921ffbd778fce5434d14843debe62ad2",
-   "corpus_link": "3d8f1e907fda7e46789123b19c124ee31fc259999f5e854e684ad63e768546ee"
+   "head": "40e85ed9e82ec430728fc5ff7f76bce2ab3517dfbb5d06abf78c4abd561d3d08",
+   "corpus_link": "09fb64b2615538d778ecfd89f432944ce51b4f2e65b64060c56009fa7463f30b"
   },
   {
    "slug": "governed-update",
@@ -88,7 +104,7 @@
     }
    ],
    "head": "8ba2ec0d516150670560b0399e5110a0d4517fdc2e0eeb13686aa473c4cdf5b6",
-   "corpus_link": "691dfe3fe2d88e8e10190e2820128338b940d68a44223c21d5e4472541bbf224"
+   "corpus_link": "6c77f04480168f545cceed4013abac069fcd206a0d7098552209630db11824d6"
   },
   {
    "slug": "derived-grade",
@@ -120,10 +136,10 @@
     }
    ],
    "head": "293113c2f74bcf0cfd5757e7d0f6f4c1baef1dbd410a2db4a61cf69312c19c34",
-   "corpus_link": "56519bf13004190aaccb88fe5b54b53b46fd6f148f0a68980091a77f49863dbe"
+   "corpus_link": "8e39e55fb97a7f53c0a1c113f49a7dd02d828cd407b929865b5a0523258ae207"
   }
  ],
- "corpus_head": "56519bf13004190aaccb88fe5b54b53b46fd6f148f0a68980091a77f49863dbe",
+ "corpus_head": "8e39e55fb97a7f53c0a1c113f49a7dd02d828cd407b929865b5a0523258ae207",
  "interlace": {
   "article": "Hash chain",
   "count": 142,
