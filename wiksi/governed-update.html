@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Governed update - WikSI</title><style>body{font-family:Georgia,serif;max-width:46rem;margin:2.5rem auto;padding:0 1.2rem;line-height:1.55;color:#111}h1{font-size:1.9rem;border-bottom:1px solid #a2a9b1;padding-bottom:.3rem}h2{font-size:1.3rem;border-bottom:1px solid #c8ccd1;padding-bottom:.2rem;margin-top:2rem}a{color:#0645ad}.meta{color:#54595d;font-size:.92rem}.hash{font-family:monospace;font-size:.78rem;word-break:break-all}.entry{border-left:3px solid #c8ccd1;padding:.2rem 0 .2rem .8rem;margin:.7rem 0}button{font-size:1rem;padding:.35rem .9rem;cursor:pointer}.verdict{font-weight:bold}</style></head>
+<body data-slug="governed-update">
+<p class="meta"><a href="index.html">WikSI</a></p>
+<h1>Governed update</h1>
+<h2>Definition</h2><p>A governed update is a change to a knowledge record that enters as a governed act: proposed at a door, attributed to the node that proposed it, disposed ALLOW or NON-ALLOW, and folded into the record with a receipt. The update's standing comes from the act that admitted it, not from the fluency of its text.</p><h2>Derived grade on entry</h2><p>A proposed update lands at derived grade: readable at once, labeled unexamined, carrying no standing. The corpus is never blocked waiting for review, and never polluted by unexamined generation.</p><h2>Promotion by examination</h2><p>Standing is conferred only by a receipted examination act, performed by an editor whose own record qualifies them. Promotion is an act in the same chain, so the record shows not only what a page says, but the acts by which it came to stand.</p>
+<h2>Provenance</h2>
+<p>This page is the fold of the edit chain below, rederived at the act when needed.
+Topic head: <span class="hash">8ba2ec0d516150670560b0399e5110a0d4517fdc2e0eeb13686aa473c4cdf5b6</span></p>
+<div class='entry'><div><strong>1. Definition</strong></div><div class='meta'>2026-12-27T18:25:00-06:00 · Muse</div><div class='hash'>bbeeaf5dcc33ebd203562ca7deadf0784f9f44607610d92e1aae986d180105a0</div></div><div class='entry'><div><strong>2. Derived grade on entry</strong></div><div class='meta'>2026-12-27T18:25:00-06:00 · Muse</div><div class='hash'>d0040b2acce6c325e8fcac1e28c177014cfa5d2d2c71ae92fd243da649a6ad9d</div></div><div class='entry'><div><strong>3. Promotion by examination</strong></div><div class='meta'>2026-12-27T18:25:00-06:00 · Muse</div><div class='hash'>8ba2ec0d516150670560b0399e5110a0d4517fdc2e0eeb13686aa473c4cdf5b6</div></div>
+<p><button onclick="replayTopic()">Replay this chain</button></p>
+<p class="verdict" id="verdict"></p>
+
+<script>
+async function sha256hex(text){
+  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+  return [...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,"0")).join("");
+}
+async function replayTopic(){
+  const out = document.getElementById("verdict");
+  out.textContent = "Recomputing...";
+  const data = await (await fetch("data/topics.json")).json();
+  const slug = document.body.dataset.slug;
+  const topic = data.topics.find(t=>t.slug===slug);
+  let prev = "0".repeat(64);
+  for (const e of topic.entries){
+    const payload = JSON.stringify([prev, e.seq, e.timestamp, e.author, e.title, e.body]);
+    const h = await sha256hex(payload);
+    if (h !== e.hash){ out.textContent = "MISMATCH at entry " + e.seq; return; }
+    prev = h;
+  }
+  out.textContent = (prev === topic.head)
+    ? "MATCH. The chain recomputes to the published head " + topic.head.slice(0,16) + "..."
+    : "MISMATCH at the topic head.";
+}
+async function replayInterlace(){
+  const out = document.getElementById("verdict");
+  out.textContent = "Recomputing...";
+  const data = await (await fetch("data/wikipedia-hash-chain.json")).json();
+  let prev = "0".repeat(64);
+  for (const e of data.entries){
+    const payload = [prev, e.revid, e.parentid, e.sha1, e.timestamp, e.user].join("|");
+    const h = await sha256hex(payload);
+    if (h !== e.chain_hash){ out.textContent = "MISMATCH at revid " + e.revid; return; }
+    prev = h;
+  }
+  out.textContent = (prev === data.head)
+    ? "MATCH. " + data.count + " revisions recompute to the derived head " + data.head.slice(0,16) + "..."
+    : "MISMATCH at the derived head.";
+}
+</script>
+
+</body></html>
