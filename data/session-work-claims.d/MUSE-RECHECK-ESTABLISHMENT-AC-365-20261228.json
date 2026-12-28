@@ -10,7 +10,7 @@
       "repository": "StegVerse-Labs/Site",
       "branch": "recheck/establish-ac-365",
       "role": "IMPLEMENTATION",
-      "state": "CLAIMED_FOR_IMPLEMENTATION",
+      "state": "RELEASED_COMPLETE",
       "normalized_work_key": "door-conversion-06-recheck-establishment-ac-365",
       "dependency_surface_keys": [
         "site:recheck-establishment"
@@ -54,7 +54,11 @@
       "github_token_runtime_authority": "NONE",
       "non_tv_tvc_secret_or_token_used": false,
       "authority_effect": false,
-      "activation_effect": false
+      "activation_effect": false,
+      "pull_request": 1894,
+      "release_commit": "8254a2320228c46b8a1382bdf38c403b19e35db2",
+      "claim_released_at": "2026-12-28T19:44:19.627190+00:00",
+      "archive_eligible": true
     }
   ]
 }
