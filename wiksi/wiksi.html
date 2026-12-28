@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WikSI - WikSI</title><style>body{font-family:Georgia,serif;max-width:46rem;margin:2.5rem auto;padding:0 1.2rem;line-height:1.55;color:#111}h1{font-size:1.9rem;border-bottom:1px solid #a2a9b1;padding-bottom:.3rem}h2{font-size:1.3rem;border-bottom:1px solid #c8ccd1;padding-bottom:.2rem;margin-top:2rem}a{color:#0645ad}.meta{color:#54595d;font-size:.92rem}.hash{font-family:monospace;font-size:.78rem;word-break:break-all}.entry{border-left:3px solid #c8ccd1;padding:.2rem 0 .2rem .8rem;margin:.7rem 0}button{font-size:1rem;padding:.35rem .9rem;cursor:pointer}.verdict{font-weight:bold}</style></head>
+<body data-slug="wiksi">
+<p class="meta"><a href="index.html">WikSI</a></p>
+<h1>WikSI</h1>
+<h2>The seam named</h2><p>Wikipedia is the embodiment of the receipted corpus: every edit attributed, every revision kept, every dispute visible, so the knowledge carries standing because the acts that built it can be replayed. What AI does today touches that corpus at exactly one ungoverned point. It reads the record and answers from it, but the answer carries no attribution, no receipt, and no route back, and meanwhile the readers and editors who replenish the corpus are the ones thinning out. A governed AI update is generation that has to enter the way a Wikipedia edit enters: named, receipted, and checkable by anyone.</p><h2>The interface named</h2><p>The governed update interface is called WikSI, pronounced whiksey. Its write path is a crossing, and it is the only write path: an update arrives as a proposal carrying the revision it builds on, the sources it draws from by hash, the diff itself, and the proposer's NodeID. The gate disposes ALLOW or NON-ALLOW. Nothing enters by generation alone.</p><h2>Build form and rederivation</h2><p>The same build as StegLearn applies. The provenance of the current form of any page is a chain of edits, and that chain is rederived at the act, when needed. Provenance is not a store maintained beside the content; it is a computation run at the moment an act needs it.</p><h2>Interface form</h2><p>The interface is lightly conversational where there may be ambiguity in the prompt, and only there. Otherwise the returned information is presented in the same form it exists in now, the familiar page, to help prevent alienating those it serves. Provenance sits one tap beneath the page.</p><h2>Qualification by NodeID</h2><p>Qualification to edit runs by NodeID. A NodeID is precise, and it deliberately claims no personhood: whether a person is behind the device is not 100% confirmed, and that is not currently attainable. Qualification is therefore computed from the node's own receipt chain, never granted by an administrator and never resting on personhood.</p><h2>Anchor chain and interlacing</h2><p>There is a real cause for a WikSI anchor chain, interlaced to as many other knowledge repositories as are available: the new method for generating, maintaining, and progressing knowledge. Topic chains fold into the corpus chain, corpus heads anchor into the main anchor chain, and other repositories interlace by holding each other's tips, with no content copied and no custody surrendered.</p>
+<h2>Provenance</h2>
+<p>This page is the fold of the edit chain below, rederived at the act when needed.
+Topic head: <span class="hash">9e411d1fb1ac529b36be2cc9b6345e7a921ffbd778fce5434d14843debe62ad2</span></p>
+<div class='entry'><div><strong>1. The seam named</strong></div><div class='meta'>2026-12-27T18:23:00-06:00 · Rigel Randolph</div><div class='hash'>297e0af4008b09ad9e622a40740afdc86682c7c6e1b9b0c57b4015522c03a600</div></div><div class='entry'><div><strong>2. The interface named</strong></div><div class='meta'>2026-12-27T18:25:00-06:00 · Rigel Randolph</div><div class='hash'>d09ccf9e284072d922ed5cd1af88075069e5d4a9e1524babed98c67fd6855d3b</div></div><div class='entry'><div><strong>3. Build form and rederivation</strong></div><div class='meta'>2026-12-27T18:29:00-06:00 · Rigel Randolph</div><div class='hash'>2e13a29c5b5ece8d58d72c4ec87fc6d888cf71beed0818f21c6dbcc4a9527db7</div></div><div class='entry'><div><strong>4. Interface form</strong></div><div class='meta'>2026-12-27T18:32:00-06:00 · Rigel Randolph</div><div class='hash'>200ef5e618de3ce9c3e096ef00f1bd0c6701eeccb5102b3984d3a68bc914f567</div></div><div class='entry'><div><strong>5. Qualification by NodeID</strong></div><div class='meta'>2026-12-27T18:34:00-06:00 · Rigel Randolph</div><div class='hash'>eff5acebe7fcf85c58354fbad885b9931b8aa8bcf41b8bd2d3594701570a826d</div></div><div class='entry'><div><strong>6. Anchor chain and interlacing</strong></div><div class='meta'>2026-12-27T18:45:00-06:00 · Rigel Randolph</div><div class='hash'>9e411d1fb1ac529b36be2cc9b6345e7a921ffbd778fce5434d14843debe62ad2</div></div>
+<p><button onclick="replayTopic()">Replay this chain</button></p>
+<p class="verdict" id="verdict"></p>
+
+<script>
+async function sha256hex(text){
+  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+  return [...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,"0")).join("");
+}
+async function replayTopic(){
+  const out = document.getElementById("verdict");
+  out.textContent = "Recomputing...";
+  const data = await (await fetch("data/topics.json")).json();
+  const slug = document.body.dataset.slug;
+  const topic = data.topics.find(t=>t.slug===slug);
+  let prev = "0".repeat(64);
+  for (const e of topic.entries){
+    const payload = JSON.stringify([prev, e.seq, e.timestamp, e.author, e.title, e.body]);
+    const h = await sha256hex(payload);
+    if (h !== e.hash){ out.textContent = "MISMATCH at entry " + e.seq; return; }
+    prev = h;
+  }
+  out.textContent = (prev === topic.head)
+    ? "MATCH. The chain recomputes to the published head " + topic.head.slice(0,16) + "..."
+    : "MISMATCH at the topic head.";
+}
+async function replayInterlace(){
+  const out = document.getElementById("verdict");
+  out.textContent = "Recomputing...";
+  const data = await (await fetch("data/wikipedia-hash-chain.json")).json();
+  let prev = "0".repeat(64);
+  for (const e of data.entries){
+    const payload = [prev, e.revid, e.parentid, e.sha1, e.timestamp, e.user].join("|");
+    const h = await sha256hex(payload);
+    if (h !== e.chain_hash){ out.textContent = "MISMATCH at revid " + e.revid; return; }
+    prev = h;
+  }
+  out.textContent = (prev === data.head)
+    ? "MATCH. " + data.count + " revisions recompute to the derived head " + data.head.slice(0,16) + "..."
+    : "MISMATCH at the derived head.";
+}
+</script>
+
+</body></html>
