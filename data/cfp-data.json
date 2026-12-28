@@ -2,15 +2,13 @@
   "schema_version": "2.0.0",
   "season": 2026,
   "phase": "CFP_RANKINGS",
-  "last_updated": "2026-12-27T23:55:21Z",
+  "last_updated": "2026-12-28T00:34:11Z",
   "freshness": {
-    "generated_at": "2026-12-27T23:55:21Z",
+    "generated_at": "2026-12-28T00:34:11Z",
     "current_season_only": true,
     "historical_rankings_carried_forward": false,
     "rankings_state": "PUBLISHED_CURRENT_SEASON",
-    "source_errors": {
-      "next_games": "ValueError: ESPN scoreboard payload carries no current week number"
-    },
+    "source_errors": {},
     "supporting_source_observed": true
   },
   "sources": [
@@ -358,9 +356,9 @@
       "coaches_rank": 15,
       "sv_rank": 23,
       "conference_record": "6-3",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "Duke",
+      "next_date": "2026-12-28T22:00Z",
+      "next_home": true
     },
     {
       "seed": 17,
