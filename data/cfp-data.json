@@ -2,15 +2,13 @@
   "schema_version": "2.0.0",
   "season": 2026,
   "phase": "CFP_RANKINGS",
-  "last_updated": "2026-12-28T19:40:16Z",
+  "last_updated": "2026-12-28T19:55:25Z",
   "freshness": {
-    "generated_at": "2026-12-28T19:40:16Z",
+    "generated_at": "2026-12-28T19:55:25Z",
     "current_season_only": true,
     "historical_rankings_carried_forward": false,
     "rankings_state": "PUBLISHED_CURRENT_SEASON",
-    "source_errors": {
-      "next_games": "week 4: URLError: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)>"
-    },
+    "source_errors": {},
     "supporting_source_observed": true
   },
   "sources": [
@@ -1034,10 +1032,10 @@
       "home": "Virginia Tech",
       "away": "Army West Point",
       "home_score": 7,
-      "away_score": 7,
+      "away_score": 14,
       "home_record": "",
       "away_record": "",
-      "status": "2ND 13:30",
+      "status": "2ND 09:47",
       "kickoff": "2026-12-28T19:00:00Z",
       "conference": "acc",
       "note": "Army West Point Virginia Tech"
