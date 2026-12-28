@@ -10,7 +10,7 @@
       "repository": "StegVerse-Labs/Site",
       "branch": "anchors-a2-signing-custody-839-841",
       "role": "IMPLEMENTATION",
-      "state": "CLAIMED_FOR_IMPLEMENTATION",
+      "state": "RELEASED_COMPLETE",
       "normalized_work_key": "door-conversion-08-skap-establishment-anchor-issuance-subject-001-qubi-interlace-authorization-signing-839",
       "dependency_surface_keys": [
         "site:skap-signing-establishment",
@@ -48,7 +48,11 @@
       "github_token_runtime_authority": "NONE",
       "non_tv_tvc_secret_or_token_used": false,
       "authority_effect": false,
-      "activation_effect": false
+      "activation_effect": false,
+      "pull_request": 1896,
+      "release_commit": "22967839d414b8ec2cb1de7dd24db32778e615f8",
+      "claim_released_at": "2026-12-28T20:10:44.888118+00:00",
+      "archive_eligible": true
     }
   ]
 }
