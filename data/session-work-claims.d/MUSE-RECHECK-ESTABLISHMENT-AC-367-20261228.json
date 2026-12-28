@@ -10,7 +10,7 @@
       "repository": "StegVerse-Labs/Site",
       "branch": "recheck/establish-ac-367",
       "role": "IMPLEMENTATION",
-      "state": "CLAIMED_FOR_IMPLEMENTATION",
+      "state": "RELEASED_COMPLETE",
       "normalized_work_key": "door-conversion-06-recheck-establishment-ac-367",
       "dependency_surface_keys": [
         "site:recheck-establishment"
@@ -54,7 +54,11 @@
       "github_token_runtime_authority": "NONE",
       "non_tv_tvc_secret_or_token_used": false,
       "authority_effect": false,
-      "activation_effect": false
+      "activation_effect": false,
+      "pull_request": 1914,
+      "release_commit": "e265cc4f21d02f8111a87dbbb05496342b626349",
+      "claim_released_at": "2026-12-28T22:43:28.479000+00:00",
+      "archive_eligible": true
     }
   ]
 }
