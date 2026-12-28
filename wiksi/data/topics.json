@@ -1,0 +1,132 @@
+{
+ "name": "WikSI seed corpus",
+ "built": "2026-12-27",
+ "topics": [
+  {
+   "slug": "wiksi",
+   "title": "WikSI",
+   "entries": [
+    {
+     "seq": 1,
+     "timestamp": "2026-12-27T18:23:00-06:00",
+     "author": "Rigel Randolph",
+     "title": "The seam named",
+     "body": "Wikipedia is the embodiment of the receipted corpus: every edit attributed, every revision kept, every dispute visible, so the knowledge carries standing because the acts that built it can be replayed. What AI does today touches that corpus at exactly one ungoverned point. It reads the record and answers from it, but the answer carries no attribution, no receipt, and no route back, and meanwhile the readers and editors who replenish the corpus are the ones thinning out. A governed AI update is generation that has to enter the way a Wikipedia edit enters: named, receipted, and checkable by anyone.",
+     "hash": "297e0af4008b09ad9e622a40740afdc86682c7c6e1b9b0c57b4015522c03a600"
+    },
+    {
+     "seq": 2,
+     "timestamp": "2026-12-27T18:25:00-06:00",
+     "author": "Rigel Randolph",
+     "title": "The interface named",
+     "body": "The governed update interface is called WikSI, pronounced whiksey. Its write path is a crossing, and it is the only write path: an update arrives as a proposal carrying the revision it builds on, the sources it draws from by hash, the diff itself, and the proposer's NodeID. The gate disposes ALLOW or NON-ALLOW. Nothing enters by generation alone.",
+     "hash": "d09ccf9e284072d922ed5cd1af88075069e5d4a9e1524babed98c67fd6855d3b"
+    },
+    {
+     "seq": 3,
+     "timestamp": "2026-12-27T18:29:00-06:00",
+     "author": "Rigel Randolph",
+     "title": "Build form and rederivation",
+     "body": "The same build as StegLearn applies. The provenance of the current form of any page is a chain of edits, and that chain is rederived at the act, when needed. Provenance is not a store maintained beside the content; it is a computation run at the moment an act needs it.",
+     "hash": "2e13a29c5b5ece8d58d72c4ec87fc6d888cf71beed0818f21c6dbcc4a9527db7"
+    },
+    {
+     "seq": 4,
+     "timestamp": "2026-12-27T18:32:00-06:00",
+     "author": "Rigel Randolph",
+     "title": "Interface form",
+     "body": "The interface is lightly conversational where there may be ambiguity in the prompt, and only there. Otherwise the returned information is presented in the same form it exists in now, the familiar page, to help prevent alienating those it serves. Provenance sits one tap beneath the page.",
+     "hash": "200ef5e618de3ce9c3e096ef00f1bd0c6701eeccb5102b3984d3a68bc914f567"
+    },
+    {
+     "seq": 5,
+     "timestamp": "2026-12-27T18:34:00-06:00",
+     "author": "Rigel Randolph",
+     "title": "Qualification by NodeID",
+     "body": "Qualification to edit runs by NodeID. A NodeID is precise, and it deliberately claims no personhood: whether a person is behind the device is not 100% confirmed, and that is not currently attainable. Qualification is therefore computed from the node's own receipt chain, never granted by an administrator and never resting on personhood.",
+     "hash": "eff5acebe7fcf85c58354fbad885b9931b8aa8bcf41b8bd2d3594701570a826d"
+    },
+    {
+     "seq": 6,
+     "timestamp": "2026-12-27T18:45:00-06:00",
+     "author": "Rigel Randolph",
+     "title": "Anchor chain and interlacing",
+     "body": "There is a real cause for a WikSI anchor chain, interlaced to as many other knowledge repositories as are available: the new method for generating, maintaining, and progressing knowledge. Topic chains fold into the corpus chain, corpus heads anchor into the main anchor chain, and other repositories interlace by holding each other's tips, with no content copied and no custody surrendered.",
+     "hash": "9e411d1fb1ac529b36be2cc9b6345e7a921ffbd778fce5434d14843debe62ad2"
+    }
+   ],
+   "head": "9e411d1fb1ac529b36be2cc9b6345e7a921ffbd778fce5434d14843debe62ad2",
+   "corpus_link": "3d8f1e907fda7e46789123b19c124ee31fc259999f5e854e684ad63e768546ee"
+  },
+  {
+   "slug": "governed-update",
+   "title": "Governed update",
+   "entries": [
+    {
+     "seq": 1,
+     "timestamp": "2026-12-27T18:25:00-06:00",
+     "author": "Muse",
+     "title": "Definition",
+     "body": "A governed update is a change to a knowledge record that enters as a governed act: proposed at a door, attributed to the node that proposed it, disposed ALLOW or NON-ALLOW, and folded into the record with a receipt. The update's standing comes from the act that admitted it, not from the fluency of its text.",
+     "hash": "bbeeaf5dcc33ebd203562ca7deadf0784f9f44607610d92e1aae986d180105a0"
+    },
+    {
+     "seq": 2,
+     "timestamp": "2026-12-27T18:25:00-06:00",
+     "author": "Muse",
+     "title": "Derived grade on entry",
+     "body": "A proposed update lands at derived grade: readable at once, labeled unexamined, carrying no standing. The corpus is never blocked waiting for review, and never polluted by unexamined generation.",
+     "hash": "d0040b2acce6c325e8fcac1e28c177014cfa5d2d2c71ae92fd243da649a6ad9d"
+    },
+    {
+     "seq": 3,
+     "timestamp": "2026-12-27T18:25:00-06:00",
+     "author": "Muse",
+     "title": "Promotion by examination",
+     "body": "Standing is conferred only by a receipted examination act, performed by an editor whose own record qualifies them. Promotion is an act in the same chain, so the record shows not only what a page says, but the acts by which it came to stand.",
+     "hash": "8ba2ec0d516150670560b0399e5110a0d4517fdc2e0eeb13686aa473c4cdf5b6"
+    }
+   ],
+   "head": "8ba2ec0d516150670560b0399e5110a0d4517fdc2e0eeb13686aa473c4cdf5b6",
+   "corpus_link": "691dfe3fe2d88e8e10190e2820128338b940d68a44223c21d5e4472541bbf224"
+  },
+  {
+   "slug": "derived-grade",
+   "title": "Derived grade",
+   "entries": [
+    {
+     "seq": 1,
+     "timestamp": "2026-12-27T18:29:00-06:00",
+     "author": "Muse",
+     "title": "Definition",
+     "body": "Derived grade is the standing of content that has arrived and is readable, but has not been examined: it carries no authority, and every surface that shows it labels it as derived.",
+     "hash": "3338b77c0f7e2c3db38dc9ec0dec01b957f87bc3b161a969e2e6bc3014f6403e"
+    },
+    {
+     "seq": 2,
+     "timestamp": "2026-12-27T18:29:00-06:00",
+     "author": "Muse",
+     "title": "Origin of the form",
+     "body": "The form comes from the StegLearn language lifecycle: a language derived at a reader's selection is served at once, labeled derived, and promoted only when an examination act stands behind it. WikSI generalizes the lifecycle from languages to edits and topics.",
+     "hash": "f491847ccf7f59bc35f308fc251980b99f612442ade1e17991cd067d3d19390e"
+    },
+    {
+     "seq": 3,
+     "timestamp": "2026-12-27T18:29:00-06:00",
+     "author": "Muse",
+     "title": "Why it matters",
+     "body": "Derived grade is what lets generation be unlimited without being dangerous. Generation is free; standing is not. A corpus that can receive everything and stand behind only what was examined never has to choose between openness and trust.",
+     "hash": "293113c2f74bcf0cfd5757e7d0f6f4c1baef1dbd410a2db4a61cf69312c19c34"
+    }
+   ],
+   "head": "293113c2f74bcf0cfd5757e7d0f6f4c1baef1dbd410a2db4a61cf69312c19c34",
+   "corpus_link": "56519bf13004190aaccb88fe5b54b53b46fd6f148f0a68980091a77f49863dbe"
+  }
+ ],
+ "corpus_head": "56519bf13004190aaccb88fe5b54b53b46fd6f148f0a68980091a77f49863dbe",
+ "interlace": {
+  "article": "Hash chain",
+  "count": 142,
+  "head": "61d1091e9ed6ac46ca821452d780f69d1695f531b15921114c3885dd20476cbd"
+ }
+}

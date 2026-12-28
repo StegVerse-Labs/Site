@@ -1,0 +1,1287 @@
+{
+ "article": "Hash chain",
+ "source": "en.wikipedia.org revision history",
+ "derived_at": "2026-12-27",
+ "count": 142,
+ "head": "61d1091e9ed6ac46ca821452d780f69d1695f531b15921114c3885dd20476cbd",
+ "entries": [
+  {
+   "revid": 80694940,
+   "parentid": 0,
+   "sha1": "421e6d9b743f7653810a7f66aba622b5b495c651",
+   "timestamp": "2006-10-10T21:50:26Z",
+   "user": "Dwille",
+   "comment": "New article",
+   "chain_hash": "af30b92b95f5a1842c5c2d76368d1ff882d563db6204413cb3524e8615c3f713"
+  },
+  {
+   "revid": 80695423,
+   "parentid": 80694940,
+   "sha1": "c7386c0d435a2959e56341a6b371be7dc4be6df8",
+   "timestamp": "2006-10-10T21:53:16Z",
+   "user": "Dwille",
+   "comment": "Remove some bolding",
+   "chain_hash": "abbbcec4c28e26f92758ba13a252c6dc15a5f31d98ef026717e19564d89d32a7"
+  },
+  {
+   "revid": 81326845,
+   "parentid": 80695423,
+   "sha1": "488a3a58beaefae17572f93625247605188a55d0",
+   "timestamp": "2006-10-14T01:57:23Z",
+   "user": "MarshBot",
+   "comment": "Adding {{linkless}} template to orphan article",
+   "chain_hash": "fbaf05e3f46cfe1d46715aa100ae53e125247b20ac9424f99b95e9525f5c05c6"
+  },
+  {
+   "revid": 97348073,
+   "parentid": 81326845,
+   "sha1": "cc6aa22b05a1c5f2f0ded09a3c01e4b771fca07f",
+   "timestamp": "2006-12-30T15:35:06Z",
+   "user": "84.167.195.86",
+   "comment": "",
+   "chain_hash": "d0c3d4a2f9576e5e590d464189c64be624962abf4e29e195ccdf659b53cf011c"
+  },
+  {
+   "revid": 97348537,
+   "parentid": 97348073,
+   "sha1": "e5f1a1d304b6143dd9d018eeca29eda05921c8f6",
+   "timestamp": "2006-12-30T15:37:59Z",
+   "user": "84.167.195.86",
+   "comment": "",
+   "chain_hash": "85750fc4fe1e8a4ca4cda7141c0f9bac20b113070564a622c11554dcb2c0cfb9"
+  },
+  {
+   "revid": 97348896,
+   "parentid": 97348537,
+   "sha1": "7db971d844869af617b6ff23bb34083769b117d8",
+   "timestamp": "2006-12-30T15:40:39Z",
+   "user": "84.167.195.86",
+   "comment": "",
+   "chain_hash": "510d501a2e60b1834579be1e5f838c364c4184e014ef208c132ab6168ac0cbea"
+  },
+  {
+   "revid": 97540791,
+   "parentid": 97348896,
+   "sha1": "174df49539b0eaff95b9c84458b0397c39f57674",
+   "timestamp": "2006-12-31T14:12:37Z",
+   "user": "84.167.173.188",
+   "comment": "",
+   "chain_hash": "74604f1002c1d67636eec95f5af05723f220386ad9a75a57dbad663616b5d379"
+  },
+  {
+   "revid": 111446607,
+   "parentid": 97540791,
+   "sha1": "6cdf38894ba0246a88297cfd62c6a3b20cd7fb82",
+   "timestamp": "2007-02-27T23:27:03Z",
+   "user": "Davidgothberg",
+   "comment": "/* See also */ Added a links to \"Challenge-response authentication\" and \"Key strengthening\".",
+   "chain_hash": "55943501dcdcffcebc1bcfde96c08307504eb0c926a3745cc9666621388bf470"
+  },
+  {
+   "revid": 111455200,
+   "parentid": 111446607,
+   "sha1": "f24dd178f46da4089282d4ef8a5cae33b17a013c",
+   "timestamp": "2007-02-28T00:06:27Z",
+   "user": "Davidgothberg",
+   "comment": "Added short intro. Changed links to \"hash function\" to \"cryptographic hash function\" instead. Added see also \"One-time password\".",
+   "chain_hash": "96674a3c02c0b1a6472e040236242cb3d67be5751a957dfc1ab4fa0cb41f9e59"
+  },
+  {
+   "revid": 111459545,
+   "parentid": 111455200,
+   "sha1": "ddf39113e036326839b43e7aacf0e66711e32e8b",
+   "timestamp": "2007-02-28T00:26:17Z",
+   "user": "Davidgothberg",
+   "comment": "/* Applications */ Linked to \"Leslie Lamport\" and removed the word \"first\" since we don't know if he was first with the idea.",
+   "chain_hash": "345d524ec3c3f2f157cdca36307f6865da240e32330a71aa17abf63414b0c0f4"
+  },
+  {
+   "revid": 120158203,
+   "parentid": 111459545,
+   "sha1": "2c106f129e746c52de7377f66333de7f2637d60b",
+   "timestamp": "2007-04-04T04:54:30Z",
+   "user": "69.107.127.32",
+   "comment": "/* Definition */",
+   "chain_hash": "a9f045fdc76c097aabf0381f5b6731ef5dfe708c251c402f4072fe0d82df3b9b"
+  },
+  {
+   "revid": 120158318,
+   "parentid": 120158203,
+   "sha1": "ddf39113e036326839b43e7aacf0e66711e32e8b",
+   "timestamp": "2007-04-04T04:55:08Z",
+   "user": "69.107.127.32",
+   "comment": "/* Definition */",
+   "chain_hash": "8fb61171bb12d54677f1cebd7fe25fa8eb81432fa20c1816840410d2a1e603ca"
+  },
+  {
+   "revid": 155888469,
+   "parentid": 120158318,
+   "sha1": "62b7105511f0964374f3c001c08b8c4aa64c2734",
+   "timestamp": "2007-09-05T18:45:57Z",
+   "user": "Armando",
+   "comment": "/* Applications */",
+   "chain_hash": "18625a7ebd18952a5edf1534928e66a25689bc6eb08930185680d0975674f33e"
+  },
+  {
+   "revid": 203616490,
+   "parentid": 155888469,
+   "sha1": "30835422ce84ac772c730fb0398de645bca0b33c",
+   "timestamp": "2008-04-05T22:43:19Z",
+   "user": "68.0.124.33",
+   "comment": "/* Applications */ {{main|S/KEY}}",
+   "chain_hash": "f74b1c333cbebd9aeb54bbebc7d2a3779b90548d6837888ab55658f504578935"
+  },
+  {
+   "revid": 204454171,
+   "parentid": 203616490,
+   "sha1": "9906f1bec23ff3300dcfde61583f867f9a169dc1",
+   "timestamp": "2008-04-09T14:15:50Z",
+   "user": "Intgr",
+   "comment": "/* Applications */ grammar tweak",
+   "chain_hash": "3bde51040a1d46996d9496cfac9ba717694ef3c41e7cb3b8d1ffb5ea1cda4785"
+  },
+  {
+   "revid": 207919785,
+   "parentid": 204454171,
+   "sha1": "b95875d9fd024aa9b9492e752ade256d62f622a4",
+   "timestamp": "2008-04-24T18:29:28Z",
+   "user": "Friedo",
+   "comment": "/* Applications */",
+   "chain_hash": "20877dac4059c4b49020c930b05c8fded04324e2ccabd88492ae333f8e60016a"
+  },
+  {
+   "revid": 341632521,
+   "parentid": 207919785,
+   "sha1": "763b23bc6b99f5877ea5a1bea0cceeec81c44b11",
+   "timestamp": "2010-02-03T05:55:14Z",
+   "user": "140.182.73.205",
+   "comment": "/* Applications */ impossible is too harsh a word///since nothing is perfectly secure",
+   "chain_hash": "b4108fa6ca607a2a24b622a9a9fa103716909c1f0b8d14455fce94ef3fe2b1b9"
+  },
+  {
+   "revid": 341658838,
+   "parentid": 341632521,
+   "sha1": "f8c0d402204fe40e35b6dfad0391cbd74d1f1da2",
+   "timestamp": "2010-02-03T10:32:35Z",
+   "user": "TankMiche",
+   "comment": "/* Applications */ I agreed with changing \"impossible\", but \"sould be\" is a bit too much: how about describing problems with non-ideal cryptographic hash function somewhere below, instead?",
+   "chain_hash": "d74c80d233d412734dcedbb3aac496bf34c8c77840cc4c6aa6fed8cdc0126916"
+  },
+  {
+   "revid": 395339685,
+   "parentid": 341658838,
+   "sha1": "34a0bb82d650e9f56308a024e1252d85744c75f0",
+   "timestamp": "2010-11-07T12:48:28Z",
+   "user": "Smallman12q",
+   "comment": "/* References */ * [http://www.cs.pitt.edu/~kirk/cs1501/animations/CHashing.html Chain Hashing Animation]",
+   "chain_hash": "e96cf45011cb945847886e3b18c54f53e109cc09c54edb5831f477e34ea98616"
+  },
+  {
+   "revid": 414721489,
+   "parentid": 395339685,
+   "sha1": "8fdd364e0d7cf6f1200e0ba5907a2d7029242aed",
+   "timestamp": "2011-02-19T02:39:18Z",
+   "user": "Daira Emma Hopwood",
+   "comment": "/* See also */ remove key stretching (not particularly relevant)",
+   "chain_hash": "2898a08c0da7b0208e6dc83917fbf6ed30c319f1c46aab621dc26c051bb1fd89"
+  },
+  {
+   "revid": 416182134,
+   "parentid": 414721489,
+   "sha1": "655e2fcd69a960de3c6c6a5b70957b0fe6a745e5",
+   "timestamp": "2011-02-27T10:10:10Z",
+   "user": "Luckas-bot",
+   "comment": "r2.7.1) (robot Adding: [[zh:\u54c8\u5e0c\u94fe(Hash Chain)]]",
+   "chain_hash": "ae09ab79922637ac2430b495070d659d0c77b430ab78f76f7ddb32890936f316"
+  },
+  {
+   "revid": 416273573,
+   "parentid": 416182134,
+   "sha1": "8234603bbbc9b02d9b5ba662f374fa32dfb4048a",
+   "timestamp": "2011-02-27T22:10:14Z",
+   "user": "Xqbot",
+   "comment": "robot Modifying: [[zh:\u54c8\u5e0c\u94fe]]",
+   "chain_hash": "11bfbd680ae03fa7e2f3d04e8aae1a49dcaa24d0d9e43ca986c327cd9ea3f61f"
+  },
+  {
+   "revid": 420865073,
+   "parentid": 416273573,
+   "sha1": "9f8559e1fea70da58b5b15e8aabe69dd15a50f10",
+   "timestamp": "2011-03-26T20:25:30Z",
+   "user": "78.54.154.53",
+   "comment": "The linked \"Chain Hashing\" algorithm has nothing to do with the \"Hash Chain\" described in this page. The former just describes how values get stored in a \"chain\" when hash key collisions occur.",
+   "chain_hash": "bb6b91d466949fe6bf10b672665c88ad071384ad547fd69d9df5d5714b7a2027"
+  },
+  {
+   "revid": 451882575,
+   "parentid": 420865073,
+   "sha1": "66d4c8bcb46f142a3edb2008d5351c640a7b72a5",
+   "timestamp": "2011-09-22T17:49:04Z",
+   "user": "Glom2215",
+   "comment": "",
+   "chain_hash": "f48c203b6f3613f753f86d581ba12f72e24f043673750f066597c824eab2289e"
+  },
+  {
+   "revid": 451882879,
+   "parentid": 451882575,
+   "sha1": "f887fe221cf3d9437b0e2dfcacfb5cd234108659",
+   "timestamp": "2011-09-22T17:51:11Z",
+   "user": "Glom2215",
+   "comment": "",
+   "chain_hash": "376d14f403715f42d760f4d43e64a2e792cbba5b58f0c1733d036b8558aece1d"
+  },
+  {
+   "revid": 464782512,
+   "parentid": 451882879,
+   "sha1": "0d2d6e21e74790116cde10be6f69fdb68169fbba",
+   "timestamp": "2011-12-08T15:50:49Z",
+   "user": "Z\u00e9roBot",
+   "comment": "r2.7.1) (Robot: Adding [[ja:\u30cf\u30c3\u30b7\u30e5\u30c1\u30a7\u30a4\u30f3]]",
+   "chain_hash": "9bc0a669b22eeed0b402147f95d79cd7a61d3b7d7eab1773f526ba8eb95edd00"
+  },
+  {
+   "revid": 491154422,
+   "parentid": 464782512,
+   "sha1": "63982571301b0468f66a347c45a041206621c63a",
+   "timestamp": "2012-05-07T10:18:21Z",
+   "user": "218.248.24.3",
+   "comment": "/* See also */",
+   "chain_hash": "6043afb6b93dc8a666b5932c96f636c40af5c12e223afd7519632b409bbc8921"
+  },
+  {
+   "revid": 503337971,
+   "parentid": 491154422,
+   "sha1": "e8dfe3904b12a0823367c5d37c5dd214a605dc6d",
+   "timestamp": "2012-07-20T20:50:58Z",
+   "user": "82.25.220.134",
+   "comment": "See also: Key stretching",
+   "chain_hash": "6911e9ba3ba0900695d1874f74e8e10b35963b68dd529535a162deb6ab581408"
+  },
+  {
+   "revid": 521670024,
+   "parentid": 503337971,
+   "sha1": "6e6eb49e34422b42b169a02da93ee1bea3d426ff",
+   "timestamp": "2012-11-06T14:02:27Z",
+   "user": "41.222.245.13",
+   "comment": "",
+   "chain_hash": "a2a63a79ae025b9970ca35231d7719464cbb50179be90d56ac79e77599931f53"
+  },
+  {
+   "revid": 521670243,
+   "parentid": 521670024,
+   "sha1": "2ac8dcad439a6247729b40fb9cfdd90d49529461",
+   "timestamp": "2012-11-06T14:04:37Z",
+   "user": "41.222.245.13",
+   "comment": "/* Definition */",
+   "chain_hash": "2083c6a51026c7c7d5708b6e600f1b4cb38ca58be1a75e313be8e8abdf5618aa"
+  },
+  {
+   "revid": 521676213,
+   "parentid": 521670243,
+   "sha1": "edeec120d28e494fdef0e27477983b8d57b5972d",
+   "timestamp": "2012-11-06T14:59:03Z",
+   "user": "67.194.176.219",
+   "comment": "Removed subject-verb agreement error",
+   "chain_hash": "0d104edebdefd71f1b86b4138b71f26ad10f51d24cfa5d2d89a87bbd51b80137"
+  },
+  {
+   "revid": 532468608,
+   "parentid": 521676213,
+   "sha1": "3e010fd91f8fd0f32b382b9275c3bc4bd9ac2fe4",
+   "timestamp": "2013-01-11T01:38:53Z",
+   "user": "Iryanb",
+   "comment": "/* See also */",
+   "chain_hash": "b61d72233023f3dc9be1373c8204ae7a505d08c8414eb595f2b4d2595b6d4ef8"
+  },
+  {
+   "revid": 532470204,
+   "parentid": 532468608,
+   "sha1": "a98027de92b4804fa27304130d51208e537c5283",
+   "timestamp": "2013-01-11T01:50:26Z",
+   "user": "Iryanb",
+   "comment": "",
+   "chain_hash": "a11513d5482ef5b93d22add58cf940abcb04c6fba4d98ebc5bd0b3e134f8b05a"
+  },
+  {
+   "revid": 532629184,
+   "parentid": 532470204,
+   "sha1": "2c7992aada6dc0299b5e0bff4235bc114b74a97a",
+   "timestamp": "2013-01-12T01:15:51Z",
+   "user": "Mgault999",
+   "comment": "/* Binary hash chains */",
+   "chain_hash": "f3449c68c6863e76a22e113f6869aa995bd049157a979512dbedda9a49c9ea59"
+  },
+  {
+   "revid": 540910129,
+   "parentid": 532629184,
+   "sha1": "2f3ce7a4878aee81a751a6e9cbd4990abce467c0",
+   "timestamp": "2013-02-27T11:00:42Z",
+   "user": "89.150.22.136",
+   "comment": "/* Binary hash chains */",
+   "chain_hash": "c503cb585c9b6ccaaf16d933624e2da4303a2e705d1b60a17aee837e19e42e59"
+  },
+  {
+   "revid": 544561835,
+   "parentid": 540910129,
+   "sha1": "61e4f01af241c9d7d2882af06377420a3d81dc56",
+   "timestamp": "2013-03-16T05:42:12Z",
+   "user": "Addbot",
+   "comment": "[[User:Addbot|Bot:]] Migrating 2 interwiki links, now provided by [[Wikipedia:Wikidata|Wikidata]] on [[d:q5678864]]",
+   "chain_hash": "b7b30704f99fd89b18c83a84a8b5e5ea9b3e573a464595c1a7a1dc05686d0029"
+  },
+  {
+   "revid": 583275555,
+   "parentid": 544561835,
+   "sha1": "cd8c18e12f00855ba5fc44e25b1ce7f0421f4054",
+   "timestamp": "2013-11-25T19:40:32Z",
+   "user": "Knightly-pen",
+   "comment": "Made introduced maths explicit.",
+   "chain_hash": "9b17fe3ac288a3378c904dc31b14edbfe22812b2c7a3a03815aeb14f01683203"
+  },
+  {
+   "revid": 613542318,
+   "parentid": 583275555,
+   "sha1": "c0a95181feb1a6f77d9b099761b90358ffbdcf24",
+   "timestamp": "2014-06-19T10:05:12Z",
+   "user": "210.210.184.25",
+   "comment": "/* Binary hash chains */",
+   "chain_hash": "9b93466de648be9cecd425342ece84c97179f0a1c89bafbbf065057bbcafc419"
+  },
+  {
+   "revid": 618799118,
+   "parentid": 613542318,
+   "sha1": "facfc68fa65f168cabc013e3f6eab1f0cb8e044a",
+   "timestamp": "2014-07-28T10:32:41Z",
+   "user": "Cloud200",
+   "comment": "/* Binary hash chains */ [[Merkle tree]]",
+   "chain_hash": "74d2207934c75cad22db0fd0a4c86e83e1a85372507750b8dc5707c275e9a78b"
+  },
+  {
+   "revid": 618799142,
+   "parentid": 618799118,
+   "sha1": "7ec36bcc218b5027cc841d66ddfbabec54f4c8b3",
+   "timestamp": "2014-07-28T10:32:58Z",
+   "user": "Cloud200",
+   "comment": "/* Binary hash chains */ typo",
+   "chain_hash": "06aad02ff44066a9b7947de937a654d42c5f04f9b672d83728d48bdaeb41be92"
+  },
+  {
+   "revid": 640506735,
+   "parentid": 618799142,
+   "sha1": "5008353ba8580f9e9cea8c7d9e6a970421366a9c",
+   "timestamp": "2015-01-01T13:24:12Z",
+   "user": "Gadget850",
+   "comment": "refbegin, replaced: <div class=\"references-small\">\n<references /> \u2192 {{reflist}}, </div> \u2192 {{refend}} using [[Project:AWB|AWB]]",
+   "chain_hash": "4a1fd1dd74a04ae758168ff4fea6e9b259059b57066f38337cac1f4d39f12a5b"
+  },
+  {
+   "revid": 642440711,
+   "parentid": 640506735,
+   "sha1": "9e611282ad6b302a69e2cfefaf99f623e4cdc21b",
+   "timestamp": "2015-01-14T11:24:07Z",
+   "user": "91.207.88.251",
+   "comment": "/* See also */",
+   "chain_hash": "c6162cce53471e591598967b0b9b104e2ca9cb17c0a3dd82d24775e2681e62b6"
+  },
+  {
+   "revid": 642442064,
+   "parentid": 642440711,
+   "sha1": "d42b33761a5ac7433b75cc3d3e03a13dfc408644",
+   "timestamp": "2015-01-14T11:41:01Z",
+   "user": "Konst.cranky",
+   "comment": "",
+   "chain_hash": "4805e49cf467b1272d744c9c36d77da6dafea51fc2b3643fb16564b32e7a3f42"
+  },
+  {
+   "revid": 642449563,
+   "parentid": 642442064,
+   "sha1": "08a0b0e3c6173261ff3a048232d5e8a8d9cb51b7",
+   "timestamp": "2015-01-14T13:08:24Z",
+   "user": "91.230.41.194",
+   "comment": "/* Hasq hash chains */",
+   "chain_hash": "e9e5430463f95544b0dc9f7ccb4e2aa2683987094e57224286a0a51eaab44c73"
+  },
+  {
+   "revid": 642451242,
+   "parentid": 642449563,
+   "sha1": "e515881eba6894437ee949bcf328d089df92bf68",
+   "timestamp": "2015-01-14T13:25:39Z",
+   "user": "91.230.41.194",
+   "comment": "/* Hasq hash chains */",
+   "chain_hash": "edb5720eb13f2e34849f08557f53ab2c0e73cff0e7f7bfdc78a4eba339a057fd"
+  },
+  {
+   "revid": 642451404,
+   "parentid": 642451242,
+   "sha1": "c498fabbcc400cefd97c5181923476c08d434dba",
+   "timestamp": "2015-01-14T13:27:29Z",
+   "user": "91.230.41.194",
+   "comment": "/* Hasq hash chains */",
+   "chain_hash": "eb2199672e4f8336333bc8dd6dd709bfdc2882cf7d78303a584b7246bf4ee26a"
+  },
+  {
+   "revid": 654385945,
+   "parentid": 642451404,
+   "sha1": "2b75fed223c82fda85ce0bd5a35527de7ec40447",
+   "timestamp": "2015-03-31T19:38:45Z",
+   "user": "86.184.161.129",
+   "comment": "move bolding to first mention of headword",
+   "chain_hash": "bc2f4bf3636a46b296778819580ecb97611b84aa452b5f09965f76f59918f0b2"
+  },
+  {
+   "revid": 660338343,
+   "parentid": 654385945,
+   "sha1": "343360ecf88a9b78d65b5d1bb96353aa748f242d",
+   "timestamp": "2015-05-02T00:06:16Z",
+   "user": "Tuankiet65",
+   "comment": "Formatting",
+   "chain_hash": "577940b8ae5bd995b87410454eccc0953941451212d86f366dfefe866d6c57cc"
+  },
+  {
+   "revid": 686647649,
+   "parentid": 660338343,
+   "sha1": "d1ac13cfd56b2df2e9360445f7ec85a6f5039670",
+   "timestamp": "2015-10-20T12:07:53Z",
+   "user": "77.56.53.183",
+   "comment": "/* See also */",
+   "chain_hash": "2a7f10a6caf44ee90716d1fac2596a28c294da84372d21bb02d6f60c5c07f070"
+  },
+  {
+   "revid": 686647705,
+   "parentid": 686647649,
+   "sha1": "b1ea9b9894d46a65e6f82269cf8f68fb341e2001",
+   "timestamp": "2015-10-20T12:08:29Z",
+   "user": "77.56.53.183",
+   "comment": "/* See also */",
+   "chain_hash": "e6c0ec27c2ff2ee30ca28ee8e4945000b7e945d8a801357dc7adc5b343c617f9"
+  },
+  {
+   "revid": 705542863,
+   "parentid": 686647705,
+   "sha1": "94c8122bb57bfe3f0544347cc969278822368c31",
+   "timestamp": "2016-02-18T02:49:59Z",
+   "user": "118.97.58.66",
+   "comment": "/* Definition */",
+   "chain_hash": "a616642fdcda254a08fcd4c46a5dcd7abdba0d0bf0dcebad263a1025e32071d0"
+  },
+  {
+   "revid": 705542915,
+   "parentid": 705542863,
+   "sha1": "84d10db98706fbfaf6a471132dc9539b0abef5b7",
+   "timestamp": "2016-02-18T02:50:24Z",
+   "user": "118.97.58.66",
+   "comment": "/* Definition */",
+   "chain_hash": "20cc3b53b213cfa233a72c7f50a023a90ade44dbe0022c8982bd9dc24344439e"
+  },
+  {
+   "revid": 731691257,
+   "parentid": 705542915,
+   "sha1": "5688cdb95a2e3fbfed9b1a84e0211b4527515d8e",
+   "timestamp": "2016-07-26T22:27:15Z",
+   "user": "138.44.192.14",
+   "comment": "/* Hasq hash chain */",
+   "chain_hash": "33367867df70c9176b3e881df6b5311f5fa8c784be7b74fb5ab82a695e99007f"
+  },
+  {
+   "revid": 731737984,
+   "parentid": 731691257,
+   "sha1": "efc302350dbef09d2526fe8a4bb66f4b6f92de92",
+   "timestamp": "2016-07-27T06:12:36Z",
+   "user": "Yobot",
+   "comment": "[[WP:CHECKWIKI]] error fixes using [[Project:AWB|AWB]] (12058)",
+   "chain_hash": "38f132e839be8df2910a120da7454bb5191d8a83716d1431fe54a90a46e9c98e"
+  },
+  {
+   "revid": 743045203,
+   "parentid": 731737984,
+   "sha1": "1388f7a176952cc05ed55ea390e1282716a702ff",
+   "timestamp": "2016-10-07T12:54:06Z",
+   "user": "80.15.56.5",
+   "comment": "/* Hasq hash chain */ added a reference",
+   "chain_hash": "6b8c92150d90eab3853ca5785e5885936dcfb42ada447c00a95e9cc6310b614c"
+  },
+  {
+   "revid": 744114907,
+   "parentid": 743045203,
+   "sha1": "069b7ea7cefa23251340eb12bc8b383002c8bfe6",
+   "timestamp": "2016-10-13T06:22:37Z",
+   "user": "73.93.143.174",
+   "comment": "removed promotional content",
+   "chain_hash": "f42ef3a68a679a36af88a08599f439d2747ba21f1bd866b9ad73c84aa4e8a86c"
+  },
+  {
+   "revid": 754334423,
+   "parentid": 744114907,
+   "sha1": "1388f7a176952cc05ed55ea390e1282716a702ff",
+   "timestamp": "2016-12-12T02:54:58Z",
+   "user": "203.6.77.2",
+   "comment": "Undid revision 744114907 by [[Special:Contributions/73.93.143.174|73.93.143.174]] ([[User talk:73.93.143.174|talk]])",
+   "chain_hash": "d1a3ad7c94d2777a6728884e2090021b2f14241880a0b7b02e7c733510951d8c"
+  },
+  {
+   "revid": 754335057,
+   "parentid": 754334423,
+   "sha1": "9896207125701a05b54154c19e9454162f1f9136",
+   "timestamp": "2016-12-12T03:01:00Z",
+   "user": "203.6.77.2",
+   "comment": "/* Hasq hash chain */",
+   "chain_hash": "f03e5cdc2c108ba0794779c53c4050eb6eb4b96d6bb5044d5fda7bcca90d09b7"
+  },
+  {
+   "revid": 754335448,
+   "parentid": 754335057,
+   "sha1": "5b4a502b5f837f50c170759eae52d7495be96dff",
+   "timestamp": "2016-12-12T03:03:52Z",
+   "user": "203.6.77.2",
+   "comment": "/* Hashchain vs Blockchain */",
+   "chain_hash": "90b53e12712a7f43886ce39713bdb9b1d526eed5d480f1d52a9036946848a464"
+  },
+  {
+   "revid": 754335518,
+   "parentid": 754335448,
+   "sha1": "e49ba53afd2cc1013aaf7625afef22fd5cd03fdf",
+   "timestamp": "2016-12-12T03:04:25Z",
+   "user": "203.6.77.2",
+   "comment": "/* Hashchain vs Blockchain */",
+   "chain_hash": "f890b3b62bc9b4e11f8f9dc779bc2e0747cd122c1b749ac79afa31f918b16b1e"
+  },
+  {
+   "revid": 754335659,
+   "parentid": 754335518,
+   "sha1": "0c4b532db2bd3d6e33b0389f8a54951228cebe26",
+   "timestamp": "2016-12-12T03:05:22Z",
+   "user": "203.6.77.2",
+   "comment": "/* Hashchain vs Blockchain */",
+   "chain_hash": "bd3b6a891e1be6b734a8abbbe96ba44a2ee848e4750c094365da490f47808760"
+  },
+  {
+   "revid": 754531526,
+   "parentid": 754335659,
+   "sha1": "9f12c2e734684b0a4408c3a20ede5d3651c023a2",
+   "timestamp": "2016-12-13T04:31:04Z",
+   "user": "Yobot",
+   "comment": "/* Hashchain vs Blockchain */[[WP:CHECKWIKI]] error fixes using [[Project:AWB|AWB]]",
+   "chain_hash": "5fc99d9efe75e7b177bbcde1c6c6965de34a5646b236c98982afda7fad972703"
+  },
+  {
+   "revid": 755636747,
+   "parentid": 754531526,
+   "sha1": "7cf94fe36e838ea2a620e1cd6bb3f2b87d994abe",
+   "timestamp": "2016-12-19T07:38:47Z",
+   "user": "140.120.55.40",
+   "comment": "/* Hashchain vs Blockchain */",
+   "chain_hash": "554d2d8e03d1814478504257d0e0cfee3e37af65434b493826e109bdc5c97d97"
+  },
+  {
+   "revid": 761987193,
+   "parentid": 755636747,
+   "sha1": "e9b8040c2eb1c7502e018ee8031320c65e1bf2fd",
+   "timestamp": "2017-01-26T00:27:26Z",
+   "user": "Headbomb",
+   "comment": "/* Hashchain vs Blockchain */clean up, [[WP:AWB/T|typo(s) fixed]]: For example \u2192 For example, using [[Project:AWB|AWB]]",
+   "chain_hash": "057ea6218961dc0b97077730f6a1e571ff48bafb48a7f423d3db6e7a2ee52642"
+  },
+  {
+   "revid": 761987211,
+   "parentid": 761987193,
+   "sha1": "219e7b67754681d953289d2d51b312625291a08f",
+   "timestamp": "2017-01-26T00:27:35Z",
+   "user": "Citation bot",
+   "comment": "Alter: last1. Add: year, class, author pars. 1-2. You can [[WP:UCB|use this bot]] yourself. [[WP:DBUG|Report bugs here]].",
+   "chain_hash": "3d02704ccdd0fde1635717abb5bdac8387f22b0adf89640ed3517e89ee8100b8"
+  },
+  {
+   "revid": 763680409,
+   "parentid": 761987211,
+   "sha1": "b29f990a11999c8ac95470f0d3062f65e1db8330",
+   "timestamp": "2017-02-04T16:41:22Z",
+   "user": "GuillaumeLd",
+   "comment": "h(x) is the image of x by the function h, not the function h itself",
+   "chain_hash": "4dfad2c9bc2d7208dfbccb211279b1a63d2704bff7deb022b9b1c866fb201899"
+  },
+  {
+   "revid": 768126881,
+   "parentid": 763680409,
+   "sha1": "dee57a250533cf191126cbf4d0054eb06dd49e24",
+   "timestamp": "2017-03-01T23:16:55Z",
+   "user": "Drewx2",
+   "comment": "Removing promotional content.",
+   "chain_hash": "27a35539172b59ffa5e944767e0d79c750e3aeae5efd1f6d66241ae4eac34014"
+  },
+  {
+   "revid": 785794264,
+   "parentid": 768126881,
+   "sha1": "140603526c0776acf882a432016fcc70332ec518",
+   "timestamp": "2017-06-15T13:10:39Z",
+   "user": "2A02:8109:9400:339C:3E97:EFF:FE05:CA04",
+   "comment": "Updated References. Both old links were not available.",
+   "chain_hash": "02f99a60be9134384b099623e828798c5d0a0ab91e4a2f7ebe9a63e7ff3c7784"
+  },
+  {
+   "revid": 787448589,
+   "parentid": 785794264,
+   "sha1": "16b44fe6ed7ef7d87cd81f31c43c32b5d1fdcd5d",
+   "timestamp": "2017-06-25T13:42:46Z",
+   "user": "Nealmcb",
+   "comment": "/* Hash chain vs Blockchain */ clarify and copyedit",
+   "chain_hash": "ff99d5948ae4e9d1ea0c60039ab0ebe386a8772d1540611b467481ac474f8dcd"
+  },
+  {
+   "revid": 799864840,
+   "parentid": 787448589,
+   "sha1": "8a9371da37b50c40c432bb5891a47d2e5adc0d48",
+   "timestamp": "2017-09-10T08:14:00Z",
+   "user": "Drewx2",
+   "comment": "/* Hash chain vs Blockchain */Redundant/duplication of information.",
+   "chain_hash": "8d3f84fc80ed076c08d171e7f045291a2fa8a51aac8d81fbd9f4ebdc22f54a61"
+  },
+  {
+   "revid": 806182096,
+   "parentid": 799864840,
+   "sha1": "a42209c5eaeb037d02b1b502fcd4b5cf8207d48f",
+   "timestamp": "2017-10-20T07:30:48Z",
+   "user": "108.171.129.188",
+   "comment": "/* Applications */",
+   "chain_hash": "af88f4d8cd4b1cf22435ef18ffeb2fbdbaa2baae0355eb6cdda163b298e37f65"
+  },
+  {
+   "revid": 820074386,
+   "parentid": 806182096,
+   "sha1": "97ed0d4162cff9a13de595083f09508125fa8d8e",
+   "timestamp": "2018-01-12T22:54:47Z",
+   "user": "2A02:C7D:DA0A:DB00:7862:BFDB:379C:CE12",
+   "comment": "/* Applications */ \"password\" is one variable, not the product of 8 variables. Mathrm is required. Ask Lamport! :-)",
+   "chain_hash": "bffa950fa3cab83ff9f554989c36233189a209eb5a41c15524912e7ac7015851"
+  },
+  {
+   "revid": 873250991,
+   "parentid": 820074386,
+   "sha1": "3b64852ce41233eff542a58bdc802f6d69aa1112",
+   "timestamp": "2018-12-12T01:30:14Z",
+   "user": "Ethanpet113",
+   "comment": "/* See also */ [[X.509]]",
+   "chain_hash": "ecde1fed859646b43416f9eb086160a07fd8c4cb2e872ce7b00fb32130f8fe03"
+  },
+  {
+   "revid": 883110045,
+   "parentid": 873250991,
+   "sha1": "3eea62c1eaa9786af6374817815aba1b71717179",
+   "timestamp": "2019-02-13T09:59:55Z",
+   "user": "Cherkash",
+   "comment": "/* Binary hash chains */",
+   "chain_hash": "1f98d98af9cf84456ff6016adb21ef3681d3f1b5710d1a79d4ecef99253990d6"
+  },
+  {
+   "revid": 883110205,
+   "parentid": 883110045,
+   "sha1": "65f88948e907a1f6e05fdfd69cd0d398be59d8b8",
+   "timestamp": "2019-02-13T10:01:21Z",
+   "user": "Cherkash",
+   "comment": "/* Hash chain vs. blockchain */",
+   "chain_hash": "660a44371df085af9dec0fece7750cde7fd54a0214fd0ba078fc7c2830a9a7e6"
+  },
+  {
+   "revid": 883110275,
+   "parentid": 883110205,
+   "sha1": "8dcdeca4bab7c79f698312ba2fedd45fafb098db",
+   "timestamp": "2019-02-13T10:02:00Z",
+   "user": "Cherkash",
+   "comment": "",
+   "chain_hash": "e85e52e425c4298154b4487d3d16347365678c7ffc436446c287794ea7703427"
+  },
+  {
+   "revid": 912244852,
+   "parentid": 883110275,
+   "sha1": "801843681021e8690074d1b62c26cd77fd4a9dc2",
+   "timestamp": "2019-08-24T06:48:04Z",
+   "user": "70.131.44.130",
+   "comment": "Use 'they' instead of 'he' for example user",
+   "chain_hash": "c26e6d3f5d258dffff2d02832aa25061c5d9170dcb5e93216a02ea809e8bd65a"
+  },
+  {
+   "revid": 935068162,
+   "parentid": 912244852,
+   "sha1": "cd0783e3d87ffb606d37f5f31e626873c36a7efc",
+   "timestamp": "2020-01-10T07:39:02Z",
+   "user": "InternetArchiveBot",
+   "comment": "Rescuing 0 sources and tagging 1 as dead.) #IABot (v2.0",
+   "chain_hash": "5a9d0c7abbd1f87fbd703ac2b9a54d972b98c0b9410af70bbb7cbac615eb13ea"
+  },
+  {
+   "revid": 970337659,
+   "parentid": 935068162,
+   "sha1": "121d0f88092c73662716e7a71f6c9b24201077a3",
+   "timestamp": "2020-07-30T18:32:44Z",
+   "user": "Stangaa",
+   "comment": "/* Applications */ Removed link to German Google Scholar",
+   "chain_hash": "0eae944cce5bf2277268777c337a94e0ab813ffe958940d6fda9b52583d5e1af"
+  },
+  {
+   "revid": 986834250,
+   "parentid": 970337659,
+   "sha1": "b20b4d7abb2187816f6271292cb4083f77d04d84",
+   "timestamp": "2020-11-03T08:27:07Z",
+   "user": "Elronnd",
+   "comment": "Lamport -> Leslie Lamport",
+   "chain_hash": "a42d28495b9556f61aacc60732dde450ad42aa142418da6fa1d637877c4320b5"
+  },
+  {
+   "revid": 994795182,
+   "parentid": 986834250,
+   "sha1": "3ac1ea000caad5d187601856fd8dbe4d9ec2ff9d",
+   "timestamp": "2020-12-17T15:53:30Z",
+   "user": "Thumperward",
+   "comment": "Added {{[[Template:Notability|Notability]]}} tag",
+   "chain_hash": "4ccb73f8b43cff5d7a1138247b4912b96cc077a8cc829d19317f0f2006ed9d49"
+  },
+  {
+   "revid": 1005966797,
+   "parentid": 994795182,
+   "sha1": "44a4025739eb123dc094abc2366f107f327f4b97",
+   "timestamp": "2021-02-10T09:28:41Z",
+   "user": "2603:8000:A02:F064:F832:86A4:8A07:532D",
+   "comment": "",
+   "chain_hash": "aa13a30e052fffcfd3d4be52a7e713461b8013c1d3485193dbf42ed9bd592b83"
+  },
+  {
+   "revid": 1007264239,
+   "parentid": 1005966797,
+   "sha1": "8faeb95246e36fe39821b503311b04f93248425f",
+   "timestamp": "2021-02-17T06:06:29Z",
+   "user": "G\u00fcnniX",
+   "comment": "v2.04 - Fix errors for [[WP:WCW|CW project]] (Reference list missing)",
+   "chain_hash": "06d082841fee6e72baa69575268cb92a6cb8e6fc1fa9ece1b5567c8c8ad70f67"
+  },
+  {
+   "revid": 1028345505,
+   "parentid": 1007264239,
+   "sha1": "b7ed39ab39fe4068d72ce43078e0ae660ae72212",
+   "timestamp": "2021-06-13T11:57:46Z",
+   "user": "KickfliptoNollie",
+   "comment": "cpy edits",
+   "chain_hash": "12e2a23dea11b4c2a44169a6b0339dc4dcffd76aaae7c0ffa46c558d7f18c5a3"
+  },
+  {
+   "revid": 1043753765,
+   "parentid": 1028345505,
+   "sha1": "8faeb95246e36fe39821b503311b04f93248425f",
+   "timestamp": "2021-09-11T20:02:31Z",
+   "user": "JBW",
+   "comment": "Reverting editing by a long-term multiple sock using undisclosed paid spammer",
+   "chain_hash": "44c2322082a9ce25df12bd2ab481a22d237e5d678787106d6be0899dad346101"
+  },
+  {
+   "revid": 1066668833,
+   "parentid": 1043753765,
+   "sha1": "2964bd8e7077c77c60fd18d30e6dfae44b5422c1",
+   "timestamp": "2022-01-19T14:10:51Z",
+   "user": "Mdlockyer",
+   "comment": "/* Hash chain vs. blockchain */Added link to \u201ccryptographic hash function\u201d Wikipedia page.",
+   "chain_hash": "5e10c0c5cdcc8a53a6f903b26686e3a9f1cf153a987ec4383f18283c74160d6b"
+  },
+  {
+   "revid": 1120851868,
+   "parentid": 1066668833,
+   "sha1": "d8c5c795a01291adf18f22e4108fe2010af26327",
+   "timestamp": "2022-11-09T04:40:36Z",
+   "user": "Dimawik",
+   "comment": "/* Binary hash chains */ added Winternitz chains (under construction)",
+   "chain_hash": "6251198db04ce762a3cbb63345a0da0a7111eb5395f8bd6acfef34bcebae842e"
+  },
+  {
+   "revid": 1120875959,
+   "parentid": 1120851868,
+   "sha1": "f2654613b9b0cee99587e5955fb4af983b3b0469",
+   "timestamp": "2022-11-09T08:29:46Z",
+   "user": "Dimawik",
+   "comment": "/* Winternitz chains */ dab",
+   "chain_hash": "17661d0600cbe0a1d110e13aff8946bb82e025109fbf2940a4920f6b3931ff1e"
+  },
+  {
+   "revid": 1120877885,
+   "parentid": 1120875959,
+   "sha1": "5d5326f68b4aff6faf08ea9040f2b15b87fd1c37",
+   "timestamp": "2022-11-09T08:49:08Z",
+   "user": "Dimawik",
+   "comment": "/* References */ added src",
+   "chain_hash": "eb8c60caa85a321d735d47fafd48cf1ece377e36969e3f214754027830ff0d96"
+  },
+  {
+   "revid": 1120878240,
+   "parentid": 1120877885,
+   "sha1": "ad7436882add4dbf725cd46408ef2cb71d4a5ca6",
+   "timestamp": "2022-11-09T08:52:53Z",
+   "user": "Dimawik",
+   "comment": "/* Winternitz chains */ added references",
+   "chain_hash": "53648697ebe0d5826714967ac549703aec81286606e630787e20f8aae39dba91"
+  },
+  {
+   "revid": 1120878367,
+   "parentid": 1120878240,
+   "sha1": "86f6b1f877e4ef6c7495ff6207414eed907b3b19",
+   "timestamp": "2022-11-09T08:54:10Z",
+   "user": "Dimawik",
+   "comment": "/* Winternitz chains */ formatting",
+   "chain_hash": "1f909d9cbac6955baadf7f5c21e4685fa12e18789847a8c7b693fec5c2735e66"
+  },
+  {
+   "revid": 1120878977,
+   "parentid": 1120878367,
+   "sha1": "be4176b6b4edae55648c62f496df2317712ddcf7",
+   "timestamp": "2022-11-09T09:00:29Z",
+   "user": "Dimawik",
+   "comment": "/* Sources */ added  source",
+   "chain_hash": "987723f7beb0a694be40495749ab8b0a91387cdf4b75e7f824f3e654357bcf80"
+  },
+  {
+   "revid": 1120879132,
+   "parentid": 1120878977,
+   "sha1": "c4f954d9d0b5c8eb92cf8ac6a3e902b76f945375",
+   "timestamp": "2022-11-09T09:01:58Z",
+   "user": "Dimawik",
+   "comment": "/* Winternitz chains */ added reference",
+   "chain_hash": "5b96f184344aceef68feaa32a9d44e5d3b8179c492bb04a64c77d0099a4a6f34"
+  },
+  {
+   "revid": 1120879198,
+   "parentid": 1120879132,
+   "sha1": "1aeaa6cbb62018ea5b1c45365dbb30d3fe63a9d2",
+   "timestamp": "2022-11-09T09:02:35Z",
+   "user": "Dimawik",
+   "comment": "/* Sources */ formatting",
+   "chain_hash": "fa9fa3cf076b9c516e29527c5459e7c45bc35588008322948e10183f1e5869fb"
+  },
+  {
+   "revid": 1120879748,
+   "parentid": 1120879198,
+   "sha1": "97aa2f3d98e10a0d535dcc981bf1cac0332ab07a",
+   "timestamp": "2022-11-09T09:07:46Z",
+   "user": "Dimawik",
+   "comment": "/* Winternitz chains */ added vanchor",
+   "chain_hash": "f2b7a31df8761f6e0c3630f202822c85ccced47b15c69f1899783d105ddec020"
+  },
+  {
+   "revid": 1120885142,
+   "parentid": 1120879748,
+   "sha1": "ba444ccd298bd7031d4253a328c84bb0ab286114",
+   "timestamp": "2022-11-09T09:59:49Z",
+   "user": "Dimawik",
+   "comment": "/* Winternitz chains */ treatise on w",
+   "chain_hash": "c40bf34fd146cadc12bd3721f945276e3cd9211c2d46f0b424b4bfd2b18ca1f3"
+  },
+  {
+   "revid": 1120887200,
+   "parentid": 1120885142,
+   "sha1": "512cf45e9f5ac21e0dc7b1604e2ef5a88c2af433",
+   "timestamp": "2022-11-09T10:18:25Z",
+   "user": "Dimawik",
+   "comment": "/* Winternitz chains */ formatting reference",
+   "chain_hash": "a43356093569e0d4bf25214ce0a016ce330156d154e5f42fd8952ad4f01d8fd2"
+  },
+  {
+   "revid": 1120887349,
+   "parentid": 1120887200,
+   "sha1": "2dc9e1939ffb80d69f7c9c18e837b821a792d6a1",
+   "timestamp": "2022-11-09T10:19:59Z",
+   "user": "Dimawik",
+   "comment": "/* Sources */ adding huelsing",
+   "chain_hash": "df77977c447732d1c8239fd44b1e136bc9db3a7b6f4fff0b9b164cb37b507c05"
+  },
+  {
+   "revid": 1120887818,
+   "parentid": 1120887349,
+   "sha1": "8176437c98254ca4ab7ff1a53bd02b361a480fe9",
+   "timestamp": "2022-11-09T10:24:38Z",
+   "user": "Dimawik",
+   "comment": "/* Winternitz chains */ changed reference to sfn",
+   "chain_hash": "4276605bc6e8d3afd8cd93ef597f554c61f0d8ae0a2725cea2ff79b9dc5fae19"
+  },
+  {
+   "revid": 1120887909,
+   "parentid": 1120887818,
+   "sha1": "a4cf01867b1380b8ac0ad059119d9c65ed477395",
+   "timestamp": "2022-11-09T10:25:31Z",
+   "user": "Dimawik",
+   "comment": "/* Sources */ pages go to sfn, article before thesis",
+   "chain_hash": "8204e700804a6ecd4ca3b7427264d151810d325868f5b6e2285d8339e16b9b68"
+  },
+  {
+   "revid": 1120965377,
+   "parentid": 1120887909,
+   "sha1": "8643c8e66f358c0f8708e0bf5ed3cf00f6f8f601",
+   "timestamp": "2022-11-09T19:54:15Z",
+   "user": "Dimawik",
+   "comment": "/* Winternitz chains */ switch to w as bit width",
+   "chain_hash": "2d2b4b24cd1ff090f74da0db63e1610c3243017fb7355246d964ce7395365b0b"
+  },
+  {
+   "revid": 1120965564,
+   "parentid": 1120965377,
+   "sha1": "e54e9185895b4bc247b12238df889a728b02f672",
+   "timestamp": "2022-11-09T19:55:49Z",
+   "user": "Dimawik",
+   "comment": "/* Winternitz chains */ making prettier",
+   "chain_hash": "0c45ec8a1cd4d46b29c6da1236fa76156651e8c19879a9394db6e17dc857804a"
+  },
+  {
+   "revid": 1120966253,
+   "parentid": 1120965564,
+   "sha1": "6b0aa5475b360a5357ef484449168723c6eaced6",
+   "timestamp": "2022-11-09T20:00:40Z",
+   "user": "Dimawik",
+   "comment": "/* Winternitz chains */ rm {{in use}}",
+   "chain_hash": "7f4f266c4f59066ff5ba48f70338ee6d07f98ae32d383976fad7c33e45205b63"
+  },
+  {
+   "revid": 1121033351,
+   "parentid": 1120966253,
+   "sha1": "3e143eefd5691c07e930848ede01a207c6f9c40b",
+   "timestamp": "2022-11-10T04:14:44Z",
+   "user": "Dimawik",
+   "comment": "/* Winternitz chains */ paren.",
+   "chain_hash": "855280086921caf0cc2928570251483bfb5199ae8e398ea7865fcc7d233b7861"
+  },
+  {
+   "revid": 1121033485,
+   "parentid": 1121033351,
+   "sha1": "5ef4ef81fe510bf44a2f6d512d28a76c891eb671",
+   "timestamp": "2022-11-10T04:15:35Z",
+   "user": "Dimawik",
+   "comment": "/* Winternitz chains */ finishing conversion to bits",
+   "chain_hash": "e34ec60c1aeb731e765c1333424764cd92a89e65af3fbfaf53b9400947cf17d4"
+  },
+  {
+   "revid": 1128575457,
+   "parentid": 1121033485,
+   "sha1": "c4141127bd8570e507dfc8e99962c7f90f7a0515",
+   "timestamp": "2022-12-20T21:32:54Z",
+   "user": "2A02:2788:11C4:9BF:A7AC:BB92:FFD:E43F",
+   "comment": "generally this is some sort of majority rule, so not consensus",
+   "chain_hash": "c18d8f7ea089889d6779f38a2ab5c026310f0c27d12eb762144f42a669ec04c8"
+  },
+  {
+   "revid": 1137088355,
+   "parentid": 1128575457,
+   "sha1": "4accdd32ce409b58b28bf692b0b30e0945a07c07",
+   "timestamp": "2023-02-02T19:03:17Z",
+   "user": "Citation bot",
+   "comment": "Add: series, isbn, volume. | [[WP:UCB|Use this bot]]. [[WP:DBUG|Report bugs]]. | Suggested by Abductive | #UCB_webform 2209/3850",
+   "chain_hash": "56c8483f1c4490a8f6fa5e8b962ad8ed75861c978fe8ed9aced97b5df6d1861a"
+  },
+  {
+   "revid": 1165602233,
+   "parentid": 1137088355,
+   "sha1": "e35d0bb15d1fda22c9379c52ea6531288f6dfa44",
+   "timestamp": "2023-07-16T06:43:35Z",
+   "user": "Qyutbir",
+   "comment": "Grammatical corrections",
+   "chain_hash": "0defbe49527963f74298d8d72a9233efbb4d37b56f2c03eb467459769f49fe93"
+  },
+  {
+   "revid": 1182466131,
+   "parentid": 1165602233,
+   "sha1": "ae92ee4f67af262064fb081196517d1898c5e9fd",
+   "timestamp": "2023-10-29T14:30:51Z",
+   "user": "Citation bot",
+   "comment": "Alter: title. Add: series. | [[:en:WP:UCB|Use this bot]]. [[:en:WP:DBUG|Report bugs]]. | Suggested by Whoop whoop pull up | #UCB_webform 36/895",
+   "chain_hash": "53813402f53eac8f142abbedcebdc5b1392cf374455e5ab9aa5ffda26e60bef2"
+  },
+  {
+   "revid": 1223266214,
+   "parentid": 1182466131,
+   "sha1": "128b7cf40691e0e034dfed195c77a882bed77810",
+   "timestamp": "2024-05-10T23:12:28Z",
+   "user": "LucasBrown",
+   "comment": "Adding local [[Wikipedia:Short description|short description]]: \"Method of producing many one-time keys from a single key\", overriding Wikidata description \"method of producing many one-time keys from a single key or password\"",
+   "chain_hash": "e1931ad7d69bdb2ee1bdbf92a3b1e97c19e7fec1de14feb8788e73b9d2fb0e4a"
+  },
+  {
+   "revid": 1393555906,
+   "parentid": 1223266214,
+   "sha1": "550572a6a5ee584f3a2eb3a9b4ab69f2ab0b73f2",
+   "timestamp": "2026-12-27T16:55:26Z",
+   "user": "NakiSol90",
+   "comment": "",
+   "chain_hash": "61982c111c870dce20568939bd94ffe92d05ca95b0a07e81f63109d61cec21fa"
+  },
+  {
+   "revid": 1393556353,
+   "parentid": 1393555906,
+   "sha1": "0ddc7774f0cfe2ac9b7aacf4c17446048279241d",
+   "timestamp": "2026-12-27T16:59:17Z",
+   "user": "NakiSol90",
+   "comment": "",
+   "chain_hash": "9366ff0b05bc577d26f4c3004e3e692058ed55dac90a55f5269fb682af25cce2"
+  },
+  {
+   "revid": 1393556425,
+   "parentid": 1393556353,
+   "sha1": "81f7c42d551d1d1021691847c77694c820368a61",
+   "timestamp": "2026-12-27T16:59:55Z",
+   "user": "NakiSol90",
+   "comment": "",
+   "chain_hash": "1e55f43083f50b13cc73ec05e81f50079c2bbf0045f1abed4226a29cb14c85ce"
+  },
+  {
+   "revid": 1393556530,
+   "parentid": 1393556425,
+   "sha1": "922d32af2a4e7057e3b47be18bb700196c0783ac",
+   "timestamp": "2026-12-27T17:00:40Z",
+   "user": "NakiSol90",
+   "comment": "",
+   "chain_hash": "fa1ddb801cb170178350be7d0ccf6dec50c86b538507ed2c84e0cf9ac7c37d9f"
+  },
+  {
+   "revid": 1393556696,
+   "parentid": 1393556530,
+   "sha1": "a3cd1234c66aa3b58cecff805f1966076e5ec98e",
+   "timestamp": "2026-12-27T17:02:05Z",
+   "user": "NakiSol90",
+   "comment": "",
+   "chain_hash": "fab4941b72e907c3525e846d71da1fc74f01aac2868904df3df71e6fee794ff0"
+  },
+  {
+   "revid": 1393556781,
+   "parentid": 1393556696,
+   "sha1": "4f659149675e3699f1e1a35264938581843f9b0b",
+   "timestamp": "2026-12-27T17:02:45Z",
+   "user": "NakiSol90",
+   "comment": "Clarify the distinction between a hash value and a hash chain in the authentication example.",
+   "chain_hash": "f902b0d162fdae2eb69a07363f19a64060915de0ff6c220b70bf6c86abbda80a"
+  },
+  {
+   "revid": 1393556877,
+   "parentid": 1393556781,
+   "sha1": "ed581dda5f53b9193e11c3693d5c44d41caafe5b",
+   "timestamp": "2026-12-27T17:03:29Z",
+   "user": "NakiSol90",
+   "comment": "",
+   "chain_hash": "21a2c060e6bb7e68a525d5430dd6ccc393c1874a99e439be45757ac4fa58a682"
+  },
+  {
+   "revid": 1393556941,
+   "parentid": 1393556877,
+   "sha1": "9e98945a052e938c2d0ecdb45a63093ff9df810a",
+   "timestamp": "2026-12-27T17:04:02Z",
+   "user": "NakiSol90",
+   "comment": "",
+   "chain_hash": "b26b8e7504de8c8734ba1b0391ce68ded09beeaa69ac18b6a5165fe9d08de1b9"
+  },
+  {
+   "revid": 1393557027,
+   "parentid": 1393556941,
+   "sha1": "129047ab3ae5506e8c08d71a3ba110bce8ba361a",
+   "timestamp": "2026-12-27T17:04:44Z",
+   "user": "NakiSol90",
+   "comment": "",
+   "chain_hash": "64639ca42fb5da824aac5146c0c1278aecd453acba6910a7811252a03e687d29"
+  },
+  {
+   "revid": 1393557123,
+   "parentid": 1393557027,
+   "sha1": "9c8738410180ef5e759f48504d63a14c30b2f37b",
+   "timestamp": "2026-12-27T17:05:24Z",
+   "user": "NakiSol90",
+   "comment": "Remove redundant spacing in the Winternitz chain parameter description.",
+   "chain_hash": "a2e82d68d5d3cd8f5021bc50caedb6dc0ffb3afeb05cee2b79560c359edf8849"
+  },
+  {
+   "revid": 1393557314,
+   "parentid": 1393557123,
+   "sha1": "3ad3f41a1d4e8d7318b45cd874fdc5ec1b6d734a",
+   "timestamp": "2026-12-27T17:06:47Z",
+   "user": "NakiSol90",
+   "comment": "Add a descriptive caption and thumbnail formatting to the hash tree illustration.",
+   "chain_hash": "a34bae823cc4a3b7282f0cbcfc5877c8614c35f8376f34b9e8a6bbb68496b650"
+  },
+  {
+   "revid": 1393557433,
+   "parentid": 1393557314,
+   "sha1": "bf88c3e75f9c4322ec3a182450aa59e85bc2fe93",
+   "timestamp": "2026-12-27T17:07:43Z",
+   "user": "NakiSol90",
+   "comment": "Improve sentence structure and mathematical notation in the Winternitz signature description.",
+   "chain_hash": "9caafbc6ff9e9a7b2dec0e93f745bcf117fefff486435ceb0149f3d915fb4e26"
+  },
+  {
+   "revid": 1393557568,
+   "parentid": 1393557433,
+   "sha1": "cd0a2c49dbdb5e1deda965fa5caba816ccb74dde",
+   "timestamp": "2026-12-27T17:08:43Z",
+   "user": "NakiSol90",
+   "comment": "Clarify the relationship between hash chains and blockchains using more precise terminology.",
+   "chain_hash": "f467ca7896942bdacbdbd82b960a37a0a95a5b8c553896c80fd0c1ffede41e77"
+  },
+  {
+   "revid": 1393558003,
+   "parentid": 1393557568,
+   "sha1": "1c4f2be5239b161984da1c725eedf7776500c004",
+   "timestamp": "2026-12-27T17:12:41Z",
+   "user": "NakiSol90",
+   "comment": "",
+   "chain_hash": "87b4f6c126fa872c0b655803672a49852457361f70166eb3717b4d801ce8bcb0"
+  },
+  {
+   "revid": 1393558051,
+   "parentid": 1393558003,
+   "sha1": "e2f8da5fbfdfc6058de6ad071647b0bcd49dde7e",
+   "timestamp": "2026-12-27T17:13:04Z",
+   "user": "NakiSol90",
+   "comment": "",
+   "chain_hash": "a49aa10cf9417fb6b74607e4554f86e7c0cda55ca9f0e75b6c2778519f84b765"
+  },
+  {
+   "revid": 1393558117,
+   "parentid": 1393558051,
+   "sha1": "c247d68e230bca6d44751d9ade094d46a97d3a56",
+   "timestamp": "2026-12-27T17:13:36Z",
+   "user": "NakiSol90",
+   "comment": "Improve readability of the Winternitz chain description.",
+   "chain_hash": "2b96c9c8ef997728eed62f7b67ab03383844460c5aa5673879eb3016ef26640f"
+  },
+  {
+   "revid": 1393558162,
+   "parentid": 1393558117,
+   "sha1": "9ff07955969a888803592a23049f77d8c2c84738",
+   "timestamp": "2026-12-27T17:14:04Z",
+   "user": "NakiSol90",
+   "comment": "",
+   "chain_hash": "320c6d920cd642e6c216a94db1877e281751272e559598a8480e4936908cb9c6"
+  },
+  {
+   "revid": 1393558219,
+   "parentid": 1393558162,
+   "sha1": "c7a644b0a9b44f31bcb86517bd9f6798a1ba9c64",
+   "timestamp": "2026-12-27T17:14:31Z",
+   "user": "NakiSol90",
+   "comment": "",
+   "chain_hash": "81f3779a823b6f171f3a4fd192c082e891e6fba8a0d3ea006929836e60329893"
+  },
+  {
+   "revid": 1393558299,
+   "parentid": 1393558219,
+   "sha1": "67f24defeecf95262acbc1cc48011cf99fc26d1e",
+   "timestamp": "2026-12-27T17:15:16Z",
+   "user": "NakiSol90",
+   "comment": "",
+   "chain_hash": "8bf079a6b4ac9abd3073e9ba964c98ac8cac15a637c1681913064e5e0b9b2b75"
+  },
+  {
+   "revid": 1393558357,
+   "parentid": 1393558299,
+   "sha1": "20d499dfaad2b98fac24a4321b9e9a188135c03b",
+   "timestamp": "2026-12-27T17:15:50Z",
+   "user": "NakiSol90",
+   "comment": "Convert the NIST reference to a structured citation and include its DOI.",
+   "chain_hash": "14d4df6faf2e1332cdf2e9ad6e0a5d0a0f0c811103cc73221ebd0debb782fdc1"
+  },
+  {
+   "revid": 1393558398,
+   "parentid": 1393558357,
+   "sha1": "b11da066f0effdabae3ddc9c9d544c6a1277381f",
+   "timestamp": "2026-12-27T17:16:19Z",
+   "user": "NakiSol90",
+   "comment": "",
+   "chain_hash": "5aa92fc713e5c708f7a24358de9fb9a9c1038077522ccedc757e488b96e04394"
+  },
+  {
+   "revid": 1393558498,
+   "parentid": 1393558398,
+   "sha1": "87417d4fa1b5b2306969fd689dc1639878b92776",
+   "timestamp": "2026-12-27T17:17:24Z",
+   "user": "NakiSol90",
+   "comment": "",
+   "chain_hash": "afbbbf186519d8af549288e7a657ccbe879d535ae118b038216b7431e1f7fa5e"
+  },
+  {
+   "revid": 1393558629,
+   "parentid": 1393558498,
+   "sha1": "d174fcd47ac57bd19c900326f8401cd5c36bcbcb",
+   "timestamp": "2026-12-27T17:18:33Z",
+   "user": "NakiSol90",
+   "comment": "",
+   "chain_hash": "678d04ec9f21a2d4c465b61666816f29a6f56b63d97d4bfba51cbbda5191feda"
+  },
+  {
+   "revid": 1393558686,
+   "parentid": 1393558629,
+   "sha1": "87417d4fa1b5b2306969fd689dc1639878b92776",
+   "timestamp": "2026-12-27T17:19:04Z",
+   "user": "NakiSol90",
+   "comment": "",
+   "chain_hash": "a3e36ffebd5f7fb7a901bc2561bdaba9320ae240f2d5e11174425cfc60602538"
+  },
+  {
+   "revid": 1393559015,
+   "parentid": 1393558686,
+   "sha1": "f6e7b993425663b4135d5e9b47d8cba0d94411a4",
+   "timestamp": "2026-12-27T17:22:38Z",
+   "user": "NakiSol90",
+   "comment": "",
+   "chain_hash": "799446afb315b7c18ac90bb2591d9c756a900a46bc6ee8076615ef7cb7e1a389"
+  },
+  {
+   "revid": 1393559073,
+   "parentid": 1393559015,
+   "sha1": "77bae8ecc98be31c73239b219822519c180d6c9a",
+   "timestamp": "2026-12-27T17:23:22Z",
+   "user": "NakiSol90",
+   "comment": "",
+   "chain_hash": "3250b74360921da63fb714b705284467a5b4d843f1a002d890d250a1b08209b9"
+  },
+  {
+   "revid": 1393559126,
+   "parentid": 1393559073,
+   "sha1": "5d317e46e82cf02a9998b1151586f91125d7dc1b",
+   "timestamp": "2026-12-27T17:23:55Z",
+   "user": "NakiSol90",
+   "comment": "Clarify how the stored hash value is updated after successful authentication.",
+   "chain_hash": "6a411adb34484c0567abf3648d903e9ac90cd882166ffb0b942ab2a22420a2ce"
+  },
+  {
+   "revid": 1393559271,
+   "parentid": 1393559126,
+   "sha1": "525322f6ba44a94875baa98e7037f75f9e8b0274",
+   "timestamp": "2026-12-27T17:25:21Z",
+   "user": "NakiSol90",
+   "comment": "",
+   "chain_hash": "9abfa45b7f10e0295ff9bbf66336959a0b40f952438a69e7ab96b13689d27d01"
+  },
+  {
+   "revid": 1393559318,
+   "parentid": 1393559271,
+   "sha1": "12f21d4c4015e347ddd1a2b6db14dd1d6ae706f8",
+   "timestamp": "2026-12-27T17:25:40Z",
+   "user": "NakiSol90",
+   "comment": "",
+   "chain_hash": "8df06b14d876289a47414a6219536320290da92462ca17e70a2d352cf5f52717"
+  },
+  {
+   "revid": 1393559383,
+   "parentid": 1393559318,
+   "sha1": "19f057094e0a708d129af4624141c55303be67d8",
+   "timestamp": "2026-12-27T17:26:05Z",
+   "user": "NakiSol90",
+   "comment": "",
+   "chain_hash": "23d109ae8c2db1fb7daa7e059c2c1fc5d5e78b95309e9eb1ef3dc5c890d307ba"
+  },
+  {
+   "revid": 1393559440,
+   "parentid": 1393559383,
+   "sha1": "712d31159839210454285a8b56b3d764a6ed8022",
+   "timestamp": "2026-12-27T17:26:41Z",
+   "user": "NakiSol90",
+   "comment": "Clarify the structural and functional differences between hash chains and blockchains.",
+   "chain_hash": "0e6e47797724b3bb4ee0229c7a16c0f8040b0590c1b707f03d361f215f0b0e15"
+  },
+  {
+   "revid": 1393562004,
+   "parentid": 1393559440,
+   "sha1": "4df3193d669932b6b5be5f2aa79996bf9159b1f6",
+   "timestamp": "2026-12-27T17:51:43Z",
+   "user": "MrOllie",
+   "comment": "/* Hash chain vs. blockchain */ rm unreliable sourcing / crypto namedropping",
+   "chain_hash": "61d1091e9ed6ac46ca821452d780f69d1695f531b15921114c3885dd20476cbd"
+  }
+ ]
+}
