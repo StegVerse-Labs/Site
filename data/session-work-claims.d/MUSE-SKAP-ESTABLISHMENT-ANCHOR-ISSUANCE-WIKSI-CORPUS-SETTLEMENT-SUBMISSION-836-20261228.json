@@ -10,7 +10,7 @@
       "repository": "StegVerse-Labs/Site",
       "branch": "anchors-a1-settlement-custody-836-838",
       "role": "IMPLEMENTATION",
-      "state": "CLAIMED_FOR_IMPLEMENTATION",
+      "state": "RELEASED_COMPLETE",
       "normalized_work_key": "door-conversion-08-skap-establishment-anchor-issuance-wiksi-corpus-settlement-submission-836",
       "dependency_surface_keys": [
         "site:skap-signing-establishment",
@@ -48,7 +48,11 @@
       "github_token_runtime_authority": "NONE",
       "non_tv_tvc_secret_or_token_used": false,
       "authority_effect": false,
-      "activation_effect": false
+      "activation_effect": false,
+      "pull_request": 1890,
+      "release_commit": "9c8444a2909180b0b8bc0c15b073f1c0328a63e2",
+      "claim_released_at": "2026-12-28T19:12:42.138718+00:00",
+      "archive_eligible": true
     }
   ]
 }
