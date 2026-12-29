@@ -1,0 +1,49 @@
+{
+ "document": "8374 receipt-chain export manifest",
+ "chain": "8374 endpoint receipt chain (production) \u2014 carried branch noncrossing-run-01",
+ "rules": "receipt-chain-rules/1",
+ "format": "NDJSON: one JSON object per line, the stored segment lines verbatim, in chain order",
+ "hash_rule": "entry.hash = SHA-256(entry.prev as UTF-8 || canonical(entry.content)); canonical = JSON with sorted keys and separators (\",\", \":\"), serialized with ensure_ascii=true (non-ASCII characters escaped as \\uXXXX) before hashing; the first entry's prev is \"GENESIS\"",
+ "pair_rule": "a receipt pair is two consecutive entries sharing content.pair_id (index_in_pair 0 then 1); the second member's content.pair_anchor equals the first member's entry hash",
+ "branch": "noncrossing-run-01",
+ "fork_base": "d17cb5333e1467e47bf6927e8b2fac359db106dd57715f614efc15eb728aa74e",
+ "fork_base_published_position": 1754,
+ "staged_head": "355d4870d4a58fb618f08b87221469daf987fc3374ac3cb26218a295c6c7aecc",
+ "carried_records": 26,
+ "branch_indices": [
+  1755,
+  1780
+ ],
+ "established_pairs": [
+  "PAIR-000747",
+  "PAIR-000748",
+  "PAIR-000749",
+  "PAIR-000750",
+  "PAIR-000751",
+  "PAIR-000752",
+  "PAIR-000753",
+  "PAIR-000754",
+  "PAIR-000755",
+  "PAIR-000756",
+  "PAIR-000757",
+  "PAIR-000758"
+ ],
+ "predecessor_pairs": [],
+ "segments": [
+  "segment-0001.jsonl"
+ ],
+ "segment_details": [
+  {
+   "name": "segment-0001.jsonl",
+   "entries": 26,
+   "bytes": 46065,
+   "sha256": "24bc2d95aecae901e160f1a4edaa8b9c500d2a07cf1a7aef1ff3fbc0e1c6fb20",
+   "torn_tail_bytes": 0
+  }
+ ],
+ "export_bytes": 46065,
+ "generated_at": "2026-12-29T23:11:18.314008+00:00",
+ "entries": 26,
+ "pairs": 12,
+ "terminal_anchor": "355d4870d4a58fb618f08b87221469daf987fc3374ac3cb26218a295c6c7aecc"
+}
