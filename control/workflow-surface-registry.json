@@ -359,7 +359,7 @@
     },
     {
       "path": ".github/workflows/hil-operational-ledger.yml",
-      "classification": "KEEP_EXISTING_SURFACE_UNCHANGED",
+      "classification": "KEEP_EXISTING_SURFACE_GATING_CONVERTED",
       "triggers": [
         "workflow_run",
         "workflow_dispatch"
@@ -368,11 +368,11 @@
         "actions": "read",
         "contents": "read"
       },
-      "reason": "KEEP_PENDING_LATER_BATCH: byte-unchanged. This surface has not yet been dispositioned and is handled in a later G17 validator batch PR for this repository; until then it runs exactly as on main.",
-      "verbatim_sha256": "8c672ffcfe0911ca5a8a00bef44d578006fd035f55d8d8245b7df76bd095646e",
+      "reason": "HIL router evidence repair: an early select step looks for the source router run's evidence artifact and records NOT_SELECTED (a run, never a skipped job) when that run left none; every later step is gated on selected=true. Before it, a router run that left no evidence made this file fail on artifact download (run 52510444467). Triggers, permissions and the later steps' content are unchanged. Still pending a later G17 batch.",
+      "verbatim_sha256": "ba622730e9081fbd98bccebd66138a9473be3851a4b04fec0f267153015142bd",
       "exception": {
         "lifecycle": "pending later G17 batch",
-        "justification": "KEEP_PENDING_LATER_BATCH: byte-unchanged. This surface has not yet been dispositioned and is handled in a later G17 validator batch PR for this repository; until then it runs exactly as on main.",
+        "justification": "HIL router evidence repair: an early select step looks for the source router run's evidence artifact and records NOT_SELECTED (a run, never a skipped job) when that run left none; every later step is gated on selected=true. Before it, a router run that left no evidence made this file fail on artifact download (run 52510444467). Triggers, permissions and the later steps' content are unchanged. Still pending a later G17 batch.",
         "within_exception_ceiling": true
       }
     },
@@ -470,7 +470,7 @@
     },
     {
       "path": ".github/workflows/hil-repair-router.yml",
-      "classification": "KEEP_EXISTING_SURFACE_UNCHANGED",
+      "classification": "KEEP_EXISTING_SURFACE_GATING_CONVERTED",
       "triggers": [
         "workflow_run",
         "workflow_dispatch"
@@ -479,11 +479,11 @@
         "actions": "read",
         "contents": "read"
       },
-      "reason": "KEEP_PENDING_LATER_BATCH: byte-unchanged. This surface has not yet been dispositioned and is handled in a later G17 validator batch PR for this repository; until then it runs exactly as on main.",
-      "verbatim_sha256": "197ba4a2baa44ca731147d2e91ca9f8ed9d4f205542dca48c656064176f168ea",
+      "reason": "HIL router evidence repair: an early select step looks for the source probe run's evidence artifact and records NOT_SELECTED (a run, never a skipped job) when that run left none; every later step is gated on selected=true. Before it, a probe run that left no evidence made this file fail on artifact download (run 52510396261). Triggers, permissions and the later steps' content are unchanged. Still pending a later G17 batch.",
+      "verbatim_sha256": "9f12c6a4fef663b180831c73b64cf6dcb0c7fc0414d310de5167dff790721be3",
       "exception": {
         "lifecycle": "pending later G17 batch",
-        "justification": "KEEP_PENDING_LATER_BATCH: byte-unchanged. This surface has not yet been dispositioned and is handled in a later G17 validator batch PR for this repository; until then it runs exactly as on main.",
+        "justification": "HIL router evidence repair: an early select step looks for the source probe run's evidence artifact and records NOT_SELECTED (a run, never a skipped job) when that run left none; every later step is gated on selected=true. Before it, a probe run that left no evidence made this file fail on artifact download (run 52510396261). Triggers, permissions and the later steps' content are unchanged. Still pending a later G17 batch.",
         "within_exception_ceiling": true
       }
     },

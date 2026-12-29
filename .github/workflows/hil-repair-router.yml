@@ -17,9 +17,6 @@ permissions:
 
 jobs:
   classify:
-    # The probe uploads its evidence in its last step, so only a successful probe run
-    # leaves any to read. A run that failed or was cancelled is already shown red itself.
-    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     outputs:
@@ -44,7 +41,28 @@ jobs:
           fi
           echo "run_id=$run_id" >> "$GITHUB_OUTPUT"
 
+      - name: Select a source run that left probe evidence
+        id: select
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SOURCE_RUN_ID: ${{ steps.source.outputs.run_id }}
+          SOURCE_CONCLUSION: ${{ github.event.workflow_run.conclusion || 'dispatched' }}
+        run: |
+          count="$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${SOURCE_RUN_ID}/artifacts?name=hil-live-probe-${SOURCE_RUN_ID}" --jq '[.artifacts[] | select(.expired | not)] | length')"
+          if [ "$count" -ge 1 ]; then
+            echo "selected=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if [ "$SOURCE_CONCLUSION" = "success" ] || [ "$SOURCE_CONCLUSION" = "dispatched" ]; then
+            echo "Run ${SOURCE_RUN_ID} (${SOURCE_CONCLUSION}) should have probe evidence and has none." >&2
+            exit 1
+          fi
+          echo "selected=false" >> "$GITHUB_OUTPUT"
+          echo "NOT_SELECTED: source run ${SOURCE_RUN_ID} ended ${SOURCE_CONCLUSION} without probe evidence." | tee -a "$GITHUB_STEP_SUMMARY"
+
       - name: Download probe evidence
+        if: ${{ steps.select.outputs.selected == 'true' }}
         uses: actions/download-artifact@v4
         with:
           name: hil-live-probe-${{ steps.source.outputs.run_id }}
@@ -53,6 +71,7 @@ jobs:
           run-id: ${{ steps.source.outputs.run_id }}
 
       - name: Classify repair and continuation path
+        if: ${{ steps.select.outputs.selected == 'true' }}
         id: classify
         shell: bash
         run: |
@@ -177,6 +196,7 @@ jobs:
           PY
 
       - name: Publish router summary
+        if: ${{ steps.select.outputs.selected == 'true' }}
         shell: bash
         run: |
           {
@@ -189,6 +209,7 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload router evidence
+        if: ${{ steps.select.outputs.selected == 'true' }}
         uses: actions/upload-artifact@v4
         with:
           name: hil-repair-router-${{ github.run_id }}

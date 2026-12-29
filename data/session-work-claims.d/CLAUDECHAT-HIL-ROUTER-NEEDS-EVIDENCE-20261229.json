@@ -18,18 +18,19 @@
       "claimed_paths": [
         "data/session-work-claims.d/CLAUDECHAT-HIL-ROUTER-NEEDS-EVIDENCE-20261229.json",
         ".github/workflows/hil-repair-router.yml",
-        ".github/workflows/hil-operational-ledger.yml"
+        ".github/workflows/hil-operational-ledger.yml",
+        "control/workflow-surface-registry.json"
       ],
-      "handoff": "docs/HIL_ANNOUNCEMENT_DERIVATION_MIRROR_HANDOFF.md",
-      "handoff_revision": "4cf5f29012e0b662c935e2b43e05a1061916d01da4c7169448cebd85f8b08be2; read at claim time, not edited",
+      "handoff": "docs/HIL_LIVE_ENDPOINTS.md",
+      "handoff_revision": "1f47ebb17ada2f5be9f5a71f42fcb383232faf612f689e6fd56da82475cfbdc1; lists the two endpoints the probe reads; no handoff names the router or the ledger",
       "claim_created_at": "2026-12-29T11:43:36+00:00",
       "claim_expires_when": "Terminalize on merge of the PR, in the claim's own fragment, carrying pull_request, release_commit and claim_released_at; or release by exact six-field disposition without a completion claim.",
       "expected_evidence": [
-        "The next cancelled or failed HIL Live Transition Probe run on main is followed by skipped, not failed, router and ledger runs",
-        "A successful probe run on main is still followed by successful router and ledger runs"
+        "The next HIL Live Transition Probe run on main that ends without evidence is followed by router and ledger runs that record NOT_SELECTED and conclude success",
+        "A probe run on main that leaves evidence is still followed by router and ledger runs that do their full work"
       ],
       "collision_boundaries": [
-        "One job condition in each of two existing workflow files; no new workflow file and no permission change",
+        "One select step and its gates in each of two existing workflow files, with their registry entries; no new workflow file, trigger or permission",
         "The probe, its schedule, the classification policy and the ledger format are not touched",
         "No sleep, retry or wait loop (Owner #3106 Addendum 05)"
       ],
