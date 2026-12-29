@@ -26,6 +26,12 @@
     .intro h1{font-size:clamp(2.2rem,7vw,3.6rem);line-height:1.04;margin:0 0 10px}
     .intro .brand-line{margin:0 0 8px;color:var(--text);font-weight:700;letter-spacing:.12em;font-size:.82rem}
     .intro p{margin:0;color:var(--muted);font-size:1rem;max-width:760px}
+    .public-sites{margin:20px 0 24px;padding:18px;border:1px solid var(--border);border-radius:18px;background:linear-gradient(180deg,#0f1827,#0a111d)}
+    .public-sites h2{margin:0 0 12px;font-size:1.1rem}
+    .public-sites ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0;padding:0;list-style:none}
+    .public-sites a{display:block;height:100%;box-sizing:border-box;padding:12px;border:1px solid var(--border);border-radius:12px;background:var(--surface);color:var(--text);text-decoration:none}
+    .public-sites a:hover,.public-sites a:focus{border-color:var(--border2);background:#111a29}
+    .public-sites span{display:block;margin-top:5px;color:var(--muted);font-size:.78rem;overflow-wrap:anywhere}
     .scope-panel{margin:20px 0 24px;padding:18px;border:1px solid var(--border);border-radius:18px;background:linear-gradient(180deg,#0f1827,#0a111d)}
     .scope-panel summary{cursor:pointer;font-size:1.1rem;font-weight:700}
     .scope-lead{margin:10px 0 0;color:var(--muted);line-height:1.55}
@@ -56,7 +62,7 @@
     .more-links{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
     .more-links a{color:var(--muted);text-decoration:none;font-size:.94rem}
     .more-links a:hover,.more-links a:focus{color:var(--text)}
-    @media (max-width:720px){.scope-grid,.starter-grid{grid-template-columns:1fr}}
+    @media (max-width:720px){.scope-grid,.starter-grid,.public-sites ul{grid-template-columns:1fr}}
   </style>
 </head>
 <body>
@@ -73,6 +79,20 @@
       <p class="brand-line">EOS — the EcOSystem Chat</p>
       <h1>How can I help?</h1>
       <p>Ask about the StegVerse ecosystem, or submit work for governed analysis. Every submission enters through a manifest and is receipted — this is not a wrapper around one model.</p>
+    </section>
+    <section class="public-sites" aria-labelledby="public-sites-heading">
+      <h2 id="public-sites-heading">Public StegVerse sites</h2>
+      <ul>
+        <li><a href="https://stegverse.org/">Front door / EcOSystem Chat (EOS)<span>https://stegverse.org/</span></a></li>
+        <li><a href="https://stegverse.org/stegos-node/">StegOS Node<span>https://stegverse.org/stegos-node/</span></a></li>
+        <li><a href="https://stegverse.org/recheck">Recheck the anchor chain<span>https://stegverse.org/recheck</span></a></li>
+        <li><a href="https://stegverse.me/">Node pages and KnowledgeVaults<span>https://stegverse.me/</span></a></li>
+        <li><a href="https://steglearn.stegverse.org/">StegLearn (learning open; validation is the gated act)<span>https://steglearn.stegverse.org/</span></a></li>
+        <li><a href="https://8374.stegverse.org/">8374 crossing door and verification<span>https://8374.stegverse.org/</span></a></li>
+        <li><a href="https://media.stegverse.org/">Media doors (receipted-frames and traditional formats)<span>https://media.stegverse.org/</span></a></li>
+        <li><a href="https://wiksi.stegverse.org/">WikSI (publicly reviewable sources, verifiable provenance)<span>https://wiksi.stegverse.org/</span></a></li>
+        <li><a href="https://reference.stegverse.org/">Lane Reference Door<span>https://reference.stegverse.org/</span></a></li>
+      </ul>
     </section>
     <section class="film" aria-label="The StegVerse film">
       <h2>The film — 35 seconds</h2>
