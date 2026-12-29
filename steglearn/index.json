@@ -2548,6 +2548,33 @@
    "ja": "展示の各ハッシュフィールドに形のチェックを手で適用し、それぞれの判定を述べてください。小文字16進数64文字でないフィールドは、それが何の中にあってもハッシュではありません。"
   },
   {
+   "en": "Failure F-03",
+   "mr": "Apayash F-03",
+   "es": "Fallo F-03",
+   "fr": "Défaillance F-03",
+   "it": "Guasto F-03",
+   "nl": "Fout F-03",
+   "ja": "障害 F-03"
+  },
+  {
+   "en": "Signed, Verified, and Wrong",
+   "mr": "Sahi keleli, padtalleli, ani chukichi",
+   "es": "Firmado, verificado y erróneo",
+   "fr": "Signé, vérifié, et faux",
+   "it": "Firmato, verificato e sbagliato",
+   "nl": "Ondertekend, geverifieerd en fout",
+   "ja": "署名され、検証され、そして誤っていた"
+  },
+  {
+   "en": "Count the characters of every hash field in two signed statements, then derive the successor hash from the published key: both signatures verify, and one statement is wrong.",
+   "mr": "Don sahi kelelya vidhanatil pratyek hash field chi akshare moja, mag prasiddha key madhun successor hash kadha: donhi sahya padtalnit kharya thartat, ani eka vidhan chukiche aahe.",
+   "es": "Cuenta los caracteres de cada campo de hash en dos declaraciones firmadas y luego deriva el hash sucesor a partir de la clave publicada: ambas firmas se verifican, y una declaración es errónea.",
+   "fr": "Comptez les caractères de chaque champ de hash dans deux déclarations signées, puis dérivez le hash successeur à partir de la clé publiée : les deux signatures se vérifient, et une déclaration est fausse.",
+   "it": "Conta i caratteri di ogni campo hash in due dichiarazioni firmate, poi deriva l'hash successore dalla chiave pubblicata: entrambe le firme si verificano, e una dichiarazione è sbagliata.",
+   "nl": "Tel de tekens van elk hashveld in twee ondertekende verklaringen en leid daarna de opvolgerhash af uit de gepubliceerde sleutel: beide handtekeningen kloppen, en één verklaring is fout.",
+   "ja": "二つの署名付き声明のすべてのハッシュフィールドの文字数を数え、次に公開鍵から後継ハッシュを導き出してください。どちらの署名も検証に通り、一方の声明は誤っています。"
+  },
+  {
    "en": "Failure F-28",
    "mr": "Apayash F-28",
    "es": "Fallo F-28",
