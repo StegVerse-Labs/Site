@@ -3,7 +3,7 @@
 <meta name="theme-color" content="#0b0d10"><title>My StegVerse</title>
 <style>:root{color-scheme:dark;font-family:system-ui,-apple-system,sans-serif}body{margin:0;background:#0b0d10;color:#f3f5f7}main{max-width:760px;margin:auto;padding:28px 18px 64px}.card{border:1px solid #2b3138;border-radius:14px;padding:16px;background:#12161b}a{color:#9ecbff}.bad{color:#ffb4ab}.warn{color:#ffcf70}</style></head>
 <body><main><h1>My StegVerse</h1>
-<p>This public origin contains no private KnowledgeVault data. Your device establishes the local node route from continuity already stored on this device.</p>
+<p>This public origin contains no private KnowledgeVault data. Your device establishes the local node route from continuity already stored on this device. Private KV has not been read.</p>
 <section class="card" aria-live="polite"><strong id="state">Checking local continuity…</strong><p id="detail">No server-side identity lookup is performed.</p><p><a id="continue" hidden>Open My StegVerse node</a></p></section>
 <p>Route possession grants no access. Missing or partitioned local continuity fails closed.</p>
 <script>
@@ -14,12 +14,54 @@
 var DB="stegos-web-bootstrap-v1",META="meta";
 function show(state,detail){document.getElementById("state").textContent=state;document.getElementById("detail").textContent=detail}
 function openDb(){return new Promise(function(ok,no){var q=indexedDB.open(DB);q.onsuccess=function(){ok(q.result)};q.onerror=function(){no(q.error||Error("Local continuity unavailable"))};q.onupgradeneeded=function(){try{q.transaction.abort()}catch(e){}no(Error("Established local continuity not found"))}})}
+function transferFromFragment(){
+ var prefix="#stegverse-node-continuity=";
+ if(location.hash.indexOf(prefix)!==0)return Promise.resolve(false);
+ var raw=location.hash.slice(prefix.length).replace(/-/g,"+").replace(/_/g,"/");
+ while(raw.length%4)raw+="=";
+ var text;
+ try{text=new TextDecoder().decode(Uint8Array.from(atob(raw),function(c){return c.charCodeAt(0)}))}
+ catch(e){return Promise.reject(Error("Local Node continuity handoff is invalid"))}
+ var handoff;
+ try{handoff=JSON.parse(text)}catch(e){return Promise.reject(Error("Local Node continuity handoff is invalid"))}
+ var evidence=handoff&&handoff.schema==="stegverse.site.local-node-continuity-handoff.v1"&&handoff.evidence;
+ if(!evidence||!evidence.node||!evidence.device||!Array.isArray(evidence.receipts)||!evidence.receipts.length)return Promise.reject(Error("Local Node continuity handoff is incomplete"));
+ return StegVerseOpaqueNodeResolver.deriveOpaqueNode(evidence.node.node_id,evidence.device.device_continuity_id).then(function(opaque){
+  return StegVerseOpaqueNodeResolver.resolve(evidence,"/n/"+opaque+"/");
+ }).then(function(validation){
+  if(validation.state!=="LOCAL_CONTINUITY_VERIFIED")throw Error("Local Node continuity handoff failed validation");
+  return new Promise(function(ok,no){
+   var q=indexedDB.open(DB);
+   q.onupgradeneeded=function(){var db=q.result;if(!db.objectStoreNames.contains(META))db.createObjectStore(META,{keyPath:"key"});if(!db.objectStoreNames.contains(RECEIPTS))db.createObjectStore(RECEIPTS,{keyPath:"sequence"})};
+   q.onerror=function(){no(q.error||Error("Local continuity storage unavailable"))};
+   q.onsuccess=function(){
+    var db=q.result;
+    if(!db.objectStoreNames.contains(META)||!db.objectStoreNames.contains(RECEIPTS)){db.close();no(Error("Local continuity storage is incompatible"));return}
+    var tx=db.transaction([META,RECEIPTS],"readwrite"),meta=tx.objectStore(META),rows=tx.objectStore(RECEIPTS),node=meta.get("node"),device=meta.get("device-continuity-root"),checked=0,failed=false;
+    function admit(){
+     checked++;if(checked!==2||failed)return;
+     var existingNode=node.result&&node.result.value,existingDevice=device.result&&device.result.value;
+     if(existingNode||existingDevice){
+      if(existingNode&&existingDevice&&existingNode.node_id===evidence.node.node_id&&existingDevice.device_continuity_id===evidence.device.device_continuity_id)return;
+      failed=true;try{tx.abort()}catch(e){}return;
+     }
+     meta.put({key:"node",value:evidence.node});meta.put({key:"device-continuity-root",value:evidence.device});
+     rows.clear();evidence.receipts.forEach(function(row){rows.put(row)});
+    }
+    node.onsuccess=admit;device.onsuccess=admit;
+    tx.oncomplete=function(){db.close();ok(true)};
+    tx.onerror=function(){db.close();no(tx.error||Error("Local continuity handoff failed"))};
+    tx.onabort=function(){db.close();no(Error(failed?"A different NodeID is already established on this stegverse.me device":"Local continuity handoff was not stored"))};
+   };
+  });
+ });
+}
 function read(db){return new Promise(function(ok,no){var tx=db.transaction([META],"readonly"),n=tx.objectStore(META).get("node"),d=tx.objectStore(META).get("device-continuity-root");tx.oncomplete=function(){db.close();ok({node:n.result&&n.result.value,device:d.result&&d.result.value})};tx.onerror=function(){no(tx.error||Error("Local continuity read failed"))}})}
-openDb().then(read).then(function(e){
+transferFromFragment().then(function(){if(location.hash.indexOf("#stegverse-node-continuity=")===0)history.replaceState(null,"",location.pathname+location.search);return openDb()}).then(read).then(function(e){
  if(!e.node||e.node.schema!=="stegos.web_node.v1"||e.node.credential_authority!=="TV/TVC"||!e.device||e.device.schema!=="stegos.web_device_continuity_root.v1")throw Error("Established node/device continuity is required");
  return StegVerseOpaqueNodeResolver.deriveOpaqueNode(e.node.node_id,e.device.device_continuity_id);
 }).then(function(opaque){
- var href="/n/"+opaque+"/";var a=document.getElementById("continue");a.href=href;a.hidden=false;show("LOCAL ROUTE DERIVED","Continue only on this device. Private KV has not been read.");
+ var href="/n/"+opaque+"/";show("LOCAL ROUTE DERIVED","Opening your NodeID page on this device. No private KV was read.");location.replace(href);
 }).catch(function(e){show("FAIL_CLOSED",e.message);document.getElementById("state").className="bad"});
 }());
 </script></main><script src="/assets/stegverse-node-continuity.js"></script>
