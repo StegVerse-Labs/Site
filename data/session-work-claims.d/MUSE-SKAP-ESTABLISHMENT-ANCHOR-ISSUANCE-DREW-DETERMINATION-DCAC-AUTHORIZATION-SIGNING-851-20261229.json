@@ -10,7 +10,7 @@
       "repository": "StegVerse-Labs/Site",
       "branch": "anchors-a4-signing-custody-851-853",
       "role": "IMPLEMENTATION",
-      "state": "CLAIMED_FOR_IMPLEMENTATION",
+      "state": "RELEASED_COMPLETE",
       "normalized_work_key": "door-conversion-08-skap-establishment-anchor-issuance-drew-determination-dcac-authorization-signing-851",
       "dependency_surface_keys": [
         "site:skap-signing-establishment",
@@ -48,7 +48,11 @@
       "github_token_runtime_authority": "NONE",
       "non_tv_tvc_secret_or_token_used": false,
       "authority_effect": false,
-      "activation_effect": false
+      "activation_effect": false,
+      "pull_request": 1919,
+      "release_commit": "72788fc5088dd9a40a29ee480dcd3f0429b44a74",
+      "claim_released_at": "2026-12-29T02:44:31.025744+00:00",
+      "archive_eligible": true
     }
   ]
 }
