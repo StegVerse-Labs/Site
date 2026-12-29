@@ -10,7 +10,7 @@
       "repository": "StegVerse-Labs/Site",
       "branch": "recheck/establish-dcac-64",
       "role": "IMPLEMENTATION",
-      "state": "CLAIMED_FOR_IMPLEMENTATION",
+      "state": "RELEASED_COMPLETE",
       "normalized_work_key": "door-conversion-06-recheck-establishment-dcac-64",
       "dependency_surface_keys": [
         "site:recheck-establishment"
@@ -54,7 +54,11 @@
       "github_token_runtime_authority": "NONE",
       "non_tv_tvc_secret_or_token_used": false,
       "authority_effect": false,
-      "activation_effect": false
+      "activation_effect": false,
+      "pull_request": 1929,
+      "release_commit": "9c7a3ca50ad8ff9324940989016ef4580d48ac53",
+      "claim_released_at": "2026-12-29T08:08:09.014024+00:00",
+      "archive_eligible": true
     }
   ]
 }
