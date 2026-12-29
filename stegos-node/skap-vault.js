@@ -451,6 +451,7 @@
       document.getElementById("kv-entries").textContent = value.entries == null ? "No KV is installed under this NodeID." : value.entries + " entries";
       document.getElementById("kv-head").textContent = value.head || "—";
       document.getElementById("kv-grade").textContent = value.grade;
+      document.getElementById("kv-landing-control").hidden = !value.installed;
       landingChoice.hidden = !value.installed;
       if (value.installed) {
         var choice = storage.getItem("stegverse.skap.landing.v1:" + nodeId) || "vault";
