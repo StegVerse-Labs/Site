@@ -1,0 +1,169 @@
+import hashlib
+import importlib.util
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SCRIPT = ROOT / "scripts" / "check_steglearn_machinery_pins.py"
+SPEC = importlib.util.spec_from_file_location("machinery_pins", SCRIPT)
+pins = importlib.util.module_from_spec(SPEC)
+assert SPEC.loader is not None
+SPEC.loader.exec_module(pins)
+
+FILES = {"validate.py": b"validate\n", "serve.py": b"serve one\n", "railed.py": b"railed\n"}
+
+
+def sha(data: bytes) -> str:
+    return hashlib.sha256(data).hexdigest()
+
+
+def worker_source(pin_map: dict, declaration: str = "const MACHINERY_HASHES = {\n%s\n};") -> str:
+    body = ",\n".join(f'  "{name}": "{value}"' for name, value in pin_map.items())
+    return 'const GENESIS = "0".repeat(64);\n' + (declaration % body) + '\nconst PAGES = {"/": "index.html"};\n'
+
+
+class Tree:
+    """A throwaway repository tree holding a worker and its machinery."""
+
+    def __init__(self, files=None, pin_map=None, worker_text=None):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self.tmp.name)
+        files = FILES if files is None else files
+        (self.root / pins.MACHINERY).mkdir(parents=True)
+        (self.root / "steglearn" / "worker").mkdir(parents=True)
+        for name, data in files.items():
+            (self.root / pins.MACHINERY / name).write_bytes(data)
+        if pin_map is None:
+            pin_map = {name: sha(data) for name, data in files.items()}
+        if worker_text is None:
+            worker_text = worker_source(pin_map)
+        if worker_text is not False:
+            (self.root / pins.WORKER).write_text(worker_text, encoding="utf-8")
+
+    def __enter__(self):
+        return self.root
+
+    def __exit__(self, *exc):
+        self.tmp.cleanup()
+
+
+def codes(result: dict) -> list:
+    return [refusal["failure_code"] for refusal in result["refusals"]]
+
+
+class MachineryPinTests(unittest.TestCase):
+    def test_this_repository_passes(self):
+        result = pins.check(ROOT)
+        self.assertEqual(result["decision"], "ALLOW", result["refusals"])
+        self.assertIn("serve.py", result["pins"])
+
+    def test_matching_pins_are_allowed(self):
+        with Tree() as root:
+            result = pins.check(root)
+        self.assertEqual(result["decision"], "ALLOW")
+        self.assertEqual(sorted(result["pins"]), ["railed.py", "serve.py", "validate.py"])
+        self.assertEqual(result["pins"]["serve.py"]["actual"], sha(FILES["serve.py"]))
+
+    def test_an_edited_file_with_the_old_pin_is_refused(self):
+        # The failure this check exists for: serve.py changes, the pin stays.
+        stale = {name: sha(data) for name, data in FILES.items()}
+        edited = dict(FILES, **{"serve.py": b"serve two\n"})
+        with Tree(files=edited, pin_map=stale) as root:
+            result = pins.check(root)
+        self.assertEqual(result["decision"], "FAIL_CLOSED")
+        self.assertEqual(codes(result), ["MACHINERY_PIN_STALE"])
+        refusal = result["refusals"][0]
+        self.assertIn("serve.py", refusal["failed_predicate"])
+        self.assertIn(sha(b"serve two\n"), refusal["required_evidence_or_repair"])
+        self.assertEqual(sorted(refusal), sorted(
+            ["failure_code", "failed_predicate", "required_evidence_or_repair",
+             "retry_entrypoint", "owning_goal", "next_attempt"]))
+
+    def test_each_stale_pin_is_named(self):
+        stale = {name: sha(data) for name, data in FILES.items()}
+        edited = {name: data + b"x" for name, data in FILES.items()}
+        with Tree(files=edited, pin_map=stale) as root:
+            result = pins.check(root)
+        self.assertEqual(codes(result), ["MACHINERY_PIN_STALE"] * 3)
+
+    def test_a_pinned_file_that_is_missing_is_refused(self):
+        pin_map = {name: sha(data) for name, data in FILES.items()}
+        pin_map["record.py"] = sha(b"record\n")
+        with Tree(pin_map=pin_map) as root:
+            result = pins.check(root)
+        self.assertEqual(codes(result), ["MACHINERY_PINNED_FILE_MISSING"])
+
+    def test_malformed_pins_are_refused(self):
+        good = sha(FILES["serve.py"])
+        for bad in (good[:-1], good + "0", good.upper(), "g" * 64, ""):
+            with self.subTest(pin=bad):
+                with Tree(pin_map=dict({n: sha(d) for n, d in FILES.items()}, **{"serve.py": bad})) as root:
+                    result = pins.check(root)
+                self.assertEqual(result["decision"], "FAIL_CLOSED")
+                self.assertIn("MACHINERY_PIN_MALFORMED", codes(result))
+
+    def test_a_missing_map_is_refused_not_passed(self):
+        with Tree(worker_text='const PAGES = {"/": "index.html"};\n') as root:
+            result = pins.check(root)
+        self.assertEqual(codes(result), ["MACHINERY_PIN_MAP_NOT_FOUND"])
+
+    def test_two_maps_are_refused(self):
+        one = worker_source({"serve.py": sha(FILES["serve.py"])})
+        with Tree(worker_text=one + one) as root:
+            result = pins.check(root)
+        self.assertEqual(codes(result), ["MACHINERY_PIN_MAP_NOT_FOUND"])
+
+    def test_an_empty_map_is_refused(self):
+        with Tree(worker_text="const MACHINERY_HASHES = {};\n") as root:
+            result = pins.check(root)
+        self.assertEqual(codes(result), ["MACHINERY_PIN_MAP_EMPTY"])
+
+    def test_an_entry_the_check_cannot_read_is_refused(self):
+        text = 'const MACHINERY_HASHES = {\n  "serve.py": SERVE_HASH\n};\n'
+        with Tree(worker_text=text) as root:
+            result = pins.check(root)
+        self.assertEqual(result["decision"], "FAIL_CLOSED")
+        self.assertIn("MACHINERY_PIN_MAP_UNREADABLE", codes(result))
+
+    def test_a_duplicate_pin_is_refused(self):
+        good = sha(FILES["serve.py"])
+        text = 'const MACHINERY_HASHES = {\n  "serve.py": "%s",\n  "serve.py": "%s"\n};\n' % ("0" * 64, good)
+        with Tree(worker_text=text) as root:
+            result = pins.check(root)
+        self.assertIn("MACHINERY_PIN_DUPLICATE", codes(result))
+
+    def test_a_pin_name_cannot_leave_the_machinery_directory(self):
+        with Tree() as root:
+            (root / "outside.py").write_bytes(b"outside\n")
+            text = worker_source({"../../outside.py": sha(b"outside\n")})
+            (root / pins.WORKER).write_text(text, encoding="utf-8")
+            result = pins.check(root)
+        self.assertEqual(codes(result), ["MACHINERY_PIN_NAME_UNSAFE"])
+
+    def test_a_missing_worker_is_refused(self):
+        with Tree(worker_text=False) as root:
+            result = pins.check(root)
+        self.assertEqual(codes(result), ["MACHINERY_WORKER_NOT_FOUND"])
+
+    def test_the_command_exits_zero_on_allow_and_one_on_refusal(self):
+        with Tree() as root:
+            ok = subprocess.run([sys.executable, str(SCRIPT), "--root", str(root)], capture_output=True, text=True)
+            (root / pins.MACHINERY / "serve.py").write_bytes(b"changed\n")
+            bad = subprocess.run([sys.executable, str(SCRIPT), "--root", str(root)], capture_output=True, text=True)
+        self.assertEqual(ok.returncode, 0, ok.stdout)
+        self.assertEqual(bad.returncode, 1, bad.stdout)
+        self.assertIn("MACHINERY_PIN_STALE", bad.stdout)
+
+    def test_the_check_changes_nothing(self):
+        with Tree() as root:
+            before = {p: p.read_bytes() for p in root.rglob("*") if p.is_file()}
+            pins.check(root)
+            after = {p: p.read_bytes() for p in root.rglob("*") if p.is_file()}
+        self.assertEqual(before, after)
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,0 +1,49 @@
+{
+  "registry_fragment_type": "stegverse_session_work_claim_registry_fragment",
+  "repository": "StegVerse-Labs/Site",
+  "claims": [
+    {
+      "claim_id": "CLAUDECHAT-STEGLEARN-MACHINERY-PIN-CHECK-20261229",
+      "session_worker_id": "CLAUDECHAT:CC-CHAT-R129:20261229",
+      "task_id": "STEGLEARN-MACHINERY-HASH-PIN-CHECK-001",
+      "originating_goal": "MACHINERY_HASH_PIN_UNCHECKED \u2014 queue item 1 of QUEUE__WORK__STEGLEARN__SERVE_PY_PIN__AND__F04_WORDING__01 (found building FAILURE-SERIES-LESSON-BUILDS-001 lessons): one check that the StegLearn worker's machinery pins equal the hashes of the files they name",
+      "repository": "StegVerse-Labs/Site",
+      "branch": "claudechat/steglearn-machinery-pin-check",
+      "role": "IMPLEMENTATION",
+      "state": "CLAIMED_FOR_IMPLEMENTATION",
+      "normalized_work_key": "steglearn-machinery-hash-pin-check-001",
+      "dependency_surface_keys": [
+        "site:steglearn-machinery-pin-check"
+      ],
+      "claimed_paths": [
+        "data/session-work-claims.d/CLAUDECHAT-STEGLEARN-MACHINERY-PIN-CHECK-20261229.json",
+        "scripts/check_steglearn_machinery_pins.py",
+        "tests/test_steglearn_machinery_pins.py",
+        "tools/tasks/steps/check-steglearn-machinery-pins.verify/01-compare-pins-with-files.sh",
+        "tools/tasks/task_catalog.json"
+      ],
+      "handoff": "docs/STEGLEARN_SITE_MIRROR_HANDOFF.md",
+      "handoff_revision": "ec33a639219113bfc08580f137b8a47608d790317fb31b4377af2225220063c0; standing handoff for the StegLearn face",
+      "claim_created_at": "2026-12-29T11:41:44+00:00",
+      "claim_expires_when": "Terminalize on merge of this change's pull request, in the claim's own fragment, carrying pull_request, release_commit and claim_released_at; or release by exact six-field disposition without a completion claim.",
+      "expected_evidence": [
+        "The new catalog group check-steglearn-machinery-pins.verify green on the pull request, by check-run readback",
+        "Site Handoff Orchestrator (reconcile) and Ecosystem Heartbeat Orchestration (validate-heartbeat-contract) green on the pull request",
+        "The check returning FAIL_CLOSED on Site commit d0b1815d (serve.py edited, pin left) and ALLOW on 24592145 (pin carried)"
+      ],
+      "collision_boundaries": [
+        "No claim or orchestration gate relaxation",
+        "A read-only check, its tests, one step file and one appended catalog group; no workflow files (ST-002)",
+        "The worker and the machinery files are not edited; no pin is changed by this branch",
+        "The lesson branches are not touched"
+      ],
+      "next_task_after_release": "Lessons of FAILURE-SERIES-LESSON-BUILDS-001 in register order, by whichever Build Lane claims them; each lesson that edits serve.py carries the new pin in the same change",
+      "credential_authority": "TV/TVC",
+      "credential_requirement": "NONE_IN_SITE_SOURCE_OR_CI",
+      "github_token_runtime_authority": "NONE",
+      "non_tv_tvc_secret_or_token_used": false,
+      "authority_effect": false,
+      "activation_effect": false
+    }
+  ]
+}
