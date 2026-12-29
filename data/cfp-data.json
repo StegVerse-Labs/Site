@@ -2,9 +2,9 @@
   "schema_version": "2.0.0",
   "season": 2026,
   "phase": "CFP_RANKINGS",
-  "last_updated": "2026-12-28T23:26:54Z",
+  "last_updated": "2026-12-29T06:55:30Z",
   "freshness": {
-    "generated_at": "2026-12-28T23:26:54Z",
+    "generated_at": "2026-12-29T06:55:30Z",
     "current_season_only": true,
     "historical_rankings_carried_forward": false,
     "rankings_state": "PUBLISHED_CURRENT_SEASON",
@@ -376,9 +376,9 @@
       "coaches_rank": 20,
       "sv_rank": 14,
       "conference_record": "6-3",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "Houston",
+      "next_date": "2026-12-30T02:00Z",
+      "next_home": true
     },
     {
       "seed": 18,
@@ -396,9 +396,9 @@
       "coaches_rank": 16,
       "sv_rank": 21,
       "conference_record": "6-3",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "Oregon",
+      "next_date": "2026-12-30T02:00Z",
+      "next_home": false
     },
     {
       "seed": 19,
@@ -1044,11 +1044,11 @@
       "id": "6679734",
       "home": "Arizona",
       "away": "Duke",
-      "home_score": 0,
-      "away_score": 0,
+      "home_score": 24,
+      "away_score": 14,
       "home_record": "",
       "away_record": "",
-      "status": "2ND 02:00",
+      "status": "FINAL",
       "kickoff": "2026-12-28T22:00:00Z",
       "conference": "big-12",
       "note": "Duke Arizona"
