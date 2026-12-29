@@ -35,7 +35,8 @@ class PersonalOriginBundleTests(unittest.TestCase):
             self.assertFalse(first["dns_target_included"])
             self.assertEqual(first["authority_effect"], "NONE")
             self.assertFalse(first["activation_effect"])
-            self.assertEqual(len(first["files"]), 7)
+            self.assertEqual(len(first["files"]), 8)
+            self.assertIn("skap-vault.js", first["files"])
             for name, digest in first["files"].items():
                 self.assertTrue((root / name).is_file(), name)
                 self.assertRegex(digest, r"^sha256:[a-f0-9]{64}$")

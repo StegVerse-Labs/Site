@@ -18,6 +18,7 @@ SOURCES = {
     "services-state.js": ROOT / "stegos-node/services-state.js",
     "services.js": ROOT / "stegos-node/services.js",
     "kv-readiness-snapshot.json": ROOT / "stegos-node/kv-readiness-snapshot.json",
+    "skap-vault.js": ROOT / "stegos-node/skap-vault.js",
 }
 
 
