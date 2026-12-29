@@ -17,6 +17,9 @@ permissions:
 
 jobs:
   classify:
+    # The probe uploads its evidence in its last step, so only a successful probe run
+    # leaves any to read. A run that failed or was cancelled is already shown red itself.
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     outputs:
