@@ -10,7 +10,7 @@
       "repository": "StegVerse-Labs/Site",
       "branch": "chain8374-establish-carried-noncrossing-run-01",
       "role": "IMPLEMENTATION",
-      "state": "CLAIMED_FOR_IMPLEMENTATION",
+      "state": "RELEASED_COMPLETE",
       "normalized_work_key": "offload-f08-chain8374-carried-establishment-noncrossing-run-01",
       "dependency_surface_keys": [
         "site:chain8374-establishment"
@@ -45,7 +45,11 @@
       "github_token_runtime_authority": "NONE",
       "non_tv_tvc_secret_or_token_used": false,
       "authority_effect": false,
-      "activation_effect": false
+      "activation_effect": false,
+      "pull_request": 1950,
+      "release_commit": "1d3f78801ed628b8a13b293adf51b5b8682dcd3e",
+      "claim_released_at": "2026-12-29T23:37:10.626523+00:00",
+      "archive_eligible": true
     }
   ]
 }
