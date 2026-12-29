@@ -2575,6 +2575,33 @@
    "ja": "二つの署名付き声明のすべてのハッシュフィールドの文字数を数え、次に公開鍵から後継ハッシュを導き出してください。どちらの署名も検証に通り、一方の声明は誤っています。"
   },
   {
+   "en": "Failure F-04",
+   "mr": "Apayash F-04",
+   "es": "Fallo F-04",
+   "fr": "Défaillance F-04",
+   "it": "Guasto F-04",
+   "nl": "Fout F-04",
+   "ja": "障害 F-04"
+  },
+  {
+   "en": "Two Children of One Entry",
+   "mr": "Eka entry chi don mule",
+   "es": "Dos hijas de una misma entrada",
+   "fr": "Deux enfants d'une même entrée",
+   "it": "Due figlie di una sola voce",
+   "nl": "Twee kinderen van één invoer",
+   "ja": "一つのエントリの二つの子"
+  },
+  {
+   "en": "Follow each entry's link to its parent and look for a parent with two children: that is a fork, both branches are named, and a jump in the stored index alone is not one.",
+   "mr": "Pratyek entry chi link tichya parent paryant follow kara ani don mule asnara parent shodha: to fork aahe, donhi branches chi nave sangaychi, ani fakt stored index madhil udi mhanje fork nahi.",
+   "es": "Sigue el enlace de cada entrada hasta su madre y busca una madre con dos hijas: eso es una bifurcación, se nombran ambas ramas, y un salto en el índice almacenado, por sí solo, no lo es.",
+   "fr": "Suivez le lien de chaque entrée jusqu'à son parent et cherchez un parent qui a deux enfants : c'est une bifurcation, les deux branches sont nommées, et un saut dans l'index enregistré, à lui seul, n'en est pas une.",
+   "it": "Segui il collegamento di ogni voce fino al suo genitore e cerca un genitore con due figli: quella è una biforcazione, entrambi i rami si nominano, e un salto nell'indice registrato, da solo, non lo è.",
+   "nl": "Volg de koppeling van elke invoer naar haar ouder en zoek een ouder met twee kinderen: dat is een vertakking, beide takken worden genoemd, en een sprong in de opgeslagen index alleen is er geen.",
+   "ja": "各エントリのリンクを親までたどり、子が二つある親を探してください。それが分岐であり、両方の枝を名指しします。保存されたインデックスの飛びだけでは、分岐ではありません。"
+  },
+  {
    "en": "Failure F-28",
    "mr": "Apayash F-28",
    "es": "Fallo F-28",
