@@ -1,0 +1,45 @@
+{
+ "surface": "kv-assistant",
+ "cluster": "B5",
+ "units": [
+  "kv-assistant"
+ ],
+ "port": 8809,
+ "workspace_tree": "kv-assistant",
+ "package": "offload/leg11/surfaces/kv-assistant",
+ "disposition": "REPO_FORM",
+ "consumer": "Members: the receipt + follow-up register for member acts through ecosystem services (kv_assistant_chain, 10 entries). ALSO F01's kv-assistant (:8809): the chamber-side operation is Leg 7's scope (SV-011/knowledge-chamber #4 / PR #5); this leg carries the member-services source, and the :8809 absence window serves both legs \u2014 the coordinator sequences it once.",
+ "state_heads": [
+  {
+   "path": "state/kv_assistant_chain.jsonl",
+   "kind": "chain",
+   "entries": 10,
+   "sha256": "f2fc997e2df32f5fdbdf010ba83a2a95eede6a2db2fc8f472f46b5ccf352ee16",
+   "last_entry_hash": "659c84fe4d1356ab8f0cf92d92e2c140290c12352bb4d280dfb2e7770b8b742e"
+  }
+ ],
+ "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop kv-assistant on this VM, unit files moved aside and masked, port 8809 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: a member act's receipt + follow-up register read completes from the repo install (GET /health + chain replay MATCH); restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for kv-assistant.",
+ "package_manifest": [
+  {
+   "path": "chain.py",
+   "size": 1484,
+   "sha256": "06af8c815ce745680049f054762737108988fad47ec4bc511189426408322171"
+  },
+  {
+   "path": "install.sh",
+   "size": 532,
+   "sha256": "cdd094f9702d9c22889ca0484513ba4ced4c0de6405a729142b228d71a3fe4d4"
+  },
+  {
+   "path": "kv_assistant_service.py",
+   "size": 7242,
+   "sha256": "f3f957ee988c24f273c0ac83c783a0164a283ac298c9b7bd06c51190ceddef2f"
+  },
+  {
+   "path": "test_kv_assistant.py",
+   "size": 1877,
+   "sha256": "1feb15fe06616bf0335d822ffbf6c694e97a24177a470f6ca1321834cec5d6a6"
+  }
+ ],
+ "install_contract": "install.sh in this package installs src/ at $LEG11_WORKSPACE/kv-assistant (default ~/workspace/kv-assistant) and renders the systemd templates; state is seeded separately from the recorded state_heads."
+}

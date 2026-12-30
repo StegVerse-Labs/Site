@@ -1,0 +1,74 @@
+[
+ {
+  "cost_map": {
+   "ongoing_minimization": "Free tiers and the lanes' existing access are spent first; paid per-use cost is carried inside the fee on the very transactions the keys enable, so the system does not absorb it.",
+   "prep": "SKAP-sealed integration per provider — each key held in custody and released only at the moment of use.",
+   "prepay": "Revenue from the enhanced capability prepays the service; design target is zero net cost to the system outside setup and prep.",
+   "setup": "Per-provider account and key provisioning (one-time, per provider)."
+  },
+  "gate_state": "GATED — lane self-sufficiency not yet reached",
+  "name": "API keys for all LLM providers",
+  "predicate": "Purchasing provider access is system spend, and system spend is gated by owner rule on LANE SELF-SUFFICIENCY — the system may begin considering paying for its own API keys only once the lanes are self-sufficient, not any sooner, and then only from ecosystem earnings.",
+  "unlocks": "Deliberation capacity growth across the lanes — the capability enhancement whose revenue generation is the natural progression the keys would serve."
+ },
+ {
+  "cost_map": {
+   "ongoing_minimization": "No ongoing cost.",
+   "prep": "None — the listing submission itself is already prepared.",
+   "prepay": "Covered once, from ecosystem earnings, when the FUNDS predicate clears.",
+   "setup": "One-time listing fee of 1,000 sats (~$0.50)."
+  },
+  "gate_state": "FUNDS predicate standing",
+  "name": "Satring directory listing fee",
+  "predicate": "The listing is payment-gated at 1,000 sats (~$0.50), and system spend waits on ecosystem earnings — the fee cannot be paid from the system's own actuation until earnings cover it.",
+  "unlocks": "One more machine-discovery surface carrying 8374."
+ },
+ {
+  "cost_map": {
+   "ongoing_minimization": "Zero at every stage.",
+   "prep": "Zero.",
+   "prepay": "Not applicable — no cost exists to prepay.",
+   "setup": "Zero."
+  },
+  "gate_state": "RESOLVED 2026-11-28 — the registry's verifier reports the domain already verified; no DNS record was placed",
+  "name": "402 Index domain verification",
+  "predicate": "Was: verification requires a DNS change in the owner's Cloudflare account. Cleared by readback — the verifier reports already verified. Remainder: a conflicting service-detail flag at the registry, retained for reconciliation (a data discrepancy, not a verification gap).",
+  "unlocks": "Verified-domain status for 8374 on the 402 Index."
+ },
+ {
+  "cost_map": {
+   "ongoing_minimization": "Zero at every stage.",
+   "prep": "Zero.",
+   "prepay": "Not applicable — no cost exists to prepay.",
+   "setup": "Zero."
+  },
+  "gate_state": "OWNER ACT (authentication class)",
+  "name": "Stripe connector reauthorization",
+  "predicate": "The connector's authorization lapsed on 2026-11-27; reauthorization is the owner's authentication act and cannot be performed by the system on his behalf.",
+  "unlocks": "Stripe rail visibility for the stegverse.com commercial surface."
+ },
+ {
+  "name": "hub.stegverse.org binding — the HTTPS route from the viewed page to this node's hub origin",
+  "predicate": "Was HUB_HTTPS_EXPOSURE_BLOCKED: no DNS record or tunnel ingress existed, and Quick Tunnel provisioning was refused (403) from this node's egress IP. Cleared 2026-11-28 by the CODEX lane's binding under hand-delivered instruction HUB-DNS-001.",
+  "unlocks": "The projection: the system-state document, its receipt chain, and the EOS card render on the operator's healthy-node view at stegverse.org — the plumbing was built and armed in advance, so the binding alone completed the path.",
+  "gate_state": "RESOLVED 2026-11-28 — /health and /projection/head verified 200 from the coordinator seat; HEAD support added at the origin the same morning",
+  "cost_map": {
+   "setup": "$0 — one DNS/ingress entry in the existing Cloudflare account",
+   "prep": "Done in advance — shells point at https://hub.stegverse.org via data/hub-base.json; no code or commit followed the binding",
+   "ongoing_minimization": "$0 — carriage rides the existing tunnel and DNS; the hub origin is demand-read",
+   "prepay": "Not applicable — no paid service is consumed"
+  }
+ },
+ {
+  "cost_map": {
+   "ongoing_minimization": "The tier follows the measured model set — 100 GB $1.99/mo, 200 GB $2.99/mo, 2 TB $9.99/mo, 5 TB $19.99/mo (US pricing, November 2026) — and is raised only when the set requires it.",
+   "prep": "Enumerate the Genesis Labs model set; the set sizes the tier.",
+   "prepay": "Covered from ecosystem earnings once the gate clears; annual billing saves ~16% once the tier is stable.",
+   "setup": "None — a Google One tier change on the existing intake account, applies instantly and prorated."
+  },
+  "gate_state": "GATED — gen 2 lane self-sufficiency not yet reached",
+  "name": "Intake Drive storage increase — Google One tier for the intake KV's physical location",
+  "predicate": "The intake Drive (Google account under intake.stegverse.ai@stegverse.org, established 2026-11-28) carries 15 GB free. Genesis Labs installs on it will include weighted models — gigabytes per model (about 5 GB quantized / 16 GB full precision at 8B; about 40 / 140 GB at 70B) — so the free tier holds at most one small quantized model. The increase is system spend: by the principal's funding order (2026-11-28 14:53 CST) it is paid from ecosystem earnings once the available gen 2 lanes are self-sufficient (LANE-SELF-FUNDING-001) — the sooner the lanes are self-sufficient, the sooner it can be paid — and never from the principal ahead of that.",
+  "unlocks": "Genesis Labs installs of weighted models into the intake KV's physical location at library scale."
+ }
+]

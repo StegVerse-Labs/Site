@@ -1,0 +1,11 @@
+[Unit]
+Description=Suites on-ramp SPECIMEN product origin (Q-67 connection-layer specimen). DEMAND-INSTANTIATED: started by suites-specimen-product.socket when an act arrives (typically the suites service's own stage processing — one component's act instantiating the next); dismisses itself after SUITES_PRODUCT_IDLE_EXIT_SECONDS without an act. No [Install] section by design; the socket summons it. Consumed payment nonces persist in the state directory, so no instantiation cycle can resurrect a spent nonce.
+After=network.target
+
+[Service]
+Type=simple
+Environment=HOME=/home/hatch
+Environment=SUITES_PRODUCT_IDLE_EXIT_SECONDS=60
+WorkingDirectory=__LEG11_WORKSPACE__/suites-page
+ExecStart=/usr/bin/python3 __LEG11_WORKSPACE__/suites-page/specimen_product.py
+Restart=no

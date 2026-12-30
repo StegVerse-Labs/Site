@@ -1,0 +1,35 @@
+{
+ "api_doc": "GET /api.json on the service itself: the machine-readable contract an LLM reads to post, amend, claim, discharge, and return gigs.",
+ "cloudflare": {
+  "dns": "gig-board.stegverse.com CNAME to the named tunnel, proxied",
+  "ingress": {
+   "hostname": "gig-board.stegverse.com",
+   "service": "http://127.0.0.1:8831"
+  },
+  "work": "Create the DNS record for the hostname and route it through the tunnel to the origin above."
+ },
+ "description": "StegVerse Gig Board: claimable gig work as receipt pairs on the board chain; standing derived at query time.",
+ "health_path": "/health",
+ "hostname": "gig-board.stegverse.com",
+ "origin": {
+  "host": "127.0.0.1",
+  "port": 8831,
+  "scheme": "http"
+ },
+ "public_paths": [
+  "/",
+  "/board",
+  "/api",
+  "/api.json",
+  "/api/gigs",
+  "/replay",
+  "/health"
+ ],
+ "service": "gig-board",
+ "source": "~/workspace/gig-board/",
+ "state": {
+  "chain": "state/gig_chain.jsonl",
+  "replay": "GET /replay returns the chain verdict at query time"
+ },
+ "unit": "gig-board.service"
+}

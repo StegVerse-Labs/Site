@@ -1,0 +1,9 @@
+[Unit]
+Description=Reconciliation Intake demand socket: the standing invitation on 127.0.0.1:8810. The component itself is NOT resident; an arriving act instantiates recon-intake.service against the state on disk, and the instance dismisses itself when idle.
+
+[Socket]
+ListenStream=127.0.0.1:8810
+Service=recon-intake.service
+
+[Install]
+WantedBy=sockets.target

@@ -1,0 +1,17 @@
+[Unit]
+Description=StegVerse AI seat — Qwen2.5-Omni-3B (llama.cpp b7950), localhost endpoint. DEMAND-INSTANTIATED via broker: started by stegverse-seat.socket when an act arrives. The service runs seat_broker.py, which answers /health itself (never loading the model), births the llama-server backend on 127.0.0.1:8790 at the first inference act, streams acts through, and — after SEAT_BROKER_IDLE_EXIT_SECONDS with no act in flight — dismisses the backend and itself. No [Install] section by design — nothing enables this unit; the socket summons it. The backend is the broker's child (PR_SET_PDEATHSIG + this cgroup), so no exit path orphans a loaded model.
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=__LEG11_WORKSPACE__/stegverse-seat
+Environment=LD_LIBRARY_PATH=__LEG11_WORKSPACE__/hello-cycle/bin/llama-b7950/llama-b7950
+Environment=SEAT_BROKER_PORT=8791
+Environment=SEAT_BACKEND_PORT=8790
+Environment=SEAT_BROKER_IDLE_EXIT_SECONDS=300
+Environment=HOME=/home/hatch
+ExecStart=/usr/bin/python3 __LEG11_WORKSPACE__/stegverse-seat/seat_broker.py
+Restart=no
+MemoryMax=4G
+StandardOutput=append:__LEG11_WORKSPACE__/stegverse-seat/logs/broker.log
+StandardError=append:__LEG11_WORKSPACE__/stegverse-seat/logs/broker.log

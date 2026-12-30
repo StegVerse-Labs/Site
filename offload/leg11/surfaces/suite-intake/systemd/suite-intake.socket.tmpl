@@ -1,0 +1,9 @@
+[Unit]
+Description=Suite Intake demand socket: the collection origin on 127.0.0.1:8816. The component itself is NOT resident; an arriving request instantiates suite-intake.service against the record on disk, and the instance dismisses itself when idle.
+
+[Socket]
+ListenStream=127.0.0.1:8816
+Service=suite-intake.service
+
+[Install]
+WantedBy=sockets.target

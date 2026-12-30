@@ -1,0 +1,70 @@
+{
+ "surface": "svai-hbclock",
+ "cluster": "B4",
+ "units": [
+  "svai-hbclock"
+ ],
+ "port": null,
+ "workspace_tree": "svai-wake",
+ "package": "offload/leg11/surfaces/svai-hbclock",
+ "disposition": "PARTICIPATION_INSTALL",
+ "consumer": "stegverse-ai-loop: the wake clock derives its activation period from the loop's workload vs compute budget, counted in HeartBeats from the loop's receipts.",
+ "state_heads": [
+  {
+   "path": "clock/hb_log.jsonl",
+   "kind": "chain",
+   "entries": 13667,
+   "sha256": "c4a64b93cfacd32772625bfb2ffc0257b2aa3464adaaad1419e5c79107eacf22",
+   "last_entry_hash": ""
+  },
+  {
+   "path": "clock/hb_log.superseded-5s-design.jsonl",
+   "kind": "chain",
+   "entries": 10,
+   "sha256": "4844c14a3d52f9baf30b37716906fa754df5c8a219556995c2a55177a304f508",
+   "last_entry_hash": ""
+  },
+  {
+   "path": "clock/wake_log.jsonl",
+   "kind": "chain",
+   "entries": 1,
+   "sha256": "be6fec2ca92cc8fad9a877cade4283bcf5f3974a24470f48ae29f0d458b86673",
+   "last_entry_hash": ""
+  }
+ ],
+ "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop svai-hbclock on this VM, unit files moved aside and masked, port None refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: the clock reads the lane-installed loop's receipts and schedules wake packets on that surface; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for svai-hbclock.",
+ "notes": "Flagged on the record: a standing clock process sits in tension with the structure principle (heartbeat is an internal clock, observation only). The seat's redesign is the SVAI program's own question; this leg carries the function as it stands so this VM's death does not remove it.",
+ "package_manifest": [
+  {
+   "path": "clock/hb_clock.py",
+   "size": 17822,
+   "sha256": "5b72c79e9ce3cc0cdf95b8cd7cc59eed5b3fa9b8c9f501c0583f99e417b512f2"
+  },
+  {
+   "path": "clock/hb_config.json",
+   "size": 232,
+   "sha256": "2dc3d38058ac90b557d41ffd4f69769d6db8db2b921bb54322cc002ade3d803c"
+  },
+  {
+   "path": "clock/install_units.sh",
+   "size": 634,
+   "sha256": "23da636c5a9386614426e5e3c2bcb281b026924be0371de37fffe2b782fb2181"
+  },
+  {
+   "path": "clock/svai-hbclock.service",
+   "size": 349,
+   "sha256": "3011c5e1cc409b666a8867db45725527853b0c92f3104842497c01f8e803c74d"
+  },
+  {
+   "path": "clock/wake_clock.py",
+   "size": 5142,
+   "sha256": "fdf4f4dc0b73c10f6efdd1f26f707d50316dcaf888ccad9b094c029ec493cf91"
+  },
+  {
+   "path": "clock/hb_config.json",
+   "size": 232,
+   "sha256": "2dc3d38058ac90b557d41ffd4f69769d6db8db2b921bb54322cc002ade3d803c"
+  }
+ ],
+ "install_contract": "install.sh in this package installs src/ at $LEG11_WORKSPACE/svai-wake (default ~/workspace/svai-wake) and renders the systemd templates; state is seeded separately from the recorded state_heads."
+}

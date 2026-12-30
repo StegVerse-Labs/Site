@@ -1,0 +1,105 @@
+{
+ "surface": "system-state-hub",
+ "cluster": "B6",
+ "units": [
+  "system-state-hub"
+ ],
+ "port": 8820,
+ "workspace_tree": "system-state-page",
+ "package": "offload/leg11/surfaces/system-state-hub",
+ "disposition": "REPO_FORM",
+ "consumer": "EOS (the EOS card endpoint) and the stegstatus projection (fleet manifest: stegstatus depends_on system-state-hub). Binds loopback only by design \u2014 a node-local origin whose output is a published projection. Convergence with Leg 9 (F13 EOS faces) is the coordinator's to sequence.",
+ "state_heads": [
+  {
+   "path": "hilgate_component_token.txt",
+   "kind": "credential_state_excluded",
+   "size": 32
+  },
+  {
+   "path": "receipts.jsonl",
+   "kind": "chain",
+   "entries": 60,
+   "sha256": "05b0ea704d955f9c67584a1ef1fa0556f293e2f7d7bb6d30843999221b43b6ba",
+   "last_entry_hash": "1806dad764d8933bd8fc17cf71e93edd7eaf4ef59bbc91d6485fdb390bbab448"
+  }
+ ],
+ "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop system-state-hub on this VM, unit files moved aside and masked, port 8820 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: /eos/readiness and the system-state projection answer from the repo install on the hosting surface; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for system-state-hub.",
+ "package_manifest": [
+  {
+   "path": "baseline.json",
+   "size": 1371,
+   "sha256": "f925b5fa4c8c3dda2bfcf11fdb31deb478bdfdc1cb92b4d29088e586f0cc304f"
+  },
+  {
+   "path": "chamber_admin.py",
+   "size": 3198,
+   "sha256": "1838461e15b43ba54bb0b21be2f557f49b872a68f0adccb0ed56dbd50ffe7eef"
+  },
+  {
+   "path": "chambers.json",
+   "size": 1350,
+   "sha256": "364d449a8b45c443b6430bbbd097bd8d042d6ae17beec035fcc3f1a6da289534"
+  },
+  {
+   "path": "eos-widget.js",
+   "size": 10035,
+   "sha256": "49a2d85d205c6418717dfacebe25ede634c7b11c4518b4edd17d3fb0962fa4be"
+  },
+  {
+   "path": "eos_items.json",
+   "size": 8285,
+   "sha256": "b2e880d4e2ab7d97abcc8e64b0f4f7b55898ed188fa17af7ef1e97b6d568a63f"
+  },
+  {
+   "path": "generate.py",
+   "size": 112339,
+   "sha256": "797906983906fc71410a4f5d31c1a11277c60475a92e3e97aedc07f8017bce02"
+  },
+  {
+   "path": "guilds_snapshot.json",
+   "size": 407,
+   "sha256": "1d7fac7780bf97aaf67812e3715a6924d48d561ff113ee1316f2083c331165b7"
+  },
+  {
+   "path": "hub_tunnel_supervisor.py",
+   "size": 13386,
+   "sha256": "c7d09efbf56b8d43f1386c87a0cefc9f1599c7920b76110bac66a7b3a7694f8e"
+  },
+  {
+   "path": "install.sh",
+   "size": 1221,
+   "sha256": "d0e55d2d9f055b726bab0ba49ce87693396be0e414aa68a6e7bc72afacd11a5d"
+  },
+  {
+   "path": "mint_hilgate_links.py",
+   "size": 6166,
+   "sha256": "3a73abc3153a41073292c4fe32c293a6a40c2fc2fbdbd4b3b1653ee73454dbf3"
+  },
+  {
+   "path": "mint_stegstatus_links.py",
+   "size": 5592,
+   "sha256": "4123195c2c3dae28e8d35dab05626958c16c05ddb981f25a656d05372ce74f44"
+  },
+  {
+   "path": "needs.json",
+   "size": 5740,
+   "sha256": "19608972cd7e3218b6842dbee75020f6b67f59a0a2eab48a9a9050ca5de8ea81"
+  },
+  {
+   "path": "public-head.json",
+   "size": 325,
+   "sha256": "348046d052a24119ac660ac5378dfe9054e9939665bd2a5fc689626dd0298200"
+  },
+  {
+   "path": "receipts.html",
+   "size": 70202,
+   "sha256": "023087d1747a107ef7d83178dee6752e7aadfe4beaefee7ca173c7d7dad6a2ca"
+  },
+  {
+   "path": "serve.py",
+   "size": 64619,
+   "sha256": "723dae0fc8b8db32be1fff95a35349399da06fb46b2300eff3280035e8041fed"
+  }
+ ],
+ "install_contract": "install.sh in this package installs src/ at $LEG11_WORKSPACE/system-state-page (default ~/workspace/system-state-page) and renders the systemd templates; state is seeded separately from the recorded state_heads."
+}

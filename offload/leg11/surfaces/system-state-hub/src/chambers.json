@@ -1,0 +1,41 @@
+{
+ "chambers": {
+  "sv-011": {
+   "slug": "sv-011",
+   "name": "SV-011 \u2014 Build Lanes Sandbox (determination chamber)",
+   "plan": "house",
+   "folder_id": "1f2yOXsTdnnWhjs6B9eUg24g6yvNKmIHK",
+   "index_id": "1Rohb4E-RGg9Drhg2SCCKYqYeonqqtdAl",
+   "id_prefix": "SANDBOX-EOS-ITEM-",
+   "artifact_prefix": "SANDBOX__EOS__ITEM",
+   "state": "ACTIVE",
+   "created_at": "2026-11-28",
+   "filings": 0,
+   "fees_accrued_micro": 0,
+   "payment_link": null
+  },
+  "hilgate-demo": {
+   "slug": "hilgate-demo",
+   "name": "HIL Gate \u2014 demonstration chamber",
+   "plan": "chamber",
+   "folder_id": "1uchERnxgwuS4FxlaC1XwaYySKZoWQvL2",
+   "index_id": "1M1Pwe3lyCkdUgrJgWRq8Db1Fodk_jyXr",
+   "id_prefix": "HILGATE-DEMO-ITEM-",
+   "artifact_prefix": "HILGATE__DEMO__ITEM",
+   "state": "ACTIVE",
+   "created_at": "2026-11-29",
+   "filings": 1,
+   "fees_accrued_micro": 100000,
+   "payment_link": null
+  }
+ },
+ "payment_links": {
+  "chamber": "https://buy.stripe.com/00w7sNfxOfgofJ4dccdby09",
+  "chambers": "https://buy.stripe.com/14AcN7fxO5FO7cy4FGdby0a"
+ },
+ "payment_rail": {
+  "provider": "Stripe (restricted key in SKAP)",
+  "status": "LIVE",
+  "detail": "subscription links minted 2026-11-28 from the governed SKAP release of SKAP://ecosystem/stripe-api-key (binding @hilgate); the key never left custody except inside the minting process's memory"
+ }
+}

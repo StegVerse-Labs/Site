@@ -1,0 +1,493 @@
+{
+ "submit_http": 201,
+ "submit": {
+  "submission_id": "MH-000001-C716B5CA",
+  "status": "RECEIVED",
+  "proof_tier": "signature",
+  "proof_statement": "a signature captured at handover and retained (a hand took the piece)",
+  "offers": [
+   {
+    "lane": "usps",
+    "proof_tier": "signature",
+    "proof_statement": "a signature captured at handover and retained (a hand took the piece)",
+    "status": "ALLOW",
+    "performable": true,
+    "mail_class": "certified_rr",
+    "mail_class_label": "USPS Certified Mail with tracking + signed return receipt",
+    "price_cents": 1400,
+    "price_breakdown": {
+     "rule": "PROOF-v1/CLASS",
+     "base_carriage_cents": 300,
+     "base_carriage_class": "letter",
+     "proof_tier": "signature",
+     "proof_v1_surcharge_cents": 1100,
+     "performing_class": "certified_rr",
+     "performing_class_base_cents": 1400,
+     "carrier_class_delta_cents": 1100,
+     "price_cents": 1400,
+     "note": "price is the performing class price; the PROOF-v1 surcharge is not stacked on the postal lane (no double count)"
+    },
+    "action_window": {
+     "submitted_at": "2026-11-25T17:13:11.941331-06:00",
+     "cutoff_local": "17:00",
+     "made_cutoff": false,
+     "carrier": "USPS",
+     "carrier_status": "operating",
+     "expected_action": "Induction on the next USPS operating day, Fri Nov 27",
+     "next_open_window": {
+      "date": "2026-11-27",
+      "opens_local": "00:00",
+      "closes_local": "17:00"
+     },
+     "alternatives": [
+      {
+       "lane": "courier",
+       "availability": "any time, any day, per courier schedule",
+       "pricing": "per courier pricing schedule",
+       "selection": "price, reliability, availability",
+       "signature": "signature on delivery, retained by the courier",
+       "legal_standing": "per-route determination: where a statute names certified mail as the service method, certified mail remains the safe harbor; courier standing is stated per route, never assumed"
+      }
+     ]
+    },
+    "expected_action_date": "2026-11-27"
+   },
+   {
+    "lane": "courier",
+    "status": "DECLARED_UNAVAILABLE",
+    "performable": false,
+    "proof_tier": "signature",
+    "proof_statement": "a signature captured at handover and retained (a hand took the piece)",
+    "contract": {
+     "availability": "any time, any day, per courier schedule",
+     "pricing": "per courier pricing schedule",
+     "selection": "price, reliability, availability",
+     "signature": "signature on delivery, retained by the courier",
+     "legal_standing": "per-route determination: where a statute names certified mail as the service method, certified mail remains the safe harbor; courier standing is stated per route, never assumed"
+    },
+    "note": "declared lane, not integrated: no price and no action window are stated, because none can be promised"
+   }
+  ],
+  "recommended_lane": "usps",
+  "dispatch_rule": "DISPATCH-v1",
+  "receipt_pair": {
+   "customer": {
+    "kind": "submission_pair",
+    "crossing_id": "MH-000001-C716B5CA",
+    "ts": "2026-11-25T23:13:11Z",
+    "disposition": "RECEIVED",
+    "request_hash": "e60ed9d76445ed6ddcf098c52178c4a2838f6802ff4c124aa0c56ea01892ba98",
+    "proof_tier": "signature",
+    "proof_version": "PROOF-v1",
+    "dispatch_version": "DISPATCH-v1",
+    "recommended_lane": "usps",
+    "side": "customer",
+    "seq": 0,
+    "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "hash": "06ce2176ff36fae1b955a3b2afbb7c600b60a642c077c62a431c847399f58e8e"
+   },
+   "service": {
+    "kind": "submission_pair",
+    "crossing_id": "MH-000001-C716B5CA",
+    "ts": "2026-11-25T23:13:11Z",
+    "disposition": "RECEIVED",
+    "request_hash": "e60ed9d76445ed6ddcf098c52178c4a2838f6802ff4c124aa0c56ea01892ba98",
+    "proof_tier": "signature",
+    "proof_version": "PROOF-v1",
+    "dispatch_version": "DISPATCH-v1",
+    "recommended_lane": "usps",
+    "side": "service",
+    "seq": 1,
+    "prev_hash": "06ce2176ff36fae1b955a3b2afbb7c600b60a642c077c62a431c847399f58e8e",
+    "hash": "aebaa07edf142312e67304e41a95d9fb52a9680a6747c70c01c610d09ece0769"
+   }
+  }
+ },
+ "dispatch_http": 201,
+ "dispatch": {
+  "submission_id": "MH-000001-C716B5CA",
+  "disposition": "ALLOW",
+  "lane": "usps",
+  "status": "DISPATCHED",
+  "payment_state": "AWAITING_DESTINATION_ACTION",
+  "mailed_order_id": "SVM-000019-8EB24595",
+  "action_window": {
+   "submitted_at": "2026-11-25T17:13:12.007712-06:00",
+   "cutoff_local": "17:00",
+   "made_cutoff": false,
+   "carrier": "USPS",
+   "carrier_status": "operating",
+   "expected_action": "Induction on the next USPS operating day, Fri Nov 27",
+   "next_open_window": {
+    "date": "2026-11-27",
+    "opens_local": "00:00",
+    "closes_local": "17:00"
+   },
+   "alternatives": [
+    {
+     "lane": "courier",
+     "availability": "any time, any day, per courier schedule",
+     "pricing": "per courier pricing schedule",
+     "selection": "price, reliability, availability",
+     "signature": "signature on delivery, retained by the courier",
+     "legal_standing": "per-route determination: where a statute names certified mail as the service method, certified mail remains the safe harbor; courier standing is stated per route, never assumed"
+    }
+   ]
+  },
+  "ledger_accounting": {
+   "cost_version": "INTERNAL-COST-v1",
+   "account_status": "created",
+   "account_id": "ACCT-000022-E8C46FA5",
+   "obligation_cents": 1165,
+   "items": [
+    {
+     "label": "customer_price",
+     "amount_cents": 1400
+    },
+    {
+     "label": "lane_cost",
+     "amount_cents": 1090
+    },
+    {
+     "label": "proof_cost",
+     "amount_cents": 75
+    },
+    {
+     "label": "platform_amount",
+     "amount_cents": 235
+    }
+   ],
+   "status": "recorded",
+   "obligation_id": "SPAY-000023-B187E4C6",
+   "funding_status": "UNFUNDED",
+   "idempotent_replay": false
+  },
+  "receipt_pair": {
+   "customer": {
+    "kind": "dispatch_pair",
+    "crossing_id": "MH-000001-C716B5CA",
+    "ts": "2026-11-25T23:13:11Z",
+    "dispatch_rule": "DISPATCH-v1",
+    "requested_lane": null,
+    "lane": "usps",
+    "mail_class": "certified_rr",
+    "price_cents": 1400,
+    "proof_tier": "signature",
+    "disposition": "ALLOW",
+    "mailed_order_id": "SVM-000019-8EB24595",
+    "side": "customer",
+    "seq": 2,
+    "prev_hash": "aebaa07edf142312e67304e41a95d9fb52a9680a6747c70c01c610d09ece0769",
+    "hash": "9c3b9ce73c1b567578f034d40b13bc83c12b68ab46475f6f6d7130e9a1e792bc"
+   },
+   "service": {
+    "kind": "dispatch_pair",
+    "crossing_id": "MH-000001-C716B5CA",
+    "ts": "2026-11-25T23:13:11Z",
+    "dispatch_rule": "DISPATCH-v1",
+    "requested_lane": null,
+    "lane": "usps",
+    "mail_class": "certified_rr",
+    "price_cents": 1400,
+    "proof_tier": "signature",
+    "disposition": "ALLOW",
+    "mailed_order_id": "SVM-000019-8EB24595",
+    "side": "service",
+    "seq": 3,
+    "prev_hash": "9c3b9ce73c1b567578f034d40b13bc83c12b68ab46475f6f6d7130e9a1e792bc",
+    "hash": "5fc31544a3faa479323a591882c6d70654b9b2e47e9894079b45a5b50d02fd17"
+   }
+  }
+ },
+ "submission_view": {
+  "dispatch": {
+   "disposition": "ALLOW",
+   "lane": "usps",
+   "mail_class": "certified_rr",
+   "mailed": {
+    "action_window": {
+     "alternatives": [
+      {
+       "availability": "any time, any day, per courier schedule",
+       "lane": "courier",
+       "legal_standing": "per-route determination: where a statute names certified mail as the service method, certified mail remains the safe harbor; courier standing is stated per route, never assumed",
+       "pricing": "per courier pricing schedule",
+       "selection": "price, reliability, availability",
+       "signature": "signature on delivery, retained by the courier"
+      }
+     ],
+     "carrier": "USPS",
+     "carrier_status": "operating",
+     "cutoff_local": "17:00",
+     "expected_action": "Induction on the next USPS operating day, Fri Nov 27",
+     "made_cutoff": false,
+     "next_open_window": {
+      "closes_local": "17:00",
+      "date": "2026-11-27",
+      "opens_local": "00:00"
+     },
+     "submitted_at": "2026-11-25T17:13:12.007712-06:00"
+    },
+    "lane": "usps",
+    "mailed_order_id": "SVM-000019-8EB24595",
+    "mailed_price_cents": 1400,
+    "mailed_receipt_pair": {
+     "customer": {
+      "crossing_id": "SVM-000019-8EB24595",
+      "disposition": "ALLOW",
+      "document_sha256": "47b6f668e9fd7d13cb5ad4592b65d3e5af70d975f4bfff3890ea4115e8a5416a",
+      "failed_predicate": null,
+      "hash": "3cca1bbfe0e3ed125b481cd5fe8f95a4821e27afbe2f7cfe4abf3485537ac371",
+      "kind": "order_pair",
+      "mail_class": "certified_rr",
+      "order_hash": "54f27dd0f02d00c6dcf4387fda123393cc7c2e2ccd17e85fe4fdf29da74cb26f",
+      "pages": 1,
+      "prev_hash": "eda975aa9278841267915006a227c0232b7f598af5ad493663ffd61afc217779",
+      "price_cents": 1400,
+      "rail": "card",
+      "seq": 36,
+      "side": "customer",
+      "ts": "2026-11-25T23:13:12Z"
+     },
+     "service": {
+      "crossing_id": "SVM-000019-8EB24595",
+      "disposition": "ALLOW",
+      "document_sha256": "47b6f668e9fd7d13cb5ad4592b65d3e5af70d975f4bfff3890ea4115e8a5416a",
+      "failed_predicate": null,
+      "hash": "2710d2a9e71ad3f6c480b029e64f08686b2c1dbd06e84579ccb24c1121de772a",
+      "kind": "order_pair",
+      "mail_class": "certified_rr",
+      "order_hash": "54f27dd0f02d00c6dcf4387fda123393cc7c2e2ccd17e85fe4fdf29da74cb26f",
+      "pages": 1,
+      "prev_hash": "3cca1bbfe0e3ed125b481cd5fe8f95a4821e27afbe2f7cfe4abf3485537ac371",
+      "price_cents": 1400,
+      "rail": "card",
+      "seq": 37,
+      "side": "service",
+      "ts": "2026-11-25T23:13:12Z"
+     }
+    }
+   },
+   "price_cents": 1400,
+   "receipt_pair": {
+    "customer": {
+     "crossing_id": "MH-000001-C716B5CA",
+     "dispatch_rule": "DISPATCH-v1",
+     "disposition": "ALLOW",
+     "hash": "9c3b9ce73c1b567578f034d40b13bc83c12b68ab46475f6f6d7130e9a1e792bc",
+     "kind": "dispatch_pair",
+     "lane": "usps",
+     "mail_class": "certified_rr",
+     "mailed_order_id": "SVM-000019-8EB24595",
+     "prev_hash": "aebaa07edf142312e67304e41a95d9fb52a9680a6747c70c01c610d09ece0769",
+     "price_cents": 1400,
+     "proof_tier": "signature",
+     "requested_lane": null,
+     "seq": 2,
+     "side": "customer",
+     "ts": "2026-11-25T23:13:11Z"
+    },
+    "service": {
+     "crossing_id": "MH-000001-C716B5CA",
+     "dispatch_rule": "DISPATCH-v1",
+     "disposition": "ALLOW",
+     "hash": "5fc31544a3faa479323a591882c6d70654b9b2e47e9894079b45a5b50d02fd17",
+     "kind": "dispatch_pair",
+     "lane": "usps",
+     "mail_class": "certified_rr",
+     "mailed_order_id": "SVM-000019-8EB24595",
+     "prev_hash": "9c3b9ce73c1b567578f034d40b13bc83c12b68ab46475f6f6d7130e9a1e792bc",
+     "price_cents": 1400,
+     "proof_tier": "signature",
+     "requested_lane": null,
+     "seq": 3,
+     "side": "service",
+     "ts": "2026-11-25T23:13:11Z"
+    }
+   },
+   "ts": "2026-11-25T23:13:11Z"
+  },
+  "ledger_accounting": {
+   "account_id": "ACCT-000022-E8C46FA5",
+   "account_status": "created",
+   "cost_version": "INTERNAL-COST-v1",
+   "funding_status": "UNFUNDED",
+   "idempotent_replay": false,
+   "items": [
+    {
+     "amount_cents": 1400,
+     "label": "customer_price"
+    },
+    {
+     "amount_cents": 1090,
+     "label": "lane_cost"
+    },
+    {
+     "amount_cents": 75,
+     "label": "proof_cost"
+    },
+    {
+     "amount_cents": 235,
+     "label": "platform_amount"
+    }
+   ],
+   "obligation_cents": 1165,
+   "obligation_id": "SPAY-000023-B187E4C6",
+   "status": "recorded"
+  },
+  "offers": [
+   {
+    "action_window": {
+     "alternatives": [
+      {
+       "availability": "any time, any day, per courier schedule",
+       "lane": "courier",
+       "legal_standing": "per-route determination: where a statute names certified mail as the service method, certified mail remains the safe harbor; courier standing is stated per route, never assumed",
+       "pricing": "per courier pricing schedule",
+       "selection": "price, reliability, availability",
+       "signature": "signature on delivery, retained by the courier"
+      }
+     ],
+     "carrier": "USPS",
+     "carrier_status": "operating",
+     "cutoff_local": "17:00",
+     "expected_action": "Induction on the next USPS operating day, Fri Nov 27",
+     "made_cutoff": false,
+     "next_open_window": {
+      "closes_local": "17:00",
+      "date": "2026-11-27",
+      "opens_local": "00:00"
+     },
+     "submitted_at": "2026-11-25T17:13:11.941331-06:00"
+    },
+    "expected_action_date": "2026-11-27",
+    "lane": "usps",
+    "mail_class": "certified_rr",
+    "mail_class_label": "USPS Certified Mail with tracking + signed return receipt",
+    "performable": true,
+    "price_breakdown": {
+     "base_carriage_cents": 300,
+     "base_carriage_class": "letter",
+     "carrier_class_delta_cents": 1100,
+     "note": "price is the performing class price; the PROOF-v1 surcharge is not stacked on the postal lane (no double count)",
+     "performing_class": "certified_rr",
+     "performing_class_base_cents": 1400,
+     "price_cents": 1400,
+     "proof_tier": "signature",
+     "proof_v1_surcharge_cents": 1100,
+     "rule": "PROOF-v1/CLASS"
+    },
+    "price_cents": 1400,
+    "proof_statement": "a signature captured at handover and retained (a hand took the piece)",
+    "proof_tier": "signature",
+    "status": "ALLOW"
+   },
+   {
+    "contract": {
+     "availability": "any time, any day, per courier schedule",
+     "legal_standing": "per-route determination: where a statute names certified mail as the service method, certified mail remains the safe harbor; courier standing is stated per route, never assumed",
+     "pricing": "per courier pricing schedule",
+     "selection": "price, reliability, availability",
+     "signature": "signature on delivery, retained by the courier"
+    },
+    "lane": "courier",
+    "note": "declared lane, not integrated: no price and no action window are stated, because none can be promised",
+    "performable": false,
+    "proof_statement": "a signature captured at handover and retained (a hand took the piece)",
+    "proof_tier": "signature",
+    "status": "DECLARED_UNAVAILABLE"
+   }
+  ],
+  "payment_state": "AWAITING_DESTINATION_ACTION",
+  "piece": {
+   "type": "letter",
+   "weight_oz": 1
+  },
+  "proof_tier": "signature",
+  "purpose": "GEN 01 live specimen: hub dispatch of a domestic letter at the signature proof tier",
+  "recipient": {
+   "address": {
+    "city": "Austin",
+    "line1": "211 E 7th St, Suite 620",
+    "line2": "",
+    "state": "TX",
+    "zip": "78701"
+   },
+   "country": "US",
+   "name": "Corporation Service Company"
+  },
+  "recommended_lane": "usps",
+  "sender": {
+   "address": {
+    "city": "Belton",
+    "line1": "124 Chattanooga Ct",
+    "line2": "",
+    "state": "TX",
+    "zip": "76513"
+   },
+   "country": "US",
+   "name": "Rigel Randolph"
+  },
+  "status": "DISPATCHED",
+  "submission_id": "MH-000001-C716B5CA",
+  "ts": "2026-11-25T23:13:11Z",
+  "transitions": [],
+  "chain_verdict": "MATCH",
+  "terminal_anchor": "5fc31544a3faa479323a591882c6d70654b9b2e47e9894079b45a5b50d02fd17"
+ },
+ "mailed_verify": {
+  "crossing_id": "SVM-000019-8EB24595",
+  "disposition": "ALLOW",
+  "mail_class": "certified_rr",
+  "price_cents": 1400,
+  "settlement_state": "AWAITING_SETTLEMENT",
+  "fulfillment_stage": "RECEIVED"
+ },
+ "ledger_account": {
+  "account_id": "ACCT-000022-E8C46FA5",
+  "client_ref": "StegVerse LLC (MailHub operations)",
+  "funds_cents": 0,
+  "obligations": [
+   {
+    "account_id": "ACCT-000022-E8C46FA5",
+    "external_ref": "MH-000001-C716B5CA",
+    "funding_status": "UNFUNDED",
+    "items": [
+     {
+      "amount_cents": 1400,
+      "label": "customer_price"
+     },
+     {
+      "amount_cents": 1090,
+      "label": "lane_cost"
+     },
+     {
+      "amount_cents": 75,
+      "label": "proof_cost"
+     },
+     {
+      "amount_cents": 235,
+      "label": "platform_amount"
+     }
+    ],
+    "items_total_cents": 2800,
+    "obligation_cents": 1165,
+    "obligation_id": "SPAY-000023-B187E4C6",
+    "service": "mailhub",
+    "settled_ts": null,
+    "settlement_ref_hash": null,
+    "status": "RECORDED",
+    "ts": "2026-11-25T23:13:12Z"
+   }
+  ]
+ },
+ "hub_replay": {
+  "verdict": "MATCH",
+  "entries": 4,
+  "crossings": 1,
+  "complete_pairs": 1,
+  "terminal_anchor": "5fc31544a3faa479323a591882c6d70654b9b2e47e9894079b45a5b50d02fd17",
+  "first_divergence": null,
+  "problems": []
+ }
+}

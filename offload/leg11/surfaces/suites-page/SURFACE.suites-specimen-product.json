@@ -1,0 +1,429 @@
+{
+ "surface": "suites-specimen-product",
+ "cluster": "B6",
+ "units": [
+  "suites-specimen-product"
+ ],
+ "port": 8899,
+ "workspace_tree": "suites-page",
+ "package": "offload/leg11/surfaces/suites-page",
+ "disposition": "REPO_FORM",
+ "consumer": "The machine-economy router's standing specimen route: Leg 6's discharged crossing ran against 127.0.0.1:8899 /determination-check (fleet manifest: depends_on suites-page). Carried in the suites-page package, which holds both units of that tree.",
+ "state_heads": [
+  {
+   "path": "state/chain.jsonl",
+   "kind": "chain",
+   "entries": 18,
+   "sha256": "eb3c21b72e41139dfdc7298447bc89c928dffbeb40613b2ee07477aa24124cce",
+   "last_entry_hash": "f6710a1a04bb8a09d62c49687742c7d88ba6ee037dc7846ba63a0e7571ee3ffa"
+  },
+  {
+   "path": "state/counter.json",
+   "kind": "state_json",
+   "size": 11,
+   "sha256": "cdd64ec77cd0ffd67cfcf4db16413aec0977bccbaede13339da41e9275a0694b"
+  },
+  {
+   "path": "state/registry.json",
+   "kind": "state_json",
+   "size": 7434,
+   "sha256": "97c4e052dfb3fb0b6cc08153892fe4497362a351d0a29cdbc06e5ae6b6bf002c"
+  },
+  {
+   "path": "state/specimen_product_key.json",
+   "kind": "state_json",
+   "size": 457,
+   "sha256": "607a9f751ce32446691571487cee319b1e9d775d3be96f77e82e03dd88c190f4"
+  },
+  {
+   "path": "state/specimen_product_nonces.json",
+   "kind": "state_json",
+   "size": 2100,
+   "sha256": "bcaa033ac34cf37290e55c01889ae3876e6c9a60dd3b5696c5e1d80875c69735"
+  },
+  {
+   "path": "state/intakes/RUN-0001-generation.json",
+   "kind": "state_json",
+   "size": 3840,
+   "sha256": "3c9ffcec02e777c27de88b39754ed395358ed119da71a8679f6091de98618c4e"
+  },
+  {
+   "path": "state/intakes/RUN-0001.json",
+   "kind": "state_json",
+   "size": 3014,
+   "sha256": "0cec22b3655a32191cf2ef32212f32b4cf4d1dad62428f19fc1a00a4a5b7b3df"
+  },
+  {
+   "path": "state/intakes/RUN-0002-generation.json",
+   "kind": "state_json",
+   "size": 3840,
+   "sha256": "883ceb0114f72bf403e02b8c74dde3825aec8875bc70f89fb37b9c85daefa451"
+  },
+  {
+   "path": "state/intakes/RUN-0002.json",
+   "kind": "state_json",
+   "size": 3042,
+   "sha256": "3ac92a01dd54fccf7cf0f2daf406dfa10472a54c5a2c820e72ea586c29e510a9"
+  },
+  {
+   "path": "state/intakes/RUN-0003-generation.json",
+   "kind": "state_json",
+   "size": 3840,
+   "sha256": "4a939793ee250ef21fd74c0c101f239cea965181f11fb80c82ccc076a6e860ba"
+  },
+  {
+   "path": "state/intakes/RUN-0003.json",
+   "kind": "state_json",
+   "size": 3042,
+   "sha256": "eb106df3e71f3303ffdc73aa2150d0aca240597add8c14bbb591f31d11b5b90b"
+  },
+  {
+   "path": "state/intakes/RUN-0004-generation.json",
+   "kind": "state_json",
+   "size": 3840,
+   "sha256": "b163dc6c1bef0452752dfc8195b4796eb6fa6d35cb9278e335e0db10fba594fa"
+  },
+  {
+   "path": "state/intakes/RUN-0004.json",
+   "kind": "state_json",
+   "size": 3042,
+   "sha256": "a0a0fdde177226c1cc43ae535d7ba90c7fcf720805b4f23845bd253338639612"
+  },
+  {
+   "path": "state/intakes/RUN-0005.json",
+   "kind": "state_json",
+   "size": 628,
+   "sha256": "35609e100fd94fc55d2b182cf2071930935ca63b4adfa8365f8f5441c38ac1b1"
+  },
+  {
+   "path": "state/intakes/RUN-0006-generation.json",
+   "kind": "state_json",
+   "size": 3943,
+   "sha256": "b36b9735aca097e0314520adf7be38af1c2f42821ae65fb636a163e148c88be6"
+  },
+  {
+   "path": "state/intakes/RUN-0006.json",
+   "kind": "state_json",
+   "size": 2110,
+   "sha256": "090b98fa73f10d0d20464686d235515c5e3ebea094af8a322906de005c60deaa"
+  },
+  {
+   "path": "state/intakes/RUN-0007-generation.json",
+   "kind": "state_json",
+   "size": 2581,
+   "sha256": "5f26bf04364d1a50f2bb60133f74ec58d3fde7df07c98970d6f154edb33c2f95"
+  },
+  {
+   "path": "state/intakes/RUN-0007.json",
+   "kind": "state_json",
+   "size": 3143,
+   "sha256": "351ceec55835b1bbdf0b976bc6e4463296c6efedf298db59af0417b68fcfdbd0"
+  },
+  {
+   "path": "state/intakes/RUN-0008.json",
+   "kind": "state_json",
+   "size": 4094,
+   "sha256": "f0fde5c511d81ee41f7a1e6d466c65edbadec896b9981c1d55f3e689aaf8dfe8"
+  },
+  {
+   "path": "state/intakes/RUN-0009-generation.json",
+   "kind": "state_json",
+   "size": 14807,
+   "sha256": "7e4b2193cc287fdedd5f95c88af41d320b5bd427612ab8d5370db5dd3d906f23"
+  },
+  {
+   "path": "state/intakes/RUN-0009.json",
+   "kind": "state_json",
+   "size": 9195,
+   "sha256": "994278f6cc5b897f7b2bc075bf9635dcf7ba7cdab90770fb2a42edfa95c36a61"
+  },
+  {
+   "path": "state/runs/RUN-0001.json",
+   "kind": "state_json",
+   "size": 9800,
+   "sha256": "47eb915ca11c2cf45cbfd4f7025354039ad7200ec3b3b01b5ba4be0e236238c9"
+  },
+  {
+   "path": "state/runs/RUN-0002.json",
+   "kind": "state_json",
+   "size": 9816,
+   "sha256": "91086f407df156c1cc22278e2d31a1fefe2f98731a44c33304ae386bd37a9b61"
+  },
+  {
+   "path": "state/runs/RUN-0003.json",
+   "kind": "state_json",
+   "size": 10105,
+   "sha256": "5daa8cf9bc0206e9fb6fc56f229b3fda36a3c9ae70679b42f0ee9357a18cee44"
+  },
+  {
+   "path": "state/runs/RUN-0004.json",
+   "kind": "state_json",
+   "size": 10103,
+   "sha256": "9fd41c831be3b70429de134fadbd495c14c0fb2f2d38d72401fed0117238bbb2"
+  },
+  {
+   "path": "state/runs/RUN-0005.json",
+   "kind": "state_json",
+   "size": 3157,
+   "sha256": "37309672e567f9f029fa41e15fbdfbe4f4d005eaf480759bd94ff4d979add84b"
+  },
+  {
+   "path": "state/runs/RUN-0006.json",
+   "kind": "state_json",
+   "size": 9554,
+   "sha256": "983703b8d9f876be93915fc9d0c64cf784136c445bc8880e55989cfd3a5b1e64"
+  },
+  {
+   "path": "state/runs/RUN-0007.json",
+   "kind": "state_json",
+   "size": 12072,
+   "sha256": "6ce8160a61fd4d1ba419aa63b6816024417406bfd64d8b4845422bcb025fb780"
+  },
+  {
+   "path": "state/runs/RUN-0008.json",
+   "kind": "state_json",
+   "size": 13815,
+   "sha256": "569af4f76e3641ff2b2c849c43dd71cec05e54e0367ddbc27cd863b93fffa374"
+  },
+  {
+   "path": "state/runs/RUN-0009.json",
+   "kind": "state_json",
+   "size": 22175,
+   "sha256": "7d7c85c88d17dc5c47ec2887c9ff6778c16ba5024a1332e5d6b4d0f620a3e5bd"
+  },
+  {
+   "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__01/ANALYSIS__REPORT__01.json",
+   "kind": "state_json",
+   "size": 3690,
+   "sha256": "87d38472fec3789c74be4c3c41318e14b76d481c026fb23f587dfc31ebcd982e"
+  },
+  {
+   "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__01/CONFORMANCE__PROOF__01.json",
+   "kind": "state_json",
+   "size": 1160,
+   "sha256": "8eeaaa20ed787189e08e28b164664d4a2ba5c69db4bf051616ed5cebf46f20da"
+  },
+  {
+   "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__01/CONNECTION__RECORD__01.json",
+   "kind": "state_json",
+   "size": 4617,
+   "sha256": "b1c332c5b5154bdc07d5823c6aeaa86a929a4b93d067696882df25155822de68"
+  },
+  {
+   "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__01/INTAKE__RECORD__01.json",
+   "kind": "state_json",
+   "size": 3840,
+   "sha256": "3c9ffcec02e777c27de88b39754ed395358ed119da71a8679f6091de98618c4e"
+  },
+  {
+   "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__01/PACKAGE__MANIFEST__01.json",
+   "kind": "state_json",
+   "size": 2657,
+   "sha256": "d71a6941c1ed2ac2b05369f401ee4b590e3436f8198dc13c6b91dcd0c7465209"
+  },
+  {
+   "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__02/ANALYSIS__REPORT__01.json",
+   "kind": "state_json",
+   "size": 3690,
+   "sha256": "46a4e2202e2b05d13dc5978b91e1fa5102926824b11b71c65eaf80e9fc61aed7"
+  },
+  {
+   "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__02/CONFORMANCE__PROOF__01.json",
+   "kind": "state_json",
+   "size": 1160,
+   "sha256": "8eeaaa20ed787189e08e28b164664d4a2ba5c69db4bf051616ed5cebf46f20da"
+  },
+  {
+   "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__02/CONNECTION__RECORD__01.json",
+   "kind": "state_json",
+   "size": 4633,
+   "sha256": "fe4c3dec1841e00ad190a4349bafb329e1e172e77910fd6c41b8795ad8c2bf39"
+  },
+  {
+   "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__02/INTAKE__RECORD__01.json",
+   "kind": "state_json",
+   "size": 3840,
+   "sha256": "883ceb0114f72bf403e02b8c74dde3825aec8875bc70f89fb37b9c85daefa451"
+  },
+  {
+   "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__02/PACKAGE__MANIFEST__01.json",
+   "kind": "state_json",
+   "size": 2657,
+   "sha256": "7d37b839f2f1d0420343b53a3fcb39e0c77ca02af497e973869a288887337236"
+  },
+  {
+   "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__03/ANALYSIS__REPORT__01.json",
+   "kind": "state_json",
+   "size": 3690,
+   "sha256": "7553d8d105bc70641e0e475b4bcb06b70465eaf71fe167fb74d6f4f30c769c76"
+  },
+  {
+   "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__03/CONFORMANCE__PROOF__01.json",
+   "kind": "state_json",
+   "size": 1160,
+   "sha256": "8eeaaa20ed787189e08e28b164664d4a2ba5c69db4bf051616ed5cebf46f20da"
+  },
+  {
+   "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__03/CONNECTION__RECORD__01.json",
+   "kind": "state_json",
+   "size": 4922,
+   "sha256": "952e17d793fa2c1b08584a9d8c07288ab534776958423fcdcf28e6352bca8859"
+  },
+  {
+   "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__03/INTAKE__RECORD__01.json",
+   "kind": "state_json",
+   "size": 3840,
+   "sha256": "4a939793ee250ef21fd74c0c101f239cea965181f11fb80c82ccc076a6e860ba"
+  },
+  {
+   "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__03/PACKAGE__MANIFEST__01.json",
+   "kind": "state_json",
+   "size": 2657,
+   "sha256": "1bb8a8ed7857c00157d7510bf2da8b724a4ba42c642f083eaedf9d01564d9d63"
+  },
+  {
+   "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__04/ANALYSIS__REPORT__01.json",
+   "kind": "state_json",
+   "size": 3690,
+   "sha256": "abe64fdf97b6d765b25053a36bcf51097e14fc0eab62d36ab9b095405f6b99e5"
+  },
+  {
+   "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__04/CONFORMANCE__PROOF__01.json",
+   "kind": "state_json",
+   "size": 1160,
+   "sha256": "8eeaaa20ed787189e08e28b164664d4a2ba5c69db4bf051616ed5cebf46f20da"
+  },
+  {
+   "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__04/CONNECTION__RECORD__01.json",
+   "kind": "state_json",
+   "size": 4922,
+   "sha256": "a0619cf5214e408057eed9e77a63061eef7be8d78c7aad0e3aedaf88ca22d223"
+  },
+  {
+   "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__04/INTAKE__RECORD__01.json",
+   "kind": "state_json",
+   "size": 3840,
+   "sha256": "b163dc6c1bef0452752dfc8195b4796eb6fa6d35cb9278e335e0db10fba594fa"
+  },
+  {
+   "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__04/PACKAGE__MANIFEST__01.json",
+   "kind": "state_json",
+   "size": 2657,
+   "sha256": "98abb89f82d33f8266057e06633119cef7eb6d303691fcf9b43dfc495ceec57b"
+  },
+  {
+   "path": "state/suites/SPECIMEN__PROBE_SUITE_31922B__SUITE__GEN__01/ANALYSIS__REPORT__01.json",
+   "kind": "state_json",
+   "size": 3217,
+   "sha256": "e159c40574fd20518c0eafdf0045d15937673bd20964da50e6dfdffb39a82369"
+  },
+  {
+   "path": "state/suites/SPECIMEN__PROBE_SUITE_31922B__SUITE__GEN__01/BORN__CONNECTED__RECORD__01.json",
+   "kind": "state_json",
+   "size": 1594,
+   "sha256": "e52c6bdc1a98048cca7619e5018a7250ef84d25d14a16f4384b083e70f3dbc6c"
+  },
+  {
+   "path": "state/suites/SPECIMEN__PROBE_SUITE_31922B__SUITE__GEN__01/CONFORMANCE__PROOF__01.json",
+   "kind": "state_json",
+   "size": 1166,
+   "sha256": "352d657855b5be51d5c709b3f475d7dbfdeaa55fa4ac55671be216831b806b39"
+  },
+  {
+   "path": "state/suites/SPECIMEN__PROBE_SUITE_31922B__SUITE__GEN__01/INTAKE__RECORD__01.json",
+   "kind": "state_json",
+   "size": 3943,
+   "sha256": "b36b9735aca097e0314520adf7be38af1c2f42821ae65fb636a163e148c88be6"
+  },
+  {
+   "path": "state/suites/SPECIMEN__PROBE_SUITE_31922B__SUITE__GEN__01/PACKAGE__MANIFEST__01.json",
+   "kind": "state_json",
+   "size": 2674,
+   "sha256": "e394c38e432525b236d79494f01fe4bb088024141d34bcc1036ddbfc8c5dc040"
+  },
+  {
+   "path": "state/suites/SPECIMEN__PROBE_SUITE_31922C__SUITE__GEN__01/ANALYSIS__REPORT__01.json",
+   "kind": "state_json",
+   "size": 5599,
+   "sha256": "4e4dc314ffd03e4b4f13acb5a7fb2775fcf62a119ec2dabea21e6b70e43a76d4"
+  },
+  {
+   "path": "state/suites/SPECIMEN__PROBE_SUITE_31922C__SUITE__GEN__01/BORN__CONNECTED__RECORD__01.json",
+   "kind": "state_json",
+   "size": 1594,
+   "sha256": "be208ec121a7ae8eb51edd15fc9a7f00fbf3d6643f2b8b7982d42705f9702575"
+  },
+  {
+   "path": "state/suites/SPECIMEN__PROBE_SUITE_31922C__SUITE__GEN__01/CONFORMANCE__PROOF__01.json",
+   "kind": "state_json",
+   "size": 1166,
+   "sha256": "9cb3acbea2cc9921aa71a5b85876f4897023062d9ae295e8496b6eeefc207a08"
+  },
+  {
+   "path": "state/suites/SPECIMEN__PROBE_SUITE_31922C__SUITE__GEN__01/INTAKE__RECORD__01.json",
+   "kind": "state_json",
+   "size": 2581,
+   "sha256": "5f26bf04364d1a50f2bb60133f74ec58d3fde7df07c98970d6f154edb33c2f95"
+  },
+  {
+   "path": "state/suites/SPECIMEN__PROBE_SUITE_31922C__SUITE__GEN__01/PACKAGE__MANIFEST__01.json",
+   "kind": "state_json",
+   "size": 2674,
+   "sha256": "3472e179e44964d84779395caa1ad4a679fa3bcaa85ce907a9cf3b707407383c"
+  },
+  {
+   "path": "state/suites/SPECIMEN__PROBE_1797323345__SUITE__GEN__01/ANALYSIS__REPORT__01.json",
+   "kind": "state_json",
+   "size": 14978,
+   "sha256": "e1194b60f5c264b44baa56632be68d77d743f993526ba81abf2a78a98df8231a"
+  },
+  {
+   "path": "state/suites/SPECIMEN__PROBE_1797323345__SUITE__GEN__01/BORN__CONNECTED__RECORD__01.json",
+   "kind": "state_json",
+   "size": 1588,
+   "sha256": "44e14fa4c7e0ea8df20aac886ff6788d018cc8878c96b31b25a60bc811e3dd7f"
+  },
+  {
+   "path": "state/suites/SPECIMEN__PROBE_1797323345__SUITE__GEN__01/CONFORMANCE__PROOF__01.json",
+   "kind": "state_json",
+   "size": 1164,
+   "sha256": "61c0399c6e3711296d4b9bdbae8923dc60a619d0c9b7b319a86a118c9400107f"
+  },
+  {
+   "path": "state/suites/SPECIMEN__PROBE_1797323345__SUITE__GEN__01/INTAKE__RECORD__01.json",
+   "kind": "state_json",
+   "size": 14807,
+   "sha256": "7e4b2193cc287fdedd5f95c88af41d320b5bd427612ab8d5370db5dd3d906f23"
+  },
+  {
+   "path": "state/suites/SPECIMEN__PROBE_1797323345__SUITE__GEN__01/PACKAGE__MANIFEST__01.json",
+   "kind": "state_json",
+   "size": 2673,
+   "sha256": "1693893324c78027dea06f616a237b5284e1502964e2c7910115f311d32f733a"
+  }
+ ],
+ "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop suites-specimen-product on this VM, unit files moved aside and masked, port 8899 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: the router's specimen route answers /determination-check from the repo install; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for suites-specimen-product.",
+ "package_manifest": [
+  {
+   "path": "README.md",
+   "size": 2279,
+   "sha256": "db032d287895c170f8e37ab7735c9c7e38ae6a961b55da8b865f54a143467376"
+  },
+  {
+   "path": "install.sh",
+   "size": 1691,
+   "sha256": "15e8cb21f8aeb7eb50d1466d98c92aed0341a4d8eca62680208833b55dbbe3dd"
+  },
+  {
+   "path": "specimen_product.py",
+   "size": 11303,
+   "sha256": "f87f0880d4b75874aab3c64454743ee87a89df60aa1ba97fdf22979edc54b044"
+  },
+  {
+   "path": "suites_service.py",
+   "size": 64716,
+   "sha256": "39fdbda578553175c4de6711bc41826aaa0e0cafa79d816cd8348fbe39d40697"
+  }
+ ],
+ "install_contract": "install.sh in this package installs src/ at $LEG11_WORKSPACE/suites-page (default ~/workspace/suites-page) and renders the systemd templates; state is seeded separately from the recorded state_heads."
+}

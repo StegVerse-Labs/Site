@@ -1,0 +1,10 @@
+[Unit]
+Description=Suite Intake + Collection -- the collection half of the stegverse.com GEN 02 offers surface (PRICE SCHEDULE 01): offer, x402-gated suite orders verified against the 8374 / 4LPH4 chain records, intake record (demand-instantiated)
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 __LEG11_WORKSPACE__/suite-intake/suite_intake.py
+WorkingDirectory=__LEG11_WORKSPACE__/suite-intake
+Environment=HOME=/home/hatch
+Restart=no

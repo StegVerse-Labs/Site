@@ -1,0 +1,1162 @@
+{
+ "package": "offload/leg11",
+ "leg": "OFFLOAD LEG 11 \u2014 B4/B5/B6",
+ "generated_from": "coordinator workspace trees at carriage, 2026-12-30",
+ "files": [
+  {
+   "path": "DISPOSITIONS__B4_B5_B6__01.json",
+   "size": 96319,
+   "sha256": "e06e1bb6e2a106fabe9680b5aa2ee84a03fb72a5a7eeaf9049d2ca08bf3cb0bb"
+  },
+  {
+   "path": "DISPOSITIONS__B4_B5_B6__01.md",
+   "size": 30723,
+   "sha256": "985c41eabb389b596f7a90ff9f9d8e9436e65a7d0f2acc01b35ed67424ecc94c"
+  },
+  {
+   "path": "README.md",
+   "size": 2251,
+   "sha256": "39d1903fda787d80fad98d965fc823322a5d23159f267d5db1bf7d7604a269c6"
+  },
+  {
+   "path": "surfaces/doc-escrow/SURFACE.doc-escrow.json",
+   "size": 17284,
+   "sha256": "88da9e191c519940aff08e13466ae90f582c81d0817e7b5c00d14a6e286198c9"
+  },
+  {
+   "path": "surfaces/doc-escrow/install.sh",
+   "size": 917,
+   "sha256": "9fe8a27e0e2ed9cdbf45b59c07fe5ae6ae3cd8e3119e647cbe17b5d3432e336e"
+  },
+  {
+   "path": "surfaces/doc-escrow/src/README.md",
+   "size": 1625,
+   "sha256": "3753b0e11a99511b67695efaa18055d6d3c18548026d8a1b4de9f2c7ea4548e3"
+  },
+  {
+   "path": "surfaces/doc-escrow/src/booklet_template.py",
+   "size": 10246,
+   "sha256": "b4a154762bbaf19a9bc7ad1e391f4f14b0af4174da016dc4c769e4b85b997377"
+  },
+  {
+   "path": "surfaces/doc-escrow/src/chain.py",
+   "size": 4512,
+   "sha256": "fe45c65e13a1337490f60db26870c5020da980e1f371490634d0fb18ca59bffb"
+  },
+  {
+   "path": "surfaces/doc-escrow/src/doc_escrow_service.py",
+   "size": 69219,
+   "sha256": "e6629f89ed9e74a35c657faa4342c57ddc287c548076805bc1e00465f0df2a96"
+  },
+  {
+   "path": "surfaces/doc-escrow/src/install.sh",
+   "size": 736,
+   "sha256": "e433c45664b4c47a79365c8b64d0f882129f551da02e24c0761b8f6cdb320b8f"
+  },
+  {
+   "path": "surfaces/doc-escrow/src/segment_close.py",
+   "size": 1545,
+   "sha256": "aa18d99599c6206e4b07e6a52b1a51fe9fd8879c18f20dc077d6403f4f71a314"
+  },
+  {
+   "path": "surfaces/doc-escrow/src/test_kv_release.py",
+   "size": 4298,
+   "sha256": "801f03abd228dcee2efed9d5621a66502d7479954e8fdc0393df0a4173c95d01"
+  },
+  {
+   "path": "surfaces/doc-escrow/systemd/doc-escrow.service.tmpl",
+   "size": 356,
+   "sha256": "346060513d4ecbb542ae3437e55b88242f22d5b44a5ab265bcc356a42245f562"
+  },
+  {
+   "path": "surfaces/doc-escrow/systemd/doc-escrow.socket.tmpl",
+   "size": 457,
+   "sha256": "b0896b5ef152bc266e65a1badf47512d48ba73b377c070b9fb9b5e2ae91316a4"
+  },
+  {
+   "path": "surfaces/ecochat/SURFACE.ecochat.json",
+   "size": 1871,
+   "sha256": "f5af5d59cbaf80be18f028a835cade8d12f8528255bec25b24806c00a0ff83cc"
+  },
+  {
+   "path": "surfaces/ecochat/install.sh",
+   "size": 916,
+   "sha256": "94ce82e4a760511f6596220f25c098702ed993e9aa8472bd28ce814da166ea2e"
+  },
+  {
+   "path": "surfaces/ecochat/src/install.sh",
+   "size": 980,
+   "sha256": "f260e5703162c2f8dff4cc8fcc3ffc04d1497c1973318b8d22c932604a579128"
+  },
+  {
+   "path": "surfaces/ecochat/src/page/index.html",
+   "size": 5252,
+   "sha256": "cd0e711f1f84f62dd81dec89f3a7b4040ac886bbeb8cd9e2b156fc03f5b9c6f9"
+  },
+  {
+   "path": "surfaces/ecochat/src/service/ecochat.py",
+   "size": 30237,
+   "sha256": "73128508045035f8341eafb3f07058a01e5627e4369b3dbc136735d6964ce773"
+  },
+  {
+   "path": "surfaces/ecochat/src/service/install.sh",
+   "size": 310,
+   "sha256": "bc9ee88b75c5c9d631436df3fd7516893e26123c4981f7f6e584f7098a120679"
+  },
+  {
+   "path": "surfaces/ecochat/systemd/ecochat.service.tmpl",
+   "size": 812,
+   "sha256": "2b3864890a7067a50a6b0a0f136762a32845a5fa94a3fda5455228d7df8ae7f6"
+  },
+  {
+   "path": "surfaces/ecochat/systemd/ecochat.socket.tmpl",
+   "size": 320,
+   "sha256": "6b9679df5b490361f03ada66d4ac81214c506bd8e1ea31ff19eda7a74ac18cd0"
+  },
+  {
+   "path": "surfaces/facilitator-client/SURFACE.facilitator-client.json",
+   "size": 2282,
+   "sha256": "05092a426ef61e7cb95ed2d2d0245eae4b48863efe66ff5ebccd85524bdcdc44"
+  },
+  {
+   "path": "surfaces/facilitator-client/install.sh",
+   "size": 957,
+   "sha256": "20a0c6593fe3ea27f259c4defd6da6b41dae248f4c1da4186fe85e6927750f6f"
+  },
+  {
+   "path": "surfaces/facilitator-client/src/chain.py",
+   "size": 1484,
+   "sha256": "06af8c815ce745680049f054762737108988fad47ec4bc511189426408322171"
+  },
+  {
+   "path": "surfaces/facilitator-client/src/facilitator_client.py",
+   "size": 13218,
+   "sha256": "d1a200a1b606bba7add56f78efdd78c53535edaaf0a790b41f544c83c2592280"
+  },
+  {
+   "path": "surfaces/facilitator-client/src/install.sh",
+   "size": 433,
+   "sha256": "8672a046e805df5d19edb155132c800ac6ffbd65ba15e8060425f9bc527d800c"
+  },
+  {
+   "path": "surfaces/facilitator-client/src/test_facilitator_client.py",
+   "size": 4938,
+   "sha256": "f0f06fee8f1f5237df27a66b76fe7a0746c7f908472a1acd40e961e82691063b"
+  },
+  {
+   "path": "surfaces/facilitator-client/systemd/facilitator-client.service.tmpl",
+   "size": 387,
+   "sha256": "2d0b34e7598c07543319cb5ed606b86a63f5c1299b97a5c0a79fc70a30443d3d"
+  },
+  {
+   "path": "surfaces/facilitator-client/systemd/facilitator-client.socket.tmpl",
+   "size": 370,
+   "sha256": "0fd51123c22204e2322ab337b646b531fdeaca7ffb03a1f6c5c8c576e638ed32"
+  },
+  {
+   "path": "surfaces/gig-board/SURFACE.gig-board.json",
+   "size": 2324,
+   "sha256": "a3c7f60769561801f9cc12e51b9b18410e38abfdcc2532398c6b218a6e04f39e"
+  },
+  {
+   "path": "surfaces/gig-board/install.sh",
+   "size": 913,
+   "sha256": "376511791d1f19232566e11fdc2abe1b7d8579e32af1a1923781413895d9ab93"
+  },
+  {
+   "path": "surfaces/gig-board/src/GIG_BOARD__EXERCISE.py",
+   "size": 4093,
+   "sha256": "07d9a935e5865d9f4b5b46770d91217926efc1bb98d58e17d3299e0c8c41bb07"
+  },
+  {
+   "path": "surfaces/gig-board/src/board.html",
+   "size": 2608,
+   "sha256": "e795e9a097768b35520683b7076ed28b3852c810569e53c3eefec2c6da373020"
+  },
+  {
+   "path": "surfaces/gig-board/src/gig-board.service",
+   "size": 304,
+   "sha256": "8e7f01dbe21dcf568a6b6cad1376b17d2cd36f138b50d031d16ae63d44be6109"
+  },
+  {
+   "path": "surfaces/gig-board/src/gig_board.py",
+   "size": 8872,
+   "sha256": "5f1d15bdd4e93801f1f7d57a9070f6549017ab6d35fca3e198920a5f0d9a79cd"
+  },
+  {
+   "path": "surfaces/gig-board/src/install.sh",
+   "size": 686,
+   "sha256": "70c0e2f564512a588721886e487f303c88da29cfb60af0d1fcd966115e74130a"
+  },
+  {
+   "path": "surfaces/gig-board/src/run.py",
+   "size": 6648,
+   "sha256": "d91cd08aa751d916130cc2e5632582ec5e3cd611f32eca9b1c5ff9ee18f4c6e6"
+  },
+  {
+   "path": "surfaces/gig-board/src/service.json",
+   "size": 1031,
+   "sha256": "a939d9b63921fe99c69443888a25495ea9a12bda656b904872b07c1940c6bb9c"
+  },
+  {
+   "path": "surfaces/gig-board/systemd/gig-board.service.tmpl",
+   "size": 300,
+   "sha256": "c27e5ec420be099b252037bb8dec1512f03ce4c9902187cc877b210ed3128a49"
+  },
+  {
+   "path": "surfaces/github-items-status/SURFACE.github-items-status.json",
+   "size": 1576,
+   "sha256": "d8196e913a1737a6c58050c2eb27e4df01748d25a4df8dde38e35f57d1c306bc"
+  },
+  {
+   "path": "surfaces/github-items-status/src/github_items.py",
+   "size": 12260,
+   "sha256": "3bdc4c2e3290037007a1d4f5f39444f12c96748c6c737481543b06a463675671"
+  },
+  {
+   "path": "surfaces/github-items-status/src/install.sh",
+   "size": 836,
+   "sha256": "0b366784c7eb2dcb9ea090a42993aa8755cc1a12f84ac6fe0c61bc3d1bcb44b9"
+  },
+  {
+   "path": "surfaces/github-items-status/src/items.json",
+   "size": 4373,
+   "sha256": "fe5371df0b702ec3c8edec7f1501a6c7acceff0e9b0ca7fd470fc2d5281205b8"
+  },
+  {
+   "path": "surfaces/goal-escrow/SURFACE.goal-escrow.json",
+   "size": 2351,
+   "sha256": "d44e06bb7fcf3f47ddb75a83be0b1b908d6cf5047b9e830fa71a9ea320454978"
+  },
+  {
+   "path": "surfaces/goal-escrow/install.sh",
+   "size": 922,
+   "sha256": "e60ac1dba00a45e61da4dcbe392230d0da9f12ee73ac3344347e243d03d28fd7"
+  },
+  {
+   "path": "surfaces/goal-escrow/src/chain.py",
+   "size": 1484,
+   "sha256": "06af8c815ce745680049f054762737108988fad47ec4bc511189426408322171"
+  },
+  {
+   "path": "surfaces/goal-escrow/src/goal_escrow.py",
+   "size": 26112,
+   "sha256": "6f426aab014b8441f4208ca83ebbbc90beec660de89f9863907bd2cb56bdd29f"
+  },
+  {
+   "path": "surfaces/goal-escrow/src/install.sh",
+   "size": 391,
+   "sha256": "711f8dc9b7121748786bc94ae57c68f71b7f23eb56d1a879ce84cf8eedb012a0"
+  },
+  {
+   "path": "surfaces/goal-escrow/src/test_goal_escrow.py",
+   "size": 7165,
+   "sha256": "4a9adfcbc64365b89bbe863da41ea6aa4c0f3cf02cea9bb97fb1a39cefc80bfe"
+  },
+  {
+   "path": "surfaces/goal-escrow/systemd/goal-escrow.service.tmpl",
+   "size": 362,
+   "sha256": "ab1cab119792c2ecb791be4670b4d38f494ff1217c6af56ab90477a6675010f9"
+  },
+  {
+   "path": "surfaces/goal-escrow/systemd/goal-escrow.socket.tmpl",
+   "size": 349,
+   "sha256": "3205860b3c6667abd7f7f742ad47a9c9014b4015e6bb0db927a1cdd2de003635"
+  },
+  {
+   "path": "surfaces/kv-assistant/SURFACE.kv-assistant.json",
+   "size": 2239,
+   "sha256": "ac94c00763ee9f5ca5787762680f1d79276c216f935407419bc4f44ecd3000cc"
+  },
+  {
+   "path": "surfaces/kv-assistant/install.sh",
+   "size": 927,
+   "sha256": "61ce563a3d99ba07dd070c4aefb4d1272944c9f9d05642ec972163b26f001d38"
+  },
+  {
+   "path": "surfaces/kv-assistant/src/chain.py",
+   "size": 1484,
+   "sha256": "06af8c815ce745680049f054762737108988fad47ec4bc511189426408322171"
+  },
+  {
+   "path": "surfaces/kv-assistant/src/install.sh",
+   "size": 532,
+   "sha256": "cdd094f9702d9c22889ca0484513ba4ced4c0de6405a729142b228d71a3fe4d4"
+  },
+  {
+   "path": "surfaces/kv-assistant/src/kv_assistant_service.py",
+   "size": 7242,
+   "sha256": "f3f957ee988c24f273c0ac83c783a0164a283ac298c9b7bd06c51190ceddef2f"
+  },
+  {
+   "path": "surfaces/kv-assistant/src/test_kv_assistant.py",
+   "size": 1877,
+   "sha256": "1feb15fe06616bf0335d822ffbf6c694e97a24177a470f6ca1321834cec5d6a6"
+  },
+  {
+   "path": "surfaces/kv-assistant/systemd/kv-assistant.service.tmpl",
+   "size": 730,
+   "sha256": "116c27c9652d65d8caf1d1a65a46121e4fc9dd3b8a29b9308369be55cf47f136"
+  },
+  {
+   "path": "surfaces/kv-assistant/systemd/kv-assistant.socket.tmpl",
+   "size": 352,
+   "sha256": "8ddf775015e799617b6cb52580486cce4678e8f8449266f01836506eefefcad7"
+  },
+  {
+   "path": "surfaces/kv-interface/SURFACE.kv-interface.json",
+   "size": 2866,
+   "sha256": "f4d29602528cfdc72bbf6a9a817be029ff81d1407f6c1fcb92192424e6889107"
+  },
+  {
+   "path": "surfaces/kv-interface/install.sh",
+   "size": 944,
+   "sha256": "b9142c63004583f3bc656798432a9987e181ca20aa59868e7d05343b1f3c6ec1"
+  },
+  {
+   "path": "surfaces/kv-interface/src/install.sh",
+   "size": 636,
+   "sha256": "ff1ab0bd01c6ba48846fcbfb47271f893629c581c52f761988cb26b3c789c275"
+  },
+  {
+   "path": "surfaces/kv-interface/src/run.py",
+   "size": 570,
+   "sha256": "e623db09053c4d4fdd95d71283c595c2f78ea5fdab4c5a312a7924be5947b874"
+  },
+  {
+   "path": "surfaces/kv-interface/systemd/kv-interface.service.tmpl",
+   "size": 363,
+   "sha256": "c27c2a8f86c2f8bc33251e1173d61251a78094dda31002c8f13cebe435494875"
+  },
+  {
+   "path": "surfaces/kv-workspace-app/SURFACE.kv-workspace-app.json",
+   "size": 8369,
+   "sha256": "23f5d8d6285a589ce1ed76f8c26a085e7e773efdce3e5dd3c4a7fa88e5df0944"
+  },
+  {
+   "path": "surfaces/kv-workspace-app/install.sh",
+   "size": 948,
+   "sha256": "87bc1e2d26e9d1d103e63a95044d4b4a558c0f2bae78dbef6993b518643b3fce"
+  },
+  {
+   "path": "surfaces/kv-workspace-app/src/app.html",
+   "size": 14580,
+   "sha256": "72970c0bec3bdbcf920996dceb13d87497ccfd61fca76a4a23cd0fcf3c330049"
+  },
+  {
+   "path": "surfaces/kv-workspace-app/src/install.sh",
+   "size": 346,
+   "sha256": "576cc6c2d98519edc748b3316e3fc4b2bf48dc1b87677e10cee2609ff2b328ec"
+  },
+  {
+   "path": "surfaces/kv-workspace-app/src/make_icons.py",
+   "size": 1531,
+   "sha256": "ee956b4d256a56b15fa021b7e77a0189c6283edd46bafda8773beac0a2f0a809"
+  },
+  {
+   "path": "surfaces/kv-workspace-app/src/manifest.webmanifest",
+   "size": 583,
+   "sha256": "e7e99dec5fb0392412111521c5bf5412dd9ba3f4b73f8bbcd98e42821eefdcad"
+  },
+  {
+   "path": "surfaces/kv-workspace-app/src/run.py",
+   "size": 56087,
+   "sha256": "5e1f4bc9f6106bde4fe2d5bd804d3b3056ab277a82aa9ca674c0b64587992319"
+  },
+  {
+   "path": "surfaces/kv-workspace-app/src/sw.js",
+   "size": 1534,
+   "sha256": "02facc369159be05133cfc38facd35d8f824ada31935c92b1e2e40f5f995f5dd"
+  },
+  {
+   "path": "surfaces/kv-workspace-app/systemd/kv-workspace-app.service.tmpl",
+   "size": 360,
+   "sha256": "515577b3407cf5f97f22d8eac240022e6cef3a15931380411733cb0e78d2c8ca"
+  },
+  {
+   "path": "surfaces/lane-reference-door/SURFACE.lane-reference-door.json",
+   "size": 2033,
+   "sha256": "adcc90681096325ac8f11c8e26d086a7cacc4dd6bb5c689d3e12842e4a6c7533"
+  },
+  {
+   "path": "surfaces/lane-reference-door/install.sh",
+   "size": 952,
+   "sha256": "6b68faf8b5004fc49ae4f29a62fbf9dc7fa0200907de4526a08a19b8cf5d6627"
+  },
+  {
+   "path": "surfaces/lane-reference-door/src/README.md",
+   "size": 1372,
+   "sha256": "b657548ea8659e7c70df3e901565c82081b5f299c0120b356b8735719ca672ff"
+  },
+  {
+   "path": "surfaces/lane-reference-door/src/install.sh",
+   "size": 1193,
+   "sha256": "8c2a4656fba382267fb35156a190c2708d4aa5a499127762a7ca82bfc7791b14"
+  },
+  {
+   "path": "surfaces/lane-reference-door/src/reference_door.py",
+   "size": 15850,
+   "sha256": "e704a83c53ef0ce5dace880b9382a9f1bc9286e9c105ff09f1d4d5a8a24fd8d9"
+  },
+  {
+   "path": "surfaces/lane-reference-door/systemd/lane-reference-door.service.tmpl",
+   "size": 624,
+   "sha256": "9b231c8c5764d1ddbe1bd519e2346772f484fce557b2c2b2ef01b11d1a6148d9"
+  },
+  {
+   "path": "surfaces/lane-reference-door/systemd/lane-reference-door.socket.tmpl",
+   "size": 179,
+   "sha256": "306d191119d081fa736e4022cffc83d8aa6e2fba8bd8fb4976910d57fd9112c3"
+  },
+  {
+   "path": "surfaces/legal-briefs/SURFACE.legal-briefs.json",
+   "size": 6215,
+   "sha256": "7b0bfef47d3cb92c70b04d590f8e8162da3698b8be5f5c696a94a000db0c0fb1"
+  },
+  {
+   "path": "surfaces/legal-briefs/install.sh",
+   "size": 927,
+   "sha256": "dbe676e4ae096a22c43c72b6a70f7672b2bbc8a887f79a63c3cac95ff4c13e8b"
+  },
+  {
+   "path": "surfaces/legal-briefs/src/CODEX__TASK__CLOUDFLARE__BINDING__LEGAL__BRIEFS__01.json",
+   "size": 4602,
+   "sha256": "de3b1c8e2316f29909c62f3a39f5b2f17807b918d90be0c006229b4653e288d8"
+  },
+  {
+   "path": "surfaces/legal-briefs/src/LEGAL__BRIEFS__BUILD__SPEC__01.json",
+   "size": 18460,
+   "sha256": "2c33aea6d16d7b484aa82813e51db9b3b50a69eb9669f220b22aee50c39cf7ee"
+  },
+  {
+   "path": "surfaces/legal-briefs/src/README.md",
+   "size": 6753,
+   "sha256": "2d2b9c66de765017ddef6fbe1ba98e0dd4870d220ed03d363318eae137e2de21"
+  },
+  {
+   "path": "surfaces/legal-briefs/src/chain.py",
+   "size": 4512,
+   "sha256": "fe45c65e13a1337490f60db26870c5020da980e1f371490634d0fb18ca59bffb"
+  },
+  {
+   "path": "surfaces/legal-briefs/src/install.sh",
+   "size": 759,
+   "sha256": "f179a1858a6ec4074892bfb2bcb12ed824f22b5836db57bd33452fd80347b7d3"
+  },
+  {
+   "path": "surfaces/legal-briefs/src/legal_briefs_service.py",
+   "size": 178990,
+   "sha256": "08a9afb6ac77f7e6305664577a899aaa4a7b44452fe269cca9a4b00863be3941"
+  },
+  {
+   "path": "surfaces/legal-briefs/src/offer.json",
+   "size": 10737,
+   "sha256": "cbdad62fe5665f4d13d91566629be00dcb106448310b02792ab5fb270ab1c5e9"
+  },
+  {
+   "path": "surfaces/legal-briefs/src/test_evaluation_liquidity.py",
+   "size": 14739,
+   "sha256": "bd8142ba92877f4e7369e0e50b784d7cb1ee397f8cc7c724d276869800778bd4"
+  },
+  {
+   "path": "surfaces/legal-briefs/src/test_fund_page.py",
+   "size": 5502,
+   "sha256": "69fc6029e4e6375f403e7efb01031d039db58b88e81a220876f049e7c777626f"
+  },
+  {
+   "path": "surfaces/legal-briefs/src/test_remittances.py",
+   "size": 12054,
+   "sha256": "bf9e4cb7ab17dfcb1b053ef030adaf513303cb278509440aca67caceb441858f"
+  },
+  {
+   "path": "surfaces/legal-briefs/src/test_service_payments.py",
+   "size": 8445,
+   "sha256": "ff6541f963e3d4a22e7f519f0ff533c4635d2f0fba1458e34d359d141f2b4398"
+  },
+  {
+   "path": "surfaces/legal-briefs/src/verify_template.py",
+   "size": 1959,
+   "sha256": "64f0471ad4cc9447828682ffb92176caf2af1d119ae40d209a1fd0298bb69e82"
+  },
+  {
+   "path": "surfaces/legal-briefs/systemd/legal-briefs.service.tmpl",
+   "size": 290,
+   "sha256": "54f685b45fce084d91a18f5071e9341a84187ce8ce12782636a9e88c2e58a763"
+  },
+  {
+   "path": "surfaces/legal-briefs/systemd/legal-briefs.socket.tmpl",
+   "size": 361,
+   "sha256": "84a87c5028e4d58eaf1b16d8f86e7b5907a37ed246567293b2fd1db2cbd726dd"
+  },
+  {
+   "path": "surfaces/mailhub/SURFACE.mailhub.json",
+   "size": 2961,
+   "sha256": "dd4bb46227786b64a43707c22fd8b431f32bd5153b1274b3ff6c8f770028aefa"
+  },
+  {
+   "path": "surfaces/mailhub/install.sh",
+   "size": 902,
+   "sha256": "0b327751d1a215aea0a82c7211e9c09a0479fd7ba37e5c436fd0b42be321f4bb"
+  },
+  {
+   "path": "surfaces/mailhub/src/action_window.py",
+   "size": 7917,
+   "sha256": "3eed70db0cde32293a93bc45de519bf96b9fe16b3c9856e4c3766c332bb3e6c6"
+  },
+  {
+   "path": "surfaces/mailhub/src/chain.py",
+   "size": 4512,
+   "sha256": "fe45c65e13a1337490f60db26870c5020da980e1f371490634d0fb18ca59bffb"
+  },
+  {
+   "path": "surfaces/mailhub/src/install.sh",
+   "size": 832,
+   "sha256": "1d59862975ee47bd7b5d6e9a1f3f2011aa9613ec11ac042b706aeac1225a28bd"
+  },
+  {
+   "path": "surfaces/mailhub/src/ledger_client.py",
+   "size": 9196,
+   "sha256": "6ebdc4d62925bba774ce659616008c71f9333cdbbe985b3a2cfe5a18ffb6b693"
+  },
+  {
+   "path": "surfaces/mailhub/src/mailhub_service.py",
+   "size": 36657,
+   "sha256": "1b1c4ac88a5dce031c06c5124d3030009d05161ff979a3d511ba60f39a7e0289"
+  },
+  {
+   "path": "surfaces/mailhub/src/specimen_gen01.json",
+   "size": 16293,
+   "sha256": "1b7fc96093f3ba6448fda69e4c71ec1507ed77d9d63c613680fd5c58e86a9e44"
+  },
+  {
+   "path": "surfaces/mailhub/src/test_mailhub.py",
+   "size": 13731,
+   "sha256": "1df8b6f39abf57382caa71bf3fabab39f0fb63b7e3770f3804ee9e1015b512a0"
+  },
+  {
+   "path": "surfaces/mailhub/systemd/mailhub.service.tmpl",
+   "size": 785,
+   "sha256": "2d5658c8986117a1ead4c1c19920e5b98d70e8a593c52c1243111bbdbe7158cc"
+  },
+  {
+   "path": "surfaces/mailhub/systemd/mailhub.socket.tmpl",
+   "size": 346,
+   "sha256": "b3de3ab33d1eda0cf3c9e2d16ca94ba77fe52809332c966cc8b32e924920935b"
+  },
+  {
+   "path": "surfaces/mykv-page/SURFACE.mykv-page.json",
+   "size": 2122,
+   "sha256": "bb2cbcd5b746fef3ea88e1d75860b8c5c9e053488762d0c6bb590d321f56c821"
+  },
+  {
+   "path": "surfaces/mykv-page/install.sh",
+   "size": 917,
+   "sha256": "45d5b96482592deb7af9bcec043c1cfcab85b0e33702bbbdf61c07ccb4dd4607"
+  },
+  {
+   "path": "surfaces/mykv-page/src/KV__FAMILY__02.md",
+   "size": 2542,
+   "sha256": "2ff4ea6f92aa94c66265a1eee9f2f27c35c53a703574b21b9fa0614a1f5ecd36"
+  },
+  {
+   "path": "surfaces/mykv-page/src/MYKV__ANNOUNCEMENT__06.md",
+   "size": 4358,
+   "sha256": "1ce96dae61258b154d83361698efbd415750bbe48d1c0568251e90bbb16b05ea"
+  },
+  {
+   "path": "surfaces/mykv-page/src/SV011__EXPERIMENT__PAPER__01.md",
+   "size": 8957,
+   "sha256": "f72eaccc08f314cc56ce710f1fa502ace97bfe0f3b3bb4c9b2b5607b3cd364a8"
+  },
+  {
+   "path": "surfaces/mykv-page/src/install.sh",
+   "size": 599,
+   "sha256": "6caf471a1bf4db1af15b6f1c5daea8b82678d9f12429ff9df31a48031eb7b2a7"
+  },
+  {
+   "path": "surfaces/mykv-page/src/serve.py",
+   "size": 8540,
+   "sha256": "4ca57550286372149b5c7ec37d7eeaea1cda67eed41869dbd8662dcbba5072e8"
+  },
+  {
+   "path": "surfaces/mykv-page/systemd/mykv-page.service.tmpl",
+   "size": 325,
+   "sha256": "11c163191ca22ba0a5f961d17e27651191275577c303835af1f40c6d78690f1d"
+  },
+  {
+   "path": "surfaces/receipt-mailer/SURFACE.receipt-mailer.json",
+   "size": 2502,
+   "sha256": "ca3fabfcee3e1ed1f98bb1ed3d0159826323662d0cfa626015dcdf9c25d78371"
+  },
+  {
+   "path": "surfaces/receipt-mailer/install.sh",
+   "size": 937,
+   "sha256": "d5d385df7bf356b55452f91ee6266dc587e3146eff41e7211047c06ece6f0a38"
+  },
+  {
+   "path": "surfaces/receipt-mailer/src/chain.py",
+   "size": 1484,
+   "sha256": "06af8c815ce745680049f054762737108988fad47ec4bc511189426408322171"
+  },
+  {
+   "path": "surfaces/receipt-mailer/src/install.sh",
+   "size": 369,
+   "sha256": "fed60f9087420a5f56e06bcb0c29579d9c86d73668da9f92a0917f3499e16784"
+  },
+  {
+   "path": "surfaces/receipt-mailer/src/receipt_mailer_service.py",
+   "size": 14696,
+   "sha256": "76f42bf6a97f5f44a6c633f50baa356277ab1c4345ec440097971717486d300a"
+  },
+  {
+   "path": "surfaces/receipt-mailer/src/test_receipt_mailer.py",
+   "size": 5226,
+   "sha256": "edf2f088371b4cda957dca918c5030f1f56efbf9a9f6ed7f2a9d535b9a8a7855"
+  },
+  {
+   "path": "surfaces/receipt-mailer/systemd/receipt-mailer.service.tmpl",
+   "size": 329,
+   "sha256": "7a707152ce354e30c54dfe90d2d9dfc0254b23d8f4092f4f3d7ad10c7e4b39eb"
+  },
+  {
+   "path": "surfaces/receipt-mailer/systemd/receipt-mailer.socket.tmpl",
+   "size": 358,
+   "sha256": "43e79e065190e41aa6a6664a9f1b37d75de40f9d6092a676ea491d98e6096c95"
+  },
+  {
+   "path": "surfaces/recon-intake/SURFACE.recon-intake.json",
+   "size": 2004,
+   "sha256": "60790e466d97bcbee3bb2d2dceec88bf30f5a6a6412ea8594e7d51cd90f8d931"
+  },
+  {
+   "path": "surfaces/recon-intake/install.sh",
+   "size": 927,
+   "sha256": "ccf1f30d52d5543501c545367cd6117e4c82bdc7bedc782c0d8d8caa53372f74"
+  },
+  {
+   "path": "surfaces/recon-intake/src/chain.py",
+   "size": 1484,
+   "sha256": "06af8c815ce745680049f054762737108988fad47ec4bc511189426408322171"
+  },
+  {
+   "path": "surfaces/recon-intake/src/install.sh",
+   "size": 572,
+   "sha256": "21ba0fe60b3aba48a5e9b136e0cb5857e078d0b6fa3656d1fd8350a2a79f8ab4"
+  },
+  {
+   "path": "surfaces/recon-intake/src/recon_intake_service.py",
+   "size": 42049,
+   "sha256": "b8454159ac43e0711531e6301667f2160bc359364baefb76654591e870cd0248"
+  },
+  {
+   "path": "surfaces/recon-intake/src/test_recon_intake.py",
+   "size": 13421,
+   "sha256": "75a4ba01dcd908d33311431f83ecc7abf4d7ed95679f5ec8ff9d278c111aa8da"
+  },
+  {
+   "path": "surfaces/recon-intake/systemd/recon-intake.service.tmpl",
+   "size": 737,
+   "sha256": "31169474d4ee9bfccbb32982f168d9cf999786f84ef2ab381a38d1ac840fc18e"
+  },
+  {
+   "path": "surfaces/recon-intake/systemd/recon-intake.socket.tmpl",
+   "size": 361,
+   "sha256": "be981a3a16af293938e403538cde4ef66f64ca3c481f8ad223219c8e03041fa8"
+  },
+  {
+   "path": "surfaces/socials-landing/SURFACE.socials-landing.json",
+   "size": 4936,
+   "sha256": "3be5ee67fed25033eb1d8f0de8b8eb1c2163e20cf9ef766c713a9e6caafc9b9c"
+  },
+  {
+   "path": "surfaces/socials-landing/install.sh",
+   "size": 942,
+   "sha256": "e0bb5774877dcdd14480ab760411dff50b8723fca57c56a1b7f81f0992c239ab"
+  },
+  {
+   "path": "surfaces/socials-landing/src/install.sh",
+   "size": 428,
+   "sha256": "cab4bc4428df081b2731268c46bbaa0f285adf7b780960bb719f507abe112cc9"
+  },
+  {
+   "path": "surfaces/socials-landing/src/linkedin_posting.py",
+   "size": 13647,
+   "sha256": "50210ca67816408b35712cd700238fd83e046eec41c547a85a7def139f0a07ec"
+  },
+  {
+   "path": "surfaces/socials-landing/src/media_packet.py",
+   "size": 6837,
+   "sha256": "f767293a286b10ff06b0b8378e43de1329c0b943f54a24f9495223cc19d1509a"
+  },
+  {
+   "path": "surfaces/socials-landing/src/namespace.py",
+   "size": 2918,
+   "sha256": "91d7289e983f630e1483e488bd431bc7149e65979f1cb4ac5cb84a4e9896a91d"
+  },
+  {
+   "path": "surfaces/socials-landing/src/purchase_verify.py",
+   "size": 13821,
+   "sha256": "36faf0b82efafd9bc56c4d5303caf8c1065024894fe34a1c97e7678bdb29f498"
+  },
+  {
+   "path": "surfaces/socials-landing/src/receipts.py",
+   "size": 19080,
+   "sha256": "2913122bacf642487a2830759cd9cc0000b94d375d10bb69fc80f4039ff30689"
+  },
+  {
+   "path": "surfaces/socials-landing/src/socials_landing.py",
+   "size": 50544,
+   "sha256": "33c0ce691371ee241f772f6fb0626e4d0c11de3c92b96959994b3d9806e46bfc"
+  },
+  {
+   "path": "surfaces/socials-landing/src/test_linkedin_posting.py",
+   "size": 3969,
+   "sha256": "f6ead14360d20fe7c879796385faa624eb1bca2a275834d59f5094484a6181ba"
+  },
+  {
+   "path": "surfaces/socials-landing/src/test_purchase_path.py",
+   "size": 13668,
+   "sha256": "8e79c22d7f59f9012f5ca2106f998c309734a0ca8fc12640651af319ca664b80"
+  },
+  {
+   "path": "surfaces/socials-landing/src/test_socials_landing.py",
+   "size": 16801,
+   "sha256": "b9471b3dbbe6916b5112b785378798bce902a9317c7f23937bb69e1963338382"
+  },
+  {
+   "path": "surfaces/socials-landing/systemd/socials-landing.service.tmpl",
+   "size": 416,
+   "sha256": "a52da770c10f02aa5cf1d2ee1d8cdb5de2bdc77eb3ff617a6177ebbea4c7c91c"
+  },
+  {
+   "path": "surfaces/socials-landing/systemd/socials-landing.socket.tmpl",
+   "size": 360,
+   "sha256": "62e8aa4eb3a3bd38cee5431f51f024afeb800b26bc8a3dc3fee834aec28b92ce"
+  },
+  {
+   "path": "surfaces/stegverse-ai-loop/SURFACE.stegverse-ai-loop.json",
+   "size": 1773,
+   "sha256": "977d8d7eddc603ac34c48d2306c4552c9a064274e522afc3e7ee47908269e5fd"
+  },
+  {
+   "path": "surfaces/stegverse-ai-loop/install.sh",
+   "size": 953,
+   "sha256": "006f7b12fd621d8b6a6976b48a14ff3f0af08d958817c5c679ce41caa5a08b58"
+  },
+  {
+   "path": "surfaces/stegverse-ai-loop/src/install.sh",
+   "size": 329,
+   "sha256": "d4e184b92cf9f048924aa23bfe8780ee573cf834dc9b6c64de94abef4d2043c5"
+  },
+  {
+   "path": "surfaces/stegverse-ai-loop/src/loop.py",
+   "size": 14406,
+   "sha256": "dd67fd89c82fca6ea7f7d3d2b9061388a9778a41b83ce6e09f35a4cd38e7dc51"
+  },
+  {
+   "path": "surfaces/stegverse-ai-loop/systemd/stegverse-ai-loop.service.tmpl",
+   "size": 349,
+   "sha256": "1972325bc663018c7c1de0e200740da1dc5c73b1683e5ba70897c9f20e5aeda8"
+  },
+  {
+   "path": "surfaces/stegverse-mail/SURFACE.stegverse-mail.json",
+   "size": 7820,
+   "sha256": "4c08fdc0da0bb4629c717053f69da06ce4a7ba738a5e316e5b4835e785caeae5"
+  },
+  {
+   "path": "surfaces/stegverse-mail/install.sh",
+   "size": 937,
+   "sha256": "ffa5a54154ac49081cf525e64cece567e8693e7aedab0777560577bfce949489"
+  },
+  {
+   "path": "surfaces/stegverse-mail/src/CODEX__TASK__CLOUDFLARE__BINDING__01.json",
+   "size": 3328,
+   "sha256": "17459cba5cbd5e00851f48023549d59ec34a21fd2a8cd4f3071db5457824ac13"
+  },
+  {
+   "path": "surfaces/stegverse-mail/src/README.md",
+   "size": 6826,
+   "sha256": "c0f506ac9469c6b66c32ddd669373cf02b643de274a6e5fcea17d4ad011b3bec"
+  },
+  {
+   "path": "surfaces/stegverse-mail/src/action_window.py",
+   "size": 7917,
+   "sha256": "3eed70db0cde32293a93bc45de519bf96b9fe16b3c9856e4c3766c332bb3e6c6"
+  },
+  {
+   "path": "surfaces/stegverse-mail/src/chain.py",
+   "size": 4512,
+   "sha256": "fe45c65e13a1337490f60db26870c5020da980e1f371490634d0fb18ca59bffb"
+  },
+  {
+   "path": "surfaces/stegverse-mail/src/fulfill_vendor.py",
+   "size": 12675,
+   "sha256": "b423d87c824f23d3aab4a6ba8972a2f59473b2e9c913373ba1747cdf2a78b8bd"
+  },
+  {
+   "path": "surfaces/stegverse-mail/src/install.sh",
+   "size": 909,
+   "sha256": "ec2ec1326858a4ced830aa06032e634b0c9e264c122ea7bf331542e3557cb95e"
+  },
+  {
+   "path": "surfaces/stegverse-mail/src/ledger_accounting.py",
+   "size": 5907,
+   "sha256": "cb92e5ca1a13398c1f3bc5df0487db3dbf130bda0ae0102a96c6e5949bc6b808"
+  },
+  {
+   "path": "surfaces/stegverse-mail/src/mail_service.py",
+   "size": 85809,
+   "sha256": "7a499d57cd6ca08e0479bef01cf7cfdede6906368677141aec8f25638f7a8943"
+  },
+  {
+   "path": "surfaces/stegverse-mail/src/offer.json",
+   "size": 5478,
+   "sha256": "105a0d9fec72b1a39a444575308f31362ae6d09f4bf7d67cc42d6e277f9bed87"
+  },
+  {
+   "path": "surfaces/stegverse-mail/src/test_action_window.py",
+   "size": 10047,
+   "sha256": "f4bcda10b2d64fce134d2d4353fac3e9aff74aea6c05661a8a12602baec71a71"
+  },
+  {
+   "path": "surfaces/stegverse-mail/src/test_ledger_accounting.py",
+   "size": 9909,
+   "sha256": "0ef17443433485117f2659bf8b7233b6990bf2b6c4bdbc9eeca64fef9940f848"
+  },
+  {
+   "path": "surfaces/stegverse-mail/src/verify_template.py",
+   "size": 1959,
+   "sha256": "64f0471ad4cc9447828682ffb92176caf2af1d119ae40d209a1fd0298bb69e82"
+  },
+  {
+   "path": "surfaces/stegverse-mail/systemd/stegverse-mail.service.tmpl",
+   "size": 815,
+   "sha256": "99db3d4f3f1692bbe0ea9fe10ce173a086ebdd2bde302d8e8a21272dbf64c479"
+  },
+  {
+   "path": "surfaces/stegverse-mail/systemd/stegverse-mail.socket.tmpl",
+   "size": 367,
+   "sha256": "bf13f53bbf83cc49fb3657047b112b0e5906edf6245309cb074df905972241e7"
+  },
+  {
+   "path": "surfaces/stegverse-seat/SURFACE.stegverse-seat.json",
+   "size": 2577,
+   "sha256": "65ba618abbe3c16924d98abec03ab1e7764f3e18dc154d02df2e63a5e845fcdb"
+  },
+  {
+   "path": "surfaces/stegverse-seat/install.sh",
+   "size": 937,
+   "sha256": "d471ba0b7c16e781a0881e463d10c82ddca97f86d0a4a5753265f068a4abcc74"
+  },
+  {
+   "path": "surfaces/stegverse-seat/src/README.md",
+   "size": 1570,
+   "sha256": "31a6ae1292f6b7bb7fd95c362379b74686a55d82d1839b84bf4071affa6febde"
+  },
+  {
+   "path": "surfaces/stegverse-seat/src/install.sh",
+   "size": 1260,
+   "sha256": "91081c2d4188164514ac468c0747e2f863a06f557f36a8d8421c3afe649f3956"
+  },
+  {
+   "path": "surfaces/stegverse-seat/src/seat_broker.py",
+   "size": 13802,
+   "sha256": "0beb542305ef490e25bcfd293d0191e79870604722c83d1554aacb477b1b6c88"
+  },
+  {
+   "path": "surfaces/stegverse-seat/src/stegverse-seat.service",
+   "size": 1252,
+   "sha256": "4bb795544f43c118311e36323e59a817eedb81fbda8f42d211e7168b490adb7b"
+  },
+  {
+   "path": "surfaces/stegverse-seat/src/stegverse-seat.socket",
+   "size": 419,
+   "sha256": "6ce65c787403f4f57f2c4946a28622613de0cfcba5f294f1a8a531c56ab2742c"
+  },
+  {
+   "path": "surfaces/stegverse-seat/systemd/stegverse-seat.service.tmpl",
+   "size": 1242,
+   "sha256": "d72023dbebb3feb7912284644ee36278dc2521af64accf43af42d40fcd6167d7"
+  },
+  {
+   "path": "surfaces/stegverse-seat/systemd/stegverse-seat.socket.tmpl",
+   "size": 419,
+   "sha256": "6ce65c787403f4f57f2c4946a28622613de0cfcba5f294f1a8a531c56ab2742c"
+  },
+  {
+   "path": "surfaces/suite-intake/SURFACE.suite-intake.json",
+   "size": 1958,
+   "sha256": "5911d72840845c0b6e8bdb9b3d2533b13c610cea46120521438b80fb956e9d2d"
+  },
+  {
+   "path": "surfaces/suite-intake/install.sh",
+   "size": 927,
+   "sha256": "bb22d279ce6b03a33c080ee96b7617f36693783421fc27d94a3dc37846a26bc1"
+  },
+  {
+   "path": "surfaces/suite-intake/src/README.md",
+   "size": 3935,
+   "sha256": "52c1718a96a787cfce73925fa0a95e23d9859a760ad71afbc122c4bccdc33341"
+  },
+  {
+   "path": "surfaces/suite-intake/src/install.sh",
+   "size": 410,
+   "sha256": "cbcce684d6bbc65abde6da6dd20a858350d0cc7f3c3e9f7e2f70e6fd461897f7"
+  },
+  {
+   "path": "surfaces/suite-intake/src/payment_verify.py",
+   "size": 13927,
+   "sha256": "2f5529ea62582662667873f3d05ff635151c61dbd1db9a8ae620d3976547732a"
+  },
+  {
+   "path": "surfaces/suite-intake/src/suite_intake.py",
+   "size": 13708,
+   "sha256": "e575b2b988ba989e4690583cf315220174aea5444c58627b1c506caf323dcb52"
+  },
+  {
+   "path": "surfaces/suite-intake/src/test_suite_intake.py",
+   "size": 14274,
+   "sha256": "c7233c250b204e5931507e7447a6e63581e079e401ff4a82e6af2deec0057582"
+  },
+  {
+   "path": "surfaces/suite-intake/systemd/suite-intake.service.tmpl",
+   "size": 458,
+   "sha256": "2c05c650e6a03de3004c317acd54fc319f2c153588f394bb6be4aaf99a8de58b"
+  },
+  {
+   "path": "surfaces/suite-intake/systemd/suite-intake.socket.tmpl",
+   "size": 355,
+   "sha256": "3c4da21d8c8217c282be7d61e48d070a21dbce6ebe4f12dcab63e826d4157e33"
+  },
+  {
+   "path": "surfaces/suites-page/SURFACE.suites-page.json",
+   "size": 14945,
+   "sha256": "8078a2747f4c53f6cc8db385cf5f30f37a1796227fccff0d004869d6e5564530"
+  },
+  {
+   "path": "surfaces/suites-page/SURFACE.suites-specimen-product.json",
+   "size": 15089,
+   "sha256": "54ae643171e73b4f5cacf4d63422bac799676a03cc207e0ebf507a72e784676e"
+  },
+  {
+   "path": "surfaces/suites-page/install.sh",
+   "size": 976,
+   "sha256": "e6a5c752503fe1762efd677e7b01593ccd8851516dc87a8ef42debc43fc9773a"
+  },
+  {
+   "path": "surfaces/suites-page/src/README.md",
+   "size": 2279,
+   "sha256": "db032d287895c170f8e37ab7735c9c7e38ae6a961b55da8b865f54a143467376"
+  },
+  {
+   "path": "surfaces/suites-page/src/install.sh",
+   "size": 1691,
+   "sha256": "15e8cb21f8aeb7eb50d1466d98c92aed0341a4d8eca62680208833b55dbbe3dd"
+  },
+  {
+   "path": "surfaces/suites-page/src/specimen_product.py",
+   "size": 11303,
+   "sha256": "f87f0880d4b75874aab3c64454743ee87a89df60aa1ba97fdf22979edc54b044"
+  },
+  {
+   "path": "surfaces/suites-page/src/suites_service.py",
+   "size": 64716,
+   "sha256": "39fdbda578553175c4de6711bc41826aaa0e0cafa79d816cd8348fbe39d40697"
+  },
+  {
+   "path": "surfaces/suites-page/systemd/suites-page.service.tmpl",
+   "size": 657,
+   "sha256": "7859a38be5bdd51bb37efac8bc7d462ee2801186c3fff1ecd929e159c39fbd90"
+  },
+  {
+   "path": "surfaces/suites-page/systemd/suites-page.socket.tmpl",
+   "size": 496,
+   "sha256": "5c58b63e09e40b9816db06ee799710c7c7fbb6b704bc5599133f02b1fd6d5c23"
+  },
+  {
+   "path": "surfaces/suites-page/systemd/suites-specimen-product.service.tmpl",
+   "size": 775,
+   "sha256": "a8527280fa1b8e1b6194f498ea6d16ef31fe9ab894c9b89b4cceb40e5f887663"
+  },
+  {
+   "path": "surfaces/suites-page/systemd/suites-specimen-product.socket.tmpl",
+   "size": 396,
+   "sha256": "eae6d251e51fe05acd7461e0de2c7546cddfe54aee3e8a59b1d574ade5815c36"
+  },
+  {
+   "path": "surfaces/svai-hbclock/SURFACE.svai-hbclock.json",
+   "size": 2928,
+   "sha256": "5d957809f87bba9e0d6a55a921f8e673cfc311e075e39ae60f358d7d7ae02a05"
+  },
+  {
+   "path": "surfaces/svai-hbclock/install.sh",
+   "size": 922,
+   "sha256": "b63fab207b29eaf7e0128fac84fc9775badb21377454805a4280c9b1079b7c30"
+  },
+  {
+   "path": "surfaces/svai-hbclock/src/clock/hb_clock.py",
+   "size": 17822,
+   "sha256": "5b72c79e9ce3cc0cdf95b8cd7cc59eed5b3fa9b8c9f501c0583f99e417b512f2"
+  },
+  {
+   "path": "surfaces/svai-hbclock/src/clock/hb_config.json",
+   "size": 232,
+   "sha256": "2dc3d38058ac90b557d41ffd4f69769d6db8db2b921bb54322cc002ade3d803c"
+  },
+  {
+   "path": "surfaces/svai-hbclock/src/clock/install_units.sh",
+   "size": 634,
+   "sha256": "23da636c5a9386614426e5e3c2bcb281b026924be0371de37fffe2b782fb2181"
+  },
+  {
+   "path": "surfaces/svai-hbclock/src/clock/svai-hbclock.service",
+   "size": 349,
+   "sha256": "3011c5e1cc409b666a8867db45725527853b0c92f3104842497c01f8e803c74d"
+  },
+  {
+   "path": "surfaces/svai-hbclock/src/clock/wake_clock.py",
+   "size": 5142,
+   "sha256": "fdf4f4dc0b73c10f6efdd1f26f707d50316dcaf888ccad9b094c029ec493cf91"
+  },
+  {
+   "path": "surfaces/svai-hbclock/systemd/svai-hbclock.service.tmpl",
+   "size": 345,
+   "sha256": "159919cd6eca0cf2b5f6610b679464ce0be321b2cfdf7c1a9fc8ce8dd8dafeb9"
+  },
+  {
+   "path": "surfaces/system-state-hub/SURFACE.system-state-hub.json",
+   "size": 3765,
+   "sha256": "05d593ce875e8699516fe199e226e6969048e035046ccb19e059954ffa729496"
+  },
+  {
+   "path": "surfaces/system-state-hub/install.sh",
+   "size": 950,
+   "sha256": "e7264c902e61cacf1190f41672c5a0e436ac4de965ffe603379e95e104291aaf"
+  },
+  {
+   "path": "surfaces/system-state-hub/src/baseline.json",
+   "size": 1371,
+   "sha256": "f925b5fa4c8c3dda2bfcf11fdb31deb478bdfdc1cb92b4d29088e586f0cc304f"
+  },
+  {
+   "path": "surfaces/system-state-hub/src/chamber_admin.py",
+   "size": 3198,
+   "sha256": "1838461e15b43ba54bb0b21be2f557f49b872a68f0adccb0ed56dbd50ffe7eef"
+  },
+  {
+   "path": "surfaces/system-state-hub/src/chambers.json",
+   "size": 1350,
+   "sha256": "364d449a8b45c443b6430bbbd097bd8d042d6ae17beec035fcc3f1a6da289534"
+  },
+  {
+   "path": "surfaces/system-state-hub/src/eos-widget.js",
+   "size": 10035,
+   "sha256": "49a2d85d205c6418717dfacebe25ede634c7b11c4518b4edd17d3fb0962fa4be"
+  },
+  {
+   "path": "surfaces/system-state-hub/src/eos_items.json",
+   "size": 8285,
+   "sha256": "b2e880d4e2ab7d97abcc8e64b0f4f7b55898ed188fa17af7ef1e97b6d568a63f"
+  },
+  {
+   "path": "surfaces/system-state-hub/src/generate.py",
+   "size": 112339,
+   "sha256": "797906983906fc71410a4f5d31c1a11277c60475a92e3e97aedc07f8017bce02"
+  },
+  {
+   "path": "surfaces/system-state-hub/src/guilds_snapshot.json",
+   "size": 407,
+   "sha256": "1d7fac7780bf97aaf67812e3715a6924d48d561ff113ee1316f2083c331165b7"
+  },
+  {
+   "path": "surfaces/system-state-hub/src/hub_tunnel_supervisor.py",
+   "size": 13386,
+   "sha256": "c7d09efbf56b8d43f1386c87a0cefc9f1599c7920b76110bac66a7b3a7694f8e"
+  },
+  {
+   "path": "surfaces/system-state-hub/src/install.sh",
+   "size": 1221,
+   "sha256": "d0e55d2d9f055b726bab0ba49ce87693396be0e414aa68a6e7bc72afacd11a5d"
+  },
+  {
+   "path": "surfaces/system-state-hub/src/mint_hilgate_links.py",
+   "size": 6166,
+   "sha256": "3a73abc3153a41073292c4fe32c293a6a40c2fc2fbdbd4b3b1653ee73454dbf3"
+  },
+  {
+   "path": "surfaces/system-state-hub/src/mint_stegstatus_links.py",
+   "size": 5592,
+   "sha256": "4123195c2c3dae28e8d35dab05626958c16c05ddb981f25a656d05372ce74f44"
+  },
+  {
+   "path": "surfaces/system-state-hub/src/needs.json",
+   "size": 5740,
+   "sha256": "19608972cd7e3218b6842dbee75020f6b67f59a0a2eab48a9a9050ca5de8ea81"
+  },
+  {
+   "path": "surfaces/system-state-hub/src/public-head.json",
+   "size": 325,
+   "sha256": "348046d052a24119ac660ac5378dfe9054e9939665bd2a5fc689626dd0298200"
+  },
+  {
+   "path": "surfaces/system-state-hub/src/receipts.html",
+   "size": 70202,
+   "sha256": "023087d1747a107ef7d83178dee6752e7aadfe4beaefee7ca173c7d7dad6a2ca"
+  },
+  {
+   "path": "surfaces/system-state-hub/src/serve.py",
+   "size": 64619,
+   "sha256": "723dae0fc8b8db32be1fff95a35349399da06fb46b2300eff3280035e8041fed"
+  },
+  {
+   "path": "surfaces/system-state-hub/systemd/system-state-hub.service.tmpl",
+   "size": 540,
+   "sha256": "20f9fa72e4d7274bf0972fb35edbb7d5bf6a087088a0c5953b29a6b2396e61eb"
+  },
+  {
+   "path": "surfaces/workspace-app/SURFACE.workspace-app.json",
+   "size": 2069,
+   "sha256": "eb6323843ed8effcd5acda3d56618fb889e4a29b7fd8861ef7bcf4945bc11666"
+  },
+  {
+   "path": "surfaces/workspace-app/install.sh",
+   "size": 933,
+   "sha256": "cbdd35d776bdbde6b1e51bd9250d6d30be58ae4bf0d41badd553557356cc4a36"
+  },
+  {
+   "path": "surfaces/workspace-app/src/app.html",
+   "size": 8551,
+   "sha256": "4160cfc1ade0b86d4b533fb33603405181489b4e8ea1e7d3443441962bfec742"
+  },
+  {
+   "path": "surfaces/workspace-app/src/install.sh",
+   "size": 328,
+   "sha256": "7747414c9a9faf01cae99bc9f553cf8751f64595a592ddac48727925e0ec4c35"
+  },
+  {
+   "path": "surfaces/workspace-app/src/manifest.webmanifest",
+   "size": 662,
+   "sha256": "16dd6b919ab33884bc04a83b72a8f044b23ddd03dea44e8db2dd0fc285bdae6e"
+  },
+  {
+   "path": "surfaces/workspace-app/src/run.py",
+   "size": 7652,
+   "sha256": "c2f7aba5b5119f4866e9a14847d1a04f8e5fbc41bbe499a68b03d5daf7ae8480"
+  },
+  {
+   "path": "surfaces/workspace-app/src/sw.js",
+   "size": 1444,
+   "sha256": "a7dab0e87c7b00425e9ba51be6167f642b460d6564197366b5747cc6f1ae7c34"
+  },
+  {
+   "path": "surfaces/workspace-app/systemd/workspace-app.service.tmpl",
+   "size": 342,
+   "sha256": "d5de5dd27af8ac5b5cde3fbf726209302e553ba5fa2df520782bded732622136"
+  },
+  {
+   "path": "verify_leg11.py",
+   "size": 5206,
+   "sha256": "023c03bf48f3825feba65e17da31ca365e46ba1699d748d89a953f0fc8920e30"
+  }
+ ]
+}

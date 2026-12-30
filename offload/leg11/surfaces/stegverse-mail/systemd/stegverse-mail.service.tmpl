@@ -1,0 +1,13 @@
+[Unit]
+Description=StegVerse Mail -- print-and-mail with a receipt pair on every crossing (port 8805). DEMAND-INSTANTIATED: started by stegverse-mail.socket when an act arrives (an order-page view, an order crossing, a verify); dismisses itself after SVMAIL_IDLE_EXIT_SECONDS without an act when no act is in flight. No [Install] section by design -- nothing enables this unit; the socket summons it. State (orders, documents, receipt chain) lives on disk under the tree's state/ directory; dismissal loses nothing.
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=__LEG11_WORKSPACE__/stegverse-mail
+ExecStart=/usr/bin/python3 __LEG11_WORKSPACE__/stegverse-mail/mail_service.py
+Restart=no
+MemoryMax=256M
+Environment=SVMAIL_PORT=8805
+Environment=SVMAIL_IDLE_EXIT_SECONDS=120
+Environment=HOME=/home/hatch

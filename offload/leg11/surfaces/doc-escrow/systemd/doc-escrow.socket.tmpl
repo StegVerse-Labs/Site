@@ -1,0 +1,9 @@
+[Unit]
+Description=Document Escrow demand socket: the standing invitation on 127.0.0.1:8807. The component itself is NOT resident; an arriving act instantiates doc-escrow.service against the custody state on disk, and the instance dismisses itself when the acts stop. Localhost only, never publicly bound: boards hold records, this socket holds the assets.
+
+[Socket]
+ListenStream=127.0.0.1:8807
+Service=doc-escrow.service
+
+[Install]
+WantedBy=sockets.target

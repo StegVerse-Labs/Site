@@ -1,0 +1,40 @@
+{
+ "surface": "lane-reference-door",
+ "cluster": "B4",
+ "units": [
+  "lane-reference-door"
+ ],
+ "port": 8832,
+ "workspace_tree": "lane-reference",
+ "package": "offload/leg11/surfaces/lane-reference-door",
+ "disposition": "PARTICIPATION_INSTALL",
+ "consumer": "The Build Lanes, by the owner's 2026-12-11 proposal: lanes offload volume work (summarize, extract, classify, draft) to the local model instead of spending their own model consumption. state/ledger.jsonl carries receipted asks (3 entries at carriage \u2014 light but live use).",
+ "state_heads": [
+  {
+   "path": "state/ledger.jsonl",
+   "kind": "chain",
+   "entries": 3,
+   "sha256": "fd315c3c6ba7c5cd510f234344d270a09c2800a2213567fbbf5cd116f555343e",
+   "last_entry_hash": "283ada04d5db77be9dd71ffc1fa33fe7da16168eb7a9dafdb4d8ce0e03690730"
+  }
+ ],
+ "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop lane-reference-door on this VM, unit files moved aside and masked, port 8832 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: GET /reference/health answers from the lane install and one receipted reference ask lands in its ledger; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for lane-reference-door.",
+ "package_manifest": [
+  {
+   "path": "README.md",
+   "size": 1372,
+   "sha256": "b657548ea8659e7c70df3e901565c82081b5f299c0120b356b8735719ca672ff"
+  },
+  {
+   "path": "install.sh",
+   "size": 1193,
+   "sha256": "8c2a4656fba382267fb35156a190c2708d4aa5a499127762a7ca82bfc7791b14"
+  },
+  {
+   "path": "reference_door.py",
+   "size": 15850,
+   "sha256": "e704a83c53ef0ce5dace880b9382a9f1bc9286e9c105ff09f1d4d5a8a24fd8d9"
+  }
+ ],
+ "install_contract": "install.sh in this package installs src/ at $LEG11_WORKSPACE/lane-reference (default ~/workspace/lane-reference) and renders the systemd templates; state is seeded separately from the recorded state_heads."
+}

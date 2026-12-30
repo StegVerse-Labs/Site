@@ -1,0 +1,232 @@
+{
+ "surface": "kv-workspace-app",
+ "cluster": "B6",
+ "units": [
+  "kv-workspace-app"
+ ],
+ "port": 8826,
+ "workspace_tree": "kv-workspace-app",
+ "package": "offload/leg11/surfaces/kv-workspace-app",
+ "disposition": "REPO_FORM",
+ "consumer": "Members: the KV Workspace app service (:8826) \u2014 enter a KV with one card, record acts, ask EOS over the KV's own record. One system with workspace-app and kv-interface; Leg 9 convergence note as for workspace-app.",
+ "state_heads": [
+  {
+   "path": "state/interface_chain.jsonl",
+   "kind": "chain",
+   "entries": 20,
+   "sha256": "ed1ce7200cba4a70548d735b223acf744796ab764744833a599eb4e7cce62840",
+   "last_entry_hash": "6bc85b59edc5cab3dc36c8db9cd21f04b70495a04661291e3f1ef6e2b84a4d7b"
+  },
+  {
+   "path": "state/locations.json",
+   "kind": "state_json",
+   "size": 760,
+   "sha256": "9071c2db29c524feb1059adc7d9701a74f6fcb16abc5406f8532a778318f30e6"
+  },
+  {
+   "path": "state/projections.json",
+   "kind": "state_json",
+   "size": 9395,
+   "sha256": "ce831af69230b0f818a677a16228a2882c7661b5e525e4d1fdd954f2ef7daf9d"
+  },
+  {
+   "path": "state/members/MyKV-DEMO/kv_assistant_chain.jsonl",
+   "kind": "chain",
+   "entries": 44,
+   "sha256": "ad81d911d96525e2f13e28adf4a826bff168a7e7c320596ed6d1dd431a746247",
+   "last_entry_hash": "5d81b33af310c3a430872966fcbfdfa2a5bc3fa13f32327b6da7d02d8dc24832"
+  },
+  {
+   "path": "state/members/MyKV-DEMO/resident.json",
+   "kind": "state_json",
+   "size": 130,
+   "sha256": "17957d8ccce318878b3be9854c872da15c64302253f175091393b30a9d8d19f7"
+  },
+  {
+   "path": "state/members/MyKV-DEMO/standing.json",
+   "kind": "state_json",
+   "size": 447,
+   "sha256": "0fcc516ec9f26cbd2cae0f21996805b6acb36640168978286d54102b66cef47a"
+  },
+  {
+   "path": "state/members/OrgKV-DEMO-ORG/kv_assistant_chain.jsonl",
+   "kind": "chain",
+   "entries": 14,
+   "sha256": "21b976ca647393fd28ad12fe038f3dcab233f3db0ea6421669b1e9ca4b9eabc1",
+   "last_entry_hash": "4d55fd0d0f8c3cd8cfb7467b5258a06c4d6ad4c392a093eaba874a6eb1bab27d"
+  },
+  {
+   "path": "state/members/OrgKV-DEMO-ORG/resident.json",
+   "kind": "state_json",
+   "size": 135,
+   "sha256": "a12e6e2591a9cba854376e4632e097e2405c4b1af557adce0e8350d66d38ff72"
+  },
+  {
+   "path": "state/members/OrgKV-DEMO-ORG/standing.json",
+   "kind": "state_json",
+   "size": 452,
+   "sha256": "c4206932e30d82ef2a3527fd628cb41558b4f14e2ccb395f36cdc313718e5555"
+  },
+  {
+   "path": "state/members/MyKV-DEMO-MULTI/kv_assistant_chain.jsonl",
+   "kind": "chain",
+   "entries": 17,
+   "sha256": "1de9fde7cf2ac043cbd09afb9af4a020c69787724c87d82b75301d20202ce2fb",
+   "last_entry_hash": "e4b0c96b81e3b1696124e1b4f34ac086185fbcf0c3a2c04b40c3a4c72b99b121"
+  },
+  {
+   "path": "state/members/MyKV-DEMO-MULTI/resident.json",
+   "kind": "state_json",
+   "size": 136,
+   "sha256": "8e1d035af2d3c7c41d11512becdb429f01e7008b600c210c2dd94cb6bbf8c3c6"
+  },
+  {
+   "path": "state/members/MyKV-DEMO-MULTI/standing.json",
+   "kind": "state_json",
+   "size": 453,
+   "sha256": "2213540e982e40f11e5bffc16ef445565147851358ebb272f8208cc4a03d4646"
+  },
+  {
+   "path": "state/members/OrgKV-DEMO-MULTI/kv_assistant_chain.jsonl",
+   "kind": "chain",
+   "entries": 17,
+   "sha256": "922e4438b88915296084d10ae6d26b496897283504ad846082e9da9783b3e726",
+   "last_entry_hash": "1e0d1f6dbe40dc67524c0bbc37f5850d5b673c2cbd1af9b16232a7aac04ed7fd"
+  },
+  {
+   "path": "state/members/OrgKV-DEMO-MULTI/resident.json",
+   "kind": "state_json",
+   "size": 137,
+   "sha256": "cbc489f22a54911ba3bc5f86033ead2f95c7f7deac0de5cdcc9de2dd58742172"
+  },
+  {
+   "path": "state/members/OrgKV-DEMO-MULTI/standing.json",
+   "kind": "state_json",
+   "size": 454,
+   "sha256": "7e1881d5f167691bc3637907b97d0eb33d836cbc525524d5a9248117ebfafc7f"
+  },
+  {
+   "path": "state/members/MyKV-RIGEL/kv_assistant_chain.jsonl",
+   "kind": "chain",
+   "entries": 35,
+   "sha256": "9cfd433e936d7603b507a58aeb01c890e35298695c73f42d05dda856c8a8c386",
+   "last_entry_hash": "6a5dc851d609164557da4e8535e7c62d28420604bd6b1be4a95fccdcfc188eb6"
+  },
+  {
+   "path": "state/members/MyKV-RIGEL/resident.json",
+   "kind": "state_json",
+   "size": 131,
+   "sha256": "ddef97ba7383ef98f5a308d6fb2599606860bcd7eb16a88fe5ae637ab00d7ff4"
+  },
+  {
+   "path": "state/members/MyKV-RIGEL/standing.json",
+   "kind": "state_json",
+   "size": 448,
+   "sha256": "cc7ca7761641e58fb7f99014269524514e693b328a4ef5ebec3ec3f2c0e60d49"
+  },
+  {
+   "path": "state/members/MyKV-DEMO-DEVICE/kv_assistant_chain.jsonl",
+   "kind": "chain",
+   "entries": 68,
+   "sha256": "8ca71c464eeea968ebad335ec3e4853264d4f42ff71200e1577b08285e9b1b87",
+   "last_entry_hash": "a46752849422e375f801f920bbc73e4f548b06bcccd64c10f193ab82f42fa927"
+  },
+  {
+   "path": "state/members/MyKV-DEMO-DEVICE/resident.json",
+   "kind": "state_json",
+   "size": 137,
+   "sha256": "bc9d65c3537e1083ebe094acb268e981f6b513a230c3cade4c8fd484cc695acf"
+  },
+  {
+   "path": "state/members/MyKV-DEMO-DEVICE/standing.json",
+   "kind": "state_json",
+   "size": 454,
+   "sha256": "fee228fc00030df821e47bcb480fd04e9b17c670483113c80f2d94054a9779c9"
+  },
+  {
+   "path": "state/members/CompanyKV-DEMO-STRANGER/kv_assistant_chain.jsonl",
+   "kind": "chain",
+   "entries": 8,
+   "sha256": "d1d3b9faf45ab150b2a83ea7435f8d82144bb4ced6f5f9099495cf98c64c31d4",
+   "last_entry_hash": "1bb2ac21e713f4591bab012c1e6b5c8291bb9d9c3324624b0f3400aa64d5bc91"
+  },
+  {
+   "path": "state/members/CompanyKV-DEMO-STRANGER/resident.json",
+   "kind": "state_json",
+   "size": 144,
+   "sha256": "239115fc3e7a8b88620da967398c17e817c09c5cc530357c20f357ad9af3fc90"
+  },
+  {
+   "path": "state/members/CompanyKV-DEMO-STRANGER/standing.json",
+   "kind": "state_json",
+   "size": 461,
+   "sha256": "79ac46241aba0273c50a94da63f54f6a373b67345631e0a54d29a6af2640e818"
+  },
+  {
+   "path": "state/members/DevKV-DEMO/kv_assistant_chain.jsonl",
+   "kind": "chain",
+   "entries": 11,
+   "sha256": "59f94d27b6a21b7c02c0d29921b0a2afa4fc562c7cd9ad036dcba6f129c72908",
+   "last_entry_hash": "aee855f9d3495423f19200b555bfa219fa447c9a54478e18d80a758278efb5c1"
+  },
+  {
+   "path": "state/members/DevKV-DEMO/resident.json",
+   "kind": "state_json",
+   "size": 131,
+   "sha256": "cae2806e15cd220dac0b3f9e988b3861be4b40748e44944d4f5ee1c73566526e"
+  },
+  {
+   "path": "state/members/DevKV-DEMO/standing.json",
+   "kind": "state_json",
+   "size": 448,
+   "sha256": "c4805ef7d297833af7b7d229d1463a27eee6827f1ba5e7b58b54087afb44c7d0"
+  },
+  {
+   "path": "state/workspace/config.json",
+   "kind": "state_json",
+   "size": 54,
+   "sha256": "582da8c9a21763a09d3329b4b2bde214c3aaca7339dc2e35da069f54321a5fe0"
+  },
+  {
+   "path": "state/workspace/workspace_chain.jsonl",
+   "kind": "chain",
+   "entries": 14,
+   "sha256": "782cbcd034d3173c8e12146a5978d1158af978d5e6cdb38f31eac1394e606f6a",
+   "last_entry_hash": "e87a3d0543cbadcb4828864b0301f9a5642811a9bf9fb52cfc2f6ce81e0a8f7e"
+  }
+ ],
+ "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop kv-workspace-app on this VM, unit files moved aside and masked, port 8826 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: a member KV entry + standing read completes from the converged off-VM form; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for kv-workspace-app.",
+ "package_manifest": [
+  {
+   "path": "app.html",
+   "size": 14580,
+   "sha256": "72970c0bec3bdbcf920996dceb13d87497ccfd61fca76a4a23cd0fcf3c330049"
+  },
+  {
+   "path": "install.sh",
+   "size": 346,
+   "sha256": "576cc6c2d98519edc748b3316e3fc4b2bf48dc1b87677e10cee2609ff2b328ec"
+  },
+  {
+   "path": "make_icons.py",
+   "size": 1531,
+   "sha256": "ee956b4d256a56b15fa021b7e77a0189c6283edd46bafda8773beac0a2f0a809"
+  },
+  {
+   "path": "manifest.webmanifest",
+   "size": 583,
+   "sha256": "e7e99dec5fb0392412111521c5bf5412dd9ba3f4b73f8bbcd98e42821eefdcad"
+  },
+  {
+   "path": "run.py",
+   "size": 56087,
+   "sha256": "5e1f4bc9f6106bde4fe2d5bd804d3b3056ab277a82aa9ca674c0b64587992319"
+  },
+  {
+   "path": "sw.js",
+   "size": 1534,
+   "sha256": "02facc369159be05133cfc38facd35d8f824ada31935c92b1e2e40f5f995f5dd"
+  }
+ ],
+ "install_contract": "install.sh in this package installs src/ at $LEG11_WORKSPACE/kv-workspace-app (default ~/workspace/kv-workspace-app) and renders the systemd templates; state is seeded separately from the recorded state_heads."
+}

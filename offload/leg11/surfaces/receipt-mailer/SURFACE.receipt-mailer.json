@@ -1,0 +1,62 @@
+{
+ "surface": "receipt-mailer",
+ "cluster": "B5",
+ "units": [
+  "receipt-mailer"
+ ],
+ "port": 8811,
+ "workspace_tree": "receipt-mailer",
+ "package": "offload/leg11/surfaces/receipt-mailer",
+ "disposition": "REPO_FORM",
+ "consumer": "Every ecosystem service selling the $1.00 email option: gate-bound address custody for service receipts (this is the B5 receipt-mailer at :8811 identified in Leg 4's findings). notify_chain 3 entries.",
+ "state_heads": [
+  {
+   "path": "state/holds.json",
+   "kind": "state_json",
+   "size": 2,
+   "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+  },
+  {
+   "path": "state/notify_chain.jsonl",
+   "kind": "chain",
+   "entries": 3,
+   "sha256": "8d337955f4428b5332a45f3bcd4ef1b2d6837111fb1a9484cc954d8f50dd8ceb",
+   "last_entry_hash": "5df9b68f71ecff6b308b3979cbd1af11f671f5fd9ef04f1de7eb26f2bc10f005"
+  },
+  {
+   "path": "state/smtp.json",
+   "kind": "state_json",
+   "size": 185,
+   "sha256": "7341f022aadca6aaf453ca1b555226d2338587c08667f8983a2338f99ccb1eaa"
+  },
+  {
+   "path": "state/token.txt",
+   "kind": "credential_state_excluded",
+   "size": 48
+  }
+ ],
+ "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop receipt-mailer on this VM, unit files moved aside and masked, port 8811 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: a HOLD opens and a receipted notification fires from the repo install; the address destruction entry lands on its chain; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for receipt-mailer.",
+ "package_manifest": [
+  {
+   "path": "chain.py",
+   "size": 1484,
+   "sha256": "06af8c815ce745680049f054762737108988fad47ec4bc511189426408322171"
+  },
+  {
+   "path": "install.sh",
+   "size": 369,
+   "sha256": "fed60f9087420a5f56e06bcb0c29579d9c86d73668da9f92a0917f3499e16784"
+  },
+  {
+   "path": "receipt_mailer_service.py",
+   "size": 14696,
+   "sha256": "76f42bf6a97f5f44a6c633f50baa356277ab1c4345ec440097971717486d300a"
+  },
+  {
+   "path": "test_receipt_mailer.py",
+   "size": 5226,
+   "sha256": "edf2f088371b4cda957dca918c5030f1f56efbf9a9f6ed7f2a9d535b9a8a7855"
+  }
+ ],
+ "install_contract": "install.sh in this package installs src/ at $LEG11_WORKSPACE/receipt-mailer (default ~/workspace/receipt-mailer) and renders the systemd templates; state is seeded separately from the recorded state_heads."
+}
