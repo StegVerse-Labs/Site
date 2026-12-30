@@ -48,6 +48,8 @@ DATA = ROOT / 'recheck' / 'data'
 PROJ = ROOT / 'recheck' / 'projection'
 CHAINS = [('Anchor chain', 'chain-ac.jsonl', False),
           ('DCAC', 'chain-dcac.jsonl', True)]
+# The whole-chain documents the live anchor routes serve verbatim.
+DOCUMENTS = {'Anchor chain': 'ac-chain.json', 'DCAC': 'dcac-chain.json'}
 
 
 def canon(o):
@@ -147,6 +149,13 @@ def main():
         print("ESTABLISHMENT REFUSED: published state does not descend "
               "from the custody projection")
         return 1
+    for name, fname in DOCUMENTS.items():
+        doc = json.loads((DATA / fname).read_text())['entries']
+        if doc != published[name]:
+            print(f"ESTABLISHMENT REFUSED: {fname} carries {len(doc)} "
+                  f"entries, the published {name} {len(published[name])}; "
+                  f"the live route serves {fname}")
+            return 1
     if write:
         log_path = PROJ / 'ESTABLISHMENT__LOG.jsonl'
         seq = sum(1 for _ in open(log_path)) + 1 if log_path.exists() else 1

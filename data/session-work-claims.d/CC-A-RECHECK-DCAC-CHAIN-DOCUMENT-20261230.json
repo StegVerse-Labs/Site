@@ -1,0 +1,45 @@
+{
+  "registry_fragment_type": "stegverse_session_work_claim_registry_fragment",
+  "repository": "StegVerse-Labs/Site",
+  "claims": [
+    {
+      "claim_id": "CC-A-RECHECK-DCAC-CHAIN-DOCUMENT-20261230",
+      "session_worker_id": "CLAUDECODE-CC-A:RECHECK-DCAC-CHAIN-DOCUMENT:20261230",
+      "task_id": "SITE-RECHECK-DCAC-CHAIN-DOCUMENT-001",
+      "originating_goal": "LANE-SELF-FUNDING-001 SF-5: the live DCAC route serves 63 entries while the published chain stands at 64",
+      "repository": "StegVerse-Labs/Site",
+      "branch": "claude/new-session-52re7l",
+      "role": "IMPLEMENTATION",
+      "state": "CLAIMED_FOR_IMPLEMENTATION",
+      "normalized_work_key": "site-recheck-dcac-chain-document-001",
+      "dependency_surface_keys": [
+        "site:recheck-dcac-chain-document"
+      ],
+      "claimed_paths": [
+        "data/session-work-claims.d/CC-A-RECHECK-DCAC-CHAIN-DOCUMENT-20261230.json",
+        "recheck/data/dcac-chain.json",
+        "tools/recheck-establish/establish.py",
+        "tools/recheck-establish/work_claim.py"
+      ],
+      "handoff": "docs/RECHECK_ESTABLISHMENT_MIRROR_HANDOFF.md",
+      "handoff_revision": "0a3d3307b000c930a5149f3334a5489902b7484bdf7cbfdc2c6b554bdc3f456d; standing handoff for the recheck establishment surface",
+      "claim_created_at": "2026-12-30T10:46:31.188919+00:00",
+      "claim_expires_when": "Terminalize on merge of the pull request carrying this claim; or release by exact six-field disposition without completion claim.",
+      "expected_evidence": [
+        "recheck-establishment.validate green on the PR",
+        "https://dcac.stegverse.org/dcac/chain serves 64 entries after publication"
+      ],
+      "collision_boundaries": [
+        "No claim or orchestration gate relaxation",
+        "No chain entry is created or changed; entry 64 is copied from recheck/data/dcac-entries.json"
+      ],
+      "next_task_after_release": "None",
+      "credential_authority": "TV/TVC",
+      "credential_requirement": "NONE_IN_SITE_SOURCE_OR_CI",
+      "github_token_runtime_authority": "NONE",
+      "non_tv_tvc_secret_or_token_used": false,
+      "authority_effect": false,
+      "activation_effect": false
+    }
+  ]
+}
