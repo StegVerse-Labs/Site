@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Submitted Is Not Settled — StegLearn</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1a1a1a; --dim: #5a5a5a; --line: #c9c9c9; --bg: #ffffff; --card: #f4f4f2; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ececec; --dim: #a8a8a8; --line: #3d3d3d; --bg: #161616; --card: #202020; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px 48px; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 24px 0 6px; }
+  p { margin: 0 0 14px; }
+  .byline { color: var(--dim); font-size: 16px; margin-bottom: 18px; }
+  .note { color: var(--dim); font-size: 15px; }
+  .exhibit { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; white-space: pre-line; overflow-wrap: anywhere; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Submitted Is Not Settled</h1>
+  <p class="byline">A StegLearn lesson, from the Failure Series: Detection and Remediation — F-05. The specimens are entries 891, 893 and 1611 of the Base endpoint chain (pairs PAIR-000311, PAIR-000312 and PAIR-000671) and anchor chain entry 308, on the public record.</p>
+  <p>A paid crossing on the Base endpoint chain is recorded in legs. The evaluation pair is written first, with its settlement PENDING. When the transfer is broadcast, a settlement pair records it as SUBMITTED. When the transfer's on-chain receipt is read, a further pair records it as SETTLED. Each leg is a separate act, and each entry stands unedited once written. On 14 December 2026, PAIR-000311 was written at 02:22:50 UTC, and its transfer was broadcast and recorded SUBMITTED ten seconds later. Then nothing happened. No leg existed whose job was to read the receipt, so the record said SUBMITTED for nine days, fifteen hours and six minutes.</p>
+  <p>The specimen: nothing in entry 893 is wrong. The broadcast was accepted, the transaction hash is real, and the note says plainly that confirmation was pending when the record was written. The failure is not in any entry. It is in the absence of the next one. PAIR-000311 was not alone: at 17:00 UTC on 23 December, twenty pairs on the chain stood SUBMITTED, the oldest since 19 November.</p>
+  <h2>Detection</h2>
+  <p>The detection is a census by age, not by presence. A count of states says how many records stand SUBMITTED and nothing about whether that is healthy: twenty submitted transfers is an ordinary sight in the second after twenty broadcasts. Age is what separates a state in flight from a state abandoned. For every record in a state that is meant to be passed through, take the time since it was written and compare it with how long that passage should take. The failure register names the cause here: the endpoint's idle check counted SUBMITTED as settled, so a chain holding twenty unconfirmed transfers looked finished. The public chain does not carry that check; it carries its result.</p>
+  <h2>The act</h2>
+  <p>The exhibit gives the SUBMITTED records standing at the census moment, each with the time it was written. Compute each record's age at that moment. Take one hour as the bound for this exercise, and name each record IN FLIGHT or STUCK. Then check your verdicts against the printed results.</p>
+  <p class="exhibit">The three entries for PAIR-000311 (Base endpoint chain):
+  entry 891, PAIR-000311, written 2026-12-14 02:22:50 UTC: settlement PENDING
+  entry 893, PAIR-000312, written 2026-12-14 02:23:00 UTC: settlement SUBMITTED, note "broadcast accepted; confirmation pending when this record was written"
+  entry 1611, PAIR-000671, written 2026-12-23 17:29:07 UTC: settlement SETTLED, block 70123017
+
+Census moment: 2026-12-23 17:00:00 UTC. SUBMITTED records standing, with the time each was written:
+  PAIR-000058 (entry 115, submission for PAIR-000057): 2026-11-19 19:16:38
+  PAIR-000075 (entry 149, submission for PAIR-000074): 2026-12-06 13:38:10
+  PAIR-000165 (entry 529, submission for PAIR-000164): 2026-12-10 14:32:12
+  PAIR-000169 (entry 537, submission for PAIR-000168): 2026-12-10 14:33:26
+  PAIR-000183 (entry 565, submission for PAIR-000182): 2026-12-10 14:40:29
+  PAIR-000267 (entry 801, submission for PAIR-000266): 2026-12-12 12:46:57
+  PAIR-000269 (entry 805, submission for PAIR-000268): 2026-12-12 12:47:58
+  PAIR-000271 (entry 809, submission for PAIR-000270): 2026-12-12 12:48:58
+  PAIR-000277 (entry 821, submission for PAIR-000276): 2026-12-12 12:51:58
+  PAIR-000281 (entry 829, submission for PAIR-000280): 2026-12-12 12:53:58
+  PAIR-000287 (entry 841, submission for PAIR-000286): 2026-12-13 13:07:17
+  PAIR-000293 (entry 853, submission for PAIR-000292): 2026-12-13 13:10:20
+  PAIR-000297 (entry 861, submission for PAIR-000296): 2026-12-13 13:12:20
+  PAIR-000312 (entry 893, submission for PAIR-000311): 2026-12-14 02:23:00
+  PAIR-000320 (entry 909, submission for PAIR-000319): 2026-12-15 02:47:39
+  PAIR-000373 (entry 1015, submission for PAIR-000372): 2026-12-15 08:56:25
+  PAIR-000382 (entry 1033, submission for PAIR-000381): 2026-12-15 09:13:24
+  PAIR-000545 (entry 1359, submission for PAIR-000544): 2026-12-16 00:41:33
+  PAIR-000629 (entry 1527, submission for PAIR-000628): 2026-12-17 02:25:06
+  PAIR-000658 (entry 1585, submission for PAIR-000657): 2026-12-17 10:12:29
+
+Printed results: by presence, 20 SUBMITTED, 51 SETTLED. By age, against the bound of one hour, all 20 are STUCK. Ages at the census moment:
+  PAIR-000058 33 days 21 h 43 min; PAIR-000075 17 days 3 h 21 min; PAIR-000165 13 days 2 h 27 min; PAIR-000169 13 days 2 h 26 min; PAIR-000183 13 days 2 h 19 min; PAIR-000267 11 days 4 h 13 min; PAIR-000269 11 days 4 h 12 min; PAIR-000271 11 days 4 h 11 min; PAIR-000277 11 days 4 h 8 min; PAIR-000281 11 days 4 h 6 min; PAIR-000287 10 days 3 h 52 min; PAIR-000293 10 days 3 h 49 min; PAIR-000297 10 days 3 h 47 min; PAIR-000312 9 days 14 h 36 min; PAIR-000320 8 days 14 h 12 min; PAIR-000373 8 days 8 h 3 min; PAIR-000382 8 days 7 h 46 min; PAIR-000545 7 days 16 h 18 min; PAIR-000629 6 days 14 h 34 min; PAIR-000658 6 days 6 h 47 min.
+The oldest is PAIR-000058 at 33 days 21 h 43 min; the youngest is PAIR-000658 at 6 days 6 h 47 min; PAIR-000312 stands at 9 days 14 h 36 min. None is IN FLIGHT.</p>
+  <p>The bound of one hour is this exercise's choice, and the record shows it is generous. After the cure, PAIR-000680 went from SUBMITTED to SETTLED in three minutes and seven seconds, and PAIR-000715 in ten seconds. Against that scale, every record in the exhibit had been abandoned for days. A census by presence on any of those days would have shown a number, and a number of submitted transfers is not an alarm.</p>
+  <h2>Remediation</h2>
+  <p>The remediation was a leg, not an edit. A submitted-settlement confirmer now runs in the sweep: it reads the on-chain receipt of each submitted transfer and writes a new pair recording the outcome. On 23 December it advanced all twenty. PAIR-000311's settlement stands at PAIR-000671, confirmed at 17:29:07 UTC in block 70123017, and its basis is written into the record: the transaction's on-chain receipt, read by the confirmer, with the submission record standing unedited on its own pair. Anchor chain entry 308 names the crossing as settled about a minute and a half later. The SUBMITTED entries were never changed. They are still true: each transfer was submitted when its entry says it was.</p>
+  <h2>Assessment</h2>
+  <p>1. Entry 893 is accurate. Where, then, is the failure? 2. Why does a count of SUBMITTED records not detect it? 3. In the exhibit, give the age of PAIR-000312's record at the census moment and its verdict against the bound. 4. The confirmer wrote a new pair and left entry 893 as it was. What would have been lost if it had edited the entry? 5. Name one other state, in a record you know, that is meant to be passed through, and say what its age bound should be.</p>
+  <h2>What it proves, and what it does not prove</h2>
+  <p>What it proves: a record can be accurate in every entry and still be wrong as a whole, because a state that should have been left was never left; and age, read against the time a passage should take, finds it where a count cannot. What it does not prove: that an old state is always a stuck one. A bound is a judgment about the machinery, and a transfer may honestly wait longer than the bound when the network does. The census names candidates; reading the receipt settles each one.</p>
+  <p>Learning is open. Validation is the gated act, at the ratified $0.50.</p>
+  <p class="note"><a href="/">Return to the table of contents</a></p>
+</main>
+<script src="/i18n.js?v=5"></script>
+</body>
+</html>
