@@ -1,0 +1,51 @@
+{
+  "registry_fragment_type": "stegverse_session_work_claim_registry_fragment",
+  "repository": "StegVerse-Labs/Site",
+  "claims": [
+    {
+      "claim_id": "MUSE-SKAP-VAULT-ESTABLISHMENT-OFFLOAD-LEG4-RELEASE-20261230",
+      "session_worker_id": "MUSE:SKAP-VAULT-ESTABLISHMENT:20261230",
+      "task_id": "OFFLOAD-LEG4-SKAP-VAULT-ESTABLISHMENT-OFFLOAD-LEG4-RELEASE",
+      "originating_goal": "Offload completion program Leg 4 \u2014 F11 SKAP Vault whole-function conversion (OFFLOAD-F11-SKAP-VAULT); the SKAP vault desk chain's establishment loop, born under this leg in the DOOR__CONVERSION__08 step-4 form",
+      "repository": "StegVerse-Labs/Site",
+      "branch": "skap-vault-establishment-leg4-release",
+      "role": "IMPLEMENTATION",
+      "state": "CLAIMED_FOR_IMPLEMENTATION",
+      "normalized_work_key": "offload-leg4-skap-vault-establishment-offload-leg4-release",
+      "dependency_surface_keys": [
+        "site:skap-vault-establishment"
+      ],
+      "claimed_paths": [
+        "data/session-work-claims.d/MUSE-SKAP-VAULT-ESTABLISHMENT-OFFLOAD-LEG4-RELEASE-20261230.json",
+        "docs/SKAP_VAULT_ESTABLISHMENT_MIRROR_HANDOFF.md",
+        "skap/vault/data/export.ndjson",
+        "skap/vault/data/manifest.json",
+        "skap/vault/data/vault-state-projection.json",
+        "skap/vault/data/verifier.py",
+        "skap/vault/projection/ESTABLISHMENT__LOG.jsonl",
+        "skap/vault/projection/export.ndjson"
+      ],
+      "handoff": "docs/SKAP_VAULT_ESTABLISHMENT_MIRROR_HANDOFF.md",
+      "handoff_revision": "58619bde9d2fa4331752677662b14e91dad1c847538336073540404cfaeed6c0; standing handoff for the SKAP vault establishment surface",
+      "claim_created_at": "2026-12-30T02:01:44.387780+00:00",
+      "claim_expires_when": "Terminalize on merge of the establishment PR (the claim terminalized in its own fragment, carrying pull_request, release_commit, claim_released_at); or release by exact six-field disposition without completion claim.",
+      "expected_evidence": [
+        "skap-vault-establishment.validate green on the PR",
+        "Site Handoff Orchestrator (reconcile) and Ecosystem Heartbeat Orchestration (validate-heartbeat-contract) green on the PR, verified by check-run readback",
+        "Published chain verifier MATCH at the advanced head"
+      ],
+      "collision_boundaries": [
+        "No claim/orchestration gate relaxation",
+        "Establishment data, projections, receipts and the claim registry only; no workflow files (ST-002)",
+        "One active claim per establishment branch"
+      ],
+      "next_task_after_release": "Next act of the offload completion program, Leg 4 (F11/F12), per the census filing CENSUS__AND__PROGRAM__OFFLOAD__COMPLETION__01",
+      "credential_authority": "TV/TVC",
+      "credential_requirement": "NONE_IN_SITE_SOURCE_OR_CI",
+      "github_token_runtime_authority": "NONE",
+      "non_tv_tvc_secret_or_token_used": false,
+      "authority_effect": false,
+      "activation_effect": false
+    }
+  ]
+}
