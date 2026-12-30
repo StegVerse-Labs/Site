@@ -1,11 +1,11 @@
 {
  "built_against": {
-  "entries": 651,
-  "head": "6d0f0850996dfac6bd5bd249811ac1da875d08542fbe8f19bc75dc17a727932c"
+  "entries": 653,
+  "head": "6ff1e6480311cf0c91e83bf0eae932c124a4b95949723400a0d6c5c2724c9a00"
  },
  "form": "The SKAP vault desk's sealed store as a published projection (offload completion program Leg 4, F11): the desk's custody state \u2014 every sealed record, in sealed form only (nonce, ciphertext, tag, value hash, binding, label, state) \u2014 resolved by governed acts from this projection, verified against the published vault chain fold at every act (each record's value_sha256 stands on the chain from its deposit act). No value, no key material: the desk's master key and TVC desk key are never carried. A deposit or revocation changes the store, and the projection is re-issued in the same establishment carriage.",
  "kind": "VAULT_STATE_PROJECTION",
- "projection_sha256": "d61b46769175edecd46d5ffa63d6a7bf6ac2817c45e535f3842f6c58c551e47a",
+ "projection_sha256": "2ea4734fc8e1421eb952b0d21403ce1d3228b5843a0e3d6aaf59b2eca2d42dc2",
  "schema": "skap-vault/state-projection/v1",
  "sealed": {
   "SKAP://Muse/claude-lane-specimen-001": {
@@ -157,6 +157,16 @@
    "state": "SEALED",
    "tag": "712dca30bdd66453411ae44733e19b911f3a047811caf0129bb9252f1dd1ec16",
    "value_sha256": "5d8850a63135f91aecf808515ca8a9f07305c341c0abac654b47a777427a8cfe"
+  },
+  "SKAP://ecosystem/offload-leg4-specimen": {
+   "binding": "@specimen",
+   "ct": "SnCsJplBpPLWYFsip67JqHb/G/5S+ZXV0NV+3/0gi+8xfr0Y3MShR7vkWE0F",
+   "kv_id": "ecosystem",
+   "label": "offload-leg4-specimen",
+   "nonce": "gWZ990NIqc8MVfEo3NGn2Q==",
+   "state": "SEALED",
+   "tag": "8094c98fa84b3177789bd1cc00d7e15f1b480285a45e9919c3dacbe32881d05a",
+   "value_sha256": "689062b6ea66bb4adf4d0055d590d6a176a9fecc8e3b7a6145529c6e0fb83ff9"
   },
   "SKAP://ecosystem/openai-api-key": {
    "binding": "@ecosystem",
