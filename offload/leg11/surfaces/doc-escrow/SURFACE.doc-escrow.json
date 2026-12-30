@@ -1,0 +1,558 @@
+{
+ "surface": "doc-escrow",
+ "cluster": "B5",
+ "units": [
+  "doc-escrow"
+ ],
+ "port": 8807,
+ "workspace_tree": "doc-escrow",
+ "package": "offload/leg11/surfaces/doc-escrow",
+ "disposition": "REPO_FORM",
+ "consumer": "recon-intake and legal-briefs: the escrow-separation custody both pipelines hold document bytes in (chain, 546 entries \u2014 the most-exercised B5 member). Escrowed document bytes are NOT carried in this package; custody state transfers at window time.",
+ "state_heads": [
+  {
+   "path": "state/board_token.txt",
+   "kind": "credential_state_excluded",
+   "size": 64
+  },
+  {
+   "path": "state/chain.jsonl",
+   "kind": "chain",
+   "entries": 546,
+   "sha256": "3807338340f86d0b160cea693927d82023c906066d3b38209a59aeb28ad3a52f",
+   "last_entry_hash": "9775be6400ca4d6e8ba112bfa40e4739195a2e73ea9b308f3804313e2643bf39"
+  },
+  {
+   "path": "state/meta/ESC-0177A0267BB5.json",
+   "kind": "state_json",
+   "size": 306,
+   "sha256": "ba84f81f9844a176cda28129fc3da791b7f4edc96a169e559cb6f600c963768b"
+  },
+  {
+   "path": "state/meta/ESC-01B9243AF906.json",
+   "kind": "state_json",
+   "size": 1200,
+   "sha256": "36b6d741eb7eb49481c6245b60fa94535b2f2a2717db3b18bbdc02f1df05b184"
+  },
+  {
+   "path": "state/meta/ESC-021F8FFAC9F9.json",
+   "kind": "state_json",
+   "size": 276,
+   "sha256": "055f1cf4384261de42944254810c6dd3c6600af4c1163a01cf3a146563f186a1"
+  },
+  {
+   "path": "state/meta/ESC-05EFED15045F.json",
+   "kind": "state_json",
+   "size": 1099,
+   "sha256": "7a00e0fe152841268eea3f7fdbb0194bcd337f12954647cb9b7d34cf79847335"
+  },
+  {
+   "path": "state/meta/ESC-06298432E806-2.json",
+   "kind": "state_json",
+   "size": 279,
+   "sha256": "9f76c8b21c48164600667964a262c11f310098bb21b4dbe807dc05764bab8c4c"
+  },
+  {
+   "path": "state/meta/ESC-06298432E806.json",
+   "kind": "state_json",
+   "size": 283,
+   "sha256": "8dd8507bc398823b170d7cbc72b98e0a45e38110e681afb9e528681b5efeea49"
+  },
+  {
+   "path": "state/meta/ESC-07B4B9E33CCA.json",
+   "kind": "state_json",
+   "size": 1091,
+   "sha256": "b776a922f689645f6c7212edfe4277063b6ca541e9c447f12152302f0dd3a6d3"
+  },
+  {
+   "path": "state/meta/ESC-08A6D22603CE-2.json",
+   "kind": "state_json",
+   "size": 272,
+   "sha256": "7a53b639954dc6835e637ab43dd836112ee2c66eacbe965f6303dce9416036b0"
+  },
+  {
+   "path": "state/meta/ESC-08A6D22603CE.json",
+   "kind": "state_json",
+   "size": 276,
+   "sha256": "e7bdc67ecf46f6ee096c71f4f481f681f06075d5f935ffa8adad418baf9c3516"
+  },
+  {
+   "path": "state/meta/ESC-0D014B386761.json",
+   "kind": "state_json",
+   "size": 1095,
+   "sha256": "27dc90cc296677675e6115dc452613204b388b91a1186980f490ab76a088b79d"
+  },
+  {
+   "path": "state/meta/ESC-0F1A3A2D0474.json",
+   "kind": "state_json",
+   "size": 284,
+   "sha256": "4d1bc439ec005433cd98404a8c47f44000b87c81f6218927887d9131fdb4086a"
+  },
+  {
+   "path": "state/meta/ESC-0F62A89F2B4C.json",
+   "kind": "state_json",
+   "size": 1095,
+   "sha256": "2815e540ce16ddd535445b6a9d407fbcfc94a9afada589af4bc1400d6d2e4880"
+  },
+  {
+   "path": "state/meta/ESC-100BD428525B.json",
+   "kind": "state_json",
+   "size": 1094,
+   "sha256": "36a25bcb13065e378128d443cae01f862efd1eb56d35e05bc42622a7bd635e87"
+  },
+  {
+   "path": "state/meta/ESC-1619C26424C5.json",
+   "kind": "state_json",
+   "size": 288,
+   "sha256": "64adcc773eee0f0b0b185bf747464b87fa4695128a57b762521283396af106ca"
+  },
+  {
+   "path": "state/meta/ESC-1767B68A8901.json",
+   "kind": "state_json",
+   "size": 1088,
+   "sha256": "48d76aa6e5b2900988590700b1fba3478b1c5619de68f11e1fff05adc703f2c3"
+  },
+  {
+   "path": "state/meta/ESC-1820FF66B8E8.json",
+   "kind": "state_json",
+   "size": 288,
+   "sha256": "cb1eb1a560db047d9066c8c815cdcafc998041c556f6feb7725fa2beada24448"
+  },
+  {
+   "path": "state/meta/ESC-18A46F0FB59D.json",
+   "kind": "state_json",
+   "size": 296,
+   "sha256": "cd44fd989148ecbd20f4ab90314ccdb314c1e2bb7b7aa7021a00ae0595fa1e3c"
+  },
+  {
+   "path": "state/meta/ESC-194A9F9156B9.json",
+   "kind": "state_json",
+   "size": 289,
+   "sha256": "b2ef025f02864b10068f0cc6e5a266d3100ac839549074dba011440c52fa58cf"
+  },
+  {
+   "path": "state/meta/ESC-1CA41DA690A0.json",
+   "kind": "state_json",
+   "size": 290,
+   "sha256": "846583dc75f3cc1af2c518cfab9832d60b63ac37f56ded9218d790e4c3164ea4"
+  },
+  {
+   "path": "state/meta/ESC-20BF55ADE26E.json",
+   "kind": "state_json",
+   "size": 428,
+   "sha256": "dfd8d2a5653170b7c7fc5dbb532c97d8429887799cafab3502026322c1efb55d"
+  },
+  {
+   "path": "state/meta/ESC-20FAA21A258B.json",
+   "kind": "state_json",
+   "size": 1091,
+   "sha256": "c9fb03a0b91a290965e3b47db7b08b0dd35ea919544d405c77ea7a8934a3115f"
+  },
+  {
+   "path": "state/meta/ESC-2DE55F6A839A.json",
+   "kind": "state_json",
+   "size": 294,
+   "sha256": "21a5604cdbfaa35f8377320728a671519a02fe26513fe9f072e0f921f89f89e9"
+  },
+  {
+   "path": "state/meta/ESC-3092A5F0DBA0-2.json",
+   "kind": "state_json",
+   "size": 274,
+   "sha256": "af5899b073ebccbded33d0a6d045b29e80857e47faa80dba0c00098718a95ddf"
+  },
+  {
+   "path": "state/meta/ESC-3092A5F0DBA0.json",
+   "kind": "state_json",
+   "size": 270,
+   "sha256": "ac707d35e84a558327e2628c3d847db063c88cdc795fc8c0385846619a1a5b37"
+  },
+  {
+   "path": "state/meta/ESC-36C975124657.json",
+   "kind": "state_json",
+   "size": 291,
+   "sha256": "81ebaa38479854819424911212a73599c1975e5a301504f4aaae5b3515b5c427"
+  },
+  {
+   "path": "state/meta/ESC-381BFDEE0502.json",
+   "kind": "state_json",
+   "size": 1217,
+   "sha256": "e9d2f76ebba6646a3b9b56496421edaf0542470bdb54dccffcd451d389977f21"
+  },
+  {
+   "path": "state/meta/ESC-3C7463B2E69E.json",
+   "kind": "state_json",
+   "size": 289,
+   "sha256": "e9dc51fd14c616a45ef82d0220f965f8abc2b3a5d9d810d6fb1e75b61a75281c"
+  },
+  {
+   "path": "state/meta/ESC-3E807729DB6C.json",
+   "kind": "state_json",
+   "size": 289,
+   "sha256": "03d648ca766655a970dec3afba875f0afc1aa554ff8726dacb6b8432a958cec9"
+  },
+  {
+   "path": "state/meta/ESC-435A6983DE78-2.json",
+   "kind": "state_json",
+   "size": 721,
+   "sha256": "7c4faeff5fb4ba01a6664ad88b8824f0176ab080df42f093e5d3b80249b07389"
+  },
+  {
+   "path": "state/meta/ESC-435A6983DE78.json",
+   "kind": "state_json",
+   "size": 375,
+   "sha256": "7751b83a822ae0f12019f2a1ec52ee32de0293a7f9a7d6bbff813afc0b5edd6e"
+  },
+  {
+   "path": "state/meta/ESC-48468721EC15.json",
+   "kind": "state_json",
+   "size": 289,
+   "sha256": "d97502fb4d32eb2c7c3a11ec14eba75db44302f60e715447836bcf836590db8e"
+  },
+  {
+   "path": "state/meta/ESC-4A14A1A6D49D.json",
+   "kind": "state_json",
+   "size": 289,
+   "sha256": "a8e3060f14bd31678272c354808694df76c1acbe7086619b99d234947c959026"
+  },
+  {
+   "path": "state/meta/ESC-4D190A2664C9.json",
+   "kind": "state_json",
+   "size": 280,
+   "sha256": "c95086a02e28720698c1883ee00bb45106e90538a7a003db3e45012b99369f07"
+  },
+  {
+   "path": "state/meta/ESC-4FB10CF66F16.json",
+   "kind": "state_json",
+   "size": 1187,
+   "sha256": "6c4711c5c96692b2b773ed58e14053e2319269a4318b6663baea01230966a9b6"
+  },
+  {
+   "path": "state/meta/ESC-559D2FB47354.json",
+   "kind": "state_json",
+   "size": 297,
+   "sha256": "ba721c1554e1d5562f8944a5752b0684544e7f2f72d1448c33f6909907b16733"
+  },
+  {
+   "path": "state/meta/ESC-55DF18D06287.json",
+   "kind": "state_json",
+   "size": 279,
+   "sha256": "f0fe9f30f57a71429ffdbb4c0fdab70dd1b2dbbb254f70b253d9016ab3fed9e8"
+  },
+  {
+   "path": "state/meta/ESC-5C4BB12285FD.json",
+   "kind": "state_json",
+   "size": 290,
+   "sha256": "27cd51402314f84c28bc6a16b907cc3b33276dd9d42728500805bad81646450a"
+  },
+  {
+   "path": "state/meta/ESC-5D32BCEEF400-2.json",
+   "kind": "state_json",
+   "size": 794,
+   "sha256": "1a338b293ec0b4b29f8bd3677d0c327129ddc64cf3b34c76eb4975531ff5615f"
+  },
+  {
+   "path": "state/meta/ESC-5D32BCEEF400.json",
+   "kind": "state_json",
+   "size": 719,
+   "sha256": "f1c5074bfd06ed0f8146a473cdddd787134ac318bc4c5d8c6f828dd39485c557"
+  },
+  {
+   "path": "state/meta/ESC-5E0337424465.json",
+   "kind": "state_json",
+   "size": 292,
+   "sha256": "ae8ac49e9fe6abf11473c743e13c1119f4e457979997f9a5b4e4bd2388e81bb8"
+  },
+  {
+   "path": "state/meta/ESC-632D008EF8AD.json",
+   "kind": "state_json",
+   "size": 286,
+   "sha256": "a460958d30d1c9c8997491f4bfe7c38eeaad152fa4eeb05cd18aaceccf5eea66"
+  },
+  {
+   "path": "state/meta/ESC-63EE38D83E33.json",
+   "kind": "state_json",
+   "size": 1089,
+   "sha256": "ae5d2d15473c958b24d59756533c06e18d39d44ae83410c7426ea3b4a56e5eca"
+  },
+  {
+   "path": "state/meta/ESC-6631D8782FCB.json",
+   "kind": "state_json",
+   "size": 300,
+   "sha256": "e885dd54101a5a12d29f943a1c191e7d834bddad494ee862df5928c6353e4dc3"
+  },
+  {
+   "path": "state/meta/ESC-6A79930E5B55.json",
+   "kind": "state_json",
+   "size": 288,
+   "sha256": "fcb607fd9ac1ad04d118a3faddd917d6559cb0cbfd282069d5eca50b589cdd7e"
+  },
+  {
+   "path": "state/meta/ESC-6B5CB8AFEA69.json",
+   "kind": "state_json",
+   "size": 319,
+   "sha256": "a0274de145dcc15ad7c9f53ad071e2806e9f128c2d878218e92608e95b1d2934"
+  },
+  {
+   "path": "state/meta/ESC-6EE944B4CF55.json",
+   "kind": "state_json",
+   "size": 270,
+   "sha256": "789ba65f94e00f597a6f2e879d957fd642b4e135c319c757e7c5d6ce023af926"
+  },
+  {
+   "path": "state/meta/ESC-6F0F717F110F.json",
+   "kind": "state_json",
+   "size": 285,
+   "sha256": "283a1f274a2112754b7c4bb877732f056e56a64fd40096d51a116ea2aea64502"
+  },
+  {
+   "path": "state/meta/ESC-6F32860910CA-2.json",
+   "kind": "state_json",
+   "size": 271,
+   "sha256": "9e779859076d8945b09c74506101fd79c09d386c635ffb7accb93ce5357da807"
+  },
+  {
+   "path": "state/meta/ESC-6F32860910CA.json",
+   "kind": "state_json",
+   "size": 267,
+   "sha256": "65b157619f24b32263209002ac3f4fe6d196675d37a012257dcbc87eccef0690"
+  },
+  {
+   "path": "state/meta/ESC-741593AB7234.json",
+   "kind": "state_json",
+   "size": 286,
+   "sha256": "ed9a5265b5927f9549186aa2b18a86ee846d26357e6df21652a936801a5bdd5e"
+  },
+  {
+   "path": "state/meta/ESC-77A761016178.json",
+   "kind": "state_json",
+   "size": 289,
+   "sha256": "6e0430399c7f226988b2be7c93361ecdf8d60ff952b3fc43adc2b533264cc495"
+  },
+  {
+   "path": "state/meta/ESC-8187135FAEAD-2.json",
+   "kind": "state_json",
+   "size": 275,
+   "sha256": "8e0d09942a0bacbd14dc400e8214337f7a0d4cd2fc0d7294851d2de50d39b711"
+  },
+  {
+   "path": "state/meta/ESC-8187135FAEAD.json",
+   "kind": "state_json",
+   "size": 271,
+   "sha256": "16570baa9c8ea7f170b39a8849617fe711cc74f7598cdb6a41967b4f022ca89c"
+  },
+  {
+   "path": "state/meta/ESC-8579BC23103D.json",
+   "kind": "state_json",
+   "size": 355,
+   "sha256": "1197519e0ffb7b9c748054022bef1aabf6bea4c19653ba3f2fca695158d0aa2a"
+  },
+  {
+   "path": "state/meta/ESC-8BF306068229.json",
+   "kind": "state_json",
+   "size": 533,
+   "sha256": "861e586954764084770e3e6b2b7d111f8f15f253d82fc495a188b8f2621b0fac"
+  },
+  {
+   "path": "state/meta/ESC-8F4F34D3F5A9.json",
+   "kind": "state_json",
+   "size": 777,
+   "sha256": "01a256efedf4a43013ca75364004d23a331e98bab9da61228d94df112cd5fe6b"
+  },
+  {
+   "path": "state/meta/ESC-957A5EEA5C19.json",
+   "kind": "state_json",
+   "size": 283,
+   "sha256": "dbce801bf28b4e4e66644dba00024eaf0b6fc4a0a20a9a9dbc2b3d34671f9317"
+  },
+  {
+   "path": "state/meta/ESC-95A62887DA1C.json",
+   "kind": "state_json",
+   "size": 374,
+   "sha256": "6d32480bde372bf3068be6dafb3644d100efd9ce09f9c60df810f685e800e297"
+  },
+  {
+   "path": "state/meta/ESC-95FA75814DD4.json",
+   "kind": "state_json",
+   "size": 282,
+   "sha256": "77703d8e6a1386ad1a4f36171de17ebd55152a7f5e7638eae262b7fb74ef5a7f"
+  },
+  {
+   "path": "state/meta/ESC-A24CF280242E.json",
+   "kind": "state_json",
+   "size": 340,
+   "sha256": "2586ffb120193378daf73a90ae8c64e25d85f179dd6e5ce2f183a87712c73108"
+  },
+  {
+   "path": "state/meta/ESC-A7CD62B5948D-2.json",
+   "kind": "state_json",
+   "size": 265,
+   "sha256": "efd1dbd081bc28d06aaa0f81c14c194eb16bb2292e768c061f1ef10c07305620"
+  },
+  {
+   "path": "state/meta/ESC-A7CD62B5948D.json",
+   "kind": "state_json",
+   "size": 269,
+   "sha256": "76566d1f52ef8d73f6a1d698c0db4475842599b50d9ac18a894305005d352088"
+  },
+  {
+   "path": "state/meta/ESC-A7F607F2EB9C.json",
+   "kind": "state_json",
+   "size": 285,
+   "sha256": "99cebc9727fc1b1e80734cd6334eb7c0c23b07b15304dc7226abedc912b4d091"
+  },
+  {
+   "path": "state/meta/ESC-AFAB10BEDB64.json",
+   "kind": "state_json",
+   "size": 291,
+   "sha256": "b6f784674d51a0d9465632c88f0316d4b3f529dd2b6725844d53d0449cc45603"
+  },
+  {
+   "path": "state/meta/ESC-B0157895C31E.json",
+   "kind": "state_json",
+   "size": 311,
+   "sha256": "a912f4b817c4546b52bf93687e668e46e692ec442e17265f197bb3180ef0b6a1"
+  },
+  {
+   "path": "state/meta/ESC-B0BED68BBDE5.json",
+   "kind": "state_json",
+   "size": 294,
+   "sha256": "bf6eb1d33a1dc0e5f7ab0b3220fc218bf469a6967724d988bdc25daa779ff6f2"
+  },
+  {
+   "path": "state/meta/ESC-BB2196423BD6.json",
+   "kind": "state_json",
+   "size": 295,
+   "sha256": "4e8745801d7b72bb5746d2914834b561f16eb01bbbfbbce6aab06c4b7cba99f5"
+  },
+  {
+   "path": "state/meta/ESC-C27F13B1EFA0.json",
+   "kind": "state_json",
+   "size": 1101,
+   "sha256": "b59c3be6940e4dcab5ba8f748c8693d8fe9b8291aea1004102b506683728c9f4"
+  },
+  {
+   "path": "state/meta/ESC-C4673A9E25FB.json",
+   "kind": "state_json",
+   "size": 300,
+   "sha256": "12c3fbb0ffb651aafa5405e8f3b29d053a57ce3c14b0d3b313260c9852b17ff6"
+  },
+  {
+   "path": "state/meta/ESC-D053FA3CD261.json",
+   "kind": "state_json",
+   "size": 297,
+   "sha256": "fcd2e3f1aca0ebbf9159cfce7d7a04e4d821a96ae8b901b1be517dd9ffbbd4a3"
+  },
+  {
+   "path": "state/meta/ESC-D393D940AA14.json",
+   "kind": "state_json",
+   "size": 289,
+   "sha256": "12e2dd86b9409971656ef216d864b43c5313a662396f144c7bd90756d1b10752"
+  },
+  {
+   "path": "state/meta/ESC-D4F02EAAFD1A-2.json",
+   "kind": "state_json",
+   "size": 277,
+   "sha256": "5b4d8b8ca282e8dd5b962f0ac9e89dd32afd6b277f7a088a135dc61ebc6b1b01"
+  },
+  {
+   "path": "state/meta/ESC-D4F02EAAFD1A.json",
+   "kind": "state_json",
+   "size": 273,
+   "sha256": "f728a7005c9090a1589ea1baa5e22773adc6802e433728195440f988679167b8"
+  },
+  {
+   "path": "state/meta/ESC-D962926A4BD1.json",
+   "kind": "state_json",
+   "size": 375,
+   "sha256": "5fa457a61eb5ccb52b53d49a5806555711a18215918cce9f3cdc5ac41534ff6a"
+  },
+  {
+   "path": "state/meta/ESC-DD4C8B1D7FC1.json",
+   "kind": "state_json",
+   "size": 1189,
+   "sha256": "62e84278efda4a5eccdaa0a221626be8efb62d0d370e84b9dfe2d9e946459860"
+  },
+  {
+   "path": "state/meta/ESC-DEB2B95EE94C.json",
+   "kind": "state_json",
+   "size": 1096,
+   "sha256": "9b1332bb930e95956a9a9a848ea397cd61615715e591bcb1399b0d9a779b71cc"
+  },
+  {
+   "path": "state/meta/ESC-E548454DDD10.json",
+   "kind": "state_json",
+   "size": 1095,
+   "sha256": "5732105be595e0d1327efb66fd4c0406fd55e600070a4f677bb6e9d7c7b68ebb"
+  },
+  {
+   "path": "state/meta/ESC-EB3E870A1E21.json",
+   "kind": "state_json",
+   "size": 296,
+   "sha256": "f45e5edce760ff74320ff6b62d0efe9969e695e872ded31694aa43463c165f6a"
+  },
+  {
+   "path": "state/meta/ESC-F503A39335CC.json",
+   "kind": "state_json",
+   "size": 284,
+   "sha256": "42b25e39fb85f02e77ddba88a318289ca0b07ed128a5b8eea734d2f40591a09b"
+  },
+  {
+   "path": "state/meta/ESC-F8FD3085FDC8.json",
+   "kind": "state_json",
+   "size": 291,
+   "sha256": "f3e558e14834d47f778e80333a02bb2b7b697a203359739bcaddcfe737124a4d"
+  },
+  {
+   "path": "state/meta/ESC-FA6A52EA8382.json",
+   "kind": "state_json",
+   "size": 1088,
+   "sha256": "03f6253127a65921f9274a7efedd4abc19ed20648df95cc971de8b467b18558e"
+  },
+  {
+   "path": "state/meta/ESC-FABC0531A189.json",
+   "kind": "state_json",
+   "size": 298,
+   "sha256": "21d774bc1ba42df2bbd08e8babea5f27633d3643406984734058f2f80092af7f"
+  }
+ ],
+ "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop doc-escrow on this VM, unit files moved aside and masked, port 8807 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: a deposit/read-under-grant round trip completes on the repo install against window-transferred custody state; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for doc-escrow.",
+ "notes": "Escrowed document bytes are custody state, never source: not carried. The window transfers custody state from the recorded head.",
+ "package_manifest": [
+  {
+   "path": "README.md",
+   "size": 1625,
+   "sha256": "3753b0e11a99511b67695efaa18055d6d3c18548026d8a1b4de9f2c7ea4548e3"
+  },
+  {
+   "path": "booklet_template.py",
+   "size": 10246,
+   "sha256": "b4a154762bbaf19a9bc7ad1e391f4f14b0af4174da016dc4c769e4b85b997377"
+  },
+  {
+   "path": "chain.py",
+   "size": 4512,
+   "sha256": "fe45c65e13a1337490f60db26870c5020da980e1f371490634d0fb18ca59bffb"
+  },
+  {
+   "path": "doc_escrow_service.py",
+   "size": 69219,
+   "sha256": "e6629f89ed9e74a35c657faa4342c57ddc287c548076805bc1e00465f0df2a96"
+  },
+  {
+   "path": "install.sh",
+   "size": 736,
+   "sha256": "e433c45664b4c47a79365c8b64d0f882129f551da02e24c0761b8f6cdb320b8f"
+  },
+  {
+   "path": "segment_close.py",
+   "size": 1545,
+   "sha256": "aa18d99599c6206e4b07e6a52b1a51fe9fd8879c18f20dc077d6403f4f71a314"
+  },
+  {
+   "path": "test_kv_release.py",
+   "size": 4298,
+   "sha256": "801f03abd228dcee2efed9d5621a66502d7479954e8fdc0393df0a4173c95d01"
+  }
+ ],
+ "install_contract": "install.sh in this package installs src/ at $LEG11_WORKSPACE/doc-escrow (default ~/workspace/doc-escrow) and renders the systemd templates; state is seeded separately from the recorded state_heads."
+}

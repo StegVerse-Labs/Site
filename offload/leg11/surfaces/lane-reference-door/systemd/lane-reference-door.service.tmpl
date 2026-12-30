@@ -1,0 +1,8 @@
+[Unit]
+Description=Lane Reference Door -- local open-weight model (Qwen2.5-Omni-3B at the StegVerse AI seat) as reference and agent for the lanes, receipted to its own ledger (port 8832). DEMAND-INSTANTIATED: started by lane-reference-door.socket when an act arrives; dismisses itself after an idle interval. State (the reference ledger) lives on disk under ~/workspace/lane-reference/; dismissal loses nothing.
+Requires=lane-reference-door.socket
+After=lane-reference-door.socket
+
+[Service]
+ExecStart=/usr/bin/python3 __LEG11_WORKSPACE__/lane-reference/reference_door.py
+WorkingDirectory=__LEG11_WORKSPACE__/lane-reference

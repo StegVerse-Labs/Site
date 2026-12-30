@@ -1,0 +1,61 @@
+{
+ "surface": "kv-interface",
+ "cluster": "B6",
+ "units": [
+  "kv-interface"
+ ],
+ "port": 8825,
+ "workspace_tree": "kv-interface-service",
+ "package": "offload/leg11/surfaces/kv-interface",
+ "disposition": "REPO_FORM",
+ "consumer": "Members at the GEN 17 one-card KV entry (fleet manifest: the mykv entry face, :8825). The runner is carried; the capability bytes are the SDK's (stegverse.kv_interface in the SDK staging tree) and are named in SURFACE.json as the install path's external input \u2014 the capability's home is the SDK, not this package.",
+ "state_heads": [
+  {
+   "path": "state/interface_chain.jsonl",
+   "kind": "chain",
+   "entries": 2,
+   "sha256": "6b11128db6ecb974b81476c02c1bb61158d75bed61e2608cfd1721460564209f",
+   "last_entry_hash": "037ac4563fffb3bec53c3d4151c8f637368e5e652320256ffdcdf808549ba48c"
+  },
+  {
+   "path": "state/workspace/config.json",
+   "kind": "state_json",
+   "size": 21,
+   "sha256": "07c377a30034a04112735a3596a757884592c5c46f45c2b8015153ae84bf44f0"
+  },
+  {
+   "path": "state/members/MyKV-DEMO/kv_assistant_chain.jsonl",
+   "kind": "chain",
+   "entries": 8,
+   "sha256": "0f2cabb1a4829af5562d07da010a35d78bcbd9c4b02b84444bc0f73479ec5ac9",
+   "last_entry_hash": "2750862b0a0037285aa2f7442b599726de1a6b502f0cb2538a84fb144aed01ac"
+  },
+  {
+   "path": "state/members/MyKV-DEMO/resident.json",
+   "kind": "state_json",
+   "size": 130,
+   "sha256": "17957d8ccce318878b3be9854c872da15c64302253f175091393b30a9d8d19f7"
+  },
+  {
+   "path": "state/members/MyKV-DEMO/standing.json",
+   "kind": "state_json",
+   "size": 447,
+   "sha256": "e96234a75ebbb60b9c64797a46df0ed85b44dff3971c3f2c519945a770b1d3b7"
+  }
+ ],
+ "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop kv-interface on this VM, unit files moved aside and masked, port 8825 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: one-card KV entry answers from the off-VM install with the SDK capability supplied at install; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for kv-interface.",
+ "notes": "External input at install: the SDK capability bytes (stegverse.kv_interface). The 570-byte runner in this package only stands the surface.",
+ "package_manifest": [
+  {
+   "path": "install.sh",
+   "size": 636,
+   "sha256": "ff1ab0bd01c6ba48846fcbfb47271f893629c581c52f761988cb26b3c789c275"
+  },
+  {
+   "path": "run.py",
+   "size": 570,
+   "sha256": "e623db09053c4d4fdd95d71283c595c2f78ea5fdab4c5a312a7924be5947b874"
+  }
+ ],
+ "install_contract": "install.sh in this package installs src/ at $LEG11_WORKSPACE/kv-interface-service (default ~/workspace/kv-interface-service) and renders the systemd templates; state is seeded separately from the recorded state_heads."
+}

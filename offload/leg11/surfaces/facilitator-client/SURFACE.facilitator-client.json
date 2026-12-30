@@ -1,0 +1,50 @@
+{
+ "surface": "facilitator-client",
+ "cluster": "B5",
+ "units": [
+  "facilitator-client"
+ ],
+ "port": null,
+ "workspace_tree": "facilitator-client",
+ "package": "offload/leg11/surfaces/facilitator-client",
+ "disposition": "REPO_FORM",
+ "consumer": "The x402-gated surfaces: the governed route to Coinbase's CDP x402 facilitator (verify/settle) that suite-intake's order route rides (facil_chain, 42 entries). Holds no credential \u2014 the CDP key is released from SKAP at the moment of each call.",
+ "state_heads": [
+  {
+   "path": "state/facil_chain.jsonl",
+   "kind": "chain",
+   "entries": 42,
+   "sha256": "ac86b7fde53d04c0d39b3fd43b00a37840652a03c86b303634553c03effb3528",
+   "last_entry_hash": "8fbf324e09a964efc47839e1f6c942be2315555de34f1d802dec31f3561ce016"
+  },
+  {
+   "path": "state/skap_component_token.txt",
+   "kind": "credential_state_excluded",
+   "size": 33
+  }
+ ],
+ "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop facilitator-client on this VM, unit files moved aside and masked, port None refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: a /supported + /verify round trip completes from the repo install under per-act SKAP release, receipts landing on its chain; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for facilitator-client.",
+ "package_manifest": [
+  {
+   "path": "chain.py",
+   "size": 1484,
+   "sha256": "06af8c815ce745680049f054762737108988fad47ec4bc511189426408322171"
+  },
+  {
+   "path": "facilitator_client.py",
+   "size": 13218,
+   "sha256": "d1a200a1b606bba7add56f78efdd78c53535edaaf0a790b41f544c83c2592280"
+  },
+  {
+   "path": "install.sh",
+   "size": 433,
+   "sha256": "8672a046e805df5d19edb155132c800ac6ffbd65ba15e8060425f9bc527d800c"
+  },
+  {
+   "path": "test_facilitator_client.py",
+   "size": 4938,
+   "sha256": "f0f06fee8f1f5237df27a66b76fe7a0746c7f908472a1acd40e961e82691063b"
+  }
+ ],
+ "install_contract": "install.sh in this package installs src/ at $LEG11_WORKSPACE/facilitator-client (default ~/workspace/facilitator-client) and renders the systemd templates; state is seeded separately from the recorded state_heads."
+}

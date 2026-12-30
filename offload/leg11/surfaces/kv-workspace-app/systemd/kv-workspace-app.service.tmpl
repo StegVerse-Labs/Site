@@ -1,0 +1,14 @@
+[Unit]
+Description=KV Workspace App (member KVs + WorkSpace coordination surface)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=__LEG11_WORKSPACE__/kv-workspace-app
+Environment=KV_WORKSPACE_APP_PORT=8826
+ExecStart=/usr/bin/python3 __LEG11_WORKSPACE__/kv-workspace-app/run.py
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

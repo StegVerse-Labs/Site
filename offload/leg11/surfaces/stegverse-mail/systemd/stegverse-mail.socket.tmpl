@@ -1,0 +1,9 @@
+[Unit]
+Description=StegVerse Mail demand socket: the standing invitation on 127.0.0.1:8805. The component itself is NOT resident; an arriving act instantiates stegverse-mail.service against the state on disk, and the instance dismisses itself when the acts stop.
+
+[Socket]
+ListenStream=127.0.0.1:8805
+Service=stegverse-mail.service
+
+[Install]
+WantedBy=sockets.target

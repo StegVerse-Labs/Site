@@ -1,0 +1,42 @@
+{
+ "surface": "workspace-app",
+ "cluster": "B6",
+ "units": [
+  "workspace-app"
+ ],
+ "port": 8827,
+ "workspace_tree": "workspace-app",
+ "package": "offload/leg11/surfaces/workspace-app",
+ "disposition": "REPO_FORM",
+ "consumer": "Workspace members: the WorkSpace app face over the GEN 16/17 capability (:8827) \u2014 one system with kv-workspace-app and kv-interface. Convergence note: the app-repo carriage of these faces is also Leg 9's scope (StegVerse-Labs/kv-workspace-app #21 / PR #22); this package is the source carriage of record, and the coordinator sequences the two into one serving form at the window.",
+ "state_heads": [],
+ "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop workspace-app on this VM, unit files moved aside and masked, port 8827 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: the WorkSpace face answers from the converged off-VM form with this VM down; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for workspace-app.",
+ "package_manifest": [
+  {
+   "path": "app.html",
+   "size": 8551,
+   "sha256": "4160cfc1ade0b86d4b533fb33603405181489b4e8ea1e7d3443441962bfec742"
+  },
+  {
+   "path": "install.sh",
+   "size": 328,
+   "sha256": "7747414c9a9faf01cae99bc9f553cf8751f64595a592ddac48727925e0ec4c35"
+  },
+  {
+   "path": "manifest.webmanifest",
+   "size": 662,
+   "sha256": "16dd6b919ab33884bc04a83b72a8f044b23ddd03dea44e8db2dd0fc285bdae6e"
+  },
+  {
+   "path": "run.py",
+   "size": 7652,
+   "sha256": "c2f7aba5b5119f4866e9a14847d1a04f8e5fbc41bbe499a68b03d5daf7ae8480"
+  },
+  {
+   "path": "sw.js",
+   "size": 1444,
+   "sha256": "a7dab0e87c7b00425e9ba51be6167f642b460d6564197366b5747cc6f1ae7c34"
+  }
+ ],
+ "install_contract": "install.sh in this package installs src/ at $LEG11_WORKSPACE/workspace-app (default ~/workspace/workspace-app) and renders the systemd templates; state is seeded separately from the recorded state_heads."
+}

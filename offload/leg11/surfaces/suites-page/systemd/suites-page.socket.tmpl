@@ -1,0 +1,9 @@
+[Unit]
+Description=Suites on-ramp demand socket: the standing invitation on 127.0.0.1:8804. The component itself is NOT resident; an arriving act instantiates suites-page.service against the state directory, and the instance dismisses itself when the acts stop. State recognition lives in the state directory's records (intakes, runs, chain), never in this socket's liveness (observation only).
+
+[Socket]
+ListenStream=127.0.0.1:8804
+Service=suites-page.service
+
+[Install]
+WantedBy=sockets.target

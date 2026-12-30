@@ -1,0 +1,92 @@
+{
+ "classes": {
+  "certified": {
+   "base_cents": 1100,
+   "extra_page_cents": 25,
+   "included_pages": 5,
+   "label": "USPS Certified Mail with tracking number",
+   "return_receipt": false,
+   "tracking": true
+  },
+  "certified_rr": {
+   "base_cents": 1400,
+   "extra_page_cents": 25,
+   "included_pages": 5,
+   "label": "USPS Certified Mail with tracking + signed return receipt",
+   "return_receipt": true,
+   "tracking": true
+  },
+  "flat_tracked": {
+   "base_cents": 1500,
+   "extra_page_cents": 50,
+   "included_pages": 20,
+   "label": "Flat & tracked -- rigid mailer, never folded, free tracking number",
+   "return_receipt": false,
+   "tracking": true
+  },
+  "letter": {
+   "base_cents": 300,
+   "extra_page_cents": 25,
+   "included_pages": 5,
+   "label": "Letter -- USPS First-Class, standard envelope",
+   "return_receipt": false,
+   "tracking": false
+  }
+ },
+ "document_cap_bytes": 7500000,
+ "document_handling": "Your document is used only to print and mail your order. It is never sold, never used for ads, never used to train AI. The file is deleted when the order reaches its terminal state; its SHA-256 remains in the receipt pair as evidence of what was mailed.",
+ "fulfillment": "The job is routed electronically to a print/induction point local or regional to the recipient ZIP. The mailed transition receipt records the induction facility and the actual USPS postage class purchased -- a speed tier exists on the label or the record shows it was not bought.",
+ "hard_page_cap": 100,
+ "method": "State-transition receipt pairs (predecessor-linked, replay-verifiable against the published terminal anchor). Disposition resolves before settlement on every rail.",
+ "name": "Mailed -- a StegVerse service",
+ "promise": "Evidence/proof in receipted interactions. Every order crossing issues a matched receipt pair -- one half held by the customer, one by StegVerse -- before any settlement. A refusal settles nothing, and the pair proves it. Nothing about outcomes, revenue, or adoption is promised.",
+ "rails": {
+  "card": {
+   "currency": "USD",
+   "label": "Card via Stripe (StegVerse.org)",
+   "settlement": "Disposition first; capture only on ALLOW. A NON-ALLOW order is never presented to the card networks.",
+   "network_cost": "No network fee. Card processing is the service's cost, included in the price."
+  },
+  "usdc": {
+   "currency": "USDC",
+   "label": "USDC on Base",
+   "network": "eip155:8453",
+   "pay_to": "0x7721aB66161e60fCcA59CCe2A86817cbdd9b16Be",
+   "settlement": "Priced at par (1 USDC = 1 USD of postage & print). The payment is itself a receipted crossing.",
+   "network_cost": "Your wallet pays the Base network fee -- under one cent in ordinary conditions. The service's price does not include it."
+  },
+  "usdt": {
+   "currency": "USDT",
+   "label": "USDT on Tron",
+   "network": "tron",
+   "pay_to": "TAfcR4NLCgBFWUC4AjY4kEZShWJWRrmPWv",
+   "settlement": "Priced at par (1 USDT = 1 USD of postage & print). The payment is itself a receipted crossing.",
+   "network_cost": "Your wallet pays the Tron network fee. With no staked or rented energy, a USDT transfer burns about 6.4 TRX (about $2.00) to a wallet that already holds USDT and about 13 TRX (about $4.05) to one that never has (Tron chain parameters, November 2026); with staked or rented energy there is no burn. The service's price does not include it. For small orders, card or USDC avoids the burn -- the quote shows each rail's cost before you commit."
+  }
+ },
+ "service": "stegverse-mail",
+ "version": "OFFER__SVMAIL__01",
+ "generation": "GEN 02",
+ "quote": {
+  "endpoint": "POST /quote",
+  "binding": "The server counts the document's pages and prices it; the quote (document hash, pages, class, rail, total) is bound into the order crossing -- an order without a matching, unexpired quote is refused with failed_predicate quote_bound.",
+  "validity_seconds": 600
+ },
+ "screening": {
+  "at_order": "Acceptance of the acceptable-use rules is a predicate of every order and is recorded in the receipt pair.",
+  "at_settlement": "For USDC/USDT orders, a paying address presented at settlement is screened against the service's sanctions denylist (failed_predicate payer_sanctions_screen). Card payments are screened by Stripe."
+ },
+ "unsolicited_transfers": "A transfer sent to a published address outside an order crossing is not an order and creates no obligation; it is not refunded automatically. Contact the operator with the transaction reference.",
+ "cancellation": "POST /cancel with the order number and the document SHA-256 from the receipt pair, any time before printing/induction: a settled order goes to RETURN_PENDING and its payment is returned to its source, recorded by /return-confirm.",
+ "fulfillment_disclosure": "Mailed is in early operation: induction capacity is being brought online route by route, and an order may rest in the RECEIVED state after payment until its route is served. Cancellation with a full return to source is available throughout that state.",
+ "retention": "The document file is deleted at the order's terminal state. Names and addresses are kept in the order record as the service's business record; payment references are stored as hashes. See /terms.",
+ "terms_url": "https://mailed.stegverse.com/terms",
+ "status_url": "https://mailed.stegverse.com/status",
+ "proof": {
+  "manifest": "/chain/manifest.json",
+  "replay": "/replay",
+  "export": "/chain/export.json",
+  "verifier": "/verify.py",
+  "proof_page": "/proof"
+ }
+}

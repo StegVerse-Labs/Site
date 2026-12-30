@@ -1,0 +1,9 @@
+[Unit]
+Description=Suites specimen product demand socket: the standing invitation on 127.0.0.1:8899. The component itself is NOT resident; an arriving act instantiates suites-specimen-product.service against the state directory, and the instance dismisses itself when the acts stop.
+
+[Socket]
+ListenStream=127.0.0.1:8899
+Service=suites-specimen-product.service
+
+[Install]
+WantedBy=sockets.target

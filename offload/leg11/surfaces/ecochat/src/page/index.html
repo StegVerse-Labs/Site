@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StegVerse — Ecosystem Chat</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 0; background: #fff; color: #111; }
+  main { max-width: 720px; margin: 0 auto; padding: 24px 16px 40px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  p.sub { color: #555; margin: 0 0 20px; font-size: 14px; }
+  #log { display: flex; flex-direction: column; gap: 12px; margin-bottom: 16px; }
+  .msg { padding: 10px 12px; border-radius: 10px; font-size: 15px; line-height: 1.45; white-space: pre-wrap; }
+  .user { background: #eef2ff; align-self: flex-end; max-width: 85%; }
+  .sys { background: #f4f4f5; align-self: flex-start; max-width: 92%; }
+  .meta { font-size: 12px; color: #666; margin-top: 6px; }
+  #chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; }
+  .chip { border: 1px solid #ccc; background: #fff; border-radius: 999px; padding: 6px 12px; font-size: 13px; cursor: pointer; }
+  .chip:hover { border-color: #888; }
+  form { display: flex; gap: 8px; }
+  input[type=text] { flex: 1; padding: 10px 12px; font-size: 15px; border: 1px solid #bbb; border-radius: 10px; }
+  button.act { padding: 10px 14px; font-size: 15px; border: 1px solid #bbb; background: #111; color: #fff; border-radius: 10px; cursor: pointer; }
+  button.tool { background: #fff; color: #111; }
+</style>
+</head>
+<body>
+<main>
+  <h1>StegVerse</h1>
+  <p class="sub">Ask about the ecosystem. Every submission enters through the manifested path and is receipted.</p>
+  <div id="chips"></div>
+  <div id="log"></div>
+  <form id="f">
+    <input type="text" id="q" placeholder="Ask, or name a demo to evaluate it…" autocomplete="off">
+    <button type="button" class="act tool" id="mic" title="Voice input">🎙</button>
+    <button type="button" class="act tool" id="att" title="Attach a file">📎</button>
+    <input type="file" id="file" hidden>
+    <button type="submit" class="act">Send</button>
+  </form>
+</main>
+<script>
+const log = document.getElementById('log');
+function add(text, cls, meta) {
+  const d = document.createElement('div');
+  d.className = 'msg ' + cls;
+  d.textContent = text;
+  if (meta) { const m = document.createElement('div'); m.className = 'meta'; m.textContent = meta; d.appendChild(m); }
+  log.appendChild(d); window.scrollTo(0, document.body.scrollHeight);
+}
+async function post(path, body) {
+  const r = await fetch(path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+  return r.json();
+}
+function render(res) {
+  if (res.route === 'FACTUAL' && res.answer) {
+    add(res.answer, 'sys', 'From the record · sources: ' + (res.sources || []).join(', ') + ' · ' + res.manifest_id);
+  } else if (res.route === 'DEMO') {
+    add(res.object.name + '\n' + res.object.about, 'sys', 'Demo object · ' + res.manifest_id + ' — evaluating…');
+    evaluate(res.demo);
+  } else {
+    add((res.note || res.disposition || 'Receipted.'), 'sys', 'Route: ' + res.route + ' · ' + (res.disposition || '') + ' · ' + res.manifest_id);
+  }
+}
+async function evaluate(demo) {
+  const out = await post('/evaluate', { demo });
+  add('Evaluation: ' + out.result + ' (' + out.seconds + 's)\n' + JSON.stringify(out.checks, null, 1), 'sys', 'Demo evaluation · ' + demo);
+}
+document.getElementById('f').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const q = document.getElementById('q'); const text = q.value.trim();
+  if (!text) return;
+  add(text, 'user'); q.value = '';
+  render(await post('/intake', { type: 'text', text }));
+});
+document.getElementById('att').addEventListener('click', () => document.getElementById('file').click());
+document.getElementById('file').addEventListener('change', async (e) => {
+  const file = e.target.files[0]; if (!file) return;
+  add('📎 ' + file.name + ' (' + file.size + ' bytes)', 'user');
+  const buf = await file.arrayBuffer();
+  let bin = ''; const bytes = new Uint8Array(buf);
+  for (let i = 0; i < bytes.length; i += 8192) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 8192));
+  render(await post('/intake', { type: 'file', filename: file.name, content_b64: btoa(bin), query: document.getElementById('q').value || 'evaluate this file' }));
+});
+document.getElementById('mic').addEventListener('click', () => {
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (!SR) { add('Voice input is not available in this browser; type instead — the transcript is what enters the manifested path.', 'sys'); return; }
+  const rec = new SR(); rec.lang = 'en-US';
+  rec.onresult = async (ev) => {
+    const text = ev.results[0][0].transcript;
+    add('🎙 ' + text, 'user');
+    render(await post('/intake', { type: 'voice', text }));
+  };
+  rec.start();
+});
+fetch('/demos').then(r => r.json()).then(d => {
+  const chips = document.getElementById('chips');
+  d.demos.forEach(demo => {
+    const b = document.createElement('button'); b.className = 'chip'; b.textContent = 'Evaluate: ' + demo.name;
+    b.addEventListener('click', async () => { add('Evaluate ' + demo.name, 'user'); evaluate(demo.id); });
+    chips.appendChild(b);
+  });
+});
+</script>
+</body>
+</html>

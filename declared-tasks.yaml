@@ -10,3 +10,5 @@
 tasks:
   session-work-claims:
     command: python3 scripts/check_session_work_claims.py
+  offload-leg11-package:
+    command: python3 offload/leg11/verify_leg11.py

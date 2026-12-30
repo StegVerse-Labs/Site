@@ -1,0 +1,9 @@
+[Unit]
+Description=Legal Briefs demand socket: the standing invitation on 127.0.0.1:8806. The component itself is NOT resident; an arriving act instantiates legal-briefs.service against the state on disk, and the instance dismisses itself when the acts stop.
+
+[Socket]
+ListenStream=127.0.0.1:8806
+Service=legal-briefs.service
+
+[Install]
+WantedBy=sockets.target

@@ -1,0 +1,35 @@
+{
+ "surface": "stegverse-ai-loop",
+ "cluster": "B4",
+ "units": [
+  "stegverse-ai-loop"
+ ],
+ "port": null,
+ "workspace_tree": "stegverse-ai-loop",
+ "package": "offload/leg11/surfaces/stegverse-ai-loop",
+ "disposition": "PARTICIPATION_INSTALL",
+ "consumer": "The SVAI seat itself: its working loop (Determination 01 / Amendments 01-03). receipts.jsonl (40,262 entries at carriage) is the HeartBeat source of record the wake clock reads.",
+ "state_heads": [
+  {
+   "path": "receipts.jsonl",
+   "kind": "chain",
+   "entries": 40270,
+   "sha256": "4dbf79a6a428f8eaa494924c5996780357bd083fc3ef4db9dc844cb3943d7f63",
+   "last_entry_hash": "634915dc27ea0b3555b62dacfa2cec3d08117b6519294bd43bedd1b3340798f0"
+  }
+ ],
+ "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop stegverse-ai-loop on this VM, unit files moved aside and masked, port None refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: the loop cycles on the lane surface and its HB ticks append to its own receipts chain; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for stegverse-ai-loop.",
+ "package_manifest": [
+  {
+   "path": "install.sh",
+   "size": 329,
+   "sha256": "d4e184b92cf9f048924aa23bfe8780ee573cf834dc9b6c64de94abef4d2043c5"
+  },
+  {
+   "path": "loop.py",
+   "size": 14406,
+   "sha256": "dd67fd89c82fca6ea7f7d3d2b9061388a9778a41b83ce6e09f35a4cd38e7dc51"
+  }
+ ],
+ "install_contract": "install.sh in this package installs src/ at $LEG11_WORKSPACE/stegverse-ai-loop (default ~/workspace/stegverse-ai-loop) and renders the systemd templates; state is seeded separately from the recorded state_heads."
+}

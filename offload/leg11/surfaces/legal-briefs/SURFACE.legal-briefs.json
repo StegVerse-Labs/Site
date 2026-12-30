@@ -1,0 +1,187 @@
+{
+ "surface": "legal-briefs",
+ "cluster": "B5",
+ "units": [
+  "legal-briefs"
+ ],
+ "port": 8806,
+ "workspace_tree": "legal-briefs",
+ "package": "offload/leg11/surfaces/legal-briefs",
+ "disposition": "REPO_FORM",
+ "consumer": "Brief posters and claiming counsel: board accounts stand at ACCT-000014, chain 158 entries \u2014 the most-exercised B5 board.",
+ "state_heads": [
+  {
+   "path": "state/chain.jsonl",
+   "kind": "chain",
+   "entries": 158,
+   "sha256": "dec2093aa001a3b7280ad425271f547c6ef61dc13bca545a3d99012e826963d7",
+   "last_entry_hash": "c72907000e62b956d0b9b0008d39c9d2938a8e2ac17deaafda04c2f31ae2be05"
+  },
+  {
+   "path": "state/remittance_rates.json",
+   "kind": "state_json",
+   "size": 150,
+   "sha256": "872373f6843a92100f287df0b3db3f9fa18a3605e04c9e28db78e8d85ec62457"
+  },
+  {
+   "path": "state/briefs/LB-000005-88B2490F.json",
+   "kind": "state_json",
+   "size": 15583,
+   "sha256": "cc475f76eac518c69e7229114e69fd44b9f9bcd70333e4948800c69689fbecaa"
+  },
+  {
+   "path": "state/briefs/LB-000063-F9B9BF89.json",
+   "kind": "state_json",
+   "size": 5711,
+   "sha256": "0ad32d346490864d402c114cbab6a46ac90b3daab16a7bd7030f506e95b91581"
+  },
+  {
+   "path": "state/briefs/LB-000065-38E67B29.json",
+   "kind": "state_json",
+   "size": 5709,
+   "sha256": "1e3221d0cfb8ae0cfcbad228485885706c1d6a3bba3563c2913d401f4813465f"
+  },
+  {
+   "path": "state/briefs/LB-000067-3CC11600.json",
+   "kind": "state_json",
+   "size": 5695,
+   "sha256": "96d62941d8318d33d83ed9945150e4614a8933f0c666e69f98d72450a98091d5"
+  },
+  {
+   "path": "state/briefs/LB-000069-3425EA06.json",
+   "kind": "state_json",
+   "size": 5694,
+   "sha256": "021214a67ca5d5e52f0d20b647af0851f21d5ce5d8db98b399c6e3fda1790bbd"
+  },
+  {
+   "path": "state/briefs/LB-000071-BA09C060.json",
+   "kind": "state_json",
+   "size": 5656,
+   "sha256": "1889e29540092bdc69d17f55662128b0e17f617d9f007200fd342858f48fa826"
+  },
+  {
+   "path": "state/briefs/LB-000073-5E47055E.json",
+   "kind": "state_json",
+   "size": 5636,
+   "sha256": "063d8fa5e1659d3ad5ab448eb6686de77f314cfefe17e5cd3fa7564de3aac1f0"
+  },
+  {
+   "path": "state/lawyers/TX-SPEC-1.json",
+   "kind": "state_json",
+   "size": 366,
+   "sha256": "0e227e6b66ea175878227833f30efe4c605f7d8b4c8b1d8a5f4532f04da3cb50"
+  },
+  {
+   "path": "state/lawyers/TX-SPEC-2.json",
+   "kind": "state_json",
+   "size": 366,
+   "sha256": "11c7da811e21b2974969c2c3d976b98a347b30e7c27710876fd62c5449243150"
+  },
+  {
+   "path": "state/accounts/ACCT-000001-2086E13D.json",
+   "kind": "state_json",
+   "size": 891,
+   "sha256": "2f80d6bb8eff1c338b476a80e851b5baafb66c20dc2d5fa9ecdf93fe12aca296"
+  },
+  {
+   "path": "state/accounts/ACCT-000013-97436150.json",
+   "kind": "state_json",
+   "size": 293,
+   "sha256": "55543f22f89b37e69ad26bded6e00b3e3003c5675d028edf97ee19986214f4f9"
+  },
+  {
+   "path": "state/accounts/ACCT-000014-679D205F.json",
+   "kind": "state_json",
+   "size": 14029,
+   "sha256": "754ee0b70437b3e297450643e47639cd1373bef686dd09fdcc50bb9fe5439c00"
+  },
+  {
+   "path": "state/accounts/ACCT-000022-E8C46FA5.json",
+   "kind": "state_json",
+   "size": 828,
+   "sha256": "7e8d599aa16dfc185daf672c7eb1feb74b25de3a31e6f7ca40022aeb57348b81"
+  },
+  {
+   "path": "state/escrows/LB-000005-88B2490F.json",
+   "kind": "state_json",
+   "size": 263,
+   "sha256": "30aa2dc479a89ee0ea793920c45039b71019a35c75456b1e3e3294fdb7216951"
+  },
+  {
+   "path": "state/vendors/V-0001.json",
+   "kind": "state_json",
+   "size": 285,
+   "sha256": "741bb8e40b6c86497d02c464b990b3a7a1f5789ec666dc93066db2392b2c6f3e"
+  },
+  {
+   "path": "state/remittances/REMIT-000027-5FFE45EE.json",
+   "kind": "state_json",
+   "size": 1062,
+   "sha256": "983a48179d4af9de676767f74d5fa63682ff6d3928d631cb060b69b0d6eae6a2"
+  }
+ ],
+ "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop legal-briefs on this VM, unit files moved aside and masked, port 8806 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: the board answers from the repo install with accounts/briefs derived from the recorded chain head; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for legal-briefs.",
+ "package_manifest": [
+  {
+   "path": "CODEX__TASK__CLOUDFLARE__BINDING__LEGAL__BRIEFS__01.json",
+   "size": 4602,
+   "sha256": "de3b1c8e2316f29909c62f3a39f5b2f17807b918d90be0c006229b4653e288d8"
+  },
+  {
+   "path": "LEGAL__BRIEFS__BUILD__SPEC__01.json",
+   "size": 18460,
+   "sha256": "2c33aea6d16d7b484aa82813e51db9b3b50a69eb9669f220b22aee50c39cf7ee"
+  },
+  {
+   "path": "README.md",
+   "size": 6753,
+   "sha256": "2d2b9c66de765017ddef6fbe1ba98e0dd4870d220ed03d363318eae137e2de21"
+  },
+  {
+   "path": "chain.py",
+   "size": 4512,
+   "sha256": "fe45c65e13a1337490f60db26870c5020da980e1f371490634d0fb18ca59bffb"
+  },
+  {
+   "path": "install.sh",
+   "size": 759,
+   "sha256": "f179a1858a6ec4074892bfb2bcb12ed824f22b5836db57bd33452fd80347b7d3"
+  },
+  {
+   "path": "legal_briefs_service.py",
+   "size": 178990,
+   "sha256": "08a9afb6ac77f7e6305664577a899aaa4a7b44452fe269cca9a4b00863be3941"
+  },
+  {
+   "path": "offer.json",
+   "size": 10737,
+   "sha256": "cbdad62fe5665f4d13d91566629be00dcb106448310b02792ab5fb270ab1c5e9"
+  },
+  {
+   "path": "test_evaluation_liquidity.py",
+   "size": 14739,
+   "sha256": "bd8142ba92877f4e7369e0e50b784d7cb1ee397f8cc7c724d276869800778bd4"
+  },
+  {
+   "path": "test_fund_page.py",
+   "size": 5502,
+   "sha256": "69fc6029e4e6375f403e7efb01031d039db58b88e81a220876f049e7c777626f"
+  },
+  {
+   "path": "test_remittances.py",
+   "size": 12054,
+   "sha256": "bf9e4cb7ab17dfcb1b053ef030adaf513303cb278509440aca67caceb441858f"
+  },
+  {
+   "path": "test_service_payments.py",
+   "size": 8445,
+   "sha256": "ff6541f963e3d4a22e7f519f0ff533c4635d2f0fba1458e34d359d141f2b4398"
+  },
+  {
+   "path": "verify_template.py",
+   "size": 1959,
+   "sha256": "64f0471ad4cc9447828682ffb92176caf2af1d119ae40d209a1fd0298bb69e82"
+  }
+ ],
+ "install_contract": "install.sh in this package installs src/ at $LEG11_WORKSPACE/legal-briefs (default ~/workspace/legal-briefs) and renders the systemd templates; state is seeded separately from the recorded state_heads."
+}

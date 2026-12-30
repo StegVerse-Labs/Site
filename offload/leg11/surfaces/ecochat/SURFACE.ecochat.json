@@ -1,0 +1,37 @@
+{
+ "surface": "ecochat",
+ "cluster": "B6",
+ "units": [
+  "ecochat"
+ ],
+ "port": 8792,
+ "workspace_tree": "ecosystem-chat",
+ "package": "offload/leg11/surfaces/ecochat",
+ "disposition": "REPO_FORM",
+ "consumer": "Public visitors at the ecosystem-chat intake face (the Site repo's ecosystem-chat.html; fleet manifest: demand-instantiated, depends_on stegverse-seat). Its seat binding is an install-time URL (ECOCHAT_SEAT_URL), not a machine \u2014 it binds to the B4 seat package wherever that is installed.",
+ "state_heads": [],
+ "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop ecochat on this VM, unit files moved aside and masked, port 8792 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: the intake face answers from the repo install, its seat acts completing against the lane-installed seat; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for ecochat.",
+ "package_manifest": [
+  {
+   "path": "install.sh",
+   "size": 980,
+   "sha256": "f260e5703162c2f8dff4cc8fcc3ffc04d1497c1973318b8d22c932604a579128"
+  },
+  {
+   "path": "service/ecochat.py",
+   "size": 30237,
+   "sha256": "73128508045035f8341eafb3f07058a01e5627e4369b3dbc136735d6964ce773"
+  },
+  {
+   "path": "service/install.sh",
+   "size": 310,
+   "sha256": "bc9ee88b75c5c9d631436df3fd7516893e26123c4981f7f6e584f7098a120679"
+  },
+  {
+   "path": "page/index.html",
+   "size": 5252,
+   "sha256": "cd0e711f1f84f62dd81dec89f3a7b4040ac886bbeb8cd9e2b156fc03f5b9c6f9"
+  }
+ ],
+ "install_contract": "install.sh in this package installs src/ at $LEG11_WORKSPACE/ecosystem-chat (default ~/workspace/ecosystem-chat) and renders the systemd templates; state is seeded separately from the recorded state_heads."
+}

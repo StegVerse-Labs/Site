@@ -1,0 +1,13 @@
+[Unit]
+Description=MailHub -- multi-lane mail submission and dispatch (port 8808). DEMAND-INSTANTIATED: started by mailhub.socket when an act arrives (a submission, a dispatch, a board view); dismisses itself after MAILHUB_IDLE_EXIT_SECONDS without an act when no act is in flight. No [Install] section by design -- nothing enables this unit; the socket summons it. State (submissions, receipt chain, hub ledger account) lives on disk under the tree's state/ directory; dismissal loses nothing.
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=__LEG11_WORKSPACE__/mailhub
+ExecStart=/usr/bin/python3 __LEG11_WORKSPACE__/mailhub/mailhub_service.py
+Restart=no
+MemoryMax=256M
+Environment=MAILHUB_PORT=8808
+Environment=MAILHUB_IDLE_EXIT_SECONDS=120
+Environment=HOME=/home/hatch
