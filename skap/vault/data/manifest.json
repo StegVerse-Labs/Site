@@ -18,23 +18,23 @@
   },
   {
    "name": "segment-0002.jsonl",
-   "entries": 155,
-   "bytes": 85980,
-   "sha256": "1281ad85e71b4ecd62ce26b7df0e29a86c7b367fa59d516efebcc357aba5aa3f",
+   "entries": 161,
+   "bytes": 89876,
+   "sha256": "6397479eff6e968b084c027b92f5532698c97d6016d103f0fe3154417b7bb836",
    "torn_tail_bytes": 0
   }
  ],
- "export_bytes": 323903,
- "generated_at": "2026-12-30T02:01:44.305476+00:00",
- "entries": 655,
+ "export_bytes": 327799,
+ "generated_at": "2026-12-30T02:05:44.889322+00:00",
+ "entries": 661,
  "census": {
   "deposit": 33,
   "seal": 33,
-  "release": 539,
+  "release": 543,
   "revoke": 16,
-  "warrant_issue": 34
+  "warrant_issue": 36
  },
- "terminal_anchor": "908a50fbd6cc4494841db6f75dc9a145dcb019c43c3b709928e88ad9d29bcd08",
+ "terminal_anchor": "4157a5e444651a81e9ca6cbc30c96e0a50479d14fc464db1c9a25da1654f60c8",
  "torn_tail_bytes": 0,
  "export_url": "https://stegverse.org/skap/vault/data/export.ndjson",
  "origin": "https://stegverse.org",
