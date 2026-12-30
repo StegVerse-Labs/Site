@@ -48,7 +48,7 @@ DATA = ROOT / 'recheck' / 'data'
 PROJ = ROOT / 'recheck' / 'projection'
 CHAINS = [('Anchor chain', 'chain-ac.jsonl', False),
           ('DCAC', 'chain-dcac.jsonl', True)]
-# The whole-chain documents the live anchor routes serve verbatim.
+# Whole-chain documents published beside the parts.
 DOCUMENTS = {'Anchor chain': 'ac-chain.json', 'DCAC': 'dcac-chain.json'}
 
 
@@ -153,8 +153,7 @@ def main():
         doc = json.loads((DATA / fname).read_text())['entries']
         if doc != published[name]:
             print(f"ESTABLISHMENT REFUSED: {fname} carries {len(doc)} "
-                  f"entries, the published {name} {len(published[name])}; "
-                  f"the live route serves {fname}")
+                  f"entries, the published {name} {len(published[name])}")
             return 1
     if write:
         log_path = PROJ / 'ESTABLISHMENT__LOG.jsonl'
