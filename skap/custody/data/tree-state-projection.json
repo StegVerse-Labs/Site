@@ -1,8 +1,8 @@
 {
  "built_against": {
-  "custody_head": "9a68abc6364fa56f941e4c207e27487a7a991d9b13edf2e4d3ad59c1b054fcc6",
-  "custody_receipts": 817,
-  "state_seq": 775
+  "custody_head": "405d0647922471a5f18ea84779f09c4e5fa798206dbbd8a34310defdb0dcbfb5",
+  "custody_receipts": 878,
+  "state_seq": 878
  },
  "envelopes": {
   "4LPH4-TRON-PAYER-01": {
@@ -645,6 +645,22 @@
     "tag": "XhrJq8AFDQbGlfQVvPcx4A=="
    }
   },
+  "SKI-LEG4-SPECIMEN-7cc0dcad8bbb": {
+   "seal": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "hleVKShsmF4KWsDW/q9J5TC3cGZ7YvruJ8OdnEsytm27xALTxWKy/7miY/YphV5eZBmUEdB/VPDSidnqjeWUOWthFHmrCl41ekAsDOdym/ETD/gpnhli9ZDMoQ==",
+    "nonce": "oAf0Seq9Z4u9Np7M",
+    "tag": "6K09HXfCajRQXJsupkj+LA=="
+   },
+   "specimen_id": "SKI-LEG4-SPECIMEN-7cc0dcad8bbb",
+   "version": 1,
+   "wrapped_dek": {
+    "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
+    "ciphertext": "nufXQektbVV2reCrypB5IJ/SAUZDcbtyQcC2dhca55c=",
+    "nonce": "c7hUxaexUbOj0Pd7",
+    "tag": "YAxW34iXxxQwpzIOMSSmYg=="
+   }
+  },
   "SKI-RELAYER_KEY-89a1871a": {
    "seal": {
     "alg": "AES-256-GCM (cryptography AESGCM; 256-bit key, 96-bit nonce, 128-bit tag)",
@@ -774,9 +790,8 @@
    }
   }
  },
- "form": "SKAP-TREE-STATE-READS-001 (DOOR__CONVERSION__08 Sub-leg B P1 successor): the SKAP tree state (registry, revocations, sealed envelopes) as a published projection. Registry and revocation state are a pure fold of the published custody chain and are verified against it at every act; envelopes travel in sealed form only, each hash-bound to the envelope_sha256 its DEPOSIT receipt carries. No key material in the clear: the registry carries identity and hashes; the envelopes are sealed under their DEKs, the DEKs wrapped by the Authority.",
  "kind": "TREE_STATE_PROJECTION",
- "projection_sha256": "0e9952f75577f092d80ce35e077fb57f980444a32e2b9db8801d900c600a36be",
+ "projection_sha256": "750a048f88ef0c5442a696f473c785a469e19777d7d5945f465bb619e9f642a3",
  "registry": {
   "specimens": [
    {
@@ -1114,22 +1129,25 @@
     "label": "machine-economy-endpoint settlement relayer key (Base, eip155:8453): gas broadcaster and specimen payer; deposited under DOOR__CONVERSION__09 step 2, Rigel's determination 2026-12-26 04:27 CST",
     "specimen_id": "SKI-RELAYER_KEY-89a1871a",
     "status": "SEALED"
+   },
+   {
+    "deposit_seq": 878,
+    "envelope_sha256": "ffa034890a783f36ae211c4ffdb579269485f08911daa31d0484b2d3654de7f8",
+    "label": "Offload Leg 4 seal-door specimen (F11 fold act)",
+    "specimen_id": "SKI-LEG4-SPECIMEN-7cc0dcad8bbb",
+    "status": "SEALED"
    }
   ]
  },
  "revocations": {
   "SKI-API_KEY-52a5bc5f": {
-   "actor": "hello-cycle-driver",
    "reason": "HELLO-CYCLE-02 close: short-lived key's term is the segment",
    "receipt_seq": 32,
-   "revoked_at": "2026-11-15T03:02:01.931145+00:00",
    "specimen_id": "SKI-API_KEY-52a5bc5f"
   },
   "SKI-API_KEY-9f518322": {
-   "actor": "hello-cycle-driver",
    "reason": "HELLO-CYCLE-01 close: short-lived key's term is the segment",
    "receipt_seq": 23,
-   "revoked_at": "2026-11-15T03:01:09.086666+00:00",
    "specimen_id": "SKI-API_KEY-9f518322"
   }
  },
