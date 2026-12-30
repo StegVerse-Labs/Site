@@ -10,7 +10,7 @@
       "repository": "StegVerse-Labs/Site",
       "branch": "copilot/offload-leg-11-member-services-sales-coordination",
       "role": "IMPLEMENTATION",
-      "state": "CLAIMED_FOR_IMPLEMENTATION",
+      "state": "RELEASED_COMPLETE",
       "normalized_work_key": "offload-leg11-b4-b5-b6-per-surface-dispositions",
       "dependency_surface_keys": [
         "offload:leg11-b4-b5-b6-dispositions",
@@ -272,7 +272,11 @@
       "github_token_runtime_authority": "NONE",
       "non_tv_tvc_secret_or_token_used": false,
       "authority_effect": false,
-      "activation_effect": false
+      "activation_effect": false,
+      "pull_request": 1951,
+      "release_commit": "b57972f8895c7f6daa2dda477b0115ed7933df1d",
+      "claim_released_at": "2026-12-30T05:08:43.865167+00:00",
+      "archive_eligible": true
     }
   ]
 }
