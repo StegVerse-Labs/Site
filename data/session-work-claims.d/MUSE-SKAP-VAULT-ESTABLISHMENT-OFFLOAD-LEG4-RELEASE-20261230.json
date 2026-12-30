@@ -10,7 +10,7 @@
       "repository": "StegVerse-Labs/Site",
       "branch": "skap-vault-establishment-leg4-release",
       "role": "IMPLEMENTATION",
-      "state": "CLAIMED_FOR_IMPLEMENTATION",
+      "state": "RELEASED_COMPLETE",
       "normalized_work_key": "offload-leg4-skap-vault-establishment-offload-leg4-release",
       "dependency_surface_keys": [
         "site:skap-vault-establishment"
@@ -45,7 +45,11 @@
       "github_token_runtime_authority": "NONE",
       "non_tv_tvc_secret_or_token_used": false,
       "authority_effect": false,
-      "activation_effect": false
+      "activation_effect": false,
+      "pull_request": 1979,
+      "release_commit": "83d11c2f8f9a855af82122dfb2de0e4a86aeb54c",
+      "claim_released_at": "2026-12-30T02:03:52.388148+00:00",
+      "archive_eligible": true
     }
   ]
 }
