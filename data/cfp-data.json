@@ -2,9 +2,9 @@
   "schema_version": "2.0.0",
   "season": 2026,
   "phase": "CFP_RANKINGS",
-  "last_updated": "2026-12-29T23:55:09Z",
+  "last_updated": "2026-12-30T00:31:36Z",
   "freshness": {
-    "generated_at": "2026-12-29T23:55:09Z",
+    "generated_at": "2026-12-30T00:31:36Z",
     "current_season_only": true,
     "historical_rankings_carried_forward": false,
     "rankings_state": "PUBLISHED_CURRENT_SEASON",
@@ -76,9 +76,9 @@
       "coaches_rank": 2,
       "sv_rank": 1,
       "conference_record": "9-0",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "Miami",
+      "next_date": "2026-12-31T00:30Z",
+      "next_home": true
     },
     {
       "seed": 3,
@@ -176,9 +176,9 @@
       "coaches_rank": 6,
       "sv_rank": 2,
       "conference_record": "9-0",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "Utah",
+      "next_date": "2026-12-31T00:30Z",
+      "next_home": false
     },
     {
       "seed": 8,
@@ -376,9 +376,9 @@
       "coaches_rank": 20,
       "sv_rank": 14,
       "conference_record": "6-3",
-      "next_opponent": "Houston",
-      "next_date": "2026-12-30T02:00Z",
-      "next_home": true
+      "next_opponent": null,
+      "next_date": null,
+      "next_home": null
     },
     {
       "seed": 18,
@@ -396,9 +396,9 @@
       "coaches_rank": 16,
       "sv_rank": 21,
       "conference_record": "6-3",
-      "next_opponent": "Oregon",
-      "next_date": "2026-12-30T02:00Z",
-      "next_home": false
+      "next_opponent": null,
+      "next_date": null,
+      "next_home": null
     },
     {
       "seed": 19,
@@ -496,9 +496,9 @@
       "coaches_rank": 25,
       "sv_rank": 28,
       "conference_record": "5-4",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "Louisville",
+      "next_date": "2026-12-30T16:30Z",
+      "next_home": true
     },
     {
       "seed": 24,
@@ -516,9 +516,9 @@
       "coaches_rank": 24,
       "sv_rank": 15,
       "conference_record": "5-4",
-      "next_opponent": null,
-      "next_date": null,
-      "next_home": null
+      "next_opponent": "Penn State",
+      "next_date": "2026-12-30T20:00Z",
+      "next_home": true
     },
     {
       "seed": 25,
@@ -1070,11 +1070,11 @@
       "id": "6679691",
       "home": "Clemson",
       "away": "Oklahoma St.",
-      "home_score": 7,
-      "away_score": 21,
+      "home_score": 10,
+      "away_score": 24,
       "home_record": "",
       "away_record": "",
-      "status": "2ND 04:51",
+      "status": "2ND 00:05",
       "kickoff": "2026-12-29T22:30:00Z",
       "conference": "acc",
       "note": "Oklahoma St. Clemson"
