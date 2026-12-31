@@ -2,9 +2,9 @@
   "schema_version": "2.0.0",
   "season": 2026,
   "phase": "CFP_RANKINGS",
-  "last_updated": "2026-12-31T16:55:19Z",
+  "last_updated": "2026-12-31T17:12:44Z",
   "freshness": {
-    "generated_at": "2026-12-31T16:55:19Z",
+    "generated_at": "2026-12-31T17:12:44Z",
     "current_season_only": true,
     "historical_rankings_carried_forward": false,
     "rankings_state": "PUBLISHED_CURRENT_SEASON",
@@ -416,9 +416,9 @@
       "coaches_rank": 19,
       "sv_rank": 19,
       "conference_record": "5-4",
-      "next_opponent": "Nebraska",
-      "next_date": "2026-12-31T17:00Z",
-      "next_home": false
+      "next_opponent": null,
+      "next_date": null,
+      "next_home": null
     },
     {
       "seed": 20,
@@ -1135,11 +1135,11 @@
       "id": "6679690",
       "home": "Nebraska",
       "away": "Florida",
-      "home_score": null,
-      "away_score": null,
+      "home_score": 0,
+      "away_score": 0,
       "home_record": "",
       "away_record": "",
-      "status": "12:00 PM ET",
+      "status": "1ST 10:21",
       "kickoff": "2026-12-31T17:00:00Z",
       "conference": "big-ten",
       "note": "Florida Nebraska"
