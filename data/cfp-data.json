@@ -2,9 +2,9 @@
   "schema_version": "2.0.0",
   "season": 2026,
   "phase": "CFP_RANKINGS",
-  "last_updated": "2026-12-31T22:40:19Z",
+  "last_updated": "2026-12-31T22:55:14Z",
   "freshness": {
-    "generated_at": "2026-12-31T22:40:19Z",
+    "generated_at": "2026-12-31T22:55:14Z",
     "current_season_only": true,
     "historical_rankings_carried_forward": false,
     "rankings_state": "PUBLISHED_CURRENT_SEASON",
@@ -1165,7 +1165,7 @@
       "away_score": 17,
       "home_record": "",
       "away_record": "",
-      "status": "3RD 14:56",
+      "status": "3RD 12:41",
       "kickoff": "2026-12-31T20:45:00Z",
       "conference": "sec",
       "note": "Southern California Ole Miss"
