@@ -1,0 +1,46 @@
+{
+  "registry_fragment_type": "stegverse_session_work_claim_registry_fragment",
+  "repository": "StegVerse-Labs/Site",
+  "claims": [
+    {
+      "claim_id": "CLAUDECHAT-HIL-ROUTER-NEEDS-EVIDENCE-20261229",
+      "session_worker_id": "CLAUDECHAT:CC-CHAT-R130:20261229",
+      "task_id": "SITE-HIL-ROUTER-NEEDS-EVIDENCE-001",
+      "originating_goal": "QUEUE__WORK__SITE_HIL_REPAIR_ROUTER_REMEDIATION__2026-12-29_1126Z (Drive 1wQrkOpoGu6X9EmrSlnwhWv9_jlmM94GJ), run 52510396261",
+      "repository": "StegVerse-Labs/Site",
+      "branch": "claudechat/hil-router-needs-evidence",
+      "role": "IMPLEMENTATION",
+      "state": "CLAIMED_FOR_IMPLEMENTATION",
+      "normalized_work_key": "site-hil-router-needs-evidence-001",
+      "dependency_surface_keys": [
+        "site:hil-router-and-ledger-trigger"
+      ],
+      "claimed_paths": [
+        "data/session-work-claims.d/CLAUDECHAT-HIL-ROUTER-NEEDS-EVIDENCE-20261229.json",
+        ".github/workflows/hil-repair-router.yml",
+        ".github/workflows/hil-operational-ledger.yml",
+        "control/workflow-surface-registry.json"
+      ],
+      "handoff": "docs/HIL_LIVE_ENDPOINTS.md",
+      "handoff_revision": "1f47ebb17ada2f5be9f5a71f42fcb383232faf612f689e6fd56da82475cfbdc1; lists the two endpoints the probe reads; no handoff names the router or the ledger",
+      "claim_created_at": "2026-12-29T11:43:36+00:00",
+      "claim_expires_when": "Terminalize on merge of the PR, in the claim's own fragment, carrying pull_request, release_commit and claim_released_at; or release by exact six-field disposition without a completion claim.",
+      "expected_evidence": [
+        "The next HIL Live Transition Probe run on main that ends without evidence is followed by router and ledger runs that record NOT_SELECTED and conclude success",
+        "A probe run on main that leaves evidence is still followed by router and ledger runs that do their full work"
+      ],
+      "collision_boundaries": [
+        "One select step and its gates in each of two existing workflow files, with their registry entries; no new workflow file, trigger or permission",
+        "The probe, its schedule, the classification policy and the ledger format are not touched",
+        "No sleep, retry or wait loop (Owner #3106 Addendum 05)"
+      ],
+      "next_task_after_release": "None from this claim",
+      "credential_authority": "TV/TVC",
+      "credential_requirement": "NONE_IN_SITE_SOURCE_OR_CI",
+      "github_token_runtime_authority": "NONE",
+      "non_tv_tvc_secret_or_token_used": false,
+      "authority_effect": false,
+      "activation_effect": false
+    }
+  ]
+}

@@ -37,7 +37,28 @@ jobs:
           fi
           echo "run_id=$run_id" >> "$GITHUB_OUTPUT"
 
+      - name: Select a source run that left router evidence
+        id: select
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SOURCE_RUN_ID: ${{ steps.source.outputs.run_id }}
+          SOURCE_CONCLUSION: ${{ github.event.workflow_run.conclusion || 'dispatched' }}
+        run: |
+          count="$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${SOURCE_RUN_ID}/artifacts?name=hil-repair-router-${SOURCE_RUN_ID}" --jq '[.artifacts[] | select(.expired | not)] | length')"
+          if [ "$count" -ge 1 ]; then
+            echo "selected=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if [ "$SOURCE_CONCLUSION" = "dispatched" ]; then
+            echo "Run ${SOURCE_RUN_ID} has no router evidence." >&2
+            exit 1
+          fi
+          echo "selected=false" >> "$GITHUB_OUTPUT"
+          echo "NOT_SELECTED: source run ${SOURCE_RUN_ID} ended ${SOURCE_CONCLUSION} without router evidence." | tee -a "$GITHUB_STEP_SUMMARY"
+
       - name: Download router evidence
+        if: ${{ steps.select.outputs.selected == 'true' }}
         uses: actions/download-artifact@v4
         with:
           name: hil-repair-router-${{ steps.source.outputs.run_id }}
@@ -46,6 +67,7 @@ jobs:
           run-id: ${{ steps.source.outputs.run_id }}
 
       - name: Build transition node, capability matrix, and simulation
+        if: ${{ steps.select.outputs.selected == 'true' }}
         shell: bash
         env:
           SOURCE_RUN_ID: ${{ steps.source.outputs.run_id }}
@@ -153,6 +175,7 @@ jobs:
           PY
 
       - name: Publish operational summary
+        if: ${{ steps.select.outputs.selected == 'true' }}
         shell: bash
         run: |
           python - <<'PY'
@@ -172,6 +195,7 @@ jobs:
           PY
 
       - name: Upload operational ledger
+        if: ${{ steps.select.outputs.selected == 'true' }}
         uses: actions/upload-artifact@v4
         with:
           name: hil-operational-ledger-${{ github.run_id }}
