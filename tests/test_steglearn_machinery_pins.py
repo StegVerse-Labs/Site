@@ -128,6 +128,59 @@ class MachineryPinTests(unittest.TestCase):
         self.assertEqual(result["decision"], "FAIL_CLOSED")
         self.assertIn("MACHINERY_PIN_MAP_UNREADABLE", codes(result))
 
+    def good_body(self):
+        good = {name: sha(data) for name, data in FILES.items()}
+        return ",\n".join(f'  "{name}": "{value}"' for name, value in good.items())
+
+    def map_codes(self, body):
+        text = 'const GENESIS = "0".repeat(64);\nconst MACHINERY_HASHES = {\n' + body + '\n};\nconst PAGES = {};\n'
+        with Tree(worker_text=text) as root:
+            return codes(pins.check(root))
+
+    def test_separators_between_entries_are_checked(self):
+        # Each of these is a worker that Node refuses to load (CODEX R105).
+        body = self.good_body()
+        first = body.index(",")
+        broken = {
+            "first comma deleted": body[:first] + body[first + 1:],
+            "first comma doubled": body[:first] + "," + body[first:],
+            "leading comma": ",\n" + body,
+            "two trailing commas": body + ",,",
+            "comma only": ",",
+            "stray text": body + "\n  oops",
+        }
+        for label, text in broken.items():
+            self.assertEqual(self.map_codes(text), ["MACHINERY_PIN_MAP_UNREADABLE"], label)
+
+    def test_one_trailing_comma_is_allowed(self):
+        self.assertEqual(self.map_codes(self.good_body() + ","), [])
+        self.assertEqual(self.map_codes(self.good_body()), [])
+
+    def test_a_name_the_worker_requests_must_be_pinned(self):
+        uses = ('\nawait appendChainEntry(env, "a", d, ["validate.py", "serve.py"]);'
+                '\nawait appendChainEntryX(env, "b", d, x, ["validate.py", "serve.py", "railed.py"]);\n')
+        for dropped in ("validate.py", "railed.py", "serve.py"):
+            kept = {name: sha(data) for name, data in FILES.items() if name != dropped}
+            with Tree(worker_text=worker_source(kept) + uses) as root:
+                result = pins.check(root)
+            self.assertEqual(codes(result), ["MACHINERY_PIN_REQUIRED_MISSING"], dropped)
+            self.assertIn(dropped, result["refusals"][0]["failed_predicate"])
+        full = {name: sha(data) for name, data in FILES.items()}
+        with Tree(worker_text=worker_source(full) + uses) as root:
+            self.assertEqual(pins.check(root)["decision"], "ALLOW")
+
+    def test_a_file_the_worker_never_requests_needs_no_pin(self):
+        # record.py sits in the machinery directory and is not written into entries.
+        files = dict(FILES, **{"record.py": b"record\n"})
+        pinned = {name: sha(data) for name, data in FILES.items()}
+        uses = '\nawait appendChainEntry(env, "a", d, ["serve.py"]);\n'
+        with Tree(files=files, worker_text=worker_source(pinned) + uses) as root:
+            self.assertEqual(pins.check(root)["decision"], "ALLOW")
+
+    def test_this_repository_requests_three_names_and_pins_them(self):
+        worker = (ROOT / pins.WORKER).read_text(encoding="utf-8")
+        self.assertEqual(pins.requested_names(worker), ["railed.py", "serve.py", "validate.py"])
+
     def test_a_duplicate_pin_is_refused(self):
         good = sha(FILES["serve.py"])
         text = 'const MACHINERY_HASHES = {\n  "serve.py": "%s",\n  "serve.py": "%s"\n};\n' % ("0" * 64, good)

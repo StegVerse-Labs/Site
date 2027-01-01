@@ -7,8 +7,13 @@ chain entries it appends. A pin that no longer equals the file's hash puts a
 wrong hash on the chain, and nothing else in the repository notices.
 
 This check reads the pins from the worker's source and recomputes each hash
-from steglearn/machinery/ in the same tree. It is read-only. Any difference
-is refused in six-field form and the exit status is 1.
+from steglearn/machinery/ in the same tree. It also reads the lists of file
+names the worker passes when it appends an entry, and refuses when one of
+those names has no pin. It is read-only. Any difference is refused in
+six-field form and the exit status is 1.
+
+Limit: a file-name list the worker builds at run time is not visible here;
+only lists written as literals are read.
 """
 from __future__ import annotations
 
@@ -24,6 +29,12 @@ MACHINERY = "steglearn/machinery"
 OWNING_GOAL = "FAILURE-SERIES-LESSON-BUILDS-001"
 BLOCK = re.compile(r"const\s+MACHINERY_HASHES\s*=\s*\{(.*?)\}\s*;", re.S)
 ENTRY = re.compile(r'"([^"\\]+)"\s*:\s*"([^"\\]*)"')
+_ENTRY = r'"[^"\\]+"\s*:\s*"[^"\\]*"'
+# The whole body: entries separated by exactly one comma, one optional trailing comma, nothing else.
+MAP_BODY = re.compile(r"\s*(?:%s(?:\s*,\s*%s)*\s*,?)?\s*\Z" % (_ENTRY, _ENTRY))
+# An array literal of quoted machinery file names: how the worker asks for pins when it appends an entry.
+REQUEST = re.compile(r'\[\s*"[A-Za-z0-9_.-]+\.(?:py|sh)"(?:\s*,\s*"[A-Za-z0-9_.-]+\.(?:py|sh)")*\s*,?\s*\]')
+REQUEST_NAME = re.compile(r'"([^"]+)"')
 HEX64 = re.compile(r"^[0-9a-f]{64}$")
 SAFE_NAME = re.compile(r"^[A-Za-z0-9_.-]+$")
 
@@ -48,12 +59,12 @@ def read_pins(worker_text: str) -> tuple[dict, list]:
                         "restore the single MACHINERY_HASHES declaration in the worker")]
     body = blocks[0]
     pairs = ENTRY.findall(body)
-    leftover = ENTRY.sub("", body).replace(",", "").strip()
     refusals = []
-    if leftover:
+    if not MAP_BODY.match(body):
         refusals.append(six("MACHINERY_PIN_MAP_UNREADABLE",
-                            "every entry of MACHINERY_HASHES is a quoted name and a quoted value",
-                            "write each pin as \"name\": \"sha256\""))
+                            "MACHINERY_HASHES is quoted name and quoted value entries, one comma between "
+                            "entries, at most one trailing comma, and nothing else",
+                            "write each pin as \"name\": \"sha256\" and separate entries with one comma"))
     pins: dict = {}
     for name, value in pairs:
         if name in pins:
@@ -65,12 +76,27 @@ def read_pins(worker_text: str) -> tuple[dict, list]:
     return pins, refusals
 
 
+def requested_names(worker_text: str) -> list:
+    """Every machinery file name the worker asks a pin for, read from its file-name lists."""
+    names = set()
+    for literal in REQUEST.findall(worker_text):
+        names.update(REQUEST_NAME.findall(literal))
+    return sorted(names)
+
+
 def check(root: Path) -> dict:
     worker = root / WORKER
     if not worker.is_file():
         return {"decision": "FAIL_CLOSED", "pins": {}, "refusals": [
             six("MACHINERY_WORKER_NOT_FOUND", f"{WORKER} exists", "restore the worker source")]}
-    pins, refusals = read_pins(worker.read_text(encoding="utf-8"))
+    worker_text = worker.read_text(encoding="utf-8")
+    pins, refusals = read_pins(worker_text)
+    for name in requested_names(worker_text):
+        if name not in pins:
+            refusals.append(six("MACHINERY_PIN_REQUIRED_MISSING",
+                                f"{name}, which the worker writes into chain entries, has a pin in MACHINERY_HASHES",
+                                f"restore the pin for {name}; without it the worker writes an entry with no "
+                                "hash for that file"))
     rows = {}
     for name, pinned in sorted(pins.items()):
         row = {"pinned": pinned}
