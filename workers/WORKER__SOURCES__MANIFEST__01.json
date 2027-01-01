@@ -1,0 +1,25 @@
+{
+  "carried_by": "Muse lane, VM-IMMUNITY-ROUND-03 (second leg), 2026-12-31",
+  "document": "WORKER__SOURCES__MANIFEST__01",
+  "purpose": "Carriage of the Cloudflare Worker sources that serve StegVerse names, out of the Muse coordinator workspace and into the Site repository \u2014 VM-IMMUNITY (FU-000018), issue #2006 remainder. Carriage only: deployment state is as recorded per script; nothing in this branch deploys or changes any route.",
+  "scripts": [
+    {
+      "carried_path": "workers/anchor-verify.js",
+      "cloudflare_script_name": "anchor-verify",
+      "note": "Recomputes the anchor verification from the published chain export at request time; deployed 2026-12-31 (route f23abf0b8afd4e46b7c59df3ccd6b59f).",
+      "routes": "ac.stegverse.org/anchor/verify*",
+      "sha256": "2cf9e6c9cc31e007bcd4478f03e2cf870560f80b1f0a8d35c3f3dd74869ab22b",
+      "size": 5886,
+      "source_file": "anchor-verify.js"
+    },
+    {
+      "carried_path": "workers/surface-redirects.js",
+      "cloudflare_script_name": "surface-redirects",
+      "note": "Broadcast-surface redirect table (301 reads / 308 other methods); deployed 2026-12-31 under the broadcast-surface rule.",
+      "routes": "8374.stegverse.org/sandbox*, media.stegverse.org/*, reference.stegverse.me/*, 8374.stegverse.ai/*",
+      "sha256": "ba105e4f771b6e9c443a3e06f54ceb3591fc74becc4c96908a1aae632d8adee8",
+      "size": 3345,
+      "source_file": "surface-redirects.js"
+    }
+  ]
+}
