@@ -1,0 +1,169 @@
+{
+ "page": "failure-transcribed-hash",
+ "title": "Signed, Verified, and Wrong — StegLearn",
+ "form": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "Signed, Verified, and Wrong",
+   "mr": "Sahi keleli, padtalleli, ani chukichi",
+   "es": "Firmado, verificado y erróneo",
+   "fr": "Signé, vérifié, et faux",
+   "it": "Firmato, verificato e sbagliato",
+   "nl": "Ondertekend, geverifieerd en fout",
+   "ja": "署名され、検証され、そして誤っていた"
+  },
+  {
+   "en": "A StegLearn lesson, from the Failure Series: Detection and Remediation — F-03. The specimens are head attestations v2 and v3 and the proof-of-possession package, published under recheck/heads and recheck/pq, and anchor chain entries 346 and 350.",
+   "mr": "StegLearn cha eka paath, Failure Series madhun: Detection and Remediation — F-03. Namune mhanje head attestations v2 ani v3 ani proof-of-possession package, recheck/heads ani recheck/pq khali prasiddha, ani anchor chain entries 346 ani 350.",
+   "es": "Una lección de StegLearn, de la Serie de Fallos: Detección y Remediación — F-03. Los especímenes son las atestaciones de cabecera v2 y v3 y el paquete de prueba de posesión, publicados en recheck/heads y recheck/pq, y las entradas 346 y 350 de la cadena ancla.",
+   "fr": "Une leçon StegLearn, de la Série des défaillances : Détection et correction — F-03. Les spécimens sont les attestations de tête v2 et v3 et le paquet de preuve de possession, publiés sous recheck/heads et recheck/pq, ainsi que les entrées 346 et 350 de la chaîne d'ancrage.",
+   "it": "Una lezione StegLearn, dalla Serie dei guasti: Rilevamento e rimedio — F-03. Gli esemplari sono le attestazioni di testa v2 e v3 e il pacchetto di prova di possesso, pubblicati in recheck/heads e recheck/pq, e le voci 346 e 350 della catena di ancoraggio.",
+   "nl": "Een StegLearn-les, uit de Foutenserie: Detectie en herstel — F-03. De specimens zijn hoofdattestaties v2 en v3 en het bewijs-van-bezitpakket, gepubliceerd onder recheck/heads en recheck/pq, en invoeren 346 en 350 van de ankerketen.",
+   "ja": "StegLearnのレッスン、障害シリーズ「検出と修復」F-03。標本は、recheck/heads と recheck/pq に公開されているヘッド証明 v2 と v3、所持証明パッケージ、そしてアンカーチェーンのエントリ346と350です。"
+  },
+  {
+   "en": "A head attestation is a signed statement: the heads of the two chains at a moment, the key that signs, and the hash of the public key that will succeed it. On 24 December 2026 the second attestation was signed and published. Its signature verifies today against the published key. One field in the statement it signed is wrong: the successor key's hash is 63 characters long, and a SHA-256 hash written in hexadecimal is always 64. One character was dropped where the program that built the statement carried the hash as a hand-typed literal, split in two. The signature could not catch it. A signature attests that the signer signed these exact bytes, and the signer did.",
+   "mr": "Head attestation mhanje sahi kelele eka vidhan: eka kshani donhi chains che heads, sahi karnari key, ani ticha varas honarya public key cha hash. 24 December 2026 roji dusre attestation sahi karun prasiddha kele gele. Tichi sahi aajahi prasiddha key viruddha padtalun khari tharte. Tine sahi kelelya vidhanatil eka field chukiche aahe: successor key cha hash 63 aksharancha aahe, ani hexadecimal madhe lihilela SHA-256 hash nehmi 64 aksharancha asto. Vidhan tayar karnarya program ne hash haatane type kelelya literal mhanun, don bhagat todun, vahla hota, ani tithe eka akshar galale. Sahi te pakdu shakli nahi. Sahi evdhech sangte ki sahi karnaryane nemke he bytes sahi kele, ani tyane te kele hote.",
+   "es": "Una atestación de cabecera es una declaración firmada: las cabeceras de las dos cadenas en un momento dado, la clave que firma y el hash de la clave pública que la sucederá. El 24 de diciembre de 2026 se firmó y publicó la segunda atestación. Su firma se verifica hoy contra la clave publicada. Un campo de la declaración que firmó es erróneo: el hash de la clave sucesora tiene 63 caracteres, y un hash SHA-256 escrito en hexadecimal siempre tiene 64. Se perdió un carácter allí donde el programa que construyó la declaración llevaba el hash como un literal tecleado a mano, partido en dos. La firma no pudo detectarlo. Una firma atestigua que el firmante firmó exactamente estos bytes, y el firmante lo hizo.",
+   "fr": "Une attestation de tête est une déclaration signée : les têtes des deux chaînes à un instant donné, la clé qui signe, et le hash de la clé publique qui lui succédera. Le 24 décembre 2026, la deuxième attestation a été signée et publiée. Sa signature se vérifie aujourd'hui avec la clé publiée. Un champ de la déclaration qu'elle a signée est faux : le hash de la clé successeur fait 63 caractères, et un hash SHA-256 écrit en hexadécimal en fait toujours 64. Un caractère a été perdu là où le programme qui construisait la déclaration portait le hash sous forme de littéral tapé à la main, coupé en deux. La signature ne pouvait pas le voir. Une signature atteste que le signataire a signé exactement ces octets, et le signataire l'a fait.",
+   "it": "Un'attestazione di testa è una dichiarazione firmata: le teste delle due catene in un dato momento, la chiave che firma e l'hash della chiave pubblica che le succederà. Il 24 dicembre 2026 la seconda attestazione è stata firmata e pubblicata. La sua firma si verifica oggi con la chiave pubblicata. Un campo della dichiarazione che ha firmato è sbagliato: l'hash della chiave successore è lungo 63 caratteri, e un hash SHA-256 scritto in esadecimale ne ha sempre 64. Un carattere è andato perso là dove il programma che costruiva la dichiarazione portava l'hash come letterale digitato a mano, spezzato in due. La firma non poteva accorgersene. Una firma attesta che il firmatario ha firmato esattamente questi byte, e il firmatario lo ha fatto.",
+   "nl": "Een hoofdattestatie is een ondertekende verklaring: de hoofden van de twee ketens op één moment, de sleutel die ondertekent, en de hash van de publieke sleutel die hem zal opvolgen. Op 24 december 2026 werd de tweede attestatie ondertekend en gepubliceerd. Haar handtekening klopt vandaag tegen de gepubliceerde sleutel. Eén veld in de verklaring die ze ondertekende is fout: de hash van de opvolgersleutel is 63 tekens lang, en een SHA-256-hash in hexadecimale notatie is altijd 64 tekens. Er viel één teken weg op de plek waar het programma dat de verklaring opbouwde de hash meedroeg als een met de hand getypte letterlijke waarde, in tweeën gesplitst. De handtekening kon dat niet opmerken. Een handtekening verklaart dat de ondertekenaar precies deze bytes heeft ondertekend, en dat had hij gedaan.",
+   "ja": "ヘッド証明とは、署名された声明です。ある時点での二つのチェーンのヘッド、署名する鍵、そしてその後継となる公開鍵のハッシュを記します。2026年12月24日、二番目の証明が署名され、公開されました。その署名は、今日でも公開鍵に対して検証に通ります。ところが、署名された声明の中の一つのフィールドが誤っています。後継鍵のハッシュが63文字なのです。16進数で書かれたSHA-256ハッシュは必ず64文字です。声明を組み立てたプログラムが、ハッシュを手入力のリテラルとして二つに分けて持っていた箇所で、一文字が落ちました。署名はそれを捉えられませんでした。署名が証明するのは、署名者がまさにこのバイト列に署名したということであり、署名者は確かにそうしたのです。"
+  },
+  {
+   "en": "The specimen: the v2 statement gives the successor hash with 63 characters. No public key can hash to it, because no SHA-256 output has that length. The record holds the true value in three places: the first attestation, the proof-of-possession package, and the published successor public key itself, whose SHA-256 is 64 characters. The v2 value differs from it by one letter a, missing after the thirty-second character.",
+   "mr": "Namuna: v2 vidhan successor hash 63 aksharat dete. Konti hi public key tya hash la yeu shakat nahi, karan kontyahi SHA-256 output chi ti lambi nasate. Record madhe khare mulya teen thikani aahe: pahile attestation, proof-of-possession package, ani swatah prasiddha successor public key, jicha SHA-256 64 aksharancha aahe. v2 che mulya tyapasun eka a aksharane vegle aahe, je battisavya aksharanantar galale aahe.",
+   "es": "El espécimen: la declaración v2 da el hash sucesor con 63 caracteres. Ninguna clave pública puede producir ese hash, porque ninguna salida de SHA-256 tiene esa longitud. El registro guarda el valor verdadero en tres lugares: la primera atestación, el paquete de prueba de posesión y la propia clave pública sucesora publicada, cuyo SHA-256 tiene 64 caracteres. El valor de v2 difiere de él en una letra a, que falta después del carácter treinta y dos.",
+   "fr": "Le spécimen : la déclaration v2 donne le hash successeur avec 63 caractères. Aucune clé publique ne peut produire ce hash, car aucune sortie de SHA-256 n'a cette longueur. Le registre contient la vraie valeur à trois endroits : la première attestation, le paquet de preuve de possession, et la clé publique successeur publiée elle-même, dont le SHA-256 fait 64 caractères. La valeur de v2 en diffère par une lettre a, manquante après le trente-deuxième caractère.",
+   "it": "L'esemplare: la dichiarazione v2 dà l'hash successore con 63 caratteri. Nessuna chiave pubblica può produrre quell'hash, perché nessun output di SHA-256 ha quella lunghezza. Il registro contiene il valore vero in tre punti: la prima attestazione, il pacchetto di prova di possesso e la stessa chiave pubblica successore pubblicata, il cui SHA-256 è di 64 caratteri. Il valore di v2 ne differisce per una lettera a, mancante dopo il trentaduesimo carattere.",
+   "nl": "Het specimen: de v2-verklaring geeft de opvolgerhash met 63 tekens. Geen enkele publieke sleutel kan die hash opleveren, want geen SHA-256-uitvoer heeft die lengte. Het record bevat de juiste waarde op drie plaatsen: de eerste attestatie, het bewijs-van-bezitpakket, en de gepubliceerde opvolgersleutel zelf, waarvan de SHA-256 64 tekens telt. De v2-waarde wijkt daarvan af met één letter a, die ontbreekt na het tweeëndertigste teken.",
+   "ja": "標本：v2の声明は、後継ハッシュを63文字で示しています。どの公開鍵もこのハッシュにはなり得ません。SHA-256の出力がその長さになることはないからです。記録は正しい値を三か所に持っています。最初の証明、所持証明パッケージ、そして公開されている後継公開鍵そのものです。その鍵のSHA-256は64文字です。v2の値は、32文字目の後にあるはずの a が一文字欠けている点で、それと異なります。"
+  },
+  {
+   "en": "Detection",
+   "mr": "Shodh",
+   "es": "Detección",
+   "fr": "Détection",
+   "it": "Rilevamento",
+   "nl": "Detectie",
+   "ja": "検出"
+  },
+  {
+   "en": "The detection has two parts, and both come before the signature, not after it. First, assert the form of every field: each hash is 64 lowercase hexadecimal characters, or the statement is not signed. Second, derive each value from the record at signing time, by reading it or recomputing it, and never carry it as text typed into the program. A form check alone would have stopped this statement. It would not stop a transcription that keeps the length: a wrong character in the place of a right one passes any form check, and only derivation catches it.",
+   "mr": "Detection che don bhag aahet, ani donhi sahi chya aadhi yetat, nantar nahi. Pahila: pratyek field cha form tapasa: pratyek hash 64 lowercase hexadecimal aksharancha asava, nahitar vidhanavar sahi hot nahi. Dusra: pratyek mulya sahi kartana record madhun kadha, te vachun kinva punha mojun, ani te kadhihi program madhe type kelela majkur mhanun vahu naka. Fakt form check ne he vidhan thambavle aste. Pan lambi tashich thevnare transcription te thambavnar nahi: barobar aksharachya jagi chukiche akshar kontahi form check paar karte, ani fakt derivation te pakadte.",
+   "es": "La detección tiene dos partes, y ambas van antes de la firma, no después. Primera: comprueba la forma de cada campo: cada hash tiene 64 caracteres hexadecimales en minúscula, o la declaración no se firma. Segunda: deriva cada valor del registro en el momento de firmar, leyéndolo o recalculándolo, y nunca lo lleves como texto tecleado en el programa. La comprobación de forma por sí sola habría detenido esta declaración. No detendría una transcripción que conserva la longitud: un carácter erróneo en el lugar de uno correcto supera cualquier comprobación de forma, y solo la derivación lo detecta.",
+   "fr": "La détection comporte deux parties, et toutes deux viennent avant la signature, non après. Premièrement, vérifiez la forme de chaque champ : chaque hash fait 64 caractères hexadécimaux en minuscules, ou la déclaration n'est pas signée. Deuxièmement, dérivez chaque valeur du registre au moment de signer, en la lisant ou en la recalculant, et ne la portez jamais sous forme de texte tapé dans le programme. Le contrôle de forme seul aurait arrêté cette déclaration. Il n'arrêterait pas une transcription qui conserve la longueur : un caractère faux à la place d'un caractère juste passe tout contrôle de forme, et seule la dérivation le détecte.",
+   "it": "Il rilevamento ha due parti, ed entrambe vengono prima della firma, non dopo. Primo: verifica la forma di ogni campo: ogni hash è di 64 caratteri esadecimali minuscoli, oppure la dichiarazione non viene firmata. Secondo: deriva ogni valore dal registro al momento della firma, leggendolo o ricalcolandolo, e non portarlo mai come testo digitato nel programma. Il solo controllo di forma avrebbe fermato questa dichiarazione. Non fermerebbe una trascrizione che conserva la lunghezza: un carattere sbagliato al posto di uno giusto supera qualsiasi controllo di forma, e solo la derivazione lo coglie.",
+   "nl": "De detectie heeft twee delen, en beide komen vóór de handtekening, niet erna. Ten eerste: controleer de vorm van elk veld: elke hash is 64 hexadecimale kleine tekens, of de verklaring wordt niet ondertekend. Ten tweede: leid elke waarde af uit het record op het moment van ondertekenen, door haar te lezen of opnieuw te berekenen, en draag haar nooit mee als tekst die in het programma is getypt. De vormcontrole alleen had deze verklaring tegengehouden. Ze zou een overschrijffout die de lengte behoudt niet tegenhouden: een fout teken op de plaats van een goed teken doorstaat elke vormcontrole, en alleen afleiding vangt het.",
+   "ja": "検出には二つの部分があり、どちらも署名の後ではなく、前に行います。第一に、すべてのフィールドの形式を確認します。各ハッシュは小文字16進数の64文字でなければならず、そうでなければ声明に署名しません。第二に、署名の時点で各値を記録から導き出します。読み取るか、再計算するかして、プログラムに手入力したテキストとして持ち込むことは決してしません。形式チェックだけでも、この声明は止められたはずです。しかし、長さを保ったままの転記ミスは止められません。正しい文字の位置に誤った文字があっても、どんな形式チェックも通過します。それを捉えるのは導出だけです。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kriti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "Take the two statements in the exhibit. For each hash field, count its characters and name the verdict: WELL-FORMED or MALFORMED. For the successor hash, derive the true value: compute the SHA-256 of the published successor public key bytes and compare it with what each statement signed. Then check your verdicts against the printed results.",
+   "mr": "Exhibit madhil don vidhane ghya. Pratyek hash field sathi, tichi akshare moja ani nikal sanga: WELL-FORMED kinva MALFORMED. Successor hash sathi, khare mulya kadha: prasiddha successor public key chya bytes cha SHA-256 moja ani pratyek vidhanane kay sahi kele tyashi tyachi tulna kara. Mag tumche nikal chhaplelya nikalanshi tapasa.",
+   "es": "Toma las dos declaraciones de la exhibición. Para cada campo de hash, cuenta sus caracteres y nombra el veredicto: WELL-FORMED o MALFORMED. Para el hash sucesor, deriva el valor verdadero: calcula el SHA-256 de los bytes de la clave pública sucesora publicada y compáralo con lo que firmó cada declaración. Luego comprueba tus veredictos con los resultados impresos.",
+   "fr": "Prenez les deux déclarations de la pièce. Pour chaque champ de hash, comptez ses caractères et nommez le verdict : WELL-FORMED ou MALFORMED. Pour le hash successeur, dérivez la vraie valeur : calculez le SHA-256 des octets de la clé publique successeur publiée et comparez-le à ce que chaque déclaration a signé. Vérifiez ensuite vos verdicts avec les résultats imprimés.",
+   "it": "Prendi le due dichiarazioni dell'esposizione. Per ogni campo hash, conta i suoi caratteri e nomina il verdetto: WELL-FORMED oppure MALFORMED. Per l'hash successore, deriva il valore vero: calcola lo SHA-256 dei byte della chiave pubblica successore pubblicata e confrontalo con ciò che ogni dichiarazione ha firmato. Poi verifica i tuoi verdetti con i risultati stampati.",
+   "nl": "Neem de twee verklaringen in het bewijsstuk. Tel voor elk hashveld de tekens en noem het oordeel: WELL-FORMED of MALFORMED. Leid voor de opvolgerhash de juiste waarde af: bereken de SHA-256 van de bytes van de gepubliceerde opvolgersleutel en vergelijk die met wat elke verklaring heeft ondertekend. Controleer daarna je oordelen aan de hand van de afgedrukte resultaten.",
+   "ja": "展示にある二つの声明を取り上げてください。各ハッシュフィールドについて文字数を数え、判定を述べてください。WELL-FORMED か MALFORMED です。後継ハッシュについては、正しい値を導き出してください。公開されている後継公開鍵のバイト列のSHA-256を計算し、それぞれの声明が署名した値と比べます。その後、自分の判定を印字された結果と照らし合わせてください。"
+  },
+  {
+   "en": "Both signatures verify. That is the hard edge of this lesson. Verification answered the question it was asked, whether this key signed these bytes, and the answer was yes both times. Whether the bytes say something true is a different question, and nothing in a signature reaches it.",
+   "mr": "Donhi sahya padtalnit kharya thartat. Hich ya pathachi kathin kad aahe. Verification ne tyala vicharlelya prashnache uttar dile, hya key ne he bytes sahi kele ka, ani donhi vela uttar ho hote. Te bytes kahi khare sangtat ka ha vegla prashna aahe, ani sahi madhil kahihi tyaparyant pohochat nahi.",
+   "es": "Ambas firmas se verifican. Ese es el filo duro de esta lección. La verificación respondió a la pregunta que se le hizo, si esta clave firmó estos bytes, y la respuesta fue sí las dos veces. Si los bytes dicen algo verdadero es otra pregunta, y nada en una firma llega hasta ella.",
+   "fr": "Les deux signatures se vérifient. C'est l'arête vive de cette leçon. La vérification a répondu à la question qu'on lui posait, à savoir si cette clé a signé ces octets, et la réponse a été oui les deux fois. Savoir si ces octets disent quelque chose de vrai est une autre question, et rien dans une signature ne l'atteint.",
+   "it": "Entrambe le firme si verificano. Questo è lo spigolo duro di questa lezione. La verifica ha risposto alla domanda che le era stata posta, se questa chiave abbia firmato questi byte, e la risposta è stata sì entrambe le volte. Se i byte dicano qualcosa di vero è un'altra domanda, e nulla in una firma la raggiunge.",
+   "nl": "Beide handtekeningen kloppen. Dat is de harde rand van deze les. De verificatie beantwoordde de vraag die haar gesteld werd, of deze sleutel deze bytes heeft ondertekend, en het antwoord was beide keren ja. Of de bytes iets waars zeggen is een andere vraag, en niets in een handtekening reikt daartoe.",
+   "ja": "どちらの署名も検証に通ります。これがこのレッスンの厳しい核心です。検証は、問われた問い、つまりこの鍵がこのバイト列に署名したかどうかに答え、その答えは二度とも「はい」でした。そのバイト列が真実を述べているかどうかは別の問いであり、署名の中のどんなものもそこには届きません。"
+  },
+  {
+   "en": "Remediation",
+   "mr": "Upaay",
+   "es": "Remediación",
+   "fr": "Correction",
+   "it": "Rimedio",
+   "nl": "Herstel",
+   "ja": "修復"
+  },
+  {
+   "en": "The v2 statement was not edited or withdrawn. It stands as filed, with its valid signature over its defective field. A third attestation was issued and anchored at anchor chain 350. Its successor hash is read from the record and cross-checked three ways, its builder asserts the form of every hash field before signing, and its note says in plain words what was wrong with v2. The correction is a new signed statement that names the old one, because a signed statement cannot be repaired in place: changing one character would break the signature that makes it a record.",
+   "mr": "v2 vidhan badalle gele nahi kinva mage ghetle gele nahi. Te file kelya pramanech ubhe aahe, tyachya doshi field var tyachi vaidh sahi aslele. Tisre attestation jari kele gele ani anchor chain 350 var anchor kele gele. Tyacha successor hash record madhun vachla jato ani teen prakare padtalla jato, tyacha builder sahi purvi pratyek hash field cha form tapasto, ani tyachi note sadhya shabdat sangte ki v2 madhe kay chukle hote. Durusti mhanje junya vidhanache naav ghenare nave sahi kelele vidhan, karan sahi kelele vidhan jagevar durust karta yet nahi: eka akshar badalle tar tyala record banavnari sahi modte.",
+   "es": "La declaración v2 no se editó ni se retiró. Permanece tal como se registró, con su firma válida sobre su campo defectuoso. Se emitió una tercera atestación, anclada en la entrada 350 de la cadena ancla. Su hash sucesor se lee del registro y se coteja de tres maneras, su constructor comprueba la forma de cada campo de hash antes de firmar, y su nota dice con palabras claras qué estaba mal en v2. La corrección es una nueva declaración firmada que nombra a la anterior, porque una declaración firmada no puede repararse en su sitio: cambiar un carácter rompería la firma que la convierte en registro.",
+   "fr": "La déclaration v2 n'a été ni modifiée ni retirée. Elle demeure telle qu'elle a été déposée, avec sa signature valide sur son champ défectueux. Une troisième attestation a été émise et ancrée à l'entrée 350 de la chaîne d'ancrage. Son hash successeur est lu dans le registre et recoupé de trois façons, son constructeur vérifie la forme de chaque champ de hash avant de signer, et sa note dit en termes clairs ce qui n'allait pas dans v2. La correction est une nouvelle déclaration signée qui nomme l'ancienne, parce qu'une déclaration signée ne peut pas être réparée sur place : changer un seul caractère briserait la signature qui en fait un enregistrement.",
+   "it": "La dichiarazione v2 non è stata modificata né ritirata. Resta come è stata depositata, con la sua firma valida sul suo campo difettoso. È stata emessa una terza attestazione, ancorata alla voce 350 della catena di ancoraggio. Il suo hash successore è letto dal registro e verificato in tre modi, il suo costruttore controlla la forma di ogni campo hash prima di firmare, e la sua nota dice in parole semplici che cosa non andava in v2. La correzione è una nuova dichiarazione firmata che nomina quella vecchia, perché una dichiarazione firmata non può essere riparata sul posto: cambiare un carattere romperebbe la firma che ne fa un registro.",
+   "nl": "De v2-verklaring is niet bewerkt of ingetrokken. Ze staat zoals ze is ingediend, met haar geldige handtekening over haar gebrekkige veld. Er is een derde attestatie uitgegeven en verankerd op ankerketen 350. Haar opvolgerhash wordt uit het record gelezen en op drie manieren gecontroleerd, haar bouwer controleert vóór het ondertekenen de vorm van elk hashveld, en haar notitie zegt in gewone woorden wat er mis was met v2. De correctie is een nieuwe ondertekende verklaring die de oude noemt, omdat een ondertekende verklaring niet ter plaatse kan worden hersteld: één teken wijzigen zou de handtekening breken die haar tot een record maakt.",
+   "ja": "v2の声明は編集も撤回もされませんでした。欠陥のあるフィールドに対する有効な署名とともに、登録されたままの形で残っています。三番目の証明が発行され、アンカーチェーン350にアンカーされました。その後継ハッシュは記録から読み取られ、三通りに照合されています。その作成プログラムは署名の前にすべてのハッシュフィールドの形式を確認し、その注記はv2の何が誤っていたかを平易な言葉で述べています。訂正は、古い声明を名指しする新しい署名付き声明です。署名された声明は、その場で修理することができないからです。一文字でも変えれば、それを記録たらしめている署名が壊れてしまいます。"
+  },
+  {
+   "en": "Assessment",
+   "mr": "Mulyankan",
+   "es": "Evaluación",
+   "fr": "Évaluation",
+   "it": "Valutazione",
+   "nl": "Beoordeling",
+   "ja": "評価"
+  },
+  {
+   "en": "1. What does a valid signature over the v2 statement establish, and what does it not establish? 2. Which field in the v2 statement is malformed, and how can you tell without knowing the right value? 3. Derive the right value from the record and say where the v2 value departs from it. 4. A transcription swaps one character for another and keeps the length. Which of the two detections catches it, and which does not? 5. Why was v2 left as filed, not edited?",
+   "mr": "1. v2 vidhanavaril vaidh sahi kay siddha karte, ani kay siddha karat nahi? 2. v2 vidhanatil konte field malformed aahe, ani barobar mulya mahit nastana te kase olakhta yete? 3. Record madhun barobar mulya kadha ani v2 che mulya tyapasun kuthe vegle hote te sanga. 4. Eka transcription eka akshar badlun dusre thevte ani lambi tashich thevte. Don detection paiki konte te pakadte, ani konte nahi? 5. v2 badalnyaaivaji file kelya pramanech ka thevle gele?",
+   "es": "1. ¿Qué establece una firma válida sobre la declaración v2, y qué no establece? 2. ¿Qué campo de la declaración v2 está mal formado, y cómo puedes saberlo sin conocer el valor correcto? 3. Deriva el valor correcto del registro y di dónde se aparta de él el valor de v2. 4. Una transcripción cambia un carácter por otro y conserva la longitud. ¿Cuál de las dos detecciones la descubre, y cuál no? 5. ¿Por qué se dejó v2 tal como se registró, en lugar de editarla?",
+   "fr": "1. Qu'établit une signature valide sur la déclaration v2, et que n'établit-elle pas ? 2. Quel champ de la déclaration v2 est mal formé, et comment le savoir sans connaître la bonne valeur ? 3. Dérivez la bonne valeur du registre et dites où la valeur de v2 s'en écarte. 4. Une transcription remplace un caractère par un autre et conserve la longueur. Laquelle des deux détections la repère, et laquelle ne la repère pas ? 5. Pourquoi v2 a-t-elle été laissée telle que déposée, au lieu d'être modifiée ?",
+   "it": "1. Che cosa stabilisce una firma valida sulla dichiarazione v2, e che cosa non stabilisce? 2. Quale campo della dichiarazione v2 è malformato, e come puoi capirlo senza conoscere il valore giusto? 3. Deriva il valore giusto dal registro e di' dove il valore di v2 se ne discosta. 4. Una trascrizione scambia un carattere con un altro e conserva la lunghezza. Quale dei due rilevamenti la coglie, e quale no? 5. Perché v2 è stata lasciata com'era stata depositata, invece di essere modificata?",
+   "nl": "1. Wat stelt een geldige handtekening over de v2-verklaring vast, en wat stelt ze niet vast? 2. Welk veld in de v2-verklaring is misvormd, en hoe kun je dat weten zonder de juiste waarde te kennen? 3. Leid de juiste waarde af uit het record en zeg waar de v2-waarde ervan afwijkt. 4. Een overschrijffout verwisselt één teken voor een ander en behoudt de lengte. Welke van de twee detecties vangt haar, en welke niet? 5. Waarom is v2 gelaten zoals ze was ingediend, in plaats van bewerkt?",
+   "ja": "1. v2の声明に対する有効な署名は何を立証し、何を立証しないのですか。2. v2の声明のどのフィールドが不正な形式ですか。また、正しい値を知らなくても、どうしてそれが分かるのですか。3. 記録から正しい値を導き出し、v2の値がどこでそれと食い違うかを述べてください。4. ある転記ミスが、一つの文字を別の文字に置き換え、長さは保っています。二つの検出のうち、どちらがそれを捉え、どちらが捉えないのですか。5. なぜv2は編集されず、登録されたままにされたのですか。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karte, ani kay siddha karat nahi",
+   "es": "Lo que demuestra, y lo que no demuestra",
+   "fr": "Ce que cela prouve, et ce que cela ne prouve pas",
+   "it": "Cosa dimostra, e cosa non dimostra",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "それが証明することと、証明しないこと"
+  },
+  {
+   "en": "What it proves: a signature binds a signer to bytes and carries no judgment about their truth, and a statement built from typed text can be signed, verified, and wrong. What it does not prove: that a well-formed statement is a true one. The form check is the cheaper half of the detection and catches only what breaks the form; this lesson claims no check that replaces deriving each value from the record.",
+   "mr": "He kay siddha karte: sahi sahi karnaryala bytes shi bandhte ani tyanchya satyabaddal konta hi nirnay vahat nahi, ani type kelelya majkuratun banavlele vidhan sahi kelele, padtallele, ani chukiche asu shakte. He kay siddha karat nahi: ki well-formed vidhan khare aste. Form check ha detection cha swasta ardha bhag aahe ani to fakt form modnarya goshti pakadto; ha paath pratyek mulya record madhun kadhnyachi jaga ghenarya kontyahi check cha dava karat nahi.",
+   "es": "Lo que demuestra: una firma vincula a un firmante con unos bytes y no lleva ningún juicio sobre su verdad, y una declaración construida a partir de texto tecleado puede estar firmada, verificada y ser errónea. Lo que no demuestra: que una declaración bien formada sea verdadera. La comprobación de forma es la mitad más barata de la detección y solo descubre lo que rompe la forma; esta lección no afirma tener ninguna comprobación que sustituya a derivar cada valor del registro.",
+   "fr": "Ce que cela prouve : une signature lie un signataire à des octets et ne porte aucun jugement sur leur vérité, et une déclaration construite à partir de texte tapé peut être signée, vérifiée, et fausse. Ce que cela ne prouve pas : qu'une déclaration bien formée soit vraie. Le contrôle de forme est la moitié la moins coûteuse de la détection et ne repère que ce qui brise la forme ; cette leçon ne prétend à aucun contrôle qui remplace la dérivation de chaque valeur à partir du registre.",
+   "it": "Che cosa dimostra: una firma lega un firmatario a dei byte e non porta alcun giudizio sulla loro verità, e una dichiarazione costruita con testo digitato può essere firmata, verificata e sbagliata. Che cosa non dimostra: che una dichiarazione ben formata sia vera. Il controllo di forma è la metà meno costosa del rilevamento e coglie solo ciò che rompe la forma; questa lezione non rivendica alcun controllo che sostituisca la derivazione di ogni valore dal registro.",
+   "nl": "Wat het bewijst: een handtekening bindt een ondertekenaar aan bytes en draagt geen oordeel over hun waarheid, en een verklaring die uit getypte tekst is opgebouwd kan ondertekend, geverifieerd en fout zijn. Wat het niet bewijst: dat een goedgevormde verklaring een ware verklaring is. De vormcontrole is de goedkopere helft van de detectie en vangt alleen wat de vorm breekt; deze les beweert geen controle te hebben die het afleiden van elke waarde uit het record vervangt.",
+   "ja": "これが証明すること：署名は署名者をバイト列に結び付けるものであり、その真偽についての判断は何も含みません。そして、手入力のテキストから組み立てられた声明は、署名され、検証され、なお誤っていることがあり得ます。これが証明しないこと：形式の整った声明が真であるということ。形式チェックは検出のうち安価な半分であり、形式を壊すものしか捉えません。このレッスンは、各値を記録から導き出すことに代わるチェックがあるとは主張しません。"
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50.",
+   "mr": "Shikshan khule aahe. Padtalni ha gated act aahe, manjur $0.50 var.",
+   "es": "El aprendizaje es abierto. La validación es el acto controlado, al precio ratificado de $0.50.",
+   "fr": "L'apprentissage est ouvert. La validation est l'acte contrôlé, au tarif ratifié de 0,50 $.",
+   "it": "L'apprendimento è aperto. La convalida è l'atto controllato, alla tariffa ratificata di $0.50.",
+   "nl": "Leren is open. Validatie is de gecontroleerde handeling, tegen het bekrachtigde tarief van $0,50.",
+   "ja": "学習は開かれています。検証はゲートされた行為で、批准された$0.50です。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Vishay suchikade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retour à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}

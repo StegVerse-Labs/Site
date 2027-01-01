@@ -1,0 +1,169 @@
+{
+ "page": "failure-concurrent-writers",
+ "title": "Two Children of One Entry — StegLearn",
+ "form": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "Two Children of One Entry",
+   "mr": "Eka entry chi don mule",
+   "es": "Dos hijas de una misma entrada",
+   "fr": "Deux enfants d'une même entrée",
+   "it": "Due figlie di una sola voce",
+   "nl": "Twee kinderen van één invoer",
+   "ja": "一つのエントリの二つの子"
+  },
+  {
+   "en": "A StegLearn lesson, from the Failure Series: Detection and Remediation — F-04. The specimens are lines 444 to 448 and 884 to 888 of the 8374 endpoint's receipt chain, on the public record.",
+   "mr": "StegLearn cha eka paath, Failure Series madhun: Detection and Remediation — F-04. Namune mhanje 8374 endpoint chya receipt chain chya oli 444 te 448 ani 884 te 888, sarvajanik record var.",
+   "es": "Una lección de StegLearn, de la Serie de Fallos: Detección y Remediación — F-04. Los especímenes son las líneas 444 a 448 y 884 a 888 de la cadena de recibos del endpoint 8374, en el registro público.",
+   "fr": "Une leçon StegLearn, de la Série des défaillances : Détection et correction — F-04. Les spécimens sont les lignes 444 à 448 et 884 à 888 de la chaîne de reçus du point d'accès 8374, dans le registre public.",
+   "it": "Una lezione StegLearn, dalla Serie dei guasti: Rilevamento e rimedio — F-04. Gli esemplari sono le righe da 444 a 448 e da 884 a 888 della catena di ricevute dell'endpoint 8374, nel registro pubblico.",
+   "nl": "Een StegLearn-les, uit de Foutenserie: Detectie en herstel — F-04. De specimens zijn regels 444 tot en met 448 en 884 tot en met 888 van de ontvangstketen van het 8374-eindpunt, in het openbare record.",
+   "ja": "StegLearnのレッスン、障害シリーズ「検出と修復」F-04。標本は8374エンドポイントのレシートチェーンの444行から448行と、884行から888行で、公開記録にあります。"
+  },
+  {
+   "en": "A receipt chain is a line. Each entry carries the hash of the entry before it, so each entry has one parent and should have at most one child. The line holds only if every writer appends to the true head. When two writers are alive and each holds its own idea of the head, both can append, and both appends are well formed: each hash recomputes, and each entry points at a real parent. Nothing is wrong inside either entry. What is wrong is that one parent now has two children.",
+   "mr": "Receipt chain mhanje eka resha. Pratyek entry tichya aadhichya entry cha hash vahte, mhanun pratyek entry la eka parent asto ani jastit jast eka child asava. Pratyek writer kharya head la jodto tevhach hi resha tikte. Jevha don writers jivant astat ani pratyekakade head chi swatahchi kalpana aste, tevha donhi append karu shaktat, ani donhi appends yogya rupat astat: pratyek hash punha mojlyavar julto, ani pratyek entry kharya parent kade bot dakhavte. Konatyahi entry chya aat kahi chukiche naste. Chuk hi aahe ki eka parent la aata don mule aahet.",
+   "es": "Una cadena de recibos es una línea. Cada entrada lleva el hash de la entrada anterior, así que cada entrada tiene una sola madre y debería tener como máximo una hija. La línea se sostiene solo si cada escritor añade a la cabeza verdadera. Cuando dos escritores están vivos y cada uno tiene su propia idea de la cabeza, ambos pueden añadir, y ambos añadidos están bien formados: cada hash se recalcula y cada entrada apunta a una madre real. No hay nada mal dentro de ninguna de las dos entradas. Lo que está mal es que una madre tiene ahora dos hijas.",
+   "fr": "Une chaîne de reçus est une ligne. Chaque entrée porte le hash de l'entrée précédente : chaque entrée a donc un seul parent et devrait avoir au plus un enfant. La ligne ne tient que si chaque écrivain ajoute à la vraie tête. Quand deux écrivains sont actifs et que chacun a sa propre idée de la tête, tous deux peuvent ajouter, et les deux ajouts sont bien formés : chaque hash se recalcule et chaque entrée désigne un parent réel. Rien n'est faux à l'intérieur de l'une ou de l'autre. Ce qui est faux, c'est qu'un parent a maintenant deux enfants.",
+   "it": "Una catena di ricevute è una linea. Ogni voce porta l'hash della voce precedente, quindi ogni voce ha un solo genitore e dovrebbe avere al massimo un figlio. La linea regge solo se ogni scrittore aggiunge alla vera testa. Quando due scrittori sono attivi e ciascuno ha la propria idea della testa, entrambi possono aggiungere, ed entrambe le aggiunte sono ben formate: ogni hash si ricalcola e ogni voce indica un genitore reale. Dentro nessuna delle due voci c'è qualcosa di sbagliato. Ciò che è sbagliato è che un genitore ha ora due figli.",
+   "nl": "Een ontvangstketen is een lijn. Elke invoer draagt de hash van de invoer ervoor, dus elke invoer heeft één ouder en hoort hoogstens één kind te hebben. De lijn houdt alleen stand als elke schrijver aan de echte kop toevoegt. Als er twee schrijvers actief zijn en elk een eigen idee van de kop heeft, kunnen beide toevoegen, en beide toevoegingen zijn goed gevormd: elke hash klopt bij herberekening en elke invoer wijst naar een echte ouder. Binnen geen van beide invoeren is iets mis. Wat mis is, is dat één ouder nu twee kinderen heeft.",
+   "ja": "レシートチェーンは一本の線です。各エントリは直前のエントリのハッシュを持つので、各エントリの親は一つで、子は多くても一つのはずです。この線が保たれるのは、すべての書き手が本当の先頭に追記するときだけです。二つの書き手が同時に動いていて、それぞれが先頭について自分の認識を持っていると、どちらも追記でき、どちらの追記も形式は正しくなります。どのハッシュも再計算すれば一致し、どのエントリも実在する親を指します。どちらのエントリの中にも誤りはありません。誤りは、一つの親に子が二つあることです。"
+  },
+  {
+   "en": "The specimen: on 9 December 2026 a running instance of the endpoint still held entry 444 as the head after two more entries, 445 and 446, had been written by another path. Five seconds later it appended its own 445 and 446, pointing at the same entry 444. It also took the next pair id a second time, so PAIR-000123 names two different pairs: a transcript on one branch and an authorization on the other. Nothing was overwritten. The file holds both branches one after the other, at lines 445 to 448, and the chain went on from the second.",
+   "mr": "Namuna: 9 December 2026 roji endpoint chi eka chalu instance ajunahi entry 444 lach head manat hoti, jari dusrya margane aankhi don entries, 445 ani 446, lihilya gelya hotya. Pach seconds nantar tine swatahchya 445 ani 446 jodlya, tyach entry 444 kade bot dakhvat. Tine pudhcha pair id dekhil dusryanda ghetla, mhanun PAIR-000123 don vegvegalya pairs che naav aahe: eka branch var transcript ani dusrya var authorization. Kahihi khodun lihile gele nahi. File madhe donhi branches ekamagun ek, oli 445 te 448 var aahet, ani chain dusrya branch pasun pudhe geli.",
+   "es": "El espécimen: el 9 de diciembre de 2026 una instancia en marcha del endpoint seguía teniendo la entrada 444 como cabeza después de que otra vía hubiera escrito dos entradas más, la 445 y la 446. Cinco segundos después añadió sus propias 445 y 446, que apuntan a la misma entrada 444. También tomó por segunda vez el siguiente identificador de par, así que PAIR-000123 nombra dos pares distintos: una transcripción en una rama y una autorización en la otra. No se sobrescribió nada. El archivo contiene ambas ramas, una tras otra, en las líneas 445 a 448, y la cadena siguió a partir de la segunda.",
+   "fr": "Le spécimen : le 9 décembre 2026, une instance active du point d'accès tenait encore l'entrée 444 pour la tête alors que deux autres entrées, 445 et 446, avaient été écrites par une autre voie. Cinq secondes plus tard, elle a ajouté ses propres 445 et 446, qui désignent la même entrée 444. Elle a aussi pris une seconde fois l'identifiant de paire suivant, si bien que PAIR-000123 nomme deux paires différentes : une transcription sur une branche et une autorisation sur l'autre. Rien n'a été écrasé. Le fichier contient les deux branches l'une après l'autre, aux lignes 445 à 448, et la chaîne a continué à partir de la seconde.",
+   "it": "L'esemplare: il 9 dicembre 2026 un'istanza attiva dell'endpoint considerava ancora la voce 444 come testa dopo che altre due voci, 445 e 446, erano state scritte per un'altra via. Cinque secondi dopo ha aggiunto le proprie 445 e 446, che indicano la stessa voce 444. Ha anche preso una seconda volta l'identificatore di coppia successivo, quindi PAIR-000123 nomina due coppie diverse: una trascrizione su un ramo e un'autorizzazione sull'altro. Nulla è stato sovrascritto. Il file contiene entrambi i rami uno dopo l'altro, alle righe da 445 a 448, e la catena è proseguita dal secondo.",
+   "nl": "Het specimen: op 9 december 2026 hield een draaiende instantie van het eindpunt invoer 444 nog voor de kop nadat er langs een andere weg twee invoeren, 445 en 446, waren bijgeschreven. Vijf seconden later voegde zij haar eigen 445 en 446 toe, die naar dezelfde invoer 444 wijzen. Zij nam ook het volgende paar-id een tweede keer, zodat PAIR-000123 twee verschillende paren benoemt: een transcript op de ene tak en een autorisatie op de andere. Er is niets overschreven. Het bestand bevat beide takken na elkaar, op regels 445 tot en met 448, en de keten ging verder vanaf de tweede.",
+   "ja": "標本：2026年12月9日、別の経路で445と446の二つのエントリが書かれた後も、稼働中のエンドポイントの一つのインスタンスはエントリ444を先頭とみなしていました。五秒後、そのインスタンスは自分の445と446を追記し、どちらの枝も同じエントリ444から伸びることになりました。次のペアIDも二度使われたため、PAIR-000123は二つの異なるペアの名前になっています。一方の枝ではトランスクリプト、もう一方では認可です。上書きされたものはありません。ファイルには両方の枝が445行から448行に続けて収まっており、チェーンは二つ目の枝から先へ進みました。"
+  },
+  {
+   "en": "Detection",
+   "mr": "Shodh",
+   "es": "Detección",
+   "fr": "Détection",
+   "it": "Rilevamento",
+   "nl": "Detectie",
+   "ja": "検出"
+  },
+  {
+   "en": "Follow the links, not the order of the lines. For each entry, read its prev value and find the entry whose hash it is: that entry is the parent. A parent named twice is a fork, and the two entries that name it begin the two branches. Do not stop at the first mismatch. A replay that reads the file from top to bottom finds a broken link at line 447, which is true and says too little, because a damaged line would look the same. Two children of one parent, with every hash recomputing, is a fork, and a reader is owed both branches by name.",
+   "mr": "Olinchya kramane nahi, links chya mage ja. Pratyek entry sathi ticha prev vacha ani to jya entry cha hash aahe ti entry shodha: ti entry mhanje parent. Don vela naav ghetlela parent mhanje fork, ani tyache naav ghenarya don entries pasun don branches suru hotat. Pahilyach mismatch var thambu naka. File varun khali vachnarya replay la ol 447 var tutleli link milte; te khare aahe pan apure aahe, karan kharab jhaleli ol dekhil tashich disel. Eka parent chi don mule, ani pratyek hash punha julnara, mhanje fork, ani vachakala donhi branches chi nave milaylach havit.",
+   "es": "Sigue los enlaces, no el orden de las líneas. Para cada entrada, lee su valor prev y busca la entrada a la que pertenece ese hash: esa entrada es la madre. Una madre nombrada dos veces es una bifurcación, y las dos entradas que la nombran inician las dos ramas. No te detengas en la primera discrepancia. Una reproducción que lee el archivo de arriba abajo encuentra un enlace roto en la línea 447, lo cual es cierto y dice demasiado poco, porque una línea dañada se vería igual. Dos hijas de una misma madre, con todos los hashes recalculándose, son una bifurcación, y al lector se le deben ambas ramas por su nombre.",
+   "fr": "Suivez les liens, pas l'ordre des lignes. Pour chaque entrée, lisez sa valeur prev et trouvez l'entrée dont c'est le hash : cette entrée est le parent. Un parent nommé deux fois est une bifurcation, et les deux entrées qui le nomment commencent les deux branches. Ne vous arrêtez pas au premier écart. Un rejeu qui lit le fichier de haut en bas trouve un lien rompu à la ligne 447, ce qui est vrai et en dit trop peu, car une ligne endommagée aurait le même aspect. Deux enfants d'un même parent, avec tous les hash qui se recalculent, c'est une bifurcation, et le lecteur a droit aux deux branches, nommément.",
+   "it": "Segui i collegamenti, non l'ordine delle righe. Per ogni voce, leggi il suo valore prev e trova la voce di cui è l'hash: quella voce è il genitore. Un genitore nominato due volte è una biforcazione, e le due voci che lo nominano danno inizio ai due rami. Non fermarti alla prima discordanza. Una riproduzione che legge il file dall'alto in basso trova un collegamento interrotto alla riga 447, il che è vero e dice troppo poco, perché una riga danneggiata avrebbe lo stesso aspetto. Due figli di un solo genitore, con ogni hash che si ricalcola, sono una biforcazione, e al lettore spettano entrambi i rami, per nome.",
+   "nl": "Volg de koppelingen, niet de volgorde van de regels. Lees voor elke invoer de prev-waarde en zoek de invoer waarvan dat de hash is: die invoer is de ouder. Een ouder die twee keer genoemd wordt, is een vertakking, en de twee invoeren die hem noemen, beginnen de twee takken. Stop niet bij de eerste afwijking. Een herafspeling die het bestand van boven naar beneden leest, vindt een verbroken koppeling op regel 447. Dat is waar en zegt te weinig, want een beschadigde regel zou er net zo uitzien. Twee kinderen van één ouder, waarbij elke hash klopt, is een vertakking, en een lezer heeft recht op beide takken, bij naam.",
+   "ja": "行の順序ではなく、リンクをたどってください。各エントリのprevの値を読み、それをハッシュとして持つエントリを探します。そのエントリが親です。二度名指しされた親があれば、それが分岐であり、その親を名指しする二つのエントリが二つの枝の始まりです。最初の不一致で止まらないでください。ファイルを上から下へ読む再生は、447行で切れたリンクを見つけます。それは事実ですが、十分ではありません。壊れた行でも同じように見えるからです。すべてのハッシュが再計算で一致し、一つの親に子が二つあるなら、それは分岐であり、読者には両方の枝が名前で示されなければなりません。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kriti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "In each exhibit, find the parent of every entry after the first, and look for a parent with two children. Name the verdict: FORK, with the parent and the first line of each branch; or NO FORK. Then check your verdicts against the printed results.",
+   "mr": "Pratyek exhibit madhe, pahili sodun pratyek entry cha parent shodha, ani don mule asnara parent paha. Nikal sanga: FORK, parent ani pratyek branch chi pahili ol yansah; kinva NO FORK. Mag tumche nikal chhaplelya nikalanshi tapasa.",
+   "es": "En cada exhibición, busca la madre de cada entrada después de la primera y mira si hay una madre con dos hijas. Nombra el veredicto: FORK, con la madre y la primera línea de cada rama; o NO FORK. Luego comprueba tus veredictos con los resultados impresos.",
+   "fr": "Dans chaque pièce, trouvez le parent de chaque entrée après la première, et cherchez un parent qui a deux enfants. Nommez le verdict : FORK, avec le parent et la première ligne de chaque branche ; ou NO FORK. Vérifiez ensuite vos verdicts avec les résultats imprimés.",
+   "it": "In ogni esposizione, trova il genitore di ogni voce dopo la prima e cerca un genitore con due figli. Nomina il verdetto: FORK, con il genitore e la prima riga di ciascun ramo; oppure NO FORK. Poi verifica i tuoi verdetti con i risultati stampati.",
+   "nl": "Zoek in elk bewijsstuk de ouder van elke invoer na de eerste, en kijk of er een ouder met twee kinderen is. Noem het oordeel: FORK, met de ouder en de eerste regel van elke tak; of NO FORK. Controleer daarna je oordelen aan de hand van de afgedrukte resultaten.",
+   "ja": "それぞれの展示で、最初のエントリを除くすべてのエントリの親を見つけ、子が二つある親を探してください。判定を述べてください。FORK（親と、それぞれの枝の最初の行を添えて）、またはNO FORKです。その後、自分の判定を印字された結果と照らし合わせてください。"
+  },
+  {
+   "en": "Exhibit B is the trap. Its stored index jumps from 884 to 887, which looks worse than anything in exhibit A, yet every entry points at the line before it. The jump is the fork's own aftermath being closed: from line 447 to line 886 every entry was stored with an index two lower than its line number, and at line 887 a new rule took the index from the line number again. The index is a label the writer assigns, and on this chain it stands outside the hash. The link is what the hash binds, so the link is what you follow.",
+   "mr": "Exhibit B ha sapla aahe. Tyacha stored index 884 varun 887 var udi marto, he exhibit A madhil kashahipeksha vait diste, tari pratyek entry tichya aadhichya olikade bot dakhavte. Hi udi mhanje fork chya parinamacha shevat: ol 447 pasun ol 886 paryant pratyek entry chya olichya kramankapeksha don ne kami index sathavla gela hota, ani ol 887 var navya niyamane index punha olichya kramankavarun ghetla. Index ha writer ne dilela label aahe, ani ya chain var to hash chya baher aahe. Hash link la bandhto, mhanun link chyach mage jayche.",
+   "es": "La exhibición B es la trampa. Su índice almacenado salta de 884 a 887, lo que parece peor que cualquier cosa de la exhibición A, y sin embargo cada entrada apunta a la línea anterior. El salto es el cierre de las secuelas de la propia bifurcación: desde la línea 447 hasta la 886, cada entrada se guardó con un índice dos unidades menor que su número de línea, y en la línea 887 una regla nueva volvió a tomar el índice del número de línea. El índice es una etiqueta que asigna el escritor, y en esta cadena queda fuera del hash. Lo que el hash vincula es el enlace, así que lo que se sigue es el enlace.",
+   "fr": "La pièce B est le piège. Son index enregistré saute de 884 à 887, ce qui paraît pire que tout ce que montre la pièce A, et pourtant chaque entrée désigne la ligne qui la précède. Ce saut referme les suites de la bifurcation elle-même : de la ligne 447 à la ligne 886, chaque entrée a été enregistrée avec un index inférieur de deux à son numéro de ligne, et à la ligne 887 une nouvelle règle a repris l'index du numéro de ligne. L'index est une étiquette que l'écrivain attribue, et sur cette chaîne il reste en dehors du hash. Ce que le hash lie, c'est le lien ; c'est donc le lien que l'on suit.",
+   "it": "L'esposizione B è la trappola. Il suo indice registrato salta da 884 a 887, il che sembra peggio di qualsiasi cosa nell'esposizione A, eppure ogni voce indica la riga precedente. Il salto chiude gli strascichi della biforcazione stessa: dalla riga 447 alla riga 886 ogni voce è stata registrata con un indice inferiore di due al suo numero di riga, e alla riga 887 una nuova regola ha ripreso l'indice dal numero di riga. L'indice è un'etichetta assegnata dallo scrittore, e su questa catena sta fuori dall'hash. Ciò che l'hash lega è il collegamento, quindi è il collegamento che si segue.",
+   "nl": "Bewijsstuk B is de valstrik. De opgeslagen index springt van 884 naar 887, wat er erger uitziet dan alles in bewijsstuk A, en toch wijst elke invoer naar de regel ervoor. De sprong sluit de nasleep van de vertakking zelf af: van regel 447 tot en met regel 886 werd elke invoer opgeslagen met een index die twee lager was dan het regelnummer, en op regel 887 nam een nieuwe regel de index weer uit het regelnummer over. De index is een label dat de schrijver toekent, en op deze keten valt hij buiten de hash. Wat de hash bindt, is de koppeling, dus volg je de koppeling.",
+   "ja": "展示Bは罠です。保存されたインデックスは884から887へ飛んでおり、展示Aのどれよりも悪く見えますが、どのエントリもすぐ前の行を指しています。この飛びは、分岐そのものの後始末です。447行から886行まで、すべてのエントリは行番号より二つ小さいインデックスで保存されていました。887行で新しい規則が、インデックスを再び行番号から取るようにしました。インデックスは書き手が付けるラベルであり、このチェーンではハッシュの外にあります。ハッシュが結び付けるのはリンクです。だから、たどるのはリンクです。"
+  },
+  {
+   "en": "Remediation",
+   "mr": "Upaay",
+   "es": "Remediación",
+   "fr": "Correction",
+   "it": "Rimedio",
+   "nl": "Herstel",
+   "ja": "修復"
+  },
+  {
+   "en": "The remediation stands in three parts. The writer was changed: under the head guard, receipted in PAIR-000126, every writer checks its cached head against the file before it appends, moves to the file's head when the two disagree, and refuses when the file is behind or its last line is torn. The filed entries were not edited or removed, because both branches carry real acts and only their placement forked. And the fork was declared on the chain: PAIR-000127 names the parent, the branch at lines 447 to 452, the reused pair id and the offset of two, so the public verifier prints the fork as accounted. It neither hides the fork nor calls the file corrupt.",
+   "mr": "Remediation teen bhagat ubhe aahe. Writer badalla gela: PAIR-000126 madhe pavti aslelya head guard nusar, pratyek writer append karnyaaadhi swatahkadcha head file shi tapasto, donhi julat nastil tar file chya head var jato, ani file mage asel kinva tichi shevatchi ol tutleli asel tar nakar deto. File jhalelya entries badallya kinva kadhlya gelya nahit, karan donhi branches madhe kharya krutya aahet ani fakt tyanchi jaga fork jhali. Ani fork chain varach jahir kela gela: PAIR-000127 parent, oli 447 te 452 varil branch, punha vaparlela pair id ani don cha offset yanchi nave sangte, mhanun public verifier fork la hishobat gheun chhapto. To fork lapvat nahi ani file kharab aahe asehi mhanat nahi.",
+   "es": "La remediación tiene tres partes. Se cambió el escritor: con la guarda de cabeza, con recibo en PAIR-000126, cada escritor comprueba su cabeza en caché contra el archivo antes de añadir, pasa a la cabeza del archivo cuando no coinciden, y se niega cuando el archivo va por detrás o su última línea está rota. Las entradas registradas no se editaron ni se eliminaron, porque ambas ramas llevan actos reales y solo se bifurcó su ubicación. Y la bifurcación se declaró en la cadena: PAIR-000127 nombra la madre, la rama en las líneas 447 a 452, el identificador de par reutilizado y el desfase de dos, de modo que el verificador público imprime la bifurcación como contabilizada. Ni la oculta ni llama corrupto al archivo.",
+   "fr": "La correction tient en trois parties. L'écrivain a été modifié : avec la garde de tête, consignée dans PAIR-000126, chaque écrivain compare sa tête en cache au fichier avant d'ajouter, passe à la tête du fichier quand les deux diffèrent, et refuse quand le fichier est en retard ou que sa dernière ligne est déchirée. Les entrées déposées n'ont été ni modifiées ni retirées, car les deux branches portent des actes réels et seul leur emplacement a bifurqué. Et la bifurcation a été déclarée sur la chaîne : PAIR-000127 nomme le parent, la branche aux lignes 447 à 452, l'identifiant de paire réutilisé et le décalage de deux, si bien que le vérificateur public affiche la bifurcation comme prise en compte. Il ne la cache pas et ne déclare pas le fichier corrompu.",
+   "it": "Il rimedio consiste in tre parti. Lo scrittore è stato cambiato: con la guardia della testa, ricevutata in PAIR-000126, ogni scrittore confronta la propria testa in cache con il file prima di aggiungere, passa alla testa del file quando le due non coincidono, e rifiuta quando il file è indietro o la sua ultima riga è strappata. Le voci depositate non sono state modificate né rimosse, perché entrambi i rami portano atti reali e solo la loro collocazione si è biforcata. E la biforcazione è stata dichiarata sulla catena: PAIR-000127 nomina il genitore, il ramo alle righe da 447 a 452, l'identificatore di coppia riutilizzato e lo scarto di due, così il verificatore pubblico stampa la biforcazione come contabilizzata. Non la nasconde e non dichiara corrotto il file.",
+   "nl": "Het herstel bestaat uit drie delen. De schrijver is gewijzigd: onder de kopbewaking, vastgelegd in PAIR-000126, vergelijkt elke schrijver zijn gecachte kop met het bestand voordat hij toevoegt, gaat hij naar de kop van het bestand als de twee verschillen, en weigert hij als het bestand achterloopt of de laatste regel gescheurd is. De ingediende invoeren zijn niet bewerkt of verwijderd, want beide takken dragen echte handelingen en alleen hun plaats is vertakt. En de vertakking is op de keten verklaard: PAIR-000127 noemt de ouder, de tak op regels 447 tot en met 452, het hergebruikte paar-id en de verschuiving van twee, zodat de openbare verificateur de vertakking als verantwoord afdrukt. Hij verbergt haar niet en noemt het bestand niet corrupt.",
+   "ja": "修復は三つの部分から成ります。まず書き手が変更されました。PAIR-000126に記録された先頭ガードの下で、すべての書き手は追記の前に、手元に保持した先頭をファイルと照合します。両者が食い違えばファイルの先頭に移り、ファイルが遅れているか、最後の行が途中で切れていれば追記を拒否します。次に、登録済みのエントリは編集も削除もされませんでした。両方の枝は実際の行為を記録しており、分岐したのはその位置だけだからです。そして分岐はチェーン上で宣言されました。PAIR-000127は、親、447行から452行の枝、二度使われたペアID、二つ分のずれを名指ししています。そのため公開の検証器は、分岐を説明済みとして表示します。分岐を隠すことも、ファイルを破損と呼ぶこともありません。"
+  },
+  {
+   "en": "Assessment",
+   "mr": "Mulyankan",
+   "es": "Evaluación",
+   "fr": "Évaluation",
+   "it": "Valutazione",
+   "nl": "Beoordeling",
+   "ja": "評価"
+  },
+  {
+   "en": "1. Every hash on both branches recomputes. Why does that not show that the chain is one line? 2. In exhibit A, name the parent with two children and the first line of each branch. 3. Exhibit B has a gap in its stored index. State why that is not a fork. 4. The guard makes a writer check the file before it appends. Which moment in the specimen would it have changed, and what would the writer have done instead?",
+   "mr": "1. Donhi branches varil pratyek hash punha julto. Tyamule chain ek resha aahe he ka siddha hot nahi? 2. Exhibit A madhe, don mule asnarya parent che naav ani pratyek branch chi pahili ol sanga. 3. Exhibit B chya stored index madhe gap aahe. To fork ka nahi te sanga. 4. Guard mule writer append karnyaaadhi file tapasto. Namunyatil konta kshan tyane badalla asta, ani writer ne tyaivaji kay kele aste?",
+   "es": "1. Todos los hashes de ambas ramas se recalculan. ¿Por qué eso no demuestra que la cadena sea una sola línea? 2. En la exhibición A, nombra la madre con dos hijas y la primera línea de cada rama. 3. La exhibición B tiene un hueco en su índice almacenado. Di por qué eso no es una bifurcación. 4. La guarda hace que el escritor compruebe el archivo antes de añadir. ¿Qué momento del espécimen habría cambiado, y qué habría hecho el escritor en su lugar?",
+   "fr": "1. Tous les hash des deux branches se recalculent. Pourquoi cela ne montre-t-il pas que la chaîne est une seule ligne ? 2. Dans la pièce A, nommez le parent qui a deux enfants et la première ligne de chaque branche. 3. La pièce B présente un trou dans son index enregistré. Dites pourquoi ce n'est pas une bifurcation. 4. La garde oblige l'écrivain à vérifier le fichier avant d'ajouter. Quel moment du spécimen aurait-elle changé, et qu'aurait fait l'écrivain à la place ?",
+   "it": "1. Ogni hash su entrambi i rami si ricalcola. Perché questo non dimostra che la catena sia una sola linea? 2. Nell'esposizione A, nomina il genitore con due figli e la prima riga di ciascun ramo. 3. L'esposizione B ha un salto nel suo indice registrato. Di' perché non è una biforcazione. 4. La guardia fa sì che lo scrittore controlli il file prima di aggiungere. Quale momento dell'esemplare avrebbe cambiato, e che cosa avrebbe fatto lo scrittore invece?",
+   "nl": "1. Elke hash op beide takken klopt bij herberekening. Waarom toont dat niet aan dat de keten één lijn is? 2. Noem in bewijsstuk A de ouder met twee kinderen en de eerste regel van elke tak. 3. Bewijsstuk B heeft een gat in de opgeslagen index. Zeg waarom dat geen vertakking is. 4. De bewaking laat een schrijver het bestand controleren voordat hij toevoegt. Welk moment in het specimen zou dat hebben veranderd, en wat zou de schrijver in plaats daarvan hebben gedaan?",
+   "ja": "1. 両方の枝のハッシュはすべて再計算で一致します。それでもチェーンが一本の線だと示せないのはなぜですか。2. 展示Aで、子が二つある親と、それぞれの枝の最初の行を答えてください。3. 展示Bの保存されたインデックスには飛びがあります。それが分岐ではない理由を述べてください。4. ガードは、書き手に追記の前にファイルを確認させます。標本のどの時点が変わり、書き手は代わりに何をしたはずですか。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karte, ani kay siddha karat nahi",
+   "es": "Lo que demuestra, y lo que no demuestra",
+   "fr": "Ce que cela prouve, et ce que cela ne prouve pas",
+   "it": "Cosa dimostra, e cosa non dimostra",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "それが証明することと、証明しないこと"
+  },
+  {
+   "en": "What it proves: two writers can each write a perfectly formed entry and together break the line, and following the links finds the place exactly, from the public file alone. What it does not prove: which branch is the right one. Both children are valid as entries, and choosing between them takes a declaration on the record, not a hash. Nor does a chain without a fork prove that only one writer was alive: a guard that catches a stale head leaves a straight line behind it.",
+   "mr": "He kay siddha karte: don writers pratyeki purnapane yogya entry lihu shaktat ani ekatra ti resha modu shaktat, ani links chya mage gelyane fakt public file varun ti jaga nemki sapadte. He kay siddha karat nahi: konti branch yogya aahe. Donhi mule entries mhanun vaidh aahet, ani tyatun nivad karnyasathi record varil ghoshna lagte, hash nahi. Tasech fork nasleli chain he siddha karat nahi ki ekach writer jivant hota: juna head pakadnara guard aaplya mage saral reshach sodto.",
+   "es": "Lo que demuestra: dos escritores pueden escribir cada uno una entrada perfectamente formada y juntos romper la línea, y siguiendo los enlaces se encuentra el lugar exacto, solo con el archivo público. Lo que no demuestra: cuál de las ramas es la correcta. Ambas hijas son válidas como entradas, y elegir entre ellas requiere una declaración en el registro, no un hash. Tampoco una cadena sin bifurcación demuestra que solo hubiera un escritor vivo: una guarda que detecta una cabeza obsoleta deja tras de sí una línea recta.",
+   "fr": "Ce que cela prouve : deux écrivains peuvent écrire chacun une entrée parfaitement formée et, ensemble, rompre la ligne ; suivre les liens trouve l'endroit exact, à partir du seul fichier public. Ce que cela ne prouve pas : quelle branche est la bonne. Les deux enfants sont valides en tant qu'entrées, et choisir entre eux demande une déclaration au registre, pas un hash. Une chaîne sans bifurcation ne prouve pas non plus qu'un seul écrivain était actif : une garde qui rattrape une tête périmée laisse derrière elle une ligne droite.",
+   "it": "Che cosa dimostra: due scrittori possono scrivere ciascuno una voce perfettamente formata e insieme spezzare la linea, e seguendo i collegamenti si trova il punto esatto, dal solo file pubblico. Che cosa non dimostra: quale ramo sia quello giusto. Entrambi i figli sono validi come voci, e scegliere tra loro richiede una dichiarazione nel registro, non un hash. Nemmeno una catena senza biforcazioni dimostra che un solo scrittore fosse attivo: una guardia che intercetta una testa superata lascia dietro di sé una linea retta.",
+   "nl": "Wat het bewijst: twee schrijvers kunnen elk een volmaakt gevormde invoer schrijven en samen de lijn breken, en wie de koppelingen volgt, vindt de plek precies, uit het openbare bestand alleen. Wat het niet bewijst: welke tak de juiste is. Beide kinderen zijn als invoer geldig, en kiezen tussen de twee vraagt een verklaring in het record, geen hash. Een keten zonder vertakking bewijst ook niet dat er maar één schrijver actief was: een bewaking die een verouderde kop opvangt, laat een rechte lijn achter.",
+   "ja": "これが証明すること：二つの書き手がそれぞれ完全に正しい形式のエントリを書き、合わせて線を壊すことがあります。リンクをたどれば、公開ファイルだけからその場所を正確に見つけられます。これが証明しないこと：どちらの枝が正しいか。どちらの子もエントリとしては有効であり、どちらかを選ぶには、ハッシュではなく記録上の宣言が必要です。また、分岐のないチェーンは、動いていた書き手が一つだけだったことも証明しません。古い先頭を捉えるガードは、後にまっすぐな線を残すからです。"
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50.",
+   "mr": "Shikshan khule aahe. Padtalni ha gated act aahe, manjur $0.50 var.",
+   "es": "El aprendizaje es abierto. La validación es el acto controlado, al precio ratificado de $0.50.",
+   "fr": "L'apprentissage est ouvert. La validation est l'acte contrôlé, au tarif ratifié de 0,50 $.",
+   "it": "L'apprendimento è aperto. La convalida è l'atto controllato, alla tariffa ratificata di $0.50.",
+   "nl": "Leren is open. Validatie is de gecontroleerde handeling, tegen het bekrachtigde tarief van $0,50.",
+   "ja": "学習は開かれています。検証はゲートされた行為で、批准された$0.50です。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Vishay suchikade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retour à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}
