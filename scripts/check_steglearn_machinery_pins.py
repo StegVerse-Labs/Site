@@ -40,6 +40,14 @@ REGEX_AFTER_PUNCT = set("(,=:[!&|?{;+-*%<>~^")
 REGEX_AFTER_WORD = {"return", "typeof", "case", "in", "delete", "void", "throw", "new", "else", "do",
                     "instanceof", "yield", "await"}
 CONTROL_HEADS = {"if", "while", "for", "with"}
+# JavaScript's line terminators. A line comment ends at any of them, not only at LF.
+LINE_ENDS = "\n\r\u2028\u2029"
+LINE_BREAK = re.compile("\r\n|[\n\r\u2028\u2029]")
+
+
+def line_of(text: str, offset: int) -> int:
+    """The 1-based line of an offset, counting every JavaScript line terminator (CRLF as one)."""
+    return len(LINE_BREAK.findall(text, 0, offset)) + 1
 HEX64 = re.compile(r"^[0-9a-f]{64}$")
 SAFE_NAME = re.compile(r"^[A-Za-z0-9_.-]+$")
 
@@ -137,8 +145,10 @@ def _lex(text: str, i: int, out: list, in_template: bool) -> int:
         if c.isspace():
             i += 1
         elif text.startswith("//", i):
-            j = text.find("\n", i)
-            i = n if j < 0 else j
+            j = i
+            while j < n and text[j] not in LINE_ENDS:
+                j += 1
+            i = j
         elif text.startswith("/*", i):
             j = text.find("*/", i + 2)
             if j < 0:
@@ -147,7 +157,7 @@ def _lex(text: str, i: int, out: list, in_template: bool) -> int:
         elif c in "\"'":
             j, escaped = i + 1, False
             while j < n and text[j] != c:
-                if text[j] == "\n":
+                if text[j] in "\n\r":     # U+2028 and U+2029 are legal inside a string
                     raise Unlexable("a string runs past its line")
                 if text[j] == "\\":
                     escaped = True
@@ -182,7 +192,7 @@ def _lex(text: str, i: int, out: list, in_template: bool) -> int:
                 continue
             j, in_class = i + 1, False
             while j < n and (text[j] != "/" or in_class):
-                if text[j] == "\n":
+                if text[j] in LINE_ENDS:
                     raise Unlexable("a regular expression runs past its line")
                 if text[j] == "\\":
                     j += 1
@@ -249,7 +259,7 @@ def requested_names(worker_text: str) -> tuple[list, list]:
     for k, (kind, value, offset) in enumerate(toks):
         if kind != "word" or value not in APPEND_CALLS:
             continue
-        line = worker_text.count("\n", 0, offset) + 1
+        line = line_of(worker_text, offset)
         if k and toks[k - 1][:2] == ("word", "function"):
             continue                      # the definition
         after = [t[:2] for t in toks[k + 1:k + 4]]

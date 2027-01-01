@@ -224,6 +224,29 @@ class MachineryPinTests(unittest.TestCase):
         for label, use in hidden.items():
             self.assertEqual(self.request_codes("\n" + use + "\n"), ["MACHINERY_PIN_REQUIRED_MISSING"], label)
 
+    def test_a_line_comment_ends_at_every_line_terminator(self):
+        # CODEX R111: Node ends a line comment at CR, LF, CRLF, U+2028 and U+2029.
+        call = 'await appendChainEntry(env, "a", d, ["railed.py"]);'
+        for label, end in {"LF": "\n", "CR": "\r", "CRLF": "\r\n",
+                           "U+2028": "\u2028", "U+2029": "\u2029"}.items():
+            use = "\n// a note" + end + call + "\n"
+            self.assertEqual(self.request_codes(use), ["MACHINERY_PIN_REQUIRED_MISSING"], label)
+        # Still a comment when nothing ends the line.
+        self.assertEqual(self.request_codes("\n// " + call + "\n", dropped="record.py"), [])
+        # U+2028 inside a string is legal and does not end it.
+        held = '\nconst s = "a\u2028b"; ' + call + "\n"
+        self.assertEqual(self.request_codes(held), ["MACHINERY_PIN_REQUIRED_MISSING"])
+
+    def test_a_refusal_names_the_line_counted_by_every_terminator(self):
+        kept = {name: sha(data) for name, data in FILES.items()}
+        text = worker_source(kept)
+        lines_before = len(text.splitlines())
+        use = "// one\r// two\u2028// three\r\nawait appendChainEntry(env, 'a', d, names);\n"
+        with Tree(worker_text=text + use) as root:
+            result = pins.check(root)
+        self.assertEqual(codes(result), ["MACHINERY_PIN_REQUEST_UNREADABLE"])
+        self.assertIn(f"line {lines_before + 4} ", result["refusals"][0]["failed_predicate"])
+
     def test_an_ambiguous_slash_is_refused(self):
         for label, use in {"after a closing brace": "let o = {}\n/ 2 / 1;",
                            "after a variable named of": "let of = 4; let r = of / 2;"}.items():
