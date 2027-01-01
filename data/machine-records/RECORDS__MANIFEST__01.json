@@ -1,0 +1,30 @@
+{
+  "carriage_note": "Generation placed by the Muse lane carriage for Site issue #2010 (VM-IMMUNITY / FU-000033), 2026-12-31. The task itself is tools/publish-machine-records/publish.py; its runs supersede this generation.",
+  "document": "RECORDS__MANIFEST__01",
+  "placed_by": "tools/publish-machine-records/publish.py",
+  "records": [
+    {
+      "carriage": "PLACED in this carriage (bytes at data/machine-records/offer.json).",
+      "document": "OFFER__MACHINE__READABLE__01",
+      "fetched_at": "2027-01-01T04:57:15.302801+00:00",
+      "file": "offer.json",
+      "name": "offer",
+      "sha256": "f7dbbfb65592a1912bd7c08b489a517b3d4faed3c752a8b907eb9e386f79849e",
+      "size": 15514,
+      "source": "https://8374.stegverse.org/offer",
+      "source_generated_at": "2026-11-17"
+    },
+    {
+      "carriage": "IDENTIFIED at the proof generation named here; its 369,451 bytes exceed the connector contents route per-call payload limit, so the placed bytes land with the task's first checkout run, which supersedes this manifest generation.",
+      "document": "ROUTER__CATALOG__01",
+      "fetched_at": "2027-01-01T04:57:15.302801+00:00",
+      "file": "router-catalog.json",
+      "name": "router-catalog",
+      "sha256": "88f221788be51dd686bf9d0512d8b24dc78cf4abe48898badaea18ae1f162ce9",
+      "size": 369451,
+      "source": "https://8374.stegverse.org/router/catalog",
+      "source_generated_at": "2027-01-01T04:57:17.658633+00:00"
+    }
+  ],
+  "tree": "data/machine-records/"
+}
