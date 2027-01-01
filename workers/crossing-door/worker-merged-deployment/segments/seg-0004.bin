@@ -1,0 +1,450 @@
+ result.records,
+    staged_head: result.staged_head,
+    base_head: fold.head,
+    custody_projection: projection,
+    custody_verified: check.ok,
+    clock: { act_time_seconds: body.act_time_seconds,
+             read_from: body.clock || null }
+  });
+}
+
+// The staged readback: a custody projection presented to the
+// surface is verified by re-fold (custody.js) and its staged
+// run returned as read — the readback a KV reader holds.
+async function actStagedReadback(body) {
+  const projection = body.projection;
+  if (!projection || typeof projection !== "object") {
+    throw new Refuse("DOOR_CUSTODY_PROJECTION_ABSENT",
+      "the staged readback is read from a custody projection",
+      "present the projection document the custody act issued");
+  }
+  const check = await verifyCustodyProjection(projection);
+  if (!check.ok) {
+    return jsonResponse(422, {
+      ok: false, failures: check.failures
+    });
+  }
+  return jsonResponse(200, {
+    ok: true,
+    chain: projection.chain,
+    base_head: projection.base_head,
+    staged_head: check.stagedHead,
+    staged_count: check.records,
+    staged_records: projection.staged_records
+  });
+}
+
+// ---------------- routing ------------------------------------
+
+const ROUTES = [
+  ["GET", "/crossing/health", "the fold read: census and head from the published export, governance as read from the record"],
+  ["POST", "/crossing/challenge", "the 402 challenge: the quote computed at act time from its supplied public inputs (live-or-fail-closed)"],
+  ["POST", "/crossing/reserve", "the reservation as a staged record against the published fold, standing derived in the act"],
+  ["POST", "/crossing/present", "the presentation: payment verified and pair constructed over the fold and staged run, the extended run carried into its custody projection"],
+  ["POST", "/crossing/staged", "the staged readback: a custody projection verified by re-fold, its staged run returned as read"]
+];
+
+function crossingRoutes() {
+  return ROUTES.map(([method, path, what]) => ({ method, path, what }));
+}
+
+async function handleCrossing(request, url) {
+  const path = url.pathname;
+  if (path !== "/crossing" && !path.startsWith("/crossing/")) {
+    return null;
+  }
+  try {
+    if (path === "/crossing/health" && request.method === "GET") {
+      return await actHealth();
+    }
+    if (request.method !== "POST") {
+      return jsonResponse(405, {
+        error: "method not on this route",
+        routes: crossingRoutes()
+      });
+    }
+    const body = await request.json();
+    if (path === "/crossing/challenge") return await actChallenge(body);
+    if (path === "/crossing/reserve") return await actReserve(body);
+    if (path === "/crossing/present") return await actPresent(body);
+    if (path === "/crossing/staged") return await actStagedReadback(body);
+    return jsonResponse(404, {
+      error: "no such crossing route", routes: crossingRoutes()
+    });
+  } catch (e) {
+    return refuseResponse(e);
+  }
+}
+
+
+// ===== noncrossing.js =====
+// noncrossing.js — the non-crossing classes in Worker form
+// (DOOR-NONCROSSING-CLASSES-001, the DOOR__CONVERSION__07
+// remainder executed directly, 2026-12-26): FOLD, SIGNATURE,
+// REFUND, AUTHORIZATION, REVOCATION, TRANSCRIPT and the
+// DOWNSTREAM singletons, ported faithfully from the two host
+// implementations they convert — the endpoint's constructors
+// and decisions (machine-economy-endpoint/endpoint.py) and the
+// crossing door's verifiers (crossing_door.py). No parallel
+// machinery: every construction below is its endpoint writer
+// with the lock and the append removed (the surface constructs
+// records over the act fold and returns them; custody and
+// establishment are the caller's, in custody.js's form), and
+// every verifier is its door verifier with the ChainState
+// replaced by the act fold. Refusal codes, six-field details,
+// member kinds, zk fields and governing rules are carried
+// verbatim; where the endpoint's text interpolates a value
+// from its fold, the port interpolates the same value from
+// the act fold.
+//
+// Like evaluate.js, this module is a pure function of its
+// inputs: the published fold (fold.js), the staged run the
+// act carries, the act's own presentation, and public reads
+// (Base, for the EIP-1271 revocation path — the door's own
+// _rpc form carried to a fetch). It holds no state, no key,
+// and no host file.
+//
+// Two determinations taken at the conversion, both stated in
+// the run's Phase 0 record and in DOOR__CONVERSION__07's
+// discharging amendment:
+//  - AUTHORIZATION: the tier set is read from the published
+//    fold's EVALUATION payments (a tier the record has never
+//    priced fails closed), and the amount cap is supplied
+//    explicitly by the act — the form holds no quote
+//    machinery and invents none (the endpoint's own answer
+//    when its quote is unavailable is a 422).
+//  - TRANSCRIPT: the endpoint's step capture was in-process
+//    co-residence, a host accident rather than a form. The
+//    steps are presenter-carried in the converted form: each
+//    converted act's response carries its step in the
+//    endpoint's step forms, and the closing act presents the
+//    run's steps as captured — digests and public addresses
+//    only, never wallet internals, the capture discipline
+//    stated on the act.
+//
+// Recorded-by: pairs the surface constructs carry the
+// assembled surface's name on their endpoint-side members —
+// the standing precedent of the converted EVALUATION pairs
+// (PAIR-000732, PAIR-000745: "crossing-door worker-form
+// surface (StegVerse LLC)"). Counterparty-side members keep
+// the endpoint forms' own names (the payer, the signer, the
+// refund's payer), which are content, not attribution.
+
+
+const SURFACE_RECORDED_BY =
+  "crossing-door worker-form surface (StegVerse LLC)";
+
+const ZK_BACK_ABSENT = "ABSENT_NO_REFERENT";
+const ZK_NOT_INDETERMINATE = "NOT_INDETERMINATE";
+const OWNING_GOAL = "MACHINE-ECONOMY-ENTRY-01 / BUILD-Q-13";
+const OWNING_GOAL_Q18 = "MACHINE-ECONOMY-ENTRY-01 / BUILD-Q-18";
+const DEFAULT_AUTHORIZATION_PAIR_SPAN = 100;
+
+// The two-order trace governing rule, a stated constant of
+// the record exactly as the endpoint carries it
+// (TRACE_GOVERNING_RULE, the principal's direction of
+// 2026-12-09): AUTHORIZATION, REVOCATION and TRANSCRIPT
+// pairs issue under it; the remaining classes issue under
+// the offer rule read from the published fold.
+const TRACE_GOVERNING_RULE = {
+  artifact: "PRINCIPAL_DIRECTION_2026-12-09",
+  version: "01", issued: "2026-12-09",
+  project_id: "MACHINE-ECONOMY-ENTRY-01",
+  direction: "two-order trace staging: the revocable "
+    + "authorization instrument, revocation as the "
+    + "payer's signed act, and step-capture transcripts "
+    + "on the governed rails (the principal, 2026-12-09)"
+};
+
+function sixField(code, predicate, repair, retry, nextAttempt,
+                  owning = OWNING_GOAL) {
+  return {
+    failure_code: code, failed_predicate: predicate,
+    required_evidence_or_repair: repair,
+    retry_entrypoint: retry, owning_goal: owning,
+    next_attempt: nextAttempt
+  };
+}
+
+function zkFields(governingRule, backReference,
+                  reopeningCondition) {
+  return {
+    back_reference: backReference,
+    governing_rule: governingRule,
+    reopening_condition: reopeningCondition
+  };
+}
+
+// The endpoint's _zk_reopening_from_detail, verbatim in
+// substance: a refused pair's reopening condition composed
+// from the six-field detail it carries.
+function reopeningFromDetail(detail, disposition) {
+  detail = detail || {};
+  const repair = detail.required_evidence_or_repair;
+  if (repair) {
+    let cond = "Reopens on the evidence the refusal itself "
+      + "names — '" + repair + "'";
+    if (detail.retry_entrypoint) {
+      cond += " — re-presented through '"
+        + detail.retry_entrypoint + "'";
+    }
+    if (detail.next_attempt) {
+      cond += "; per the record's next_attempt: '"
+        + detail.next_attempt + "'";
+    }
+    return cond + ".";
+  }
+  if (detail.failed_predicate) {
+    return "Reopens when the failed predicate named in this "
+      + "pair's disposition detail no longer stands: '"
+      + detail.failed_predicate + "'.";
+  }
+  return "Reopens on evidence curing this pair's disposition ("
+    + disposition + "); no required-evidence statement stands "
+    + "in the pair's disposition detail.";
+}
+
+// ---------------- byte helpers --------------------------------
+
+function concatBytes(...parts) {
+  let n = 0;
+  for (const p of parts) n += p.length;
+  const out = new Uint8Array(n);
+  let o = 0;
+  for (const p of parts) { out.set(p, o); o += p.length; }
+  return out;
+}
+
+function ncHexToBytes(hex) {
+  const h = hex.startsWith("0x") ? hex.slice(2) : hex;
+  if (h.length % 2 || /[^0-9a-fA-F]/.test(h)) return null;
+  const out = new Uint8Array(h.length / 2);
+  for (let i = 0; i < out.length; i++) {
+    out[i] = parseInt(h.slice(i * 2, i * 2 + 2), 16);
+  }
+  return out;
+}
+
+function bytesHex(bytes) {
+  return [...bytes]
+    .map(b => b.toString(16).padStart(2, "0")).join("");
+}
+
+function ncU256(n) {
+  const out = new Uint8Array(32);
+  let v = BigInt(n);
+  for (let i = 31; i >= 0; i--) {
+    out[i] = Number(v & 0xffn);
+    v >>= 8n;
+  }
+  return out;
+}
+
+// ---------------- the act fold --------------------------------
+
+// A fold view over a record list, in buildFold's shape — the
+// verifiers and derivations below read folds only through
+// .recs, .entries and .head.
+function foldView(recs) {
+  return {
+    recs,
+    entries: recs.length,
+    head: recs.length ? recs[recs.length - 1].hash : "GENESIS"
+  };
+}
+
+// Construct one pair's two records over a fold view, exactly
+// as the door's /present does (evaluate.js's constructPair,
+// restated here over fold views so multi-record acts can
+// extend the run in-act): member 1 carries member 0's hash
+// as its pair_anchor.
+async function constructPairRecords(fold, a, b) {
+  const ra = { i: fold.entries + 1, prev: fold.head, content: a };
+  ra.hash = await entryDigest(fold.head, a);
+  const b2 = { ...b, pair_anchor: ra.hash };
+  const rb = { i: fold.entries + 2, prev: ra.hash, content: b2 };
+  rb.hash = await entryDigest(ra.hash, b2);
+  return [ra, rb];
+}
+
+async function constructSingletonRecord(fold, content) {
+  const rec = { i: fold.entries + 1, prev: fold.head, content };
+  rec.hash = await entryDigest(fold.head, content);
+  return rec;
+}
+
+// ---------------- shared derivations (the door's forms) -------
+
+// The door's _refund_figures, verbatim in substance: the
+// figures computed only from the pair's own payment evidence.
+function refundFigures(payment) {
+  payment = payment || {};
+  let total = payment.total_authorized_micro_usdc;
+  if (total === undefined || total === null) {
+    total = payment.value_micro_usdc;
+  }
+  let fee = payment.governance_fee_micro_usdc;
+  if (fee === undefined || fee === null) {
+    fee = payment.required_micro_usdc;
+  }
+  let charge = payment.settlement_charge_micro_usdc;
+  if ((charge === undefined || charge === null)
+      && total !== undefined && total !== null
+      && fee !== undefined && fee !== null) {
+    charge = total - fee;
+  }
+  let refundable = null;
+  if (total !== undefined && total !== null
+      && charge !== undefined && charge !== null) {
+    refundable = total - charge;
+  }
+  return {
+    total_paid_micro_usdc: total === undefined ? null : total,
+    governance_fee_micro_usdc: fee === undefined ? null : fee,
+    rail_costs_micro_usdc: charge === undefined ? null : charge,
+    rail_cost_components: {
+      settlement_charge_micro_usdc:
+        payment.settlement_charge_micro_usdc
+        === undefined ? null
+        : payment.settlement_charge_micro_usdc,
+      settlement_charge_quote:
+        payment.settlement_charge_quote === undefined
+          ? null : payment.settlement_charge_quote
+    },
+    refundable_micro_usdc: refundable,
+    asset: payment.asset === undefined ? null : payment.asset,
+    network: payment.network === undefined
+      ? null : payment.network
+  };
+}
+
+// The door's authorization_fold, over a fold's records: the
+// authorization's standing derived, never stored.
+// extraHeadSeq counts the presenting pair's own number in
+// the head position, as the fold at issuance time counts
+// the chain head the new pair extends.
+function authorizationFold(recs, authorizationId,
+                                  atIso, extraHeadSeq = 0) {
+  atIso = atIso || new Date().toISOString();
+  let auth = null, authPairId = null, authDigest = null;
+  let authI = null, revocation = null;
+  let headPairSeq = extraHeadSeq;
+  for (const r of recs) {
+    const c = r.content;
+    const pid = c.pair_id;
+    if (pid) {
+      const n = pairNumberOf(pid);
+      if (n > headPairSeq) headPairSeq = n;
+    }
+    if (c.index_in_pair !== 0) continue;
+    if (c.pair_class === "AUTHORIZATION") {
+      const rec = c.authorization || {};
+      if (rec.authorization_id === authorizationId) {
+        auth = rec; authPairId = c.pair_id;
+        authDigest = r.hash; authI = r.i;
+      }
+    } else if (c.pair_class === "REVOCATION"
+        && c.disposition === "REVOKED"
+        && authI !== null && r.i > authI) {
+      const rec = c.revocation || {};
+      if (rec.authorization_id === authorizationId
+          && revocation === null) {
+        revocation = { pair_id: c.pair_id, entry_i: r.i,
+                       record: rec };
+      }
+    }
+  }
+  if (auth === null) {
+    return { found: false, authorization_id: authorizationId };
+  }
+  let bound = auth.payer;
+  if (!bound) {
+    for (const r of recs) {
+      const c = r.content;
+      if (c.pair_class === "EVALUATION"
+          && c.index_in_pair === 0
+          && c.disposition === "ALLOW") {
+        const az = (c.crossing || {}).authorization || {};
+        if (az.authorization_id === authorizationId) {
+          bound = (c.payment || {}).from;
+          break;
+        }
+      }
+    }
+  }
+  let spanBound = null;
+  const sb = parseInt(auth.expires_pair_seq, 10);
+  if (Number.isFinite(sb)) spanBound = sb;
+  let state;
+  if (revocation !== null) state = "REVOKED";
+  else if (spanBound !== null && headPairSeq >= spanBound) {
+    state = "EXPIRED";
+  } else if (spanBound === null
+      && atIso >= String(auth.expires_ts || "")) {
+    state = "EXPIRED";
+  } else state = "STANDING";
+  return {
+    found: true, authorization_id: authorizationId,
+    authorization: auth, authorization_pair_id: authPairId,
+    authorization_digest: authDigest, state,
+    bound_payer: bound === undefined ? null : bound,
+    revocation
+  };
+}
+
+// The seal digest: SHA-256 over the canonical six-field core
+// (the door's _seal_digest_of; the endpoint's seal_digest_of
+// computes the identical value).
+async function sealDigestOf(seal) {
+  const core = {};
+  for (const k of ["sublane", "segment_index",
+                   "terminal_anchor", "entry_count",
+                   "pair_count", "prev_seal_digest"]) {
+    core[k] = seal[k];
+  }
+  return sha256Hex(utf8(canon(core)));
+}
+
+// ---------------- revocation digests (the endpoint's forms) --
+
+function revocationPayload(authorizationId) {
+  return { action: "REVOKE_AUTHORIZATION",
+           authorization_id: authorizationId, rail: "8374" };
+}
+
+function revocationDigest(authorizationId) {
+  const msg = utf8(canon(revocationPayload(authorizationId)));
+  const prefix = utf8("\x19Ethereum Signed Message:\n"
+    + String(msg.length));
+  return keccak256(concatBytes(prefix, msg));
+}
+
+const REVOCATION_DOMAIN_TYPEHASH = keccak256(utf8(
+  "EIP712Domain(string name,string version,uint256 chainId)"));
+const REVOCATION_STRUCT_TYPEHASH = keccak256(utf8(
+  "Revocation(string action,string authorization_id,string rail)"));
+
+function revocationTypedDigest(authorizationId) {
+  const p = revocationPayload(authorizationId);
+  const dom = keccak256(concatBytes(
+    REVOCATION_DOMAIN_TYPEHASH,
+    keccak256(utf8("StegVerse Trace")),
+    keccak256(utf8("1")),
+    ncU256(8453n)));
+  const structHash = keccak256(concatBytes(
+    REVOCATION_STRUCT_TYPEHASH,
+    keccak256(utf8(p.action)),
+    keccak256(utf8(p.authorization_id)),
+    keccak256(utf8(p.rail))));
+  return keccak256(concatBytes(
+    new Uint8Array([0x19, 0x01]), dom, structHash));
+}
+
+function revocationSchemeDigest(scheme, authorizationId) {
+  if (scheme === "EIP712_TYPED") {
+    return revocationTypedDigest(authorizationId);
+  }
+  return revocationDigest(authorizationId);
+}
+
+functio
