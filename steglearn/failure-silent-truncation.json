@@ -1,0 +1,169 @@
+{
+ "page": "failure-silent-truncation",
+ "title": "The Cut Nobody Announced — StegLearn",
+ "form": "Machine rendering of this page's language content: every word the page shows, in every language it carries. The page's acts, exhibits, and recipes stand in the page itself; this document carries its language.",
+ "languages": [
+  "en",
+  "mr",
+  "es",
+  "fr",
+  "it",
+  "nl",
+  "ja"
+ ],
+ "strings": [
+  {
+   "en": "The Cut Nobody Announced",
+   "mr": "Konihi na sangitleli kaat",
+   "es": "El corte que nadie anunció",
+   "fr": "La coupe que personne n'a annoncée",
+   "it": "Il taglio che nessuno ha annunciato",
+   "nl": "De afkapping die niemand meldde",
+   "ja": "誰も告げなかった切り捨て"
+  },
+  {
+   "en": "A StegLearn lesson, from the Failure Series: Detection and Remediation — F-01. The specimens are anchor chain entries 324, 326, 304 and 11 and DCAC entries 30 and 31, on the public record.",
+   "mr": "StegLearn cha eka paath, Failure Series madhun: Detection and Remediation — F-01. Namune mhanje anchor chain entries 324, 326, 304 ani 11, ani DCAC entries 30 ani 31, sarvajanik record var.",
+   "es": "Una lección de StegLearn, de la Serie de Fallos: Detección y Remediación — F-01. Los especímenes son las entradas 324, 326, 304 y 11 de la cadena ancla y las entradas 30 y 31 de la DCAC, en el registro público.",
+   "fr": "Une leçon StegLearn, de la Série des défaillances : Détection et correction — F-01. Les spécimens sont les entrées 324, 326, 304 et 11 de la chaîne d'ancrage et les entrées 30 et 31 de la DCAC, dans le registre public.",
+   "it": "Una lezione StegLearn, dalla Serie dei guasti: Rilevamento e rimedio — F-01. Gli esemplari sono le voci 324, 326, 304 e 11 della catena di ancoraggio e le voci 30 e 31 della DCAC, nel registro pubblico.",
+   "nl": "Een StegLearn-les, uit de Foutenserie: Detectie en herstel — F-01. De specimens zijn invoeren 324, 326, 304 en 11 van de ankerketen en invoeren 30 en 31 van de DCAC, in het openbare record.",
+   "ja": "StegLearnのレッスン、障害シリーズ「検出と修復」F-01。標本はアンカーチェーンのエントリ324、326、304、11と、DCACのエントリ30、31で、公開記録にあります。"
+  },
+  {
+   "en": "An anchor entry carries a label: a line of plain text saying what the entry anchors. The digest binds the thing anchored; the label is how a reader learns what that thing is. Until the cure of 23 December 2026, the anchor writer kept only the first 200 characters of every label and discarded the rest. It raised no error, wrote no marker, and receipted nothing. The entry was hashed and chained with the shortened label inside it, so the chain replays to MATCH over the cut text: replay proves that what was written has not changed since, and says nothing about whether what was written is what was meant.",
+   "mr": "Anchor entry madhe eka label asto: ti entry kay anchor karte te sangnari sadhya majkurachi eka ol. Digest anchor kelelya goshtila bandhto; label mhanje vachakala ti gosht kay aahe te kalnyacha marg. 23 December 2026 chya cure paryant, anchor writer pratyek label chi fakt pahili 200 akshare thevat hota ani urleli takun det hota. Tyane konti error dili nahi, konti khun lihili nahi, ani kashachihi pavti dili nahi. Entry cha hash ani chain tya kami kelelya label sah jhali, mhanun kaplelya majkuravar chain cha replay MATCH deto: replay he siddha karto ki je lihile gele te tyanantar badalle nahi, ani je lihile gele tech abhipret hote ka yabaddal kahihi sangat nahi.",
+   "es": "Una entrada de ancla lleva una etiqueta: una línea de texto simple que dice qué ancla la entrada. El digest vincula lo anclado; la etiqueta es la forma en que un lector sabe qué es eso. Hasta la corrección del 23 de diciembre de 2026, el escritor de anclas conservaba solo los primeros 200 caracteres de cada etiqueta y descartaba el resto. No lanzó ningún error, no escribió ninguna marca y no dejó ningún recibo. La entrada se calculó y se encadenó con la etiqueta acortada dentro, así que la cadena se reproduce con MATCH sobre el texto cortado: la reproducción demuestra que lo escrito no ha cambiado desde entonces, y no dice nada sobre si lo escrito es lo que se quiso decir.",
+   "fr": "Une entrée d'ancrage porte un libellé : une ligne de texte simple qui dit ce que l'entrée ancre. Le condensé lie la chose ancrée ; le libellé est ce qui permet au lecteur de savoir quelle est cette chose. Jusqu'à la correction du 23 décembre 2026, l'écrivain d'ancrage ne gardait que les 200 premiers caractères de chaque libellé et jetait le reste. Il n'a levé aucune erreur, n'a écrit aucune marque et n'a émis aucun reçu. L'entrée a été hachée et chaînée avec le libellé raccourci à l'intérieur, si bien que la chaîne se rejoue en MATCH sur le texte coupé : le rejeu prouve que ce qui a été écrit n'a pas changé depuis, et ne dit rien sur le fait que ce qui a été écrit soit ce qui était voulu.",
+   "it": "Una voce di ancoraggio porta un'etichetta: una riga di testo semplice che dice che cosa la voce àncora. Il digest lega la cosa ancorata; l'etichetta è il modo in cui un lettore apprende che cosa sia. Fino alla correzione del 23 dicembre 2026, lo scrittore di ancoraggio conservava solo i primi 200 caratteri di ogni etichetta e scartava il resto. Non ha sollevato alcun errore, non ha scritto alcun segno e non ha emesso alcuna ricevuta. La voce è stata sottoposta a hash e concatenata con l'etichetta accorciata al suo interno, quindi la catena si riproduce con MATCH sul testo tagliato: la riproduzione dimostra che ciò che è stato scritto non è cambiato da allora, e non dice nulla sul fatto che ciò che è stato scritto sia ciò che si intendeva.",
+   "nl": "Een ankerinvoer draagt een label: een regel platte tekst die zegt wat de invoer verankert. De digest bindt het verankerde; het label is hoe een lezer te weten komt wat dat is. Tot de herstelling van 23 december 2026 bewaarde de ankerschrijver alleen de eerste 200 tekens van elk label en gooide de rest weg. Hij gaf geen fout, schreef geen markering en gaf geen ontvangstbewijs af. De invoer werd gehasht en geketend met het ingekorte label erin, dus de keten speelt af naar MATCH over de afgekapte tekst: afspelen bewijst dat wat geschreven is sindsdien niet is veranderd, en zegt niets over de vraag of wat geschreven is ook is wat bedoeld was.",
+   "ja": "アンカーエントリにはラベルがあります。そのエントリが何をアンカーしているかを述べる、一行のプレーンテキストです。ダイジェストはアンカーされたものを結び付け、ラベルは読者がそれが何であるかを知る手段です。2026年12月23日の修正まで、アンカーの書き手は各ラベルの最初の200文字だけを残し、残りを捨てていました。エラーは出さず、印も書かず、何の受領記録も残しませんでした。エントリは短くなったラベルを含んだままハッシュされ、連結されたので、チェーンは切られたテキストの上でMATCHに再生されます。再生が証明するのは、書かれたものがそれ以降変わっていないことであり、書かれたものが意図されたものかどうかについては何も語りません。"
+  },
+  {
+   "en": "The specimen: the close at anchor chain 324 names the field that carries a manifest hash, and its label stops at segment.manifest_sha25 — the cut removed the last digit of the field's own name and the rest of the sentence. Nothing in entry 324 says so. A reader holding that entry alone sees a label, a digest, and a hash that recomputes.",
+   "mr": "Namuna: anchor chain 324 var asleli close manifest hash vahnarya field che naav sangte, ani ticha label segment.manifest_sha25 yethe thambto — kaatine field chya swatahchya navatla shevatcha ank ani vakyacha urlela bhag kadhun takla. Entry 324 madhe he kuthehi sangitlele nahi. Fakt ti entry hatat asnarya vachakala eka label, eka digest, ani punha mojlyavar julnara hash disto.",
+   "es": "El espécimen: el cierre en la cadena ancla 324 nombra el campo que lleva un hash de manifiesto, y su etiqueta se detiene en segment.manifest_sha25 — el corte eliminó el último dígito del propio nombre del campo y el resto de la frase. Nada en la entrada 324 lo dice. Un lector que solo tenga esa entrada ve una etiqueta, un digest y un hash que se recalcula.",
+   "fr": "Le spécimen : la clôture à l'entrée 324 de la chaîne d'ancrage nomme le champ qui porte un hash de manifeste, et son libellé s'arrête à segment.manifest_sha25 — la coupe a retiré le dernier chiffre du nom même du champ et le reste de la phrase. Rien dans l'entrée 324 ne le dit. Un lecteur qui ne tient que cette entrée voit un libellé, un condensé et un hash qui se recalcule.",
+   "it": "L'esemplare: la chiusura alla voce 324 della catena di ancoraggio nomina il campo che porta un hash di manifesto, e la sua etichetta si ferma a segment.manifest_sha25 — il taglio ha tolto l'ultima cifra del nome stesso del campo e il resto della frase. Nulla nella voce 324 lo dice. Un lettore che ha in mano solo quella voce vede un'etichetta, un digest e un hash che si ricalcola.",
+   "nl": "Het specimen: de afsluiting op ankerketen 324 noemt het veld dat een manifesthash draagt, en haar label stopt bij segment.manifest_sha25 — de afkapping haalde het laatste cijfer van de eigen naam van het veld weg, en de rest van de zin. Niets in invoer 324 zegt dat. Een lezer die alleen die invoer heeft, ziet een label, een digest en een hash die klopt bij herberekening.",
+   "ja": "標本：アンカーチェーン324のクローズは、マニフェストのハッシュを運ぶフィールドの名前を挙げていますが、そのラベルは segment.manifest_sha25 で止まっています。切り捨てによって、フィールド名そのものの最後の数字と、文の残りが取り除かれました。エントリ324のどこにも、そのことは書かれていません。そのエントリだけを手にした読者に見えるのは、ラベルと、ダイジェストと、再計算すれば一致するハッシュです。"
+  },
+  {
+   "en": "Detection",
+   "mr": "Shodh",
+   "es": "Detección",
+   "fr": "Détection",
+   "it": "Rilevamento",
+   "nl": "Detectie",
+   "ja": "検出"
+  },
+  {
+   "en": "The detection is a comparison: set what was written beside what was intended. The intended text has to come from somewhere other than the truncated record, and here it comes from a twin. The same act was written to a second chain, the DCAC, by a writer that never truncated. The two entries carry the same digest, which is what makes them twins; where their labels differ, one writer changed the text. Compare them character by character: the first position where the twin continues and the anchor label stops is the cut.",
+   "mr": "Detection mhanje eka tulna: je lihile gele te je abhipret hote tyachya shejari theva. Abhipret majkur kaplelya record chya baherun yava lagto, ani yethe to eka twin kadun yeto. Tich kruti dusrya chain var, DCAC var, ashya writer ne lihili jyane kadhihi kaple nahi. Donhi entries madhe ekach digest aahe, ani tyamulech tya twins tharatat; jithe tyanche labels vegle aahet, tithe eka writer ne majkur badalla. Tyanchi akshar-akshar tulna kara: jithe twin pudhe chalu rahto ani anchor label thambto, ti pahili jaga mhanje kaat.",
+   "es": "La detección es una comparación: pon lo que se escribió junto a lo que se quiso escribir. El texto previsto tiene que venir de algún lugar distinto del registro truncado, y aquí viene de un gemelo. El mismo acto se escribió en una segunda cadena, la DCAC, por un escritor que nunca truncó. Las dos entradas llevan el mismo digest, que es lo que las hace gemelas; donde sus etiquetas difieren, un escritor cambió el texto. Compáralas carácter por carácter: la primera posición en la que el gemelo continúa y la etiqueta del ancla se detiene es el corte.",
+   "fr": "La détection est une comparaison : placez ce qui a été écrit à côté de ce qui était voulu. Le texte voulu doit venir d'ailleurs que du registre tronqué, et ici il vient d'un jumeau. Le même acte a été écrit sur une seconde chaîne, la DCAC, par un écrivain qui n'a jamais tronqué. Les deux entrées portent le même condensé, et c'est ce qui en fait des jumelles ; là où leurs libellés diffèrent, un écrivain a modifié le texte. Comparez-les caractère par caractère : la première position où le jumeau continue et où le libellé d'ancrage s'arrête est la coupe.",
+   "it": "Il rilevamento è un confronto: metti ciò che è stato scritto accanto a ciò che si intendeva scrivere. Il testo inteso deve venire da un luogo diverso dal registro troncato, e qui viene da un gemello. Lo stesso atto è stato scritto su una seconda catena, la DCAC, da uno scrittore che non ha mai troncato. Le due voci portano lo stesso digest, ed è questo che le rende gemelle; dove le loro etichette differiscono, uno scrittore ha cambiato il testo. Confrontale carattere per carattere: la prima posizione in cui il gemello continua e l'etichetta di ancoraggio si ferma è il taglio.",
+   "nl": "De detectie is een vergelijking: leg wat geschreven is naast wat bedoeld was. De bedoelde tekst moet ergens anders vandaan komen dan uit het afgekapte record, en hier komt hij van een tweeling. Dezelfde handeling is naar een tweede keten geschreven, de DCAC, door een schrijver die nooit afkapte. De twee invoeren dragen dezelfde digest, en dat maakt ze tot tweelingen; waar hun labels verschillen, heeft één schrijver de tekst veranderd. Vergelijk ze teken voor teken: de eerste positie waar de tweeling doorgaat en het ankerlabel stopt, is de afkapping.",
+   "ja": "検出とは比較です。書かれたものを、意図されたものの隣に置きます。意図されたテキストは、切り捨てられた記録以外のどこかから来なければならず、ここでは双子から来ます。同じ行為が、一度も切り捨てをしなかった書き手によって、二つ目のチェーンであるDCACにも書かれました。二つのエントリは同じダイジェストを持ち、それが両者を双子にしています。ラベルが異なる箇所では、どちらかの書き手がテキストを変えたことになります。一文字ずつ比べてください。双子が続き、アンカーのラベルが止まる最初の位置が、切り捨ての位置です。"
+  },
+  {
+   "en": "The act",
+   "mr": "Kriti",
+   "es": "El acto",
+   "fr": "L'acte",
+   "it": "L'atto",
+   "nl": "De handeling",
+   "ja": "行為"
+  },
+  {
+   "en": "For each item in the exhibit, count the characters of the labels and compare them. Name the verdict: CUT, with the position and the lost text; INTACT; or NO TWIN, when there is nothing to compare against. Then check your verdicts against the printed results.",
+   "mr": "Exhibit madhil pratyek babisathi, labels chi akshare moja ani tyanchi tulna kara. Nikal sanga: CUT, jaga ani haravlelya majkurasah; INTACT; kinva NO TWIN, jevha tulna karayla kahihi nahi. Mag tumche nikal chhaplelya nikalanshi tapasa.",
+   "es": "Para cada elemento de la exhibición, cuenta los caracteres de las etiquetas y compáralas. Nombra el veredicto: CUT, con la posición y el texto perdido; INTACT; o NO TWIN, cuando no hay nada con qué comparar. Luego comprueba tus veredictos con los resultados impresos.",
+   "fr": "Pour chaque élément de la pièce, comptez les caractères des libellés et comparez-les. Nommez le verdict : CUT, avec la position et le texte perdu ; INTACT ; ou NO TWIN, lorsqu'il n'y a rien à quoi comparer. Vérifiez ensuite vos verdicts avec les résultats imprimés.",
+   "it": "Per ogni elemento dell'esposizione, conta i caratteri delle etichette e confrontale. Nomina il verdetto: CUT, con la posizione e il testo perduto; INTACT; oppure NO TWIN, quando non c'è nulla con cui confrontare. Poi verifica i tuoi verdetti con i risultati stampati.",
+   "nl": "Tel voor elk onderdeel van het bewijsstuk de tekens van de labels en vergelijk ze. Noem het oordeel: CUT, met de positie en de verloren tekst; INTACT; of NO TWIN, wanneer er niets is om mee te vergelijken. Controleer daarna je oordelen aan de hand van de afgedrukte resultaten.",
+   "ja": "展示の各項目について、ラベルの文字数を数え、比較してください。判定を述べてください。CUT（位置と失われたテキストを添えて）、INTACT、または比較する相手がない場合はNO TWINです。その後、自分の判定を印字された結果と照らし合わせてください。"
+  },
+  {
+   "en": "Labels C and D are the open question of this lesson, and it is stated here, not answered: is there any honest detection of silent truncation from the truncated record alone? The record offers indications. Twenty-nine labels on the anchor chain are exactly 200 characters long, and no other length is as common; labels C and D stop in the middle of a word. Those facts make a cut likely. They do not make it detected: a label may honestly be 200 characters long, and a cut that happened to land at the end of a sentence would leave no sign at all. An indication tells a reader where to look for a second record. It is not a verdict.",
+   "mr": "Labels C ani D ha ya pathacha khula prashna aahe, ani to yethe mandla aahe, tyache uttar dilele nahi: fakt kaplelya record varun silent truncation che konte pramanik detection shakya aahe ka? Record kahi sanket deto. Anchor chain varil ekonatis labels barobar 200 aksharanche aahet, ani dusri konti lambi itki samanya nahi; labels C ani D shabdachya madhyech thambtat. Hya goshtinmule kaat sambhavya tharte. Tyamule ti detect jhali ase hot nahi: eka label pramanikpane 200 aksharancha asu shakto, ani ji kaat yogayogane vakyachya shevti padli ti konti khun thevnar nahi. Sanket vachakala dusra record kuthe shodhaycha te sangto. To nikal nahi.",
+   "es": "Las etiquetas C y D son la pregunta abierta de esta lección, y aquí se plantea, no se responde: ¿existe alguna detección honesta del truncamiento silencioso a partir del registro truncado por sí solo? El registro ofrece indicios. Veintinueve etiquetas de la cadena ancla tienen exactamente 200 caracteres, y ninguna otra longitud es tan frecuente; las etiquetas C y D se detienen en mitad de una palabra. Esos hechos hacen probable un corte. No lo convierten en detectado: una etiqueta puede tener honestamente 200 caracteres, y un corte que cayera por casualidad al final de una frase no dejaría señal alguna. Un indicio le dice al lector dónde buscar un segundo registro. No es un veredicto.",
+   "fr": "Les libellés C et D sont la question ouverte de cette leçon, et elle est posée ici, non résolue : existe-t-il une détection honnête de la troncature silencieuse à partir du seul registre tronqué ? Le registre offre des indices. Vingt-neuf libellés de la chaîne d'ancrage font exactement 200 caractères, et aucune autre longueur n'est aussi fréquente ; les libellés C et D s'arrêtent au milieu d'un mot. Ces faits rendent une coupe probable. Ils ne la rendent pas détectée : un libellé peut honnêtement faire 200 caractères, et une coupe tombée par hasard à la fin d'une phrase ne laisserait aucun signe. Un indice dit au lecteur où chercher un second registre. Ce n'est pas un verdict.",
+   "it": "Le etichette C e D sono la domanda aperta di questa lezione, e qui viene posta, non risolta: esiste un rilevamento onesto del troncamento silenzioso a partire dal solo registro troncato? Il registro offre indizi. Ventinove etichette della catena di ancoraggio sono lunghe esattamente 200 caratteri, e nessun'altra lunghezza è altrettanto comune; le etichette C e D si fermano a metà di una parola. Questi fatti rendono probabile un taglio. Non lo rendono rilevato: un'etichetta può essere onestamente lunga 200 caratteri, e un taglio caduto per caso alla fine di una frase non lascerebbe alcun segno. Un indizio dice al lettore dove cercare un secondo registro. Non è un verdetto.",
+   "nl": "Labels C en D zijn de open vraag van deze les, en ze wordt hier gesteld, niet beantwoord: bestaat er een eerlijke detectie van stille afkapping uit het afgekapte record alleen? Het record biedt aanwijzingen. Negenentwintig labels op de ankerketen zijn precies 200 tekens lang, en geen andere lengte komt zo vaak voor; labels C en D stoppen midden in een woord. Die feiten maken een afkapping waarschijnlijk. Ze maken haar niet gedetecteerd: een label kan eerlijk 200 tekens lang zijn, en een afkapping die toevallig aan het einde van een zin viel, zou geen enkel spoor achterlaten. Een aanwijzing vertelt een lezer waar hij een tweede record moet zoeken. Het is geen oordeel.",
+   "ja": "ラベルCとDは、このレッスンの未解決の問いです。ここではその問いを述べるだけで、答えは出しません。切り捨てられた記録だけから、無言の切り捨てを誠実に検出する方法はあるのでしょうか。記録は手がかりを与えます。アンカーチェーン上の29個のラベルはちょうど200文字で、これほど多い長さは他にありません。ラベルCとDは単語の途中で止まっています。これらの事実は、切り捨てがあった可能性を高めます。しかし、検出されたことにはなりません。ラベルが正当に200文字であることはあり得ますし、たまたま文の終わりに当たった切り捨ては、何の痕跡も残しません。手がかりは、二つ目の記録をどこで探すべきかを読者に教えます。それは判定ではありません。"
+  },
+  {
+   "en": "Remediation",
+   "mr": "Upaay",
+   "es": "Remediación",
+   "fr": "Correction",
+   "it": "Rimedio",
+   "nl": "Herstel",
+   "ja": "修復"
+  },
+  {
+   "en": "The remediation stands in three parts. The truncation was removed from the writer: entry 326, written after the cure, carries all 217 characters. The entries already filed were not edited; they stand as written, and their digests and payloads were never affected. And a mapping was published, TRUNCATED__LABELS__MAPPING__01, that gives the full text for the sixteen labels recoverable from their twins and names three, entries 304 to 306, whose full text is not on the record anywhere. Naming what cannot be recovered is part of the remedy: a correction that listed only its successes would be a second silent cut.",
+   "mr": "Remediation teen bhagat ubhe aahe. Writer madhun truncation kadhun takle gele: cure nantar lihileli entry 326 sarva 217 akshare vahte. Aadhich file jhalelya entries badallya gelya nahit; tya lihilya tashach ubhya aahet, ani tyanche digests ani payloads kadhihi badhit jhale nahit. Ani eka mapping prasiddha kele gele, TRUNCATED__LABELS__MAPPING__01, je twins madhun parat milu shaknarya sola labels cha purna majkur dete ani teen, entries 304 te 306, yanchi nave sangte jyancha purna majkur record var kuthehi nahi. Je parat milu shakat nahi tyache naav sangne ha upayacha bhag aahe: ji durusti fakt aaple yash nondavte ti dusri silent kaat tharel.",
+   "es": "La remediación tiene tres partes. El truncamiento se eliminó del escritor: la entrada 326, escrita después de la corrección, lleva sus 217 caracteres completos. Las entradas ya registradas no se editaron; permanecen tal como se escribieron, y sus digests y cargas nunca se vieron afectados. Y se publicó una correspondencia, TRUNCATED__LABELS__MAPPING__01, que da el texto completo de las dieciséis etiquetas recuperables a partir de sus gemelos y nombra tres, las entradas 304 a 306, cuyo texto completo no está en ninguna parte del registro. Nombrar lo que no se puede recuperar forma parte del remedio: una corrección que solo enumerara sus éxitos sería un segundo corte silencioso.",
+   "fr": "La correction tient en trois parties. La troncature a été retirée de l'écrivain : l'entrée 326, écrite après la correction, porte ses 217 caractères. Les entrées déjà déposées n'ont pas été modifiées ; elles demeurent telles qu'elles ont été écrites, et leurs condensés et charges utiles n'ont jamais été touchés. Et une table de correspondance a été publiée, TRUNCATED__LABELS__MAPPING__01, qui donne le texte complet des seize libellés récupérables à partir de leurs jumeaux et en nomme trois, les entrées 304 à 306, dont le texte complet ne figure nulle part dans le registre. Nommer ce qui ne peut pas être récupéré fait partie du remède : une correction qui n'énumérerait que ses réussites serait une seconde coupe silencieuse.",
+   "it": "Il rimedio consiste in tre parti. Il troncamento è stato rimosso dallo scrittore: la voce 326, scritta dopo la correzione, porta tutti i 217 caratteri. Le voci già depositate non sono state modificate; restano come sono state scritte, e i loro digest e payload non sono mai stati toccati. Ed è stata pubblicata una mappatura, TRUNCATED__LABELS__MAPPING__01, che dà il testo completo delle sedici etichette recuperabili dai loro gemelli e ne nomina tre, le voci da 304 a 306, il cui testo completo non si trova in nessun punto del registro. Nominare ciò che non può essere recuperato fa parte del rimedio: una correzione che elencasse solo i propri successi sarebbe un secondo taglio silenzioso.",
+   "nl": "Het herstel bestaat uit drie delen. De afkapping is uit de schrijver verwijderd: invoer 326, geschreven na de herstelling, draagt alle 217 tekens. De al ingediende invoeren zijn niet bewerkt; ze staan zoals ze geschreven zijn, en hun digests en payloads zijn nooit geraakt. En er is een toewijzing gepubliceerd, TRUNCATED__LABELS__MAPPING__01, die de volledige tekst geeft van de zestien labels die uit hun tweelingen te herstellen zijn en er drie noemt, invoeren 304 tot en met 306, waarvan de volledige tekst nergens in het record staat. Benoemen wat niet te herstellen is, hoort bij het herstel: een correctie die alleen haar successen opsomde, zou een tweede stille afkapping zijn.",
+   "ja": "修復は三つの部分から成ります。切り捨ては書き手から取り除かれました。修正後に書かれたエントリ326は、217文字すべてを持っています。すでに登録されたエントリは編集されませんでした。書かれたままの形で残り、そのダイジェストとペイロードは一度も影響を受けていません。そして対応表 TRUNCATED__LABELS__MAPPING__01 が公開されました。これは双子から復元できる16個のラベルの全文を示し、全文が記録のどこにもない三つ、エントリ304から306を名指ししています。復元できないものを名指しすることは、修復の一部です。成功だけを並べた訂正は、二度目の無言の切り捨てになってしまいます。"
+  },
+  {
+   "en": "Assessment",
+   "mr": "Mulyankan",
+   "es": "Evaluación",
+   "fr": "Évaluation",
+   "it": "Valutazione",
+   "nl": "Beoordeling",
+   "ja": "評価"
+  },
+  {
+   "en": "1. Why does replay return MATCH over a chain whose labels were cut? 2. What makes two entries twins, and why does a twin expose a cut that the entry alone cannot? 3. In the exhibit, give the position of the cut in pair A and the text that was lost. 4. Label D is exactly 200 characters long and stops in the middle of a word. State what that establishes and what it does not. 5. The mapping names three labels it cannot restore. Why is that naming part of the remediation?",
+   "mr": "1. Jyanche labels kaple gele tya chain var replay MATCH ka deto? 2. Don entries twins kashamule tharatat, ani fakt entry je dakhvu shakat nahi ti kaat twin ka ughad karto? 3. Exhibit madhe, pair A madhil kaatichi jaga ani haravlela majkur sanga. 4. Label D barobar 200 aksharancha aahe ani shabdachya madhyech thambto. Tyatun kay siddha hote ani kay hot nahi te sanga. 5. Mapping teen labels chi nave sangte je te parat anu shakat nahi. Te naav sangne remediation cha bhag ka aahe?",
+   "es": "1. ¿Por qué la reproducción devuelve MATCH sobre una cadena cuyas etiquetas fueron cortadas? 2. ¿Qué hace gemelas a dos entradas, y por qué un gemelo revela un corte que la entrada sola no puede revelar? 3. En la exhibición, da la posición del corte en el par A y el texto que se perdió. 4. La etiqueta D tiene exactamente 200 caracteres y se detiene en mitad de una palabra. Di qué establece eso y qué no. 5. La correspondencia nombra tres etiquetas que no puede restaurar. ¿Por qué nombrarlas forma parte de la remediación?",
+   "fr": "1. Pourquoi le rejeu renvoie-t-il MATCH sur une chaîne dont les libellés ont été coupés ? 2. Qu'est-ce qui fait de deux entrées des jumelles, et pourquoi un jumeau révèle-t-il une coupe que l'entrée seule ne peut pas révéler ? 3. Dans la pièce, donnez la position de la coupe dans la paire A et le texte perdu. 4. Le libellé D fait exactement 200 caractères et s'arrête au milieu d'un mot. Dites ce que cela établit et ce que cela n'établit pas. 5. La table de correspondance nomme trois libellés qu'elle ne peut pas restaurer. Pourquoi le fait de les nommer fait-il partie de la correction ?",
+   "it": "1. Perché la riproduzione restituisce MATCH su una catena le cui etichette sono state tagliate? 2. Che cosa rende gemelle due voci, e perché un gemello rivela un taglio che la voce da sola non può rivelare? 3. Nell'esposizione, indica la posizione del taglio nella coppia A e il testo perduto. 4. L'etichetta D è lunga esattamente 200 caratteri e si ferma a metà di una parola. Di' che cosa questo stabilisce e che cosa no. 5. La mappatura nomina tre etichette che non può ripristinare. Perché nominarle fa parte del rimedio?",
+   "nl": "1. Waarom geeft afspelen MATCH over een keten waarvan de labels zijn afgekapt? 2. Wat maakt twee invoeren tot tweelingen, en waarom legt een tweeling een afkapping bloot die de invoer alleen niet kan tonen? 3. Geef in het bewijsstuk de positie van de afkapping in paar A en de tekst die verloren ging. 4. Label D is precies 200 tekens lang en stopt midden in een woord. Zeg wat dat vaststelt en wat niet. 5. De toewijzing noemt drie labels die ze niet kan herstellen. Waarom hoort dat benoemen bij het herstel?",
+   "ja": "1. ラベルが切り捨てられたチェーンに対して、なぜ再生はMATCHを返すのですか。2. 二つのエントリを双子にするものは何ですか。また、エントリ単独では示せない切り捨てを、なぜ双子は明らかにするのですか。3. 展示のペアAについて、切り捨ての位置と失われたテキストを答えてください。4. ラベルDはちょうど200文字で、単語の途中で止まっています。それが何を立証し、何を立証しないかを述べてください。5. 対応表は、復元できない三つのラベルを名指ししています。その名指しがなぜ修復の一部なのですか。"
+  },
+  {
+   "en": "What it proves, and what it does not prove",
+   "mr": "Te kay siddha karte, ani kay siddha karat nahi",
+   "es": "Lo que demuestra, y lo que no demuestra",
+   "fr": "Ce que cela prouve, et ce que cela ne prouve pas",
+   "it": "Cosa dimostra, e cosa non dimostra",
+   "nl": "Wat het bewijst, en wat het niet bewijst",
+   "ja": "それが証明することと、証明しないこと"
+  },
+  {
+   "en": "What it proves: a writer can lose text without leaving any trace in the entry, the hash, or the replay, and a second record of the same act, written independently, exposes the loss exactly. What it does not prove: that a label without a twin is whole. Where no second record exists, the comparison cannot be run, and this lesson claims no method that replaces it. The mapping accounts for nineteen labels; entry 11 is not among them, and whether it was cut is a question this page leaves with the record.",
+   "mr": "He kay siddha karte: eka writer entry madhe, hash madhe, kinva replay madhe konti khun na thevta majkur gamavu shakto, ani tyach krutiche swatantrapane lihilele dusre record ti hani nemkepanane ughad karte. He kay siddha karat nahi: ki twin nasnara label purna aahe. Jithe dusre record nahi, tithe tulna karta yet nahi, ani ha paath tichi jaga ghenarya kontyahi paddhaticha dava karat nahi. Mapping ekonis labels cha hishob dete; entry 11 tyat nahi, ani ti kapli geli hoti ka ha prashna he paan record kadech sodte.",
+   "es": "Lo que demuestra: un escritor puede perder texto sin dejar rastro alguno en la entrada, en el hash ni en la reproducción, y un segundo registro del mismo acto, escrito de forma independiente, revela la pérdida con exactitud. Lo que no demuestra: que una etiqueta sin gemelo esté completa. Donde no existe un segundo registro, la comparación no puede hacerse, y esta lección no afirma tener ningún método que la sustituya. La correspondencia da cuenta de diecinueve etiquetas; la entrada 11 no está entre ellas, y si fue cortada es una pregunta que esta página deja en manos del registro.",
+   "fr": "Ce que cela prouve : un écrivain peut perdre du texte sans laisser aucune trace dans l'entrée, dans le hash ni dans le rejeu, et un second registre du même acte, écrit indépendamment, révèle la perte exactement. Ce que cela ne prouve pas : qu'un libellé sans jumeau soit entier. Là où aucun second registre n'existe, la comparaison ne peut pas être faite, et cette leçon ne prétend à aucune méthode qui la remplace. La table de correspondance rend compte de dix-neuf libellés ; l'entrée 11 n'en fait pas partie, et savoir si elle a été coupée est une question que cette page laisse au registre.",
+   "it": "Che cosa dimostra: uno scrittore può perdere testo senza lasciare alcuna traccia nella voce, nell'hash o nella riproduzione, e un secondo registro dello stesso atto, scritto in modo indipendente, rivela la perdita con esattezza. Che cosa non dimostra: che un'etichetta senza gemello sia intera. Dove non esiste un secondo registro, il confronto non può essere eseguito, e questa lezione non rivendica alcun metodo che lo sostituisca. La mappatura rende conto di diciannove etichette; la voce 11 non è tra queste, e se sia stata tagliata è una domanda che questa pagina lascia al registro.",
+   "nl": "Wat het bewijst: een schrijver kan tekst verliezen zonder enig spoor achter te laten in de invoer, de hash of het afspelen, en een tweede record van dezelfde handeling, onafhankelijk geschreven, legt het verlies precies bloot. Wat het niet bewijst: dat een label zonder tweeling volledig is. Waar geen tweede record bestaat, kan de vergelijking niet worden uitgevoerd, en deze les beweert geen methode te hebben die haar vervangt. De toewijzing verantwoordt negentien labels; invoer 11 hoort daar niet bij, en of die is afgekapt, is een vraag die deze pagina bij het record laat.",
+   "ja": "これが証明すること：書き手は、エントリにも、ハッシュにも、再生にも何の痕跡も残さずにテキストを失うことがあり、同じ行為について独立に書かれた二つ目の記録が、その損失を正確に明らかにします。これが証明しないこと：双子のないラベルが完全であるということ。二つ目の記録が存在しないところでは比較を行うことができず、このレッスンはそれに代わる方法があるとは主張しません。対応表は19個のラベルを扱っています。エントリ11はその中になく、それが切り捨てられたかどうかは、このページが記録に委ねる問いです。"
+  },
+  {
+   "en": "Learning is open. Validation is the gated act, at the ratified $0.50.",
+   "mr": "Shikshan khule aahe. Padtalni ha gated act aahe, manjur $0.50 var.",
+   "es": "El aprendizaje es abierto. La validación es el acto controlado, al precio ratificado de $0.50.",
+   "fr": "L'apprentissage est ouvert. La validation est l'acte contrôlé, au tarif ratifié de 0,50 $.",
+   "it": "L'apprendimento è aperto. La convalida è l'atto controllato, alla tariffa ratificata di $0.50.",
+   "nl": "Leren is open. Validatie is de gecontroleerde handeling, tegen het bekrachtigde tarief van $0,50.",
+   "ja": "学習は開かれています。検証はゲートされた行為で、批准された$0.50です。"
+  },
+  {
+   "en": "Return to the table of contents",
+   "mr": "Vishay suchikade parat ja",
+   "es": "Volver al índice",
+   "fr": "Retour à la table des matières",
+   "it": "Torna all'indice",
+   "nl": "Terug naar de inhoudsopgave",
+   "ja": "目次に戻る"
+  }
+ ]
+}
