@@ -8916,6 +8916,29 @@
     "timeout_minutes": 5,
     "python_version": "3.11"
    }
+  },
+  {
+   "id": "check-steglearn-machinery-pins.verify",
+   "catalog_addition": "StegLearn machinery pins: each SHA-256 in the worker's MACHINERY_HASHES (steglearn/worker/steglearn-worker.js) must equal the hash of the machinery file it names (steglearn/machinery/) in the same tree. The worker writes these pins into the chain entries it appends, so a pin left behind by an edit to serve.py puts a wrong hash on the chain; before this group nothing compared the two. Read-only. Born in catalog form 2026-12-29 from the queue item MACHINERY_HASH_PIN_UNCHECKED (found building Failure Series lessons F-01, F-03 and F-04); no folded source workflow.",
+   "events": [
+    "pull_request",
+    "push"
+   ],
+   "env": {},
+   "steps": [
+    {
+     "name": "Compare the worker's machinery pins with the files",
+     "run_file": "tools/tasks/steps/check-steglearn-machinery-pins.verify/01-compare-pins-with-files.sh",
+     "run_sha256": "e2a4ba8d0c56212f3f58081c51f51c310b5e4e13dfb405f1cbadcedc99215eba"
+    }
+   ],
+   "artifacts": [],
+   "runner": {
+    "fetch_depth": "1",
+    "persist_credentials": "false",
+    "timeout_minutes": 5,
+    "python_version": "3.11"
+   }
   }
  ],
  "python_support": {
