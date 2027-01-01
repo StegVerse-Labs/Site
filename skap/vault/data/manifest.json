@@ -1,0 +1,42 @@
+{
+ "document": "SKAP vault desk chain export manifest",
+ "chain": "SKAP vault desk receipt chain (production desk)",
+ "rules": "skap-vault-chain-rules/1",
+ "format": "NDJSON: one JSON object per line, the stored entry lines verbatim, in chain order (seq 1..N)",
+ "hash_rule": "entry.hash = SHA-256(canonical(entry without its hash field)); canonical = JSON with sorted keys and separators (\",\", \":\"), serialized with ensure_ascii=false and UTF-8 encoded; entry.prev_hash is the previous entry's hash; the first entry's prev_hash is the literal GENESIS",
+ "segments": [
+  "segment-0001.jsonl",
+  "segment-0002.jsonl"
+ ],
+ "segment_details": [
+  {
+   "name": "segment-0001.jsonl",
+   "entries": 500,
+   "bytes": 237923,
+   "sha256": "806024c3f8c3a259eb78294af988bfb84a59b8547c94c268e9c53e3f632cb0ac",
+   "torn_tail_bytes": 0
+  },
+  {
+   "name": "segment-0002.jsonl",
+   "entries": 161,
+   "bytes": 89876,
+   "sha256": "6397479eff6e968b084c027b92f5532698c97d6016d103f0fe3154417b7bb836",
+   "torn_tail_bytes": 0
+  }
+ ],
+ "export_bytes": 327799,
+ "generated_at": "2026-12-30T02:05:44.889322+00:00",
+ "entries": 661,
+ "census": {
+  "deposit": 33,
+  "seal": 33,
+  "release": 543,
+  "revoke": 16,
+  "warrant_issue": 36
+ },
+ "terminal_anchor": "4157a5e444651a81e9ca6cbc30c96e0a50479d14fc464db1c9a25da1654f60c8",
+ "torn_tail_bytes": 0,
+ "export_url": "https://stegverse.org/skap/vault/data/export.ndjson",
+ "origin": "https://stegverse.org",
+ "served": "the establishment loop's published export of the SKAP vault desk chain (custody projection form, offload completion program Leg 4): the desk service mirrors this record and originates nothing on host"
+}

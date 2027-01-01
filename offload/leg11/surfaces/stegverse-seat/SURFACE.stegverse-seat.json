@@ -1,0 +1,51 @@
+{
+ "surface": "stegverse-seat",
+ "cluster": "B4",
+ "units": [
+  "stegverse-seat"
+ ],
+ "port": 8791,
+ "workspace_tree": "stegverse-seat",
+ "package": "offload/leg11/surfaces/stegverse-seat",
+ "disposition": "PARTICIPATION_INSTALL",
+ "consumer": "The lanes. Ecochat and the lane reference door both declare depends_on stegverse-seat in the fleet-restore manifest; the broker (:8791, demand-instantiated over a llama-server backend on :8790) is the seat every SVAI act on this VM is born from.",
+ "state_heads": [],
+ "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop stegverse-seat on this VM, unit files moved aside and masked, port 8791 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: a reference ask completes through the lane-installed broker (GET /health on :8791, backend born on demand); restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for stegverse-seat.",
+ "notes": "Model weights are an install-time asset, not carried (2.06 GB binary): Qwen2.5-Omni-3B-Q4_K_M.gguf from the weights tree recorded in SURFACE.json with size + SHA-256; the installing surface supplies the weights and llama-server (b7950).",
+ "install_assets": [
+  {
+   "path": "stegverse-ai-weights/Qwen2.5-Omni-3B__gguf-q4km/Qwen2.5-Omni-3B-Q4_K_M.gguf",
+   "size": 2104932384,
+   "sha256": "f08c5521bb08f95f679b8978625863f71677e368ccc872e8debad7789794ec95",
+   "note": "model weights; supplied by the installing surface, never carried in the repo"
+  }
+ ],
+ "package_manifest": [
+  {
+   "path": "README.md",
+   "size": 1570,
+   "sha256": "31a6ae1292f6b7bb7fd95c362379b74686a55d82d1839b84bf4071affa6febde"
+  },
+  {
+   "path": "install.sh",
+   "size": 1260,
+   "sha256": "91081c2d4188164514ac468c0747e2f863a06f557f36a8d8421c3afe649f3956"
+  },
+  {
+   "path": "seat_broker.py",
+   "size": 13802,
+   "sha256": "0beb542305ef490e25bcfd293d0191e79870604722c83d1554aacb477b1b6c88"
+  },
+  {
+   "path": "stegverse-seat.service",
+   "size": 1252,
+   "sha256": "4bb795544f43c118311e36323e59a817eedb81fbda8f42d211e7168b490adb7b"
+  },
+  {
+   "path": "stegverse-seat.socket",
+   "size": 419,
+   "sha256": "6ce65c787403f4f57f2c4946a28622613de0cfcba5f294f1a8a531c56ab2742c"
+  }
+ ],
+ "install_contract": "install.sh in this package installs src/ at $LEG11_WORKSPACE/stegverse-seat (default ~/workspace/stegverse-seat) and renders the systemd templates; state is seeded separately from the recorded state_heads."
+}

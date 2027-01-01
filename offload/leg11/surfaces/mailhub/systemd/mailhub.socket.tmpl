@@ -1,0 +1,9 @@
+[Unit]
+Description=MailHub demand socket: the standing invitation on 127.0.0.1:8808. The component itself is NOT resident; an arriving act instantiates mailhub.service against the state on disk, and the instance dismisses itself when the acts stop.
+
+[Socket]
+ListenStream=127.0.0.1:8808
+Service=mailhub.service
+
+[Install]
+WantedBy=sockets.target

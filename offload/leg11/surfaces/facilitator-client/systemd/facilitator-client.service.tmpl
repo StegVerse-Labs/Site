@@ -1,0 +1,10 @@
+[Unit]
+Description=Facilitator Client -- governed route to the CDP x402 facilitator: SKAP-released key at moment of use, receipted calls (demand-instantiated)
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 __LEG11_WORKSPACE__/facilitator-client/facilitator_client.py
+WorkingDirectory=__LEG11_WORKSPACE__/facilitator-client
+Environment=HOME=/home/hatch
+Restart=no

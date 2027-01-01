@@ -1,0 +1,12 @@
+[Unit]
+Description=Reconciliation Intake -- member receipts + follow-up register (port 8810). DEMAND-INSTANTIATED: started by recon-intake.socket when an act arrives (a receipt placement, a follow-up discharge, a state query); dismisses itself after RI_IDLE_EXIT_SECONDS without an act. No [Install] section by design -- nothing enables this unit; the socket summons it. State (receipt chain) lives on disk under the tree's state/ directory; dismissal loses nothing.
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=__LEG11_WORKSPACE__/recon-intake
+ExecStart=/usr/bin/python3 __LEG11_WORKSPACE__/recon-intake/recon_intake_service.py
+Restart=no
+MemoryMax=256M
+Environment=RI_IDLE_EXIT_SECONDS=120
+Environment=HOME=/home/hatch

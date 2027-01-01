@@ -1,0 +1,11 @@
+[Unit]
+Description=Legal Briefs board (socket-activated)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=__LEG11_WORKSPACE__/legal-briefs
+ExecStart=/usr/bin/python3 __LEG11_WORKSPACE__/legal-briefs/legal_briefs_service.py
+Environment=LB_PORT=8806
+RuntimeMaxSec=1800
+Restart=no

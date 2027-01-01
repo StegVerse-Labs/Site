@@ -1,0 +1,10 @@
+[Unit]
+Description=Goal Escrow -- funded goals as escrows: participants, pooled deposits, claims, disbursement on verified discharge (demand-instantiated)
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 __LEG11_WORKSPACE__/goal-escrow/goal_escrow.py
+WorkingDirectory=__LEG11_WORKSPACE__/goal-escrow
+Environment=HOME=/home/hatch
+Restart=no

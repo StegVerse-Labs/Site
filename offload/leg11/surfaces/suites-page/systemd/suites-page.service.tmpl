@@ -1,0 +1,11 @@
+[Unit]
+Description=0R10N15 suites on-ramp (Q-67) — suites.stegverse.org host origin. DEMAND-INSTANTIATED: started by suites-page.socket when an act arrives (a public page view through the tunnel, a pipeline call, a health probe); dismisses itself after SUITES_IDLE_EXIT_SECONDS without an act when no act is in flight. No [Install] section by design — nothing enables this unit; the socket summons it.
+After=network.target
+
+[Service]
+Type=simple
+Environment=HOME=/home/hatch
+Environment=SUITES_IDLE_EXIT_SECONDS=120
+WorkingDirectory=__LEG11_WORKSPACE__/suites-page
+ExecStart=/usr/bin/python3 __LEG11_WORKSPACE__/suites-page/suites_service.py
+Restart=no

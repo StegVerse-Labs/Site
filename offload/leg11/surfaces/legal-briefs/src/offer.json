@@ -1,0 +1,76 @@
+{
+ "access": "There are no user accounts and no login on this board. A deposit made on a traditional rail (card/bank via the LLC's Stripe account) passes through that provider's own sign-in; every other act uses a capability: a secret issued once at your crossing, of which the chain records only its hash commitment, so public proofs never publish a usable credential. Capabilities travel in request bodies, never in URLs, and can be rotated or recovered against the proof recorded at the crossing (POST /reissue).",
+ "capability_recovery": "Rotation: POST /reissue with the current token. Client recovery: POST /reissue with the deposit crossing's rail and reference. Lawyer recovery: a new enrollment binding. Every re-issuance is a receipted capability pair and retires the old commitment.",
+ "claim_fee": {
+  "amount_cents": 600,
+  "funds": "the identity re-proof the payment performs at every claim (identity binding and verification operations are a named component of the flat service fee's cost basis)",
+  "per": "per brief claimed",
+  "what_it_is": "The claim fee is the identity re-proof. It is paid from the lawyer's bound pay account -- the account enrolled against the bar record, which is also the only account settlement can be released to. A payment from that account proves, at every claim, that the claimer controls the enrolled account. Enrollment binds that account to the lawyer's attested bar identity (the account holder must be the lawyer, or a firm account bound by explicit attestation). Bar standing and good standing are attested at enrollment and tracked through this board's graded record; they are not vouched for by a payment, and verification against the issuing bar's directory is the named production hardening. A fee arriving from any other account, or from a payer who is not the enrolled payee holder, is a NON-ALLOW naming payer_matches_bar_record."
+ },
+ "classes": [
+  "appellate_brief",
+  "motion_brief",
+  "demand_letter",
+  "research_memo",
+  "filing_review",
+  "appearance_coverage"
+ ],
+ "document_custody": "Document bytes are never stored on this board. They are held by a separate Document Escrow component and released only on the correct transition: to the claiming lawyer at claim, to the grader under a read grant (custody never moves for grading), to the client at RELEASED, back to the lawyer at RETURNED. The board holds hashes, references, and states only.",
+ "eligibility_policy": "Computed per lawyer per matter class from the receipted record: window of the last 10 graded deliveries in the class; ELIGIBLE if failing grades < 2 and no unresolved FAIL (a FAIL with no later PASS in the class) in the most recent 3; otherwise CURE_REQUIRED. A cure claim in the class, delivered and graded PASS under reviewer confirmation, resolves the FAIL. No record in a class = ELIGIBLE, scope note UNPROVEN.",
+ "evaluation_and_liquidity": {
+  "accounts": "An account holds FUNDS (money in the account is not a balance). BALANCE is computed only after work completion, from completed dispositions. ESTIMATED BALANCE is expected work expense counted against total funds. Uncommitted funds are withdrawable at any time (POST /accounts/withdraw).",
+  "board": "GET /board and /board.json: status columns computed at request time. Each row links to the brief's receipt-chain view (GET /board/<brief_id>), recomputed when tapped; no per-brief pages are stored.",
+  "calculated_fee": "PRICE-v1: class base + $25.00 per required element + $50.00 per milestone, plus 25% expense headroom, always. Submitter input and the calculated fee are two different numbers; input exactly the calculated amount and the base case is one lawyer, one finished brief.",
+  "escrow": "Escrow is a separate object (GET /escrows/<brief_id>), never part of account funds, carrying its own fee for the compute necessary to generate and maintain it (generation $1.50 + maintenance $0.25 under PRICE-v1).",
+  "evaluation": "EVAL-v1: a fixed, versioned function over the brief's own data (completeness, scope hygiene, anchoring, determinacy, calculated fee, state), issued at posting and re-issued at every state transition, each issue naming the one it supersedes. It never gates posting.",
+  "milestones": "Milestones are fixed in the brief design, set by submitter or counsel. Counsel may exit only at a completed milestone (POST /exit); the brief returns to the queue OPEN and its incomplete milestones -- each with its required reviewer class -- are its status.",
+  "native_unit": "LBU, an accounting unit issued 1:1 against USDC/USDT deposits recorded at the boundary (POST /accounts/deposit).",
+  "payable_work": "Dispositions (POST /dispositions): full completion, partial completion priced from milestones met, deliberation between counsel. Cumulative dispositions never exceed the submitter's funded amount. Returned work is the reviewer's fee; terms are accepted when work is taken (at claim).",
+  "service_payments": "One payment system across services: POST /service-payments records an itemized service-payment obligation against an account (e.g. Mailed's per-order accounting in the native unit, itemized at internal resolution); POST /service-payments/settle records its settlement. An obligation the account's uncommitted funds do not cover records as UNFUNDED -- visible in the account view (GET /accounts/<id>), never as paid. The ledger moves no money: external USD / USDC / USDT are debited only when a payment is needed, at the edges; the ledger entry is the internal fact."
+ },
+ "fee_model": "The legal fee is the client's, held in escrow from verified deposit to release or return; it is never platform revenue. The platform charge is the two-part service fee in service_fee: a flat per-brief charge plus 1% of the escrowed amount as the risk/insurance rate, charged on the transaction and never deducted from the lawyer's fee.",
+ "generation": "GEN 03 (2026-11-24): capability tokens travel in request bodies, never URLs, with receipted rotation and recovery; security headers and HTTPS redirect on every response; the board chain's manifest, export, and standalone verifier are public and linked from the Proof page; an operator Terms page states the fees, the custody, and the true identity predicates; a poster may withdraw an unclaimed brief and a claim must precede the deadline. Cures the eight-lane review of GEN 02 (2026-11-24). GEN 02 stood: enrollment binding, claim-fee ID check, payee match, document escrow separation, suite-class packets -- the design landed by Rigel 2026-11-24 00:58-01:31 CST. GEN 04 (2026-11-25): evaluation + liquidity per LEGAL__BRIEFS__EVALUATION_AND_LIQUIDITY__DESIGN__01 -- computed evaluations re-issued per transition, accounts in the landed funds/balance terms, separate fee-bearing escrow objects, calculated-fee pricing with expense headroom, payable partial/deliberation/completion dispositions under a hard funded cap, milestone exit and re-queue, and a recomputed receipt-chain board.",
+ "legal_boundary": "This service performs no legal work. It posts, matches, escrows, tracks, grades, and receipts. Only a licensed lawyer who claims a brief practices law, inside the relationship the claim creates.",
+ "name": "Legal Briefs -- a StegVerse service",
+ "packets": "The brief material is a suite-class data package: an instructions member (spec, required elements, rubric -- machine-readable) plus the matter documents, each member SHA-256 hashed. At claim the packet seals and its hash is bound into the claim pair, so what the lawyer received is provable byte for byte. The same package discipline governs anything forwarded to Mailed for print.",
+ "payee_binding": "Settlement releases only to the claiming lawyer's enrolled pay account (payee_match is a settlement predicate; a mismatch is a receipted NON-ALLOW and the release stays pending). Refunds return only to the funding source. A pay-account change is a new enrollment binding, never an in-flight edit.",
+ "promise": "Evidence/proof in receipted interactions. A brief is never claimable before its fee is escrowed and verified; a claim is a disposition against named predicates and costs a per-brief fee whose payment re-proves control of the enrolled, identity-bound pay account; a delivery is graded against the rubric fixed at posting; grading records the settlement intent, and RELEASED or RETURNED is earned only by a confirmed settlement receipt -- RELEASED only to the lawyer's bound pay account, RETURNED only to the funding source. Nothing about outcomes is promised.",
+ "public_verification": {
+  "export": "https://legal-briefs.stegverse.com/chain/export.json",
+  "manifest": "https://legal-briefs.stegverse.com/chain/manifest.json",
+  "replay": "https://legal-briefs.stegverse.com/replay",
+  "standalone_verifier": "https://legal-briefs.stegverse.com/verify.py"
+ },
+ "rails": {
+  "card": {
+   "currency": "USD",
+   "label": "Card/bank via Stripe (StegVerse LLC) -- traditional account deposit, the only login-gated flow"
+  },
+  "usdc": {
+   "currency": "USDC",
+   "label": "USDC on Base",
+   "network": "eip155:8453",
+   "pay_to": "0x7721aB66161e60fCcA59CCe2A86817cbdd9b16Be"
+  },
+  "usdt": {
+   "currency": "USDT",
+   "label": "USDT on Tron",
+   "network": "tron",
+   "pay_to": "TAfcR4NLCgBFWUC4AjY4kEZShWJWRrmPWv"
+  }
+ },
+ "service": "legal-briefs",
+ "service_fee": {
+  "charged_as": "an escrow, custody, and insurance service fee on the transaction, disclosed at posting and NEVER deducted from the lawyer's earned fee (the lawyer's fee arrives whole)",
+  "flat_covers": "challenge/reviewer expectation, bar and identity verification, E&O and cyber premium allocation, operations and records",
+  "flat_per_brief_cents": 2300,
+  "rail_processing": "passed through at cost, disclosed at posting; never absorbed into the risk rate",
+  "recalibration": "every cost driver except the starting priors is a receipted transition on this board's record; the schedule recomputes from observed challenge, chargeback, and loss rates on a cadence -- the rate is a statistic of the record, not a fixed choice",
+  "risk_covers": "post-release chargeback/fraud/shortfall losses; priced at ~2x the ~0.5% expected net loss rate so the reserve survives clustering",
+  "risk_rate": "1% of the escrowed amount",
+  "structure": "two-part, landed by Rigel 2026-11-24"
+ },
+ "terms_url": "https://legal-briefs.stegverse.com/terms",
+ "version": "OFFER__LEGAL__BRIEFS__01",
+ "withdrawal": "A poster may withdraw a brief while it is OPEN (posted, deposit verified, unclaimed) with their client capability (POST /withdraw). Withdrawal sets RETURN_PENDING; the deposit returns to its funding source when the return is confirmed at /settle-confirm (return_to_source). A claimed brief cannot be withdrawn."
+}

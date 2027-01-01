@@ -1,0 +1,13 @@
+[Unit]
+Description=StegVerse Gig Board (claimable gig work, chain-derived)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/hatch/workspace/gig-board
+ExecStart=/usr/bin/python3 /home/hatch/workspace/gig-board/run.py
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

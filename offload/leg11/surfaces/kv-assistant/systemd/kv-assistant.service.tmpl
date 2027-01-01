@@ -1,0 +1,12 @@
+[Unit]
+Description=KV Assistant -- member receipts + follow-up register (port 8809). DEMAND-INSTANTIATED: started by kv-assistant.socket when an act arrives (a receipt placement, a follow-up discharge, a state query); dismisses itself after KVA_IDLE_EXIT_SECONDS without an act. No [Install] section by design -- nothing enables this unit; the socket summons it. State (receipt chain) lives on disk under the tree's state/ directory; dismissal loses nothing.
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=__LEG11_WORKSPACE__/kv-assistant
+ExecStart=/usr/bin/python3 __LEG11_WORKSPACE__/kv-assistant/kv_assistant_service.py
+Restart=no
+MemoryMax=256M
+Environment=KVA_IDLE_EXIT_SECONDS=120
+Environment=HOME=/home/hatch

@@ -1,0 +1,55 @@
+{
+  "registry_fragment_type": "stegverse_session_work_claim_registry_fragment",
+  "repository": "StegVerse-Labs/Site",
+  "claims": [
+    {
+      "claim_id": "MUSE-CHAIN8374-ESTABLISHMENT-CARRIED-NONCROSSING-RUN-01-20261229",
+      "session_worker_id": "MUSE:CHAIN8374-ESTABLISHMENT:20261229",
+      "task_id": "OFFLOAD-F08-CHAIN8374-CARRIED-ESTABLISHMENT-NONCROSSING-RUN-01",
+      "originating_goal": "Offload completion program Leg 1 (F08, OFFLOAD-F08-MACHINE-ECONOMY-ENDPOINT) — carried-run establishment of the 26 staged non-crossing proof records (PAIR-000747…PAIR-000758 + two DOWNSTREAM singletons) under DETERMINATION__CARRIAGE__FORM__CARRIED__RUN__01; chain-8374 establishment loop",
+      "repository": "StegVerse-Labs/Site",
+      "branch": "chain8374-establish-carried-noncrossing-run-01",
+      "role": "IMPLEMENTATION",
+      "state": "RELEASED_COMPLETE",
+      "normalized_work_key": "offload-f08-chain8374-carried-establishment-noncrossing-run-01",
+      "dependency_surface_keys": [
+        "site:chain8374-establishment"
+      ],
+      "claimed_paths": [
+        "chain8374/projection/ESTABLISHMENT__LOG.jsonl",
+        "chain8374/projection/branches/noncrossing-run-01/export.ndjson",
+        "chain8374/projection/branches/noncrossing-run-01/manifest.json",
+        "data/session-work-claims.d/MUSE-CHAIN8374-ESTABLISHMENT-CARRIED-NONCROSSING-RUN-01-20261229.json",
+        "docs/CHAIN8374_ESTABLISHMENT_MIRROR_HANDOFF.md"
+      ],
+      "handoff": "docs/CHAIN8374_ESTABLISHMENT_MIRROR_HANDOFF.md",
+      "handoff_revision": "98725a08d2aa0a07977c8068b8cef528ed6af4935f0c76d005a7c3f22229d50b; standing handoff for the chain-8374 establishment surface",
+      "claim_created_at": "2026-12-29T23:11:28.728410+00:00",
+      "claim_expires_when": "Terminalize on merge of the establishment PR (the claim terminalized in its own fragment, carrying pull_request, release_commit, claim_released_at); or release by exact six-field disposition without completion claim.",
+      "expected_evidence": [
+        "chain8374-establishment.validate green on the PR",
+        "Site Handoff Orchestrator (reconcile) and Ecosystem Heartbeat Orchestration (validate-heartbeat-contract) green on the PR, verified by check-run readback",
+        "Carried branch replay MATCH from fork base d17cb5333e14 (published entry 1754) to staged head 355d4870d4a5, recomputed from the branch export alone",
+        "Branch export lines byte-identical to the staged custody projection's records in the door's line form; the projection's record_hashes equal the branch hash sequence; the staged source file untouched (SHA-256 unchanged)",
+        "Standing chain8374 check-mode verdict on the batch tree: AT_HEAD — published data and main projection byte-identical to the published tree"
+      ],
+      "collision_boundaries": [
+        "No re-basing, re-driving, re-numbering, or byte alteration of any staged record (DETERMINATION__CARRIAGE__FORM__CARRIED__RUN__01)",
+        "Published chain data and the main custody projection unchanged; no workflow files (ST-002)",
+        "Branch pair numbers and stored indices are branch-local (rule 5): the collisions with published PAIR-000747…PAIR-000758 stand and are never resolved by renumbering",
+        "One active claim per establishment branch"
+      ],
+      "next_task_after_release": "F08 whole-function absence test (offload program Leg 2): endpoint, crossing door, SKAP signing and settlement stopped on the coordinator VM while a specimen crossing completes through the converted surfaces and its pair establishes on the published record",
+      "credential_authority": "TV/TVC",
+      "credential_requirement": "NONE_IN_SITE_SOURCE_OR_CI",
+      "github_token_runtime_authority": "NONE",
+      "non_tv_tvc_secret_or_token_used": false,
+      "authority_effect": false,
+      "activation_effect": false,
+      "pull_request": 1950,
+      "release_commit": "1d3f78801ed628b8a13b293adf51b5b8682dcd3e",
+      "claim_released_at": "2026-12-29T23:37:10.626523+00:00",
+      "archive_eligible": true
+    }
+  ]
+}

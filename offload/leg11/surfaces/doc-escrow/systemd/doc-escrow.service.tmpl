@@ -1,0 +1,11 @@
+[Unit]
+Description=Document Escrow -- custody for sensitive packages, held apart from every referencing table (socket-activated)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=__LEG11_WORKSPACE__/doc-escrow
+ExecStart=/usr/bin/python3 __LEG11_WORKSPACE__/doc-escrow/doc_escrow_service.py
+Environment=DE_PORT=8807
+RuntimeMaxSec=1800
+Restart=no

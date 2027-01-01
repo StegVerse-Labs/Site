@@ -1,0 +1,9 @@
+[Unit]
+Description=Goal Escrow demand socket: the standing invitation on 127.0.0.1:8813. The component itself is NOT resident; an arriving act instantiates goal-escrow.service against the state on disk, and the instance dismisses itself when idle.
+
+[Socket]
+ListenStream=127.0.0.1:8813
+Service=goal-escrow.service
+
+[Install]
+WantedBy=sockets.target

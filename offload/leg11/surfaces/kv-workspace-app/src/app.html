@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MyKV</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0d1117">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="MyKV">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, sans-serif;
+         background: #0d1117; color: #e6edf3; }
+  header { padding: 28px 20px 8px; max-width: 860px; margin: 0 auto; }
+  h1 { font-size: 28px; margin: 0 0 6px; }
+  header p { color: #9aa7b4; margin: 0; line-height: 1.5; }
+  main { max-width: 860px; margin: 0 auto; padding: 12px 20px 48px;
+         display: grid; gap: 16px; }
+  .card { background: #161b22; border: 1px solid #2b3440; border-radius: 12px;
+          padding: 18px; }
+  .card h2 { font-size: 17px; margin: 0 0 4px; }
+  .card .sub { color: #9aa7b4; font-size: 14px; margin: 0 0 12px;
+               line-height: 1.5; }
+  label { display: block; font-size: 13px; color: #9aa7b4; margin: 10px 0 4px; }
+  input, select, textarea { width: 100%; padding: 10px; font-size: 16px;
+    background: #0d1117; color: #e6edf3; border: 1px solid #2b3440;
+    border-radius: 8px; }
+  button { margin-top: 14px; padding: 12px 18px; font-size: 16px; width: 100%;
+    background: #e6edf3; color: #0d1117; border: 0; border-radius: 8px;
+    font-weight: 600; cursor: pointer; }
+  button.secondary { background: #21262d; color: #e6edf3;
+    border: 1px solid #2b3440; }
+  button.small { width: auto; padding: 8px 14px; font-size: 14px;
+    margin-top: 10px; }
+  .out { white-space: pre-wrap; font-size: 15px; line-height: 1.55;
+         margin-top: 14px; }
+  .kvline { font-size: 15px; line-height: 1.6; }
+  .proof { color: #6e7b8a; font-size: 12px; margin-top: 8px;
+           font-family: ui-monospace, Menlo, monospace; word-break: break-all; }
+  .checks label { display: flex; gap: 8px; align-items: center; color: #e6edf3;
+    font-size: 15px; margin: 6px 0; }
+  .checks input { width: auto; }
+  footer { max-width: 860px; margin: 0 auto; padding: 0 20px 40px;
+    color: #6e7b8a; font-size: 13px; line-height: 1.6; }
+  .fieldrow { display: flex; align-items: center; gap: 6px; }
+  .fieldrow .at { font-size: 18px; color: #9aa7b4; }
+  .fieldrow input { flex: 1; }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+<header>
+  <h1>MyKV</h1>
+  <p>A vault keeps proof of your life and work: what was agreed, what
+     was paid, what was decided, what happened. Every entry comes with
+     a receipt, nothing in it can be quietly changed later, and you
+     can show any of it to anyone in a form they can check for
+     themselves.</p>
+</header>
+<main>
+  <section class="card hidden" id="installCard">
+    <h2>Put this app on your device</h2>
+    <p class="sub">MyKV installs like any app: its own icon on
+       your home screen, opening full screen, straight to your vault.</p>
+    <button id="installBtn" class="hidden" onclick="installApp()">Install the app</button>
+    <div class="out" id="installHint"></div>
+  </section>
+
+  <section class="card" id="demoBar">
+    <label>Already have your KV?</label>
+    <div class="fieldrow">
+      <span class="at">@</span>
+      <input id="memberHandle" autocomplete="off"
+        placeholder="Enter name here" enterkeyhint="go">
+    </div>
+    <div class="out" id="memberOut"></div>
+    <div id="installBox" class="hidden">
+      <button onclick="installKV()">Download your KV</button>
+    </div>
+  </section>
+
+  <section class="card hidden" id="kvCard">
+    <h2 id="kvTitle">Your vault</h2>
+    <p class="sub" id="kvName"></p>
+    <div class="kvline" id="standing"></div>
+    <div class="proof" id="proof"></div>
+    <label>Add to the record</label>
+    <input id="actSummary" placeholder="What happened, in one line">
+    <label>Kind (optional)</label>
+    <input id="actKind" placeholder="e.g. project_milestone">
+    <button class="secondary" onclick="recordAct()">Add</button>
+    <label>Ask about the record</label>
+    <textarea id="question" rows="2"
+      placeholder="What does the record hold about..."></textarea>
+    <button onclick="ask()">Ask</button>
+    <div class="out" id="askOut"></div>
+    <button class="secondary small hidden" id="demoReturn"
+      onclick="returnToDemo()">Return to the demo</button>
+  </section>
+
+  <section class="card hidden" id="projCard">
+    <h2>Views of the record</h2>
+    <p class="sub">A view is a page drawn from the record under a rule
+       you pick: public, private, or shared with named holders. A view
+       is only shown while it still matches the record, and the app
+       re-checks it every time it is opened.</p>
+    <label>View name</label>
+    <input id="projName" placeholder="e.g. Public standing">
+    <label>Who can see it</label>
+    <select id="projScope">
+      <option value="public">Anyone (public)</option>
+      <option value="private">Only me (private)</option>
+      <option value="scoped">Named holders (scoped)</option>
+      <option value="compensable">Paid access (compensable)</option>
+    </select>
+    <label>Only these kinds of entries (optional, comma separated)</label>
+    <input id="projKinds" placeholder="leave empty for all entries">
+    <button class="secondary" onclick="issueProj()">Create view</button>
+    <div class="out" id="projOut"></div>
+    <h2 style="margin-top:22px">Views from friends</h2>
+    <p class="sub">Views other vaults have shared: public ones, and
+       ones shared with you by name. Each is re-checked against its
+       owner's record every time this list loads, and again when you
+       open it.</p>
+    <div class="out" id="friendOut">Loading...</div>
+  </section>
+
+</main>
+<footer>
+  Your record, your receipts. Answers come from your record alone;
+  if the record doesn't hold an answer, the app says so instead of
+  inventing one.
+</footer>
+<script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("/sw.js").catch(() => {});
+}
+let deferredInstall = null;
+window.addEventListener("beforeinstallprompt", (e) => {
+  e.preventDefault(); deferredInstall = e;
+  document.getElementById("installCard").classList.remove("hidden");
+  document.getElementById("installBtn").classList.remove("hidden");
+});
+async function installApp() {
+  if (!deferredInstall) return;
+  deferredInstall.prompt();
+  await deferredInstall.userChoice;
+  deferredInstall = null;
+  document.getElementById("installCard").classList.add("hidden");
+}
+(function iosInstallHint() {
+  const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
+  const standalone = window.navigator.standalone === true ||
+    window.matchMedia("(display-mode: standalone)").matches;
+  if (ios && !standalone) {
+    document.getElementById("installCard").classList.remove("hidden");
+    document.getElementById("installHint").textContent =
+      "On iPhone: tap the Share button, then Add to Home Screen.";
+  }
+})();
+let KV = null;
+let MODE = "demo";
+function fmtUSD(micro) {
+  if (!micro) return "free";
+  const d = micro / 1000000;
+  return "$" + (d < 0.01 ? d.toFixed(4) : d.toFixed(2));
+}
+async function post(p, obj) {
+  const r = await fetch(p, { method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(obj) });
+  return r.json();
+}
+async function get(p) { const r = await fetch(p); return r.json(); }
+function standingText(s) {
+  const ok = s.chain_verdict === "MATCH";
+  return (ok ? "The record checks out." :
+    "The record does not check out: " + s.chain_verdict) +
+    "\nReceipts in the record: " + s.receipts +
+    "\nWaiting on you: " + s.followups_open;
+}
+function proofText(s) {
+  return "proof: " + s.chain_entries + " linked entries, latest " +
+    (s.terminal_anchor ? s.terminal_anchor.slice(0, 16) + "..." : "none");
+}
+function showStanding(s) {
+  document.getElementById("standing").textContent = standingText(s);
+  document.getElementById("proof").textContent = proofText(s);
+}
+function showKV(r, title) {
+  KV = r.kv_id;
+  document.getElementById("kvTitle").textContent = title;
+  document.getElementById("kvName").textContent = KV;
+  showStanding(r.standing);
+  document.getElementById("kvCard").classList.remove("hidden");
+  document.getElementById("projCard").classList.remove("hidden");
+  document.getElementById("demoReturn").classList.toggle("hidden",
+    MODE === "demo");
+  loadProjections();
+}
+async function enterDemo() {
+  MODE = "demo";
+  const r = await post("/api/enter",
+    { handle: "demo", kv_class: "MyKV" });
+  if (r.error) return;
+  document.getElementById("demoBar").classList.remove("hidden");
+  showKV(r, "Demo vault");
+}
+function myKVOnly(rec) {
+  if (!rec || rec.error) return null;
+  return rec.kvs.find(k => k.kv_class === "MyKV") || null;
+}
+async function enterMember(handle, mine) {
+  const r = await post("/api/enter",
+    { handle: handle, kv_class: "MyKV" });
+  if (r.error) { document.getElementById("memberOut").textContent =
+    r.error; return; }
+  MODE = "member";
+  try { localStorage.setItem("kvws_handle", handle); } catch (e) {}
+  document.getElementById("demoBar").classList.add("hidden");
+  showKV(r, "Your vault");
+}
+function cleanHandle(v) { return v.trim().replace(/^@+/, ""); }
+async function openMyKV() {
+  const h = cleanHandle(document.getElementById("memberHandle").value);
+  if (!h) return;
+  document.getElementById("installBox").classList.add("hidden");
+  document.getElementById("memberOut").textContent = "";
+  const rec = await post("/api/recognize", { handle: h });
+  if (rec.error) { document.getElementById("memberOut").textContent =
+    rec.error; return; }
+  const mine = myKVOnly(rec);
+  if (mine) { enterMember(h, mine); return; }
+  document.getElementById("installBox").classList.remove("hidden");
+}
+document.getElementById("memberHandle").addEventListener("keydown",
+  (e) => { if (e.key === "Enter") { e.preventDefault(); openMyKV(); } });
+document.getElementById("memberHandle").addEventListener("change",
+  () => openMyKV());
+async function installKV() {
+  const h = cleanHandle(document.getElementById("memberHandle").value);
+  const r = await post("/api/enter", { handle: h, kv_class: "MyKV" });
+  if (r.error) { document.getElementById("memberOut").textContent =
+    r.error; return; }
+  MODE = "member";
+  try { localStorage.setItem("kvws_handle", h); } catch (e) {}
+  document.getElementById("demoBar").classList.add("hidden");
+  showKV(r, "Your vault");
+  document.getElementById("kvName").textContent =
+    r.kv_id + " — installed just now, and standing";
+}
+function returnToDemo() {
+  try { localStorage.removeItem("kvws_handle"); } catch (e) {}
+  location.reload();
+}
+async function recordAct() {
+  const s = document.getElementById("actSummary").value.trim();
+  if (!s) return;
+  const k = document.getElementById("actKind").value.trim();
+  const r = await post("/api/record",
+    { kv_id: KV, summary: s, kind: k || "member_act" });
+  if (r.error) { document.getElementById("askOut").textContent = r.error;
+    return; }
+  showStanding(r.standing);
+  document.getElementById("actSummary").value = "";
+  document.getElementById("askOut").textContent =
+    "Added to the record, with its receipt.";
+  loadProjections();
+}
+async function ask() {
+  const q = document.getElementById("question").value.trim();
+  if (!q) return;
+  const r = await post("/api/ask", { kv_id: KV, question: q });
+  document.getElementById("askOut").textContent = r.error ? r.error :
+    r.answer + "\n(cost: " + fmtUSD(r.price_microusd) + ")";
+}
+async function issueProj() {
+  const r = await post("/api/project", { kv_id: KV,
+    name: document.getElementById("projName").value.trim() || "View",
+    scope: document.getElementById("projScope").value,
+    act_kinds: document.getElementById("projKinds").value });
+  if (r.error) { document.getElementById("projOut").textContent = r.error;
+    return; }
+  loadProjections();
+}
+async function loadProjections() {
+  if (!KV) return;
+  const r = await get("/api/projections?kv_id=" +
+    encodeURIComponent(KV));
+  if (!r.error) {
+    document.getElementById("projOut").textContent = r.projections.length
+      ? r.projections.map(p =>
+          p.name + " (" + p.scope + ")  " + p.parts + " parts  " +
+          (p.fresh ? "current" : p.state)).join("\n")
+      : "No views yet in this vault.";
+  }
+  loadFriendProjections();
+}
+async function loadFriendProjections() {
+  const r = await get("/api/projections/all");
+  const el = document.getElementById("friendOut");
+  if (r.error) { el.textContent = r.error; return; }
+  const friends = r.projections.filter(p => p.issuer !== KV);
+  if (!friends.length) {
+    el.textContent = "No views shared by other vaults yet."; return;
+  }
+  el.innerHTML = "";
+  for (const p of friends) {
+    const line = document.createElement("div");
+    line.className = "kvline";
+    const openable = p.scope === "public" ||
+      (p.scope === "scoped" && p.holder === KV) ||
+      p.scope === "compensable";
+    line.textContent = p.name + " — from " + p.issuer + " (" + p.scope +
+      ")  " + p.parts + " parts  " + (p.fresh ? "current" : p.state);
+    el.appendChild(line);
+    if (openable) {
+      const b = document.createElement("button");
+      b.className = "secondary small";
+      b.textContent = "Open";
+      b.onclick = () => openFriend(p.issuer, p.rule_hash, line);
+      el.appendChild(b);
+    }
+  }
+}
+async function openFriend(issuer, ruleHash, line) {
+  const r = await post("/api/projections/access",
+    { issuer: issuer, rule_hash: ruleHash, who: KV });
+  const detail = document.createElement("div");
+  detail.className = "out";
+  if (r.error) detail.textContent = r.error;
+  else if (r.released) {
+    detail.textContent = r.parts.map(p =>
+      "· " + (p.summary || p.kind || "")).join("\n") ||
+      "This view currently holds no entries.";
+  } else {
+    detail.textContent = "Not released to you: " +
+      (r.reason || r.state || "refused");
+  }
+  line.after(detail);
+}
+(async function init() {
+  let saved = null;
+  try { saved = localStorage.getItem("kvws_handle"); } catch (e) {}
+  if (saved) {
+    const rec = await post("/api/recognize", { handle: saved });
+    const mine = myKVOnly(rec);
+    if (mine && mine.standing.chain_verdict === "MATCH") {
+      enterMember(saved, mine);
+      return;
+    }
+  }
+  enterDemo();
+})();
+</script>
+</body>
+</html>

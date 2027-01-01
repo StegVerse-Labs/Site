@@ -1,0 +1,13 @@
+[Unit]
+Description=StegVerse AI working loop (standing functions, proving grade)
+After=network.target stegverse-seat.service
+
+[Service]
+ExecStart=/usr/bin/python3 __LEG11_WORKSPACE__/stegverse-ai-loop/loop.py --serve
+Restart=always
+RestartSec=10
+User=root
+WorkingDirectory=__LEG11_WORKSPACE__/stegverse-ai-loop
+
+[Install]
+WantedBy=multi-user.target

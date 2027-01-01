@@ -1,0 +1,9 @@
+[Unit]
+Description=Facilitator Client demand socket: the standing invitation on 127.0.0.1:8814. The component itself is NOT resident; an arriving act instantiates facilitator-client.service against the state on disk, and the instance dismisses itself when idle.
+
+[Socket]
+ListenStream=127.0.0.1:8814
+Service=facilitator-client.service
+
+[Install]
+WantedBy=sockets.target

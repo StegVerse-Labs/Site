@@ -1,0 +1,32 @@
+{
+ "surface": "github-items-status",
+ "cluster": "B6",
+ "units": [
+  "github-items-status"
+ ],
+ "port": 8830,
+ "workspace_tree": "github-items-status",
+ "package": "offload/leg11/surfaces/github-items-status",
+ "disposition": "RETIRED_ON_RECORD",
+ "consumer": "NONE on the record. No unit declares a dependency on it, it serves no public face, and its function \u2014 the standing of GitHub-side work \u2014 is derivable at query time from the GitHub record itself through the connector, the route this very build used for every read. Source is archived in this package WITHOUT an installer; the on-VM unit stop and its fleet-restore manifest retirement are coordinator window-eve acts (the F10 lesson: a disposition not written into the restore manifest is not a disposition).",
+ "state_heads": [],
+ "absence_window_needs": "Retirement graded on this record; coordinator writes the RETIRED disposition into the fleet-restore manifest and stops the unit at window time (no absence act).",
+ "package_manifest": [
+  {
+   "path": "github_items.py",
+   "size": 12260,
+   "sha256": "3bdc4c2e3290037007a1d4f5f39444f12c96748c6c737481543b06a463675671"
+  },
+  {
+   "path": "install.sh",
+   "size": 836,
+   "sha256": "0b366784c7eb2dcb9ea090a42993aa8755cc1a12f84ac6fe0c61bc3d1bcb44b9"
+  },
+  {
+   "path": "items.json",
+   "size": 4373,
+   "sha256": "fe5371df0b702ec3c8edec7f1501a6c7acceff0e9b0ca7fd470fc2d5281205b8"
+  }
+ ],
+ "install_contract": "RETIRED ON THE RECORD: source archived in this package; no installer is provided and the surface is not to be installed as a live surface."
+}

@@ -1,0 +1,184 @@
+{
+  "access_model": {
+    "rationale": "Identity is continuity of relation between states, not an account. The pair half a party already holds is their standing.",
+    "rule": "No account login anywhere in the system EXCEPT deposit by traditional accounts (card/bank via the LLC's Stripe account), where the payment provider's own account flow applies. All other access is capability-based: a random secret issued ONCE to the holder at their crossing. The chain records only the secret's SHA-256 commitment (capability_commitment), so public proofs may publish every chain entry without ever publishing a usable credential. RECONCILIATION (Codex finding, 2026-11-24, verified against the specimen and cured in it): the receipt-half entry hash must NEVER serve as the capability -- it is derivable from the public chain and the specimen's /proof endpoint published it verbatim."
+  },
+  "automation_and_packets": {
+    "automated_claiming": "Nothing prevents a company from automating the discovery and preparation of claims at any scale, and the design does not try. Two disciplines scale with it: the claim fee is PER BRIEF (diligence is never volume-discounted; automation scales the checks, not around them), and the claimer of record is always the verified licensed lawyer whose bound account paid the fee -- a company automates assistance, never the claim itself. Over-claiming is self-disciplining: capacity failures land as late/failing grades on that lawyer's computed eligibility.",
+    "data_packet": "The brief material is a suite-class data package: a manifest with per-member SHA-256, the package hash bound into the claim pair, completely provable byte for byte. The packet INCLUDES simple instructional data as a member -- the deliverable spec, required elements, rubric, and format in machine-readable form -- so the lawyer (and their tooling) produces against exactly the standard the grader will apply, and both sides can prove byte-for-byte what was received, what the instructions were, and what was delivered against them.",
+    "llm_assistance": "Nothing stops a lawyer from producing the work with their preferred LLM, and the design does not police provenance. It prices output, not process: grading checks conformance and substance, and the lawyer's license, signature, eligibility record, and liability stand behind the delivery regardless of how it was drafted. The human residue the machine economy cannot remove is exactly what the law reserves -- judgment, verification, signature, accountability.",
+    "mailed_parity": "The same holds for Mailed: a forwarded file crosses as the provable package, not a loose file -- the bytes Mailed prints and inducts are the bytes the record describes, package hash and all."
+  },
+  "build_order": [
+    "1. Service core in the fleet demand form (this spec, sections crossings/grading/eligibility) -- a coordinator specimen already stands in this tree as the reference shape; produce the production form against it.",
+    "2. Cloudflare binding for legal-briefs.stegverse.com (same pattern as mailed.stegverse.com, CODEX__TASK__CLOUDFLARE__BINDING__01 precedent): proxied DNS + tunnel ingress to the origin port; no VM changes beyond the service's own install.",
+    "3. Production integrations: live bar-status verification source, Stripe escrow/deposit wiring for traditional accounts, on-chain deposit watchers for USDC/USDT."
+  ],
+  "claim_fee_identity_check": {
+    "consequences": "Identity is re-proven at EVERY claim, not once at enrollment. Record poisoning now requires paying from the victim's own account. Frivolous or speculative claims carry a cost and leave a financial identity trail. The fee also funds the verification line it performs (the ~$6 verification component of the flat schedule).",
+    "mechanism": "The claim fee is paid from the lawyer's bound pay account -- the same account bound to the bar record that will receive settlement. A payment arriving from that account proves control of an account the financial system has already KYC-bound to a government ID. The rail's existing identity verification is ridden, not rebuilt: bar check = the payer identity matches the bar record; ID check = the account's underlying bank/provider KYC stands behind the payer name.",
+    "predicates_added_to_claim": [
+      "claim_fee_paid (the fee settled, from the bound account)",
+      "payer_matches_bar_record (payer identity == the claiming lawyer's verified identity; a fee arriving from any other account is NON-ALLOW naming this predicate)"
+    ],
+    "rule": "In order to claim work, there is a fee. The fee paid IS the bar and ID check. (Rigel, 2026-11-24.)",
+    "sizing": "Grounded the same way as the rest of the schedule: the fee covers the check it performs plus a friction margin against frivolous claims. Exact amount is Rigel's to land; it is not the platform's profit center."
+  },
+  "composition_with_mailed": {
+    "endpoint": "POST /mail-forward {brief_id, doc_id, token, sender, recipient, mail_class, rail}",
+    "rule": "The two services compose. Forwarding a brief's document to physical mail is POST /mail-forward: the EXACT bytes whose SHA-256 stands in the board's record cross to Mailed (mailed.stegverse.com) as a mail order; the service verifies the hash Mailed receipts equals the board's hash before recording the forward. A mail_forward pair binds brief ID, document hash, and the Mailed crossing ID on the board chain; the Mailed crossing carries the physical fulfillment (print, induction facility, actual postage class, delivery).",
+    "verified_in_drill": "33/33 drill includes the forward: ALLOW from Mailed, hash identical on both records, forward standing on the brief's record."
+  },
+  "crossings": {
+    "claim": {
+      "actor": "lawyer",
+      "disposition": "ALLOW only if ALL conjuncts verify; otherwise NON-ALLOW naming the first failed predicate (all failures recorded)",
+      "pair": "claim pair (lawyer half, service half) appended to the board chain",
+      "predicates": [
+        "brief_open (brief state is OPEN)",
+        "license_fields_present (name, bar number, jurisdiction stated)",
+        "jurisdiction_match (lawyer's admission covers the brief's jurisdiction)",
+        "matter_class_eligible (lawyer's computed eligibility for the brief's matter class is ELIGIBLE -- see eligibility)",
+        "conflicts_attested (lawyer attests conflicts cleared for this matter)",
+        "capacity_attested (lawyer attests delivery by the deadline)"
+      ]
+    },
+    "deliver": {
+      "actor": "claiming lawyer",
+      "effect": "Triggers grading. Delivery after the deadline is recorded as delivered_late and mechanically fails the on_time element.",
+      "pair": "delivery pair; deliverable stored, its SHA-256 bound into both halves",
+      "payload": "deliverable document + element checklist mapping each required element to its location in the deliverable"
+    },
+    "deposit": {
+      "actor": "client",
+      "effect": "On verified deposit the brief transitions AWAITING_DEPOSIT -> OPEN and becomes claimable. Deposit is verified per rail: crypto by on-chain confirmation reference; traditional by the payment provider's confirmation.",
+      "pair": "deposit pair (client half, service half) recording rail, amount, and verification reference hash",
+      "rule": "A brief is never publicly claimable before its fee is escrowed and verified. Disposition before exposure."
+    },
+    "grade": {
+      "actor": "system (mechanical) and client or paid reviewer (substantive)",
+      "layers": {
+        "mechanical": "Machine-issued at delivery: every required element present per the checklist, format conforms, deadline met. PASS/FAIL with the failed elements named.",
+        "substantive": "Issued against the rubric fixed at posting. Client-issued by default; either party may invoke a paid reviewer crossing, whose grade supersedes on conflict. A grade is a chain transition with rubric reference and evidence hashes; it may be challenged once, resolved by a second grader, corrected only by new entry."
+      },
+      "settlement_rule": "Grading records settlement INTENT only: mechanical PASS -> RELEASE_PENDING, mechanical FAIL -> RETURN_PENDING, each with its payment pair. RELEASED / RETURNED are earned only by a separate confirmation crossing (POST /settle-confirm) against a confirmed settlement receipt (the rail reference, hashed into a settlement pair). RECONCILIATION (Codex finding, 2026-11-24, verified and cured in the specimen): an intent must never present itself as a completed movement of funds."
+    },
+    "post": {
+      "actor": "client (or a bot acting for a client)",
+      "disposition": "Pair issued at the crossing. ALLOW requires all posting predicates; a brief whose deposit is not yet verified stands in AWAITING_DEPOSIT (visible in the poster's proof, not claimable).",
+      "pair": "posting pair (client half, service half) appended to the board chain",
+      "payload": {
+        "deadline_utc": "ISO 8601",
+        "deliverable_spec": "What constitutes the work product",
+        "fee_cents": "integer > 0",
+        "jurisdiction": "admission jurisdiction the work requires",
+        "matter_class": "e.g. appellate_brief, motion_brief, demand_letter, research_memo, filing_review, appearance_coverage",
+        "required_elements": "checklist of elements a conforming delivery must contain",
+        "rubric": "grading rubric reference, fixed at posting; cannot change after a claim",
+        "scope_summary": "Public scope sufficient to price and to clear conflicts. MUST NOT contain client confidences or privileged facts."
+      },
+      "predicates": [
+        "scope_present",
+        "fee_positive",
+        "deadline_in_future",
+        "matter_class_valid",
+        "jurisdiction_present",
+        "required_elements_nonempty",
+        "no_confidence_markers (scope carries no flagged confidential content)"
+      ]
+    }
+  },
+  "eligibility": {
+    "clients": "Client standing is computed the same way (escrow reliability, scope honesty, substantive grades surviving challenge) and is visible on their postings.",
+    "computation": "Eligibility is COMPUTED from the lawyer's receipted record, per matter class -- never asserted, never a global reputation score.",
+    "cure": "A CURE_REQUIRED lawyer regains ELIGIBLE in the class by one delivery in that class graded PASS under reviewer supervision (the cure crossing). The record names the failed predicate and this retry entrypoint, in the standing disposition grammar.",
+    "inputs": "All graded deliveries by that lawyer (bar number) in that matter class: grades, challenges, overturns.",
+    "new_lawyer": "No record in a class = ELIGIBLE with scope note UNPROVEN in that class, visible on their claims.",
+    "policy_specimen": "rolling window of the last 10 graded deliveries in the class: ELIGIBLE if failing grades < 2 and no unresolved FAIL in the most recent 3; CURE_REQUIRED otherwise."
+  },
+  "fee_model": {
+    "constraint": "RULE 5.4 CLASS -- the platform must not take a percentage of the legal fee (fee-splitting with a non-lawyer entity). The platform charge is a flat SERVICE FEE per crossing (posting/claim/settlement), stated in the offer, identical in form to the Mailed toll. State-by-state variance is a counsel-review item, flagged, not resolved here.",
+    "escrow": "The legal fee itself is the client's, held in escrow from deposit to release or return; it is never platform revenue.",
+    "landed_schedule_2026_11_24": {
+      "charged_as": "an escrow, custody, and insurance service fee on the transaction, disclosed at posting and NEVER deducted from the lawyer's earned fee (the lawyer's fee arrives whole)",
+      "flat_covers": "challenge/reviewer expectation, bar and identity verification, E&O and cyber premium allocation, operations and records",
+      "flat_per_brief_cents": 2300,
+      "rail_processing": "passed through at cost, disclosed at posting; never absorbed into the risk rate",
+      "recalibration": "every cost driver except the starting priors is a receipted transition on this board's record; the schedule recomputes from observed challenge, chargeback, and loss rates on a cadence -- the rate is a statistic of the record, not a fixed choice",
+      "risk_covers": "post-release chargeback/fraud/shortfall losses; priced at ~2x the ~0.5% expected net loss rate so the reserve survives clustering",
+      "risk_rate": "1% of the escrowed amount",
+      "structure": "two-part, landed by Rigel 2026-11-24"
+    }
+  },
+  "hostname": "legal-briefs.stegverse.com",
+  "hostname_alternate": "law-briefs.stegverse.com (Rigel's shorter-form candidate; legal-briefs is the term of art and the primary)",
+  "issued": "2026-11-24T00:21:00-06:00",
+  "issuer": "Claude (coordinator seat) at Rigel's direction",
+  "lane_assigned": "Codex",
+  "legal_boundary": "The system performs NO legal work. It posts, matches, escrows, tracks, grades, and receipts. Bots cannot practice law: no legal advice as counsel, no attorney-client relationship, no signature, no appearance. The licensed lawyer who claims a brief supplies licensure, judgment, signature, and accountability. Postings carry scope, never client confidences; matter details cross only after a claim, inside the relationship the claim creates.",
+  "name": "Legal Briefs -- a StegVerse service",
+  "pages": {
+    "documents": {
+      "purpose": "Download/upload of the document: matter documents flow to the claiming lawyer after the claim; the deliverable flows back at delivery. Access by crossing ID + receipt-half capability, no login.",
+      "route": "/documents"
+    },
+    "entries": {
+      "purpose": "Human-visible table of entries: every brief on the board with matter class, jurisdiction, fee, deadline, and state (AWAITING_DEPOSIT, OPEN, CLAIMED, DELIVERED, GRADED, SETTLED, RETURNED).",
+      "route": "/"
+    },
+    "proof": {
+      "purpose": "Proof of deposit and payment: for any crossing ID, the deposit proof (rail, amount, verification state, pair hashes) and the payment proof (grade, release or return, settlement reference), recomputable against the board chain's published terminal anchor.",
+      "route": "/proof"
+    }
+  },
+  "payee_binding": {
+    "at_settlement": "Every release re-verifies payee_match against the claiming lawyer's bound account before any movement; a mismatch is NON-ALLOW with failed_predicate payee_match. A change of pay account is a NEW binding crossing with full re-verification -- never an in-flight edit, never a per-settlement substitution.",
+    "binding": "The payout destination is bound at enrollment to the same verified identity as the bar record: the account holder is the lawyer, or an entity (firm/trust account) bound to that lawyer on the record with evidence. The binding, not a literal string match, is the predicate.",
+    "client_side_symmetry": "Refunds and returns move only to the funding source (return-to-source, the standing 8374 determination). On both sides, money moves exclusively to the bound, identity-matched account.",
+    "inbound_direction": "The same bound account is the ONLY permitted source of the claim fee (see claim_fee_identity_check). Inbound and outbound both resolve to the one identity-matched account.",
+    "rule": "The lawyer's pay account must match the lawyer. (Rigel, 2026-11-24.)",
+    "what_it_kills": "Impostor payout (claiming under a real bar number and routing the money elsewhere), record/money divergence (grades accruing to one identity, payment to another), and payment for legal work reaching a non-lawyer (the Rule 5.4 / UPL problem from the payee side). Tax and sanctions checks run against the same identified person who was graded."
+  },
+  "rails": {
+    "card_traditional": {
+      "label": "Card/bank via Stripe (StegVerse LLC) -- the ONLY login-gated flow",
+      "rail": "card"
+    },
+    "usdc": {
+      "currency": "USDC",
+      "label": "USDC on Base",
+      "network": "eip155:8453",
+      "pay_to": "0x7721aB66161e60fCcA59CCe2A86817cbdd9b16Be",
+      "rail": "usdc"
+    },
+    "usdt": {
+      "currency": "USDT",
+      "label": "USDT on Tron",
+      "network": "tron",
+      "pay_to": "TAfcR4NLCgBFWUC4AjY4kEZShWJWRrmPWv",
+      "rail": "usdt"
+    }
+  },
+  "service_form": {
+    "demand_instantiated": true,
+    "origin_port": 8806,
+    "state_on_disk": "briefs, documents, board chain under the service tree state/; instance dismissal loses nothing",
+    "systemd": "socket only enabled; service never enabled; idle dismissal 120 s"
+  },
+  "spec_id": "LEGAL__BRIEFS__BUILD__SPEC__01",
+  "spec_type": "machine_readable_build_spec",
+  "specimen_gen02": "BUILT + LIVE 2026-11-24 (drill_gen02.py 55/55): the specimen now implements payee_binding, claim_fee_identity_check, automation_and_packets (packet form), and escrow separation via the separate doc-escrow component (127.0.0.1:8807). Claim fee set at $6.00 -- the verification line of the landed schedule; Rigel may re-land the amount at any time (one offer field). Settlement remains recorded-by-rail-reference (no on-chain watcher yet); bar standing is enrollment-attested + fee-payment-proven, with the bar-directory adapter still the production hardening step.",
+  "verification": {
+    "acceptance": [
+      "POST a brief -> posting pair; state AWAITING_DEPOSIT until deposit verified, then OPEN",
+      "Claim with jurisdiction mismatch -> NON-ALLOW naming jurisdiction_match; conforming claim -> ALLOW pair",
+      "Document upload/download round-trip: SHA-256 identical both directions",
+      "Delivery missing a required element -> mechanical FAIL, no release, escrow RETURNED, failing grade on the lawyer's record, eligibility recomputed",
+      "Conforming delivery -> mechanical PASS, escrow release recorded, payment proof recomputes",
+      "Full board chain replay MATCH; a tampered copy localizes at the altered entry",
+      "Public probes after binding: /, /documents, /proof, /health, /offer all 200; public manifest anchor equals local anchor",
+      "POST /mail-forward on a brief's deliverable -> Mailed crossing created, document SHA-256 identical on both services' records, mail_forward pair on the board chain",
+      "Public proof for a brief contains NO usable capability credential (the holder's secret appears nowhere in any public response); settlement states read *_PENDING until a /settle-confirm crossing with a rail reference lands, then RELEASED/RETURNED with a settlement pair"
+    ]
+  }
+}

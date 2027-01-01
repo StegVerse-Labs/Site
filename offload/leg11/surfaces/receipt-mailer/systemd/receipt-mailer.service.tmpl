@@ -1,0 +1,10 @@
+[Unit]
+Description=Receipt Mailer -- gate-bound email custody for service receipts (demand-instantiated)
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 __LEG11_WORKSPACE__/receipt-mailer/receipt_mailer_service.py
+WorkingDirectory=__LEG11_WORKSPACE__/receipt-mailer
+Environment=HOME=/home/hatch
+Restart=no
