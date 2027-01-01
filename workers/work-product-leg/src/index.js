@@ -15,6 +15,13 @@
  *   POST /replay      full-segment replay, receipted, compensated (05)
  *   GET  /offer       the standing offer descriptor for a work (§2, §3)
  *   GET  /projection  the owner's book: interactions, sales, splits (§4)
+ *   POST /cost-components  set a cost component (§11b registry act)
+ *   GET  /basis       the contemporaneous cost basis for a network (§9.3)
+ *   POST /convert     a Steg conversion, receipted (§9.4–§9.6, §11a)
+ *   GET  /conversion  one conversion receipt, verified (§9.5)
+ *   GET  /custody     a holder's units in open segments (§9.6)
+ *   POST /boundary-flows   a receipted boundary flow (§10)
+ *   POST /netting     an epoch's netting determination (§10, §11c)
  *
  * Refusals are the filing's named predicates, returned as
  * {refused: true, predicate} with HTTP 403 (404 unknown work, 400
@@ -27,6 +34,9 @@ import {
   sealSegment, openSegment, buildManifest, finalizeManifest,
   actsSatisfied, splitLegs, RAMP_UP_SPLIT, reconcileAgreement, priceInForce,
 } from './core.js';
+import { setComponent, deriveBasis } from './costregistry.js';
+import { convert, verifyConversion, custody } from './conversion.js';
+import { recordFlow, nettingDetermination } from './netting.js';
 import { storeFromEnv } from './store.js';
 import { verifyNodeID } from './adapters/nodeid.js';
 import { emitStatus } from './adapters/stegmessage.js';
@@ -258,6 +268,63 @@ async function projection(req, env, store) {
   });
 }
 
+async function costComponents(req, env, store) {
+  const body = await req.json().catch(() => null);
+  if (!body || !body.component) return json({ refused: true, predicate: 'COMPONENT_NOT_NAMED' }, 400);
+  const e = await setComponent(store, body);
+  return json({ set: true, component: e });
+}
+
+async function basis(req, env, store) {
+  const url = new URL(req.url);
+  const b = await deriveBasis(store, {
+    network: url.searchParams.get('network'),
+    currency: url.searchParams.get('currency') || 'USD',
+    dualReceiptIssued: url.searchParams.get('dual') === '1',
+  });
+  if (b.refused) return refuse(b.predicate, { missing: b.missing || null });
+  return json(b);
+}
+
+async function convertRoute(req, env, store) {
+  const body = await req.json().catch(() => null);
+  if (!body) return json({ refused: true, predicate: 'MALFORMED_CONVERSION' }, 400);
+  const r = await convert(store, body);
+  if (r.refused) return refuse(r.predicate, { missing: r.missing || null, detail: r });
+  return json(r);
+}
+
+async function conversionRoute(req, env, store) {
+  const url = new URL(req.url);
+  const seq = Number(url.searchParams.get('seq'));
+  const v = await verifyConversion(store, seq);
+  const entries = await ledgerRead(store, 'conversions');
+  return json({ verification: v, receipt: entries.find((e) => e.seq === seq) || null });
+}
+
+async function custodyRoute(req, env, store) {
+  const url = new URL(req.url);
+  const holder = url.searchParams.get('holder');
+  if (!holder) return json({ refused: true, predicate: 'MALFORMED_CUSTODY' }, 400);
+  return json(await custody(store, holder));
+}
+
+async function boundaryFlows(req, env, store) {
+  const body = await req.json().catch(() => null);
+  if (!body) return json({ refused: true, predicate: 'FLOW_MALFORMED' }, 400);
+  const r = await recordFlow(store, body);
+  if (r.refused) return refuse(r.predicate, { detail: r });
+  return json(r);
+}
+
+async function nettingRoute(req, env, store) {
+  const body = await req.json().catch(() => null);
+  if (!body || !body.epoch) return json({ refused: true, predicate: 'EPOCH_NOT_NAMED' }, 400);
+  const r = await nettingDetermination(store, body.epoch);
+  if (r.refused) return refuse(r.predicate, { detail: r });
+  return json(r);
+}
+
 export async function handleWorkProductLeg(req, env = {}) {
   const store = storeFromEnv(env);
   const path = new URL(req.url).pathname;
@@ -268,6 +335,13 @@ export async function handleWorkProductLeg(req, env = {}) {
     if (req.method === 'POST' && path.endsWith('/replay')) return replay(req, env, store);
     if (req.method === 'GET' && path.endsWith('/offer')) return offer(req, env, store);
     if (req.method === 'GET' && path.endsWith('/projection')) return projection(req, env, store);
+    if (req.method === 'POST' && path.endsWith('/cost-components')) return costComponents(req, env, store);
+    if (req.method === 'GET' && path.endsWith('/basis')) return basis(req, env, store);
+    if (req.method === 'POST' && path.endsWith('/convert')) return convertRoute(req, env, store);
+    if (req.method === 'GET' && path.endsWith('/conversion')) return conversionRoute(req, env, store);
+    if (req.method === 'GET' && path.endsWith('/custody')) return custodyRoute(req, env, store);
+    if (req.method === 'POST' && path.endsWith('/boundary-flows')) return boundaryFlows(req, env, store);
+    if (req.method === 'POST' && path.endsWith('/netting')) return nettingRoute(req, env, store);
     return json({ refused: true, predicate: 'UNKNOWN_ROUTE', path }, 404);
   } catch (e) {
     return json({ refused: true, predicate: 'DOOR_ERROR', detail: String((e && e.message) || e) }, 500);

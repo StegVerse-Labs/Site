@@ -13,10 +13,15 @@
  * verification, duplicate refusal, the offer descriptor's rail honesty,
  * and Amendment 06 §6 replay-gating (divergence halts the segment; a
  * cure entry restores it — the halt is by derivation, not a switch).
+ *
+ * The §11 set (C1–C21) exercises the cost component registry, the
+ * universal conversion receipt (§9.4 set, two locations, segment
+ * close/open, contemporaneous basis), and the netting mechanism.
  */
 import { handleWorkProductLeg } from './src/index.js';
 import { KVStore } from './src/store.js';
-import { sha256Hex, b64, unb64, ledgerAppend, ledgerVerify, manifestDigestRecomputes } from './src/core.js';
+import { sha256Hex, b64, unb64, ledgerAppend, ledgerRead, ledgerVerify, manifestDigestRecomputes } from './src/core.js';
+import { verifyConversion, conversionSetComplete } from './src/conversion.js';
 
 class FakeKV {
   constructor() { this.m = new Map(); }
@@ -137,6 +142,105 @@ check('P4 divergence halts the segment (SEGMENT_HALTED)', halted.predicate === '
 await ledgerAppend(store, 'agreement:AGR-DEMO-001', { kind: 'cure', sale_seq: badSale.seq, note: 'settlement brought accurate by appended act' });
 const cured = await call('POST', '/replay', { work_id: manifest.work.id, replayer_nodeid: REPLAYER, key_b64: rel.key_b64 });
 check('P5 cure restores selling by the same derivation', cured.replayed === true, JSON.stringify(cured).slice(0, 160));
+
+// -- §11b: the cost component registry, and the basis it derives
+await call('POST', '/cost-components', { component: 'compute_unit_cost', currency: 'USD', amount: 0.02 });
+await call('POST', '/cost-components', { component: 'network_transaction_cost', network: 'stripe', currency: 'USD', amount: 0.60 });
+await call('POST', '/cost-components', { component: 'dual_receipt_cost', network: 'stripe', currency: 'USD', amount: 0.40 });
+await call('POST', '/cost-components', { component: 'network_transaction_cost', network: 'base-usdc', currency: 'USD', amount: 0.10 });
+await call('POST', '/cost-components', { component: 'dual_receipt_cost', network: 'base-usdc', currency: 'USD', amount: 0.05 });
+await call('POST', '/cost-components', { component: 'margin_pct', pct: 10 });
+const basisNow = await call('GET', '/basis?network=stripe&currency=USD&dual=1');
+check('C1 basis derives whole from the registry', basisNow.compute_unit_cost === 0.02 && basisNow.network_transaction_cost === 0.60 &&
+  basisNow.dual_receipt.cost === 0.40 && basisNow.margin_pct === 10 && !!basisNow.registry_head_hash, JSON.stringify(basisNow).slice(0, 200));
+const noBasis = await call('GET', '/basis?network=unknown-net&currency=USD&dual=1');
+check('C2 unknown network refuses BASIS_NOT_DERIVABLE', noBasis.predicate === 'BASIS_NOT_DERIVABLE', JSON.stringify(noBasis).slice(0, 160));
+
+// -- §11a: conversions. Into Steg over stripe at the 0.02 basis:
+// costs 0.60 + 0.40 = 1.00; net 99; margin 9.90; retained 89.10 -> 4455 Stegs.
+const conv1 = await call('POST', '/convert', {
+  holder_nodeid: OWNER, direction: 'into_steg', network: 'stripe', currency: 'USD',
+  dual_receipt_issued: true, dual_receipt_ref: 'DR-TEST-1', amount_in: 100, source_segment: 'RAIL:stripe:pi_test_1',
+});
+check('C3 into_steg retains 4455 Stegs, segments named', conv1.converted === true && conv1.receipt.stegs.retained === 4455 &&
+  conv1.receipt.stegs.unit_range.join(',') === '1,4455' && conv1.receipt.segment_opened === 'SEG-1' &&
+  conv1.receipt.segment_closed === 'RAIL:stripe:pi_test_1', JSON.stringify(conv1).slice(0, 240));
+check('C4 the receipt carries the §9.4 set complete as named', conversionSetComplete(conv1.receipt).complete === true &&
+  conv1.receipt.derivation.rule === 'STEG-CONVERSION-01' && !!conv1.receipt.basis.registry_head_hash,
+  JSON.stringify(conversionSetComplete(conv1.receipt)));
+const incomplete = await call('POST', '/convert', { holder_nodeid: OWNER, direction: 'into_steg', currency: 'USD', amount_in: 50, source_segment: 'RAIL:stripe:pi_x' });
+check('C5 a conversion missing its network refuses CONVERSION_RECORD_INCOMPLETE', incomplete.predicate === 'CONVERSION_RECORD_INCOMPLETE', JSON.stringify(incomplete).slice(0, 160));
+
+// The basis moves; history is never re-priced. At 0.04: 101 in, costs
+// 1.00, net 100, margin 10, retained 90 -> 2250 Stegs.
+await call('POST', '/cost-components', { component: 'compute_unit_cost', currency: 'USD', amount: 0.04 });
+const conv2 = await call('POST', '/convert', {
+  holder_nodeid: OWNER, direction: 'into_steg', network: 'stripe', currency: 'USD',
+  dual_receipt_issued: true, dual_receipt_ref: 'DR-TEST-2', amount_in: 101, source_segment: 'RAIL:stripe:pi_test_2',
+});
+check('C6 second conversion derives at the contemporaneous basis', conv2.converted === true && conv2.receipt.stegs.retained === 2250 &&
+  conv2.receipt.basis.compute_unit_cost === 0.04 && conv2.receipt.segment_opened === 'SEG-2', JSON.stringify(conv2).slice(0, 200));
+const v1 = await verifyConversion(store, 1);
+check('C7 the first receipt still verifies against its own recorded basis', v1.verdict === 'MATCH', JSON.stringify(v1));
+const cust1 = await call('GET', '/custody?holder=' + encodeURIComponent(OWNER));
+check('C8 custody is exactly the units in open segments', cust1.total_units === 6705, JSON.stringify(cust1).slice(0, 200));
+
+// Out of Steg: draw 455 units of SEG-1 at the 0.04 basis over
+// base-usdc: gross 18.20, costs 0.15, margin 1.82, out 16.23.
+const conv3 = await call('POST', '/convert', {
+  holder_nodeid: OWNER, direction: 'from_steg', network: 'base-usdc', currency: 'USD',
+  dual_receipt_issued: true, dual_receipt_ref: 'DR-TEST-3', draw_range: [1, 455],
+});
+check('C9 from_steg closes SEG-1 whole and pays 16.23', conv3.converted === true && conv3.receipt.amount_out.amount === 16.23 &&
+  conv3.receipt.segment_closed === 'SEG-1' && conv3.receipt.segment_opened === 'SEG-3', JSON.stringify(conv3).slice(0, 240));
+const cust2 = await call('GET', '/custody?holder=' + encodeURIComponent(OWNER));
+check('C10 custody after the draw: 4000 remainder + 2250 = 6250', cust2.total_units === 6250, JSON.stringify(cust2).slice(0, 200));
+const v3 = await verifyConversion(store, 3);
+check('C11 the draw verifies in both locations', v3.verdict === 'MATCH', JSON.stringify(v3));
+const redraw = await call('POST', '/convert', {
+  holder_nodeid: OWNER, direction: 'from_steg', network: 'base-usdc', currency: 'USD', draw_range: [1, 10],
+});
+check('C12 converted-out units refuse SEGMENT_ALREADY_CLOSED', redraw.predicate === 'SEGMENT_ALREADY_CLOSED', JSON.stringify(redraw).slice(0, 160));
+const foreign = await call('POST', '/convert', {
+  holder_nodeid: REPLAYER, direction: 'from_steg', network: 'base-usdc', currency: 'USD', draw_range: [4456, 4460],
+});
+check('C13 another holder drawing refuses SEGMENT_NOT_HELD', foreign.predicate === 'SEGMENT_NOT_HELD', JSON.stringify(foreign).slice(0, 160));
+
+// The two locations check each other: corrupt the unit-side copy of
+// receipt 2's placement and verification names the unit record.
+const unitRecs = await ledgerRead(store, 'unit-records');
+const target = unitRecs.find((e) => e.receipt_seq === 2);
+target.receipt_seq = 999;
+await store.putJSON('ledger:unit-records', unitRecs);
+const vTampered = await verifyConversion(store, 2);
+check('C14 a divergent unit copy fails verification by name', vTampered.verdict === 'MISMATCH' && vTampered.failures.some((f) => f.startsWith('unit_record_mismatch')), JSON.stringify(vTampered).slice(0, 200));
+target.receipt_seq = 2;
+await store.putJSON('ledger:unit-records', unitRecs);
+const vRestored = await verifyConversion(store, 2);
+check('C15 restored copies verify MATCH again', vRestored.verdict === 'MATCH', JSON.stringify(vRestored));
+
+// -- §11c: netting at the boundary
+await call('POST', '/boundary-flows', { epoch: '2027-01-W1', direction: 'in_kind', currency: 'USDC', amount: 500, ref: 'RCPT-1' });
+await call('POST', '/boundary-flows', { epoch: '2027-01-W1', direction: 'in_kind', currency: 'USDT', amount: 250, ref: 'RCPT-2' });
+await call('POST', '/boundary-flows', { epoch: '2027-01-W1', direction: 'payable', currency: 'USD', amount: 600, ref: 'PAY-1' });
+const net1 = await call('POST', '/netting', { epoch: '2027-01-W1' });
+check('C16 netting converts on the net flow only', net1.determined === true && net1.determination.conversion_amount === 600 &&
+  net1.determination.stays_in_kind === 150 && net1.determination.pool_draw === 0, JSON.stringify(net1).slice(0, 220));
+await call('POST', '/boundary-flows', { epoch: '2027-01-W2', direction: 'in_kind', currency: 'USDC', amount: 300, ref: 'RCPT-3' });
+await call('POST', '/boundary-flows', { epoch: '2027-01-W2', direction: 'payable', currency: 'USD', amount: 900, ref: 'PAY-2' });
+const net2 = await call('POST', '/netting', { epoch: '2027-01-W2' });
+check('C17 shortfall draws the pool for the remainder only', net2.determined === true && net2.determination.conversion_amount === 300 &&
+  net2.determination.pool_draw === 600, JSON.stringify(net2).slice(0, 200));
+await call('POST', '/boundary-flows', { epoch: '2027-01-W3', direction: 'in_kind', currency: 'USDC', amount: 100, ref: 'RCPT-4' });
+const net3 = await call('POST', '/netting', { epoch: '2027-01-W3' });
+check('C18 no payables: no conversion act at all', net3.determined === true && net3.determination.conversion_act === null &&
+  net3.determination.conversion_act_reason === 'NO_PAYABLES', JSON.stringify(net3).slice(0, 200));
+const netDup = await call('POST', '/netting', { epoch: '2027-01-W1' });
+check('C19 a second determination for an epoch refuses', netDup.predicate === 'EPOCH_ALREADY_DETERMINED', JSON.stringify(netDup).slice(0, 160));
+const flowNoRef = await call('POST', '/boundary-flows', { epoch: '2027-01-W3', direction: 'in_kind', currency: 'USDC', amount: 5 });
+check('C20 an unreceipted flow refuses FLOW_NOT_RECEIPTED', flowNoRef.predicate === 'FLOW_NOT_RECEIPTED', JSON.stringify(flowNoRef).slice(0, 160));
+const flowUsd = await call('POST', '/boundary-flows', { epoch: '2027-01-W3', direction: 'in_kind', currency: 'USD', amount: 5, ref: 'X' });
+check('C21 dollars never enter the in-kind side', flowUsd.predicate === 'FLOW_CURRENCY_OUT_OF_BOUNDARY', JSON.stringify(flowUsd).slice(0, 160));
 
 const passed = results.filter((r) => r.ok).length;
 console.log(JSON.stringify({ checks: results.length, passed, failed: results.length - passed, results }, null, 2));

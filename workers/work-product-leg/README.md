@@ -84,11 +84,57 @@ Bindings (assembly-time):
   derivation (`SEGMENT_HALTED`); an appended cure restores it. No
   stored switch exists.
 
+## The §11 build items (Amendment 06)
+
+- **Cost component registry** (`src/costregistry.js`, §11b). The
+  unified cost basis every derivation reads: `compute_unit_cost`,
+  per-network `network_transaction_cost` and `dual_receipt_cost`, and
+  `margin_pct`, each set by an act appended to the registry fold and
+  superseding prospectively. A derivation names the registry head it
+  derived against, so the basis in force at any past act recomputes
+  identically — the contemporaneous rule (§9.2) as a replayable fact.
+  Routes: `POST /cost-components`, `GET /basis`.
+- **Universal conversion receipt** (`src/conversion.js`, §11a;
+  §9.4–§9.6). A conversion in either direction issues one receipt
+  carrying the §9.4 set complete as named — basis, network and its
+  transaction costs, the dual receipt where issued, the margin, the
+  amounts in and out and the Stegs retained or drawn, and the
+  derivation as performed (STEG-CONVERSION-01, the pricing book's
+  form). An incomplete set refuses at issue
+  (CONVERSION_RECORD_INCOMPLETE). The record stands on the chain and
+  in the unit itself (§9.5): unit records are range entries over the
+  unit numbering, and verification cross-checks the two copies. A
+  conversion closes a segment and opens the next (§9.6); custody is
+  derived as exactly the units in a holder's open segments. Units are
+  integral — a fractional derivation refuses (STEG_NOT_INTEGRAL),
+  never rounds. Routes: `POST /convert`, `GET /conversion`,
+  `GET /custody`.
+- **Netting** (`src/netting.js`, §11c; §10). Receipted boundary flows
+  (USDC/USDT in kind; USD payables) fold per epoch into one
+  determination: conversion happens on the net flow
+  (min(in-kind, payables)) or not at all, the remainder stays in
+  kind, and any shortfall is the pool draw. One determination per
+  epoch; a correction is a new epoch. The conversion act it names is
+  a settlement intent, not a transfer. Routes:
+  `POST /boundary-flows`, `POST /netting`.
+
+Seams for these modules are the standing ones: their ledgers are door
+staging ledgers whose production carriage is the establishment loop,
+and registry component sets are operator acts staged the same way
+until the registry's own anchored surface stands. The USD pool's
+level derives from expected volume over these same flow folds (the
+December mechanism's form); no pool value is set anywhere in this
+module.
+
 ## Tests
 
 `npm test` (node, no dependencies) rehearses the proof-of-shape demo's
-11 checks against this production core, plus five production checks:
-NodeID refusal, duplicate refusal, rail honesty, segment halt, segment
-cure. At filing of this directory the run stands **16/16 PASS**,
-including final verification MATCH with owner compensation
-2 × 0.25 = 0.5 Steg.
+11 checks against this production core, plus five production checks
+(NodeID refusal, duplicate refusal, rail honesty, segment halt,
+segment cure) and twenty-one §11 checks: basis derivation and refusal,
+both conversion directions at moving bases with history never
+re-priced, the §9.4 set complete, custody by derivation, segment
+close/open refusals, the two-location cross-check under tamper, and
+the netting determinations including the no-conversion epochs. The
+run stands **37/37 PASS**, including final verification MATCH with
+owner compensation 2 × 0.25 = 0.5 Steg.
