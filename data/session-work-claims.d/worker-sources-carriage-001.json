@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.2.0",
+  "registry_fragment_type": "stegverse_session_work_claim_registry_fragment",
+  "repository": "StegVerse-Labs/Site",
+  "claims": [
+    {
+      "claim_id": "CLAIM-SITE-FU-000018-WORKER-SOURCES-CARRIAGE-001",
+      "session_worker_id": "worker-sources-carriage-001",
+      "task_id": "FU-000018",
+      "originating_goal": "Carry Cloudflare Worker sources and deployment mechanism into StegVerse-Labs/Site (issue #2006 / VM-REPLACEMENT-IMMUNITY-001 / FU-000018)",
+      "repository": "StegVerse-Labs/Site",
+      "branch": "worker-sources-carriage-001",
+      "role": "implementation",
+      "state": "CLAIMED_FOR_IMPLEMENTATION",
+      "normalized_work_key": "worker-sources-carriage-001",
+      "dependency_surface_keys": [
+        "workers-sources-carriage-fu-000018"
+      ],
+      "claimed_paths": [
+        "workers/",
+        "data/session-work-claims.d/worker-sources-carriage-001.json"
+      ],
+      "handoff": "docs/SITE_MIRROR_HANDOFF.md",
+      "handoff_revision": "b9be2f074fb1dfa4b6315ae21d0dd6145fa75e26",
+      "claim_created_at": "2027-01-01T05:04:00Z",
+      "claim_expires_when": "PR #2012 merged or closed and claim terminalized",
+      "expected_evidence": [
+        "workers/WORKER__SOURCES__MANIFEST__01.json",
+        "python scripts/check_session_work_claims.py PASS",
+        "python scripts/site_handoff_orchestrator.py PASS"
+      ],
+      "collision_boundaries": [
+        "workers/ tree and worker-sources-carriage-001 claim fragment only"
+      ],
+      "next_task_after_release": "Proceed to next unclaimed canonical handoff task in docs/SITE_MIRROR_HANDOFF.md"
+    }
+  ]
+}
