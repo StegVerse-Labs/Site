@@ -1,0 +1,409 @@
+he payer of record's address");
+  }
+  const { fold, staged, actFold } = await ncLoadAct(body);
+  const gov = governanceFromFold(fold);
+  const ts = ncActTs(body);
+  const decision = decideRefund({
+    fold: actFold, pairId: body.pair_id, payer: body.payer,
+    ts, governingRule: gov.governing_rule
+  });
+  if (decision.outcome === "REFUSED") {
+    const { a, b } = decision.members;
+    const records = await constructPairRecords(actFold, a, b);
+    const { projection, stagedHead } = await ncProjection(
+      body, fold, staged, records);
+    return jsonResponse(422, {
+      outcome: "REFUSED",
+      disposition: decision.disposition,
+      failure_code: decision.failure_code,
+      detail: decision.detail,
+      refusal_pair_id: decision.members.pairId,
+      records, staged_head: stagedHead,
+      base_head: fold.head,
+      custody_projection: projection,
+      custody_verified: true
+    });
+  }
+  const { a, b } = decision.members;
+  await verifyNoncrossingPair(actFold, null, a, b);
+  let records = await constructPairRecords(actFold, a, b);
+  let runFold = foldView([...actFold.recs, ...records]);
+  const casc = refundCascade({
+    fold: runFold, refundedPairId: body.pair_id,
+    refundPairId: decision.refund_pair_id,
+    refundRec0: records[0], ts,
+    governingRule: gov.governing_rule
+  });
+  const negations = [];
+  for (const content of casc) {
+    verifySingleton(runFold, content);
+    const rec = await constructSingletonRecord(runFold,
+                                               content);
+    negations.push({
+      negated_entry_i: content.negates.i,
+      negation_entry_i: rec.i, negation_hash: rec.hash
+    });
+    records = [...records, rec];
+    runFold = foldView([...runFold.recs, rec]);
+  }
+  const { projection, stagedHead } = await ncProjection(
+    body, fold, staged, records);
+  return jsonResponse(200, {
+    outcome: "REFUND_ISSUED",
+    refund_pair_id: decision.refund_pair_id,
+    refunds_pair_id: body.pair_id, refund: decision.refund,
+    negations, records, staged_head: stagedHead,
+    base_head: fold.head,
+    custody_projection: projection, custody_verified: true
+  });
+}
+
+async function ncActAuthorize(body) {
+  const { fold, staged, actFold } = await ncLoadAct(body);
+  const ts = ncActTs(body);
+  const tier = body.tier || "full-evaluation";
+  const tiers = new Set();
+  for (const r of fold.recs) {
+    const p = r.content.payment;
+    if (p && p.tier) tiers.add(p.tier);
+  }
+  if (!tiers.has(tier)) {
+    throw new Refuse("NONCROSSING_TIER_NOT_ON_RECORD",
+      "the authorization's tier stands priced on the "
+      + "published record (the fold's EVALUATION payments "
+      + "name: " + [...tiers].sort().join(", ") + ")",
+      "name a tier the record prices, or price the tier "
+      + "onto the record first");
+  }
+  const payer = body.payer === undefined ? null : body.payer;
+  if (payer !== null && !ADDRESS_FORM.test(payer)) {
+    throw new Refuse("NONCROSSING_PAYER_FORM",
+      "payer must be a 20-byte hex address when supplied",
+      "supply the payer's 0x address, or none (the first "
+      + "presenter binds)");
+  }
+  const cap = body.amount_cap_micro_usdc;
+  if (cap === undefined || cap === null
+      || !Number.isInteger(Number(cap))) {
+    throw new Refuse("NONCROSSING_CAP_REQUIRED",
+      "the authorization's amount cap is supplied with the "
+      + "act — the converted form holds no quote machinery "
+      + "and defaults no figure the record does not carry",
+      "supply amount_cap_micro_usdc with the act");
+  }
+  let span = body.validity_pair_span;
+  if (span !== undefined && span !== null) {
+    if (!Number.isInteger(Number(span)) || Number(span) < 0) {
+      throw new Refuse("NONCROSSING_SPAN_FORM",
+        "validity_pair_span must be an integer >= 0 "
+        + "(chain positions)",
+        "supply the span in chain positions");
+    }
+    span = Number(span);
+  }
+  let expires = body.expires_ts;
+  if (!expires) {
+    const secs = body.validity_seconds !== undefined
+      ? Number(body.validity_seconds) : 3600;
+    expires = new Date(Date.parse(ts) + secs * 1000)
+      .toISOString();
+  }
+  const record = {
+    rail: "8374", tier,
+    amount_cap_micro_usdc: Number(cap),
+    payer,
+    payer_binding: payer ? "BOUND_AT_ISSUANCE"
+      : "UNBOUND_FIRST_PRESENTER_BINDS",
+    issued_ts: ts, expires_ts: expires,
+    purpose: "TWO_ORDER_TRACE — revocation against "
+      + "release (staging, 2026-12-09)"
+  };
+  if (span !== undefined && span !== null) {
+    record.validity_pair_span = span;
+  }
+  const { pairId, a, b, authorization } =
+    constructAuthorizationPair({ fold: actFold, record, ts });
+  await verifyNoncrossingPair(actFold, null, a, b);
+  const records = await constructPairRecords(actFold, a, b);
+  const { projection, stagedHead } = await ncProjection(
+    body, fold, staged, records);
+  return jsonResponse(200, {
+    authorization_id: authorization.authorization_id,
+    authorization_pair_id: pairId,
+    authorization_digest: records[0].hash,
+    authorization, state: "STANDING", records,
+    staged_head: stagedHead, base_head: fold.head,
+    custody_projection: projection, custody_verified: true
+  });
+}
+
+async function ncActRevoke(body) {
+  if (typeof body.authorization_id !== "string"
+      || !body.authorization_id) {
+    throw new Refuse("NONCROSSING_REVOCATION_ID_ABSENT",
+      "a revocation act names the authorization it "
+      + "withdraws",
+      "present authorization_id — the authorization the "
+      + "revocation withdraws");
+  }
+  if (typeof body.signature !== "string" || !body.signature) {
+    throw new Refuse("NONCROSSING_REVOCATION_SIG_ABSENT",
+      "a revocation act carries its signature — the "
+      + "revocation is the bound payer's signed act",
+      "present the bound payer's signature");
+  }
+  if (body.scheme !== undefined && body.scheme !== null
+      && body.scheme !== "EIP191_PERSONAL"
+      && body.scheme !== "EIP712_TYPED") {
+    throw new Refuse("NONCROSSING_REVOCATION_SCHEME_FORM",
+      "scheme, when present, names one of EIP191_PERSONAL "
+      + "or EIP712_TYPED — the signature schemes a "
+      + "revocation may stand under",
+      "name one of the two schemes, or none (both are "
+      + "tried, in that order)");
+  }
+  const { fold, staged, actFold } = await ncLoadAct(body);
+  const ts = ncActTs(body);
+  const decision = await decideRevocation({
+    fold: actFold, authorizationId: body.authorization_id,
+    signature: body.signature, scheme: body.scheme || null,
+    ts
+  });
+  if (decision.outcome === "REFUSED") {
+    const { a, b } = decision.members;
+    const records = await constructPairRecords(actFold, a, b);
+    const { projection, stagedHead } = await ncProjection(
+      body, fold, staged, records);
+    return jsonResponse(422, {
+      outcome: "REFUSED", disposition: "FAIL_CLOSED",
+      executed: false,
+      failure_code: decision.failure_code,
+      detail: decision.detail,
+      refusal_pair_id: decision.members.pairId,
+      records, staged_head: stagedHead,
+      base_head: fold.head,
+      custody_projection: projection,
+      custody_verified: true
+    });
+  }
+  const { a, b } = decision.members;
+  await verifyNoncrossingPair(actFold, null, a, b,
+                              decision.evidence);
+  const records = await constructPairRecords(actFold, a, b);
+  const { projection, stagedHead } = await ncProjection(
+    body, fold, staged, records);
+  return jsonResponse(200, {
+    authorization_id: body.authorization_id,
+    revocation_pair_id: decision.pairId,
+    verification: decision.revocation.verification,
+    signature_scheme: decision.revocation.signature_scheme,
+    state: "REVOKED",
+    binds_from: { pair_id: decision.pairId,
+                  entry_i: records[0].i },
+    records, staged_head: stagedHead,
+    base_head: fold.head,
+    custody_projection: projection, custody_verified: true
+  });
+}
+
+async function ncActTraceClose(body) {
+  if (typeof body.run_id !== "string" || !body.run_id) {
+    throw new Refuse("NONCROSSING_RUN_ID_ABSENT",
+      "a transcript act names the staged run whose "
+      + "transcript closes",
+      "present run_id — the run the transcript closes");
+  }
+  if (!Array.isArray(body.steps) || !body.steps.length) {
+    throw new Refuse("NONCROSSING_STEPS_ABSENT",
+      "a transcript act presents the run's captured steps "
+      + "in order — in the converted form the steps are "
+      + "presenter-carried, each converted act's response "
+      + "carrying its step in the endpoint's step forms",
+      "present the run's steps as captured");
+  }
+  const { fold, staged, actFold } = await ncLoadAct(body);
+  const ts = ncActTs(body);
+  const item = (body.item && typeof body.item === "object")
+    ? body.item : {};
+  const run = {
+    run_id: body.run_id,
+    item: { rail: item.rail || "8374",
+            order: item.order === undefined
+              ? null : item.order },
+    steps: body.steps
+  };
+  const { pairId, a, b } = constructTranscriptPair({
+    fold: actFold, run, ts });
+  await verifyNoncrossingPair(actFold, null, a, b);
+  const records = await constructPairRecords(actFold, a, b);
+  const { projection, stagedHead } = await ncProjection(
+    body, fold, staged, records);
+  return jsonResponse(200, {
+    transcript_pair_id: pairId, run_id: run.run_id,
+    item: run.item, steps: run.steps.length, records,
+    staged_head: stagedHead, base_head: fold.head,
+    custody_projection: projection, custody_verified: true
+  });
+}
+
+async function ncActDownstreamConfirmation(body) {
+  if (typeof body.basis_pair_id !== "string"
+      || !body.basis_pair_id) {
+    throw new Refuse("NONCROSSING_BASIS_ABSENT",
+      "a downstream confirmation names its basis pair — "
+      + "the settled pair on whose standing the purchase "
+      + "confirms",
+      "present basis_pair_id");
+  }
+  const { fold, staged, actFold } = await ncLoadAct(body);
+  const gov = governanceFromFold(fold);
+  const ts = ncActTs(body);
+  const content = constructConfirmationContent({
+    basisPairId: body.basis_pair_id,
+    purchase: body.purchase || {}, ts,
+    governingRule: gov.governing_rule
+  });
+  verifySingleton(actFold, content);
+  const rec = await constructSingletonRecord(actFold,
+                                             content);
+  const { projection, stagedHead } = await ncProjection(
+    body, fold, staged, [rec]);
+  return jsonResponse(200, {
+    kind: "DOWNSTREAM_PURCHASE_CONFIRMATION",
+    basis_pair_id: body.basis_pair_id, record: rec,
+    records: [rec], staged_head: stagedHead,
+    base_head: fold.head,
+    custody_projection: projection, custody_verified: true
+  });
+}
+
+async function ncActDownstreamNegation(body) {
+  const content = body.negation;
+  if (!content || typeof content !== "object") {
+    throw new Refuse("DOOR_SINGLETON_KIND",
+      "a singleton presentation is a governed record of a "
+      + "converted kind",
+      "present the downstream negation in its fully-formed "
+      + "content");
+  }
+  const { fold, staged, actFold } = await ncLoadAct(body);
+  verifySingleton(actFold, content);
+  const rec = await constructSingletonRecord(actFold,
+                                             content);
+  const { projection, stagedHead } = await ncProjection(
+    body, fold, staged, [rec]);
+  return jsonResponse(200, {
+    kind: "DOWNSTREAM_NEGATION", record: rec,
+    records: [rec], staged_head: stagedHead,
+    base_head: fold.head,
+    custody_projection: projection, custody_verified: true
+  });
+}
+
+// ---------------- routing ------------------------------------
+
+const NC_ROUTES = [
+  ["GET", "/noncrossing/health", "the fold read: census and head from the published export, the classes this surface executes"],
+  ["POST", "/noncrossing/fold", "the FOLD act: the sublane's next open segment sealed from its published record and staged run, the pair constructed and verified over the act fold"],
+  ["POST", "/noncrossing/sign-segment", "the SIGNATURE act: the segment-signature record the governed release returned, receipted as a pair over the act fold"],
+  ["POST", "/noncrossing/refund", "the REFUND act: the governed refund decision over the act fold — issued pair plus its negation cascade, or the refusal pair"],
+  ["POST", "/noncrossing/authorize", "the AUTHORIZATION act: the revocable instrument issued under the id and interval the record assigns"],
+  ["POST", "/noncrossing/revoke", "the REVOCATION act: the bound payer's signed withdrawal, verified under its scheme — the pair, or the refusal pair"],
+  ["POST", "/noncrossing/trace-close", "the TRANSCRIPT act: one staged run's presenter-carried steps closed onto the chain as a pair"],
+  ["POST", "/noncrossing/downstream-confirmation", "the DOWNSTREAM confirmation singleton: a purchase confirmed on a settled pair's standing"],
+  ["POST", "/noncrossing/downstream-negation", "the DOWNSTREAM negation singleton, in its fully-formed content, verified against the record"]
+];
+
+function noncrossingRoutes() {
+  return NC_ROUTES.map(([method, path, what]) =>
+    ({ method, path, what }));
+}
+
+async function handleNoncrossing(request, url) {
+  const path = url.pathname;
+  if (path !== "/noncrossing"
+      && !path.startsWith("/noncrossing/")) {
+    return null;
+  }
+  try {
+    if (path === "/noncrossing/health"
+        && request.method === "GET") {
+      return await ncActHealth();
+    }
+    if (request.method !== "POST") {
+      return jsonResponse(405, {
+        error: "method not on this route",
+        routes: noncrossingRoutes()
+      });
+    }
+    const body = await request.json();
+    if (path === "/noncrossing/fold") {
+      return await ncActFold(body);
+    }
+    if (path === "/noncrossing/sign-segment") {
+      return await ncActSignSegment(body);
+    }
+    if (path === "/noncrossing/refund") {
+      return await ncActRefund(body);
+    }
+    if (path === "/noncrossing/authorize") {
+      return await ncActAuthorize(body);
+    }
+    if (path === "/noncrossing/revoke") {
+      return await ncActRevoke(body);
+    }
+    if (path === "/noncrossing/trace-close") {
+      return await ncActTraceClose(body);
+    }
+    if (path === "/noncrossing/downstream-confirmation") {
+      return await ncActDownstreamConfirmation(body);
+    }
+    if (path === "/noncrossing/downstream-negation") {
+      return await ncActDownstreamNegation(body);
+    }
+    return jsonResponse(404, {
+      error: "no such non-crossing route",
+      routes: noncrossingRoutes()
+    });
+  } catch (e) {
+    return refuseResponse(e);
+  }
+}
+
+
+// ===== skaprelease.js =====
+// skaprelease.js — the SKAP release-reach requester surface
+// (DOOR__CONVERSION__08 build step 5), carried in the merged
+// Worker beside the crossing surface.
+//
+// Step 5's discharge names a requester on a surface other than
+// the signing host, presenting {payload_digest,
+// authorization_ref} and receiving {signature, receipt pair},
+// with the requester's verification proved from the requester
+// side. This module is that requester surface:
+//
+//   POST /skap-release/present — the presentation, forwarded
+//     verbatim to the release-reach executor's public face
+//     (skap-release.stegverse.org, the tunnel hostname placed
+//     for this leg). The executor admits the presentation under
+//     the signing operation's own predicates, the governed
+//     retrieval runs under a per-act release with the
+//     Authority's unwrap served per act, and the answer —
+//     {signature, receipt pair} on ALLOW, a six-field refusal
+//     otherwise — returns through this surface. Nothing is
+//     stored, cached, or held here: this surface carries the
+//     request to the custody act and the signature back, and
+//     it is never where key material is released — the scoping
+//     graded the edge conformant for exactly this carriage and
+//     non-conformant as the act's executing context, and this
+//     module holds that line.
+//
+//   POST /skap-release/verify {payload_digest, signature,
+//     pair_id} — the requester-side verification, executed
+//     here, not taken from any server's say-so: the published
+//     operation export is fetched from stegverse.org/skap/data
+//     and re-folded under the chain's own rule (every index,
+//     prev linkage, and entry digest recomputed with the
+//     bundle's verified canon core), the manifest must agree,
+//     the named pair must stand in the fold with its content
+//     binding the presented digest, the pinned public a

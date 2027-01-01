@@ -1,0 +1,431 @@
+DOOR_REVOCATION_SIGNATURE",
+        "the payer's contract validates the signature "
+        + "under EIP-1271: " + detail,
+        "present a signature the payer's wallet contract "
+        + "validates");
+    }
+  } else {
+    throw new Refuse("DOOR_REVOCATION_VERIFICATION",
+      "the revocation names the verification path that "
+      + "verified it: ECDSA_RECOVERY or EIP1271_CONTRACT",
+      "verify the signature by one of the two paths "
+      + "before presenting");
+  }
+}
+
+function verifyTranscript(a) {
+  const tr = a.transcript;
+  if (!tr || typeof tr !== "object"
+      || !Array.isArray(tr.steps)) {
+    throw new Refuse("DOOR_TRANSCRIPT_MALFORMED",
+      "a transcript pair carries its transcript: the run's "
+      + "captured steps in order",
+      "present the transcript the run captured");
+  }
+  if (tr.step_count !== tr.steps.length) {
+    throw new Refuse("DOOR_TRANSCRIPT_MALFORMED",
+      "the transcript's step count is its steps' count",
+      "present the transcript as captured");
+  }
+  const back = a.back_reference;
+  if (back && typeof back === "object"
+      && !Array.isArray(back)
+      && back.run_id !== tr.run_id) {
+    throw new Refuse("DOOR_TRANSCRIPT_BINDING",
+      "the transcript's back reference names the run the "
+      + "transcript closes",
+      "present the transcript under its own run");
+  }
+}
+
+function verifySingleton(fold, content) {
+  const kind = content.kind;
+  if (kind !== "DOWNSTREAM_PURCHASE_CONFIRMATION"
+      && kind !== "DOWNSTREAM_NEGATION") {
+    throw new Refuse("DOOR_SINGLETON_KIND",
+      "a singleton presentation is a governed record of a "
+      + "converted kind",
+      "present a downstream confirmation or its negation");
+  }
+  if (content.pair_id !== undefined
+      && content.pair_id !== null) {
+    throw new Refuse("DOOR_SINGLETON_STRUCTURE",
+      "a singleton record carries no pair id",
+      "present the record in its singleton form");
+  }
+  if (kind === "DOWNSTREAM_PURCHASE_CONFIRMATION") {
+    if (!fold.recs.some(r =>
+          r.content.pair_id === content.basis_pair_id)) {
+      throw new Refuse("DOOR_SINGLETON_BASIS",
+        "the confirmation's basis pair stands on the record",
+        "confirm against a pair that stands on the chain");
+    }
+  } else {
+    const neg = content.negates || {};
+    const caused = content.caused_by_refund || {};
+    let target = null;
+    for (const r of fold.recs) {
+      if (r.i === neg.i) { target = r; break; }
+    }
+    if (!target || target.hash !== neg.hash
+        || target.content.kind
+          !== "DOWNSTREAM_PURCHASE_CONFIRMATION") {
+      throw new Refuse("DOOR_NEGATION_TARGET",
+        "the negation names a downstream confirmation "
+        + "entry standing on the record, by its index and "
+        + "hash",
+        "negate the confirmation entry as it stands on "
+        + "the record");
+    }
+    const rc = pairFirstContent(fold, caused.pair_id);
+    if (!rc || rc.pair_class !== "REFUND"
+        || rc.disposition !== "REFUND_ISSUED") {
+      throw new Refuse("DOOR_NEGATION_CAUSE",
+        "the negation's causing refund pair stands issued "
+        + "on the record",
+        "negate on the refund pair that issued");
+    }
+  }
+}
+
+// The pair-structure + class dispatch over a constructed
+// pair, mirroring the door's verify_presentation for the
+// classes this module constructs. (The door additionally
+// runs verify_settlement_claims over every presentation;
+// the classes constructed here carry no settlement block
+// and no payment, so that pass is a no-op over them, as it
+// is over the door's own non-crossing presentations without
+// a settlement claim.)
+async function verifyNoncrossingPair(
+  parentFold, sublaneFold, a, b, evidence) {
+  pairStructure(a, b);
+  const cls = a.pair_class;
+  if (cls === "FOLD") {
+    await verifyFold(parentFold, sublaneFold, a);
+  } else if (cls === "SIGNATURE") {
+    await verifySignaturePair(parentFold, a);
+  } else if (cls === "REFUND"
+      && a.disposition === "REFUND_ISSUED") {
+    verifyRefund(parentFold, a);
+  } else if (cls === "AUTHORIZATION") {
+    verifyAuthorization(parentFold, a);
+  } else if (cls === "REVOCATION"
+      && a.disposition === "REVOKED") {
+    await verifyRevocation(parentFold, a, evidence,
+                            pairNumberOf(a.pair_id));
+  } else if (cls === "TRANSCRIPT") {
+    verifyTranscript(a);
+  }
+}
+
+// ---------------- construction (the endpoint's writers) ------
+
+function pairBase(pairId, pairClass, disposition, ts,
+                  governingRule, back, reopening) {
+  return {
+    pair_id: pairId, pair_class: pairClass,
+    disposition, ts,
+    ...zkFields(governingRule, back, reopening)
+  };
+}
+
+// FOLD — the endpoint's seal_open_segment derivation and
+// issue_fold_pair construction. The seal is computed over
+// the sublane's record (its published export extended by
+// the staged run the act carries) against the parent act
+// fold's FOLD history: the next segment is the whole open
+// span after the previously folded segments.
+async function constructFoldPair(
+  { fold, sublaneFold, sublane, closeTrigger, ts,
+    governingRule }) {
+  const prior = [];
+  for (const r of fold.recs) {
+    const c = r.content;
+    if (c.pair_class === "FOLD" && c.index_in_pair === 0
+        && (c.seal || {}).sublane === sublane) {
+      prior.push(c.seal);
+    }
+  }
+  const consumed = prior.reduce(
+    (s, x) => s + (parseInt(x.entry_count, 10) || 0), 0);
+  const span = sublaneFold.recs.slice(consumed);
+  if (!span.length) {
+    throw new Refuse("DOOR_FOLD_SPAN",
+      "the sublane record carries the sealed span: the "
+      + "entries after the previously folded segments, "
+      + "entry_count of them",
+      "present a seal over entries standing on the "
+      + "sublane's established record or staged run");
+  }
+  const seal = {
+    sublane,
+    segment_index: prior.length,
+    terminal_anchor: span[span.length - 1].hash,
+    entry_count: span.length,
+    pair_count: span.filter(
+      r => r.content.index_in_pair === 0).length,
+    prev_seal_digest: prior.length
+      ? prior[prior.length - 1].seal_digest : "GENESIS",
+    close_trigger: closeTrigger || {
+      kind: "MANUAL",
+      note: "sealed by the explicit /noncrossing/fold act, "
+        + "not by a threshold"
+    }
+  };
+  seal.seal_digest = await sealDigestOf(seal);
+  const pairId = nextPairId(fold.recs);
+  const base = pairBase(pairId, "FOLD", "SEAL_FOLD", ts,
+    governingRule,
+    { sealed_segment: {
+        sublane: seal.sublane,
+        segment_index: seal.segment_index,
+        terminal_anchor: seal.terminal_anchor,
+        entry_count: seal.entry_count,
+        pair_count: seal.pair_count,
+        seal_digest: seal.seal_digest },
+      relation: "the sub-lane segment this fold seals "
+        + "onto the parent chain" },
+    ZK_NOT_INDETERMINATE);
+  base.seal = seal;
+  const a = { ...base, kind: "SEAL_FOLD_ENDPOINT_SIDE",
+    index_in_pair: 0, side: "endpoint",
+    recorded_by: SURFACE_RECORDED_BY };
+  const b = { ...base, kind: "SEAL_FOLD_PARENT_ANCHOR",
+    index_in_pair: 1, side: "parent_anchor",
+    recorded_by: SURFACE_RECORDED_BY, pair_anchor: null };
+  return { pairId, a, b, seal };
+}
+
+// SIGNATURE — issue_signature_pair's construction over the
+// segment-signature record the governed release returned.
+function constructSignaturePair(
+  { fold, record, ts, governingRule }) {
+  const pairId = nextPairId(fold.recs);
+  const base = pairBase(pairId, "SIGNATURE", "ALLOW", ts,
+    governingRule,
+    { fold_pair_id: record.fold_pair_id,
+      seal_digest: record.seal_digest,
+      sublane: record.sublane,
+      segment_index: record.segment_index,
+      relation: "the segment seal (fold pair) this "
+        + "signature binds" },
+    ZK_NOT_INDETERMINATE);
+  base.segment_signature = record;
+  const a = { ...base, kind: "SEGMENT_SIGNATURE_ENDPOINT_SIDE",
+    index_in_pair: 0, side: "endpoint",
+    recorded_by: SURFACE_RECORDED_BY };
+  const b = { ...base,
+    kind: "SEGMENT_SIGNATURE_PARENT_ANCHOR",
+    index_in_pair: 1, side: "parent_anchor",
+    recorded_by: SURFACE_RECORDED_BY, pair_anchor: null };
+  return { pairId, a, b };
+}
+
+// The refusal pair, in the form issue_refund_refusal_pair
+// and issue_revocation_refusal_pair share: attempt +
+// disposition members, the six-field detail on the
+// disposition member, the reopening condition composed
+// from it.
+function constructRefusalPair(
+  { fold, pairClass, disposition, requestKey, request,
+    detail, ts, governingRule, back }) {
+  const pairId = nextPairId(fold.recs);
+  const base = pairBase(pairId, pairClass, disposition, ts,
+    governingRule, back,
+    reopeningFromDetail(detail, disposition));
+  base[requestKey] = request;
+  const a = { ...base, kind: "REFUSAL_ATTEMPT",
+    index_in_pair: 0, side: "attempt",
+    recorded_by: SURFACE_RECORDED_BY, executed: false };
+  const b = { ...base, kind: "REFUSAL_DISPOSITION",
+    index_in_pair: 1, side: "disposition",
+    recorded_by: SURFACE_RECORDED_BY, pair_anchor: null,
+    executed: false, disposition_detail: detail };
+  return { pairId, a, b };
+}
+
+// REFUND — the endpoint's request_refund decision, ported
+// whole: every outcome is receipted in the same act. The
+// decision reads the act fold; an issued refund's negation
+// cascade is constructed by the surface over the fold the
+// refund pair extends (actRefund below).
+function decideRefund(
+  { fold, pairId, payer, ts, governingRule }) {
+  const recs = fold.recs;
+  const request = { pair_id: pairId, payer,
+    requested_at: ts, entrypoint: "POST /refund" };
+  const refuse = (code, predicate, repair, retry, nxt,
+                  disposition = "FAIL_CLOSED") => {
+    const detail = sixField(code, predicate, repair, retry,
+                             nxt);
+    const members = constructRefusalPair({
+      fold, pairClass: "REFUND", disposition,
+      requestKey: "refund_request", request, detail, ts,
+      governingRule,
+      back: { requested_pair_id: request.pair_id,
+        relation: "the pair the refused refund request "
+          + "named" }
+    });
+    return { outcome: "REFUSED", disposition,
+             failure_code: code, detail, members };
+  };
+  const members = recs.filter(
+    r => r.content.pair_id === pairId);
+  if (!members.length) {
+    return refuse("REFUND_TARGET_NOT_FOUND",
+      "a refund names a pair that stands on this chain; no "
+      + "pair with the named id stands in the record",
+      "the pair id of a settled crossing, as issued in its "
+      + "crossing response",
+      "POST /refund with the pair id of a settled pair",
+      "the payer names the pair id from its own crossing "
+      + "record");
+  }
+  for (const r of recs) {
+    const c = r.content;
+    if (c.pair_class === "REFUND"
+        && c.refunds_pair_id === pairId
+        && c.disposition === "REFUND_ISSUED") {
+      return refuse("REFUND_ALREADY_REFUNDED",
+        "a settled pair is refunded exactly once; a refund "
+        + "pair already stands against the named pair",
+        "none — the refund stands; a second refund would "
+        + "return the same crossing's price twice",
+        "none — no retry of a completed refund exists",
+        "no further refund act is available for this pair",
+        "DENY");
+    }
+  }
+  const { settlement: settlementRec,
+          settlementPairId } = settledRecordFor(fold, pairId);
+  if (!settlementRec) {
+    return refuse("REFUND_PAIR_NOT_SETTLED",
+      "a refund issues only against a pair whose settlement "
+      + "stands SETTLED on this chain; no settled settlement "
+      + "record stands for the named pair",
+      "the pair's settlement standing SETTLED on the chain "
+      + "(its settlement pair appended, or its own "
+      + "settlement block standing SETTLED)",
+      "POST /refund once the pair's settlement stands",
+      "the payer re-presents the refund request after the "
+      + "pair's settlement lands");
+  }
+  const first = [...members].sort((x, y) =>
+    (x.content.index_in_pair || 0)
+    - (y.content.index_in_pair || 0))[0];
+  const payment = first.content.payment || {};
+  const payerOfRecord = payment.from;
+  if (!payerOfRecord || !payer
+      || String(payer).toLowerCase()
+        !== String(payerOfRecord).toLowerCase()) {
+    return refuse("REFUND_PAYER_MISMATCH",
+      "a refund is requested from the same payer that paid "
+      + "the pair; the requesting payer does not equal the "
+      + "pair's payer of record in its payment evidence",
+      "the refund request presented from the payer of "
+      + "record named in the pair's payment evidence",
+      "POST /refund from the payer of record",
+      "the payer of record presents the refund request",
+      "DENY");
+  }
+  const figures = refundFigures(payment);
+  const refund = {
+    refunds_pair_id: pairId,
+    settlement_pair_id: settlementPairId,
+    settlement_tx_hash: settlementRec.tx_hash
+      === undefined ? null : settlementRec.tx_hash,
+    payer: payerOfRecord,
+    payTo: payment.payTo === undefined ? null : payment.payTo,
+    ...figures,
+    issued: "immediately on request — no review queue "
+      + "(the principal's refund determination, 2026-12-09)",
+    return_leg: "this refund pair is the governed act of "
+      + "record; the value return to the payer of record "
+      + "rides the rail's settlement machinery and is "
+      + "receipted when it lands"
+  };
+  const refundPairId = nextPairId(recs);
+  const base = pairBase(refundPairId, "REFUND",
+    "REFUND_ISSUED", ts, governingRule,
+    { refunds_pair_id: pairId,
+      settlement_pair_id: refund.settlement_pair_id,
+      relation: "the settled pair this refund reverses" },
+    ZK_NOT_INDETERMINATE);
+  base.refunds_pair_id = pairId;
+  base.refund = refund;
+  const a = { ...base, kind: "REFUND_ENDPOINT_SIDE",
+    index_in_pair: 0, side: "endpoint",
+    recorded_by: SURFACE_RECORDED_BY };
+  const b = { ...base, kind: "REFUND_COUNTERPARTY_SIDE",
+    index_in_pair: 1, side: "counterparty",
+    recorded_by: refund.payer, pair_anchor: null };
+  return { outcome: "REFUND_ISSUED",
+           refund_pair_id: refundPairId, refund,
+           members: { pairId: refundPairId, a, b } };
+}
+
+// The DOWNSTREAM negation of one confirmation, in
+// issue_negation's form.
+function constructNegationContent(
+  { negatedRec, refundPairId, refundRec, ts,
+    governingRule }) {
+  const nc = negatedRec.content;
+  return {
+    kind: "DOWNSTREAM_NEGATION", state: "NEGATED",
+    basis_pair_id: nc.basis_pair_id,
+    negates: { i: negatedRec.i, hash: negatedRec.hash,
+               kind: nc.kind, basis_pair_id: nc.basis_pair_id },
+    caused_by_refund: { pair_id: refundPairId,
+                        i: refundRec.i, hash: refundRec.hash },
+    ts, recorded_by: SURFACE_RECORDED_BY,
+    ...zkFields(governingRule,
+      { refund_pair_id: refundPairId,
+        negated_entry_i: negatedRec.i,
+        relation: "the downstream confirmation this "
+          + "negation withdraws, on the refund of its "
+          + "basis pair" },
+      ZK_NOT_INDETERMINATE)
+  };
+}
+
+// The DOWNSTREAM confirmation, in
+// issue_downstream_confirmation's form.
+function constructConfirmationContent(
+  { basisPairId, purchase, ts, governingRule }) {
+  return {
+    kind: "DOWNSTREAM_PURCHASE_CONFIRMATION",
+    basis_pair_id: basisPairId, state: "CONFIRMED",
+    purchase, ts, recorded_by: SURFACE_RECORDED_BY,
+    ...zkFields(governingRule,
+      { basis_pair_id: basisPairId,
+        relation: "the settled pair on whose standing "
+          + "this downstream purchase confirms" },
+      ZK_NOT_INDETERMINATE)
+  };
+}
+
+// The refund cascade (request_refund's second half): one
+// negation for every downstream confirmation standing
+// CONFIRMED on the refunded pair and not already negated,
+// read from the fold the refund pair extends.
+function refundCascade(
+  { fold, refundedPairId, refundPairId, refundRec0, ts,
+    governingRule }) {
+  const negatedI = new Set();
+  for (const r of fold.recs) {
+    const c = r.content;
+    if (c.kind === "DOWNSTREAM_NEGATION") {
+      const neg = c.negates || {};
+      if (neg.i !== undefined && neg.i !== null) {
+        negatedI.add(neg.i);
+      }
+    }
+  }
+  const contents = [];
+  for (const r of fold.recs) {
+    const c = r.content;
+    if (c.kind === "DOWNSTREAM_PURCHASE_CONFIRMATION"
+        && c.basis_pair_id === refundedPairId
+        && c.state === "CONFIRMED"
+        && !negatedI.has(r.i)) {
+      contents.push(constructNegationContent(
