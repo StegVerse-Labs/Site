@@ -179,7 +179,60 @@ class MachineryPinTests(unittest.TestCase):
 
     def test_this_repository_requests_three_names_and_pins_them(self):
         worker = (ROOT / pins.WORKER).read_text(encoding="utf-8")
-        self.assertEqual(pins.requested_names(worker), ["railed.py", "serve.py", "validate.py"])
+        self.assertEqual(pins.requested_names(worker), (["railed.py", "serve.py", "validate.py"], []))
+
+    def request_codes(self, uses, dropped="railed.py"):
+        kept = {name: sha(data) for name, data in FILES.items() if name != dropped}
+        with Tree(worker_text=worker_source(kept) + uses) as root:
+            return codes(pins.check(root))
+
+    def test_a_request_is_read_in_either_quote_style_and_through_comments(self):
+        # CODEX R108: each form loads in Node and each asks for railed.py.
+        forms = {
+            "single quotes": "await appendChainEntry(env, 'a', d, ['validate.py', 'serve.py', 'railed.py']);",
+            "comment before a name": 'await appendChainEntry(env, "a", d, ["validate.py", /* last */ "railed.py"]);',
+            "line comment and newlines": 'await appendChainEntryX(env, "a", d, x, [\n  "serve.py", // first\n  "railed.py",\n]);',
+            "nested call in an earlier argument": 'await appendChainEntry(env, f(1, [2, 3]), {a: [1]}, ["railed.py"]);',
+        }
+        for label, use in forms.items():
+            self.assertEqual(self.request_codes("\n" + use + "\n"), ["MACHINERY_PIN_REQUIRED_MISSING"], label)
+
+    def test_an_array_that_is_not_an_append_argument_asks_for_nothing(self):
+        # CODEX R108: an unrelated declaration is not a request.
+        extra = ('\nconst sampleFiles = ["example.py"];'
+                 '\nother.appendChainEntry(env, "a", d, ["example.py"]);'
+                 '\n// await appendChainEntry(env, "a", d, ["example.py"]);'
+                 '\n/* appendChainEntry(env, "a", d, ["example.py"]) */'
+                 '\nconst note = "appendChainEntry(env, a, d, [\'example.py\'])";'
+                 '\nasync function appendChainEntry(env, act, detail, fileNames) { return fileNames; }\n')
+        full = {name: sha(data) for name, data in FILES.items()}
+        with Tree(worker_text=worker_source(full) + extra) as root:
+            self.assertEqual(pins.check(root)["decision"], "ALLOW")
+
+    def test_a_request_the_check_cannot_read_is_refused(self):
+        unreadable = {
+            "a variable": "await appendChainEntry(env, 'a', d, names);",
+            "a spread": 'await appendChainEntry(env, "a", d, [...base, "railed.py"]);',
+            "a template string": "await appendChainEntry(env, 'a', d, [`railed.py`]);",
+            "an escaped string": 'await appendChainEntry(env, "a", d, ["rail\\x65d.py"]);',
+            "a concatenation": 'await appendChainEntry(env, "a", d, ["railed" + ".py"]);',
+            "two commas": 'await appendChainEntry(env, "a", d, ["serve.py",, "railed.py"]);',
+        }
+        for label, use in unreadable.items():
+            got = self.request_codes("\n" + use + "\n", dropped="record.py")
+            self.assertEqual(got, ["MACHINERY_PIN_REQUEST_UNREADABLE"], label)
+
+    def test_an_empty_request_list_is_allowed(self):
+        self.assertEqual(self.request_codes('\nawait appendChainEntry(env, "a", d, []);\n', dropped="record.py"), [])
+
+    def test_a_worker_that_does_not_lex_is_refused(self):
+        for label, tail in {"open comment": "\n/* never closed", "open string": '\nconst x = "abc;\n',
+                            "open call": '\nawait appendChainEntry(env, "a", d, ["serve.py"]\n'}.items():
+            self.assertEqual(self.request_codes(tail, dropped="record.py"), ["MACHINERY_WORKER_UNLEXABLE"], label)
+
+    def test_a_regular_expression_holding_quotes_does_not_hide_a_request(self):
+        use = '\nconst ok = /["\']/.test(s);\nawait appendChainEntry(env, "a", d, ["railed.py"]);\n'
+        self.assertEqual(self.request_codes(use), ["MACHINERY_PIN_REQUIRED_MISSING"])
 
     def test_a_duplicate_pin_is_refused(self):
         good = sha(FILES["serve.py"])

@@ -7,13 +7,12 @@ chain entries it appends. A pin that no longer equals the file's hash puts a
 wrong hash on the chain, and nothing else in the repository notices.
 
 This check reads the pins from the worker's source and recomputes each hash
-from steglearn/machinery/ in the same tree. It also reads the lists of file
-names the worker passes when it appends an entry, and refuses when one of
-those names has no pin. It is read-only. Any difference is refused in
-six-field form and the exit status is 1.
-
-Limit: a file-name list the worker builds at run time is not visible here;
-only lists written as literals are read.
+from steglearn/machinery/ in the same tree. It also reads the file-name list at every
+call to appendChainEntry and appendChainEntryX, and refuses when a name has
+no pin. A call whose list is not a literal array of plain strings is refused
+as unreadable: a list this check cannot see is never passed over. It is
+read-only. Any difference is refused in six-field form and the exit status
+is 1.
 """
 from __future__ import annotations
 
@@ -32,9 +31,9 @@ ENTRY = re.compile(r'"([^"\\]+)"\s*:\s*"([^"\\]*)"')
 _ENTRY = r'"[^"\\]+"\s*:\s*"[^"\\]*"'
 # The whole body: entries separated by exactly one comma, one optional trailing comma, nothing else.
 MAP_BODY = re.compile(r"\s*(?:%s(?:\s*,\s*%s)*\s*,?)?\s*\Z" % (_ENTRY, _ENTRY))
-# An array literal of quoted machinery file names: how the worker asks for pins when it appends an entry.
-REQUEST = re.compile(r'\[\s*"[A-Za-z0-9_.-]+\.(?:py|sh)"(?:\s*,\s*"[A-Za-z0-9_.-]+\.(?:py|sh)")*\s*,?\s*\]')
-REQUEST_NAME = re.compile(r'"([^"]+)"')
+APPEND_CALLS = ("appendChainEntry", "appendChainEntryX")
+REGEX_MAY_FOLLOW = set("(,=:[!&|?{};+-*%<>~^")
+REGEX_WORDS = {"return", "typeof", "case", "in", "of", "delete", "void", "throw", "new", "else", "do"}
 HEX64 = re.compile(r"^[0-9a-f]{64}$")
 SAFE_NAME = re.compile(r"^[A-Za-z0-9_.-]+$")
 
@@ -76,12 +75,153 @@ def read_pins(worker_text: str) -> tuple[dict, list]:
     return pins, refusals
 
 
-def requested_names(worker_text: str) -> list:
-    """Every machinery file name the worker asks a pin for, read from its file-name lists."""
-    names = set()
-    for literal in REQUEST.findall(worker_text):
-        names.update(REQUEST_NAME.findall(literal))
-    return sorted(names)
+class Unlexable(Exception):
+    """The worker's source could not be read as JavaScript tokens."""
+
+
+def tokens(text: str) -> list:
+    """The worker's source as (kind, value, offset) tokens, comments and space dropped.
+
+    Kinds: word, str (value is the string's content, or None when it holds an
+    escape), tmpl, regex, punct. Enough of JavaScript to find a call and read
+    its arguments; anything left open raises Unlexable.
+    """
+    out = []
+    i, n = 0, len(text)
+    while i < n:
+        c = text[i]
+        if c.isspace():
+            i += 1
+        elif text.startswith("//", i):
+            j = text.find("\n", i)
+            i = n if j < 0 else j
+        elif text.startswith("/*", i):
+            j = text.find("*/", i + 2)
+            if j < 0:
+                raise Unlexable("a block comment is not closed")
+            i = j + 2
+        elif c in "\"'":
+            j, escaped = i + 1, False
+            while j < n and text[j] != c:
+                if text[j] == "\n":
+                    raise Unlexable("a string runs past its line")
+                if text[j] == "\\":
+                    escaped = True
+                    j += 1
+                j += 1
+            if j >= n:
+                raise Unlexable("a string is not closed")
+            out.append(("str", None if escaped else text[i + 1:j], i))
+            i = j + 1
+        elif c == "`":
+            j, depth = i + 1, 0
+            while j < n and (text[j] != "`" or depth):
+                if text[j] == "\\":
+                    j += 1
+                elif text.startswith("${", j):
+                    depth += 1
+                    j += 1
+                elif text[j] == "}" and depth:
+                    depth -= 1
+                j += 1
+            if j >= n:
+                raise Unlexable("a template literal is not closed")
+            out.append(("tmpl", None, i))
+            i = j + 1
+        elif c == "/":
+            last = out[-1] if out else None
+            regex = (last is None or (last[0] == "punct" and last[1] in REGEX_MAY_FOLLOW)
+                     or (last[0] == "word" and last[1] in REGEX_WORDS))
+            if not regex:
+                out.append(("punct", c, i))
+                i += 1
+                continue
+            j, in_class = i + 1, False
+            while j < n and (text[j] != "/" or in_class):
+                if text[j] == "\n":
+                    raise Unlexable("a regular expression runs past its line")
+                if text[j] == "\\":
+                    j += 1
+                elif text[j] == "[":
+                    in_class = True
+                elif text[j] == "]":
+                    in_class = False
+                j += 1
+            if j >= n:
+                raise Unlexable("a regular expression is not closed")
+            j += 1
+            while j < n and (text[j].isalnum() or text[j] in "_$"):
+                j += 1
+            out.append(("regex", None, i))
+            i = j
+        elif c.isalnum() or c in "_$":
+            j = i
+            while j < n and (text[j].isalnum() or text[j] in "_$"):
+                j += 1
+            out.append(("word", text[i:j], i))
+            i = j
+        else:
+            out.append(("punct", c, i))
+            i += 1
+    return out
+
+
+def requested_names(worker_text: str) -> tuple[list, list]:
+    """The file names the worker asks pins for, and the call sites that could not be read.
+
+    Only the last argument of a call to appendChainEntry or appendChainEntryX
+    counts. It must be an array of plain string literals, in either quote
+    style, with comments and one trailing comma allowed. Any other last
+    argument is returned as an unreadable call site (its line number), so a
+    list this check cannot see is refused and never passed over.
+    """
+    toks = tokens(worker_text)
+    names, unreadable = set(), []
+    opens, closes = "([{", ")]}"
+    for k, (kind, value, offset) in enumerate(toks):
+        if kind != "word" or value not in APPEND_CALLS:
+            continue
+        if k + 1 >= len(toks) or toks[k + 1][:2] != ("punct", "("):
+            continue
+        if k and toks[k - 1][:2] == ("word", "function"):
+            continue                      # the definition, not a call
+        if k and toks[k - 1][:2] == ("punct", "."):
+            continue                      # some other object's method
+        depth, j, last_start = 1, k + 2, k + 2
+        while j < len(toks) and depth:
+            tk, tv = toks[j][0], toks[j][1]
+            if tk == "punct" and tv in opens:
+                depth += 1
+            elif tk == "punct" and tv in closes:
+                depth -= 1
+            elif tk == "punct" and tv == "," and depth == 1:
+                last_start = j + 1
+            j += 1
+        line = worker_text.count("\n", 0, offset) + 1
+        if depth:
+            raise Unlexable(f"the call at line {line} is not closed")
+        arg = toks[last_start:j - 1]
+        ok = len(arg) >= 2 and arg[0][:2] == ("punct", "[") and arg[-1][:2] == ("punct", "]")
+        found = []
+        if ok:
+            inner = arg[1:-1]
+            if inner and inner[-1][:2] == ("punct", ","):
+                inner = inner[:-1]
+            for pos, (tk, tv, _) in enumerate(inner):
+                if pos % 2 == 0 and tk == "str" and tv is not None:
+                    found.append(tv)
+                elif pos % 2 == 1 and (tk, tv) == ("punct", ","):
+                    continue
+                else:
+                    ok = False
+                    break
+            if inner and len(inner) % 2 == 0:
+                ok = False
+        if ok:
+            names.update(found)
+        else:
+            unreadable.append(line)
+    return sorted(names), unreadable
 
 
 def check(root: Path) -> dict:
@@ -91,7 +231,20 @@ def check(root: Path) -> dict:
             six("MACHINERY_WORKER_NOT_FOUND", f"{WORKER} exists", "restore the worker source")]}
     worker_text = worker.read_text(encoding="utf-8")
     pins, refusals = read_pins(worker_text)
-    for name in requested_names(worker_text):
+    try:
+        requested, unreadable = requested_names(worker_text)
+    except Unlexable as problem:
+        requested, unreadable = [], []
+        refusals.append(six("MACHINERY_WORKER_UNLEXABLE",
+                            f"{WORKER} reads as JavaScript tokens ({problem})",
+                            "repair the worker source; its file-name lists cannot be read until it parses"))
+    for line in unreadable:
+        refusals.append(six("MACHINERY_PIN_REQUEST_UNREADABLE",
+                            f"the last argument of the append call at line {line} of {WORKER} is an array "
+                            "of plain string literals",
+                            "write the file names as a literal list at the call, so this check can see "
+                            "which pins the entry needs"))
+    for name in requested:
         if name not in pins:
             refusals.append(six("MACHINERY_PIN_REQUIRED_MISSING",
                                 f"{name}, which the worker writes into chain entries, has a pin in MACHINERY_HASHES",
