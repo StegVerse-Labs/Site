@@ -1,0 +1,46 @@
+{
+  "document": "WORKER__DEPLOY__MAP__01",
+  "note": "One entry per Cloudflare Worker script serving StegVerse names. file = the source of record in this repository (workers/ tree, per WORKER__SOURCES__MANIFEST__01). A script whose file is absent is a fetch target: its only standing copy is the deployed bytes on the account.",
+  "scripts": [
+    {
+      "name": "anchor-verify",
+      "file": "workers/anchor-verify.js"
+    },
+    {
+      "name": "surface-redirects",
+      "file": "workers/surface-redirects.js"
+    },
+    {
+      "name": "anchor-door",
+      "file": "workers/anchor-door.js"
+    },
+    {
+      "name": "wiksi",
+      "file": "workers/wiksi.js"
+    },
+    {
+      "name": "stegverse-purpose-holding-20261122",
+      "file": "workers/purpose-holding-gen02.mjs"
+    },
+    {
+      "name": "chain-exports",
+      "file": "workers/crossing-door/chain-exports.deployed.js"
+    },
+    {
+      "name": "steglearn",
+      "file": "steglearn/worker/steglearn-worker.js"
+    },
+    {
+      "name": "stegnode-projection",
+      "file": "workers/stegnode-projection.js"
+    },
+    {
+      "name": "stegverse-kv-review-v3-8a901fd",
+      "file": "workers/kv-review.js"
+    },
+    {
+      "name": "site",
+      "file": "workers/site.js"
+    }
+  ]
+}
