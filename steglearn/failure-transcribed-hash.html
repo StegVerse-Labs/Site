@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Signed, Verified, and Wrong — StegLearn</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1a1a1a; --dim: #5a5a5a; --line: #c9c9c9; --bg: #ffffff; --card: #f4f4f2; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ececec; --dim: #a8a8a8; --line: #3d3d3d; --bg: #161616; --card: #202020; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px 48px; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 24px 0 6px; }
+  p { margin: 0 0 14px; }
+  .byline { color: var(--dim); font-size: 16px; margin-bottom: 18px; }
+  .note { color: var(--dim); font-size: 15px; }
+  .exhibit { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; white-space: pre-line; overflow-wrap: anywhere; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Signed, Verified, and Wrong</h1>
+  <p class="byline">A StegLearn lesson, from the Failure Series: Detection and Remediation — F-03. The specimens are head attestations v2 and v3 and the proof-of-possession package, published under recheck/heads and recheck/pq, and anchor chain entries 346 and 350.</p>
+  <p>A head attestation is a signed statement: the heads of the two chains at a moment, the key that signs, and the hash of the public key that will succeed it. On 24 December 2026 the second attestation was signed and published. Its signature verifies today against the published key. One field in the statement it signed is wrong: the successor key's hash is 63 characters long, and a SHA-256 hash written in hexadecimal is always 64. One character was dropped where the program that built the statement carried the hash as a hand-typed literal, split in two. The signature could not catch it. A signature attests that the signer signed these exact bytes, and the signer did.</p>
+  <p>The specimen: the v2 statement gives the successor hash with 63 characters. No public key can hash to it, because no SHA-256 output has that length. The record holds the true value in three places: the first attestation, the proof-of-possession package, and the published successor public key itself, whose SHA-256 is 64 characters. The v2 value differs from it by one letter a, missing after the thirty-second character.</p>
+  <h2>Detection</h2>
+  <p>The detection has two parts, and both come before the signature, not after it. First, assert the form of every field: each hash is 64 lowercase hexadecimal characters, or the statement is not signed. Second, derive each value from the record at signing time, by reading it or recomputing it, and never carry it as text typed into the program. A form check alone would have stopped this statement. It would not stop a transcription that keeps the length: a wrong character in the place of a right one passes any form check, and only derivation catches it.</p>
+  <h2>The act</h2>
+  <p>Take the two statements in the exhibit. For each hash field, count its characters and name the verdict: WELL-FORMED or MALFORMED. For the successor hash, derive the true value: compute the SHA-256 of the published successor public key bytes and compare it with what each statement signed. Then check your verdicts against the printed results.</p>
+  <p class="exhibit">Statement v2 (recheck/heads/attestation-v2.json), issued 2026-12-24T12:06:03Z:
+  heads.anchor_chain.head (64 characters): 77dc67c7856d766faa51ac2cd8cd7a526d6eb224e18a4cbf92fa9ee9a52b68c2
+  heads.dcac.head (64 characters): 62f7fee8e4007f19d1dab9bc22fdcef0b475466b856ffdb7e48380fcad60366f
+  previous.file_sha256 (64 characters): 5abd19d0586cc84cb042bae858af7e702a968fa61b4e93ef789af8cfbc8535bf
+  successor.pubkey_sha256 (63 characters): 7c7c9733f516b760784fe208838a17eafd1dacd0549c3b7af17389000a0e818
+
+Statement v3 (recheck/heads/attestation-v3.json), issued 2026-12-25T00:41:40Z:
+  heads.anchor_chain.head (64 characters): 7eabfebef6d9998102156ca5dd6ffff1f9152052e986c035d66b1c1a7fac9603
+  heads.dcac.head (64 characters): 4e27f232abd4d8db60f76da66bdc1291701d435fb368aad024affd4cb4f75089
+  previous.file_sha256 (64 characters): fae2d3bc04042aa598f259168826fd0f2304764c4f57b2b577156bf8a5408356
+  successor.pubkey_sha256 (64 characters): 7c7c9733f516b760784fe208838a17eaafd1dacd0549c3b7af17389000a0e818
+
+The published successor public key (recheck/pq/proof-of-possession-v2.json, PQ-SUCCESSOR-HEAD-ATTESTATION-01), 32 bytes in hexadecimal:
+  13458a47ba177aca5cf8211d5c3f882897ffc297c18f1f9f471f657b02db33ad
+
+Printed results: v2 — three hash fields WELL-FORMED; successor.pubkey_sha256 MALFORMED, 63 characters. v3 — all four hash fields WELL-FORMED. Derived: the SHA-256 of the successor public key bytes is 7c7c9733f516b760784fe208838a17eaafd1dacd0549c3b7af17389000a0e818. It equals the v3 value. The v2 value is that hash with the thirty-third character, an a, missing. Signatures: v2 VERIFIES; v3 VERIFIES.</p>
+  <p>Both signatures verify. That is the hard edge of this lesson. Verification answered the question it was asked, whether this key signed these bytes, and the answer was yes both times. Whether the bytes say something true is a different question, and nothing in a signature reaches it.</p>
+  <h2>Remediation</h2>
+  <p>The v2 statement was not edited or withdrawn. It stands as filed, with its valid signature over its defective field. A third attestation was issued and anchored at anchor chain 350. Its successor hash is read from the record and cross-checked three ways, its builder asserts the form of every hash field before signing, and its note says in plain words what was wrong with v2. The correction is a new signed statement that names the old one, because a signed statement cannot be repaired in place: changing one character would break the signature that makes it a record.</p>
+  <h2>Assessment</h2>
+  <p>1. What does a valid signature over the v2 statement establish, and what does it not establish? 2. Which field in the v2 statement is malformed, and how can you tell without knowing the right value? 3. Derive the right value from the record and say where the v2 value departs from it. 4. A transcription swaps one character for another and keeps the length. Which of the two detections catches it, and which does not? 5. Why was v2 left as filed, not edited?</p>
+  <h2>What it proves, and what it does not prove</h2>
+  <p>What it proves: a signature binds a signer to bytes and carries no judgment about their truth, and a statement built from typed text can be signed, verified, and wrong. What it does not prove: that a well-formed statement is a true one. The form check is the cheaper half of the detection and catches only what breaks the form; this lesson claims no check that replaces deriving each value from the record.</p>
+  <p>Learning is open. Validation is the gated act, at the ratified $0.50.</p>
+  <p class="note"><a href="/">Return to the table of contents</a></p>
+</main>
+<script src="/i18n.js?v=5"></script>
+</body>
+</html>

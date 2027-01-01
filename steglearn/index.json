@@ -2494,6 +2494,33 @@
    "ja": "障害シリーズ：現在の記録に至る道で出会ったあらゆる種類のエラーと障害。各レッスンは、ファイルされた標本そのものから、記録からの検出と存続する修復を教えます。"
   },
   {
+   "en": "Failure F-01",
+   "mr": "Apayash F-01",
+   "es": "Fallo F-01",
+   "fr": "Défaillance F-01",
+   "it": "Guasto F-01",
+   "nl": "Fout F-01",
+   "ja": "障害 F-01"
+  },
+  {
+   "en": "The Cut Nobody Announced",
+   "mr": "Konihi na sangitleli kaat",
+   "es": "El corte que nadie anunció",
+   "fr": "La coupe que personne n'a annoncée",
+   "it": "Il taglio che nessuno ha annunciato",
+   "nl": "De afkapping die niemand meldde",
+   "ja": "誰も告げなかった切り捨て"
+  },
+  {
+   "en": "Compare each anchor label with its twin, character by character, and name the verdict: a label that stops where its twin continues was cut, and a label with no twin cannot be cleared by looking at it.",
+   "mr": "Pratyek anchor label chi tyachya twin shi akshar-akshar tulna kara ani nikal sanga: jo label tyacha twin pudhe chalu astana thambto to kapla gela hota, ani twin nasnara label fakt pahun nirdosh tharavta yet nahi.",
+   "es": "Compara cada etiqueta del ancla con su gemelo, carácter por carácter, y nombra el veredicto: una etiqueta que se detiene donde su gemelo continúa fue cortada, y una etiqueta sin gemelo no puede darse por buena con solo mirarla.",
+   "fr": "Comparez chaque libellé d'ancrage à son jumeau, caractère par caractère, et nommez le verdict : un libellé qui s'arrête là où son jumeau continue a été coupé, et un libellé sans jumeau ne peut pas être mis hors de cause en le regardant.",
+   "it": "Confronta ogni etichetta di ancoraggio con il suo gemello, carattere per carattere, e nomina il verdetto: un'etichetta che si ferma dove il suo gemello continua è stata tagliata, e un'etichetta senza gemello non può essere scagionata solo guardandola.",
+   "nl": "Vergelijk elk ankerlabel met zijn tweeling, teken voor teken, en noem het oordeel: een label dat stopt waar zijn tweeling doorgaat, is afgekapt, en een label zonder tweeling kan niet worden vrijgepleit door ernaar te kijken.",
+   "ja": "各アンカーラベルをその双子と一文字ずつ比べ、判定を述べてください。双子が続くところで止まっているラベルは切り捨てられており、双子のないラベルは見ただけでは問題なしとすることはできません。"
+  },
+  {
    "en": "Failure F-02",
    "mr": "Apayash F-02",
    "es": "Fallo F-02",
@@ -2519,6 +2546,87 @@
    "it": "Applica il controllo di forma a ciascun campo hash dell'esposizione, a mano, e nomina il verdetto per ciascuno: un campo che non ha 64 caratteri esadecimali minuscoli non è un hash, ovunque si trovi.",
    "nl": "Pas de vormcontrole met de hand toe op elk hashveld in het exhibit, en noem het oordeel voor elk: een veld dat geen 64 kleine hex-tekens telt, is geen hash, waar het ook in staat.",
    "ja": "展示の各ハッシュフィールドに形のチェックを手で適用し、それぞれの判定を述べてください。小文字16進数64文字でないフィールドは、それが何の中にあってもハッシュではありません。"
+  },
+  {
+   "en": "Failure F-03",
+   "mr": "Apayash F-03",
+   "es": "Fallo F-03",
+   "fr": "Défaillance F-03",
+   "it": "Guasto F-03",
+   "nl": "Fout F-03",
+   "ja": "障害 F-03"
+  },
+  {
+   "en": "Signed, Verified, and Wrong",
+   "mr": "Sahi keleli, padtalleli, ani chukichi",
+   "es": "Firmado, verificado y erróneo",
+   "fr": "Signé, vérifié, et faux",
+   "it": "Firmato, verificato e sbagliato",
+   "nl": "Ondertekend, geverifieerd en fout",
+   "ja": "署名され、検証され、そして誤っていた"
+  },
+  {
+   "en": "Count the characters of every hash field in two signed statements, then derive the successor hash from the published key: both signatures verify, and one statement is wrong.",
+   "mr": "Don sahi kelelya vidhanatil pratyek hash field chi akshare moja, mag prasiddha key madhun successor hash kadha: donhi sahya padtalnit kharya thartat, ani eka vidhan chukiche aahe.",
+   "es": "Cuenta los caracteres de cada campo de hash en dos declaraciones firmadas y luego deriva el hash sucesor a partir de la clave publicada: ambas firmas se verifican, y una declaración es errónea.",
+   "fr": "Comptez les caractères de chaque champ de hash dans deux déclarations signées, puis dérivez le hash successeur à partir de la clé publiée : les deux signatures se vérifient, et une déclaration est fausse.",
+   "it": "Conta i caratteri di ogni campo hash in due dichiarazioni firmate, poi deriva l'hash successore dalla chiave pubblicata: entrambe le firme si verificano, e una dichiarazione è sbagliata.",
+   "nl": "Tel de tekens van elk hashveld in twee ondertekende verklaringen en leid daarna de opvolgerhash af uit de gepubliceerde sleutel: beide handtekeningen kloppen, en één verklaring is fout.",
+   "ja": "二つの署名付き声明のすべてのハッシュフィールドの文字数を数え、次に公開鍵から後継ハッシュを導き出してください。どちらの署名も検証に通り、一方の声明は誤っています。"
+  },
+  {
+   "en": "Failure F-04",
+   "mr": "Apayash F-04",
+   "es": "Fallo F-04",
+   "fr": "Défaillance F-04",
+   "it": "Guasto F-04",
+   "nl": "Fout F-04",
+   "ja": "障害 F-04"
+  },
+  {
+   "en": "Two Children of One Entry",
+   "mr": "Eka entry chi don mule",
+   "es": "Dos hijas de una misma entrada",
+   "fr": "Deux enfants d'une même entrée",
+   "it": "Due figlie di una sola voce",
+   "nl": "Twee kinderen van één invoer",
+   "ja": "一つのエントリの二つの子"
+  },
+  {
+   "en": "Follow each entry's link to its parent and look for a parent with two children: that is a fork, both branches are named, and a jump in the stored index alone is not one.",
+   "mr": "Pratyek entry chi link tichya parent paryant follow kara ani don mule asnara parent shodha: to fork aahe, donhi branches chi nave sangaychi, ani fakt stored index madhil udi mhanje fork nahi.",
+   "es": "Sigue el enlace de cada entrada hasta su madre y busca una madre con dos hijas: eso es una bifurcación, se nombran ambas ramas, y un salto en el índice almacenado, por sí solo, no lo es.",
+   "fr": "Suivez le lien de chaque entrée jusqu'à son parent et cherchez un parent qui a deux enfants : c'est une bifurcation, les deux branches sont nommées, et un saut dans l'index enregistré, à lui seul, n'en est pas une.",
+   "it": "Segui il collegamento di ogni voce fino al suo genitore e cerca un genitore con due figli: quella è una biforcazione, entrambi i rami si nominano, e un salto nell'indice registrato, da solo, non lo è.",
+   "nl": "Volg de koppeling van elke invoer naar haar ouder en zoek een ouder met twee kinderen: dat is een vertakking, beide takken worden genoemd, en een sprong in de opgeslagen index alleen is er geen.",
+   "ja": "各エントリのリンクを親までたどり、子が二つある親を探してください。それが分岐であり、両方の枝を名指しします。保存されたインデックスの飛びだけでは、分岐ではありません。"
+  },
+  {
+   "en": "Failure F-05",
+   "mr": "Apayash F-05",
+   "es": "Fallo F-05",
+   "fr": "Défaillance F-05",
+   "it": "Guasto F-05",
+   "nl": "Fout F-05",
+   "ja": "障害 F-05"
+  },
+  {
+   "en": "Submitted Is Not Settled",
+   "mr": "Submitted mhanje Settled navhe",
+   "es": "Enviado no es liquidado",
+   "fr": "Soumis n'est pas réglé",
+   "it": "Inviato non è regolato",
+   "nl": "Ingediend is niet afgewikkeld",
+   "ja": "送信済みは決済済みではない"
+  },
+  {
+   "en": "Compute the age of each SUBMITTED record at the census moment and name it in flight or stuck: every entry is accurate, and the failure is the entry that was never written.",
+   "mr": "Ganana kshanala pratyek SUBMITTED record che vay moja ani tyala pravasat kinva adaklela mhana: pratyek entry achuk aahe, ani apayash mhanje kadhich na lihileli entry.",
+   "es": "Calcula la antigüedad de cada registro SUBMITTED en el momento del censo y nómbralo en tránsito o atascado: cada entrada es exacta, y el fallo es la entrada que nunca se escribió.",
+   "fr": "Calculez l'âge de chaque enregistrement SUBMITTED au moment du recensement et nommez-le en transit ou bloqué : chaque entrée est exacte, et la défaillance est l'entrée qui n'a jamais été écrite.",
+   "it": "Calcola l'età di ogni registro SUBMITTED al momento del censimento e nominalo in transito o bloccato: ogni voce è esatta, e il guasto è la voce che non è mai stata scritta.",
+   "nl": "Bereken de leeftijd van elk SUBMITTED-record op het telmoment en noem het onderweg of vastgelopen: elke invoer is juist, en de fout is de invoer die nooit geschreven werd.",
+   "ja": "集計時点での各SUBMITTED記録の経過時間を計算し、進行中か行き詰まりかを判定してください。どのエントリも正確であり、障害は、書かれることのなかったエントリです。"
   },
   {
    "en": "Failure F-28",
