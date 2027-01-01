@@ -5,7 +5,7 @@
       "state": "Source already stands in this repository on main at steglearn/worker/steglearn-worker.js (141,828 bytes), carried by the StegLearn offload (discharged 2026-12-27). Nothing owed for this script."
     }
   ],
-  "carried_by": "Muse lane, VM-IMMUNITY-ROUND-03 (legs 2-4), 2026-12-31",
+  "carried_by": "Muse lane, VM-IMMUNITY-ROUND-03 (legs 2-4), 2026-12-31; receipt-chain leg 2027-01-01",
   "crossing_door_build_tree": {
     "note": "The build tree of the crossing-door Worker set (the chain-exports family: /crossing, /noncrossing, /chain, /skap-release routes). The DEPLOYED chain-exports script is an earlier assembled generation; its assembled text is not a workspace file \u2014 the parts below are its build tree, and worker-merged-deployment.js is the later, UNDEPLOYED rebuild assembled from them. Generations are carried as distinct, labeled sets, never merged silently.",
     "parts": [
@@ -113,10 +113,17 @@
       }
     ],
     "undeployed_rebuild": {
+      "carriage_form": "Diathesis receipt chain (segment payloads + hash-chained receipts + terminal anchor)",
+      "carried_path": "workers/crossing-door/worker-merged-deployment/",
       "file": "worker-merged-deployment.js",
+      "receipts_path": "workers/crossing-door/worker-merged-deployment/receipts.jsonl",
+      "reconstructor_path": "workers/crossing-door/worker-merged-deployment/reconstruct.py",
+      "segment_count": 9,
+      "segment_size_max": 16384,
       "sha256": "8e57f77729c8b2ede6f5cf8ab7de0c6be0b7b8a00ca5e8afa95cabc9b391c25b",
       "size": 144305,
-      "state": "NOT CARRIED \u2014 144,305 bytes exceeds the connector contents route's per-call payload limit (~100 KB argv bound, verified 2026-12-05). Carriage predicate: a git-native route, or the deployment-mechanism build of FU-000018. Identified here by size and hash so the record of it does not depend on this workspace.",
+      "state": "CARRIED 2027-01-01 as a Diathesis receipt chain \u2014 the size predicate in the v02/v03 state was a property of the single-call carriage route, not of the content. The file stands under workers/crossing-door/worker-merged-deployment/ as 11 receipts (genesis + 9 segment receipts + terminal anchor) over 9 segment payloads of at most 16,384 bytes each. Reconstruction is the fold of the segments in seq order, verified against the genesis receipt's source_sha256 (the sha256 recorded in this entry); at filing the fold was performed from the carried pack alone and landed byte-identical. Nothing in this carriage deploys or changes any route.",
+      "terminal_anchor": "df4e6e3a36b673c9aac40602c2cfa83b989eb53a613e290c73751ceaa7587d49",
       "workspace_source": "~/workspace/crossing-door/worker-form/worker-merged-deployment.js"
     }
   },
@@ -175,5 +182,5 @@
       "size": 5373
     }
   ],
-  "version": "03"
+  "version": "04"
 }
