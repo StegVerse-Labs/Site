@@ -1,0 +1,1 @@
+{"name":"work-product-leg","private":true,"scripts":{"check":"node --check src/index.js && node --check src/core.js && node --check src/store.js","test":"node test.mjs"},"type":"module","version":"0.1.0"}
