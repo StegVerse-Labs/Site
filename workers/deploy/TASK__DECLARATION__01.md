@@ -24,16 +24,19 @@ account:
   verify by readback hash. Deploys run only from `main`: the carriage branch
   merges first, so what deploys is what the record holds.
 
-## Inputs
+## Inputs — CORRECTED 2026-12-31 (the principal's TV/TVC correction)
 
-- `CLOUDFLARE_API_TOKEN` — a token with Workers Scripts read/edit on the
-  account, held wherever the runner keeps secrets (an Actions secret, a lane
-  vault). Never in the repo.
-- `CLOUDFLARE_ACCOUNT_ID` — the account id.
-
-Provisioning those two values is this task's one standing predicate. Until
-they are provisioned, `plan` runs token-free and prints the repo state of
-every script in the map.
+The credential for these acts is never provisioned to a runner and never
+stands as a secret anywhere. Credential authority is TV/TVC only
+(StegVerse-Labs/TV production-authority notice, 2026-08-26): TV hands
+bounded material to TVC, TVC injects the ephemeral secret/workflow material
+at act time, and the act runs inside that boundary. `CLOUDFLARE_API_TOKEN`
+and `CLOUDFLARE_ACCOUNT_ID` reach `deploy_worker.py` only as ephemeral
+environment material injected for the single act, and are gone with it.
+The acts themselves are filed as StegVerse-Labs/TVC issue #583; this
+declaration's earlier standing-secret form is withdrawn. Until an act runs
+under that form, `plan` runs token-free and prints the repo state of every
+script in the map.
 
 ## Discharge
 
