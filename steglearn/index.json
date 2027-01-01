@@ -2494,6 +2494,33 @@
    "ja": "障害シリーズ：現在の記録に至る道で出会ったあらゆる種類のエラーと障害。各レッスンは、ファイルされた標本そのものから、記録からの検出と存続する修復を教えます。"
   },
   {
+   "en": "Failure F-01",
+   "mr": "Apayash F-01",
+   "es": "Fallo F-01",
+   "fr": "Défaillance F-01",
+   "it": "Guasto F-01",
+   "nl": "Fout F-01",
+   "ja": "障害 F-01"
+  },
+  {
+   "en": "The Cut Nobody Announced",
+   "mr": "Konihi na sangitleli kaat",
+   "es": "El corte que nadie anunció",
+   "fr": "La coupe que personne n'a annoncée",
+   "it": "Il taglio che nessuno ha annunciato",
+   "nl": "De afkapping die niemand meldde",
+   "ja": "誰も告げなかった切り捨て"
+  },
+  {
+   "en": "Compare each anchor label with its twin, character by character, and name the verdict: a label that stops where its twin continues was cut, and a label with no twin cannot be cleared by looking at it.",
+   "mr": "Pratyek anchor label chi tyachya twin shi akshar-akshar tulna kara ani nikal sanga: jo label tyacha twin pudhe chalu astana thambto to kapla gela hota, ani twin nasnara label fakt pahun nirdosh tharavta yet nahi.",
+   "es": "Compara cada etiqueta del ancla con su gemelo, carácter por carácter, y nombra el veredicto: una etiqueta que se detiene donde su gemelo continúa fue cortada, y una etiqueta sin gemelo no puede darse por buena con solo mirarla.",
+   "fr": "Comparez chaque libellé d'ancrage à son jumeau, caractère par caractère, et nommez le verdict : un libellé qui s'arrête là où son jumeau continue a été coupé, et un libellé sans jumeau ne peut pas être mis hors de cause en le regardant.",
+   "it": "Confronta ogni etichetta di ancoraggio con il suo gemello, carattere per carattere, e nomina il verdetto: un'etichetta che si ferma dove il suo gemello continua è stata tagliata, e un'etichetta senza gemello non può essere scagionata solo guardandola.",
+   "nl": "Vergelijk elk ankerlabel met zijn tweeling, teken voor teken, en noem het oordeel: een label dat stopt waar zijn tweeling doorgaat, is afgekapt, en een label zonder tweeling kan niet worden vrijgepleit door ernaar te kijken.",
+   "ja": "各アンカーラベルをその双子と一文字ずつ比べ、判定を述べてください。双子が続くところで止まっているラベルは切り捨てられており、双子のないラベルは見ただけでは問題なしとすることはできません。"
+  },
+  {
    "en": "Failure F-02",
    "mr": "Apayash F-02",
    "es": "Fallo F-02",
@@ -2519,6 +2546,33 @@
    "it": "Applica il controllo di forma a ciascun campo hash dell'esposizione, a mano, e nomina il verdetto per ciascuno: un campo che non ha 64 caratteri esadecimali minuscoli non è un hash, ovunque si trovi.",
    "nl": "Pas de vormcontrole met de hand toe op elk hashveld in het exhibit, en noem het oordeel voor elk: een veld dat geen 64 kleine hex-tekens telt, is geen hash, waar het ook in staat.",
    "ja": "展示の各ハッシュフィールドに形のチェックを手で適用し、それぞれの判定を述べてください。小文字16進数64文字でないフィールドは、それが何の中にあってもハッシュではありません。"
+  },
+  {
+   "en": "Failure F-03",
+   "mr": "Apayash F-03",
+   "es": "Fallo F-03",
+   "fr": "Défaillance F-03",
+   "it": "Guasto F-03",
+   "nl": "Fout F-03",
+   "ja": "障害 F-03"
+  },
+  {
+   "en": "Signed, Verified, and Wrong",
+   "mr": "Sahi keleli, padtalleli, ani chukichi",
+   "es": "Firmado, verificado y erróneo",
+   "fr": "Signé, vérifié, et faux",
+   "it": "Firmato, verificato e sbagliato",
+   "nl": "Ondertekend, geverifieerd en fout",
+   "ja": "署名され、検証され、そして誤っていた"
+  },
+  {
+   "en": "Count the characters of every hash field in two signed statements, then derive the successor hash from the published key: both signatures verify, and one statement is wrong.",
+   "mr": "Don sahi kelelya vidhanatil pratyek hash field chi akshare moja, mag prasiddha key madhun successor hash kadha: donhi sahya padtalnit kharya thartat, ani eka vidhan chukiche aahe.",
+   "es": "Cuenta los caracteres de cada campo de hash en dos declaraciones firmadas y luego deriva el hash sucesor a partir de la clave publicada: ambas firmas se verifican, y una declaración es errónea.",
+   "fr": "Comptez les caractères de chaque champ de hash dans deux déclarations signées, puis dérivez le hash successeur à partir de la clé publiée : les deux signatures se vérifient, et une déclaration est fausse.",
+   "it": "Conta i caratteri di ogni campo hash in due dichiarazioni firmate, poi deriva l'hash successore dalla chiave pubblicata: entrambe le firme si verificano, e una dichiarazione è sbagliata.",
+   "nl": "Tel de tekens van elk hashveld in twee ondertekende verklaringen en leid daarna de opvolgerhash af uit de gepubliceerde sleutel: beide handtekeningen kloppen, en één verklaring is fout.",
+   "ja": "二つの署名付き声明のすべてのハッシュフィールドの文字数を数え、次に公開鍵から後継ハッシュを導き出してください。どちらの署名も検証に通り、一方の声明は誤っています。"
   },
   {
    "en": "Failure F-28",

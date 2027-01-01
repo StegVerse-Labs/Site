@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Cut Nobody Announced — StegLearn</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1a1a1a; --dim: #5a5a5a; --line: #c9c9c9; --bg: #ffffff; --card: #f4f4f2; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ececec; --dim: #a8a8a8; --line: #3d3d3d; --bg: #161616; --card: #202020; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px 48px; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 24px 0 6px; }
+  p { margin: 0 0 14px; }
+  .byline { color: var(--dim); font-size: 16px; margin-bottom: 18px; }
+  .note { color: var(--dim); font-size: 15px; }
+  .exhibit { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; white-space: pre-line; overflow-wrap: anywhere; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>The Cut Nobody Announced</h1>
+  <p class="byline">A StegLearn lesson, from the Failure Series: Detection and Remediation — F-01. The specimens are anchor chain entries 324, 326, 304 and 11 and DCAC entries 30 and 31, on the public record.</p>
+  <p>An anchor entry carries a label: a line of plain text saying what the entry anchors. The digest binds the thing anchored; the label is how a reader learns what that thing is. Until the cure of 23 December 2026, the anchor writer kept only the first 200 characters of every label and discarded the rest. It raised no error, wrote no marker, and receipted nothing. The entry was hashed and chained with the shortened label inside it, so the chain replays to MATCH over the cut text: replay proves that what was written has not changed since, and says nothing about whether what was written is what was meant.</p>
+  <p>The specimen: the close at anchor chain 324 names the field that carries a manifest hash, and its label stops at segment.manifest_sha25 — the cut removed the last digit of the field's own name and the rest of the sentence. Nothing in entry 324 says so. A reader holding that entry alone sees a label, a digest, and a hash that recomputes.</p>
+  <h2>Detection</h2>
+  <p>The detection is a comparison: set what was written beside what was intended. The intended text has to come from somewhere other than the truncated record, and here it comes from a twin. The same act was written to a second chain, the DCAC, by a writer that never truncated. The two entries carry the same digest, which is what makes them twins; where their labels differ, one writer changed the text. Compare them character by character: the first position where the twin continues and the anchor label stops is the cut.</p>
+  <h2>The act</h2>
+  <p>For each item in the exhibit, count the characters of the labels and compare them. Name the verdict: CUT, with the position and the lost text; INTACT; or NO TWIN, when there is nothing to compare against. Then check your verdicts against the printed results.</p>
+  <p class="exhibit">Pair A — anchor chain 324, 200 characters:
+WAVE-2 UNIFIED CLOSE: ethereum rail at its 5-entry head after the per-rail key designation (assessment cure F13); carries the v2 PQ successor manifest for the designated keys as segment.manifest_sha25
+its twin, DCAC 30, 218 characters:
+WAVE-2 UNIFIED CLOSE: ethereum rail at its 5-entry head after the per-rail key designation (assessment cure F13); carries the v2 PQ successor manifest for the designated keys as segment.manifest_sha256; span in entries
+
+Pair B — anchor chain 326, 217 characters:
+WAVE-2 UNIFIED CLOSE: polygon rail at its 5-entry head after the per-rail key designation (assessment cure F13); carries the v2 PQ successor manifest for the designated keys as segment.manifest_sha256; span in entries
+its twin, DCAC 31, 217 characters:
+WAVE-2 UNIFIED CLOSE: polygon rail at its 5-entry head after the per-rail key designation (assessment cure F13); carries the v2 PQ successor manifest for the designated keys as segment.manifest_sha256; span in entries
+
+Label C — anchor chain 304, 200 characters, no twin:
+StegLearn site chain head at entry 266: sixty lessons placed live (Placement 03, 2026-12-19) - the book-matched Companion lessons, the reader-book gap lessons, and anchor lessons A1-A8, on the StegLea
+
+Label D — anchor chain 11, 200 characters, no twin:
+ADDITIVE CORRECTION to seq 9 (CC-A finding, 2026-12-05): seq 9 anchored the null digest, accepted as a route probe before fail-closed input validation stood. Seq 9 stands as filed - the chain is appen
+
+Printed results: A — CUT at character 200: the twin continues with "6; span in entries" (18 characters lost). B — INTACT: 217 characters in both, identical. C — NO TWIN: nothing to compare. The label is 200 characters and ends inside a word; the mapping names its full text as not on the record. D — NO TWIN: nothing to compare. The label is 200 characters and ends inside a word; the mapping does not name it.</p>
+  <p>Labels C and D are the open question of this lesson, and it is stated here, not answered: is there any honest detection of silent truncation from the truncated record alone? The record offers indications. Twenty-nine labels on the anchor chain are exactly 200 characters long, and no other length is as common; labels C and D stop in the middle of a word. Those facts make a cut likely. They do not make it detected: a label may honestly be 200 characters long, and a cut that happened to land at the end of a sentence would leave no sign at all. An indication tells a reader where to look for a second record. It is not a verdict.</p>
+  <h2>Remediation</h2>
+  <p>The remediation stands in three parts. The truncation was removed from the writer: entry 326, written after the cure, carries all 217 characters. The entries already filed were not edited; they stand as written, and their digests and payloads were never affected. And a mapping was published, TRUNCATED__LABELS__MAPPING__01, that gives the full text for the sixteen labels recoverable from their twins and names three, entries 304 to 306, whose full text is not on the record anywhere. Naming what cannot be recovered is part of the remedy: a correction that listed only its successes would be a second silent cut.</p>
+  <h2>Assessment</h2>
+  <p>1. Why does replay return MATCH over a chain whose labels were cut? 2. What makes two entries twins, and why does a twin expose a cut that the entry alone cannot? 3. In the exhibit, give the position of the cut in pair A and the text that was lost. 4. Label D is exactly 200 characters long and stops in the middle of a word. State what that establishes and what it does not. 5. The mapping names three labels it cannot restore. Why is that naming part of the remediation?</p>
+  <h2>What it proves, and what it does not prove</h2>
+  <p>What it proves: a writer can lose text without leaving any trace in the entry, the hash, or the replay, and a second record of the same act, written independently, exposes the loss exactly. What it does not prove: that a label without a twin is whole. Where no second record exists, the comparison cannot be run, and this lesson claims no method that replaces it. The mapping accounts for nineteen labels; entry 11 is not among them, and whether it was cut is a question this page leaves with the record.</p>
+  <p>Learning is open. Validation is the gated act, at the ratified $0.50.</p>
+  <p class="note"><a href="/">Return to the table of contents</a></p>
+</main>
+<script src="/i18n.js?v=5"></script>
+</body>
+</html>
