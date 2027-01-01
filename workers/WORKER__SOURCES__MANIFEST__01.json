@@ -1,25 +1,168 @@
 {
-  "carried_by": "Muse lane, VM-IMMUNITY-ROUND-03 (second leg), 2026-12-31",
+  "carried_by": "Muse lane, VM-IMMUNITY-ROUND-03 (third leg), 2026-12-31",
+  "crossing_door_build_tree": {
+    "note": "The build tree of the crossing-door Worker set (the chain-exports family: /crossing, /noncrossing, /chain, /skap-release routes). The DEPLOYED chain-exports script is an earlier assembled generation; its assembled text is not a workspace file \u2014 the parts below are its build tree, and worker-merged-deployment.js is the later, UNDEPLOYED rebuild assembled from them. Generations are carried as distinct, labeled sets, never merged silently.",
+    "parts": [
+      {
+        "carried_path": "workers/crossing-door/build-merged.js",
+        "file": "build-merged.js",
+        "sha256": "eb34103aa3ca5dba263e8786d9508e0ff6bb2696b4e44534d939c7b3cee4c6f4",
+        "size": 4068
+      },
+      {
+        "carried_path": "workers/crossing-door/canon.js",
+        "file": "canon.js",
+        "sha256": "d62ec9bd8ba710dfdd8785d7c4562481ff77d705db35a12df6446ad7a5841c3a",
+        "size": 2768
+      },
+      {
+        "carried_path": "workers/crossing-door/custody.js",
+        "file": "custody.js",
+        "sha256": "f75cf3ce5e814bcea24c368507e6f9cd9d7c7c733c9f56a4021ab2245215c9c3",
+        "size": 4677
+      },
+      {
+        "carried_path": "workers/crossing-door/evaluate.js",
+        "file": "evaluate.js",
+        "sha256": "5bc825fc13612fdd336899d8dba305435559428cc67458bd4f01b624493acea1",
+        "size": 9979
+      },
+      {
+        "carried_path": "workers/crossing-door/fold.js",
+        "file": "fold.js",
+        "sha256": "a78725c1950721028b28fe9654b1b6c8b127a87dc114f0e51fd10335e9ad79b3",
+        "size": 5708
+      },
+      {
+        "carried_path": "workers/crossing-door/keccak.js",
+        "file": "keccak.js",
+        "sha256": "0a82acb35fde46e8496a4f06a274a10e66200b7aa188599e1b90c57bdbab1e75",
+        "size": 3153
+      },
+      {
+        "carried_path": "workers/crossing-door/noncrossing-surface.js",
+        "file": "noncrossing-surface.js",
+        "sha256": "73b9278a7bf2e96d33c972a6fc0fcd0f227d49d08b0c871bada6ca4ac6a1f2f1",
+        "size": 21039
+      },
+      {
+        "carried_path": "workers/crossing-door/noncrossing.js",
+        "file": "noncrossing.js",
+        "sha256": "b57ad509c87a72503b81fbd98b5107bb0c7308fb545440c99987d0991a8a2a82",
+        "size": 57056
+      },
+      {
+        "carried_path": "workers/crossing-door/rehearse-step2.js",
+        "file": "rehearse-step2.js",
+        "sha256": "c97229915d56baa73244c803c8949ce337e61bc6bad944debf0e33f5d16abe4d",
+        "size": 6856
+      },
+      {
+        "carried_path": "workers/crossing-door/rehearse-step3.js",
+        "file": "rehearse-step3.js",
+        "sha256": "681e1472be0f84784f1d2ded08cb7c6c92c586efa78b2538ec63559d02526b7f",
+        "size": 14690
+      },
+      {
+        "carried_path": "workers/crossing-door/rehearse.js",
+        "file": "rehearse.js",
+        "sha256": "c4f92ec81eea88988bdf9a426a34d261289ce3ce4cf87562cb1e7db5706cd328",
+        "size": 5710
+      },
+      {
+        "carried_path": "workers/crossing-door/reservation.js",
+        "file": "reservation.js",
+        "sha256": "335c4f9c9bc0a95d31c3f1fb39fe7473f83f0f4a8cc915b2b53b6f53c6ca1495",
+        "size": 6122
+      },
+      {
+        "carried_path": "workers/crossing-door/secp256k1.js",
+        "file": "secp256k1.js",
+        "sha256": "638c72a1c70f9d12a473e76e35e4b9bebdf80c5a7c9aade27b62156f402fa8d8",
+        "size": 4033
+      },
+      {
+        "carried_path": "workers/crossing-door/sign.js",
+        "file": "sign.js",
+        "sha256": "80221cc33588d7415bce5b13b27e7b6cd255e6e7c9c255640d4495748fd53c2e",
+        "size": 4097
+      },
+      {
+        "carried_path": "workers/crossing-door/skaprelease.js",
+        "file": "skaprelease.js",
+        "sha256": "15526e3881816886af0392c418d050acc476f42259d6afcaf979e6f6112fcea9",
+        "size": 8065
+      },
+      {
+        "carried_path": "workers/crossing-door/surface.js",
+        "file": "surface.js",
+        "sha256": "215e374c514a21606a9418afd6398fd8c2aa5fef4321c7865ad5be607326c761",
+        "size": 15624
+      },
+      {
+        "carried_path": "workers/crossing-door/worker.js",
+        "file": "worker.js",
+        "sha256": "0940c69c8e1f0c83f76480974744b59f9396596e2162c1b7b76e51fe3cb0d25f",
+        "size": 1337
+      }
+    ],
+    "undeployed_rebuild": {
+      "file": "worker-merged-deployment.js",
+      "sha256": "8e57f77729c8b2ede6f5cf8ab7de0c6be0b7b8a00ca5e8afa95cabc9b391c25b",
+      "size": 144305,
+      "state": "NOT CARRIED \u2014 144,305 bytes exceeds the connector contents route's per-call payload limit (~100 KB argv bound, verified 2026-12-05). Carriage predicate: a git-native route, or the deployment-mechanism build of FU-000018. Identified here by size and hash so the record of it does not depend on this workspace.",
+      "workspace_source": "~/workspace/crossing-door/worker-form/worker-merged-deployment.js"
+    }
+  },
   "document": "WORKER__SOURCES__MANIFEST__01",
-  "purpose": "Carriage of the Cloudflare Worker sources that serve StegVerse names, out of the Muse coordinator workspace and into the Site repository \u2014 VM-IMMUNITY (FU-000018), issue #2006 remainder. Carriage only: deployment state is as recorded per script; nothing in this branch deploys or changes any route.",
+  "not_yet_carried": [
+    {
+      "cloudflare_script_name": "anchor-door",
+      "state": "deployed; workspace source not yet inventoried to a single file"
+    },
+    {
+      "cloudflare_script_name": "site",
+      "state": "deployed; workspace source not yet inventoried to a single file"
+    },
+    {
+      "cloudflare_script_name": "steglearn",
+      "state": "deployed; its corpus already stands in this repository (StegLearn offload, discharged 2026-12-27); the Worker glue source remains workspace-side"
+    },
+    {
+      "cloudflare_script_name": "stegnode-projection",
+      "state": "deployed; workspace source in the StegNode build tree, not yet carried"
+    },
+    {
+      "cloudflare_script_name": "wiksi",
+      "state": "deployed; workspace source not yet inventoried to a single file"
+    },
+    {
+      "cloudflare_script_name": "stegverse-kv-review-v3-8a901fd",
+      "state": "deployed; workspace source not yet inventoried"
+    },
+    {
+      "cloudflare_script_name": "stegverse-purpose-holding-20261122",
+      "state": "deployed; workspace source not yet inventoried"
+    }
+  ],
+  "purpose": "Carriage of the Cloudflare Worker sources that serve StegVerse names, out of the Muse coordinator workspace and into the Site repository \u2014 VM-IMMUNITY (FU-000018), issue #2006 remainder. Carriage only: nothing in this branch deploys or changes any route.",
   "scripts": [
     {
       "carried_path": "workers/anchor-verify.js",
       "cloudflare_script_name": "anchor-verify",
-      "note": "Recomputes the anchor verification from the published chain export at request time; deployed 2026-12-31 (route f23abf0b8afd4e46b7c59df3ccd6b59f).",
-      "routes": "ac.stegverse.org/anchor/verify*",
       "sha256": "2cf9e6c9cc31e007bcd4478f03e2cf870560f80b1f0a8d35c3f3dd74869ab22b",
       "size": 5886,
-      "source_file": "anchor-verify.js"
+      "source_file": "anchor-verify.js",
+      "state": "DEPLOYED 2026-12-31; carried in leg 2 of this round."
     },
     {
       "carried_path": "workers/surface-redirects.js",
       "cloudflare_script_name": "surface-redirects",
-      "note": "Broadcast-surface redirect table (301 reads / 308 other methods); deployed 2026-12-31 under the broadcast-surface rule.",
-      "routes": "8374.stegverse.org/sandbox*, media.stegverse.org/*, reference.stegverse.me/*, 8374.stegverse.ai/*",
       "sha256": "ba105e4f771b6e9c443a3e06f54ceb3591fc74becc4c96908a1aae632d8adee8",
       "size": 3345,
-      "source_file": "surface-redirects.js"
+      "source_file": "surface-redirects.js",
+      "state": "DEPLOYED 2026-12-31; carried in leg 2 of this round."
     }
-  ]
+  ],
+  "version": "02"
 }
