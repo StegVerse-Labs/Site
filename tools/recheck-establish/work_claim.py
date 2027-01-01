@@ -92,6 +92,7 @@ DEFAULT_NEXT_TASK = (
 CORE_PATHS = ["recheck/data/manifest.json",
               "recheck/data/ac-chain.json",
               "recheck/data/dcac-entries.json",
+              "recheck/data/dcac-chain.json",
               "recheck/projection/chain-ac.jsonl",
               "recheck/projection/chain-dcac.jsonl",
               "recheck/projection/ESTABLISHMENT__LOG.jsonl"]

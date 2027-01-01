@@ -48,6 +48,12 @@ DATA = ROOT / 'recheck' / 'data'
 PROJ = ROOT / 'recheck' / 'projection'
 CHAINS = [('Anchor chain', 'chain-ac.jsonl', False),
           ('DCAC', 'chain-dcac.jsonl', True)]
+# Whole-chain documents published beside the parts.
+DOCUMENTS = {'Anchor chain': 'ac-chain.json', 'DCAC': 'dcac-chain.json'}
+# ac-chain.json mirrors the anchor service's export byte for byte, so its
+# replay summary is refreshed at the service, not here. Reported, not refused,
+# until then; remove the name once the export carries a current summary.
+SUMMARY_REFRESH_OWED = {'Anchor chain'}
 
 
 def canon(o):
@@ -147,6 +153,24 @@ def main():
         print("ESTABLISHMENT REFUSED: published state does not descend "
               "from the custody projection")
         return 1
+    for name, fname in DOCUMENTS.items():
+        doc = json.loads((DATA / fname).read_text())
+        pub = published[name]
+        if doc['entries'] != pub:
+            print(f"ESTABLISHMENT REFUSED: {fname} carries "
+                  f"{len(doc['entries'])} entries, the published {name} "
+                  f"{len(pub)}")
+            return 1
+        summary = doc.get('replay', {})
+        stated = (summary.get('entries'), summary.get('terminal_anchor'))
+        if stated != (len(pub), pub[-1]['hash']):
+            refused = name not in SUMMARY_REFRESH_OWED
+            print(f"{'ESTABLISHMENT REFUSED' if refused else 'WARNING'}: "
+                  f"{fname} replay summary states {stated[0]} entries, head "
+                  f"{stated[1]}; the published {name} has {len(pub)}, head "
+                  f"{pub[-1]['hash']}")
+            if refused:
+                return 1
     if write:
         log_path = PROJ / 'ESTABLISHMENT__LOG.jsonl'
         seq = sum(1 for _ in open(log_path)) + 1 if log_path.exists() else 1
