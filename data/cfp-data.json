@@ -2,9 +2,9 @@
   "schema_version": "2.0.0",
   "season": 2027,
   "phase": "PRE_CFP_RANKINGS",
-  "last_updated": "2027-01-01T20:40:13Z",
+  "last_updated": "2027-01-01T20:55:05Z",
   "freshness": {
-    "generated_at": "2027-01-01T20:40:13Z",
+    "generated_at": "2027-01-01T20:55:05Z",
     "current_season_only": true,
     "historical_rankings_carried_forward": false,
     "rankings_state": "NOT_YET_PUBLISHED_OR_NOT_OBSERVED",
@@ -692,7 +692,7 @@
       "away_score": 21,
       "home_record": "",
       "away_record": "",
-      "status": "4TH 00:26",
+      "status": "FINAL",
       "kickoff": "2027-01-01T17:00:00Z",
       "conference": "fbs-independent",
       "note": "Iowa Notre Dame"
@@ -711,19 +711,6 @@
       "note": "BYU Georgia"
     },
     {
-      "id": "6677596",
-      "home": "Wake Forest",
-      "away": "Texas",
-      "home_score": null,
-      "away_score": null,
-      "home_record": "",
-      "away_record": "",
-      "status": "8:00 PM ET",
-      "kickoff": "2027-01-02T01:00:00Z",
-      "conference": "acc",
-      "note": "Texas Wake Forest"
-    },
-    {
       "id": "6679740",
       "home": "Wisconsin",
       "away": "Oklahoma",
@@ -735,6 +722,19 @@
       "kickoff": "2027-01-02T17:00:00Z",
       "conference": "big-ten",
       "note": "Oklahoma Wisconsin"
+    },
+    {
+      "id": "6677596",
+      "home": "Wake Forest",
+      "away": "Texas",
+      "home_score": null,
+      "away_score": null,
+      "home_record": "",
+      "away_record": "",
+      "status": "1:00 PM ET",
+      "kickoff": "2027-01-02T18:00:00Z",
+      "conference": "acc",
+      "note": "Texas Wake Forest"
     },
     {
       "id": "6679741",
@@ -774,6 +774,19 @@
       "kickoff": "2027-01-03T00:30:00Z",
       "conference": "sec",
       "note": "Iowa St. LSU"
+    },
+    {
+      "id": "6677601",
+      "home": "Utah",
+      "away": "Notre Dame",
+      "home_score": null,
+      "away_score": null,
+      "home_record": "",
+      "away_record": "",
+      "status": "7:30 PM ET",
+      "kickoff": "2027-01-16T00:30:00Z",
+      "conference": "big-12",
+      "note": "Notre Dame Utah"
     },
     {
       "id": "6679709",
