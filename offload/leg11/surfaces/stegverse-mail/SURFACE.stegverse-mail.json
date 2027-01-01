@@ -1,0 +1,240 @@
+{
+ "surface": "stegverse-mail",
+ "cluster": "B5",
+ "units": [
+  "stegverse-mail"
+ ],
+ "port": 8805,
+ "workspace_tree": "stegverse-mail",
+ "package": "offload/leg11/surfaces/stegverse-mail",
+ "disposition": "REPO_FORM",
+ "consumer": "Print-and-mail customers: the public order page (upload, price before pay, card/USDC/USDT, receipt pair before settlement). Cloudflare binding of record: CODEX__TASK__CLOUDFLARE__BINDING__01 in the surface tree.",
+ "state_heads": [
+  {
+   "path": "state/.skap_component_token",
+   "kind": "credential_state_excluded",
+   "size": 33
+  },
+  {
+   "path": "state/chain.jsonl",
+   "kind": "chain",
+   "entries": 46,
+   "sha256": "21b234070668a53b40f796b039a7b168f7e483c586e106d791f71185a9897dfa",
+   "last_entry_hash": "3962674ed24ca9498217d10a19248d1600e055e9027e505406edfd0f42ced879"
+  },
+  {
+   "path": "state/idempotency.json",
+   "kind": "state_json",
+   "size": 8824,
+   "sha256": "5c469480a77f59926e4bc96278795fddbec4f503ed8d7e9acd3486b3e9582d36"
+  },
+  {
+   "path": "state/orders/SVM-000001-B956315F.json",
+   "kind": "state_json",
+   "size": 824,
+   "sha256": "87f13cbdfe4ab637d96663f9f47f18562852c270bceeba309587666d31a87ac3"
+  },
+  {
+   "path": "state/orders/SVM-000006-749A0D0F.json",
+   "kind": "state_json",
+   "size": 715,
+   "sha256": "5ff32eda7b76da74a0cf5272e2c153a110b540826e5764186d30c8b1f5e34515"
+  },
+  {
+   "path": "state/orders/SVM-000007-7B61CAC5.json",
+   "kind": "state_json",
+   "size": 792,
+   "sha256": "0147f4b1649fd7d8f1509cc8a2a087702d50716c7423bcebad5eae46f8feab19"
+  },
+  {
+   "path": "state/orders/SVM-000008-81882E53.json",
+   "kind": "state_json",
+   "size": 794,
+   "sha256": "fb814d54215a0275f3711c31464ae9402c1a27414e736eba11b4c663ad8d7db7"
+  },
+  {
+   "path": "state/orders/SVM-000009-1FAFD0F8.json",
+   "kind": "state_json",
+   "size": 792,
+   "sha256": "297229b5ea37f6ac6f1ee2574e5f19831f569e555f2847228046983163990f9c"
+  },
+  {
+   "path": "state/orders/SVM-000010-140204B1.json",
+   "kind": "state_json",
+   "size": 794,
+   "sha256": "502f0ece370890de22be0a30dce974d7c57c67800411a6e2c0fcb9be6dd4eeff"
+  },
+  {
+   "path": "state/orders/SVM-000011-15860097.json",
+   "kind": "state_json",
+   "size": 792,
+   "sha256": "398fe840a5a40ae283b67e3ee81c052d3d316dd2f5175423ccdcb9410d75da39"
+  },
+  {
+   "path": "state/orders/SVM-000012-15CFD299.json",
+   "kind": "state_json",
+   "size": 794,
+   "sha256": "6784b1000f88968f626b3eb7874b404ecda789355fbcb5b2c9089f6c3d734771"
+  },
+  {
+   "path": "state/orders/SVM-000013-681A23A4.json",
+   "kind": "state_json",
+   "size": 792,
+   "sha256": "82c857281d95cb89c03c0e7f0f51c664f266b45c30ab0bc81e405b0714cb2047"
+  },
+  {
+   "path": "state/orders/SVM-000014-2586497E.json",
+   "kind": "state_json",
+   "size": 794,
+   "sha256": "af0a17d0338c0457490851c2de3520791c4c993e799aa1b2759d2620f13cd6a6"
+  },
+  {
+   "path": "state/orders/SVM-000015-7339580E.json",
+   "kind": "state_json",
+   "size": 958,
+   "sha256": "f47e2c9a72b6be92e8ef1e410daefbed44227782ede24836be4be081a7e950da"
+  },
+  {
+   "path": "state/orders/SVM-000016-3CDDD49E.json",
+   "kind": "state_json",
+   "size": 1693,
+   "sha256": "c96d6dce802987f6a6e82b6ac57f3dc2d63b5dc1e93fc5cb1732089199745603"
+  },
+  {
+   "path": "state/orders/SVM-000017-B0123D85.json",
+   "kind": "state_json",
+   "size": 1546,
+   "sha256": "b16cad2955fced584ed68cbdc2adca054dda0c32bd596d19d7d4a594a32ce94d"
+  },
+  {
+   "path": "state/orders/SVM-000018-2E052D49.json",
+   "kind": "state_json",
+   "size": 1548,
+   "sha256": "3911ef0fe68aa4b40507e2e8aed81f6495545c95ca6ef755f9a1448f9411bf33"
+  },
+  {
+   "path": "state/orders/SVM-000019-8EB24595.json",
+   "kind": "state_json",
+   "size": 1767,
+   "sha256": "77eab01ce069aaf5adab900bdc984194fd184d137c91b0b904760769eb492ca6"
+  },
+  {
+   "path": "state/orders/SVM-000020-6FB18226.json",
+   "kind": "state_json",
+   "size": 2005,
+   "sha256": "1495fc2721b8d2e737102af9a9c51c2205ab07d306f8e72b66e9216d53b99a2c"
+  },
+  {
+   "path": "state/orders/SVM-000022-3874F3A8.json",
+   "kind": "state_json",
+   "size": 2023,
+   "sha256": "d04cbb21a8cee35ce2c98fc30a19897d23c14b9dcdb283722b4d335a21049ffc"
+  },
+  {
+   "path": "state/quotes/Q-218384764F9F4AA1.json",
+   "kind": "state_json",
+   "size": 236,
+   "sha256": "af0d009d5e570e9b15b36df3230b5cdeb99ee81ff6530cc3e5546e50cd2f1d78"
+  },
+  {
+   "path": "state/quotes/Q-2A57EFAF152A2F39.json",
+   "kind": "state_json",
+   "size": 233,
+   "sha256": "0155fe8ab9390e64f14f65743bab83c04e0d4273c75f811e94b21775846cdb70"
+  },
+  {
+   "path": "state/quotes/Q-6956B6AC90613982.json",
+   "kind": "state_json",
+   "size": 229,
+   "sha256": "de54df03a027b79775c5f54d64c97a5e6285ce5126abf108f611ed5aed3e2f1b"
+  },
+  {
+   "path": "state/quotes/Q-7756322AB288C38E.json",
+   "kind": "state_json",
+   "size": 236,
+   "sha256": "0e3bec285ef4878d4b13385af7525c6bf4ac41b40925a011658d26a83cceed8a"
+  },
+  {
+   "path": "state/quotes/Q-CEF747E29CB20053.json",
+   "kind": "state_json",
+   "size": 229,
+   "sha256": "4bdc51a291fb3bc1515c2385a98bedc0e100ea4e0fa575913f447dcb89b36097"
+  },
+  {
+   "path": "state/quotes/Q-E49886EE44A8B955.json",
+   "kind": "state_json",
+   "size": 236,
+   "sha256": "2b6a4cc8fe4b73ab7c7f3bb4857673b20a8be17665d9c5a3c60a83b4e9a38276"
+  },
+  {
+   "path": "state/quotes/Q-E9FDDCC6C6A2065A.json",
+   "kind": "state_json",
+   "size": 236,
+   "sha256": "614c12b195665a13fd6039761bb8e66f4a76b3008ad3c28165f40f66b9f56e31"
+  }
+ ],
+ "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop stegverse-mail on this VM, unit files moved aside and masked, port 8805 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: the order page answers from the repo install and a specimen order issues its receipt pair; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for stegverse-mail.",
+ "package_manifest": [
+  {
+   "path": "CODEX__TASK__CLOUDFLARE__BINDING__01.json",
+   "size": 3328,
+   "sha256": "17459cba5cbd5e00851f48023549d59ec34a21fd2a8cd4f3071db5457824ac13"
+  },
+  {
+   "path": "README.md",
+   "size": 6826,
+   "sha256": "c0f506ac9469c6b66c32ddd669373cf02b643de274a6e5fcea17d4ad011b3bec"
+  },
+  {
+   "path": "action_window.py",
+   "size": 7917,
+   "sha256": "3eed70db0cde32293a93bc45de519bf96b9fe16b3c9856e4c3766c332bb3e6c6"
+  },
+  {
+   "path": "chain.py",
+   "size": 4512,
+   "sha256": "fe45c65e13a1337490f60db26870c5020da980e1f371490634d0fb18ca59bffb"
+  },
+  {
+   "path": "fulfill_vendor.py",
+   "size": 12675,
+   "sha256": "b423d87c824f23d3aab4a6ba8972a2f59473b2e9c913373ba1747cdf2a78b8bd"
+  },
+  {
+   "path": "install.sh",
+   "size": 909,
+   "sha256": "ec2ec1326858a4ced830aa06032e634b0c9e264c122ea7bf331542e3557cb95e"
+  },
+  {
+   "path": "ledger_accounting.py",
+   "size": 5907,
+   "sha256": "cb92e5ca1a13398c1f3bc5df0487db3dbf130bda0ae0102a96c6e5949bc6b808"
+  },
+  {
+   "path": "mail_service.py",
+   "size": 85809,
+   "sha256": "7a499d57cd6ca08e0479bef01cf7cfdede6906368677141aec8f25638f7a8943"
+  },
+  {
+   "path": "offer.json",
+   "size": 5478,
+   "sha256": "105a0d9fec72b1a39a444575308f31362ae6d09f4bf7d67cc42d6e277f9bed87"
+  },
+  {
+   "path": "test_action_window.py",
+   "size": 10047,
+   "sha256": "f4bcda10b2d64fce134d2d4353fac3e9aff74aea6c05661a8a12602baec71a71"
+  },
+  {
+   "path": "test_ledger_accounting.py",
+   "size": 9909,
+   "sha256": "0ef17443433485117f2659bf8b7233b6990bf2b6c4bdbc9eeca64fef9940f848"
+  },
+  {
+   "path": "verify_template.py",
+   "size": 1959,
+   "sha256": "64f0471ad4cc9447828682ffb92176caf2af1d119ae40d209a1fd0298bb69e82"
+  }
+ ],
+ "install_contract": "install.sh in this package installs src/ at $LEG11_WORKSPACE/stegverse-mail (default ~/workspace/stegverse-mail) and renders the systemd templates; state is seeded separately from the recorded state_heads."
+}

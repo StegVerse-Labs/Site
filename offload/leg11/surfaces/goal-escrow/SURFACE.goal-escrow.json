@@ -1,0 +1,57 @@
+{
+ "surface": "goal-escrow",
+ "cluster": "B5",
+ "units": [
+  "goal-escrow"
+ ],
+ "port": 8813,
+ "workspace_tree": "goal-escrow",
+ "package": "offload/leg11/surfaces/goal-escrow",
+ "disposition": "REPO_FORM",
+ "consumer": "Funded-goal participants \u2014 lanes, persons, machines with a KV identity (goal_chain, 62 entries: registrations, deposits, claims, verified disbursements).",
+ "state_heads": [
+  {
+   "path": "state/goal_chain.jsonl",
+   "kind": "chain",
+   "entries": 62,
+   "sha256": "695bfe2a32b7935e3aa22b4f1e1de97bea06fc2b79458e98ef02866135f41adc",
+   "last_entry_hash": "2352df8307b7ee17dfca1ca404c097d1eb8ec1f28099f93ea3ec1f115c427484"
+  },
+  {
+   "path": "state/mirror_state.json",
+   "kind": "state_json",
+   "size": 7519,
+   "sha256": "00f9d5c7a871f0e125cbc324a654853b7f8495deccb917fe1a59d034bbd5d6b5"
+  },
+  {
+   "path": "state/state.json",
+   "kind": "state_json",
+   "size": 5752,
+   "sha256": "0aba7467e641a6ceae2a0e7087a69f11a58eb4bd81fff38fd9cfb4cfa1da9afb"
+  }
+ ],
+ "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop goal-escrow on this VM, unit files moved aside and masked, port 8813 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: a participant reads a goal's standing derived from the chain at query time on the repo install (replay MATCH at the recorded head); restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for goal-escrow.",
+ "package_manifest": [
+  {
+   "path": "chain.py",
+   "size": 1484,
+   "sha256": "06af8c815ce745680049f054762737108988fad47ec4bc511189426408322171"
+  },
+  {
+   "path": "goal_escrow.py",
+   "size": 26112,
+   "sha256": "6f426aab014b8441f4208ca83ebbbc90beec660de89f9863907bd2cb56bdd29f"
+  },
+  {
+   "path": "install.sh",
+   "size": 391,
+   "sha256": "711f8dc9b7121748786bc94ae57c68f71b7f23eb56d1a879ce84cf8eedb012a0"
+  },
+  {
+   "path": "test_goal_escrow.py",
+   "size": 7165,
+   "sha256": "4a9adfcbc64365b89bbe863da41ea6aa4c0f3cf02cea9bb97fb1a39cefc80bfe"
+  }
+ ],
+ "install_contract": "install.sh in this package installs src/ at $LEG11_WORKSPACE/goal-escrow (default ~/workspace/goal-escrow) and renders the systemd templates; state is seeded separately from the recorded state_heads."
+}

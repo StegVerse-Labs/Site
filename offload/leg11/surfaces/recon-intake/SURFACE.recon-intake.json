@@ -1,0 +1,45 @@
+{
+ "surface": "recon-intake",
+ "cluster": "B5",
+ "units": [
+  "recon-intake"
+ ],
+ "port": 8810,
+ "workspace_tree": "recon-intake",
+ "package": "offload/leg11/surfaces/recon-intake",
+ "disposition": "REPO_FORM",
+ "consumer": "Documentation-package submitters entering the recon -> legal pipeline (recon_chain, 13 entries; custody in doc-escrow, handoff to legal-briefs).",
+ "state_heads": [
+  {
+   "path": "state/recon_chain.jsonl",
+   "kind": "chain",
+   "entries": 13,
+   "sha256": "fcc878f5e9865376b4fdac00ca8f4f7575f0f58bcb14c12c7b9bc9f7740e387c",
+   "last_entry_hash": "c2f6baad3968b5969988359e7639a1187d93702dab82d789364da4e667413c34"
+  }
+ ],
+ "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop recon-intake on this VM, unit files moved aside and masked, port 8810 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: a specimen package intake receipts and grades from the repo install, custody reference landing in doc-escrow; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for recon-intake.",
+ "package_manifest": [
+  {
+   "path": "chain.py",
+   "size": 1484,
+   "sha256": "06af8c815ce745680049f054762737108988fad47ec4bc511189426408322171"
+  },
+  {
+   "path": "install.sh",
+   "size": 572,
+   "sha256": "21ba0fe60b3aba48a5e9b136e0cb5857e078d0b6fa3656d1fd8350a2a79f8ab4"
+  },
+  {
+   "path": "recon_intake_service.py",
+   "size": 42049,
+   "sha256": "b8454159ac43e0711531e6301667f2160bc359364baefb76654591e870cd0248"
+  },
+  {
+   "path": "test_recon_intake.py",
+   "size": 13421,
+   "sha256": "75a4ba01dcd908d33311431f83ecc7abf4d7ed95679f5ec8ff9d278c111aa8da"
+  }
+ ],
+ "install_contract": "install.sh in this package installs src/ at $LEG11_WORKSPACE/recon-intake (default ~/workspace/recon-intake) and renders the systemd templates; state is seeded separately from the recorded state_heads."
+}

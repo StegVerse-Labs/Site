@@ -1,0 +1,14 @@
+[Unit]
+Description=MyKV product page (announcement + SV-011 paper)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=__LEG11_WORKSPACE__/mykv-launch
+Environment=MYKV_PORT=8824
+ExecStart=/usr/bin/python3 __LEG11_WORKSPACE__/mykv-launch/serve.py
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

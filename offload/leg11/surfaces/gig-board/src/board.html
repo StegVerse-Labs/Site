@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gig Work — StegVerse Build Lanes</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, sans-serif; margin: 0 auto; max-width: 760px; padding: 24px 16px 48px; line-height: 1.5; }
+  h1 { font-size: 1.6rem; margin-bottom: 4px; }
+  .sub { opacity: .75; margin-top: 0; }
+  .counts { display: flex; gap: 8px; flex-wrap: wrap; margin: 16px 0; }
+  .count { border: 1px solid currentColor; border-radius: 999px; padding: 2px 12px; font-size: .9rem; }
+  .gig { border: 1px solid; border-radius: 12px; padding: 16px; margin: 12px 0; }
+  .gig h2 { font-size: 1.1rem; margin: 0 0 4px; }
+  .status { font-weight: 600; }
+  .open { color: #1a7f37; } .claimed { color: #b25e09; } .discharged { opacity: .6; } .gated { color: #6e5494; }
+  .meta { font-size: .92rem; margin: 6px 0; }
+  .meta b { display: inline-block; min-width: 110px; }
+  .empty { opacity: .7; font-style: italic; }
+</style>
+</head>
+<body>
+<h1>Gig Work</h1>
+<p class="sub">Open work from the StegVerse Build Lanes. Anyone may claim a gig:
+do the work, file the discharge the posting names, and the record pays the
+credit. What is open, claimed, and done is read from the record itself.</p>
+<div class="counts" id="counts"></div>
+<div id="gigs"><p class="empty">Reading the board…</p></div>
+<script>
+fetch('/api/gigs').then(r => r.json()).then(v => {
+  document.getElementById('counts').innerHTML =
+    ['OPEN','GATED','CLAIMED','DISCHARGED'].map(s =>
+      `<span class="count">${v.counts[s] || 0} ${s.toLowerCase()}</span>`).join('');
+  const el = document.getElementById('gigs');
+  if (!v.gigs.length) { el.innerHTML = '<p class="empty">No gigs posted yet.</p>'; return; }
+  el.innerHTML = v.gigs.map(g => `
+    <div class="gig">
+      <h2>${g.title}</h2>
+      <div class="status ${g.status.toLowerCase()}">${g.status}${g.claimant ? ' — ' + g.claimant : ''}</div>
+      <p>${g.detail}</p>
+      <p class="meta"><b>Who may claim</b> ${g.eligibility}</p>
+      <p class="meta"><b>Done when</b> ${g.discharge_form}</p>
+      <p class="meta"><b>Compensation</b> ${g.compensation}</p>
+      <p class="meta"><b>Posted by</b> ${g.poster}</p>
+      ${g.gated_on ? `<p class="meta"><b>Releases when</b> ${g.gated_on} completes</p>` : ''}
+      ${g.evidence ? `<p class="meta"><b>Evidence</b> ${g.evidence}</p>` : ''}
+    </div>`).join('');
+}).catch(() => {
+  document.getElementById('gigs').innerHTML = '<p class="empty">The board could not be read.</p>';
+});
+</script>
+</body>
+</html>

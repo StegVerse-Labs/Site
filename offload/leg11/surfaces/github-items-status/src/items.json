@@ -1,0 +1,111 @@
+{
+ "items": [
+  {
+   "last_public_check": {
+    "at": "2026-11-30T18:49:00-06:00",
+    "result": "DISCHARGED on the run-and-pair elements, twice over. Run 15 (id 46544191899, head 3f69599182) completed SUCCESS 2026-12-01T00:19:05Z with the unsigned-archive cure carried into the repo workflow. Run 16 succeeded again in 5m 25s (all steps green, screenshot 2026-11-30 18:49 CST). The SKAP vault chain carries four tvc-warrant release pairs (8 entries) \u2014 runs 12, 14, 15, 16 each drew their key under warrant and the copies were destroyed in-run. Remaining sub-item only: a build visible inside TestFlight (App Store Connect processing after an accepted upload) \u2014 not independently confirmable from this seat.",
+    "source": "Run 15 workflow record + Rigel's run 16 screenshot, 2026-11-30 18:49 CST + vault chain readback (8 tvc-warrant entries)"
+   },
+   "local_evidence": [
+    {
+     "kind": "vault_ref_sealed",
+     "label": "Signing key sealed in the SKAP vault",
+     "ref": "SKAP://ecosystem/apple-asc-api-key"
+    },
+    {
+     "kind": "vault_warrant_pairs",
+     "label": "Warrant release on the vault chain \u2014 a build run reached the door and took its key"
+    }
+   ],
+   "name": "KV Workspace App \u2014 TestFlight build (iOS)",
+   "slug": "testflight-build",
+   "timeframe_seconds": 3600
+  },
+  {
+   "filed": {
+    "at": "2026-11-30T09:40:00-06:00",
+    "record": "Queue item in the Ecosystem KV, Drive 1MG_JKj5Yi-Y4ieqcu4NpNuTzwdXWE66S; registered the same morning."
+   },
+   "last_public_check": null,
+   "local_evidence": [],
+   "name": "KV Workspace App \u2014 Android build",
+   "slug": "android-build",
+   "timeframe_seconds": 86400
+  },
+  {
+   "filed": {
+    "at": "2026-11-30T09:40:00-06:00",
+    "record": "Queue item in the Ecosystem KV, Drive 1ywZU0qpLk2aDiKUDztBgewkfzdyy3euD. A lane claim on the disclosure step + the API-key-bridge package was relayed 2026-11-30 09:44 CST; drafts not yet filed at last report."
+   },
+   "last_public_check": null,
+   "local_evidence": [
+    {
+     "kind": "local_file",
+     "label": "Warrant-door source packet filed to the KV (Drive 15whlRakTjgPApZpC8YC92JxJImCUiKri)",
+     "path": "/home/hatch/workspace/queue-filings/SOURCE__PACKET__WARRANT_DOOR__01.md"
+    }
+   ],
+   "name": "Pre-release provisional packages \u2014 into escrow for determination",
+   "slug": "patent-packages",
+   "timeframe_seconds": 86400
+  },
+  {
+   "last_public_check": {
+    "at": "2026-11-30T13:15:00-06:00",
+    "result": "Generation 353, 149 tasks \u2014 unchanged. Every item filed since (including the three above) is invisible to lanes entering through the registry until it advances.",
+    "source": "Registry file read direct (public raw)"
+   },
+   "local_evidence": [],
+   "name": "Canonical Task Registry \u2014 generation",
+   "slug": "canonical-registry",
+   "timeframe_seconds": 3600
+  },
+  {
+   "slug": "ios-signing-chain",
+   "name": "iOS signing chain \u2014 workflow, vault, and door agree",
+   "timeframe_seconds": 3600,
+   "local_evidence": [
+    {
+     "kind": "workflow_vault_consistency",
+     "label": "The reference the build will request is the reference the vault holds, under the binding the door expects"
+    }
+   ],
+   "last_public_check": null
+  },
+  {
+   "slug": "ios-native-project",
+   "name": "Native app project of record (bundle org.stegverse.kvworkspace)",
+   "timeframe_seconds": 86400,
+   "local_evidence": [
+    {
+     "kind": "local_file",
+     "path": "/home/hatch/workspace/kv-workspace-app/native/project.yml",
+     "label": "Project definition on record (XcodeGen, iOS 16+, automatic signing)"
+    },
+    {
+     "kind": "local_file",
+     "path": "/home/hatch/workspace/kv-workspace-app/native/.github/workflows/testflight.yml",
+     "label": "Build workflow master on record"
+    }
+   ],
+   "last_public_check": null
+  },
+  {
+   "slug": "kv-workspace-app-service",
+   "name": "KV Workspace app service \u2014 the app's backend",
+   "timeframe_seconds": 3600,
+   "local_evidence": [
+    {
+     "kind": "service_health",
+     "url": "http://127.0.0.1:8826/health",
+     "label": "App service health, read locally at query time"
+    }
+   ],
+   "last_public_check": {
+    "at": "2026-11-30T09:28:00-06:00",
+    "result": "Public app page answered 200; service reported 2 KVs with EOS standing.",
+    "source": "Public page + local health, 2026-11-30 morning checks"
+   }
+  }
+ ]
+}

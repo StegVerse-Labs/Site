@@ -1,0 +1,60 @@
+{
+ "surface": "gig-board",
+ "cluster": "B6",
+ "units": [
+  "gig-board"
+ ],
+ "port": 8831,
+ "workspace_tree": "gig-board",
+ "package": "offload/leg11/surfaces/gig-board",
+ "disposition": "REPO_FORM",
+ "consumer": "Gig claimants and the public: the board of claimable gig work, every answer derived from gig_chain at query time (58 entries).",
+ "state_heads": [
+  {
+   "path": "state/gig_chain.jsonl",
+   "kind": "chain",
+   "entries": 58,
+   "sha256": "4471c09f7f2178e6c6fde8d191d92716434c94e461bb2c6aeb7993657184ffa6",
+   "last_entry_hash": "d5e6e41f0b6a618fbf16456b21820e5928c781dc55913f671bf2ac5bcf732a3b"
+  }
+ ],
+ "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop gig-board on this VM, unit files moved aside and masked, port 8831 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: the public board answers from the repo install, derived from the recorded chain head; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for gig-board.",
+ "package_manifest": [
+  {
+   "path": "GIG_BOARD__EXERCISE.py",
+   "size": 4093,
+   "sha256": "07d9a935e5865d9f4b5b46770d91217926efc1bb98d58e17d3299e0c8c41bb07"
+  },
+  {
+   "path": "board.html",
+   "size": 2608,
+   "sha256": "e795e9a097768b35520683b7076ed28b3852c810569e53c3eefec2c6da373020"
+  },
+  {
+   "path": "gig-board.service",
+   "size": 304,
+   "sha256": "8e7f01dbe21dcf568a6b6cad1376b17d2cd36f138b50d031d16ae63d44be6109"
+  },
+  {
+   "path": "gig_board.py",
+   "size": 8872,
+   "sha256": "5f1d15bdd4e93801f1f7d57a9070f6549017ab6d35fca3e198920a5f0d9a79cd"
+  },
+  {
+   "path": "install.sh",
+   "size": 686,
+   "sha256": "70c0e2f564512a588721886e487f303c88da29cfb60af0d1fcd966115e74130a"
+  },
+  {
+   "path": "run.py",
+   "size": 6648,
+   "sha256": "d91cd08aa751d916130cc2e5632582ec5e3cd611f32eca9b1c5ff9ee18f4c6e6"
+  },
+  {
+   "path": "service.json",
+   "size": 1031,
+   "sha256": "a939d9b63921fe99c69443888a25495ea9a12bda656b904872b07c1940c6bb9c"
+  }
+ ],
+ "install_contract": "install.sh in this package installs src/ at $LEG11_WORKSPACE/gig-board (default ~/workspace/gig-board) and renders the systemd templates; state is seeded separately from the recorded state_heads."
+}

@@ -1,0 +1,10 @@
+[Unit]
+Description=Socials Landing -- the public face of SOCIAL-POSTING-001: post cards, next-scheduled card, per-post receipt proofs, all projected from the post-pair record (demand-instantiated)
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 __LEG11_WORKSPACE__/socials-landing/socials_landing.py
+WorkingDirectory=__LEG11_WORKSPACE__/socials-landing
+Environment=HOME=/home/hatch
+Restart=no

@@ -1,0 +1,9 @@
+[Unit]
+Description=Socials Landing demand socket: the standing page on 127.0.0.1:8815. The component itself is NOT resident; an arriving request instantiates socials-landing.service against the record on disk, and the instance dismisses itself when idle.
+
+[Socket]
+ListenStream=127.0.0.1:8815
+Service=socials-landing.service
+
+[Install]
+WantedBy=sockets.target

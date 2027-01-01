@@ -1,0 +1,2388 @@
+{
+ "leg": "OFFLOAD LEG 11 \u2014 B4/B5/B6",
+ "issue": "StegVerse-Labs/Site#1949",
+ "census_predicates": {
+  "B4": "the reference door answers from an install on a lane's own surface; graded honestly \u2014 local-weight inference may remain a participation-install function rather than a Worker function; the predicate is that THIS VM's death does not remove it.",
+  "B5/B6": "each surface serves from its repo/KV form or a participation install, VM down; surfaces with no consumer may instead be retired on the record (a stated disposition, not silent death)."
+ },
+ "dispositions": [
+  {
+   "surface": "stegverse-seat",
+   "cluster": "B4",
+   "units": [
+    "stegverse-seat"
+   ],
+   "port": 8791,
+   "workspace_tree": "stegverse-seat",
+   "package": "offload/leg11/surfaces/stegverse-seat",
+   "disposition": "PARTICIPATION_INSTALL",
+   "consumer": "The lanes. Ecochat and the lane reference door both declare depends_on stegverse-seat in the fleet-restore manifest; the broker (:8791, demand-instantiated over a llama-server backend on :8790) is the seat every SVAI act on this VM is born from.",
+   "state_heads": [],
+   "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop stegverse-seat on this VM, unit files moved aside and masked, port 8791 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: a reference ask completes through the lane-installed broker (GET /health on :8791, backend born on demand); restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for stegverse-seat.",
+   "notes": "Model weights are an install-time asset, not carried (2.06 GB binary): Qwen2.5-Omni-3B-Q4_K_M.gguf from the weights tree recorded in SURFACE.json with size + SHA-256; the installing surface supplies the weights and llama-server (b7950).",
+   "install_assets": [
+    {
+     "path": "stegverse-ai-weights/Qwen2.5-Omni-3B__gguf-q4km/Qwen2.5-Omni-3B-Q4_K_M.gguf",
+     "size": 2104932384,
+     "sha256": "f08c5521bb08f95f679b8978625863f71677e368ccc872e8debad7789794ec95",
+     "note": "model weights; supplied by the installing surface, never carried in the repo"
+    }
+   ]
+  },
+  {
+   "surface": "lane-reference-door",
+   "cluster": "B4",
+   "units": [
+    "lane-reference-door"
+   ],
+   "port": 8832,
+   "workspace_tree": "lane-reference",
+   "package": "offload/leg11/surfaces/lane-reference-door",
+   "disposition": "PARTICIPATION_INSTALL",
+   "consumer": "The Build Lanes, by the owner's 2026-12-11 proposal: lanes offload volume work (summarize, extract, classify, draft) to the local model instead of spending their own model consumption. state/ledger.jsonl carries receipted asks (3 entries at carriage \u2014 light but live use).",
+   "state_heads": [
+    {
+     "path": "state/ledger.jsonl",
+     "kind": "chain",
+     "entries": 3,
+     "sha256": "fd315c3c6ba7c5cd510f234344d270a09c2800a2213567fbbf5cd116f555343e",
+     "last_entry_hash": "283ada04d5db77be9dd71ffc1fa33fe7da16168eb7a9dafdb4d8ce0e03690730"
+    }
+   ],
+   "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop lane-reference-door on this VM, unit files moved aside and masked, port 8832 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: GET /reference/health answers from the lane install and one receipted reference ask lands in its ledger; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for lane-reference-door."
+  },
+  {
+   "surface": "stegverse-ai-loop",
+   "cluster": "B4",
+   "units": [
+    "stegverse-ai-loop"
+   ],
+   "port": null,
+   "workspace_tree": "stegverse-ai-loop",
+   "package": "offload/leg11/surfaces/stegverse-ai-loop",
+   "disposition": "PARTICIPATION_INSTALL",
+   "consumer": "The SVAI seat itself: its working loop (Determination 01 / Amendments 01-03). receipts.jsonl (40,262 entries at carriage) is the HeartBeat source of record the wake clock reads.",
+   "state_heads": [
+    {
+     "path": "receipts.jsonl",
+     "kind": "chain",
+     "entries": 40270,
+     "sha256": "4dbf79a6a428f8eaa494924c5996780357bd083fc3ef4db9dc844cb3943d7f63",
+     "last_entry_hash": "634915dc27ea0b3555b62dacfa2cec3d08117b6519294bd43bedd1b3340798f0"
+    }
+   ],
+   "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop stegverse-ai-loop on this VM, unit files moved aside and masked, port None refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: the loop cycles on the lane surface and its HB ticks append to its own receipts chain; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for stegverse-ai-loop."
+  },
+  {
+   "surface": "svai-hbclock",
+   "cluster": "B4",
+   "units": [
+    "svai-hbclock"
+   ],
+   "port": null,
+   "workspace_tree": "svai-wake",
+   "package": "offload/leg11/surfaces/svai-hbclock",
+   "disposition": "PARTICIPATION_INSTALL",
+   "consumer": "stegverse-ai-loop: the wake clock derives its activation period from the loop's workload vs compute budget, counted in HeartBeats from the loop's receipts.",
+   "state_heads": [
+    {
+     "path": "clock/hb_log.jsonl",
+     "kind": "chain",
+     "entries": 13667,
+     "sha256": "c4a64b93cfacd32772625bfb2ffc0257b2aa3464adaaad1419e5c79107eacf22",
+     "last_entry_hash": ""
+    },
+    {
+     "path": "clock/hb_log.superseded-5s-design.jsonl",
+     "kind": "chain",
+     "entries": 10,
+     "sha256": "4844c14a3d52f9baf30b37716906fa754df5c8a219556995c2a55177a304f508",
+     "last_entry_hash": ""
+    },
+    {
+     "path": "clock/wake_log.jsonl",
+     "kind": "chain",
+     "entries": 1,
+     "sha256": "be6fec2ca92cc8fad9a877cade4283bcf5f3974a24470f48ae29f0d458b86673",
+     "last_entry_hash": ""
+    }
+   ],
+   "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop svai-hbclock on this VM, unit files moved aside and masked, port None refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: the clock reads the lane-installed loop's receipts and schedules wake packets on that surface; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for svai-hbclock.",
+   "notes": "Flagged on the record: a standing clock process sits in tension with the structure principle (heartbeat is an internal clock, observation only). The seat's redesign is the SVAI program's own question; this leg carries the function as it stands so this VM's death does not remove it."
+  },
+  {
+   "surface": "mailhub",
+   "cluster": "B5",
+   "units": [
+    "mailhub"
+   ],
+   "port": 8808,
+   "workspace_tree": "mailhub",
+   "package": "offload/leg11/surfaces/mailhub",
+   "disposition": "REPO_FORM",
+   "consumer": "Lane mail submission: the multi-lane mail door the lanes dispatch through (fleet manifest: depends_on stegverse-mail). State carries submissions (MH-000003 present) over a 6-entry chain.",
+   "state_heads": [
+    {
+     "path": "state/chain.jsonl",
+     "kind": "chain",
+     "entries": 6,
+     "sha256": "e2ad7c3a5cae3cd636b75af4c8c39bcd1e15b1b64b760785b12f96c588e76c42",
+     "last_entry_hash": "4e6c37110693a7e459c47e33ab517711e72bc2f9691da65cb6e9ea65c6a41cd4"
+    },
+    {
+     "path": "state/hub_account.json",
+     "kind": "state_json",
+     "size": 178,
+     "sha256": "069fb019455ef94524e7dfa4123b4686b8a014e8690a3e9873d8bc6e3ae66359"
+    },
+    {
+     "path": "state/submissions/MH-000001-C716B5CA.json",
+     "kind": "state_json",
+     "size": 6361,
+     "sha256": "5f80c3065183727f1a6d915440176dd49f96614336ae09e7c958f7844a213b95"
+    },
+    {
+     "path": "state/submissions/MH-000003-D21EF6CB.json",
+     "kind": "state_json",
+     "size": 1073,
+     "sha256": "949ee9313b5ef81d9ef0f79272c2efd67d8e85e74d6c25f93a6ebf09888d11b7"
+    }
+   ],
+   "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop mailhub on this VM, unit files moved aside and masked, port 8808 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: a lane submits a delivery request (POST /submit) to the repo-installed hub and the offer/dispatch receipts land on its chain; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for mailhub."
+  },
+  {
+   "surface": "stegverse-mail",
+   "cluster": "B5",
+   "units": [
+    "stegverse-mail"
+   ],
+   "port": 8805,
+   "workspace_tree": "stegverse-mail",
+   "package": "offload/leg11/surfaces/stegverse-mail",
+   "disposition": "REPO_FORM",
+   "consumer": "Print-and-mail customers: the public order page (upload, price before pay, card/USDC/USDT, receipt pair before settlement). Cloudflare binding of record: CODEX__TASK__CLOUDFLARE__BINDING__01 in the surface tree.",
+   "state_heads": [
+    {
+     "path": "state/.skap_component_token",
+     "kind": "credential_state_excluded",
+     "size": 33
+    },
+    {
+     "path": "state/chain.jsonl",
+     "kind": "chain",
+     "entries": 46,
+     "sha256": "21b234070668a53b40f796b039a7b168f7e483c586e106d791f71185a9897dfa",
+     "last_entry_hash": "3962674ed24ca9498217d10a19248d1600e055e9027e505406edfd0f42ced879"
+    },
+    {
+     "path": "state/idempotency.json",
+     "kind": "state_json",
+     "size": 8824,
+     "sha256": "5c469480a77f59926e4bc96278795fddbec4f503ed8d7e9acd3486b3e9582d36"
+    },
+    {
+     "path": "state/orders/SVM-000001-B956315F.json",
+     "kind": "state_json",
+     "size": 824,
+     "sha256": "87f13cbdfe4ab637d96663f9f47f18562852c270bceeba309587666d31a87ac3"
+    },
+    {
+     "path": "state/orders/SVM-000006-749A0D0F.json",
+     "kind": "state_json",
+     "size": 715,
+     "sha256": "5ff32eda7b76da74a0cf5272e2c153a110b540826e5764186d30c8b1f5e34515"
+    },
+    {
+     "path": "state/orders/SVM-000007-7B61CAC5.json",
+     "kind": "state_json",
+     "size": 792,
+     "sha256": "0147f4b1649fd7d8f1509cc8a2a087702d50716c7423bcebad5eae46f8feab19"
+    },
+    {
+     "path": "state/orders/SVM-000008-81882E53.json",
+     "kind": "state_json",
+     "size": 794,
+     "sha256": "fb814d54215a0275f3711c31464ae9402c1a27414e736eba11b4c663ad8d7db7"
+    },
+    {
+     "path": "state/orders/SVM-000009-1FAFD0F8.json",
+     "kind": "state_json",
+     "size": 792,
+     "sha256": "297229b5ea37f6ac6f1ee2574e5f19831f569e555f2847228046983163990f9c"
+    },
+    {
+     "path": "state/orders/SVM-000010-140204B1.json",
+     "kind": "state_json",
+     "size": 794,
+     "sha256": "502f0ece370890de22be0a30dce974d7c57c67800411a6e2c0fcb9be6dd4eeff"
+    },
+    {
+     "path": "state/orders/SVM-000011-15860097.json",
+     "kind": "state_json",
+     "size": 792,
+     "sha256": "398fe840a5a40ae283b67e3ee81c052d3d316dd2f5175423ccdcb9410d75da39"
+    },
+    {
+     "path": "state/orders/SVM-000012-15CFD299.json",
+     "kind": "state_json",
+     "size": 794,
+     "sha256": "6784b1000f88968f626b3eb7874b404ecda789355fbcb5b2c9089f6c3d734771"
+    },
+    {
+     "path": "state/orders/SVM-000013-681A23A4.json",
+     "kind": "state_json",
+     "size": 792,
+     "sha256": "82c857281d95cb89c03c0e7f0f51c664f266b45c30ab0bc81e405b0714cb2047"
+    },
+    {
+     "path": "state/orders/SVM-000014-2586497E.json",
+     "kind": "state_json",
+     "size": 794,
+     "sha256": "af0a17d0338c0457490851c2de3520791c4c993e799aa1b2759d2620f13cd6a6"
+    },
+    {
+     "path": "state/orders/SVM-000015-7339580E.json",
+     "kind": "state_json",
+     "size": 958,
+     "sha256": "f47e2c9a72b6be92e8ef1e410daefbed44227782ede24836be4be081a7e950da"
+    },
+    {
+     "path": "state/orders/SVM-000016-3CDDD49E.json",
+     "kind": "state_json",
+     "size": 1693,
+     "sha256": "c96d6dce802987f6a6e82b6ac57f3dc2d63b5dc1e93fc5cb1732089199745603"
+    },
+    {
+     "path": "state/orders/SVM-000017-B0123D85.json",
+     "kind": "state_json",
+     "size": 1546,
+     "sha256": "b16cad2955fced584ed68cbdc2adca054dda0c32bd596d19d7d4a594a32ce94d"
+    },
+    {
+     "path": "state/orders/SVM-000018-2E052D49.json",
+     "kind": "state_json",
+     "size": 1548,
+     "sha256": "3911ef0fe68aa4b40507e2e8aed81f6495545c95ca6ef755f9a1448f9411bf33"
+    },
+    {
+     "path": "state/orders/SVM-000019-8EB24595.json",
+     "kind": "state_json",
+     "size": 1767,
+     "sha256": "77eab01ce069aaf5adab900bdc984194fd184d137c91b0b904760769eb492ca6"
+    },
+    {
+     "path": "state/orders/SVM-000020-6FB18226.json",
+     "kind": "state_json",
+     "size": 2005,
+     "sha256": "1495fc2721b8d2e737102af9a9c51c2205ab07d306f8e72b66e9216d53b99a2c"
+    },
+    {
+     "path": "state/orders/SVM-000022-3874F3A8.json",
+     "kind": "state_json",
+     "size": 2023,
+     "sha256": "d04cbb21a8cee35ce2c98fc30a19897d23c14b9dcdb283722b4d335a21049ffc"
+    },
+    {
+     "path": "state/quotes/Q-218384764F9F4AA1.json",
+     "kind": "state_json",
+     "size": 236,
+     "sha256": "af0d009d5e570e9b15b36df3230b5cdeb99ee81ff6530cc3e5546e50cd2f1d78"
+    },
+    {
+     "path": "state/quotes/Q-2A57EFAF152A2F39.json",
+     "kind": "state_json",
+     "size": 233,
+     "sha256": "0155fe8ab9390e64f14f65743bab83c04e0d4273c75f811e94b21775846cdb70"
+    },
+    {
+     "path": "state/quotes/Q-6956B6AC90613982.json",
+     "kind": "state_json",
+     "size": 229,
+     "sha256": "de54df03a027b79775c5f54d64c97a5e6285ce5126abf108f611ed5aed3e2f1b"
+    },
+    {
+     "path": "state/quotes/Q-7756322AB288C38E.json",
+     "kind": "state_json",
+     "size": 236,
+     "sha256": "0e3bec285ef4878d4b13385af7525c6bf4ac41b40925a011658d26a83cceed8a"
+    },
+    {
+     "path": "state/quotes/Q-CEF747E29CB20053.json",
+     "kind": "state_json",
+     "size": 229,
+     "sha256": "4bdc51a291fb3bc1515c2385a98bedc0e100ea4e0fa575913f447dcb89b36097"
+    },
+    {
+     "path": "state/quotes/Q-E49886EE44A8B955.json",
+     "kind": "state_json",
+     "size": 236,
+     "sha256": "2b6a4cc8fe4b73ab7c7f3bb4857673b20a8be17665d9c5a3c60a83b4e9a38276"
+    },
+    {
+     "path": "state/quotes/Q-E9FDDCC6C6A2065A.json",
+     "kind": "state_json",
+     "size": 236,
+     "sha256": "614c12b195665a13fd6039761bb8e66f4a76b3008ad3c28165f40f66b9f56e31"
+    }
+   ],
+   "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop stegverse-mail on this VM, unit files moved aside and masked, port 8805 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: the order page answers from the repo install and a specimen order issues its receipt pair; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for stegverse-mail."
+  },
+  {
+   "surface": "receipt-mailer",
+   "cluster": "B5",
+   "units": [
+    "receipt-mailer"
+   ],
+   "port": 8811,
+   "workspace_tree": "receipt-mailer",
+   "package": "offload/leg11/surfaces/receipt-mailer",
+   "disposition": "REPO_FORM",
+   "consumer": "Every ecosystem service selling the $1.00 email option: gate-bound address custody for service receipts (this is the B5 receipt-mailer at :8811 identified in Leg 4's findings). notify_chain 3 entries.",
+   "state_heads": [
+    {
+     "path": "state/holds.json",
+     "kind": "state_json",
+     "size": 2,
+     "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    {
+     "path": "state/notify_chain.jsonl",
+     "kind": "chain",
+     "entries": 3,
+     "sha256": "8d337955f4428b5332a45f3bcd4ef1b2d6837111fb1a9484cc954d8f50dd8ceb",
+     "last_entry_hash": "5df9b68f71ecff6b308b3979cbd1af11f671f5fd9ef04f1de7eb26f2bc10f005"
+    },
+    {
+     "path": "state/smtp.json",
+     "kind": "state_json",
+     "size": 185,
+     "sha256": "7341f022aadca6aaf453ca1b555226d2338587c08667f8983a2338f99ccb1eaa"
+    },
+    {
+     "path": "state/token.txt",
+     "kind": "credential_state_excluded",
+     "size": 48
+    }
+   ],
+   "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop receipt-mailer on this VM, unit files moved aside and masked, port 8811 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: a HOLD opens and a receipted notification fires from the repo install; the address destruction entry lands on its chain; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for receipt-mailer."
+  },
+  {
+   "surface": "kv-assistant",
+   "cluster": "B5",
+   "units": [
+    "kv-assistant"
+   ],
+   "port": 8809,
+   "workspace_tree": "kv-assistant",
+   "package": "offload/leg11/surfaces/kv-assistant",
+   "disposition": "REPO_FORM",
+   "consumer": "Members: the receipt + follow-up register for member acts through ecosystem services (kv_assistant_chain, 10 entries). ALSO F01's kv-assistant (:8809): the chamber-side operation is Leg 7's scope (SV-011/knowledge-chamber #4 / PR #5); this leg carries the member-services source, and the :8809 absence window serves both legs \u2014 the coordinator sequences it once.",
+   "state_heads": [
+    {
+     "path": "state/kv_assistant_chain.jsonl",
+     "kind": "chain",
+     "entries": 10,
+     "sha256": "f2fc997e2df32f5fdbdf010ba83a2a95eede6a2db2fc8f472f46b5ccf352ee16",
+     "last_entry_hash": "659c84fe4d1356ab8f0cf92d92e2c140290c12352bb4d280dfb2e7770b8b742e"
+    }
+   ],
+   "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop kv-assistant on this VM, unit files moved aside and masked, port 8809 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: a member act's receipt + follow-up register read completes from the repo install (GET /health + chain replay MATCH); restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for kv-assistant."
+  },
+  {
+   "surface": "recon-intake",
+   "cluster": "B5",
+   "units": [
+    "recon-intake"
+   ],
+   "port": 8810,
+   "workspace_tree": "recon-intake",
+   "package": "offload/leg11/surfaces/recon-intake",
+   "disposition": "REPO_FORM",
+   "consumer": "Documentation-package submitters entering the recon -> legal pipeline (recon_chain, 13 entries; custody in doc-escrow, handoff to legal-briefs).",
+   "state_heads": [
+    {
+     "path": "state/recon_chain.jsonl",
+     "kind": "chain",
+     "entries": 13,
+     "sha256": "fcc878f5e9865376b4fdac00ca8f4f7575f0f58bcb14c12c7b9bc9f7740e387c",
+     "last_entry_hash": "c2f6baad3968b5969988359e7639a1187d93702dab82d789364da4e667413c34"
+    }
+   ],
+   "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop recon-intake on this VM, unit files moved aside and masked, port 8810 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: a specimen package intake receipts and grades from the repo install, custody reference landing in doc-escrow; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for recon-intake."
+  },
+  {
+   "surface": "goal-escrow",
+   "cluster": "B5",
+   "units": [
+    "goal-escrow"
+   ],
+   "port": 8813,
+   "workspace_tree": "goal-escrow",
+   "package": "offload/leg11/surfaces/goal-escrow",
+   "disposition": "REPO_FORM",
+   "consumer": "Funded-goal participants \u2014 lanes, persons, machines with a KV identity (goal_chain, 62 entries: registrations, deposits, claims, verified disbursements).",
+   "state_heads": [
+    {
+     "path": "state/goal_chain.jsonl",
+     "kind": "chain",
+     "entries": 62,
+     "sha256": "695bfe2a32b7935e3aa22b4f1e1de97bea06fc2b79458e98ef02866135f41adc",
+     "last_entry_hash": "2352df8307b7ee17dfca1ca404c097d1eb8ec1f28099f93ea3ec1f115c427484"
+    },
+    {
+     "path": "state/mirror_state.json",
+     "kind": "state_json",
+     "size": 7519,
+     "sha256": "00f9d5c7a871f0e125cbc324a654853b7f8495deccb917fe1a59d034bbd5d6b5"
+    },
+    {
+     "path": "state/state.json",
+     "kind": "state_json",
+     "size": 5752,
+     "sha256": "0aba7467e641a6ceae2a0e7087a69f11a58eb4bd81fff38fd9cfb4cfa1da9afb"
+    }
+   ],
+   "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop goal-escrow on this VM, unit files moved aside and masked, port 8813 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: a participant reads a goal's standing derived from the chain at query time on the repo install (replay MATCH at the recorded head); restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for goal-escrow."
+  },
+  {
+   "surface": "legal-briefs",
+   "cluster": "B5",
+   "units": [
+    "legal-briefs"
+   ],
+   "port": 8806,
+   "workspace_tree": "legal-briefs",
+   "package": "offload/leg11/surfaces/legal-briefs",
+   "disposition": "REPO_FORM",
+   "consumer": "Brief posters and claiming counsel: board accounts stand at ACCT-000014, chain 158 entries \u2014 the most-exercised B5 board.",
+   "state_heads": [
+    {
+     "path": "state/chain.jsonl",
+     "kind": "chain",
+     "entries": 158,
+     "sha256": "dec2093aa001a3b7280ad425271f547c6ef61dc13bca545a3d99012e826963d7",
+     "last_entry_hash": "c72907000e62b956d0b9b0008d39c9d2938a8e2ac17deaafda04c2f31ae2be05"
+    },
+    {
+     "path": "state/remittance_rates.json",
+     "kind": "state_json",
+     "size": 150,
+     "sha256": "872373f6843a92100f287df0b3db3f9fa18a3605e04c9e28db78e8d85ec62457"
+    },
+    {
+     "path": "state/briefs/LB-000005-88B2490F.json",
+     "kind": "state_json",
+     "size": 15583,
+     "sha256": "cc475f76eac518c69e7229114e69fd44b9f9bcd70333e4948800c69689fbecaa"
+    },
+    {
+     "path": "state/briefs/LB-000063-F9B9BF89.json",
+     "kind": "state_json",
+     "size": 5711,
+     "sha256": "0ad32d346490864d402c114cbab6a46ac90b3daab16a7bd7030f506e95b91581"
+    },
+    {
+     "path": "state/briefs/LB-000065-38E67B29.json",
+     "kind": "state_json",
+     "size": 5709,
+     "sha256": "1e3221d0cfb8ae0cfcbad228485885706c1d6a3bba3563c2913d401f4813465f"
+    },
+    {
+     "path": "state/briefs/LB-000067-3CC11600.json",
+     "kind": "state_json",
+     "size": 5695,
+     "sha256": "96d62941d8318d33d83ed9945150e4614a8933f0c666e69f98d72450a98091d5"
+    },
+    {
+     "path": "state/briefs/LB-000069-3425EA06.json",
+     "kind": "state_json",
+     "size": 5694,
+     "sha256": "021214a67ca5d5e52f0d20b647af0851f21d5ce5d8db98b399c6e3fda1790bbd"
+    },
+    {
+     "path": "state/briefs/LB-000071-BA09C060.json",
+     "kind": "state_json",
+     "size": 5656,
+     "sha256": "1889e29540092bdc69d17f55662128b0e17f617d9f007200fd342858f48fa826"
+    },
+    {
+     "path": "state/briefs/LB-000073-5E47055E.json",
+     "kind": "state_json",
+     "size": 5636,
+     "sha256": "063d8fa5e1659d3ad5ab448eb6686de77f314cfefe17e5cd3fa7564de3aac1f0"
+    },
+    {
+     "path": "state/lawyers/TX-SPEC-1.json",
+     "kind": "state_json",
+     "size": 366,
+     "sha256": "0e227e6b66ea175878227833f30efe4c605f7d8b4c8b1d8a5f4532f04da3cb50"
+    },
+    {
+     "path": "state/lawyers/TX-SPEC-2.json",
+     "kind": "state_json",
+     "size": 366,
+     "sha256": "11c7da811e21b2974969c2c3d976b98a347b30e7c27710876fd62c5449243150"
+    },
+    {
+     "path": "state/accounts/ACCT-000001-2086E13D.json",
+     "kind": "state_json",
+     "size": 891,
+     "sha256": "2f80d6bb8eff1c338b476a80e851b5baafb66c20dc2d5fa9ecdf93fe12aca296"
+    },
+    {
+     "path": "state/accounts/ACCT-000013-97436150.json",
+     "kind": "state_json",
+     "size": 293,
+     "sha256": "55543f22f89b37e69ad26bded6e00b3e3003c5675d028edf97ee19986214f4f9"
+    },
+    {
+     "path": "state/accounts/ACCT-000014-679D205F.json",
+     "kind": "state_json",
+     "size": 14029,
+     "sha256": "754ee0b70437b3e297450643e47639cd1373bef686dd09fdcc50bb9fe5439c00"
+    },
+    {
+     "path": "state/accounts/ACCT-000022-E8C46FA5.json",
+     "kind": "state_json",
+     "size": 828,
+     "sha256": "7e8d599aa16dfc185daf672c7eb1feb74b25de3a31e6f7ca40022aeb57348b81"
+    },
+    {
+     "path": "state/escrows/LB-000005-88B2490F.json",
+     "kind": "state_json",
+     "size": 263,
+     "sha256": "30aa2dc479a89ee0ea793920c45039b71019a35c75456b1e3e3294fdb7216951"
+    },
+    {
+     "path": "state/vendors/V-0001.json",
+     "kind": "state_json",
+     "size": 285,
+     "sha256": "741bb8e40b6c86497d02c464b990b3a7a1f5789ec666dc93066db2392b2c6f3e"
+    },
+    {
+     "path": "state/remittances/REMIT-000027-5FFE45EE.json",
+     "kind": "state_json",
+     "size": 1062,
+     "sha256": "983a48179d4af9de676767f74d5fa63682ff6d3928d631cb060b69b0d6eae6a2"
+    }
+   ],
+   "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop legal-briefs on this VM, unit files moved aside and masked, port 8806 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: the board answers from the repo install with accounts/briefs derived from the recorded chain head; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for legal-briefs."
+  },
+  {
+   "surface": "doc-escrow",
+   "cluster": "B5",
+   "units": [
+    "doc-escrow"
+   ],
+   "port": 8807,
+   "workspace_tree": "doc-escrow",
+   "package": "offload/leg11/surfaces/doc-escrow",
+   "disposition": "REPO_FORM",
+   "consumer": "recon-intake and legal-briefs: the escrow-separation custody both pipelines hold document bytes in (chain, 546 entries \u2014 the most-exercised B5 member). Escrowed document bytes are NOT carried in this package; custody state transfers at window time.",
+   "state_heads": [
+    {
+     "path": "state/board_token.txt",
+     "kind": "credential_state_excluded",
+     "size": 64
+    },
+    {
+     "path": "state/chain.jsonl",
+     "kind": "chain",
+     "entries": 546,
+     "sha256": "3807338340f86d0b160cea693927d82023c906066d3b38209a59aeb28ad3a52f",
+     "last_entry_hash": "9775be6400ca4d6e8ba112bfa40e4739195a2e73ea9b308f3804313e2643bf39"
+    },
+    {
+     "path": "state/meta/ESC-0177A0267BB5.json",
+     "kind": "state_json",
+     "size": 306,
+     "sha256": "ba84f81f9844a176cda28129fc3da791b7f4edc96a169e559cb6f600c963768b"
+    },
+    {
+     "path": "state/meta/ESC-01B9243AF906.json",
+     "kind": "state_json",
+     "size": 1200,
+     "sha256": "36b6d741eb7eb49481c6245b60fa94535b2f2a2717db3b18bbdc02f1df05b184"
+    },
+    {
+     "path": "state/meta/ESC-021F8FFAC9F9.json",
+     "kind": "state_json",
+     "size": 276,
+     "sha256": "055f1cf4384261de42944254810c6dd3c6600af4c1163a01cf3a146563f186a1"
+    },
+    {
+     "path": "state/meta/ESC-05EFED15045F.json",
+     "kind": "state_json",
+     "size": 1099,
+     "sha256": "7a00e0fe152841268eea3f7fdbb0194bcd337f12954647cb9b7d34cf79847335"
+    },
+    {
+     "path": "state/meta/ESC-06298432E806-2.json",
+     "kind": "state_json",
+     "size": 279,
+     "sha256": "9f76c8b21c48164600667964a262c11f310098bb21b4dbe807dc05764bab8c4c"
+    },
+    {
+     "path": "state/meta/ESC-06298432E806.json",
+     "kind": "state_json",
+     "size": 283,
+     "sha256": "8dd8507bc398823b170d7cbc72b98e0a45e38110e681afb9e528681b5efeea49"
+    },
+    {
+     "path": "state/meta/ESC-07B4B9E33CCA.json",
+     "kind": "state_json",
+     "size": 1091,
+     "sha256": "b776a922f689645f6c7212edfe4277063b6ca541e9c447f12152302f0dd3a6d3"
+    },
+    {
+     "path": "state/meta/ESC-08A6D22603CE-2.json",
+     "kind": "state_json",
+     "size": 272,
+     "sha256": "7a53b639954dc6835e637ab43dd836112ee2c66eacbe965f6303dce9416036b0"
+    },
+    {
+     "path": "state/meta/ESC-08A6D22603CE.json",
+     "kind": "state_json",
+     "size": 276,
+     "sha256": "e7bdc67ecf46f6ee096c71f4f481f681f06075d5f935ffa8adad418baf9c3516"
+    },
+    {
+     "path": "state/meta/ESC-0D014B386761.json",
+     "kind": "state_json",
+     "size": 1095,
+     "sha256": "27dc90cc296677675e6115dc452613204b388b91a1186980f490ab76a088b79d"
+    },
+    {
+     "path": "state/meta/ESC-0F1A3A2D0474.json",
+     "kind": "state_json",
+     "size": 284,
+     "sha256": "4d1bc439ec005433cd98404a8c47f44000b87c81f6218927887d9131fdb4086a"
+    },
+    {
+     "path": "state/meta/ESC-0F62A89F2B4C.json",
+     "kind": "state_json",
+     "size": 1095,
+     "sha256": "2815e540ce16ddd535445b6a9d407fbcfc94a9afada589af4bc1400d6d2e4880"
+    },
+    {
+     "path": "state/meta/ESC-100BD428525B.json",
+     "kind": "state_json",
+     "size": 1094,
+     "sha256": "36a25bcb13065e378128d443cae01f862efd1eb56d35e05bc42622a7bd635e87"
+    },
+    {
+     "path": "state/meta/ESC-1619C26424C5.json",
+     "kind": "state_json",
+     "size": 288,
+     "sha256": "64adcc773eee0f0b0b185bf747464b87fa4695128a57b762521283396af106ca"
+    },
+    {
+     "path": "state/meta/ESC-1767B68A8901.json",
+     "kind": "state_json",
+     "size": 1088,
+     "sha256": "48d76aa6e5b2900988590700b1fba3478b1c5619de68f11e1fff05adc703f2c3"
+    },
+    {
+     "path": "state/meta/ESC-1820FF66B8E8.json",
+     "kind": "state_json",
+     "size": 288,
+     "sha256": "cb1eb1a560db047d9066c8c815cdcafc998041c556f6feb7725fa2beada24448"
+    },
+    {
+     "path": "state/meta/ESC-18A46F0FB59D.json",
+     "kind": "state_json",
+     "size": 296,
+     "sha256": "cd44fd989148ecbd20f4ab90314ccdb314c1e2bb7b7aa7021a00ae0595fa1e3c"
+    },
+    {
+     "path": "state/meta/ESC-194A9F9156B9.json",
+     "kind": "state_json",
+     "size": 289,
+     "sha256": "b2ef025f02864b10068f0cc6e5a266d3100ac839549074dba011440c52fa58cf"
+    },
+    {
+     "path": "state/meta/ESC-1CA41DA690A0.json",
+     "kind": "state_json",
+     "size": 290,
+     "sha256": "846583dc75f3cc1af2c518cfab9832d60b63ac37f56ded9218d790e4c3164ea4"
+    },
+    {
+     "path": "state/meta/ESC-20BF55ADE26E.json",
+     "kind": "state_json",
+     "size": 428,
+     "sha256": "dfd8d2a5653170b7c7fc5dbb532c97d8429887799cafab3502026322c1efb55d"
+    },
+    {
+     "path": "state/meta/ESC-20FAA21A258B.json",
+     "kind": "state_json",
+     "size": 1091,
+     "sha256": "c9fb03a0b91a290965e3b47db7b08b0dd35ea919544d405c77ea7a8934a3115f"
+    },
+    {
+     "path": "state/meta/ESC-2DE55F6A839A.json",
+     "kind": "state_json",
+     "size": 294,
+     "sha256": "21a5604cdbfaa35f8377320728a671519a02fe26513fe9f072e0f921f89f89e9"
+    },
+    {
+     "path": "state/meta/ESC-3092A5F0DBA0-2.json",
+     "kind": "state_json",
+     "size": 274,
+     "sha256": "af5899b073ebccbded33d0a6d045b29e80857e47faa80dba0c00098718a95ddf"
+    },
+    {
+     "path": "state/meta/ESC-3092A5F0DBA0.json",
+     "kind": "state_json",
+     "size": 270,
+     "sha256": "ac707d35e84a558327e2628c3d847db063c88cdc795fc8c0385846619a1a5b37"
+    },
+    {
+     "path": "state/meta/ESC-36C975124657.json",
+     "kind": "state_json",
+     "size": 291,
+     "sha256": "81ebaa38479854819424911212a73599c1975e5a301504f4aaae5b3515b5c427"
+    },
+    {
+     "path": "state/meta/ESC-381BFDEE0502.json",
+     "kind": "state_json",
+     "size": 1217,
+     "sha256": "e9d2f76ebba6646a3b9b56496421edaf0542470bdb54dccffcd451d389977f21"
+    },
+    {
+     "path": "state/meta/ESC-3C7463B2E69E.json",
+     "kind": "state_json",
+     "size": 289,
+     "sha256": "e9dc51fd14c616a45ef82d0220f965f8abc2b3a5d9d810d6fb1e75b61a75281c"
+    },
+    {
+     "path": "state/meta/ESC-3E807729DB6C.json",
+     "kind": "state_json",
+     "size": 289,
+     "sha256": "03d648ca766655a970dec3afba875f0afc1aa554ff8726dacb6b8432a958cec9"
+    },
+    {
+     "path": "state/meta/ESC-435A6983DE78-2.json",
+     "kind": "state_json",
+     "size": 721,
+     "sha256": "7c4faeff5fb4ba01a6664ad88b8824f0176ab080df42f093e5d3b80249b07389"
+    },
+    {
+     "path": "state/meta/ESC-435A6983DE78.json",
+     "kind": "state_json",
+     "size": 375,
+     "sha256": "7751b83a822ae0f12019f2a1ec52ee32de0293a7f9a7d6bbff813afc0b5edd6e"
+    },
+    {
+     "path": "state/meta/ESC-48468721EC15.json",
+     "kind": "state_json",
+     "size": 289,
+     "sha256": "d97502fb4d32eb2c7c3a11ec14eba75db44302f60e715447836bcf836590db8e"
+    },
+    {
+     "path": "state/meta/ESC-4A14A1A6D49D.json",
+     "kind": "state_json",
+     "size": 289,
+     "sha256": "a8e3060f14bd31678272c354808694df76c1acbe7086619b99d234947c959026"
+    },
+    {
+     "path": "state/meta/ESC-4D190A2664C9.json",
+     "kind": "state_json",
+     "size": 280,
+     "sha256": "c95086a02e28720698c1883ee00bb45106e90538a7a003db3e45012b99369f07"
+    },
+    {
+     "path": "state/meta/ESC-4FB10CF66F16.json",
+     "kind": "state_json",
+     "size": 1187,
+     "sha256": "6c4711c5c96692b2b773ed58e14053e2319269a4318b6663baea01230966a9b6"
+    },
+    {
+     "path": "state/meta/ESC-559D2FB47354.json",
+     "kind": "state_json",
+     "size": 297,
+     "sha256": "ba721c1554e1d5562f8944a5752b0684544e7f2f72d1448c33f6909907b16733"
+    },
+    {
+     "path": "state/meta/ESC-55DF18D06287.json",
+     "kind": "state_json",
+     "size": 279,
+     "sha256": "f0fe9f30f57a71429ffdbb4c0fdab70dd1b2dbbb254f70b253d9016ab3fed9e8"
+    },
+    {
+     "path": "state/meta/ESC-5C4BB12285FD.json",
+     "kind": "state_json",
+     "size": 290,
+     "sha256": "27cd51402314f84c28bc6a16b907cc3b33276dd9d42728500805bad81646450a"
+    },
+    {
+     "path": "state/meta/ESC-5D32BCEEF400-2.json",
+     "kind": "state_json",
+     "size": 794,
+     "sha256": "1a338b293ec0b4b29f8bd3677d0c327129ddc64cf3b34c76eb4975531ff5615f"
+    },
+    {
+     "path": "state/meta/ESC-5D32BCEEF400.json",
+     "kind": "state_json",
+     "size": 719,
+     "sha256": "f1c5074bfd06ed0f8146a473cdddd787134ac318bc4c5d8c6f828dd39485c557"
+    },
+    {
+     "path": "state/meta/ESC-5E0337424465.json",
+     "kind": "state_json",
+     "size": 292,
+     "sha256": "ae8ac49e9fe6abf11473c743e13c1119f4e457979997f9a5b4e4bd2388e81bb8"
+    },
+    {
+     "path": "state/meta/ESC-632D008EF8AD.json",
+     "kind": "state_json",
+     "size": 286,
+     "sha256": "a460958d30d1c9c8997491f4bfe7c38eeaad152fa4eeb05cd18aaceccf5eea66"
+    },
+    {
+     "path": "state/meta/ESC-63EE38D83E33.json",
+     "kind": "state_json",
+     "size": 1089,
+     "sha256": "ae5d2d15473c958b24d59756533c06e18d39d44ae83410c7426ea3b4a56e5eca"
+    },
+    {
+     "path": "state/meta/ESC-6631D8782FCB.json",
+     "kind": "state_json",
+     "size": 300,
+     "sha256": "e885dd54101a5a12d29f943a1c191e7d834bddad494ee862df5928c6353e4dc3"
+    },
+    {
+     "path": "state/meta/ESC-6A79930E5B55.json",
+     "kind": "state_json",
+     "size": 288,
+     "sha256": "fcb607fd9ac1ad04d118a3faddd917d6559cb0cbfd282069d5eca50b589cdd7e"
+    },
+    {
+     "path": "state/meta/ESC-6B5CB8AFEA69.json",
+     "kind": "state_json",
+     "size": 319,
+     "sha256": "a0274de145dcc15ad7c9f53ad071e2806e9f128c2d878218e92608e95b1d2934"
+    },
+    {
+     "path": "state/meta/ESC-6EE944B4CF55.json",
+     "kind": "state_json",
+     "size": 270,
+     "sha256": "789ba65f94e00f597a6f2e879d957fd642b4e135c319c757e7c5d6ce023af926"
+    },
+    {
+     "path": "state/meta/ESC-6F0F717F110F.json",
+     "kind": "state_json",
+     "size": 285,
+     "sha256": "283a1f274a2112754b7c4bb877732f056e56a64fd40096d51a116ea2aea64502"
+    },
+    {
+     "path": "state/meta/ESC-6F32860910CA-2.json",
+     "kind": "state_json",
+     "size": 271,
+     "sha256": "9e779859076d8945b09c74506101fd79c09d386c635ffb7accb93ce5357da807"
+    },
+    {
+     "path": "state/meta/ESC-6F32860910CA.json",
+     "kind": "state_json",
+     "size": 267,
+     "sha256": "65b157619f24b32263209002ac3f4fe6d196675d37a012257dcbc87eccef0690"
+    },
+    {
+     "path": "state/meta/ESC-741593AB7234.json",
+     "kind": "state_json",
+     "size": 286,
+     "sha256": "ed9a5265b5927f9549186aa2b18a86ee846d26357e6df21652a936801a5bdd5e"
+    },
+    {
+     "path": "state/meta/ESC-77A761016178.json",
+     "kind": "state_json",
+     "size": 289,
+     "sha256": "6e0430399c7f226988b2be7c93361ecdf8d60ff952b3fc43adc2b533264cc495"
+    },
+    {
+     "path": "state/meta/ESC-8187135FAEAD-2.json",
+     "kind": "state_json",
+     "size": 275,
+     "sha256": "8e0d09942a0bacbd14dc400e8214337f7a0d4cd2fc0d7294851d2de50d39b711"
+    },
+    {
+     "path": "state/meta/ESC-8187135FAEAD.json",
+     "kind": "state_json",
+     "size": 271,
+     "sha256": "16570baa9c8ea7f170b39a8849617fe711cc74f7598cdb6a41967b4f022ca89c"
+    },
+    {
+     "path": "state/meta/ESC-8579BC23103D.json",
+     "kind": "state_json",
+     "size": 355,
+     "sha256": "1197519e0ffb7b9c748054022bef1aabf6bea4c19653ba3f2fca695158d0aa2a"
+    },
+    {
+     "path": "state/meta/ESC-8BF306068229.json",
+     "kind": "state_json",
+     "size": 533,
+     "sha256": "861e586954764084770e3e6b2b7d111f8f15f253d82fc495a188b8f2621b0fac"
+    },
+    {
+     "path": "state/meta/ESC-8F4F34D3F5A9.json",
+     "kind": "state_json",
+     "size": 777,
+     "sha256": "01a256efedf4a43013ca75364004d23a331e98bab9da61228d94df112cd5fe6b"
+    },
+    {
+     "path": "state/meta/ESC-957A5EEA5C19.json",
+     "kind": "state_json",
+     "size": 283,
+     "sha256": "dbce801bf28b4e4e66644dba00024eaf0b6fc4a0a20a9a9dbc2b3d34671f9317"
+    },
+    {
+     "path": "state/meta/ESC-95A62887DA1C.json",
+     "kind": "state_json",
+     "size": 374,
+     "sha256": "6d32480bde372bf3068be6dafb3644d100efd9ce09f9c60df810f685e800e297"
+    },
+    {
+     "path": "state/meta/ESC-95FA75814DD4.json",
+     "kind": "state_json",
+     "size": 282,
+     "sha256": "77703d8e6a1386ad1a4f36171de17ebd55152a7f5e7638eae262b7fb74ef5a7f"
+    },
+    {
+     "path": "state/meta/ESC-A24CF280242E.json",
+     "kind": "state_json",
+     "size": 340,
+     "sha256": "2586ffb120193378daf73a90ae8c64e25d85f179dd6e5ce2f183a87712c73108"
+    },
+    {
+     "path": "state/meta/ESC-A7CD62B5948D-2.json",
+     "kind": "state_json",
+     "size": 265,
+     "sha256": "efd1dbd081bc28d06aaa0f81c14c194eb16bb2292e768c061f1ef10c07305620"
+    },
+    {
+     "path": "state/meta/ESC-A7CD62B5948D.json",
+     "kind": "state_json",
+     "size": 269,
+     "sha256": "76566d1f52ef8d73f6a1d698c0db4475842599b50d9ac18a894305005d352088"
+    },
+    {
+     "path": "state/meta/ESC-A7F607F2EB9C.json",
+     "kind": "state_json",
+     "size": 285,
+     "sha256": "99cebc9727fc1b1e80734cd6334eb7c0c23b07b15304dc7226abedc912b4d091"
+    },
+    {
+     "path": "state/meta/ESC-AFAB10BEDB64.json",
+     "kind": "state_json",
+     "size": 291,
+     "sha256": "b6f784674d51a0d9465632c88f0316d4b3f529dd2b6725844d53d0449cc45603"
+    },
+    {
+     "path": "state/meta/ESC-B0157895C31E.json",
+     "kind": "state_json",
+     "size": 311,
+     "sha256": "a912f4b817c4546b52bf93687e668e46e692ec442e17265f197bb3180ef0b6a1"
+    },
+    {
+     "path": "state/meta/ESC-B0BED68BBDE5.json",
+     "kind": "state_json",
+     "size": 294,
+     "sha256": "bf6eb1d33a1dc0e5f7ab0b3220fc218bf469a6967724d988bdc25daa779ff6f2"
+    },
+    {
+     "path": "state/meta/ESC-BB2196423BD6.json",
+     "kind": "state_json",
+     "size": 295,
+     "sha256": "4e8745801d7b72bb5746d2914834b561f16eb01bbbfbbce6aab06c4b7cba99f5"
+    },
+    {
+     "path": "state/meta/ESC-C27F13B1EFA0.json",
+     "kind": "state_json",
+     "size": 1101,
+     "sha256": "b59c3be6940e4dcab5ba8f748c8693d8fe9b8291aea1004102b506683728c9f4"
+    },
+    {
+     "path": "state/meta/ESC-C4673A9E25FB.json",
+     "kind": "state_json",
+     "size": 300,
+     "sha256": "12c3fbb0ffb651aafa5405e8f3b29d053a57ce3c14b0d3b313260c9852b17ff6"
+    },
+    {
+     "path": "state/meta/ESC-D053FA3CD261.json",
+     "kind": "state_json",
+     "size": 297,
+     "sha256": "fcd2e3f1aca0ebbf9159cfce7d7a04e4d821a96ae8b901b1be517dd9ffbbd4a3"
+    },
+    {
+     "path": "state/meta/ESC-D393D940AA14.json",
+     "kind": "state_json",
+     "size": 289,
+     "sha256": "12e2dd86b9409971656ef216d864b43c5313a662396f144c7bd90756d1b10752"
+    },
+    {
+     "path": "state/meta/ESC-D4F02EAAFD1A-2.json",
+     "kind": "state_json",
+     "size": 277,
+     "sha256": "5b4d8b8ca282e8dd5b962f0ac9e89dd32afd6b277f7a088a135dc61ebc6b1b01"
+    },
+    {
+     "path": "state/meta/ESC-D4F02EAAFD1A.json",
+     "kind": "state_json",
+     "size": 273,
+     "sha256": "f728a7005c9090a1589ea1baa5e22773adc6802e433728195440f988679167b8"
+    },
+    {
+     "path": "state/meta/ESC-D962926A4BD1.json",
+     "kind": "state_json",
+     "size": 375,
+     "sha256": "5fa457a61eb5ccb52b53d49a5806555711a18215918cce9f3cdc5ac41534ff6a"
+    },
+    {
+     "path": "state/meta/ESC-DD4C8B1D7FC1.json",
+     "kind": "state_json",
+     "size": 1189,
+     "sha256": "62e84278efda4a5eccdaa0a221626be8efb62d0d370e84b9dfe2d9e946459860"
+    },
+    {
+     "path": "state/meta/ESC-DEB2B95EE94C.json",
+     "kind": "state_json",
+     "size": 1096,
+     "sha256": "9b1332bb930e95956a9a9a848ea397cd61615715e591bcb1399b0d9a779b71cc"
+    },
+    {
+     "path": "state/meta/ESC-E548454DDD10.json",
+     "kind": "state_json",
+     "size": 1095,
+     "sha256": "5732105be595e0d1327efb66fd4c0406fd55e600070a4f677bb6e9d7c7b68ebb"
+    },
+    {
+     "path": "state/meta/ESC-EB3E870A1E21.json",
+     "kind": "state_json",
+     "size": 296,
+     "sha256": "f45e5edce760ff74320ff6b62d0efe9969e695e872ded31694aa43463c165f6a"
+    },
+    {
+     "path": "state/meta/ESC-F503A39335CC.json",
+     "kind": "state_json",
+     "size": 284,
+     "sha256": "42b25e39fb85f02e77ddba88a318289ca0b07ed128a5b8eea734d2f40591a09b"
+    },
+    {
+     "path": "state/meta/ESC-F8FD3085FDC8.json",
+     "kind": "state_json",
+     "size": 291,
+     "sha256": "f3e558e14834d47f778e80333a02bb2b7b697a203359739bcaddcfe737124a4d"
+    },
+    {
+     "path": "state/meta/ESC-FA6A52EA8382.json",
+     "kind": "state_json",
+     "size": 1088,
+     "sha256": "03f6253127a65921f9274a7efedd4abc19ed20648df95cc971de8b467b18558e"
+    },
+    {
+     "path": "state/meta/ESC-FABC0531A189.json",
+     "kind": "state_json",
+     "size": 298,
+     "sha256": "21d774bc1ba42df2bbd08e8babea5f27633d3643406984734058f2f80092af7f"
+    }
+   ],
+   "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop doc-escrow on this VM, unit files moved aside and masked, port 8807 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: a deposit/read-under-grant round trip completes on the repo install against window-transferred custody state; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for doc-escrow.",
+   "notes": "Escrowed document bytes are custody state, never source: not carried. The window transfers custody state from the recorded head."
+  },
+  {
+   "surface": "facilitator-client",
+   "cluster": "B5",
+   "units": [
+    "facilitator-client"
+   ],
+   "port": null,
+   "workspace_tree": "facilitator-client",
+   "package": "offload/leg11/surfaces/facilitator-client",
+   "disposition": "REPO_FORM",
+   "consumer": "The x402-gated surfaces: the governed route to Coinbase's CDP x402 facilitator (verify/settle) that suite-intake's order route rides (facil_chain, 42 entries). Holds no credential \u2014 the CDP key is released from SKAP at the moment of each call.",
+   "state_heads": [
+    {
+     "path": "state/facil_chain.jsonl",
+     "kind": "chain",
+     "entries": 42,
+     "sha256": "ac86b7fde53d04c0d39b3fd43b00a37840652a03c86b303634553c03effb3528",
+     "last_entry_hash": "8fbf324e09a964efc47839e1f6c942be2315555de34f1d802dec31f3561ce016"
+    },
+    {
+     "path": "state/skap_component_token.txt",
+     "kind": "credential_state_excluded",
+     "size": 33
+    }
+   ],
+   "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop facilitator-client on this VM, unit files moved aside and masked, port None refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: a /supported + /verify round trip completes from the repo install under per-act SKAP release, receipts landing on its chain; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for facilitator-client."
+  },
+  {
+   "surface": "gig-board",
+   "cluster": "B6",
+   "units": [
+    "gig-board"
+   ],
+   "port": 8831,
+   "workspace_tree": "gig-board",
+   "package": "offload/leg11/surfaces/gig-board",
+   "disposition": "REPO_FORM",
+   "consumer": "Gig claimants and the public: the board of claimable gig work, every answer derived from gig_chain at query time (58 entries).",
+   "state_heads": [
+    {
+     "path": "state/gig_chain.jsonl",
+     "kind": "chain",
+     "entries": 58,
+     "sha256": "4471c09f7f2178e6c6fde8d191d92716434c94e461bb2c6aeb7993657184ffa6",
+     "last_entry_hash": "d5e6e41f0b6a618fbf16456b21820e5928c781dc55913f671bf2ac5bcf732a3b"
+    }
+   ],
+   "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop gig-board on this VM, unit files moved aside and masked, port 8831 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: the public board answers from the repo install, derived from the recorded chain head; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for gig-board."
+  },
+  {
+   "surface": "github-items-status",
+   "cluster": "B6",
+   "units": [
+    "github-items-status"
+   ],
+   "port": 8830,
+   "workspace_tree": "github-items-status",
+   "package": "offload/leg11/surfaces/github-items-status",
+   "disposition": "RETIRED_ON_RECORD",
+   "consumer": "NONE on the record. No unit declares a dependency on it, it serves no public face, and its function \u2014 the standing of GitHub-side work \u2014 is derivable at query time from the GitHub record itself through the connector, the route this very build used for every read. Source is archived in this package WITHOUT an installer; the on-VM unit stop and its fleet-restore manifest retirement are coordinator window-eve acts (the F10 lesson: a disposition not written into the restore manifest is not a disposition).",
+   "state_heads": [],
+   "absence_window_needs": "Retirement graded on this record; coordinator writes the RETIRED disposition into the fleet-restore manifest and stops the unit at window time (no absence act)."
+  },
+  {
+   "surface": "suite-intake",
+   "cluster": "B6",
+   "units": [
+    "suite-intake"
+   ],
+   "port": 8816,
+   "workspace_tree": "suite-intake",
+   "package": "offload/leg11/surfaces/suite-intake",
+   "disposition": "REPO_FORM",
+   "consumer": "Buyers at the stegverse.com offers surface (stegverse.com answered 200 at build): the x402-gated Operational Suite order route (PRICE SCHEDULE 01). Depends on the 8374 crossing family \u2014 discharged at whole-function grade by Legs 2 and 5.",
+   "state_heads": [],
+   "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop suite-intake on this VM, unit files moved aside and masked, port 8816 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: GET /offer answers from the repo install and the 402 challenge issues on an unpaid order; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for suite-intake."
+  },
+  {
+   "surface": "suites-page",
+   "cluster": "B6",
+   "units": [
+    "suites-page"
+   ],
+   "port": 8804,
+   "workspace_tree": "suites-page",
+   "package": "offload/leg11/surfaces/suites-page",
+   "disposition": "REPO_FORM",
+   "consumer": "The public at suites.stegverse.org (200 verified at build, 11,464 B): the 0R10N15 suite-generation on-ramp (Q-67). Chain 18 entries.",
+   "state_heads": [
+    {
+     "path": "state/chain.jsonl",
+     "kind": "chain",
+     "entries": 18,
+     "sha256": "eb3c21b72e41139dfdc7298447bc89c928dffbeb40613b2ee07477aa24124cce",
+     "last_entry_hash": "f6710a1a04bb8a09d62c49687742c7d88ba6ee037dc7846ba63a0e7571ee3ffa"
+    },
+    {
+     "path": "state/counter.json",
+     "kind": "state_json",
+     "size": 11,
+     "sha256": "cdd64ec77cd0ffd67cfcf4db16413aec0977bccbaede13339da41e9275a0694b"
+    },
+    {
+     "path": "state/registry.json",
+     "kind": "state_json",
+     "size": 7434,
+     "sha256": "97c4e052dfb3fb0b6cc08153892fe4497362a351d0a29cdbc06e5ae6b6bf002c"
+    },
+    {
+     "path": "state/specimen_product_key.json",
+     "kind": "state_json",
+     "size": 457,
+     "sha256": "607a9f751ce32446691571487cee319b1e9d775d3be96f77e82e03dd88c190f4"
+    },
+    {
+     "path": "state/specimen_product_nonces.json",
+     "kind": "state_json",
+     "size": 2100,
+     "sha256": "bcaa033ac34cf37290e55c01889ae3876e6c9a60dd3b5696c5e1d80875c69735"
+    },
+    {
+     "path": "state/intakes/RUN-0001-generation.json",
+     "kind": "state_json",
+     "size": 3840,
+     "sha256": "3c9ffcec02e777c27de88b39754ed395358ed119da71a8679f6091de98618c4e"
+    },
+    {
+     "path": "state/intakes/RUN-0001.json",
+     "kind": "state_json",
+     "size": 3014,
+     "sha256": "0cec22b3655a32191cf2ef32212f32b4cf4d1dad62428f19fc1a00a4a5b7b3df"
+    },
+    {
+     "path": "state/intakes/RUN-0002-generation.json",
+     "kind": "state_json",
+     "size": 3840,
+     "sha256": "883ceb0114f72bf403e02b8c74dde3825aec8875bc70f89fb37b9c85daefa451"
+    },
+    {
+     "path": "state/intakes/RUN-0002.json",
+     "kind": "state_json",
+     "size": 3042,
+     "sha256": "3ac92a01dd54fccf7cf0f2daf406dfa10472a54c5a2c820e72ea586c29e510a9"
+    },
+    {
+     "path": "state/intakes/RUN-0003-generation.json",
+     "kind": "state_json",
+     "size": 3840,
+     "sha256": "4a939793ee250ef21fd74c0c101f239cea965181f11fb80c82ccc076a6e860ba"
+    },
+    {
+     "path": "state/intakes/RUN-0003.json",
+     "kind": "state_json",
+     "size": 3042,
+     "sha256": "eb106df3e71f3303ffdc73aa2150d0aca240597add8c14bbb591f31d11b5b90b"
+    },
+    {
+     "path": "state/intakes/RUN-0004-generation.json",
+     "kind": "state_json",
+     "size": 3840,
+     "sha256": "b163dc6c1bef0452752dfc8195b4796eb6fa6d35cb9278e335e0db10fba594fa"
+    },
+    {
+     "path": "state/intakes/RUN-0004.json",
+     "kind": "state_json",
+     "size": 3042,
+     "sha256": "a0a0fdde177226c1cc43ae535d7ba90c7fcf720805b4f23845bd253338639612"
+    },
+    {
+     "path": "state/intakes/RUN-0005.json",
+     "kind": "state_json",
+     "size": 628,
+     "sha256": "35609e100fd94fc55d2b182cf2071930935ca63b4adfa8365f8f5441c38ac1b1"
+    },
+    {
+     "path": "state/intakes/RUN-0006-generation.json",
+     "kind": "state_json",
+     "size": 3943,
+     "sha256": "b36b9735aca097e0314520adf7be38af1c2f42821ae65fb636a163e148c88be6"
+    },
+    {
+     "path": "state/intakes/RUN-0006.json",
+     "kind": "state_json",
+     "size": 2110,
+     "sha256": "090b98fa73f10d0d20464686d235515c5e3ebea094af8a322906de005c60deaa"
+    },
+    {
+     "path": "state/intakes/RUN-0007-generation.json",
+     "kind": "state_json",
+     "size": 2581,
+     "sha256": "5f26bf04364d1a50f2bb60133f74ec58d3fde7df07c98970d6f154edb33c2f95"
+    },
+    {
+     "path": "state/intakes/RUN-0007.json",
+     "kind": "state_json",
+     "size": 3143,
+     "sha256": "351ceec55835b1bbdf0b976bc6e4463296c6efedf298db59af0417b68fcfdbd0"
+    },
+    {
+     "path": "state/intakes/RUN-0008.json",
+     "kind": "state_json",
+     "size": 4094,
+     "sha256": "f0fde5c511d81ee41f7a1e6d466c65edbadec896b9981c1d55f3e689aaf8dfe8"
+    },
+    {
+     "path": "state/intakes/RUN-0009-generation.json",
+     "kind": "state_json",
+     "size": 14807,
+     "sha256": "7e4b2193cc287fdedd5f95c88af41d320b5bd427612ab8d5370db5dd3d906f23"
+    },
+    {
+     "path": "state/intakes/RUN-0009.json",
+     "kind": "state_json",
+     "size": 9195,
+     "sha256": "994278f6cc5b897f7b2bc075bf9635dcf7ba7cdab90770fb2a42edfa95c36a61"
+    },
+    {
+     "path": "state/runs/RUN-0001.json",
+     "kind": "state_json",
+     "size": 9800,
+     "sha256": "47eb915ca11c2cf45cbfd4f7025354039ad7200ec3b3b01b5ba4be0e236238c9"
+    },
+    {
+     "path": "state/runs/RUN-0002.json",
+     "kind": "state_json",
+     "size": 9816,
+     "sha256": "91086f407df156c1cc22278e2d31a1fefe2f98731a44c33304ae386bd37a9b61"
+    },
+    {
+     "path": "state/runs/RUN-0003.json",
+     "kind": "state_json",
+     "size": 10105,
+     "sha256": "5daa8cf9bc0206e9fb6fc56f229b3fda36a3c9ae70679b42f0ee9357a18cee44"
+    },
+    {
+     "path": "state/runs/RUN-0004.json",
+     "kind": "state_json",
+     "size": 10103,
+     "sha256": "9fd41c831be3b70429de134fadbd495c14c0fb2f2d38d72401fed0117238bbb2"
+    },
+    {
+     "path": "state/runs/RUN-0005.json",
+     "kind": "state_json",
+     "size": 3157,
+     "sha256": "37309672e567f9f029fa41e15fbdfbe4f4d005eaf480759bd94ff4d979add84b"
+    },
+    {
+     "path": "state/runs/RUN-0006.json",
+     "kind": "state_json",
+     "size": 9554,
+     "sha256": "983703b8d9f876be93915fc9d0c64cf784136c445bc8880e55989cfd3a5b1e64"
+    },
+    {
+     "path": "state/runs/RUN-0007.json",
+     "kind": "state_json",
+     "size": 12072,
+     "sha256": "6ce8160a61fd4d1ba419aa63b6816024417406bfd64d8b4845422bcb025fb780"
+    },
+    {
+     "path": "state/runs/RUN-0008.json",
+     "kind": "state_json",
+     "size": 13815,
+     "sha256": "569af4f76e3641ff2b2c849c43dd71cec05e54e0367ddbc27cd863b93fffa374"
+    },
+    {
+     "path": "state/runs/RUN-0009.json",
+     "kind": "state_json",
+     "size": 22175,
+     "sha256": "7d7c85c88d17dc5c47ec2887c9ff6778c16ba5024a1332e5d6b4d0f620a3e5bd"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__01/ANALYSIS__REPORT__01.json",
+     "kind": "state_json",
+     "size": 3690,
+     "sha256": "87d38472fec3789c74be4c3c41318e14b76d481c026fb23f587dfc31ebcd982e"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__01/CONFORMANCE__PROOF__01.json",
+     "kind": "state_json",
+     "size": 1160,
+     "sha256": "8eeaaa20ed787189e08e28b164664d4a2ba5c69db4bf051616ed5cebf46f20da"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__01/CONNECTION__RECORD__01.json",
+     "kind": "state_json",
+     "size": 4617,
+     "sha256": "b1c332c5b5154bdc07d5823c6aeaa86a929a4b93d067696882df25155822de68"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__01/INTAKE__RECORD__01.json",
+     "kind": "state_json",
+     "size": 3840,
+     "sha256": "3c9ffcec02e777c27de88b39754ed395358ed119da71a8679f6091de98618c4e"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__01/PACKAGE__MANIFEST__01.json",
+     "kind": "state_json",
+     "size": 2657,
+     "sha256": "d71a6941c1ed2ac2b05369f401ee4b590e3436f8198dc13c6b91dcd0c7465209"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__02/ANALYSIS__REPORT__01.json",
+     "kind": "state_json",
+     "size": 3690,
+     "sha256": "46a4e2202e2b05d13dc5978b91e1fa5102926824b11b71c65eaf80e9fc61aed7"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__02/CONFORMANCE__PROOF__01.json",
+     "kind": "state_json",
+     "size": 1160,
+     "sha256": "8eeaaa20ed787189e08e28b164664d4a2ba5c69db4bf051616ed5cebf46f20da"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__02/CONNECTION__RECORD__01.json",
+     "kind": "state_json",
+     "size": 4633,
+     "sha256": "fe4c3dec1841e00ad190a4349bafb329e1e172e77910fd6c41b8795ad8c2bf39"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__02/INTAKE__RECORD__01.json",
+     "kind": "state_json",
+     "size": 3840,
+     "sha256": "883ceb0114f72bf403e02b8c74dde3825aec8875bc70f89fb37b9c85daefa451"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__02/PACKAGE__MANIFEST__01.json",
+     "kind": "state_json",
+     "size": 2657,
+     "sha256": "7d37b839f2f1d0420343b53a3fcb39e0c77ca02af497e973869a288887337236"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__03/ANALYSIS__REPORT__01.json",
+     "kind": "state_json",
+     "size": 3690,
+     "sha256": "7553d8d105bc70641e0e475b4bcb06b70465eaf71fe167fb74d6f4f30c769c76"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__03/CONFORMANCE__PROOF__01.json",
+     "kind": "state_json",
+     "size": 1160,
+     "sha256": "8eeaaa20ed787189e08e28b164664d4a2ba5c69db4bf051616ed5cebf46f20da"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__03/CONNECTION__RECORD__01.json",
+     "kind": "state_json",
+     "size": 4922,
+     "sha256": "952e17d793fa2c1b08584a9d8c07288ab534776958423fcdcf28e6352bca8859"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__03/INTAKE__RECORD__01.json",
+     "kind": "state_json",
+     "size": 3840,
+     "sha256": "4a939793ee250ef21fd74c0c101f239cea965181f11fb80c82ccc076a6e860ba"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__03/PACKAGE__MANIFEST__01.json",
+     "kind": "state_json",
+     "size": 2657,
+     "sha256": "1bb8a8ed7857c00157d7510bf2da8b724a4ba42c642f083eaedf9d01564d9d63"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__04/ANALYSIS__REPORT__01.json",
+     "kind": "state_json",
+     "size": 3690,
+     "sha256": "abe64fdf97b6d765b25053a36bcf51097e14fc0eab62d36ab9b095405f6b99e5"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__04/CONFORMANCE__PROOF__01.json",
+     "kind": "state_json",
+     "size": 1160,
+     "sha256": "8eeaaa20ed787189e08e28b164664d4a2ba5c69db4bf051616ed5cebf46f20da"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__04/CONNECTION__RECORD__01.json",
+     "kind": "state_json",
+     "size": 4922,
+     "sha256": "a0619cf5214e408057eed9e77a63061eef7be8d78c7aad0e3aedaf88ca22d223"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__04/INTAKE__RECORD__01.json",
+     "kind": "state_json",
+     "size": 3840,
+     "sha256": "b163dc6c1bef0452752dfc8195b4796eb6fa6d35cb9278e335e0db10fba594fa"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__04/PACKAGE__MANIFEST__01.json",
+     "kind": "state_json",
+     "size": 2657,
+     "sha256": "98abb89f82d33f8266057e06633119cef7eb6d303691fcf9b43dfc495ceec57b"
+    },
+    {
+     "path": "state/suites/SPECIMEN__PROBE_SUITE_31922B__SUITE__GEN__01/ANALYSIS__REPORT__01.json",
+     "kind": "state_json",
+     "size": 3217,
+     "sha256": "e159c40574fd20518c0eafdf0045d15937673bd20964da50e6dfdffb39a82369"
+    },
+    {
+     "path": "state/suites/SPECIMEN__PROBE_SUITE_31922B__SUITE__GEN__01/BORN__CONNECTED__RECORD__01.json",
+     "kind": "state_json",
+     "size": 1594,
+     "sha256": "e52c6bdc1a98048cca7619e5018a7250ef84d25d14a16f4384b083e70f3dbc6c"
+    },
+    {
+     "path": "state/suites/SPECIMEN__PROBE_SUITE_31922B__SUITE__GEN__01/CONFORMANCE__PROOF__01.json",
+     "kind": "state_json",
+     "size": 1166,
+     "sha256": "352d657855b5be51d5c709b3f475d7dbfdeaa55fa4ac55671be216831b806b39"
+    },
+    {
+     "path": "state/suites/SPECIMEN__PROBE_SUITE_31922B__SUITE__GEN__01/INTAKE__RECORD__01.json",
+     "kind": "state_json",
+     "size": 3943,
+     "sha256": "b36b9735aca097e0314520adf7be38af1c2f42821ae65fb636a163e148c88be6"
+    },
+    {
+     "path": "state/suites/SPECIMEN__PROBE_SUITE_31922B__SUITE__GEN__01/PACKAGE__MANIFEST__01.json",
+     "kind": "state_json",
+     "size": 2674,
+     "sha256": "e394c38e432525b236d79494f01fe4bb088024141d34bcc1036ddbfc8c5dc040"
+    },
+    {
+     "path": "state/suites/SPECIMEN__PROBE_SUITE_31922C__SUITE__GEN__01/ANALYSIS__REPORT__01.json",
+     "kind": "state_json",
+     "size": 5599,
+     "sha256": "4e4dc314ffd03e4b4f13acb5a7fb2775fcf62a119ec2dabea21e6b70e43a76d4"
+    },
+    {
+     "path": "state/suites/SPECIMEN__PROBE_SUITE_31922C__SUITE__GEN__01/BORN__CONNECTED__RECORD__01.json",
+     "kind": "state_json",
+     "size": 1594,
+     "sha256": "be208ec121a7ae8eb51edd15fc9a7f00fbf3d6643f2b8b7982d42705f9702575"
+    },
+    {
+     "path": "state/suites/SPECIMEN__PROBE_SUITE_31922C__SUITE__GEN__01/CONFORMANCE__PROOF__01.json",
+     "kind": "state_json",
+     "size": 1166,
+     "sha256": "9cb3acbea2cc9921aa71a5b85876f4897023062d9ae295e8496b6eeefc207a08"
+    },
+    {
+     "path": "state/suites/SPECIMEN__PROBE_SUITE_31922C__SUITE__GEN__01/INTAKE__RECORD__01.json",
+     "kind": "state_json",
+     "size": 2581,
+     "sha256": "5f26bf04364d1a50f2bb60133f74ec58d3fde7df07c98970d6f154edb33c2f95"
+    },
+    {
+     "path": "state/suites/SPECIMEN__PROBE_SUITE_31922C__SUITE__GEN__01/PACKAGE__MANIFEST__01.json",
+     "kind": "state_json",
+     "size": 2674,
+     "sha256": "3472e179e44964d84779395caa1ad4a679fa3bcaa85ce907a9cf3b707407383c"
+    },
+    {
+     "path": "state/suites/SPECIMEN__PROBE_1797323345__SUITE__GEN__01/ANALYSIS__REPORT__01.json",
+     "kind": "state_json",
+     "size": 14978,
+     "sha256": "e1194b60f5c264b44baa56632be68d77d743f993526ba81abf2a78a98df8231a"
+    },
+    {
+     "path": "state/suites/SPECIMEN__PROBE_1797323345__SUITE__GEN__01/BORN__CONNECTED__RECORD__01.json",
+     "kind": "state_json",
+     "size": 1588,
+     "sha256": "44e14fa4c7e0ea8df20aac886ff6788d018cc8878c96b31b25a60bc811e3dd7f"
+    },
+    {
+     "path": "state/suites/SPECIMEN__PROBE_1797323345__SUITE__GEN__01/CONFORMANCE__PROOF__01.json",
+     "kind": "state_json",
+     "size": 1164,
+     "sha256": "61c0399c6e3711296d4b9bdbae8923dc60a619d0c9b7b319a86a118c9400107f"
+    },
+    {
+     "path": "state/suites/SPECIMEN__PROBE_1797323345__SUITE__GEN__01/INTAKE__RECORD__01.json",
+     "kind": "state_json",
+     "size": 14807,
+     "sha256": "7e4b2193cc287fdedd5f95c88af41d320b5bd427612ab8d5370db5dd3d906f23"
+    },
+    {
+     "path": "state/suites/SPECIMEN__PROBE_1797323345__SUITE__GEN__01/PACKAGE__MANIFEST__01.json",
+     "kind": "state_json",
+     "size": 2673,
+     "sha256": "1693893324c78027dea06f616a237b5284e1502964e2c7910115f311d32f733a"
+    }
+   ],
+   "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop suites-page on this VM, unit files moved aside and masked, port 8804 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: suites.stegverse.org answers from the repo install and a specimen intake receipts on its chain; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for suites-page."
+  },
+  {
+   "surface": "suites-specimen-product",
+   "cluster": "B6",
+   "units": [
+    "suites-specimen-product"
+   ],
+   "port": 8899,
+   "workspace_tree": "suites-page",
+   "package": "offload/leg11/surfaces/suites-page",
+   "disposition": "REPO_FORM",
+   "consumer": "The machine-economy router's standing specimen route: Leg 6's discharged crossing ran against 127.0.0.1:8899 /determination-check (fleet manifest: depends_on suites-page). Carried in the suites-page package, which holds both units of that tree.",
+   "state_heads": [
+    {
+     "path": "state/chain.jsonl",
+     "kind": "chain",
+     "entries": 18,
+     "sha256": "eb3c21b72e41139dfdc7298447bc89c928dffbeb40613b2ee07477aa24124cce",
+     "last_entry_hash": "f6710a1a04bb8a09d62c49687742c7d88ba6ee037dc7846ba63a0e7571ee3ffa"
+    },
+    {
+     "path": "state/counter.json",
+     "kind": "state_json",
+     "size": 11,
+     "sha256": "cdd64ec77cd0ffd67cfcf4db16413aec0977bccbaede13339da41e9275a0694b"
+    },
+    {
+     "path": "state/registry.json",
+     "kind": "state_json",
+     "size": 7434,
+     "sha256": "97c4e052dfb3fb0b6cc08153892fe4497362a351d0a29cdbc06e5ae6b6bf002c"
+    },
+    {
+     "path": "state/specimen_product_key.json",
+     "kind": "state_json",
+     "size": 457,
+     "sha256": "607a9f751ce32446691571487cee319b1e9d775d3be96f77e82e03dd88c190f4"
+    },
+    {
+     "path": "state/specimen_product_nonces.json",
+     "kind": "state_json",
+     "size": 2100,
+     "sha256": "bcaa033ac34cf37290e55c01889ae3876e6c9a60dd3b5696c5e1d80875c69735"
+    },
+    {
+     "path": "state/intakes/RUN-0001-generation.json",
+     "kind": "state_json",
+     "size": 3840,
+     "sha256": "3c9ffcec02e777c27de88b39754ed395358ed119da71a8679f6091de98618c4e"
+    },
+    {
+     "path": "state/intakes/RUN-0001.json",
+     "kind": "state_json",
+     "size": 3014,
+     "sha256": "0cec22b3655a32191cf2ef32212f32b4cf4d1dad62428f19fc1a00a4a5b7b3df"
+    },
+    {
+     "path": "state/intakes/RUN-0002-generation.json",
+     "kind": "state_json",
+     "size": 3840,
+     "sha256": "883ceb0114f72bf403e02b8c74dde3825aec8875bc70f89fb37b9c85daefa451"
+    },
+    {
+     "path": "state/intakes/RUN-0002.json",
+     "kind": "state_json",
+     "size": 3042,
+     "sha256": "3ac92a01dd54fccf7cf0f2daf406dfa10472a54c5a2c820e72ea586c29e510a9"
+    },
+    {
+     "path": "state/intakes/RUN-0003-generation.json",
+     "kind": "state_json",
+     "size": 3840,
+     "sha256": "4a939793ee250ef21fd74c0c101f239cea965181f11fb80c82ccc076a6e860ba"
+    },
+    {
+     "path": "state/intakes/RUN-0003.json",
+     "kind": "state_json",
+     "size": 3042,
+     "sha256": "eb106df3e71f3303ffdc73aa2150d0aca240597add8c14bbb591f31d11b5b90b"
+    },
+    {
+     "path": "state/intakes/RUN-0004-generation.json",
+     "kind": "state_json",
+     "size": 3840,
+     "sha256": "b163dc6c1bef0452752dfc8195b4796eb6fa6d35cb9278e335e0db10fba594fa"
+    },
+    {
+     "path": "state/intakes/RUN-0004.json",
+     "kind": "state_json",
+     "size": 3042,
+     "sha256": "a0a0fdde177226c1cc43ae535d7ba90c7fcf720805b4f23845bd253338639612"
+    },
+    {
+     "path": "state/intakes/RUN-0005.json",
+     "kind": "state_json",
+     "size": 628,
+     "sha256": "35609e100fd94fc55d2b182cf2071930935ca63b4adfa8365f8f5441c38ac1b1"
+    },
+    {
+     "path": "state/intakes/RUN-0006-generation.json",
+     "kind": "state_json",
+     "size": 3943,
+     "sha256": "b36b9735aca097e0314520adf7be38af1c2f42821ae65fb636a163e148c88be6"
+    },
+    {
+     "path": "state/intakes/RUN-0006.json",
+     "kind": "state_json",
+     "size": 2110,
+     "sha256": "090b98fa73f10d0d20464686d235515c5e3ebea094af8a322906de005c60deaa"
+    },
+    {
+     "path": "state/intakes/RUN-0007-generation.json",
+     "kind": "state_json",
+     "size": 2581,
+     "sha256": "5f26bf04364d1a50f2bb60133f74ec58d3fde7df07c98970d6f154edb33c2f95"
+    },
+    {
+     "path": "state/intakes/RUN-0007.json",
+     "kind": "state_json",
+     "size": 3143,
+     "sha256": "351ceec55835b1bbdf0b976bc6e4463296c6efedf298db59af0417b68fcfdbd0"
+    },
+    {
+     "path": "state/intakes/RUN-0008.json",
+     "kind": "state_json",
+     "size": 4094,
+     "sha256": "f0fde5c511d81ee41f7a1e6d466c65edbadec896b9981c1d55f3e689aaf8dfe8"
+    },
+    {
+     "path": "state/intakes/RUN-0009-generation.json",
+     "kind": "state_json",
+     "size": 14807,
+     "sha256": "7e4b2193cc287fdedd5f95c88af41d320b5bd427612ab8d5370db5dd3d906f23"
+    },
+    {
+     "path": "state/intakes/RUN-0009.json",
+     "kind": "state_json",
+     "size": 9195,
+     "sha256": "994278f6cc5b897f7b2bc075bf9635dcf7ba7cdab90770fb2a42edfa95c36a61"
+    },
+    {
+     "path": "state/runs/RUN-0001.json",
+     "kind": "state_json",
+     "size": 9800,
+     "sha256": "47eb915ca11c2cf45cbfd4f7025354039ad7200ec3b3b01b5ba4be0e236238c9"
+    },
+    {
+     "path": "state/runs/RUN-0002.json",
+     "kind": "state_json",
+     "size": 9816,
+     "sha256": "91086f407df156c1cc22278e2d31a1fefe2f98731a44c33304ae386bd37a9b61"
+    },
+    {
+     "path": "state/runs/RUN-0003.json",
+     "kind": "state_json",
+     "size": 10105,
+     "sha256": "5daa8cf9bc0206e9fb6fc56f229b3fda36a3c9ae70679b42f0ee9357a18cee44"
+    },
+    {
+     "path": "state/runs/RUN-0004.json",
+     "kind": "state_json",
+     "size": 10103,
+     "sha256": "9fd41c831be3b70429de134fadbd495c14c0fb2f2d38d72401fed0117238bbb2"
+    },
+    {
+     "path": "state/runs/RUN-0005.json",
+     "kind": "state_json",
+     "size": 3157,
+     "sha256": "37309672e567f9f029fa41e15fbdfbe4f4d005eaf480759bd94ff4d979add84b"
+    },
+    {
+     "path": "state/runs/RUN-0006.json",
+     "kind": "state_json",
+     "size": 9554,
+     "sha256": "983703b8d9f876be93915fc9d0c64cf784136c445bc8880e55989cfd3a5b1e64"
+    },
+    {
+     "path": "state/runs/RUN-0007.json",
+     "kind": "state_json",
+     "size": 12072,
+     "sha256": "6ce8160a61fd4d1ba419aa63b6816024417406bfd64d8b4845422bcb025fb780"
+    },
+    {
+     "path": "state/runs/RUN-0008.json",
+     "kind": "state_json",
+     "size": 13815,
+     "sha256": "569af4f76e3641ff2b2c849c43dd71cec05e54e0367ddbc27cd863b93fffa374"
+    },
+    {
+     "path": "state/runs/RUN-0009.json",
+     "kind": "state_json",
+     "size": 22175,
+     "sha256": "7d7c85c88d17dc5c47ec2887c9ff6778c16ba5024a1332e5d6b4d0f620a3e5bd"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__01/ANALYSIS__REPORT__01.json",
+     "kind": "state_json",
+     "size": 3690,
+     "sha256": "87d38472fec3789c74be4c3c41318e14b76d481c026fb23f587dfc31ebcd982e"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__01/CONFORMANCE__PROOF__01.json",
+     "kind": "state_json",
+     "size": 1160,
+     "sha256": "8eeaaa20ed787189e08e28b164664d4a2ba5c69db4bf051616ed5cebf46f20da"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__01/CONNECTION__RECORD__01.json",
+     "kind": "state_json",
+     "size": 4617,
+     "sha256": "b1c332c5b5154bdc07d5823c6aeaa86a929a4b93d067696882df25155822de68"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__01/INTAKE__RECORD__01.json",
+     "kind": "state_json",
+     "size": 3840,
+     "sha256": "3c9ffcec02e777c27de88b39754ed395358ed119da71a8679f6091de98618c4e"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__01/PACKAGE__MANIFEST__01.json",
+     "kind": "state_json",
+     "size": 2657,
+     "sha256": "d71a6941c1ed2ac2b05369f401ee4b590e3436f8198dc13c6b91dcd0c7465209"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__02/ANALYSIS__REPORT__01.json",
+     "kind": "state_json",
+     "size": 3690,
+     "sha256": "46a4e2202e2b05d13dc5978b91e1fa5102926824b11b71c65eaf80e9fc61aed7"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__02/CONFORMANCE__PROOF__01.json",
+     "kind": "state_json",
+     "size": 1160,
+     "sha256": "8eeaaa20ed787189e08e28b164664d4a2ba5c69db4bf051616ed5cebf46f20da"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__02/CONNECTION__RECORD__01.json",
+     "kind": "state_json",
+     "size": 4633,
+     "sha256": "fe4c3dec1841e00ad190a4349bafb329e1e172e77910fd6c41b8795ad8c2bf39"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__02/INTAKE__RECORD__01.json",
+     "kind": "state_json",
+     "size": 3840,
+     "sha256": "883ceb0114f72bf403e02b8c74dde3825aec8875bc70f89fb37b9c85daefa451"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__02/PACKAGE__MANIFEST__01.json",
+     "kind": "state_json",
+     "size": 2657,
+     "sha256": "7d37b839f2f1d0420343b53a3fcb39e0c77ca02af497e973869a288887337236"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__03/ANALYSIS__REPORT__01.json",
+     "kind": "state_json",
+     "size": 3690,
+     "sha256": "7553d8d105bc70641e0e475b4bcb06b70465eaf71fe167fb74d6f4f30c769c76"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__03/CONFORMANCE__PROOF__01.json",
+     "kind": "state_json",
+     "size": 1160,
+     "sha256": "8eeaaa20ed787189e08e28b164664d4a2ba5c69db4bf051616ed5cebf46f20da"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__03/CONNECTION__RECORD__01.json",
+     "kind": "state_json",
+     "size": 4922,
+     "sha256": "952e17d793fa2c1b08584a9d8c07288ab534776958423fcdcf28e6352bca8859"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__03/INTAKE__RECORD__01.json",
+     "kind": "state_json",
+     "size": 3840,
+     "sha256": "4a939793ee250ef21fd74c0c101f239cea965181f11fb80c82ccc076a6e860ba"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__03/PACKAGE__MANIFEST__01.json",
+     "kind": "state_json",
+     "size": 2657,
+     "sha256": "1bb8a8ed7857c00157d7510bf2da8b724a4ba42c642f083eaedf9d01564d9d63"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__04/ANALYSIS__REPORT__01.json",
+     "kind": "state_json",
+     "size": 3690,
+     "sha256": "abe64fdf97b6d765b25053a36bcf51097e14fc0eab62d36ab9b095405f6b99e5"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__04/CONFORMANCE__PROOF__01.json",
+     "kind": "state_json",
+     "size": 1160,
+     "sha256": "8eeaaa20ed787189e08e28b164664d4a2ba5c69db4bf051616ed5cebf46f20da"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__04/CONNECTION__RECORD__01.json",
+     "kind": "state_json",
+     "size": 4922,
+     "sha256": "a0619cf5214e408057eed9e77a63061eef7be8d78c7aad0e3aedaf88ca22d223"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__04/INTAKE__RECORD__01.json",
+     "kind": "state_json",
+     "size": 3840,
+     "sha256": "b163dc6c1bef0452752dfc8195b4796eb6fa6d35cb9278e335e0db10fba594fa"
+    },
+    {
+     "path": "state/suites/SPECIMEN__LANTERN_MESH__SUITE__GEN__04/PACKAGE__MANIFEST__01.json",
+     "kind": "state_json",
+     "size": 2657,
+     "sha256": "98abb89f82d33f8266057e06633119cef7eb6d303691fcf9b43dfc495ceec57b"
+    },
+    {
+     "path": "state/suites/SPECIMEN__PROBE_SUITE_31922B__SUITE__GEN__01/ANALYSIS__REPORT__01.json",
+     "kind": "state_json",
+     "size": 3217,
+     "sha256": "e159c40574fd20518c0eafdf0045d15937673bd20964da50e6dfdffb39a82369"
+    },
+    {
+     "path": "state/suites/SPECIMEN__PROBE_SUITE_31922B__SUITE__GEN__01/BORN__CONNECTED__RECORD__01.json",
+     "kind": "state_json",
+     "size": 1594,
+     "sha256": "e52c6bdc1a98048cca7619e5018a7250ef84d25d14a16f4384b083e70f3dbc6c"
+    },
+    {
+     "path": "state/suites/SPECIMEN__PROBE_SUITE_31922B__SUITE__GEN__01/CONFORMANCE__PROOF__01.json",
+     "kind": "state_json",
+     "size": 1166,
+     "sha256": "352d657855b5be51d5c709b3f475d7dbfdeaa55fa4ac55671be216831b806b39"
+    },
+    {
+     "path": "state/suites/SPECIMEN__PROBE_SUITE_31922B__SUITE__GEN__01/INTAKE__RECORD__01.json",
+     "kind": "state_json",
+     "size": 3943,
+     "sha256": "b36b9735aca097e0314520adf7be38af1c2f42821ae65fb636a163e148c88be6"
+    },
+    {
+     "path": "state/suites/SPECIMEN__PROBE_SUITE_31922B__SUITE__GEN__01/PACKAGE__MANIFEST__01.json",
+     "kind": "state_json",
+     "size": 2674,
+     "sha256": "e394c38e432525b236d79494f01fe4bb088024141d34bcc1036ddbfc8c5dc040"
+    },
+    {
+     "path": "state/suites/SPECIMEN__PROBE_SUITE_31922C__SUITE__GEN__01/ANALYSIS__REPORT__01.json",
+     "kind": "state_json",
+     "size": 5599,
+     "sha256": "4e4dc314ffd03e4b4f13acb5a7fb2775fcf62a119ec2dabea21e6b70e43a76d4"
+    },
+    {
+     "path": "state/suites/SPECIMEN__PROBE_SUITE_31922C__SUITE__GEN__01/BORN__CONNECTED__RECORD__01.json",
+     "kind": "state_json",
+     "size": 1594,
+     "sha256": "be208ec121a7ae8eb51edd15fc9a7f00fbf3d6643f2b8b7982d42705f9702575"
+    },
+    {
+     "path": "state/suites/SPECIMEN__PROBE_SUITE_31922C__SUITE__GEN__01/CONFORMANCE__PROOF__01.json",
+     "kind": "state_json",
+     "size": 1166,
+     "sha256": "9cb3acbea2cc9921aa71a5b85876f4897023062d9ae295e8496b6eeefc207a08"
+    },
+    {
+     "path": "state/suites/SPECIMEN__PROBE_SUITE_31922C__SUITE__GEN__01/INTAKE__RECORD__01.json",
+     "kind": "state_json",
+     "size": 2581,
+     "sha256": "5f26bf04364d1a50f2bb60133f74ec58d3fde7df07c98970d6f154edb33c2f95"
+    },
+    {
+     "path": "state/suites/SPECIMEN__PROBE_SUITE_31922C__SUITE__GEN__01/PACKAGE__MANIFEST__01.json",
+     "kind": "state_json",
+     "size": 2674,
+     "sha256": "3472e179e44964d84779395caa1ad4a679fa3bcaa85ce907a9cf3b707407383c"
+    },
+    {
+     "path": "state/suites/SPECIMEN__PROBE_1797323345__SUITE__GEN__01/ANALYSIS__REPORT__01.json",
+     "kind": "state_json",
+     "size": 14978,
+     "sha256": "e1194b60f5c264b44baa56632be68d77d743f993526ba81abf2a78a98df8231a"
+    },
+    {
+     "path": "state/suites/SPECIMEN__PROBE_1797323345__SUITE__GEN__01/BORN__CONNECTED__RECORD__01.json",
+     "kind": "state_json",
+     "size": 1588,
+     "sha256": "44e14fa4c7e0ea8df20aac886ff6788d018cc8878c96b31b25a60bc811e3dd7f"
+    },
+    {
+     "path": "state/suites/SPECIMEN__PROBE_1797323345__SUITE__GEN__01/CONFORMANCE__PROOF__01.json",
+     "kind": "state_json",
+     "size": 1164,
+     "sha256": "61c0399c6e3711296d4b9bdbae8923dc60a619d0c9b7b319a86a118c9400107f"
+    },
+    {
+     "path": "state/suites/SPECIMEN__PROBE_1797323345__SUITE__GEN__01/INTAKE__RECORD__01.json",
+     "kind": "state_json",
+     "size": 14807,
+     "sha256": "7e4b2193cc287fdedd5f95c88af41d320b5bd427612ab8d5370db5dd3d906f23"
+    },
+    {
+     "path": "state/suites/SPECIMEN__PROBE_1797323345__SUITE__GEN__01/PACKAGE__MANIFEST__01.json",
+     "kind": "state_json",
+     "size": 2673,
+     "sha256": "1693893324c78027dea06f616a237b5284e1502964e2c7910115f311d32f733a"
+    }
+   ],
+   "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop suites-specimen-product on this VM, unit files moved aside and masked, port 8899 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: the router's specimen route answers /determination-check from the repo install; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for suites-specimen-product."
+  },
+  {
+   "surface": "socials-landing",
+   "cluster": "B6",
+   "units": [
+    "socials-landing"
+   ],
+   "port": null,
+   "workspace_tree": "socials-landing",
+   "package": "offload/leg11/surfaces/socials-landing",
+   "disposition": "REPO_FORM",
+   "consumer": "The public at socials.stegverse.com (200 verified at build, 6,970 B): the public face of SOCIAL-POSTING-001. Member/post state is NOT carried (Personal-Information Invariant); source and chain heads only.",
+   "state_heads": [
+    {
+     "path": "state/author_urn.json",
+     "kind": "state_json",
+     "size": 93,
+     "sha256": "804008cddf65cb3ead365dd09d32389decbb6ec87569ea7bae7d4f91dd304ea5"
+    },
+    {
+     "path": "state/linkedin_auth_state.json",
+     "kind": "state_json",
+     "size": 95,
+     "sha256": "d0fac6be6aeed545223947bc98192ed8688bf385f22d4ad3f8af015b8048e3b2"
+    },
+    {
+     "path": "state/members.jsonl",
+     "kind": "chain",
+     "entries": 14,
+     "sha256": "72ef7625e6ea12b66a7af1dd0e6157cc79119dfe2a93946c1bfad28a2bc36bdb",
+     "last_entry_hash": ""
+    },
+    {
+     "path": "state/platforms.json",
+     "kind": "state_json",
+     "size": 507,
+     "sha256": "36d2cfe31e684432fd3087ef8f66eb6700a152a37d6d8df9b47965830d223620"
+    },
+    {
+     "path": "state/post_chain.jsonl",
+     "kind": "chain",
+     "entries": 3,
+     "sha256": "b6090a50b1c4bdde187fe7ea0123b021d40502f812120e94f6cf06a21b328773",
+     "last_entry_hash": "1f8d4b2696d3e3f32fdfccb47933015797f7f0ea0d37a406c9695be52ea0d1ff"
+    },
+    {
+     "path": "state/posting_token.txt",
+     "kind": "credential_state_excluded",
+     "size": 43
+    },
+    {
+     "path": "state/posts.jsonl",
+     "kind": "chain",
+     "entries": 3,
+     "sha256": "6dd6b905d395a484fe85ec041318ef200fc2999c6d5e0b8fa18b074692fb0fa2",
+     "last_entry_hash": ""
+    },
+    {
+     "path": "state/price_schedule.json",
+     "kind": "state_json",
+     "size": 1520,
+     "sha256": "de740400a9d1124ffa617abe0506e0b3c33a32588c9724f546fb80f3e5d2e428"
+    },
+    {
+     "path": "state/receipt_chain.jsonl",
+     "kind": "chain",
+     "entries": 1,
+     "sha256": "4582c75d0ea36faf129d17597825bf2a06b6b9b4043f2f9c2039b7ee5c7d8c1d",
+     "last_entry_hash": "0afafaf26819d1b1c6aa027a0b760830900e46ca5228fbfc2af98834833c9507"
+    },
+    {
+     "path": "state/receipts.jsonl",
+     "kind": "chain",
+     "entries": 1,
+     "sha256": "a8f2a7de77344b10c81e9e7eb98ac45f8132d3362b9bab6d4efce4c9fcdd26d4",
+     "last_entry_hash": ""
+    },
+    {
+     "path": "state/skap_component_token.txt",
+     "kind": "credential_state_excluded",
+     "size": 33
+    },
+    {
+     "path": "state/standing_terms.json",
+     "kind": "state_json",
+     "size": 263,
+     "sha256": "2c333b239536517464a55bcf6b6a5df9b072c1a1563b11f4512ebb1c01ce575a"
+    }
+   ],
+   "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop socials-landing on this VM, unit files moved aside and masked, port None refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: socials.stegverse.com answers from the repo install, its pages projected over the window-transferred receipt record; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for socials-landing.",
+   "notes": "Member and post state not carried (Personal-Information Invariant). Chain heads recorded; state transfers at window time."
+  },
+  {
+   "surface": "mykv-page",
+   "cluster": "B6",
+   "units": [
+    "mykv-page"
+   ],
+   "port": 8824,
+   "workspace_tree": "mykv-launch",
+   "package": "offload/leg11/surfaces/mykv-page",
+   "disposition": "REPO_FORM",
+   "consumer": "The public MyKV product page: the announcement at / and the SV-011 experiment paper at /paper (fleet manifest mykv-page, :8824). The served documents are carried; the SV-011 paper PDF is not (binary; regenerable from the carried .md). Form note: the content is static documents \u2014 at window time the face may be re-pointed to static derivation from this package without the resident server.",
+   "state_heads": [],
+   "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop mykv-page on this VM, unit files moved aside and masked, port 8824 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: the announcement and paper answer from the repo install (or its static derivation) at the public face; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for mykv-page."
+  },
+  {
+   "surface": "workspace-app",
+   "cluster": "B6",
+   "units": [
+    "workspace-app"
+   ],
+   "port": 8827,
+   "workspace_tree": "workspace-app",
+   "package": "offload/leg11/surfaces/workspace-app",
+   "disposition": "REPO_FORM",
+   "consumer": "Workspace members: the WorkSpace app face over the GEN 16/17 capability (:8827) \u2014 one system with kv-workspace-app and kv-interface. Convergence note: the app-repo carriage of these faces is also Leg 9's scope (StegVerse-Labs/kv-workspace-app #21 / PR #22); this package is the source carriage of record, and the coordinator sequences the two into one serving form at the window.",
+   "state_heads": [],
+   "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop workspace-app on this VM, unit files moved aside and masked, port 8827 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: the WorkSpace face answers from the converged off-VM form with this VM down; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for workspace-app."
+  },
+  {
+   "surface": "kv-workspace-app",
+   "cluster": "B6",
+   "units": [
+    "kv-workspace-app"
+   ],
+   "port": 8826,
+   "workspace_tree": "kv-workspace-app",
+   "package": "offload/leg11/surfaces/kv-workspace-app",
+   "disposition": "REPO_FORM",
+   "consumer": "Members: the KV Workspace app service (:8826) \u2014 enter a KV with one card, record acts, ask EOS over the KV's own record. One system with workspace-app and kv-interface; Leg 9 convergence note as for workspace-app.",
+   "state_heads": [
+    {
+     "path": "state/interface_chain.jsonl",
+     "kind": "chain",
+     "entries": 20,
+     "sha256": "ed1ce7200cba4a70548d735b223acf744796ab764744833a599eb4e7cce62840",
+     "last_entry_hash": "6bc85b59edc5cab3dc36c8db9cd21f04b70495a04661291e3f1ef6e2b84a4d7b"
+    },
+    {
+     "path": "state/locations.json",
+     "kind": "state_json",
+     "size": 760,
+     "sha256": "9071c2db29c524feb1059adc7d9701a74f6fcb16abc5406f8532a778318f30e6"
+    },
+    {
+     "path": "state/projections.json",
+     "kind": "state_json",
+     "size": 9395,
+     "sha256": "ce831af69230b0f818a677a16228a2882c7661b5e525e4d1fdd954f2ef7daf9d"
+    },
+    {
+     "path": "state/members/MyKV-DEMO/kv_assistant_chain.jsonl",
+     "kind": "chain",
+     "entries": 44,
+     "sha256": "ad81d911d96525e2f13e28adf4a826bff168a7e7c320596ed6d1dd431a746247",
+     "last_entry_hash": "5d81b33af310c3a430872966fcbfdfa2a5bc3fa13f32327b6da7d02d8dc24832"
+    },
+    {
+     "path": "state/members/MyKV-DEMO/resident.json",
+     "kind": "state_json",
+     "size": 130,
+     "sha256": "17957d8ccce318878b3be9854c872da15c64302253f175091393b30a9d8d19f7"
+    },
+    {
+     "path": "state/members/MyKV-DEMO/standing.json",
+     "kind": "state_json",
+     "size": 447,
+     "sha256": "0fcc516ec9f26cbd2cae0f21996805b6acb36640168978286d54102b66cef47a"
+    },
+    {
+     "path": "state/members/OrgKV-DEMO-ORG/kv_assistant_chain.jsonl",
+     "kind": "chain",
+     "entries": 14,
+     "sha256": "21b976ca647393fd28ad12fe038f3dcab233f3db0ea6421669b1e9ca4b9eabc1",
+     "last_entry_hash": "4d55fd0d0f8c3cd8cfb7467b5258a06c4d6ad4c392a093eaba874a6eb1bab27d"
+    },
+    {
+     "path": "state/members/OrgKV-DEMO-ORG/resident.json",
+     "kind": "state_json",
+     "size": 135,
+     "sha256": "a12e6e2591a9cba854376e4632e097e2405c4b1af557adce0e8350d66d38ff72"
+    },
+    {
+     "path": "state/members/OrgKV-DEMO-ORG/standing.json",
+     "kind": "state_json",
+     "size": 452,
+     "sha256": "c4206932e30d82ef2a3527fd628cb41558b4f14e2ccb395f36cdc313718e5555"
+    },
+    {
+     "path": "state/members/MyKV-DEMO-MULTI/kv_assistant_chain.jsonl",
+     "kind": "chain",
+     "entries": 17,
+     "sha256": "1de9fde7cf2ac043cbd09afb9af4a020c69787724c87d82b75301d20202ce2fb",
+     "last_entry_hash": "e4b0c96b81e3b1696124e1b4f34ac086185fbcf0c3a2c04b40c3a4c72b99b121"
+    },
+    {
+     "path": "state/members/MyKV-DEMO-MULTI/resident.json",
+     "kind": "state_json",
+     "size": 136,
+     "sha256": "8e1d035af2d3c7c41d11512becdb429f01e7008b600c210c2dd94cb6bbf8c3c6"
+    },
+    {
+     "path": "state/members/MyKV-DEMO-MULTI/standing.json",
+     "kind": "state_json",
+     "size": 453,
+     "sha256": "2213540e982e40f11e5bffc16ef445565147851358ebb272f8208cc4a03d4646"
+    },
+    {
+     "path": "state/members/OrgKV-DEMO-MULTI/kv_assistant_chain.jsonl",
+     "kind": "chain",
+     "entries": 17,
+     "sha256": "922e4438b88915296084d10ae6d26b496897283504ad846082e9da9783b3e726",
+     "last_entry_hash": "1e0d1f6dbe40dc67524c0bbc37f5850d5b673c2cbd1af9b16232a7aac04ed7fd"
+    },
+    {
+     "path": "state/members/OrgKV-DEMO-MULTI/resident.json",
+     "kind": "state_json",
+     "size": 137,
+     "sha256": "cbc489f22a54911ba3bc5f86033ead2f95c7f7deac0de5cdcc9de2dd58742172"
+    },
+    {
+     "path": "state/members/OrgKV-DEMO-MULTI/standing.json",
+     "kind": "state_json",
+     "size": 454,
+     "sha256": "7e1881d5f167691bc3637907b97d0eb33d836cbc525524d5a9248117ebfafc7f"
+    },
+    {
+     "path": "state/members/MyKV-RIGEL/kv_assistant_chain.jsonl",
+     "kind": "chain",
+     "entries": 35,
+     "sha256": "9cfd433e936d7603b507a58aeb01c890e35298695c73f42d05dda856c8a8c386",
+     "last_entry_hash": "6a5dc851d609164557da4e8535e7c62d28420604bd6b1be4a95fccdcfc188eb6"
+    },
+    {
+     "path": "state/members/MyKV-RIGEL/resident.json",
+     "kind": "state_json",
+     "size": 131,
+     "sha256": "ddef97ba7383ef98f5a308d6fb2599606860bcd7eb16a88fe5ae637ab00d7ff4"
+    },
+    {
+     "path": "state/members/MyKV-RIGEL/standing.json",
+     "kind": "state_json",
+     "size": 448,
+     "sha256": "cc7ca7761641e58fb7f99014269524514e693b328a4ef5ebec3ec3f2c0e60d49"
+    },
+    {
+     "path": "state/members/MyKV-DEMO-DEVICE/kv_assistant_chain.jsonl",
+     "kind": "chain",
+     "entries": 68,
+     "sha256": "8ca71c464eeea968ebad335ec3e4853264d4f42ff71200e1577b08285e9b1b87",
+     "last_entry_hash": "a46752849422e375f801f920bbc73e4f548b06bcccd64c10f193ab82f42fa927"
+    },
+    {
+     "path": "state/members/MyKV-DEMO-DEVICE/resident.json",
+     "kind": "state_json",
+     "size": 137,
+     "sha256": "bc9d65c3537e1083ebe094acb268e981f6b513a230c3cade4c8fd484cc695acf"
+    },
+    {
+     "path": "state/members/MyKV-DEMO-DEVICE/standing.json",
+     "kind": "state_json",
+     "size": 454,
+     "sha256": "fee228fc00030df821e47bcb480fd04e9b17c670483113c80f2d94054a9779c9"
+    },
+    {
+     "path": "state/members/CompanyKV-DEMO-STRANGER/kv_assistant_chain.jsonl",
+     "kind": "chain",
+     "entries": 8,
+     "sha256": "d1d3b9faf45ab150b2a83ea7435f8d82144bb4ced6f5f9099495cf98c64c31d4",
+     "last_entry_hash": "1bb2ac21e713f4591bab012c1e6b5c8291bb9d9c3324624b0f3400aa64d5bc91"
+    },
+    {
+     "path": "state/members/CompanyKV-DEMO-STRANGER/resident.json",
+     "kind": "state_json",
+     "size": 144,
+     "sha256": "239115fc3e7a8b88620da967398c17e817c09c5cc530357c20f357ad9af3fc90"
+    },
+    {
+     "path": "state/members/CompanyKV-DEMO-STRANGER/standing.json",
+     "kind": "state_json",
+     "size": 461,
+     "sha256": "79ac46241aba0273c50a94da63f54f6a373b67345631e0a54d29a6af2640e818"
+    },
+    {
+     "path": "state/members/DevKV-DEMO/kv_assistant_chain.jsonl",
+     "kind": "chain",
+     "entries": 11,
+     "sha256": "59f94d27b6a21b7c02c0d29921b0a2afa4fc562c7cd9ad036dcba6f129c72908",
+     "last_entry_hash": "aee855f9d3495423f19200b555bfa219fa447c9a54478e18d80a758278efb5c1"
+    },
+    {
+     "path": "state/members/DevKV-DEMO/resident.json",
+     "kind": "state_json",
+     "size": 131,
+     "sha256": "cae2806e15cd220dac0b3f9e988b3861be4b40748e44944d4f5ee1c73566526e"
+    },
+    {
+     "path": "state/members/DevKV-DEMO/standing.json",
+     "kind": "state_json",
+     "size": 448,
+     "sha256": "c4805ef7d297833af7b7d229d1463a27eee6827f1ba5e7b58b54087afb44c7d0"
+    },
+    {
+     "path": "state/workspace/config.json",
+     "kind": "state_json",
+     "size": 54,
+     "sha256": "582da8c9a21763a09d3329b4b2bde214c3aaca7339dc2e35da069f54321a5fe0"
+    },
+    {
+     "path": "state/workspace/workspace_chain.jsonl",
+     "kind": "chain",
+     "entries": 14,
+     "sha256": "782cbcd034d3173c8e12146a5978d1158af978d5e6cdb38f31eac1394e606f6a",
+     "last_entry_hash": "e87a3d0543cbadcb4828864b0301f9a5642811a9bf9fb52cfc2f6ce81e0a8f7e"
+    }
+   ],
+   "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop kv-workspace-app on this VM, unit files moved aside and masked, port 8826 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: a member KV entry + standing read completes from the converged off-VM form; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for kv-workspace-app."
+  },
+  {
+   "surface": "kv-interface",
+   "cluster": "B6",
+   "units": [
+    "kv-interface"
+   ],
+   "port": 8825,
+   "workspace_tree": "kv-interface-service",
+   "package": "offload/leg11/surfaces/kv-interface",
+   "disposition": "REPO_FORM",
+   "consumer": "Members at the GEN 17 one-card KV entry (fleet manifest: the mykv entry face, :8825). The runner is carried; the capability bytes are the SDK's (stegverse.kv_interface in the SDK staging tree) and are named in SURFACE.json as the install path's external input \u2014 the capability's home is the SDK, not this package.",
+   "state_heads": [
+    {
+     "path": "state/interface_chain.jsonl",
+     "kind": "chain",
+     "entries": 2,
+     "sha256": "6b11128db6ecb974b81476c02c1bb61158d75bed61e2608cfd1721460564209f",
+     "last_entry_hash": "037ac4563fffb3bec53c3d4151c8f637368e5e652320256ffdcdf808549ba48c"
+    },
+    {
+     "path": "state/workspace/config.json",
+     "kind": "state_json",
+     "size": 21,
+     "sha256": "07c377a30034a04112735a3596a757884592c5c46f45c2b8015153ae84bf44f0"
+    },
+    {
+     "path": "state/members/MyKV-DEMO/kv_assistant_chain.jsonl",
+     "kind": "chain",
+     "entries": 8,
+     "sha256": "0f2cabb1a4829af5562d07da010a35d78bcbd9c4b02b84444bc0f73479ec5ac9",
+     "last_entry_hash": "2750862b0a0037285aa2f7442b599726de1a6b502f0cb2538a84fb144aed01ac"
+    },
+    {
+     "path": "state/members/MyKV-DEMO/resident.json",
+     "kind": "state_json",
+     "size": 130,
+     "sha256": "17957d8ccce318878b3be9854c872da15c64302253f175091393b30a9d8d19f7"
+    },
+    {
+     "path": "state/members/MyKV-DEMO/standing.json",
+     "kind": "state_json",
+     "size": 447,
+     "sha256": "e96234a75ebbb60b9c64797a46df0ed85b44dff3971c3f2c519945a770b1d3b7"
+    }
+   ],
+   "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop kv-interface on this VM, unit files moved aside and masked, port 8825 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: one-card KV entry answers from the off-VM install with the SDK capability supplied at install; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for kv-interface.",
+   "notes": "External input at install: the SDK capability bytes (stegverse.kv_interface). The 570-byte runner in this package only stands the surface."
+  },
+  {
+   "surface": "ecochat",
+   "cluster": "B6",
+   "units": [
+    "ecochat"
+   ],
+   "port": 8792,
+   "workspace_tree": "ecosystem-chat",
+   "package": "offload/leg11/surfaces/ecochat",
+   "disposition": "REPO_FORM",
+   "consumer": "Public visitors at the ecosystem-chat intake face (the Site repo's ecosystem-chat.html; fleet manifest: demand-instantiated, depends_on stegverse-seat). Its seat binding is an install-time URL (ECOCHAT_SEAT_URL), not a machine \u2014 it binds to the B4 seat package wherever that is installed.",
+   "state_heads": [],
+   "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop ecochat on this VM, unit files moved aside and masked, port 8792 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: the intake face answers from the repo install, its seat acts completing against the lane-installed seat; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for ecochat."
+  },
+  {
+   "surface": "system-state-hub",
+   "cluster": "B6",
+   "units": [
+    "system-state-hub"
+   ],
+   "port": 8820,
+   "workspace_tree": "system-state-page",
+   "package": "offload/leg11/surfaces/system-state-hub",
+   "disposition": "REPO_FORM",
+   "consumer": "EOS (the EOS card endpoint) and the stegstatus projection (fleet manifest: stegstatus depends_on system-state-hub). Binds loopback only by design \u2014 a node-local origin whose output is a published projection. Convergence with Leg 9 (F13 EOS faces) is the coordinator's to sequence.",
+   "state_heads": [
+    {
+     "path": "hilgate_component_token.txt",
+     "kind": "credential_state_excluded",
+     "size": 32
+    },
+    {
+     "path": "receipts.jsonl",
+     "kind": "chain",
+     "entries": 60,
+     "sha256": "05b0ea704d955f9c67584a1ef1fa0556f293e2f7d7bb6d30843999221b43b6ba",
+     "last_entry_hash": "1806dad764d8933bd8fc17cf71e93edd7eaf4ef59bbc91d6485fdb390bbab448"
+    }
+   ],
+   "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop system-state-hub on this VM, unit files moved aside and masked, port 8820 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: /eos/readiness and the system-state projection answer from the repo install on the hosting surface; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for system-state-hub."
+  }
+ ]
+}

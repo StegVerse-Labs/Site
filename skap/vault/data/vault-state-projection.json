@@ -1,0 +1,322 @@
+{
+ "built_against": {
+  "entries": 661,
+  "head": "4157a5e444651a81e9ca6cbc30c96e0a50479d14fc464db1c9a25da1654f60c8"
+ },
+ "form": "The SKAP vault desk's sealed store as a published projection (offload completion program Leg 4, F11): the desk's custody state \u2014 every sealed record, in sealed form only (nonce, ciphertext, tag, value hash, binding, label, state) \u2014 resolved by governed acts from this projection, verified against the published vault chain fold at every act (each record's value_sha256 stands on the chain from its deposit act). No value, no key material: the desk's master key and TVC desk key are never carried. A deposit or revocation changes the store, and the projection is re-issued in the same establishment carriage.",
+ "kind": "VAULT_STATE_PROJECTION",
+ "projection_sha256": "7ab06730db2e0e2969753f537ab579974be48a11ee6a8f5acc0b8e6723c85233",
+ "schema": "skap-vault/state-projection/v1",
+ "sealed": {
+  "SKAP://Muse/claude-lane-specimen-001": {
+   "binding": "@claude-lane",
+   "ct": "iI+fibJxwZx65js4xNhg0qlvLnWmi77JMOKWb3ZvCBBPqLCUqfdBcA==",
+   "kv_id": "Muse",
+   "label": "claude-lane-specimen-001",
+   "nonce": "q4CZ7rUHhcJt5H/mI1P5iA==",
+   "state": "SEALED",
+   "tag": "b52d5103819fc00330951c72d3c615b5a713eddac8670ebbb885ab4cd134572b",
+   "value_sha256": "672bbfd7c1c42727e49c0e804cfda5842dabf65b3f11570b328024c381149742"
+  },
+  "SKAP://Muse/claude-lane-wallet-base": {
+   "binding": "@claude",
+   "ct": "1xGrmcgbizA8uNmgR64fl98qq4hVBXy7XQmJhYpQnJIyYlCOAm6plrv+FJ7NiPCCpPtEkVfeFPRuxi7OVFSXig==",
+   "kv_id": "Muse",
+   "label": "claude-lane-wallet-base",
+   "nonce": "k7TLnb7L9gWRcTQIL79Yrg==",
+   "state": "SEALED",
+   "tag": "ccc7aa4a458238b343716734d7c934637b9563642a1b5e38eba11261563d8ba9",
+   "value_sha256": "94089de5f8d249d9d7152d5477b237f44c6d1285ab3de77b83279a8e2985af07"
+  },
+  "SKAP://ecosystem/anchor-fee-attest-key": {
+   "binding": "@anchor-service-act",
+   "ct": "58iT7JtVxpMLKOK9rLIiPp/cjRY/DdAVueYAlxav/rOcBBb0xzY5+IYnITU=",
+   "kv_id": "ecosystem",
+   "label": "anchor-fee-attest-key",
+   "nonce": "2TPNDjoalV+uz9mU+HygfQ==",
+   "state": "SEALED",
+   "tag": "b2d7eb528b24217b189cb0d728d2aa1ff738de322c5280d50401786d86d43b1d",
+   "value_sha256": "f1eec68f8c6a705492e36f385876e6512bc89294283bcb7ff920e6d1ebac46d7"
+  },
+  "SKAP://ecosystem/anthropic-api-key": {
+   "binding": "@ecosystem",
+   "ct": "MLxqAHhbvG0EDZI23nhUF7oPtoiCtnytjjrjoTJ84zJBuxfybWwlauMLWZPDi8yQwqpAQdaVMQtEgb+hU5GIEwDdYSgmOQeIL/HDZQk50Vq3mtHLfpxFZL4ZhWqhzdYZNG+S8msTyk7DEg==",
+   "kv_id": "ecosystem",
+   "label": "anthropic-api-key",
+   "nonce": "sx5As9kSU59j8q2aGbD8Vw==",
+   "state": "SEALED",
+   "tag": "f68e93d93fe5a9bcdafdedbf9d5ccc4dc87e154ad5e64873d705265380e37d66",
+   "value_sha256": "6b170f1802f3106a676e4bda0b479b9f207a51b32e5bed3338ed800ca0d4b89c"
+  },
+  "SKAP://ecosystem/apple-asc-api-key": {
+   "binding": "@kv-workspace-ci",
+   "ct": "hoodJSUwD1RAhCo5f+xVSuU7VE6wwijE38bJSBCLyBrb9tMYnp1u0q3W64cgnzBi37fYFye12XHG243uBlCyyLz7saA3L2juI/kxd4J/0g9KuqjtOihfgA71FUjNZ54+f6l1t/kDoCw3GS5EJzv22sG/mJbeiiYXaY6McWUStDZbTk+qp9BMhXGro+oyWQzObggJ4kjOe3TmbkbZ7t7WwQkWl+C7tao32R/AEX+PkMscBmZFYH5p/Goh7OK714iegqr+4ak3f5MFW+f+7YT3Nm3mzx+Ibk/mmoCTn2sNofbylinX53zaMzIvBRJoGHfr1lsaONipqRZVLYqaDOwny3Pa",
+   "kv_id": "ecosystem",
+   "label": "apple-asc-api-key",
+   "nonce": "x1J48L6561kQG84F1c3Vag==",
+   "state": "SEALED",
+   "tag": "e3cebc346fa5eb3c60ba6b9a7adea4190170679c5424e6dccaa66901a52e65f3",
+   "value_sha256": "ac4817b8ba13b71483306716d7cc82ca5b8317e013cbe34df5705767f7119d6c"
+  },
+  "SKAP://ecosystem/build-lanes-v2-gcp-service-account": {
+   "binding": "@ecosystem",
+   "ct": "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",
+   "kv_id": "ecosystem",
+   "label": "build-lanes-v2-gcp-service-account",
+   "nonce": "VN3xpUEW37vtRnRP1esclA==",
+   "state": "SEALED",
+   "tag": "5e3389be5384d44396f4bb65cf84b41f40e5d823de2c3799c08e979b62d5cefe",
+   "value_sha256": "af281d4d98253540c627279ce492bd4167ff2311f00c4c749393b6b681c48358"
+  },
+  "SKAP://ecosystem/cdp-x402-facilitator": {
+   "binding": "@machine-economy-endpoint",
+   "ct": "25/RVAkoQpTWeYF83AYfUTe4Wu/txecF1YDIlnvJaf5Q0MdcUbOirJn0SxyamaPCk+p20l3HPUgVVcm5vptmDq8QW9wHGEgkKmGz1hAQ3q04q5lVrgbRSvdsqw7s8G76w06oKDetIDmA+STKWq6ehAp2vXIRJhjgIxCferovnA==",
+   "kv_id": "ecosystem",
+   "label": "cdp-x402-facilitator",
+   "nonce": "byrgPW49UIeWOISWgHwueQ==",
+   "state": "SEALED",
+   "tag": "5bbca648dfe74e9cf7159cfdaed64e9e36703d4a7e2609dbfc5205769792b155",
+   "value_sha256": "b820f5395736caa36abf1263b51a8a3dc536f71bf834e7245cd3799ce47562da"
+  },
+  "SKAP://ecosystem/coinbase-account-key": {
+   "binding": "@treasury",
+   "ct": "8yWIcDD7RVOewf7sgGaL+BjrQZehkE6LYjQYt3Brtbz3D60mWnqF80et2ogdATb5/g+d0DlJ/0Y4iZ5eKUnhUpB5cmGuErxF/aTEb5pQKt4J/ZlD70enMidttOur1t7w86UOpTwQFGO2IQDQvNR1c1AEjPhpG7VFxmvjr4OJ43ufuns7n6JYpegt9Waq/AIRQtwOwT8RJ0ADGyFn7gg=",
+   "kv_id": "ecosystem",
+   "label": "coinbase-account-key",
+   "nonce": "Xna1cYTxQ/uH6cGlGNG3IA==",
+   "state": "SEALED",
+   "tag": "1459792d120e29170fe0faec53edb23af996426b3a2642ac1cc52e166f11e186",
+   "value_sha256": "a64bf883b67a490a605b462f32e416de691b0cd4c8024c65d19fb79a628f5860"
+  },
+  "SKAP://ecosystem/deepseek-api-key": {
+   "binding": "@ecosystem",
+   "ct": "D34YMtAEekGDc61BZIfYD2POKPKKPnMDFWtb0GUmGcbLAcY=",
+   "kv_id": "ecosystem",
+   "label": "deepseek-api-key",
+   "nonce": "4GARIr2/wYkMamWEa2YPrQ==",
+   "state": "SEALED",
+   "tag": "6bf4cbae281c9edec86a39a5e050aca086e08522d8800286a21ec8dd02553b65",
+   "value_sha256": "ff4ce47ffcf757478c2de36ef7391249a98809d4ecbe26593f1fb8006fa38cb0"
+  },
+  "SKAP://ecosystem/evm-rails-receptor-secret": {
+   "binding": "@rail-evm",
+   "ct": "Ojnk5xjkC8llKOCsbUgelQnR/g9+HbwWl3lQARvbSAPcOhEpB5VExnV8qMergQ0qYEI5r/vGTmAj46HzbH4wo7qY",
+   "kv_id": "ecosystem",
+   "label": "evm-rails-receptor-secret",
+   "nonce": "Ipq/cQevYMCpyrknNv1v3w==",
+   "state": "SEALED",
+   "tag": "8a8711175bfb604f7e5d1dbc61e39e70eaeda4032a0dc9e44da5e045564932ba",
+   "value_sha256": "b2f336604a1df9235269107af1cf092c7b4eb5ee1087c641a2f3b5daf064df3d"
+  },
+  "SKAP://ecosystem/freelancer-stegverse": {
+   "binding": "@freelancer",
+   "ct": "j/7Bkp1SwPYVoccYxa4=",
+   "kv_id": "ecosystem",
+   "label": "freelancer-stegverse",
+   "nonce": "DluUS9JYCCbOoC4tHPqP/Q==",
+   "state": "SEALED",
+   "tag": "8ff6f54bdcf9dd5ff2b3d63d4868b68c3187467b0a4002149d1ebd09bbe98b44",
+   "value_sha256": "532caafa57681d11756fc719905bd496fe7c519c5d87a01dc0e5eb88eb5d4800"
+  },
+  "SKAP://ecosystem/kimi-api-key": {
+   "binding": "@ecosystem",
+   "ct": "6zGA7oMmA2tOloO1JcWnuIgyJxFTWFdHKebCO0inrMxAQkZG3TGvnPg1lA+CLDoFrWNpo0h0YoVP6J8tIVE=",
+   "kv_id": "ecosystem",
+   "label": "kimi-api-key",
+   "nonce": "0mAtg/cWeGE81tfpi48xUg==",
+   "state": "SEALED",
+   "tag": "5feb15758b47ada23364606ea21e2c2be6bbaa4a122edc1680085ec4f070473f",
+   "value_sha256": "4eca178e995bdcf0ba28fa76e2ccbe0f1844b7084c36bb3913cf021a3005505b"
+  },
+  "SKAP://ecosystem/linkedin-member-token": {
+   "binding": "@linkedin",
+   "ct": "jgwhntxD4bSPsU6BnfmnsWJhedpSAC1wg7ToVvhLKwRfMaJ2vJTjdWB1Kr0Xk2bSpKf/aytrbrgFore5qPQwX9zjHkutFUDBkR6n1aywTSZq19EtXv4E4MPN04fExy2/NTqKdahB6XLr74dS+VGR0BwgjstYJSYszXx5AbvidoKAlG0RCr4Sb3J9iN4q2pl0KKmjrqoHlQFFRvSEtYjl6yT+M0kh56b+zTbCYVQSLLPLFswRr0+y2svKw32hPdlr+E1pUlRI/lD7cJNHctb0+thn2V4YprGFu9MYjGKnC9LITQB4qwY/VwEyIou8E4QjLjmzWNlQL0s28SmfVIKrboj6nJ/8NaJHAHI4G9VjWqtdENzrrWV0llL1Pm6X3/0sNJ7uPSF/KvfXhwDlu5/QGXBg5GjaiGJmYmUnnjWA1k1aIAKh1dPGm9iyzgYaXw9XKfzZsNxLfyYU8xW+cas=",
+   "kv_id": "ecosystem",
+   "label": "linkedin-member-token",
+   "nonce": "R8rBHxDvW9No1UCpXhZJVg==",
+   "state": "SEALED",
+   "tag": "52e5b515adf06b77b8412653e44ea50cc8894a640a682216b49db6a582d7eb65",
+   "value_sha256": "2d70a9456589c7429214ab1a5b55036307c7877d2ae6deb50cc5d6cdf24d942d"
+  },
+  "SKAP://ecosystem/linkedin-stegverse-socials-secret": {
+   "binding": "@linkedin",
+   "ct": "r57YU0rO1JG+4p9QO+soikBsi+3+9IWNoGXFfVohE1Cn",
+   "kv_id": "ecosystem",
+   "label": "linkedin-stegverse-socials-secret",
+   "nonce": "iksCg5NEIaZ/6rR6tEj1MA==",
+   "state": "SEALED",
+   "tag": "e0a151d95323e753218beeae4d78eb76e74b853eec55ee69b3157229d4b0ae94",
+   "value_sha256": "4a12c62953859b134eb9e35a623f5604d3c885db6dd6cba9399c65667b8f2bed"
+  },
+  "SKAP://ecosystem/mistral-api-key": {
+   "binding": "@ecosystem",
+   "ct": "xcgHN0GgbetwTgwk2azrRUM8gkvaGYntuvVMIo9fdTpARYGvpRl0vu8zPyiZ",
+   "kv_id": "ecosystem",
+   "label": "mistral-api-key",
+   "nonce": "2CXSUofsa9UU6/Agnv/c6w==",
+   "state": "SEALED",
+   "tag": "712dca30bdd66453411ae44733e19b911f3a047811caf0129bb9252f1dd1ec16",
+   "value_sha256": "5d8850a63135f91aecf808515ca8a9f07305c341c0abac654b47a777427a8cfe"
+  },
+  "SKAP://ecosystem/offload-leg4-specimen": {
+   "binding": "@specimen",
+   "ct": "SnCsJplBpPLWYFsip67JqHb/G/5S+ZXV0NV+3/0gi+8xfr0Y3MShR7vkWE0F",
+   "kv_id": "ecosystem",
+   "label": "offload-leg4-specimen",
+   "nonce": "gWZ990NIqc8MVfEo3NGn2Q==",
+   "state": "SEALED",
+   "tag": "8094c98fa84b3177789bd1cc00d7e15f1b480285a45e9919c3dacbe32881d05a",
+   "value_sha256": "689062b6ea66bb4adf4d0055d590d6a176a9fecc8e3b7a6145529c6e0fb83ff9"
+  },
+  "SKAP://ecosystem/openai-api-key": {
+   "binding": "@ecosystem",
+   "ct": "pz/9z3ox0IjOCQfWRdca1+PhALaTEv3hZPGYr+O2ehONu/SXacb2JS4T5gQWJBlXQlEdr1koLP/FMCfGopvaQX9X63xR75WfTd6OHFI0Lw5HVpJsIceHWz5X++vl6nnHsXwp1sLAYJpd34QqSDBDxPTgblu3w+Ohi2EDlhNQR43xTDXi07T7OJB9gMC1qSqJlUs742uilJx+ppkr7xOj9kzBj7E=",
+   "kv_id": "ecosystem",
+   "label": "openai-api-key",
+   "nonce": "X1cVO8AG1LAPLLDtPFPYnA==",
+   "state": "SEALED",
+   "tag": "7327897b9b6c93327da11490419a966a496b997a1c1e5927778ffc446f89e616",
+   "value_sha256": "ae704469a666de079eedabceac0e1a4fb93ccb89099fe7b0c45d336bed1eca42"
+  },
+  "SKAP://ecosystem/paypal-api-key": {
+   "binding": "@treasury",
+   "ct": "Wz2eceglw77tXEctOOa48DrfwmCvSgF5mDPdhJTYTC9UeTL9fkbtCemwAlnKIAWMjxkLHXD2jf3/N0XrQZsW7rOcYYJ1fOiTC7YMriuA1l0tWiA/47oO9avwn2CgvuAeZNCypl61oMnjRkLfMZqSLleMBd1LxaQK5Y4287hZBkNi/czUAfus22bs9WeejTXmTaP0jRHvZ2ZgQ3Pvkzns0PfKuw==",
+   "kv_id": "ecosystem",
+   "label": "paypal-api-key",
+   "nonce": "cVryiDZHG+QdKi/HJwGLEg==",
+   "state": "SEALED",
+   "tag": "50f4666df25b6003c2ba35bf60957f46d5c013ddab3ce892537d8e299d614de3",
+   "value_sha256": "c61d85adc28cf6e41578f6c555fef966f5fd42468571b8796c0b736f55a4b4cc"
+  },
+  "SKAP://ecosystem/probe-2026-11-30": {
+   "binding": "@kv-workspace-ci",
+   "ct": "gVNs/VXB1Az9a+qaPo3frQNuUCM=",
+   "kv_id": "ecosystem",
+   "label": "probe-2026-11-30",
+   "nonce": "0T9ir8FO0k3eZJnKmxMjQg==",
+   "state": "REVOKED",
+   "tag": "95508f73f439e1570e9d5b87c64eb3e7ba0a1f3b6a7981b846b960d18c279278",
+   "value_sha256": "cf1223c72e33086dddc3472a36caa0328ee53ad35f19e3957449ae44e773636b"
+  },
+  "SKAP://ecosystem/probe-at-normalize": {
+   "binding": "@ecosystem",
+   "ct": "MXlvinSqW1OCFIhgiZruzvShCx26Ht6v",
+   "kv_id": "ecosystem",
+   "label": "probe-at-normalize",
+   "nonce": "t+v+1WlnoudV9hCCPv7vPA==",
+   "state": "REVOKED",
+   "tag": "26c41bdf1be266c85568afae8f54cbc015dfd5e46f18ecf889b987c645860448",
+   "value_sha256": "f43dce2b62b0cfd61ac8877d7035e9b9c56898b076557ee73ccdb284a1efb6ce"
+  },
+  "SKAP://ecosystem/probe-multiline": {
+   "binding": "@kv-workspace-ci",
+   "ct": "zUZbq6EgSfj6LVfR/1vyauNTGUr42i10k720vlnoQHsTipwUiel8OYlAHo4uw4yRUclSHAo1CThBlaSXTA0oIQ==",
+   "kv_id": "ecosystem",
+   "label": "probe-multiline",
+   "nonce": "T72o2AyxU0eTuHtPuRuKBQ==",
+   "state": "REVOKED",
+   "tag": "f08da9dca618119ad8595bb3cd06dd2bfe43953b102ece56ab10a298971bdedd",
+   "value_sha256": "8754fa27cd179988c18b778101a86e343d42236d9be0a500371bbe161d9001bb"
+  },
+  "SKAP://ecosystem/probe-preset": {
+   "binding": "@kv-workspace-ci",
+   "ct": "3w==",
+   "kv_id": "ecosystem",
+   "label": "probe-preset",
+   "nonce": "7tjYMGzMDfTxk3tskAEQBA==",
+   "state": "REVOKED",
+   "tag": "97290b2908000f880301f4fb8c20e409b3d29fa41335fa988003b4d5df8c5276",
+   "value_sha256": "2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881"
+  },
+  "SKAP://ecosystem/probe-retry": {
+   "binding": "@kv-workspace-ci",
+   "ct": "BA==",
+   "kv_id": "ecosystem",
+   "label": "probe-retry",
+   "nonce": "AjK3+HFYG7nsuj7gKHDSwA==",
+   "state": "REVOKED",
+   "tag": "a20b51c07b617dd9835b817e42c6e7cc7974b052a5383b343d6d251773027686",
+   "value_sha256": "2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881"
+  },
+  "SKAP://ecosystem/solana-rail-receptor-secret": {
+   "binding": "@rail-solana",
+   "ct": "9wLnVdbIlyt2BiLb+pKEDyTW4i0OHZyErHamkHxoaDWAYhMjxhlJXesodHJJBvz5DAc6ywoFyWKSA9el3RtJQwNN85WNUAOncsMy34LUgYDR+XBWBtBBfA==",
+   "kv_id": "ecosystem",
+   "label": "solana-rail-receptor-secret",
+   "nonce": "dAVHH4ZfpYZYiOehW38pkA==",
+   "state": "SEALED",
+   "tag": "004b0d1cb4415c3415acd389cefb7f666d52cdf3fd4b31ed6da4c1c0b49ee690",
+   "value_sha256": "b597b657ad6ce15f1c8cb1cfe341805009a0182433a5e1a430a503a86f0fde0c"
+  },
+  "SKAP://ecosystem/specimen-first-deposit": {
+   "binding": "@specimen",
+   "ct": "gZYn8P38jb2IgL6yEHjMyjzO36eNSJ30JXJgz1Z5U2mnVOz5pA==",
+   "kv_id": "ecosystem",
+   "label": "specimen-first-deposit",
+   "nonce": "5IfRUcF3aaeXChxVO7NJ0g==",
+   "state": "REVOKED",
+   "tag": "8ec9a5d988235478603a0cf920c7691707d2dc86b0b1200b351224d5ee29f12f",
+   "value_sha256": "c68bac2a379f8dba8e4452a3648153d5bf87b5fe2b597be798a0e3d8ab998d72"
+  },
+  "SKAP://ecosystem/stegverse-llc-ein": {
+   "binding": "@ecosystem",
+   "ct": "UGWwvAZgDVkxfQ==",
+   "kv_id": "ecosystem",
+   "label": "stegverse-llc-ein",
+   "nonce": "PjZmmablN9TqqDNWwTuc5g==",
+   "state": "SEALED",
+   "tag": "2dcecefcd7eb14074e3b184047b867d43078bef7c405926e69dc280d58f47806",
+   "value_sha256": "73847ccb803da9621b10e66146671f9192767d18ee7c480f4750245a7395b491"
+  },
+  "SKAP://ecosystem/stripe-api-key": {
+   "binding": "@hilgate",
+   "ct": "iCzTS6RAhjUdZKCt7CviHEwD7vbRrD1/uM9ai0Pv1Rb+QQ3rvP+TuLWsS/WKTVPi22aQrEHpPeZo1VdJtSZO/N3cltVtD3g9ezHAWYBOAKwSw5VIPIoITxs3pJNlqdQvIka4PPNJjxt3xIE=",
+   "kv_id": "ecosystem",
+   "label": "stripe-api-key",
+   "nonce": "58DUk/SExH6AVLfqjeGsFw==",
+   "state": "SEALED",
+   "tag": "cad46f120cf722b49274359ece594a61e3b0ebe02f8ce83d1326806336acaf71",
+   "value_sha256": "d63c35f8df2d23d15b07f4cb6f7065fc56fc904f141b2b792bf1e2e64376bc95"
+  },
+  "SKAP://ecosystem/stripe-secret-key": {
+   "binding": "@anchor-service-act",
+   "ct": "l8CFcV2/+ZcEP5G5kMBf4iTaugg78aSBJ5dkkmElicS7UIjg+iYCCii47CqBFai8Z2/Q2kbk1yY/75wJJvPUlX9uGPvFfkD47AnC3KqZkTX0VGR2oEMok28wJynIiLBwHAKTry5e6StMMGo=",
+   "kv_id": "ecosystem",
+   "label": "stripe-secret-key",
+   "nonce": "2OWBSVHLAuXvTulMga6ymA==",
+   "state": "SEALED",
+   "tag": "db59d24366675d80cba16396718faba59c79c5580d81adfb002eb3bf2c1c38d5",
+   "value_sha256": "c6c8177008aeb0b959281ca39117ee76f005618650e63d257034b75b03292358"
+  },
+  "SKAP://ecosystem/synology-dsm-muse": {
+   "binding": "@randolphcloud",
+   "ct": "z6DprEM2aAHH",
+   "kv_id": "ecosystem",
+   "label": "synology-dsm-muse",
+   "nonce": "wQKfx1DDE66ILVuayuUWmw==",
+   "state": "SEALED",
+   "tag": "424aa1b6f098191d8142d6f708156370b98743b11a288283b540efad2aa3af61",
+   "value_sha256": "4f8a8e18c4239fd8b567e0fc44cfe2845da6dc02f6267b5d7c1c1ddadd49dcbe"
+  },
+  "SKAP://ecosystem/uspto-odp-api-key": {
+   "binding": "@ecosystem",
+   "ct": "ZheLv3U+BjbbDqittxlha8xzFVVbgzRkPF352jkZ",
+   "kv_id": "ecosystem",
+   "label": "uspto-odp-api-key",
+   "nonce": "hOV205IS7dGT0gMdqZOrSQ==",
+   "state": "SEALED",
+   "tag": "7f54abe119a7bc31e16a7cfcb422e6e6ae04bbcefea8980d833fe899c9336f43",
+   "value_sha256": "e1b85a48177080f0e679eb027c097ecfff477b429f8f5aa9ecbe4194967d8d7d"
+  },
+  "SKAP://ecosystem/x-stegverse-password": {
+   "binding": "@x",
+   "ct": "uzYTAfCq1DV2XU+wQxs=",
+   "kv_id": "ecosystem",
+   "label": "x-stegverse-password",
+   "nonce": "NOCqfi6/fxQweUMvx5Nsjw==",
+   "state": "SEALED",
+   "tag": "9f95fc9d73a7a245fbf640628d9135d13979b624b9cb6cc36c0fefad509cd0cb",
+   "value_sha256": "532caafa57681d11756fc719905bd496fe7c519c5d87a01dc0e5eb88eb5d4800"
+  }
+ }
+}

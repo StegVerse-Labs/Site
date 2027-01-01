@@ -1,0 +1,9 @@
+[Unit]
+Description=KV Assistant demand socket: the standing invitation on 127.0.0.1:8809. The component itself is NOT resident; an arriving act instantiates kv-assistant.service against the state on disk, and the instance dismisses itself when idle.
+
+[Socket]
+ListenStream=127.0.0.1:8809
+Service=kv-assistant.service
+
+[Install]
+WantedBy=sockets.target

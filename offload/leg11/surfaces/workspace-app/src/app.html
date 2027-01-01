@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WorkSpace</title>
+<link rel="manifest" href="/workspace/manifest.webmanifest">
+<meta name="theme-color" content="#0d1117">
+<link rel="apple-touch-icon" href="/workspace/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="WorkSpace">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, sans-serif;
+         background: #0d1117; color: #e6edf3; }
+  header { padding: 28px 20px 8px; max-width: 860px; margin: 0 auto; }
+  h1 { font-size: 28px; margin: 0 0 6px; }
+  header p { color: #9aa7b4; margin: 0; line-height: 1.5; }
+  main { max-width: 860px; margin: 0 auto; padding: 12px 20px 48px;
+         display: grid; gap: 16px; }
+  .card { background: #161b22; border: 1px solid #2b3440; border-radius: 12px;
+          padding: 18px; }
+  .card h2 { font-size: 17px; margin: 0 0 4px; }
+  .card .sub { color: #9aa7b4; font-size: 14px; margin: 0 0 12px;
+               line-height: 1.5; }
+  label { display: block; font-size: 13px; color: #9aa7b4; margin: 10px 0 4px; }
+  input, select, textarea { width: 100%; padding: 10px; font-size: 16px;
+    background: #0d1117; color: #e6edf3; border: 1px solid #2b3440;
+    border-radius: 8px; }
+  button { margin-top: 14px; padding: 12px 18px; font-size: 16px; width: 100%;
+    background: #e6edf3; color: #0d1117; border: 0; border-radius: 8px;
+    font-weight: 600; cursor: pointer; }
+  button.secondary { background: #21262d; color: #e6edf3;
+    border: 1px solid #2b3440; }
+  button.small { width: auto; padding: 8px 14px; font-size: 14px;
+    margin-top: 10px; }
+  .out { white-space: pre-wrap; font-size: 15px; line-height: 1.55;
+         margin-top: 14px; }
+  .kvline { font-size: 15px; line-height: 1.6; }
+  .checks label { display: flex; gap: 8px; align-items: center; color: #e6edf3;
+    font-size: 15px; margin: 6px 0; }
+  .checks input { width: auto; }
+  .fieldrow { display: flex; align-items: center; gap: 6px; }
+  .fieldrow .at { font-size: 18px; color: #9aa7b4; }
+  .fieldrow input { flex: 1; }
+  footer { max-width: 860px; margin: 0 auto; padding: 0 20px 40px;
+    color: #6e7b8a; font-size: 13px; line-height: 1.6; }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+<header>
+  <h1>WorkSpace</h1>
+  <p>Where vaults work together. A question that spans vaults gets
+     one coordinator, one fee split across them, and every step
+     receipted in the vaults it touched.</p>
+</header>
+<main>
+  <section class="card" id="demoBar">
+    <label>Already have your KV?</label>
+    <div class="fieldrow">
+      <span class="at">@</span>
+      <input id="memberHandle" autocomplete="off"
+        placeholder="Enter name here" enterkeyhint="go">
+    </div>
+    <div class="out" id="memberOut"></div>
+  </section>
+
+  <section class="card">
+    <h2 id="wsTitle">Demo workspace</h2>
+    <p class="sub" id="wsStatus">Loading...</p>
+    <div class="checks" id="kvChecks"></div>
+    <label>Ask across the checked vaults</label>
+    <textarea id="acrossQ" rows="2"
+      placeholder="A question no single vault can answer alone"></textarea>
+    <label>Coordination size</label>
+    <select id="tier"><option value="E0">None (free)</option>
+      <option value="E1" selected>Standard</option>
+      <option value="E2">Extended</option></select>
+    <button onclick="askAcross()">Ask across</button>
+    <button class="secondary" onclick="express()">Check for standing cross-vault work</button>
+    <div class="out" id="wsOut"></div>
+    <button class="secondary small hidden" id="demoReturn"
+      onclick="returnToDemo()">Return to the demo</button>
+  </section>
+</main>
+<footer>
+  A workspace grants no authority by itself. Coordination happens
+  only where the records themselves show a question spanning vaults,
+  and the coordinator stands only inside that workspace, for that
+  work.
+</footer>
+<script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("/workspace/sw.js",
+    { scope: "/workspace/" }).catch(() => {});
+}
+const API = "/workspace/api";
+let MODE = "demo";
+let SET = ["MyKV-DEMO", "OrgKV-DEMO-ORG"];
+function fmtUSD(micro) {
+  if (!micro) return "free";
+  const d = micro / 1000000;
+  return "$" + (d < 0.01 ? d.toFixed(4) : d.toFixed(2));
+}
+async function post(p, obj) {
+  const r = await fetch(API + p, { method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(obj) });
+  return r.json();
+}
+async function get(p) { const r = await fetch(API + p); return r.json(); }
+async function loadWorkspace() {
+  const w = await get("/workspace");
+  if (w.error) { document.getElementById("wsStatus").textContent =
+    w.error; return; }
+  const mine = w.necessities.filter(n =>
+    n.kvs.every(k => SET.includes(k)));
+  const nec = mine.length
+    ? mine.map(n => "a question spanning " +
+        n.kvs.join(", ")).join("\n")
+    : "none standing";
+  document.getElementById("wsTitle").textContent =
+    MODE === "demo" ? "Demo workspace" : "Your workspace";
+  document.getElementById("wsStatus").textContent =
+    "Vaults: " + SET.join(", ") +
+    "\nCoordinator: " + (w.eos_standing ? "standing" : "not active") +
+    "\nCross-vault work waiting: " + nec;
+  document.getElementById("kvChecks").innerHTML = SET.map(k =>
+    "<label><input type='checkbox' class='kvcheck' value='" + k +
+    "' checked> " + k + "</label>").join("");
+  document.getElementById("demoReturn").classList.toggle("hidden",
+    MODE === "demo");
+}
+function cleanHandle(v) { return v.trim().replace(/^@+/, ""); }
+async function openMyKV() {
+  const h = cleanHandle(document.getElementById("memberHandle").value);
+  if (!h) return;
+  document.getElementById("memberOut").textContent = "";
+  const rec = await post("/recognize", { handle: h });
+  if (rec.error) { document.getElementById("memberOut").textContent =
+    rec.error; return; }
+  if (!rec.recognized) return;
+  MODE = "member";
+  SET = rec.kvs.map(k => k.kv_id);
+  try { localStorage.setItem("ws_handle", h); } catch (e) {}
+  document.getElementById("demoBar").classList.add("hidden");
+  loadWorkspace();
+}
+document.getElementById("memberHandle").addEventListener("keydown",
+  (e) => { if (e.key === "Enter") { e.preventDefault(); openMyKV(); } });
+document.getElementById("memberHandle").addEventListener("change",
+  () => openMyKV());
+function returnToDemo() {
+  try { localStorage.removeItem("ws_handle"); } catch (e) {}
+  location.reload();
+}
+async function askAcross() {
+  const ids = Array.from(document.querySelectorAll(".kvcheck:checked"))
+    .map(x => x.value);
+  const q = document.getElementById("acrossQ").value.trim();
+  if (ids.length < 2) { document.getElementById("wsOut").textContent =
+    "Check at least two vaults: a cross-vault question needs two."; return; }
+  if (!q) return;
+  const r = await post("/ask_across", { kv_ids: ids, question: q,
+    tier: document.getElementById("tier").value });
+  if (r.error) { document.getElementById("wsOut").textContent = r.error;
+    return; }
+  document.getElementById("wsOut").textContent = r.answered
+    ? (r.answer ? r.answer + "\n" : "") +
+      "The question did span those vaults. Coordinator brought in: " +
+      (r.eos_born ? "yes" : "no") +
+      "\nFee, split across the vaults: " +
+      Object.entries(r.fee_shares_microusd || {})
+        .map(([k, v]) => k + " " + fmtUSD(v)).join(", ")
+    : "That question doesn't span the checked vaults: " +
+      (r.reason || "");
+  loadWorkspace();
+}
+async function express() {
+  const r = await post("/workspace/express", {});
+  document.getElementById("wsOut").textContent = r.expressed
+    ? "Standing cross-vault work found and expressed: " +
+      r.expressed.join(", ")
+    : "No cross-vault work is standing. Nothing to do is the correct answer here.";
+  loadWorkspace();
+}
+(async function init() {
+  let saved = null;
+  try { saved = localStorage.getItem("ws_handle"); } catch (e) {}
+  if (saved) {
+    const rec = await post("/recognize", { handle: saved });
+    if (!rec.error && rec.recognized &&
+        rec.kvs[0].standing.chain_verdict === "MATCH") {
+      MODE = "member";
+      SET = rec.kvs.map(k => k.kv_id);
+      document.getElementById("demoBar").classList.add("hidden");
+    }
+  }
+  loadWorkspace();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+[Unit]
+Description=KV member interface (one-card entry + EOS over the member KV)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=__LEG11_WORKSPACE__/kv-interface-service
+Environment=KV_INTERFACE_PORT=8825
+ExecStart=/usr/bin/python3 __LEG11_WORKSPACE__/kv-interface-service/run.py
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

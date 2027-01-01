@@ -1,0 +1,186 @@
+{
+ "items": [
+  {
+   "item_id": "SANDBOX-EOS-ITEM-001",
+   "state": "INGRESS_ACCEPTED",
+   "artifact": "SANDBOX__EOS__ITEM__001.md",
+   "artifact_drive_id": "15OZ0IjKFh7bs7v3sTVtCBgogcO2dNidw",
+   "submitted_at": "2026-11-28T09:18:56Z",
+   "fixture": true,
+   "message_sha256": "ac9e014441acc483ef92d8632c2bdb7fdda0a268ff51911845e634f8e887074c"
+  },
+  {
+   "item_id": "SANDBOX-EOS-ITEM-002",
+   "state": "INGRESS_ACCEPTED",
+   "artifact": "SANDBOX__EOS__ITEM__002.md",
+   "artifact_drive_id": "1zZw1OkzaYy3PVaVD0PaRqulKvOdnovGU",
+   "artifact_bytes": 1012,
+   "artifact_md5": "bd6ec21f6000db42e7038c184355c27e",
+   "message_sha256": "8fb2ee5fb1007dd0907b83aeb776597fb0c5ca22572fa0f813c6b70f1557595c",
+   "receiver": {
+    "name": "SV-011 \u2014 Build Lanes Sandbox (determination chamber)",
+    "folder_id": "1f2yOXsTdnnWhjs6B9eUg24g6yvNKmIHK",
+    "index_id": "1Rohb4E-RGg9Drhg2SCCKYqYeonqqtdAl",
+    "index_name": "SANDBOX__INDEX__CURRENT.json",
+    "append_writer": "Claude lane (coordinator) \u2014 until a Record Keeper is seated"
+   },
+   "submitted_at": "2026-11-28T18:13:25Z",
+   "fixture": false,
+   "fence": "Ingress accepted at the receiver. This receipt proves filing only \u2014 not review and not a determination; deliberation is a separate lifecycle predicate, projected in the output window from the receiver's record.",
+   "cadence": {
+    "awaiting": 1,
+    "deliberated_total": 1,
+    "determinations_24h": 1,
+    "position": 1,
+    "bound": {
+     "first_review_within_hours": 1,
+     "deliberated_response_within_hours": 2,
+     "text": "batch review at lane entry; first review within the hour, deliberated response within two hours \u2014 a property of lane scheduling"
+    },
+    "estimate": {
+     "window": "first review within the hour, deliberated response within two hours (the scheduling bound)",
+     "basis": "scheduling bound \u2014 measured data insufficient (1 determination(s) on record, fewer than 3)",
+     "sufficient_data": false,
+     "label": "estimate from measured cadence, not a promise"
+    },
+    "computed_at": "2026-11-28T18:13:25Z"
+   }
+  },
+  {
+   "item_id": "SANDBOX-EOS-ITEM-003",
+   "state": "INGRESS_ACCEPTED",
+   "artifact": "SANDBOX__EOS__ITEM__003.md",
+   "artifact_drive_id": "1LRAWpMR9UVuSPL8x16Cn7RzZKyfmmQpo",
+   "artifact_bytes": 1092,
+   "artifact_md5": "b2277c0f1c881a158d593d8c59de0884",
+   "message_sha256": "c2217f3f1552eac63d999797c8f1899115907dc8482f8b235cb1056f8fbc83ed",
+   "receiver": {
+    "name": "SV-011 \u2014 Build Lanes Sandbox (determination chamber)",
+    "folder_id": "1f2yOXsTdnnWhjs6B9eUg24g6yvNKmIHK",
+    "index_id": "1Rohb4E-RGg9Drhg2SCCKYqYeonqqtdAl",
+    "index_name": "SANDBOX__INDEX__CURRENT.json",
+    "append_writer": "Claude lane (coordinator) \u2014 until a Record Keeper is seated"
+   },
+   "submitted_at": "2026-11-29T02:27:49Z",
+   "fixture": true,
+   "fence": "Ingress accepted at the receiver. This receipt proves filing only \u2014 not review and not a determination; deliberation is a separate lifecycle predicate, projected in the output window from the receiver's record.",
+   "cadence": {
+    "awaiting": 2,
+    "deliberated_total": 1,
+    "determinations_24h": 1,
+    "position": 2,
+    "bound": {
+     "first_review_within_hours": 1,
+     "deliberated_response_within_hours": 2,
+     "text": "batch review at lane entry; first review within the hour, deliberated response within two hours \u2014 a property of lane scheduling"
+    },
+    "estimate": {
+     "window": "first review within the hour, deliberated response within two hours (the scheduling bound)",
+     "basis": "scheduling bound \u2014 measured data insufficient (1 determination(s) on record, fewer than 3)",
+     "sufficient_data": false,
+     "label": "estimate from measured cadence, not a promise"
+    },
+    "computed_at": "2026-11-29T02:27:49Z"
+   }
+  },
+  {
+   "item_id": "SANDBOX-EOS-ITEM-004",
+   "state": "INGRESS_ACCEPTED",
+   "chamber": "sv-011",
+   "message_sha256": "8e3dd809de87ec7f80335965e641a8747025d2a03b58619aea9c5a52911eda0f",
+   "fixture": true,
+   "submitted_at": "2026-11-29T02:52:13Z",
+   "fee": {
+    "amount_usd": "0.00",
+    "status": "FIXTURE_NO_CHARGE"
+   },
+   "artifact": "SANDBOX__EOS__ITEM__004.md",
+   "artifact_drive_id": "10tj2JfV4fJvt0C-cRoHm5oc2MoNe802j",
+   "artifact_bytes": 967,
+   "artifact_md5": "83e3728703cfde3e35db9ac0001a097e",
+   "receiver": {
+    "name": "SV-011 \u2014 Build Lanes Sandbox (determination chamber)",
+    "folder_id": "1f2yOXsTdnnWhjs6B9eUg24g6yvNKmIHK",
+    "index_id": "1Rohb4E-RGg9Drhg2SCCKYqYeonqqtdAl",
+    "index_name": "SANDBOX__INDEX__CURRENT.json",
+    "append_writer": "Claude lane (coordinator) \u2014 until a Record Keeper is seated"
+   },
+   "continuations": [
+    {
+     "id": "legal-briefs",
+     "name": "Legal Briefs",
+     "url": "https://legal-briefs.stegverse.com",
+     "terms": "$6 claim + $23 service + 1% escrow (prices of record)",
+     "note": "Work that becomes a legal matter continues on the board: a lawyer claims the brief, documents move under Doc Escrow custody, settlement is receipted."
+    },
+    {
+     "id": "doc-escrow",
+     "name": "Doc Escrow",
+     "url": "https://legal-briefs.stegverse.com",
+     "terms": "no standalone price \u2014 custody rides the Legal Briefs flow",
+     "note": "Deposit the underlying documents under escrow custody, referenced by hash from the filing; the table holds records, never the assets."
+    }
+   ],
+   "fence": "Ingress accepted at the receiver. This receipt proves filing only \u2014 not review and not a determination; deliberation is a separate lifecycle predicate, projected in the output window from the receiver's record.",
+   "cadence": {
+    "awaiting": 3,
+    "deliberated_total": 1,
+    "determinations_24h": 1,
+    "position": 3,
+    "bound": {
+     "first_review_within_hours": 1,
+     "deliberated_response_within_hours": 2,
+     "text": "batch review at lane entry; first review within the hour, deliberated response within two hours \u2014 a property of lane scheduling"
+    },
+    "estimate": {
+     "window": "first review within the hour, deliberated response within two hours (the scheduling bound)",
+     "basis": "scheduling bound \u2014 measured data insufficient (1 determination(s) on record, fewer than 3)",
+     "sufficient_data": false,
+     "label": "estimate from measured cadence, not a promise"
+    },
+    "computed_at": "2026-11-29T02:52:13Z"
+   }
+  },
+  {
+   "item_id": "HILGATE-DEMO-ITEM-001",
+   "state": "INGRESS_ACCEPTED",
+   "chamber": "hilgate-demo",
+   "message_sha256": "88e4b767dedd64456cd9ccd02a1c40945eafdb7a8340a253368920ac08298ca0",
+   "fixture": false,
+   "submitted_at": "2026-11-29T02:52:46Z",
+   "fee": {
+    "amount_usd": "0.10",
+    "status": "ACCRUED_TO_CHAMBER",
+    "accrued_micro": 100000,
+    "settlement": "accrued to the chamber account; settled against the chamber subscription"
+   },
+   "artifact": "HILGATE__DEMO__ITEM__001.md",
+   "artifact_drive_id": "127yAgoEwmP9Dj-h2FZGYkcy8sji1_6AA",
+   "artifact_bytes": 1007,
+   "artifact_md5": "85520b9befe939bed1031f2964276fc0",
+   "receiver": {
+    "name": "HIL Gate \u2014 demonstration chamber",
+    "folder_id": "1uchERnxgwuS4FxlaC1XwaYySKZoWQvL2",
+    "index_id": "1M1Pwe3lyCkdUgrJgWRq8Db1Fodk_jyXr",
+    "append_writer": "Claude lane (coordinator) \u2014 until a Record Keeper is seated"
+   },
+   "continuations": [
+    {
+     "id": "legal-briefs",
+     "name": "Legal Briefs",
+     "url": "https://legal-briefs.stegverse.com",
+     "terms": "$6 claim + $23 service + 1% escrow (prices of record)",
+     "note": "Work that becomes a legal matter continues on the board: a lawyer claims the brief, documents move under Doc Escrow custody, settlement is receipted."
+    },
+    {
+     "id": "doc-escrow",
+     "name": "Doc Escrow",
+     "url": "https://legal-briefs.stegverse.com",
+     "terms": "no standalone price \u2014 custody rides the Legal Briefs flow",
+     "note": "Deposit the underlying documents under escrow custody, referenced by hash from the filing; the table holds records, never the assets."
+    }
+   ],
+   "fence": "Ingress accepted at the receiver. This receipt proves filing only \u2014 not review and not a determination; deliberation is a separate lifecycle predicate, projected in the output window from the receiver's record."
+  }
+ ]
+}

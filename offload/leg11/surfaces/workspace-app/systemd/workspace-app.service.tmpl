@@ -1,0 +1,14 @@
+[Unit]
+Description=WorkSpace App (cross-KV coordination surface, GEN 16)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=__LEG11_WORKSPACE__/workspace-app
+Environment=WORKSPACE_APP_PORT=8827
+ExecStart=/usr/bin/python3 __LEG11_WORKSPACE__/workspace-app/run.py
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

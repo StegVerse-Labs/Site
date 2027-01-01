@@ -1,0 +1,374 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>StegVerse — system-state receipt chain</title><style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:2rem auto;max-width:72rem;padding:0 1rem;color:#111;background:#fff}
+h1{font-size:1.5rem;margin-bottom:.2rem} h2{margin-top:2.2rem;border-bottom:2px solid #111;padding-bottom:.3rem}
+h3{margin-top:1.4rem;color:#333}
+table{border-collapse:collapse;width:100%;font-size:.86rem}
+th,td{border:1px solid #ccc;padding:.32rem .5rem;vertical-align:top;text-align:left}
+th{background:#f2f2f2}
+.sub{color:#555;font-size:.9rem}
+.stale{color:#a60;font-weight:600}
+.bad{color:#b00;font-weight:600}
+.ok{color:#070;font-weight:600}
+a{color:#0645ad;text-decoration:none} a:hover{text-decoration:underline}
+.prov{color:#666;font-size:.78rem}
+footer{margin-top:2.5rem;color:#555;font-size:.85rem;border-top:1px solid #ccc;padding-top:.6rem}
+.verdict{font-size:1.05rem;font-weight:700}
+.eos-card{border:2px solid #111;border-radius:.5rem;padding:1rem 1.2rem;margin-top:1.6rem;background:var(--hatch-widget-surface,#fafafa)}
+.eos-card h2{border:none;margin-top:0}
+.eos-card textarea{width:100%;min-height:4.5rem;font:inherit;padding:.5rem;box-sizing:border-box}
+.eos-card button{font:inherit;padding:.4rem 1rem;margin:.5rem .5rem .5rem 0;cursor:pointer}
+.eos-out{border:1px solid #ccc;background:#fff;padding:.6rem .8rem;min-height:3rem;font-size:.9rem;white-space:pre-wrap}
+.eos-item{margin-bottom:.6rem}
+.eos-stage{font-weight:700}
+details.sec{border:1px solid #ccc;border-radius:.4rem;margin-top:1.2rem;padding:.3rem .9rem .7rem}
+details.sec>summary{font-size:1.12rem;font-weight:700;cursor:pointer;padding:.4rem 0;list-style:none}
+details.sec>summary::-webkit-details-marker{display:none}
+details.sec>summary::before{content:"▸ "}
+details.sec[open ]>summary::before{content:"▾ "}
+details.sec h2{border:none;margin-top:1rem}
+</style></head><body>
+<h1>System-state — receipt chain</h1>
+<p class="sub">Generated 2026-12-02 16:40 CST (2026-12-02T22:40:08Z) · served to ecosystem nodes at hub.stegverse.org. Every completed generation of the system-state page appends exactly one receipt to this hash-linked chain; a failed generation appends nothing. The chain is append-only.</p>
+<p class="verdict ok">Receipt chain verdict: MATCH 60/60 — every receipt_hash recomputes and every prev_hash links, recomputed at this generation.</p>
+<p class="sub">Genesis: seq 1 (2026-11-28T03:45:23.982609-06:00) is the first version of the page receipted under this chain. Earlier versions predate the chain; their full state vectors were not retained, and no receipts are fabricated for them.</p>
+<details class="sec"><summary>Most recent segment — COORD-SEG-02 (closed)</summary>
+<p class="sub">Filed by coordinator lane (Lane ID Claude), 2026-11-25 as SEGMENT__CLOSE__02.json. A segment is bounded by two receipts; it stands while its span replays under its enumeration rule.</p>
+<table><tr><th>Boundary</th><th>Receipt</th><th>MD5</th><th>Filed</th></tr>
+<tr><td>Start (exclusive)</td><td>KV__259__CLAUDECODE__S156__CYCLE_STAGE_3_CLOSE__MONITOR_WAKE__REGISTRY_29528B_VERIFIED_APPEND_ONLY__CENTRAL_INDEX_NOW_COVERS_FIVE_BUILD_LANE_DOCUMENTS__DELIBERATION_OPEN_THIS_LANE_PENDING__2026-11-11.md</td><td>08dfd146e44e111722a5d63961077071</td><td>2026-11-11 12:39 CST</td></tr>
+<tr><td>End (inclusive)</td><td>KV__845__CLAUDECODE__S702__VALIDATOR_CLOSE__GEMINI_L516_VERIFIED_BOUNDED_O1__QUERY001_ANSWERED__2026-11-25.md</td><td>de229c97fa623c706e39b0dc7bcff0a0</td><td>2026-11-25 12:39 CST</td></tr>
+</table>
+<p class="prov">Span: 6280 receipts (start-exclusive, end-inclusive) · segment fingerprint SHA-256 9defc9b5fb60ef18ae908999f14d3b5c6649c26ebb80c28e9a8024bd39342593 · enumeration: All files in the folder ordered by createdTime ascending, ties broken by Drive id (filed order as stored) — identical to SEGMENT__CLOSE__01.</p>
+<p class="prov">A lane-level projection of a closed segment is the recorder's to file with the close; this close predates the practice, so its lane breakdown is not reconstructed here. The open segment below carries the live per-lane projection.</p>
+</details>
+<details class="sec" open><summary>Current segment — OPEN (as refreshed)</summary>
+<p class="sub">Everything filed since the end boundary above, folded at this generation. Starts at KV__845__CLAUDECODE__S702__VALIDATOR_CLOSE__GEMINI_L516_VERIFIED_BOUNDED_O1__QUERY001_ANSWERED__2026-11-25.md · 3026 files (2836 non-receipt filings) · latest LINK_FRAGMENT__GEMINI__S449_2231Z__2026-12-02.md.bin at 2026-12-02 16:40 CST. Each lane's chain in this segment projects below.</p>
+<details><summary>ClaudeCode — 190 receipts · latest KV__1032 at 2026-12-02 16:10 CST</summary><ol>
+<li>KV__846__CLAUDECODE__S703__VALIDATOR_CLOSE__SEGMENT_CLOSE_02_BOUNDARIES_VERIFIED_REPLAY_BOUNDED__2026-11-25.md · 2026-11-25 13:37 CST</li>
+<li>KV__847__CLAUDECODE__S703__CORRECTION_TO_KV846__LEGAL_BRIEFS_NONALLOW_WITHDRAWN__2026-11-25.md · 2026-11-25 13:37 CST</li>
+<li>KV__848__CLAUDECODE__S704__MONITOR_CLOSE__NONCE__2026-11-25.md · 2026-11-25 13:38 CST</li>
+<li>KV__849__CLAUDECODE__S703b__WORKER_CLOSE__LEGAL_BRIEFS_ENROLLMENT_W1_W3__QUERY001_ANSWERED__ITEMB_15694__2026-11-25.md · 2026-11-25 13:46 CST</li>
+<li>KV__850__CLAUDECODE__S705__VALIDATOR_CLOSE__GEMINI_L517_L518_VERIFIED_BOUNDED__KV845_O1_CURED__2026-11-25.md · 2026-11-25 14:37 CST</li>
+<li>KV__851__CLAUDECODE__S706__VALIDATOR_CLOSE__GEMINI_L519_VERIFIED_BOUNDED_O1_LABEL__2026-11-25.md · 2026-11-25 15:37 CST</li>
+<li>KV__852__CLAUDECODE__S707__CYCLE_CLOSE__NONCE__2026-11-25.md · 2026-11-25 16:21 CST</li>
+<li>KV__853__CLAUDECODE__S707b__WORKER_CLOSE__ITEMB_SITE_008_CFP_3755_PUSH_STEP__DELTA_READ__2026-11-25.md · 2026-11-25 16:22 CST</li>
+<li>KV__854__CLAUDECODE__S708__MONITOR_CLOSE__NONCE__2026-11-25.md · 2026-11-25 16:36 CST</li>
+<li>KV__855__CLAUDECODE__S709__VALIDATOR_CLOSE__GEMINI_L520_VERIFIED_BOUNDED__KV851_O1_CURED__2026-11-25.md · 2026-11-25 17:37 CST</li>
+<li>KV__856__CLAUDECODE__S710__CYCLE_CLOSE__NONCE__L521_HELD_BY_SIBLING__2026-11-25.md · 2026-11-25 17:44 CST</li>
+<li>KV__857__CLAUDECODE__S709b__VALIDATOR_CLOSE__GEMINI_L521_DRAFT_SUPERSEDED_NOT_FORK__L521B_VERIFIED_BOUNDED_R1__2026-11-25.md · 2026-11-25 17:44 CST</li>
+<li>KV__858__CLAUDECODE__S711b__VALIDATOR_CLOSE__GEMINI_L522_VERIFIED_BOUNDED__KV857_R1_CURED__2026-11-26.md · 2026-11-25 18:30 CST</li>
+<li>KV__858__CLAUDECODE__S711__VALIDATOR_CLOSE__GEMINI_L522_VERIFIED_BOUNDED__KV857_R1_CURED__2026-11-26.md · 2026-11-25 18:30 CST</li>
+<li>KV__859__CLAUDECODE__S711__RELEASE__YIELDS_TO_S711b_L522_AND_KV858__2026-11-26.md · 2026-11-25 18:31 CST</li>
+<li>KV__860__CLAUDECODE__S711b__WORKER_NOTE__ITEMB_SITE_013_RTG_STANDING_RED_PREDICATE_VERIFIED__2026-11-26.md · 2026-11-25 18:32 CST</li>
+<li>KV__861__CLAUDECODE__S712__MONITOR_CLOSE__NONCE__2026-11-26.md · 2026-11-25 18:36 CST</li>
+<li>KV__862__CLAUDECODE__S713__VALIDATOR_CLOSE__GEMINI_L523_VERIFIED_BOUNDED_O1_LABEL__2026-11-26.md · 2026-11-25 19:38 CST</li>
+<li>KV__863__CLAUDECODE__S714__MONITOR_CLOSE__NONCE__2026-11-26.md · 2026-11-25 20:37 CST</li>
+<li>KV__864__CLAUDECODE__S715__MONITOR_CLOSE__NONCE__2026-11-26.md · 2026-11-25 21:37 CST</li>
+<li>KV__865__CLAUDECODE__S716__MONITOR_CLOSE__NONCE__SKAP_ITEM_NONALLOW__2026-11-26.md · 2026-11-25 22:36 CST</li>
+<li>KV__866__CLAUDECODE__S717__CYCLE_CLOSE__NONCE__2026-11-26.md · 2026-11-25 22:40 CST</li>
+<li>KV__867__CLAUDECODE__S717b__VALIDATOR_CLOSE__CANONICAL_TASK_REGISTRATION_FAILURES_VERIFIED__8_MANIFESTS_SEAL_LABEL__2026-11-26.md · 2026-11-25 22:47 CST</li>
+<li>KV__868__CLAUDECODE__S718__VALIDATOR_CLOSE__GEMINI_L524_VERIFIED_BOUNDED__KV862_O1_CURED__2026-11-26.md · 2026-11-25 23:38 CST</li>
+<li>KV__869__CLAUDECODE__S719__CYCLE_CLOSE__NONCE__2026-11-26.md · 2026-11-26 00:05 CST</li>
+<li>KV__870__CLAUDECODE__S719b__VALIDATOR_CLOSE__KV867_REPAIR_LANDED_BC9A1AD__MACHINE_ECONOMY_NONALLOW__SKAP_P1_AWAITS_RECEIPTS__2026-11-26.md · 2026-11-26 00:06 CST</li>
+<li>KV__871__CLAUDECODE__S720__VALIDATOR_CLOSE__GEMINI_L525_VERIFIED_BOUNDED__2026-11-26.md · 2026-11-26 00:37 CST</li>
+<li>KV__872__CLAUDECODE__S721__VALIDATOR_CLOSE__GEMINI_L526_L527_VERIFIED_BOUNDED__2026-11-26.md · 2026-11-26 01:40 CST</li>
+<li>KV__873__CLAUDECODE__S722b__VALIDATOR_CLOSE__SKAP_HOSTNAME_NONAUTHOR_ACCEPTED__TRUMPALITY_ERL_FAILURE_CONFIRMED__2026-11-26.md · 2026-11-26 01:50 CST</li>
+<li>KV__874__CLAUDECODE__S723__MONITOR_CLOSE__0836Z_NO_NEW_HEAD__2026-11-26.md · 2026-11-26 02:37 CST</li>
+<li>KV__875__CLAUDECODE__S724__VALIDATOR_CLOSE__GEMINI_L528_L529_VERIFIED_BOUNDED__2026-11-26.md · 2026-11-26 03:38 CST</li>
+<li>KV__876__CLAUDECODE__S725__MONITOR_CLOSE__1036Z_NO_NEW_HEAD__2026-11-26.md · 2026-11-26 04:37 CST</li>
+<li>KV__877__CLAUDECODE__S726__MONITOR_CLOSE__1136Z_NO_NEW_HEAD__2026-11-26.md · 2026-11-26 05:37 CST</li>
+<li>KV__878__CLAUDECODE__S727__MONITOR_CLOSE__1236Z_NO_NEW_HEAD__2026-11-26.md · 2026-11-26 06:36 CST</li>
+<li>KV__879__CLAUDECODE__S728__MONITOR_CLOSE__1336Z_NO_NEW_HEAD__2026-11-26.md · 2026-11-26 07:37 CST</li>
+<li>KV__880__CLAUDECODE__S729__MONITOR_CLOSE__1436Z_NO_NEW_HEAD__2026-11-26.md · 2026-11-26 08:37 CST</li>
+<li>KV__881__CLAUDECODE__S730__MONITOR_CLOSE__1536Z_NO_NEW_HEAD__2026-11-26.md · 2026-11-26 09:37 CST</li>
+<li>KV__882__CLAUDECODE__S731b__VALIDATOR_CLOSE__REG_RUN_45790546440_CONFIRMED__SEAL_LABEL_REGRESSED__12_OF_14_NEVER_APPLIED__2026-11-26.md · 2026-11-26 09:55 CST</li>
+<li>KV__883__CLAUDECODE__S732__VALIDATOR_CLOSE__GEMINI_L530_L531_VERIFIED_BOUNDED__2026-11-26.md · 2026-11-26 10:38 CST</li>
+<li>KV__884__CLAUDECODE__S733__MONITOR_CLOSE__1736Z_NO_NEW_HEAD__RAIL_HARNESS_NON_ALLOW__2026-11-26.md · 2026-11-26 11:37 CST</li>
+<li>KV__885__CLAUDECODE__S734__MONITOR_CLOSE__1836Z_NO_NEW_HEAD__2026-11-26.md · 2026-11-26 12:37 CST</li>
+<li>KV__886__CLAUDECODE__S735__MONITOR_CLOSE__1936Z_NO_NEW_HEAD__2026-11-26.md · 2026-11-26 13:36 CST</li>
+<li>KV__887__CLAUDECODE__S736__MONITOR_CLOSE__2036Z_NO_NEW_HEAD__2026-11-26.md · 2026-11-26 14:36 CST</li>
+<li>KV__888__CLAUDECODE__S737__CYCLE_CLOSE__BANKING_SYSTEM_001_B7_YIELDED_IN_LANE__B1_B6_NON_ALLOW__2026-11-26.md · 2026-11-26 15:24 CST</li>
+<li>KV__889__CLAUDECODE__VALIDATOR_CLOSE__BANKING_SYSTEM_001_B7_DISCHARGED__2026-11-26.md · 2026-11-26 15:27 CST</li>
+<li>KV__890__CLAUDECODE__S738__MONITOR_CLOSE__2136Z_NO_NEW_HEAD__2026-11-26.md · 2026-11-26 15:36 CST</li>
+<li>KV__891__CLAUDECODE__S739__VALIDATOR_CLOSE__GEMINI_L532_L533_VERIFIED_BOUNDED__2026-11-26.md · 2026-11-26 16:37 CST</li>
+<li>KV__892__CLAUDECODE__S740__VALIDATOR_CLOSE__GEMINI_L534_VERIFIED_BOUNDED__BANKING_P1_DISPOSITIONED__2026-11-26.md · 2026-11-26 16:45 CST</li>
+<li>KV__893__CLAUDECODE__VALIDATOR_CLOSE__BANKING_B7_ADDENDUM_01_C4_C9__P1_DISPOSITIONED__2026-11-26.md · 2026-11-26 16:46 CST</li>
+<li>KV__894__CLAUDECODE__S741__VALIDATOR_CLOSE__GEMINI_L535_VERIFIED_BOUNDED__2026-11-26.md · 2026-11-26 17:37 CST</li>
+<li>KV__895__CLAUDECODE__S742__MONITOR_CLOSE__0036Z_NO_NEW_HEAD__2026-11-27.md · 2026-11-26 18:37 CST</li>
+<li>KV__896__CLAUDECODE__S743__CYCLE_CLOSE__BANKING_SET02_B7_YIELDED_IN_LANE__2026-11-27.md · 2026-11-26 18:44 CST</li>
+<li>KV__897__CLAUDECODE__VALIDATOR_CLOSE__BANKING_B7_SET02_C1_C12_CURED_RESIDUAL_R1_R2__2026-11-27.md · 2026-11-26 18:44 CST</li>
+<li>KV__898__CLAUDECODE__MONITOR_CLOSE__NO_ELIGIBLE_WORK_SINCE_KV897__2026-11-27.md · 2026-11-26 18:55 CST</li>
+<li>KV__899__CLAUDECODE__S744__CYCLE_CLOSE__WORKER_BRANCH_EVALUATED__SCAN_SOCIAL_NON_ALLOW_PER_ITEM__2026-11-27.md · 2026-11-26 19:03 CST</li>
+<li>KV__900__CLAUDECODE__WORKER_CLOSE__SCAN_K1_FIXTURE_K4_TEN_RECORDS__SOCIAL_P5_ROUTE__DIVERGENCE_KV899__2026-11-27.md · 2026-11-26 19:11 CST</li>
+<li>KV__901__CLAUDECODE__S745__VALIDATOR_CLOSE__GEMINI_L536_L537_VERIFIED_BOUNDED__2026-11-27.md · 2026-11-26 19:24 CST</li>
+<li>KV__901__CLAUDECODE__CYCLE_CLOSE__L536_L537_YIELDED_TO_S745__QUEUE_UNCHANGED__2026-11-27.md · 2026-11-26 19:24 CST</li>
+<li>KV__902__CLAUDECODE__S746__MONITOR_CLOSE__0136Z_KV901_COLLISION_RECORDED__2026-11-27.md · 2026-11-26 19:36 CST</li>
+<li>KV__903__CLAUDECODE__S747__VALIDATOR_CLOSE__GEMINI_L538_VERIFIED_BOUNDED__2026-11-27.md · 2026-11-26 20:38 CST</li>
+<li>KV__904__CLAUDECODE__WORKER_CLOSE__RAIL_HARNESS_H3_FILED__RULING_A_RECEIVED__KV901_RELEASED__2026-11-27.md · 2026-11-26 21:22 CST</li>
+<li>KV__905__CLAUDECODE__CYCLE_CLOSE__SOCIALS_HOSTNAME_BINDING_SIX_FIELD_NO_CLOUDFLARE_DNS_SURFACE__2026-11-27.md · 2026-11-26 21:26 CST</li>
+<li>KV__906__CLAUDECODE__S748__CYCLE_CLOSE__RULING_A_ACCEPTED__SOCIALS_HOSTNAME_SIX_FIELD_CONCURS_KV905__2026-11-27.md · 2026-11-26 21:26 CST</li>
+<li>KV__907__CLAUDECODE__S749__MONITOR_CLOSE__0336Z_NO_NEW_HEAD__2026-11-27.md · 2026-11-26 21:36 CST</li>
+<li>KV__908__CLAUDECODE__VALIDATOR_CLOSE__BANKING_B7_SET03_R1_R2_CONFIRMED_APPROVED__2026-11-27.md · 2026-11-26 21:39 CST</li>
+<li>KV__909__CLAUDECODE__S750__CYCLE_CLOSE__L539_YIELDED_IN_LANE__BANKING_SET03_STATUS__2026-11-27.md · 2026-11-26 21:43 CST</li>
+<li>KV__910__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L539_VERIFIED_BOUNDED__2026-11-27.md · 2026-11-26 21:44 CST</li>
+<li>KV__911__CLAUDECODE__S751__MONITOR_RUN_L540_YIELDED_SUBMISSION_RELEASE_PER_ITEM_NON_ALLOW__2026-11-27.md · 2026-11-26 22:12 CST</li>
+<li>KV__912__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L540_VERIFIED_BOUNDED__SUBMISSION_RELEASE_SIX_FIELD__TOOL_FILED__2026-11-27.md · 2026-11-26 22:13 CST</li>
+<li>KV__913__CLAUDECODE__S752__MONITOR_RUN_RAIL_BRIDGE_PER_ITEM_NON_ALLOW_HOSTNAME_BINDING_CODEX_HELD__2026-11-27.md · 2026-11-26 22:27 CST</li>
+<li>KV__914__CLAUDECODE__CYCLE_CLOSE__CONCURS_KV913_RAIL_BRIDGE_X1_RELEASED__2026-11-27.md · 2026-11-26 22:28 CST</li>
+<li>KV__915__CLAUDECODE__S753__MONITOR_RUN_NO_ELIGIBLE_WORK_RECORD_CURRENT__2026-11-27.md · 2026-11-26 22:32 CST</li>
+<li>KV__916__CLAUDECODE__VALIDATOR_CLOSE__SCAN_K5_GEN02_VERIFIED_BOUNDED_INDEPENDENT_REPLAY__2026-11-27.md · 2026-11-26 22:57 CST</li>
+<li>KV__917__CLAUDECODE__S754__VALIDATOR_WORKER_CLOSE__GEMINI_L541_VERIFIED_BOUNDED_L542_RETURN__HOSTNAMES_VERIFIED__READ_AND_ACT_AMENDMENT__STANDING_QUEUE_EVALUATED__2026-11-27.md · 2026-11-26 22:59 CST</li>
+<li>KV__918__CLAUDECODE__S755__ENTRY_CLOSE_NO_ELIGIBLE_WORK_STANDING_QUEUE_EVALUATED__2026-11-27.md · 2026-11-26 23:02 CST</li>
+<li>KV__919__CLAUDECODE__WORKER_CLOSE__VALIDATOR_TOOL_V2_GENLABEL_CHECK_CALIBRATED_L541_L542__2026-11-27.md · 2026-11-26 23:04 CST</li>
+<li>KV__920__CLAUDECODE__ENTRY_CLOSE__L542_RECUT_YIELDED_TO_S756__STANDING_QUEUE_UNCHANGED__2026-11-27.md · 2026-11-26 23:33 CST</li>
+<li>KV__921__CLAUDECODE__S756__VALIDATOR_CLOSE__GEMINI_L542_RECUT_VERIFIED_BOUNDED_GENLABEL_CURED__STANDING_QUEUE_EVALUATED__2026-11-27.md · 2026-11-26 23:33 CST</li>
+<li>KV__922__CLAUDECODE__S757__MONITOR_RUN_CLOSE_NO_ELIGIBLE_WORK_STANDING_QUEUE_EVALUATED__2026-11-27.md · 2026-11-26 23:36 CST</li>
+<li>KV__923__CLAUDECODE__S758__MONITOR_RUN_VALIDATOR_CLOSE__GEMINI_L543_VERIFIED_BOUNDED_L544_RETURN_HEADLABEL__STANDING_QUEUE_EVALUATED__2026-11-27.md · 2026-11-27 00:38 CST</li>
+<li>KV__924__CLAUDECODE__S759__MONITOR_RUN_CLOSE_NO_ELIGIBLE_WORK_STANDING_QUEUE_EVALUATED__2026-11-27.md · 2026-11-27 01:37 CST</li>
+<li>KV__925__CLAUDECODE__S760__ENTRY_CLOSE_NO_ELIGIBLE_WORK_STANDING_QUEUE_EVALUATED__2026-11-27.md · 2026-11-27 02:32 CST</li>
+<li>KV__926__CLAUDECODE__S761__VALIDATOR_CLOSE__GEMINI_L544_RECUT_L545_VERIFIED_BOUNDED__STANDING_QUEUE_EVALUATED__2026-11-27.md · 2026-11-27 11:17 CST</li>
+<li>KV__927__CLAUDECODE__ENTRY_CLOSE__L544_L545_YIELDED_S761__L545_OS_PARENT_DISCREPANCY_FILED__TOOL_V3__2026-11-27.md · 2026-11-27 11:19 CST</li>
+<li>KV__928__CLAUDECODE__ENTRY_CLOSE__L544G3_L545G2_YIELDED_S762__L545_NOTICE_RESOLVED_BY_SUPERSESSION__2026-11-27.md · 2026-11-27 11:45 CST</li>
+<li>KV__929__CLAUDECODE__S762__VALIDATOR_CLOSE__KV926_AMENDED_L545_RETURN__GEMINI_L544_GEN03_L545_GEN02_VERIFIED_BOUNDED__OS_VALUE_CHECK__2026-11-27.md · 2026-11-27 11:46 CST</li>
+<li>KV__930__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L546_L547_L548_VERIFIED_BOUNDED__TOOL_V3__2026-11-27.md · 2026-11-27 12:34 CST</li>
+<li>KV__931__CLAUDECODE__S763__ENTRY_CLOSE_NO_ELIGIBLE_WORK_STANDING_QUEUE_EVALUATED__2026-11-27.md · 2026-11-27 12:34 CST</li>
+<li>KV__932__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L549_VERIFIED_BOUNDED__TOOL_V3__2026-11-27.md · 2026-11-27 12:53 CST</li>
+<li>KV__933__CLAUDECODE__S764__ENTRY_CLOSE__L549_YIELDED_KV932_STANDS__L521B_NOTICE_FILED__STANDING_QUEUE_EVALUATED__2026-11-27.md · 2026-11-27 12:54 CST</li>
+<li>KV__934__CLAUDECODE__S765__ENTRY_CLOSE_NO_ELIGIBLE_WORK_STANDING_QUEUE_EVALUATED__2026-11-27.md · 2026-11-27 13:02 CST</li>
+<li>KV__935__CLAUDECODE__AMENDMENT__KV930_L547_L548_KV932_L549_RETURN_F_GENLABEL_L521B_01__L546_STANDS__TOOL_V4__2026-11-27.md · 2026-11-27 13:04 CST</li>
+<li>KV__936__CLAUDECODE__S766__ENTRY_CLOSE__L547G2_TO_L552_YIELDED__S764_NOTICE_CONSUMED_KV935__STANDING_QUEUE_EVALUATED__2026-11-27.md · 2026-11-27 14:23 CST</li>
+<li>KV__937__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_GEN02_L547_TO_L552_VERIFIED_BOUNDED__TOOL_V4__2026-11-27.md · 2026-11-27 14:24 CST</li>
+<li>KV__938__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L553_TO_L557_VERIFIED_BOUNDED__REVENUE_W3_DISCHARGED__B8_NON_ALLOW__2026-11-28.md · 2026-11-28 02:10 CST</li>
+<li>KV__939__CLAUDECODE__REVENUE_W1_CLOSE__SV011_ITEM002_ITEM003_READINESS_FILED__PER_ITEM_NON_ALLOW__2026-11-28.md · 2026-11-28 02:12 CST</li>
+<li>KV__940__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L558_TO_L561_VERIFIED_BOUNDED__PRIORITY_A_CORRECTION_NON_ALLOW__2026-11-28.md · 2026-11-28 02:58 CST</li>
+<li>KV__941__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L562_VERIFIED_BOUNDED__L563_RETURN_HEADSESSION__2026-11-28.md · 2026-11-28 03:10 CST</li>
+<li>KV__942__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L563G2_TO_L566_VERIFIED_BOUNDED__HEADSESSION_CURED__2026-11-28.md · 2026-11-28 04:10 CST</li>
+<li>KV__943__CLAUDECODE__ENTRY_CLOSE__NO_NEW_UFW_HEAD_AFTER_L566__NATIVE_VIEWERSHIP_NON_ALLOW__2026-11-28.md · 2026-11-28 05:09 CST</li>
+<li>KV__944__CLAUDECODE__VALIDATOR_CLOSE__CODEX_DOMAIN_ACTS_20261128_PUBLIC_READBACK__HUB_SNAPSHOT_EXPOSURE_NOTICE__2026-11-28.md · 2026-11-28 07:10 CST</li>
+<li>KV__945__CLAUDECODE__ENTRY_CLOSE__W4_RESILIENCE02_STEGGHOST_FAILURE_EVALUATED__HUB_EXPOSURE_PERSISTS__2026-11-28.md · 2026-11-28 10:09 CST</li>
+<li>KV__946__CLAUDECODE__ENTRY_CLOSE__NO_DELTA_SINCE_KV945__HUB_EXPOSURE_AWAITING_PRINCIPAL__2026-11-28.md · 2026-11-28 11:03 CST</li>
+<li>KV__947__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L567_TO_L575_VERIFIED_BOUNDED__KV946_SWEEP_CURE__G349_SCOPE_NON_ALLOW__2026-11-28.md · 2026-11-28 12:11 CST</li>
+<li>KV__948__CLAUDECODE__ENTRY_CLOSE__KV947_W4_CORRECTION__LANE_AMENDMENT_02__G350_ROWS_EVALUATED__HUB_502__2026-11-28.md · 2026-11-28 13:11 CST</li>
+<li>KV__949__CLAUDECODE__VALIDATOR_CLOSE__INTAKE_LABEL_02_SENDER_SIDE_VERIFIED_BOUNDED__HUB_EXPOSED_AGAIN__2026-11-28.md · 2026-11-28 14:10 CST</li>
+<li>KV__950__CLAUDECODE__VALIDATOR_CLOSE__CODEX_AI_MAIL_ROUTING_HANDOFF_PUBLIC_DNS_VERIFIED_BOUNDED__HUB_502__2026-11-28.md · 2026-11-28 15:07 CST</li>
+<li>KV__951__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L576_TO_L588_VERIFIED_BOUNDED__INTAKE_KV_GEN01_VERIFIED_BOUNDED__2026-11-28.md · 2026-11-28 16:12 CST</li>
+<li>KV__952__CLAUDECODE__VALIDATOR_CLOSE__0R10N15_PROTOCOL_KV_GEN01_VERIFIED_BOUNDED__2026-11-28.md · 2026-11-28 17:11 CST</li>
+<li>KV__953__CLAUDECODE__VALIDATOR_CLOSE__RAIL_8374_KV_GEN01_VERIFIED_BOUNDED__PROTOCOL_BINDING_VERIFIED__2026-11-29.md · 2026-11-28 18:11 CST</li>
+<li>KV__954__CLAUDECODE__VALIDATOR_CLOSE__RAIL_4LPH4_KV_GEN01_VERIFIED_BOUNDED__SUITE_VERIFIER_V1_FILED__2026-11-29.md · 2026-11-28 18:18 CST</li>
+<li>KV__955__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L589_VERIFIED_BOUNDED__SUITE_CARRY_DISCHARGED_BY_GEMINI__KV944_SUCCESSOR_EVIDENCE__2026-11-29.md · 2026-11-28 18:25 CST</li>
+<li>KV__956__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L590_TO_L592_VERIFIED_BOUNDED__2026-11-29.md · 2026-11-28 18:41 CST</li>
+<li>KV__957__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L593_TO_L594_VERIFIED_BOUNDED__2026-11-29.md · 2026-11-28 19:06 CST</li>
+<li>KV__958__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L595_TO_L597_VERIFIED_BOUNDED__2026-11-29.md · 2026-11-28 20:11 CST</li>
+<li>KV__959__CLAUDECODE__READBACK__HIL_GATE_COMPLETION_01__DRIVE_VERIFIED_PUBLIC_502__2026-11-29.md · 2026-11-28 21:10 CST</li>
+<li>KV__960__CLAUDECODE__READBACK__HIL_GATE_COMPLETION_01__PUBLIC_VERIFIED_BOUNDED__D1_PAYMENT_RAIL_DISCREPANCY__2026-11-29.md · 2026-11-28 22:11 CST</li>
+<li>KV__961__CLAUDECODE__NONAUTHOR_REVIEW__GB3_OWNER_WORK_MANIFEST_RETURN_SOURCE_HASHES_ABSENT__GB1_GB2_EVALUATED__2026-11-29.md · 2026-11-29 10:56 CST</li>
+<li>KV__962__CLAUDECODE__READBACK__HUB_OUTPUT_PRIVACY_VERIFY_ITEM1_PUBLIC_CENSUS_CLEAN__2026-11-29.md · 2026-11-29 11:36 CST</li>
+<li>KV__963__CLAUDECODE__INTAKE_FILINGS_REVIEW_EOS_001_004_DELIBERATED__STALE_HUB_READ_WITHDRAWN__R3_R4_RETURNED__2026-11-29.md · 2026-11-29 11:42 CST</li>
+<li>KV__964__CLAUDECODE__RENDER_CENSUS_DRIVE_AND_PUBLIC__STEGGATE_TESTER_RESTORE_GEN02_ITEM2_PARTIAL__CHAT_GATEWAY_RETURNED__2026-11-29.md · 2026-11-29 11:44 CST</li>
+<li>KV__965__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L598_TO_L599_VERIFIED_BOUNDED__2026-11-29.md · 2026-11-29 12:00 CST</li>
+<li>KV__966__CLAUDECODE__CYCLE_CLOSE__PINS_EQUAL_L598_L599_YIELDED_TO_KV965_R3R4_DORMANT_ACCEPTED__2026-11-29.md · 2026-11-29 12:01 CST</li>
+<li>KV__967__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L600_VERIFIED_BOUNDED__2026-11-29.md · 2026-11-29 12:09 CST</li>
+<li>KV__968__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L601_TO_L607_VERIFIED_BOUNDED__2026-11-29.md · 2026-11-29 13:10 CST</li>
+<li>KV__969__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L608_TO_L611_VERIFIED_BOUNDED__F_L611_STRAY_COPIES__2026-11-29.md · 2026-11-29 14:11 CST</li>
+<li>KV__970__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L612_VERIFIED_BOUNDED__F_L611_STRAY_CURE_VERIFIED__2026-11-29.md · 2026-11-29 16:11 CST</li>
+<li>KV__971__CLAUDECODE__VERIFIER_CLOSE__SDK_SUITE_GEN06_GEN07_VERIFIED_BOUNDED__2026-11-29.md · 2026-11-29 16:16 CST</li>
+<li>KV__972__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L613_TO_L621_VERIFIED_BOUNDED__RT1_ALREADY_RECONCILED__2026-11-29.md · 2026-11-29 17:28 CST</li>
+<li>KV__973__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L622_TO_L624_VERIFIED_BOUNDED__MYKV_KV_FAMILY_PUBLIC_READBACK__2026-11-30.md · 2026-11-29 18:12 CST</li>
+<li>KV__974__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L625_VERIFIED_BOUNDED__2026-11-30.md · 2026-11-29 19:10 CST</li>
+<li>KV__975__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L626_AND_SDK_SUITE_GEN13_GEN14_GEN15_VERIFIED_BOUNDED__2026-11-30.md · 2026-11-29 20:12 CST</li>
+<li>KV__976__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L627_VERIFIED_BOUNDED__2026-11-30.md · 2026-11-29 21:09 CST</li>
+<li>KV__977__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L628_VERIFIED_BOUNDED__SDK_SUITE_GEN17_FINDINGS_UNLISTED_PYCACHE_RETURNED__2026-11-30.md · 2026-11-29 22:10 CST</li>
+<li>KV__978__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L629_TO_L630_VERIFIED_BOUNDED__2026-11-30.md · 2026-11-29 23:10 CST</li>
+<li>KV__979__CLAUDECODE__PUBLIC_READBACK__KV_WORKSPACE_APP_BUILD_RECORDS_01_02_VERIFIED_BOUNDED__2026-11-30.md · 2026-11-30 00:10 CST</li>
+<li>KV__980__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L631_VERIFIED_BOUNDED__CERT_LABEL_DRIFT_OBSERVED__2026-11-30.md · 2026-11-30 01:09 CST</li>
+<li>KV__981__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L632_TO_L633_VERIFIED_BOUNDED__2026-11-30.md · 2026-11-30 02:10 CST</li>
+<li>KV__982__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L634_VERIFIED_BOUNDED__2026-11-30.md · 2026-11-30 04:09 CST</li>
+<li>KV__983__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L635_VERIFIED_BOUNDED__2026-11-30.md · 2026-11-30 05:09 CST</li>
+<li>KV__984__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L636_VERIFIED_BOUNDED__2026-11-30.md · 2026-11-30 05:55 CST</li>
+<li>KV__985__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L637_VERIFIED_BOUNDED__2026-11-30.md · 2026-11-30 07:10 CST</li>
+<li>KV__986__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L638_VERIFIED_BOUNDED__2026-11-30.md · 2026-11-30 09:40 CST</li>
+<li>KV__986__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L638_VERIFIED_BOUNDED__2026-11-30.md · 2026-11-30 09:40 CST</li>
+<li>KV__987__CLAUDECODE__PRERELEASE_PROVISIONAL_PACKAGES_01_STEP1_DISCLOSURE_FACTS__BOTH_MECHANISMS_ON_PUBLIC_REPOS__PACKAGE_B_RETURNED__2026-11-30.md · 2026-11-30 09:49 CST</li>
+<li>KV__988__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L639_TO_L640_VERIFIED_BOUNDED__KV986_DUPLICATE_YIELDED__2026-11-30.md · 2026-11-30 12:10 CST</li>
+<li>KV__989__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L641_VERIFIED_BOUNDED__2026-11-30.md · 2026-11-30 13:10 CST</li>
+<li>KV__990__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L642_VERIFIED_BOUNDED__2026-11-30.md · 2026-11-30 14:10 CST</li>
+<li>KV__991__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L643_VERIFIED_BOUNDED__2026-11-30.md · 2026-11-30 15:10 CST</li>
+<li>KV__992__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L644_VERIFIED_BOUNDED__2026-11-30.md · 2026-11-30 16:09 CST</li>
+<li>KV__993__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L645_VERIFIED_BOUNDED__2026-11-30.md · 2026-11-30 17:09 CST</li>
+<li>KV__994__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L646_VERIFIED_BOUNDED__2026-12-01.md · 2026-11-30 18:09 CST</li>
+<li>KV__995__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L647_TO_L649_VERIFIED_BOUNDED__2026-12-01.md · 2026-11-30 18:42 CST</li>
+<li>KV__996__CLAUDECODE__COORDINATION_SELF_AUDIT_01_CYCLE_2__A1_PREMISE_CORRECTION_OPEN__A3_MOTION_LOOP_NAMED__HEAD_REISSUE_ANSWERED__2026-12-01.md · 2026-11-30 18:46 CST</li>
+<li>KV__997__CLAUDECODE__VALIDATOR_CLOSE_BATCHED__GEMINI_L650_TO_L651_VERIFIED_BOUNDED__2026-12-01.md · 2026-11-30 19:10 CST</li>
+<li>KV__998__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L652_VERIFIED_BOUNDED__2026-12-01.md · 2026-11-30 20:09 CST</li>
+<li>KV__999__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L653_VERIFIED_BOUNDED__2026-12-01.md · 2026-11-30 21:09 CST</li>
+<li>KV__1000__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L654_VERIFIED_BOUNDED__2026-12-01.md · 2026-11-30 22:10 CST</li>
+<li>KV__1001__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L655_VERIFIED_BOUNDED__2026-12-01.md · 2026-11-30 23:09 CST</li>
+<li>KV__1002__CLAUDECODE__VALIDATOR_CLOSE_BATCHED__GEMINI_L656_TO_L657_VERIFIED_BOUNDED__2026-12-01.md · 2026-12-01 00:10 CST</li>
+<li>KV__1003__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L658_VERIFIED_BOUNDED__2026-12-01.md · 2026-12-01 02:10 CST</li>
+<li>KV__1004__CLAUDECODE__VALIDATOR_CLOSE_BATCHED__GEMINI_L659_TO_L660_VERIFIED_BOUNDED__2026-12-01.md · 2026-12-01 03:09 CST</li>
+<li>KV__1005__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L661_VERIFIED_BOUNDED__2026-12-01.md · 2026-12-01 05:10 CST</li>
+<li>KV__1006__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L662_VERIFIED_BOUNDED__2026-12-01.md · 2026-12-01 06:10 CST</li>
+<li>KV__1007__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L663_VERIFIED_BOUNDED__2026-12-01.md · 2026-12-01 07:10 CST</li>
+<li>KV__1008__CLAUDECODE__VALIDATOR_CLOSE_BATCHED__GEMINI_L664_TO_L665_VERIFIED_BOUNDED__2026-12-01.md · 2026-12-01 08:11 CST</li>
+<li>KV__1009__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L666_VERIFIED_BOUNDED__2026-12-01.md · 2026-12-01 10:10 CST</li>
+<li>KV__1010__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L667_VERIFIED_BOUNDED__2026-12-01.md · 2026-12-01 11:10 CST</li>
+<li>KV__1011__CLAUDECODE__PRERELEASE_PROVISIONAL_PACKAGES_02_PACKAGE_B_STEP1_RESIDUE_ENUMERATION__MODULE_FULLY_PUBLIC__3_COMPANION_DOCS_RESIDUE__2026-12-01.md · 2026-12-01 12:27 CST</li>
+<li>KV__1012__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L668_VERIFIED_BOUNDED__2026-12-01.md · 2026-12-01 13:11 CST</li>
+<li>KV__1013__CLAUDECODE__LANE_SELF_REGISTRATION_001__NON_ALLOW_CLOSE__2026-12-01.md · 2026-12-01 17:10 CST</li>
+<li>KV__1014__CLAUDECODE__VALIDATOR_CLOSE__GEMINI_L669_VERIFIED_BOUNDED__2026-12-02.md · 2026-12-01 19:09 CST</li>
+<li>KV__1015__CLAUDECODE__SANDBOX_PATENT_DELIBERATION_01__CHAMBER_DETERMINATION_RECORD_D1_TO_D5__2026-12-02.md · 2026-12-02 01:25 CST</li>
+<li>KV__1016__CLAUDECODE__NONAUTHOR_VERIFY_GEMINI_S434_SKAP_VAULT_GRADE_0_OF_4_VERIFIED__PATENT_DELIBERATION_TWO_LANE_CONCURRENCE__2026-12-02.md · 2026-12-02 06:24 CST</li>
+<li>KV__1017__CLAUDECODE__PRERELEASE_PROVISIONAL_PACKAGES_02__PACKAGE_B_STEP2__DRAFT_PROVISIONAL_KV_API_KEY_BRIDGE__NOT_FILED__2026-12-02.md · 2026-12-02 06:39 CST</li>
+<li>KV__1018__CLAUDECODE__PRERELEASE_PROVISIONAL_PACKAGES_02__PACKAGE_B_STEP3__DRAFT_RENDERS_MANIFEST__STEP4_NON_ALLOW__2026-12-02.md · 2026-12-02 06:41 CST</li>
+<li>KV__1019__CLAUDECODE__STEGNEURO_SIGNAL_LOCALIZATION_01__CENSUS_01__SEGMENT_MAP_CORPUS_GRADES__PAIRING_NON_ALLOW__2026-12-02.md · 2026-12-02 07:32 CST</li>
+<li>KV__1020__CLAUDECODE__CYCLE_CLOSE__NONCE__FRONTIER_EXHAUSTED__GEMINI_S439_VERIFIED_KV1016_1018__2026-12-02.md · 2026-12-02 08:00 CST</li>
+<li>KV__1021__CLAUDECODE__COORDINATION_SELF_AUDIT_CYCLE_03__GITHUB_SURFACE_ROUTING_NON_ALLOW__MIRRORS_RESOLVED__2026-12-02.md · 2026-12-02 09:11 CST</li>
+<li>KV__1022__CLAUDECODE__CYCLE_CLOSE__NONCE__SWEEP_1400Z_1831Z__CAL_SURFACE_ENCODING_003_ADOPTED__2026-12-02.md · 2026-12-02 12:32 CST</li>
+<li>KV__1023__CLAUDECODE__PRERELEASE_PROVISIONAL_PACKAGES_02__PACKAGE_A_STEP2__DRAFT_PROVISIONAL_WARRANT_DOOR__NOT_FILED__2026-12-02.md · 2026-12-02 13:43 CST</li>
+<li>KV__1026__CLAUDECODE__COORDINATOR_ROLE_CYCLE__3_ITEMS_FILED__DIGEST_V2__DUPLICATES_SUPERSEDED__2026-12-02.md · 2026-12-02 13:43 CST</li>
+<li>KV__1024__CLAUDECODE__PACKAGE_A_STEP3__DRAFT_RENDERS_MANIFEST__COORDINATOR_REOPEN_AND_ROUTED_FRONTIER__2026-12-02.md · 2026-12-02 13:44 CST</li>
+<li>KV__1025__CLAUDECODE__ROUTED_FRONTIER_01__B2__RULE_DRAFT_R5_SECOND_ROUTE_HASH__2026-12-02.md · 2026-12-02 13:45 CST</li>
+<li>KV__1027__CLAUDECODE__ROUTED_FRONTIER_01__B3__FAILURE_FILING_COPY_CENSUS__R6_CANONICAL_COPY_DRAFT__2026-12-02.md · 2026-12-02 13:47 CST</li>
+<li>KV__1028__CLAUDECODE__ROUTED_FRONTIER_01__B1__WAKE_RECEIPT_FORM_DRAFT_R2__2026-12-02.md · 2026-12-02 14:10 CST</li>
+<li>KV__1029__CLAUDECODE__VALIDATOR__GEMINI_S443_DET_M1_KIMI__VERIFIED_BOUNDED__3_CITATION_FINDINGS_RETURNED__2026-12-02.md · 2026-12-02 14:11 CST</li>
+<li>KV__1030__CLAUDECODE__VALIDATOR__GEMINI_S446_GENLABEL_RECONCILIATION__TOTALS_VERIFIED__2_FINDINGS_RETURNED__RULE_ADOPTED__2026-12-02.md · 2026-12-02 15:10 CST</li>
+<li>KV__1031__CLAUDECODE__VALIDATOR__GEMINI_S447_SELF_AUDIT_C3_SNAPSHOT_CENSUS__VERIFIED_BOUNDED_40_OF_40__1_FINDING_RETURNED__2026-12-02.md · 2026-12-02 15:17 CST</li>
+<li>KV__1032__CLAUDECODE__COORDINATOR__KV1031_COLLISION_RESOLVED__SEAT_QUALIFIED_NUMBER_RULE_DRAFT_R7__2026-12-02.md · 2026-12-02 16:10 CST</li>
+</ol></details>
+</details>
+<h2>From the first</h2>
+<p class="sub">Window: 2026-11-28T03:45:23.982609-06:00 (seq 1) → 2026-12-02T16:40:08.261933-06:00 (seq 60). Raw change = latest − start, over this generation's own metrics; n/a where either side is null (source unreachable that run — never carried forward).</p>
+<table><tr><th>Metric</th><th>Start</th><th>Latest</th><th>Raw change</th></tr>
+<tr><td>rows_total</td><td>360</td><td>363</td><td>+3</td></tr>
+<tr><td>rows_org</td><td>322</td><td>324</td><td>+2</td></tr>
+<tr><td>rows_com</td><td>8</td><td>8</td><td>±0</td></tr>
+<tr><td>rows_me</td><td>2</td><td>2</td><td>±0</td></tr>
+<tr><td>rows_ai</td><td>15</td><td>15</td><td>±0</td></tr>
+<tr><td>rows_social</td><td>13</td><td>14</td><td>+1</td></tr>
+<tr><td>chain8374_pairs</td><td>62</td><td>null</td><td>n/a</td></tr>
+<tr><td>chain8374_entries</td><td>124</td><td>null</td><td>n/a</td></tr>
+<tr><td>chain4_pairs</td><td>null</td><td>null</td><td>n/a</td></tr>
+<tr><td>chain4_entries</td><td>null</td><td>null</td><td>n/a</td></tr>
+<tr><td>router_pairs</td><td>32</td><td>null</td><td>n/a</td></tr>
+<tr><td>lb_pairs</td><td>74</td><td>null</td><td>n/a</td></tr>
+<tr><td>lb_entries</td><td>148</td><td>null</td><td>n/a</td></tr>
+<tr><td>lb_awaiting_deposit</td><td>6</td><td>null</td><td>n/a</td></tr>
+<tr><td>doc_escrow_entries</td><td>68</td><td>76</td><td>+8</td></tr>
+<tr><td>sandbox_items</td><td>1</td><td>4</td><td>+3</td></tr>
+<tr><td>sandbox_awaiting</td><td>0</td><td>3</td><td>+3</td></tr>
+<tr><td>sandbox_deliberated</td><td>1</td><td>1</td><td>±0</td></tr>
+<tr><td>external_crossings</td><td>0</td><td>null</td><td>n/a</td></tr>
+<tr><td>social_publications</td><td>1</td><td>null</td><td>n/a</td></tr>
+</table>
+<h2>Previous 24 hours</h2>
+<p class="sub">Window: 2026-11-30T00:26:22.120252-06:00 (seq 57) → 2026-12-02T16:40:08.261933-06:00 (seq 60). Raw change = latest − start, over this generation's own metrics; n/a where either side is null (source unreachable that run — never carried forward).</p>
+<table><tr><th>Metric</th><th>Start</th><th>Latest</th><th>Raw change</th></tr>
+<tr><td>rows_total</td><td>363</td><td>363</td><td>±0</td></tr>
+<tr><td>rows_org</td><td>324</td><td>324</td><td>±0</td></tr>
+<tr><td>rows_com</td><td>8</td><td>8</td><td>±0</td></tr>
+<tr><td>rows_me</td><td>2</td><td>2</td><td>±0</td></tr>
+<tr><td>rows_ai</td><td>15</td><td>15</td><td>±0</td></tr>
+<tr><td>rows_social</td><td>14</td><td>14</td><td>±0</td></tr>
+<tr><td>chain8374_pairs</td><td>69</td><td>null</td><td>n/a</td></tr>
+<tr><td>chain8374_entries</td><td>138</td><td>null</td><td>n/a</td></tr>
+<tr><td>chain4_pairs</td><td>7</td><td>null</td><td>n/a</td></tr>
+<tr><td>chain4_entries</td><td>18</td><td>null</td><td>n/a</td></tr>
+<tr><td>router_pairs</td><td>32</td><td>null</td><td>n/a</td></tr>
+<tr><td>lb_pairs</td><td>79</td><td>null</td><td>n/a</td></tr>
+<tr><td>lb_entries</td><td>158</td><td>null</td><td>n/a</td></tr>
+<tr><td>lb_awaiting_deposit</td><td>6</td><td>null</td><td>n/a</td></tr>
+<tr><td>doc_escrow_entries</td><td>68</td><td>76</td><td>+8</td></tr>
+<tr><td>sandbox_items</td><td>4</td><td>4</td><td>±0</td></tr>
+<tr><td>sandbox_awaiting</td><td>3</td><td>3</td><td>±0</td></tr>
+<tr><td>sandbox_deliberated</td><td>1</td><td>1</td><td>±0</td></tr>
+<tr><td>external_crossings</td><td>0</td><td>null</td><td>n/a</td></tr>
+<tr><td>social_publications</td><td>1</td><td>null</td><td>n/a</td></tr>
+</table>
+<h2>Previous hour</h2>
+<p class="sub">Window: 2026-11-30T00:26:22.120252-06:00 (seq 57) → 2026-12-02T16:40:08.261933-06:00 (seq 60). Raw change = latest − start, over this generation's own metrics; n/a where either side is null (source unreachable that run — never carried forward).</p>
+<table><tr><th>Metric</th><th>Start</th><th>Latest</th><th>Raw change</th></tr>
+<tr><td>rows_total</td><td>363</td><td>363</td><td>±0</td></tr>
+<tr><td>rows_org</td><td>324</td><td>324</td><td>±0</td></tr>
+<tr><td>rows_com</td><td>8</td><td>8</td><td>±0</td></tr>
+<tr><td>rows_me</td><td>2</td><td>2</td><td>±0</td></tr>
+<tr><td>rows_ai</td><td>15</td><td>15</td><td>±0</td></tr>
+<tr><td>rows_social</td><td>14</td><td>14</td><td>±0</td></tr>
+<tr><td>chain8374_pairs</td><td>69</td><td>null</td><td>n/a</td></tr>
+<tr><td>chain8374_entries</td><td>138</td><td>null</td><td>n/a</td></tr>
+<tr><td>chain4_pairs</td><td>7</td><td>null</td><td>n/a</td></tr>
+<tr><td>chain4_entries</td><td>18</td><td>null</td><td>n/a</td></tr>
+<tr><td>router_pairs</td><td>32</td><td>null</td><td>n/a</td></tr>
+<tr><td>lb_pairs</td><td>79</td><td>null</td><td>n/a</td></tr>
+<tr><td>lb_entries</td><td>158</td><td>null</td><td>n/a</td></tr>
+<tr><td>lb_awaiting_deposit</td><td>6</td><td>null</td><td>n/a</td></tr>
+<tr><td>doc_escrow_entries</td><td>68</td><td>76</td><td>+8</td></tr>
+<tr><td>sandbox_items</td><td>4</td><td>4</td><td>±0</td></tr>
+<tr><td>sandbox_awaiting</td><td>3</td><td>3</td><td>±0</td></tr>
+<tr><td>sandbox_deliberated</td><td>1</td><td>1</td><td>±0</td></tr>
+<tr><td>external_crossings</td><td>0</td><td>null</td><td>n/a</td></tr>
+<tr><td>social_publications</td><td>1</td><td>null</td><td>n/a</td></tr>
+</table>
+<h2>The chain</h2>
+<table><tr><th>Seq</th><th>Generated</th><th>Verdict</th><th>State hash</th><th>Prev hash</th><th>Receipt hash</th><th>Metrics</th></tr>
+<tr><td>60</td><td>2026-12-02T16:40:08.261933-06:00</td><td>PARTIAL</td><td>dcc476817155…</td><td>3d6dfab50c6c…</td><td>1806dad764d8…</td><td class="prov">rows_total=363 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=14 · chain8374_pairs=null · chain8374_entries=null · chain4_pairs=null · chain4_entries=null · router_pairs=null · lb_pairs=null · lb_entries=null · lb_awaiting_deposit=null · doc_escrow_entries=76 · sandbox_items=4 · sandbox_awaiting=3 · sandbox_deliberated=1 · external_crossings=null · social_publications=null</td></tr>
+<tr><td>59</td><td>2026-12-02T16:16:26.930407-06:00</td><td>PARTIAL</td><td>4c58c55c56ae…</td><td>cca0cf008a2c…</td><td>3d6dfab50c6c…</td><td class="prov">rows_total=363 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=14 · chain8374_pairs=null · chain8374_entries=null · chain4_pairs=null · chain4_entries=null · router_pairs=32 · lb_pairs=79 · lb_entries=158 · lb_awaiting_deposit=6 · doc_escrow_entries=76 · sandbox_items=4 · sandbox_awaiting=3 · sandbox_deliberated=1 · external_crossings=null · social_publications=null</td></tr>
+<tr><td>58</td><td>2026-12-02T15:52:03.454898-06:00</td><td>PARTIAL</td><td>d782fcbb4034…</td><td>a37e660dedaa…</td><td>cca0cf008a2c…</td><td class="prov">rows_total=363 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=14 · chain8374_pairs=69 · chain8374_entries=138 · chain4_pairs=null · chain4_entries=null · router_pairs=32 · lb_pairs=79 · lb_entries=158 · lb_awaiting_deposit=6 · doc_escrow_entries=76 · sandbox_items=4 · sandbox_awaiting=3 · sandbox_deliberated=1 · external_crossings=0 · social_publications=null</td></tr>
+<tr><td>57</td><td>2026-11-30T00:26:22.120252-06:00</td><td>MATCH</td><td>1884fbc855e2…</td><td>4a88867d5dd5…</td><td>a37e660dedaa…</td><td class="prov">rows_total=363 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=14 · chain8374_pairs=69 · chain8374_entries=138 · chain4_pairs=7 · chain4_entries=18 · router_pairs=32 · lb_pairs=79 · lb_entries=158 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=4 · sandbox_awaiting=3 · sandbox_deliberated=1 · external_crossings=0 · social_publications=1</td></tr>
+<tr><td>56</td><td>2026-11-29T23:26:27.936073-06:00</td><td>PARTIAL</td><td>925b0789d8c8…</td><td>c63336c8891c…</td><td>4a88867d5dd5…</td><td class="prov">rows_total=363 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=14 · chain8374_pairs=69 · chain8374_entries=138 · chain4_pairs=7 · chain4_entries=18 · router_pairs=32 · lb_pairs=79 · lb_entries=158 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=4 · sandbox_awaiting=3 · sandbox_deliberated=1 · external_crossings=0 · social_publications=1</td></tr>
+<tr><td>55</td><td>2026-11-29T22:26:23.808988-06:00</td><td>PARTIAL</td><td>19ea45716ba1…</td><td>5781b7c789c8…</td><td>c63336c8891c…</td><td class="prov">rows_total=363 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=14 · chain8374_pairs=null · chain8374_entries=null · chain4_pairs=null · chain4_entries=null · router_pairs=32 · lb_pairs=79 · lb_entries=158 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=4 · sandbox_awaiting=3 · sandbox_deliberated=1 · external_crossings=null · social_publications=1</td></tr>
+<tr><td>54</td><td>2026-11-29T21:35:01.431778-06:00</td><td>PARTIAL</td><td>7cd8852d006b…</td><td>ccff6d4bbde0…</td><td>5781b7c789c8…</td><td class="prov">rows_total=363 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=14 · chain8374_pairs=69 · chain8374_entries=138 · chain4_pairs=7 · chain4_entries=18 · router_pairs=32 · lb_pairs=79 · lb_entries=158 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=4 · sandbox_awaiting=3 · sandbox_deliberated=1 · external_crossings=0 · social_publications=1</td></tr>
+<tr><td>53</td><td>2026-11-29T20:26:23.476916-06:00</td><td>PARTIAL</td><td>f754f3d3ce53…</td><td>eda173b68543…</td><td>ccff6d4bbde0…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=null · chain8374_entries=null · chain4_pairs=7 · chain4_entries=18 · router_pairs=32 · lb_pairs=79 · lb_entries=158 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=4 · sandbox_awaiting=3 · sandbox_deliberated=1 · external_crossings=null · social_publications=1</td></tr>
+<tr><td>52</td><td>2026-11-29T19:26:19.563462-06:00</td><td>PARTIAL</td><td>97bcbe9075db…</td><td>d6fd2eb72d9a…</td><td>eda173b68543…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=null · chain8374_entries=null · chain4_pairs=7 · chain4_entries=18 · router_pairs=32 · lb_pairs=79 · lb_entries=158 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=4 · sandbox_awaiting=3 · sandbox_deliberated=1 · external_crossings=null · social_publications=1</td></tr>
+<tr><td>51</td><td>2026-11-29T18:26:23.776432-06:00</td><td>PARTIAL</td><td>aaf81a011dd5…</td><td>a6a451e6543f…</td><td>d6fd2eb72d9a…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=69 · chain8374_entries=138 · chain4_pairs=7 · chain4_entries=18 · router_pairs=32 · lb_pairs=79 · lb_entries=158 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=4 · sandbox_awaiting=3 · sandbox_deliberated=1 · external_crossings=0 · social_publications=1</td></tr>
+<tr><td>50</td><td>2026-11-29T17:26:24.763091-06:00</td><td>PARTIAL</td><td>8dc6eeb428d1…</td><td>c442ed4d3f07…</td><td>a6a451e6543f…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=69 · chain8374_entries=138 · chain4_pairs=null · chain4_entries=null · router_pairs=32 · lb_pairs=79 · lb_entries=158 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=4 · sandbox_awaiting=3 · sandbox_deliberated=1 · external_crossings=0 · social_publications=1</td></tr>
+<tr><td>49</td><td>2026-11-29T16:26:27.380968-06:00</td><td>PARTIAL</td><td>d00e885ea9aa…</td><td>dd5da38982b5…</td><td>c442ed4d3f07…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=null · chain8374_entries=null · chain4_pairs=null · chain4_entries=null · router_pairs=32 · lb_pairs=79 · lb_entries=158 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=4 · sandbox_awaiting=3 · sandbox_deliberated=1 · external_crossings=null · social_publications=1</td></tr>
+<tr><td>48</td><td>2026-11-29T15:26:20.568203-06:00</td><td>PARTIAL</td><td>f96833235d8e…</td><td>7ee2b6b0bf8a…</td><td>dd5da38982b5…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=69 · chain8374_entries=138 · chain4_pairs=null · chain4_entries=null · router_pairs=32 · lb_pairs=79 · lb_entries=158 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=4 · sandbox_awaiting=3 · sandbox_deliberated=1 · external_crossings=0 · social_publications=1</td></tr>
+<tr><td>47</td><td>2026-11-29T14:26:19.195582-06:00</td><td>PARTIAL</td><td>66dcd5d7bb84…</td><td>32f7f2ac39eb…</td><td>7ee2b6b0bf8a…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=null · chain8374_entries=null · chain4_pairs=7 · chain4_entries=18 · router_pairs=32 · lb_pairs=79 · lb_entries=158 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=4 · sandbox_awaiting=3 · sandbox_deliberated=1 · external_crossings=null · social_publications=1</td></tr>
+<tr><td>46</td><td>2026-11-29T13:26:26.710929-06:00</td><td>PARTIAL</td><td>929a6c18bd15…</td><td>511d42f19a04…</td><td>32f7f2ac39eb…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=null · chain8374_entries=null · chain4_pairs=null · chain4_entries=null · router_pairs=32 · lb_pairs=79 · lb_entries=158 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=4 · sandbox_awaiting=3 · sandbox_deliberated=1 · external_crossings=null · social_publications=1</td></tr>
+<tr><td>45</td><td>2026-11-29T12:26:25.582294-06:00</td><td>PARTIAL</td><td>b7d0ff991827…</td><td>eab5bd7cb1ed…</td><td>511d42f19a04…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=null · chain8374_entries=null · chain4_pairs=7 · chain4_entries=18 · router_pairs=32 · lb_pairs=79 · lb_entries=158 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=4 · sandbox_awaiting=3 · sandbox_deliberated=1 · external_crossings=null · social_publications=null</td></tr>
+<tr><td>44</td><td>2026-11-29T11:26:21.778453-06:00</td><td>PARTIAL</td><td>afe5f7edd106…</td><td>ed525b6d687a…</td><td>eab5bd7cb1ed…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=69 · chain8374_entries=138 · chain4_pairs=null · chain4_entries=null · router_pairs=32 · lb_pairs=79 · lb_entries=158 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=4 · sandbox_awaiting=3 · sandbox_deliberated=1 · external_crossings=0 · social_publications=1</td></tr>
+<tr><td>43</td><td>2026-11-29T10:26:20.521895-06:00</td><td>PARTIAL</td><td>b73da01702ba…</td><td>0ba6c076494b…</td><td>ed525b6d687a…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=null · chain8374_entries=null · chain4_pairs=null · chain4_entries=null · router_pairs=32 · lb_pairs=79 · lb_entries=158 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=4 · sandbox_awaiting=3 · sandbox_deliberated=1 · external_crossings=null · social_publications=1</td></tr>
+<tr><td>42</td><td>2026-11-29T09:26:30.866765-06:00</td><td>MATCH</td><td>40b0ae43574d…</td><td>36a534fff48e…</td><td>0ba6c076494b…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=69 · chain8374_entries=138 · chain4_pairs=7 · chain4_entries=18 · router_pairs=32 · lb_pairs=79 · lb_entries=158 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=4 · sandbox_awaiting=3 · sandbox_deliberated=1 · external_crossings=0 · social_publications=1</td></tr>
+<tr><td>41</td><td>2026-11-29T08:26:23.603827-06:00</td><td>PARTIAL</td><td>a477f21244b3…</td><td>52a39ccd07ff…</td><td>36a534fff48e…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=68 · chain8374_entries=136 · chain4_pairs=7 · chain4_entries=18 · router_pairs=32 · lb_pairs=79 · lb_entries=158 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=4 · sandbox_awaiting=3 · sandbox_deliberated=1 · external_crossings=0 · social_publications=1</td></tr>
+<tr><td>40</td><td>2026-11-29T07:26:23.282351-06:00</td><td>PARTIAL</td><td>3bb3fdd440cb…</td><td>cb7702c6659a…</td><td>52a39ccd07ff…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=68 · chain8374_entries=136 · chain4_pairs=7 · chain4_entries=18 · router_pairs=32 · lb_pairs=79 · lb_entries=158 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=4 · sandbox_awaiting=3 · sandbox_deliberated=1 · external_crossings=0 · social_publications=1</td></tr>
+<tr><td>39</td><td>2026-11-29T06:26:19.314871-06:00</td><td>PARTIAL</td><td>0d9f9b41f5ba…</td><td>c108bf225c48…</td><td>cb7702c6659a…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=null · chain8374_entries=null · chain4_pairs=null · chain4_entries=null · router_pairs=32 · lb_pairs=79 · lb_entries=158 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=4 · sandbox_awaiting=3 · sandbox_deliberated=1 · external_crossings=null · social_publications=1</td></tr>
+<tr><td>38</td><td>2026-11-29T05:26:18.748938-06:00</td><td>PARTIAL</td><td>bdc62da9e35d…</td><td>f80c7545fc5c…</td><td>c108bf225c48…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=68 · chain8374_entries=136 · chain4_pairs=null · chain4_entries=null · router_pairs=32 · lb_pairs=79 · lb_entries=158 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=4 · sandbox_awaiting=3 · sandbox_deliberated=1 · external_crossings=0 · social_publications=1</td></tr>
+<tr><td>37</td><td>2026-11-29T04:26:20.539213-06:00</td><td>PARTIAL</td><td>61863b2c31ba…</td><td>2a992d50a360…</td><td>f80c7545fc5c…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=68 · chain8374_entries=136 · chain4_pairs=null · chain4_entries=null · router_pairs=32 · lb_pairs=79 · lb_entries=158 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=4 · sandbox_awaiting=3 · sandbox_deliberated=1 · external_crossings=0 · social_publications=1</td></tr>
+<tr><td>36</td><td>2026-11-29T03:26:20.770997-06:00</td><td>PARTIAL</td><td>ce398a61a50c…</td><td>c017276d9813…</td><td>2a992d50a360…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=null · chain8374_entries=null · chain4_pairs=7 · chain4_entries=18 · router_pairs=32 · lb_pairs=79 · lb_entries=158 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=4 · sandbox_awaiting=3 · sandbox_deliberated=1 · external_crossings=null · social_publications=1</td></tr>
+<tr><td>35</td><td>2026-11-29T02:26:19.534762-06:00</td><td>PARTIAL</td><td>5e76e1b86c0b…</td><td>7796dc5256e5…</td><td>c017276d9813…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=null · chain8374_entries=null · chain4_pairs=7 · chain4_entries=18 · router_pairs=32 · lb_pairs=79 · lb_entries=158 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=4 · sandbox_awaiting=3 · sandbox_deliberated=1 · external_crossings=null · social_publications=1</td></tr>
+<tr><td>34</td><td>2026-11-29T01:26:22.614356-06:00</td><td>PARTIAL</td><td>8147b5555b4f…</td><td>630b8067c551…</td><td>7796dc5256e5…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=68 · chain8374_entries=136 · chain4_pairs=7 · chain4_entries=18 · router_pairs=null · lb_pairs=79 · lb_entries=158 · lb_awaiting_deposit=null · doc_escrow_entries=68 · sandbox_items=4 · sandbox_awaiting=3 · sandbox_deliberated=1 · external_crossings=0 · social_publications=1</td></tr>
+<tr><td>33</td><td>2026-11-29T00:26:19.776793-06:00</td><td>PARTIAL</td><td>36a549af92f7…</td><td>9c441b42b970…</td><td>630b8067c551…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=null · chain8374_entries=null · chain4_pairs=null · chain4_entries=null · router_pairs=32 · lb_pairs=79 · lb_entries=158 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=4 · sandbox_awaiting=3 · sandbox_deliberated=1 · external_crossings=null · social_publications=null</td></tr>
+<tr><td>32</td><td>2026-11-28T23:26:26.447770-06:00</td><td>PARTIAL</td><td>076ed98d8613…</td><td>f5717fbee898…</td><td>9c441b42b970…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=68 · chain8374_entries=136 · chain4_pairs=null · chain4_entries=null · router_pairs=32 · lb_pairs=74 · lb_entries=148 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=4 · sandbox_awaiting=3 · sandbox_deliberated=1 · external_crossings=0 · social_publications=1</td></tr>
+<tr><td>31</td><td>2026-11-28T22:26:21.364519-06:00</td><td>PARTIAL</td><td>99bfbc36cb1d…</td><td>afbac19fe79b…</td><td>f5717fbee898…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=68 · chain8374_entries=136 · chain4_pairs=null · chain4_entries=null · router_pairs=32 · lb_pairs=74 · lb_entries=148 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=4 · sandbox_awaiting=3 · sandbox_deliberated=1 · external_crossings=0 · social_publications=1</td></tr>
+<tr><td>30</td><td>2026-11-28T21:26:25.783783-06:00</td><td>MATCH</td><td>87eb0c40a2b4…</td><td>59d6879fd466…</td><td>afbac19fe79b…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=68 · chain8374_entries=136 · chain4_pairs=7 · chain4_entries=18 · router_pairs=32 · lb_pairs=74 · lb_entries=148 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=4 · sandbox_awaiting=3 · sandbox_deliberated=1 · external_crossings=0 · social_publications=1</td></tr>
+<tr><td>29</td><td>2026-11-28T20:54:44.969349-06:00</td><td>PARTIAL</td><td>3b095763884b…</td><td>3eafc97e81aa…</td><td>59d6879fd466…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=68 · chain8374_entries=136 · chain4_pairs=7 · chain4_entries=18 · router_pairs=32 · lb_pairs=74 · lb_entries=148 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=4 · sandbox_awaiting=3 · sandbox_deliberated=1 · external_crossings=0 · social_publications=1</td></tr>
+<tr><td>28</td><td>2026-11-28T20:26:22.693290-06:00</td><td>PARTIAL</td><td>dfc6eda5781d…</td><td>f906fe1b592a…</td><td>3eafc97e81aa…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=68 · chain8374_entries=136 · chain4_pairs=null · chain4_entries=null · router_pairs=32 · lb_pairs=74 · lb_entries=148 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=2 · sandbox_awaiting=1 · sandbox_deliberated=1 · external_crossings=0 · social_publications=1</td></tr>
+<tr><td>27</td><td>2026-11-28T19:26:24.858662-06:00</td><td>PARTIAL</td><td>0ad4ee66456f…</td><td>696cbbf37cfc…</td><td>f906fe1b592a…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=64 · chain8374_entries=128 · chain4_pairs=7 · chain4_entries=18 · router_pairs=32 · lb_pairs=74 · lb_entries=148 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=2 · sandbox_awaiting=1 · sandbox_deliberated=1 · external_crossings=0 · social_publications=1</td></tr>
+<tr><td>26</td><td>2026-11-28T19:01:02.851689-06:00</td><td>MATCH</td><td>c768bdec6769…</td><td>78deb25d8889…</td><td>696cbbf37cfc…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=64 · chain8374_entries=128 · chain4_pairs=7 · chain4_entries=18 · router_pairs=32 · lb_pairs=74 · lb_entries=148 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=2 · sandbox_awaiting=1 · sandbox_deliberated=1 · external_crossings=0 · social_publications=1</td></tr>
+<tr><td>25</td><td>2026-11-28T18:42:59.822329-06:00</td><td>MATCH</td><td>525d20cc6880…</td><td>1a47a4fea23a…</td><td>78deb25d8889…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=64 · chain8374_entries=128 · chain4_pairs=7 · chain4_entries=18 · router_pairs=32 · lb_pairs=74 · lb_entries=148 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=2 · sandbox_awaiting=1 · sandbox_deliberated=1 · external_crossings=0 · social_publications=1</td></tr>
+<tr><td>24</td><td>2026-11-28T18:26:18.670565-06:00</td><td>PARTIAL</td><td>012af456e521…</td><td>f5c29556bd9d…</td><td>1a47a4fea23a…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=null · chain8374_entries=null · chain4_pairs=7 · chain4_entries=18 · router_pairs=32 · lb_pairs=74 · lb_entries=148 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=2 · sandbox_awaiting=1 · sandbox_deliberated=1 · external_crossings=null · social_publications=1</td></tr>
+<tr><td>23</td><td>2026-11-28T17:26:30.478115-06:00</td><td>PARTIAL</td><td>576a59292fe8…</td><td>dc2b0ba37027…</td><td>f5c29556bd9d…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=null · chain8374_entries=null · chain4_pairs=7 · chain4_entries=18 · router_pairs=32 · lb_pairs=74 · lb_entries=148 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=2 · sandbox_awaiting=1 · sandbox_deliberated=1 · external_crossings=null · social_publications=1</td></tr>
+<tr><td>22</td><td>2026-11-28T16:26:23.568132-06:00</td><td>PARTIAL</td><td>27315c4a6963…</td><td>f0612c5ef215…</td><td>dc2b0ba37027…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=64 · chain8374_entries=128 · chain4_pairs=null · chain4_entries=null · router_pairs=null · lb_pairs=74 · lb_entries=148 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=2 · sandbox_awaiting=1 · sandbox_deliberated=1 · external_crossings=0 · social_publications=null</td></tr>
+<tr><td>21</td><td>2026-11-28T15:26:22.203339-06:00</td><td>PARTIAL</td><td>39be2c4a90db…</td><td>79a3631d7704…</td><td>f0612c5ef215…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=null · chain8374_entries=null · chain4_pairs=7 · chain4_entries=18 · router_pairs=32 · lb_pairs=74 · lb_entries=148 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=2 · sandbox_awaiting=1 · sandbox_deliberated=1 · external_crossings=null · social_publications=1</td></tr>
+<tr><td>20</td><td>2026-11-28T14:26:21.573748-06:00</td><td>PARTIAL</td><td>95bcf529c705…</td><td>9bbe7ee2595c…</td><td>79a3631d7704…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=null · chain8374_entries=null · chain4_pairs=7 · chain4_entries=18 · router_pairs=32 · lb_pairs=74 · lb_entries=148 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=2 · sandbox_awaiting=1 · sandbox_deliberated=1 · external_crossings=null · social_publications=1</td></tr>
+<tr><td>19</td><td>2026-11-28T13:26:31.437414-06:00</td><td>PARTIAL</td><td>70eb2de7be2b…</td><td>adb7304704ab…</td><td>9bbe7ee2595c…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=null · chain8374_entries=null · chain4_pairs=null · chain4_entries=null · router_pairs=32 · lb_pairs=74 · lb_entries=148 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=2 · sandbox_awaiting=1 · sandbox_deliberated=1 · external_crossings=null · social_publications=null</td></tr>
+<tr><td>18</td><td>2026-11-28T12:26:29.281596-06:00</td><td>PARTIAL</td><td>c01e1c84b059…</td><td>f7ba5663fbbc…</td><td>adb7304704ab…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=64 · chain8374_entries=128 · chain4_pairs=null · chain4_entries=null · router_pairs=32 · lb_pairs=74 · lb_entries=148 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=2 · sandbox_awaiting=1 · sandbox_deliberated=1 · external_crossings=0 · social_publications=1</td></tr>
+<tr><td>17</td><td>2026-11-28T11:49:02.810639-06:00</td><td>PARTIAL</td><td>b218c8b9aa2a…</td><td>96c8845ccf6a…</td><td>f7ba5663fbbc…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=null · chain8374_entries=null · chain4_pairs=null · chain4_entries=null · router_pairs=32 · lb_pairs=74 · lb_entries=148 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=1 · sandbox_awaiting=0 · sandbox_deliberated=1 · external_crossings=null · social_publications=1</td></tr>
+<tr><td>16</td><td>2026-11-28T11:26:23.409467-06:00</td><td>PARTIAL</td><td>a7d419373492…</td><td>9de186f5ea94…</td><td>96c8845ccf6a…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=62 · chain8374_entries=124 · chain4_pairs=7 · chain4_entries=18 · router_pairs=32 · lb_pairs=74 · lb_entries=148 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=1 · sandbox_awaiting=0 · sandbox_deliberated=1 · external_crossings=0 · social_publications=1</td></tr>
+<tr><td>15</td><td>2026-11-28T11:01:09.140110-06:00</td><td>PARTIAL</td><td>ffe5c1d6fc71…</td><td>18d9685bf52a…</td><td>9de186f5ea94…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=62 · chain8374_entries=124 · chain4_pairs=7 · chain4_entries=18 · router_pairs=32 · lb_pairs=74 · lb_entries=148 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=1 · sandbox_awaiting=0 · sandbox_deliberated=1 · external_crossings=0 · social_publications=1</td></tr>
+<tr><td>14</td><td>2026-11-28T10:26:25.464503-06:00</td><td>PARTIAL</td><td>e2c4b68778f7…</td><td>5189bcf94761…</td><td>18d9685bf52a…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=62 · chain8374_entries=124 · chain4_pairs=7 · chain4_entries=18 · router_pairs=32 · lb_pairs=74 · lb_entries=148 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=1 · sandbox_awaiting=0 · sandbox_deliberated=1 · external_crossings=0 · social_publications=1</td></tr>
+<tr><td>13</td><td>2026-11-28T10:11:21.241285-06:00</td><td>PARTIAL</td><td>8ff4f50a5e86…</td><td>35a5dfeac49b…</td><td>5189bcf94761…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=null · chain8374_entries=null · chain4_pairs=7 · chain4_entries=18 · router_pairs=32 · lb_pairs=74 · lb_entries=148 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=1 · sandbox_awaiting=0 · sandbox_deliberated=1 · external_crossings=null · social_publications=1</td></tr>
+<tr><td>12</td><td>2026-11-28T09:26:28.343652-06:00</td><td>MATCH</td><td>e7d8faebffef…</td><td>9558824bb50e…</td><td>35a5dfeac49b…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=62 · chain8374_entries=124 · chain4_pairs=7 · chain4_entries=18 · router_pairs=32 · lb_pairs=74 · lb_entries=148 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=1 · sandbox_awaiting=0 · sandbox_deliberated=1 · external_crossings=0 · social_publications=1</td></tr>
+<tr><td>11</td><td>2026-11-28T08:26:19.774255-06:00</td><td>PARTIAL</td><td>1eef3a1d7352…</td><td>988308e27fb4…</td><td>9558824bb50e…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=null · chain8374_entries=null · chain4_pairs=7 · chain4_entries=18 · router_pairs=32 · lb_pairs=74 · lb_entries=148 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=1 · sandbox_awaiting=0 · sandbox_deliberated=1 · external_crossings=null · social_publications=1</td></tr>
+<tr><td>10</td><td>2026-11-28T07:26:23.181167-06:00</td><td>PARTIAL</td><td>848616fefe3f…</td><td>ee5e280f7093…</td><td>988308e27fb4…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=62 · chain8374_entries=124 · chain4_pairs=7 · chain4_entries=18 · router_pairs=32 · lb_pairs=74 · lb_entries=148 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=1 · sandbox_awaiting=0 · sandbox_deliberated=1 · external_crossings=0 · social_publications=null</td></tr>
+<tr><td>9</td><td>2026-11-28T06:37:00.991379-06:00</td><td>PARTIAL</td><td>2be755236ae1…</td><td>ff4799b91723…</td><td>ee5e280f7093…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=62 · chain8374_entries=124 · chain4_pairs=null · chain4_entries=null · router_pairs=32 · lb_pairs=74 · lb_entries=148 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=1 · sandbox_awaiting=0 · sandbox_deliberated=1 · external_crossings=0 · social_publications=1</td></tr>
+<tr><td>8</td><td>2026-11-28T06:26:21.162698-06:00</td><td>PARTIAL</td><td>d865322a92ec…</td><td>ba9c38381a59…</td><td>ff4799b91723…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=null · chain8374_entries=null · chain4_pairs=null · chain4_entries=null · router_pairs=32 · lb_pairs=74 · lb_entries=148 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=1 · sandbox_awaiting=0 · sandbox_deliberated=1 · external_crossings=null · social_publications=1</td></tr>
+<tr><td>7</td><td>2026-11-28T06:01:23.346559-06:00</td><td>PARTIAL</td><td>cf7b07b6c3d6…</td><td>1abc0dede899…</td><td>ba9c38381a59…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=62 · chain8374_entries=124 · chain4_pairs=7 · chain4_entries=18 · router_pairs=32 · lb_pairs=74 · lb_entries=148 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=1 · sandbox_awaiting=0 · sandbox_deliberated=1 · external_crossings=0 · social_publications=1</td></tr>
+<tr><td>6</td><td>2026-11-28T05:35:03.235389-06:00</td><td>PARTIAL</td><td>99341eaded3f…</td><td>56edb0d0856b…</td><td>1abc0dede899…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=null · chain8374_entries=null · chain4_pairs=null · chain4_entries=null · router_pairs=null · lb_pairs=null · lb_entries=null · lb_awaiting_deposit=null · doc_escrow_entries=68 · sandbox_items=1 · sandbox_awaiting=0 · sandbox_deliberated=1 · external_crossings=null · social_publications=null</td></tr>
+<tr><td>5</td><td>2026-11-28T04:26:35.151685-06:00</td><td>PARTIAL</td><td>a2072c0ebfb9…</td><td>e404a2291aa4…</td><td>56edb0d0856b…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=null · chain8374_entries=null · chain4_pairs=null · chain4_entries=null · router_pairs=32 · lb_pairs=74 · lb_entries=148 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=1 · sandbox_awaiting=0 · sandbox_deliberated=1 · external_crossings=null · social_publications=1</td></tr>
+<tr><td>4</td><td>2026-11-28T04:26:20.989668-06:00</td><td>PARTIAL</td><td>e0e0cb5949d0…</td><td>c2eb4d1c33f1…</td><td>e404a2291aa4…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=62 · chain8374_entries=124 · chain4_pairs=null · chain4_entries=null · router_pairs=32 · lb_pairs=74 · lb_entries=148 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=1 · sandbox_awaiting=0 · sandbox_deliberated=1 · external_crossings=0 · social_publications=1</td></tr>
+<tr><td>3</td><td>2026-11-28T04:05:45.908665-06:00</td><td>PARTIAL</td><td>161fdf5bbb2e…</td><td>bee9f5649b9e…</td><td>c2eb4d1c33f1…</td><td class="prov">rows_total=362 · rows_org=324 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=null · chain8374_entries=null · chain4_pairs=7 · chain4_entries=18 · router_pairs=32 · lb_pairs=74 · lb_entries=148 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=1 · sandbox_awaiting=0 · sandbox_deliberated=1 · external_crossings=null · social_publications=null</td></tr>
+<tr><td>2</td><td>2026-11-28T03:53:38.014253-06:00</td><td>PARTIAL</td><td>4f68c77739fa…</td><td>e30ec7474230…</td><td>bee9f5649b9e…</td><td class="prov">rows_total=360 · rows_org=322 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=null · chain8374_entries=null · chain4_pairs=null · chain4_entries=null · router_pairs=32 · lb_pairs=74 · lb_entries=148 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=1 · sandbox_awaiting=0 · sandbox_deliberated=1 · external_crossings=null · social_publications=null</td></tr>
+<tr><td>1 (genesis)</td><td>2026-11-28T03:45:23.982609-06:00</td><td>PARTIAL</td><td>5a9c1d517fb6…</td><td>GENESIS</td><td>e30ec7474230…</td><td class="prov">rows_total=360 · rows_org=322 · rows_com=8 · rows_me=2 · rows_ai=15 · rows_social=13 · chain8374_pairs=62 · chain8374_entries=124 · chain4_pairs=null · chain4_entries=null · router_pairs=32 · lb_pairs=74 · lb_entries=148 · lb_awaiting_deposit=6 · doc_escrow_entries=68 · sandbox_items=1 · sandbox_awaiting=0 · sandbox_deliberated=1 · external_crossings=0 · social_publications=1</td></tr>
+</table>
+<footer><p>Receipts live in receipts.jsonl beside the page (append-only). Each receipt binds the SHA-256 of the canonical serialization of that generation's system-state.json, the generation's metrics vector and verdict, and the previous receipt's hash. <a href="system-state.html">Back to the system-state page</a>.</p></footer>
+</body></html>

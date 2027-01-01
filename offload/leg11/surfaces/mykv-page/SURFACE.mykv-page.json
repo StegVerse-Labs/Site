@@ -1,0 +1,42 @@
+{
+ "surface": "mykv-page",
+ "cluster": "B6",
+ "units": [
+  "mykv-page"
+ ],
+ "port": 8824,
+ "workspace_tree": "mykv-launch",
+ "package": "offload/leg11/surfaces/mykv-page",
+ "disposition": "REPO_FORM",
+ "consumer": "The public MyKV product page: the announcement at / and the SV-011 experiment paper at /paper (fleet manifest mykv-page, :8824). The served documents are carried; the SV-011 paper PDF is not (binary; regenerable from the carried .md). Form note: the content is static documents \u2014 at window time the face may be re-pointed to static derivation from this package without the resident server.",
+ "state_heads": [],
+ "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop mykv-page on this VM, unit files moved aside and masked, port 8824 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: the announcement and paper answer from the repo install (or its static derivation) at the public face; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for mykv-page.",
+ "package_manifest": [
+  {
+   "path": "install.sh",
+   "size": 599,
+   "sha256": "6caf471a1bf4db1af15b6f1c5daea8b82678d9f12429ff9df31a48031eb7b2a7"
+  },
+  {
+   "path": "serve.py",
+   "size": 8540,
+   "sha256": "4ca57550286372149b5c7ec37d7eeaea1cda67eed41869dbd8662dcbba5072e8"
+  },
+  {
+   "path": "MYKV__ANNOUNCEMENT__06.md",
+   "size": 4358,
+   "sha256": "1ce96dae61258b154d83361698efbd415750bbe48d1c0568251e90bbb16b05ea"
+  },
+  {
+   "path": "SV011__EXPERIMENT__PAPER__01.md",
+   "size": 8957,
+   "sha256": "f72eaccc08f314cc56ce710f1fa502ace97bfe0f3b3bb4c9b2b5607b3cd364a8"
+  },
+  {
+   "path": "KV__FAMILY__02.md",
+   "size": 2542,
+   "sha256": "2ff4ea6f92aa94c66265a1eee9f2f27c35c53a703574b21b9fa0614a1f5ecd36"
+  }
+ ],
+ "install_contract": "install.sh in this package installs src/ at $LEG11_WORKSPACE/mykv-launch (default ~/workspace/mykv-launch) and renders the systemd templates; state is seeded separately from the recorded state_heads."
+}

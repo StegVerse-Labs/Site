@@ -1,0 +1,78 @@
+{
+ "surface": "mailhub",
+ "cluster": "B5",
+ "units": [
+  "mailhub"
+ ],
+ "port": 8808,
+ "workspace_tree": "mailhub",
+ "package": "offload/leg11/surfaces/mailhub",
+ "disposition": "REPO_FORM",
+ "consumer": "Lane mail submission: the multi-lane mail door the lanes dispatch through (fleet manifest: depends_on stegverse-mail). State carries submissions (MH-000003 present) over a 6-entry chain.",
+ "state_heads": [
+  {
+   "path": "state/chain.jsonl",
+   "kind": "chain",
+   "entries": 6,
+   "sha256": "e2ad7c3a5cae3cd636b75af4c8c39bcd1e15b1b64b760785b12f96c588e76c42",
+   "last_entry_hash": "4e6c37110693a7e459c47e33ab517711e72bc2f9691da65cb6e9ea65c6a41cd4"
+  },
+  {
+   "path": "state/hub_account.json",
+   "kind": "state_json",
+   "size": 178,
+   "sha256": "069fb019455ef94524e7dfa4123b4686b8a014e8690a3e9873d8bc6e3ae66359"
+  },
+  {
+   "path": "state/submissions/MH-000001-C716B5CA.json",
+   "kind": "state_json",
+   "size": 6361,
+   "sha256": "5f80c3065183727f1a6d915440176dd49f96614336ae09e7c958f7844a213b95"
+  },
+  {
+   "path": "state/submissions/MH-000003-D21EF6CB.json",
+   "kind": "state_json",
+   "size": 1073,
+   "sha256": "949ee9313b5ef81d9ef0f79272c2efd67d8e85e74d6c25f93a6ebf09888d11b7"
+  }
+ ],
+ "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop mailhub on this VM, unit files moved aside and masked, port 8808 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: a lane submits a delivery request (POST /submit) to the repo-installed hub and the offer/dispatch receipts land on its chain; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for mailhub.",
+ "package_manifest": [
+  {
+   "path": "action_window.py",
+   "size": 7917,
+   "sha256": "3eed70db0cde32293a93bc45de519bf96b9fe16b3c9856e4c3766c332bb3e6c6"
+  },
+  {
+   "path": "chain.py",
+   "size": 4512,
+   "sha256": "fe45c65e13a1337490f60db26870c5020da980e1f371490634d0fb18ca59bffb"
+  },
+  {
+   "path": "install.sh",
+   "size": 832,
+   "sha256": "1d59862975ee47bd7b5d6e9a1f3f2011aa9613ec11ac042b706aeac1225a28bd"
+  },
+  {
+   "path": "ledger_client.py",
+   "size": 9196,
+   "sha256": "6ebdc4d62925bba774ce659616008c71f9333cdbbe985b3a2cfe5a18ffb6b693"
+  },
+  {
+   "path": "mailhub_service.py",
+   "size": 36657,
+   "sha256": "1b1c4ac88a5dce031c06c5124d3030009d05161ff979a3d511ba60f39a7e0289"
+  },
+  {
+   "path": "specimen_gen01.json",
+   "size": 16293,
+   "sha256": "1b7fc96093f3ba6448fda69e4c71ec1507ed77d9d63c613680fd5c58e86a9e44"
+  },
+  {
+   "path": "test_mailhub.py",
+   "size": 13731,
+   "sha256": "1df8b6f39abf57382caa71bf3fabab39f0fb63b7e3770f3804ee9e1015b512a0"
+  }
+ ],
+ "install_contract": "install.sh in this package installs src/ at $LEG11_WORKSPACE/mailhub (default ~/workspace/mailhub) and renders the systemd templates; state is seeded separately from the recorded state_heads."
+}

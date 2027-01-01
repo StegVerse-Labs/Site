@@ -1,0 +1,13 @@
+[Unit]
+Description=Ecosystem Chat intake service (SPEC 01) — manifested front door, seat-bound. DEMAND-INSTANTIATED: started by ecochat.socket when an act arrives; dismisses itself after ECOCHAT_IDLE_EXIT_SECONDS without an act when no act is in flight. No [Install] section by design — nothing enables this unit; the socket summons it. The corpus is rebuilt from the record files at every birth; evaluations are receipted to the chain on disk per act.
+After=network.target stegverse-seat.service
+
+[Service]
+Type=simple
+WorkingDirectory=__LEG11_WORKSPACE__/ecosystem-chat/service
+ExecStart=/usr/bin/python3 __LEG11_WORKSPACE__/ecosystem-chat/service/ecochat.py
+Restart=no
+MemoryMax=1G
+Environment=ECOCHAT_PORT=8792
+Environment=ECOCHAT_IDLE_EXIT_SECONDS=180
+Environment=ECOCHAT_SEAT_URL=http://127.0.0.1:8791

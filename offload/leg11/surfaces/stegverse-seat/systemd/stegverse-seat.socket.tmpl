@@ -1,0 +1,9 @@
+[Unit]
+Description=StegVerse seat demand socket: the standing invitation on 127.0.0.1:8791. The seat itself is NOT resident; an arriving act instantiates stegverse-seat.service (the broker), an inference act births the llama-server backend behind it, and the broker dismisses backend and itself when the acts stop.
+
+[Socket]
+ListenStream=127.0.0.1:8791
+Service=stegverse-seat.service
+
+[Install]
+WantedBy=sockets.target

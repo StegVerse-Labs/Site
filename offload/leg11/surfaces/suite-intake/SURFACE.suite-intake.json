@@ -1,0 +1,42 @@
+{
+ "surface": "suite-intake",
+ "cluster": "B6",
+ "units": [
+  "suite-intake"
+ ],
+ "port": 8816,
+ "workspace_tree": "suite-intake",
+ "package": "offload/leg11/surfaces/suite-intake",
+ "disposition": "REPO_FORM",
+ "consumer": "Buyers at the stegverse.com offers surface (stegverse.com answered 200 at build): the x402-gated Operational Suite order route (PRICE SCHEDULE 01). Depends on the 8374 crossing family \u2014 discharged at whole-function grade by Legs 2 and 5.",
+ "state_heads": [],
+ "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop suite-intake on this VM, unit files moved aside and masked, port 8816 refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: GET /offer answers from the repo install and the 402 challenge issues on an unpaid order; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for suite-intake.",
+ "package_manifest": [
+  {
+   "path": "README.md",
+   "size": 3935,
+   "sha256": "52c1718a96a787cfce73925fa0a95e23d9859a760ad71afbc122c4bccdc33341"
+  },
+  {
+   "path": "install.sh",
+   "size": 410,
+   "sha256": "cbcce684d6bbc65abde6da6dd20a858350d0cc7f3c3e9f7e2f70e6fd461897f7"
+  },
+  {
+   "path": "payment_verify.py",
+   "size": 13927,
+   "sha256": "2f5529ea62582662667873f3d05ff635151c61dbd1db9a8ae620d3976547732a"
+  },
+  {
+   "path": "suite_intake.py",
+   "size": 13708,
+   "sha256": "e575b2b988ba989e4690583cf315220174aea5444c58627b1c506caf323dcb52"
+  },
+  {
+   "path": "test_suite_intake.py",
+   "size": 14274,
+   "sha256": "c7233c250b204e5931507e7447a6e63581e079e401ff4a82e6af2deec0057582"
+  }
+ ],
+ "install_contract": "install.sh in this package installs src/ at $LEG11_WORKSPACE/suite-intake (default ~/workspace/suite-intake) and renders the systemd templates; state is seeded separately from the recorded state_heads."
+}

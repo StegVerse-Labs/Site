@@ -1,0 +1,144 @@
+{
+ "surface": "socials-landing",
+ "cluster": "B6",
+ "units": [
+  "socials-landing"
+ ],
+ "port": null,
+ "workspace_tree": "socials-landing",
+ "package": "offload/leg11/surfaces/socials-landing",
+ "disposition": "REPO_FORM",
+ "consumer": "The public at socials.stegverse.com (200 verified at build, 6,970 B): the public face of SOCIAL-POSTING-001. Member/post state is NOT carried (Personal-Information Invariant); source and chain heads only.",
+ "state_heads": [
+  {
+   "path": "state/author_urn.json",
+   "kind": "state_json",
+   "size": 93,
+   "sha256": "804008cddf65cb3ead365dd09d32389decbb6ec87569ea7bae7d4f91dd304ea5"
+  },
+  {
+   "path": "state/linkedin_auth_state.json",
+   "kind": "state_json",
+   "size": 95,
+   "sha256": "d0fac6be6aeed545223947bc98192ed8688bf385f22d4ad3f8af015b8048e3b2"
+  },
+  {
+   "path": "state/members.jsonl",
+   "kind": "chain",
+   "entries": 14,
+   "sha256": "72ef7625e6ea12b66a7af1dd0e6157cc79119dfe2a93946c1bfad28a2bc36bdb",
+   "last_entry_hash": ""
+  },
+  {
+   "path": "state/platforms.json",
+   "kind": "state_json",
+   "size": 507,
+   "sha256": "36d2cfe31e684432fd3087ef8f66eb6700a152a37d6d8df9b47965830d223620"
+  },
+  {
+   "path": "state/post_chain.jsonl",
+   "kind": "chain",
+   "entries": 3,
+   "sha256": "b6090a50b1c4bdde187fe7ea0123b021d40502f812120e94f6cf06a21b328773",
+   "last_entry_hash": "1f8d4b2696d3e3f32fdfccb47933015797f7f0ea0d37a406c9695be52ea0d1ff"
+  },
+  {
+   "path": "state/posting_token.txt",
+   "kind": "credential_state_excluded",
+   "size": 43
+  },
+  {
+   "path": "state/posts.jsonl",
+   "kind": "chain",
+   "entries": 3,
+   "sha256": "6dd6b905d395a484fe85ec041318ef200fc2999c6d5e0b8fa18b074692fb0fa2",
+   "last_entry_hash": ""
+  },
+  {
+   "path": "state/price_schedule.json",
+   "kind": "state_json",
+   "size": 1520,
+   "sha256": "de740400a9d1124ffa617abe0506e0b3c33a32588c9724f546fb80f3e5d2e428"
+  },
+  {
+   "path": "state/receipt_chain.jsonl",
+   "kind": "chain",
+   "entries": 1,
+   "sha256": "4582c75d0ea36faf129d17597825bf2a06b6b9b4043f2f9c2039b7ee5c7d8c1d",
+   "last_entry_hash": "0afafaf26819d1b1c6aa027a0b760830900e46ca5228fbfc2af98834833c9507"
+  },
+  {
+   "path": "state/receipts.jsonl",
+   "kind": "chain",
+   "entries": 1,
+   "sha256": "a8f2a7de77344b10c81e9e7eb98ac45f8132d3362b9bab6d4efce4c9fcdd26d4",
+   "last_entry_hash": ""
+  },
+  {
+   "path": "state/skap_component_token.txt",
+   "kind": "credential_state_excluded",
+   "size": 33
+  },
+  {
+   "path": "state/standing_terms.json",
+   "kind": "state_json",
+   "size": 263,
+   "sha256": "2c333b239536517464a55bcf6b6a5df9b072c1a1563b11f4512ebb1c01ce575a"
+  }
+ ],
+ "absence_window_needs": "Coordinator window (Legs 2-6 bracket form): stop socials-landing on this VM, unit files moved aside and masked, port None refusing where applicable; seed state from the recorded heads (state transfer is a window-eve act); birth the surface from this package on a lane/StegNode install; verify with the VM down: socials.stegverse.com answers from the repo install, its pages projected over the window-transferred receipt record; restore byte-identical and write the MIRROR DISPOSITION into the fleet-restore manifest entry for socials-landing.",
+ "notes": "Member and post state not carried (Personal-Information Invariant). Chain heads recorded; state transfers at window time.",
+ "package_manifest": [
+  {
+   "path": "install.sh",
+   "size": 428,
+   "sha256": "cab4bc4428df081b2731268c46bbaa0f285adf7b780960bb719f507abe112cc9"
+  },
+  {
+   "path": "linkedin_posting.py",
+   "size": 13647,
+   "sha256": "50210ca67816408b35712cd700238fd83e046eec41c547a85a7def139f0a07ec"
+  },
+  {
+   "path": "media_packet.py",
+   "size": 6837,
+   "sha256": "f767293a286b10ff06b0b8378e43de1329c0b943f54a24f9495223cc19d1509a"
+  },
+  {
+   "path": "namespace.py",
+   "size": 2918,
+   "sha256": "91d7289e983f630e1483e488bd431bc7149e65979f1cb4ac5cb84a4e9896a91d"
+  },
+  {
+   "path": "purchase_verify.py",
+   "size": 13821,
+   "sha256": "36faf0b82efafd9bc56c4d5303caf8c1065024894fe34a1c97e7678bdb29f498"
+  },
+  {
+   "path": "receipts.py",
+   "size": 19080,
+   "sha256": "2913122bacf642487a2830759cd9cc0000b94d375d10bb69fc80f4039ff30689"
+  },
+  {
+   "path": "socials_landing.py",
+   "size": 50544,
+   "sha256": "33c0ce691371ee241f772f6fb0626e4d0c11de3c92b96959994b3d9806e46bfc"
+  },
+  {
+   "path": "test_linkedin_posting.py",
+   "size": 3969,
+   "sha256": "f6ead14360d20fe7c879796385faa624eb1bca2a275834d59f5094484a6181ba"
+  },
+  {
+   "path": "test_purchase_path.py",
+   "size": 13668,
+   "sha256": "8e79c22d7f59f9012f5ca2106f998c309734a0ca8fc12640651af319ca664b80"
+  },
+  {
+   "path": "test_socials_landing.py",
+   "size": 16801,
+   "sha256": "b9471b3dbbe6916b5112b785378798bce902a9317c7f23937bb69e1963338382"
+  }
+ ],
+ "install_contract": "install.sh in this package installs src/ at $LEG11_WORKSPACE/socials-landing (default ~/workspace/socials-landing) and renders the systemd templates; state is seeded separately from the recorded state_heads."
+}
