@@ -9,10 +9,14 @@ wrong hash on the chain, and nothing else in the repository notices.
 This check reads the pins from the worker's source and recomputes each hash
 from steglearn/machinery/ in the same tree. It also reads the file-name list at every
 call to appendChainEntry and appendChainEntryX, and refuses when a name has
-no pin. A call whose list is not a literal array of plain strings is refused
-as unreadable: a list this check cannot see is never passed over. It is
-read-only. Any difference is refused in six-field form and the exit status
-is 1.
+no pin. Every place the worker's code names one of those functions must be
+its definition or a direct call with a literal list; anything else, and any
+source this check cannot tokenize for certain, is refused. A request this
+check cannot see is never passed over. It is read-only. Any difference is
+refused in six-field form and the exit status is 1.
+
+Limit: a call reached without writing the function's name (a name built
+from strings at run time, eval) is invisible to any reading of the source.
 """
 from __future__ import annotations
 
@@ -32,8 +36,10 @@ _ENTRY = r'"[^"\\]+"\s*:\s*"[^"\\]*"'
 # The whole body: entries separated by exactly one comma, one optional trailing comma, nothing else.
 MAP_BODY = re.compile(r"\s*(?:%s(?:\s*,\s*%s)*\s*,?)?\s*\Z" % (_ENTRY, _ENTRY))
 APPEND_CALLS = ("appendChainEntry", "appendChainEntryX")
-REGEX_MAY_FOLLOW = set("(,=:[!&|?{};+-*%<>~^")
-REGEX_WORDS = {"return", "typeof", "case", "in", "of", "delete", "void", "throw", "new", "else", "do"}
+REGEX_AFTER_PUNCT = set("(,=:[!&|?{;+-*%<>~^")
+REGEX_AFTER_WORD = {"return", "typeof", "case", "in", "delete", "void", "throw", "new", "else", "do",
+                    "instanceof", "yield", "await"}
+CONTROL_HEADS = {"if", "while", "for", "with"}
 HEX64 = re.compile(r"^[0-9a-f]{64}$")
 SAFE_NAME = re.compile(r"^[A-Za-z0-9_.-]+$")
 
@@ -83,11 +89,49 @@ def tokens(text: str) -> list:
     """The worker's source as (kind, value, offset) tokens, comments and space dropped.
 
     Kinds: word, str (value is the string's content, or None when it holds an
-    escape), tmpl, regex, punct. Enough of JavaScript to find a call and read
-    its arguments; anything left open raises Unlexable.
+    escape), tmpl (the fixed text of a template literal; code inside its
+    ${...} substitutions is returned as ordinary tokens), regex, punct.
+
+    A slash is read as division or as the start of a regular expression from
+    what stands before it. Where JavaScript itself needs a parser to tell
+    (after a closing brace, after the word `of`), this raises Unlexable: the
+    check refuses what it cannot read for certain.
     """
-    out = []
-    i, n = 0, len(text)
+    out: list = []
+    _lex(text, 0, out, in_template=False)
+    return out
+
+
+def _slash_is_regex(out: list, control_close: set) -> bool:
+    if not out:
+        return True
+    kind, value, _ = out[-1]
+    member = len(out) >= 2 and out[-2][:2] == ("punct", ".")
+    if kind == "word":
+        if member:
+            return False                  # a property name, whatever it spells
+        if value == "of":
+            raise Unlexable("a slash after the word `of` is ambiguous")
+        return value in REGEX_AFTER_WORD
+    if kind in ("str", "tmpl", "regex"):
+        return False
+    if value in ("++", "--"):
+        return False                      # a slash cannot follow a prefix operator's operand-less form
+    if value == ")":
+        return (len(out) - 1) in control_close
+    if value == "]":
+        return False
+    if value == "}":
+        raise Unlexable("a slash after a closing brace is ambiguous")
+    return value in REGEX_AFTER_PUNCT
+
+
+def _lex(text: str, i: int, out: list, in_template: bool) -> int:
+    """Append tokens from offset i. In a template substitution, stop after its closing brace."""
+    n = len(text)
+    parens: list = []          # for each open "(", whether a control word stands before it
+    control_close: set = set() # indexes in `out` of ")" tokens that close a control head
+    braces = 0
     while i < n:
         c = text[i]
         if c.isspace():
@@ -114,25 +158,25 @@ def tokens(text: str) -> list:
             out.append(("str", None if escaped else text[i + 1:j], i))
             i = j + 1
         elif c == "`":
-            j, depth = i + 1, 0
-            while j < n and (text[j] != "`" or depth):
-                if text[j] == "\\":
-                    j += 1
-                elif text.startswith("${", j):
-                    depth += 1
-                    j += 1
-                elif text[j] == "}" and depth:
-                    depth -= 1
-                j += 1
-            if j >= n:
-                raise Unlexable("a template literal is not closed")
             out.append(("tmpl", None, i))
-            i = j + 1
+            j = i + 1
+            while True:
+                if j >= n:
+                    raise Unlexable("a template literal is not closed")
+                if text[j] == "\\":
+                    j += 2
+                elif text[j] == "`":
+                    j += 1
+                    break
+                elif text.startswith("${", j):
+                    out.append(("punct", "${", j))
+                    j = _lex(text, j + 2, out, in_template=True)
+                    out.append(("tmpl", None, j))   # the text that follows the substitution
+                else:
+                    j += 1
+            i = j
         elif c == "/":
-            last = out[-1] if out else None
-            regex = (last is None or (last[0] == "punct" and last[1] in REGEX_MAY_FOLLOW)
-                     or (last[0] == "word" and last[1] in REGEX_WORDS))
-            if not regex:
+            if not _slash_is_regex(out, control_close):
                 out.append(("punct", c, i))
                 i += 1
                 continue
@@ -161,33 +205,62 @@ def tokens(text: str) -> list:
             out.append(("word", text[i:j], i))
             i = j
         else:
+            if c in "+-" and text.startswith(c * 2, i):
+                out.append(("punct", c * 2, i))
+                i += 2
+                continue
+            if c == "(":
+                head = bool(out) and out[-1][0] == "word" and out[-1][1] in CONTROL_HEADS \
+                    and not (len(out) >= 2 and out[-2][:2] == ("punct", "."))
+                parens.append(head)
+            elif c == ")":
+                if parens and parens.pop():
+                    control_close.add(len(out))
+            elif c == "{":
+                braces += 1
+            elif c == "}":
+                if in_template and braces == 0:
+                    out.append(("punct", "}", i))
+                    return i + 1
+                braces -= 1
             out.append(("punct", c, i))
             i += 1
-    return out
+    if in_template:
+        raise Unlexable("a template substitution is not closed")
+    return i
 
 
 def requested_names(worker_text: str) -> tuple[list, list]:
-    """The file names the worker asks pins for, and the call sites that could not be read.
+    """The file names the worker asks pins for, and the places that could not be read.
 
-    Only the last argument of a call to appendChainEntry or appendChainEntryX
-    counts. It must be an array of plain string literals, in either quote
-    style, with comments and one trailing comma allowed. Any other last
-    argument is returned as an unreadable call site (its line number), so a
-    list this check cannot see is refused and never passed over.
+    Every place the worker's code names appendChainEntry or appendChainEntryX
+    must be one of: the function's definition; a call, NAME(...) or
+    NAME?.(...), with or without an object in front. A call's last argument
+    must be an array of plain string literals, in either quote style, with
+    comments and a trailing comma allowed. Anything else (an alias, .call,
+    .apply, a list built elsewhere) is returned as an unreadable place by its
+    line, so a request this check cannot see is refused and never passed over.
+    The names inside strings, template text and comments are not code and are
+    ignored.
     """
     toks = tokens(worker_text)
     names, unreadable = set(), []
-    opens, closes = "([{", ")]}"
+    opens, closes = ("(", "[", "{", "${"), (")", "]", "}")
     for k, (kind, value, offset) in enumerate(toks):
         if kind != "word" or value not in APPEND_CALLS:
             continue
-        if k + 1 >= len(toks) or toks[k + 1][:2] != ("punct", "("):
-            continue
+        line = worker_text.count("\n", 0, offset) + 1
         if k and toks[k - 1][:2] == ("word", "function"):
-            continue                      # the definition, not a call
-        if k and toks[k - 1][:2] == ("punct", "."):
-            continue                      # some other object's method
-        depth, j, last_start = 1, k + 2, k + 2
+            continue                      # the definition
+        after = [t[:2] for t in toks[k + 1:k + 4]]
+        if after[:1] == [("punct", "(")]:
+            start = k + 2
+        elif after[:3] == [("punct", "?"), ("punct", "."), ("punct", "(")]:
+            start = k + 4
+        else:
+            unreadable.append(line)       # named but not called here: an alias or an indirect call
+            continue
+        depth, j, commas = 1, start, []
         while j < len(toks) and depth:
             tk, tv = toks[j][0], toks[j][1]
             if tk == "punct" and tv in opens:
@@ -195,12 +268,14 @@ def requested_names(worker_text: str) -> tuple[list, list]:
             elif tk == "punct" and tv in closes:
                 depth -= 1
             elif tk == "punct" and tv == "," and depth == 1:
-                last_start = j + 1
+                commas.append(j)
             j += 1
-        line = worker_text.count("\n", 0, offset) + 1
         if depth:
             raise Unlexable(f"the call at line {line} is not closed")
-        arg = toks[last_start:j - 1]
+        end = j - 1                       # the call's closing parenthesis
+        if commas and commas[-1] == end - 1:
+            end = commas.pop()            # one trailing comma after the last argument
+        arg = toks[(commas[-1] + 1) if commas else start:end]
         ok = len(arg) >= 2 and arg[0][:2] == ("punct", "[") and arg[-1][:2] == ("punct", "]")
         found = []
         if ok:
@@ -240,10 +315,10 @@ def check(root: Path) -> dict:
                             "repair the worker source; its file-name lists cannot be read until it parses"))
     for line in unreadable:
         refusals.append(six("MACHINERY_PIN_REQUEST_UNREADABLE",
-                            f"the last argument of the append call at line {line} of {WORKER} is an array "
-                            "of plain string literals",
-                            "write the file names as a literal list at the call, so this check can see "
-                            "which pins the entry needs"))
+                            f"line {line} of {WORKER} names an append function only to define it or to "
+                            "call it with a last argument that is an array of plain string literals",
+                            "call the function directly and write the file names as a literal list at "
+                            "the call, so this check can see which pins the entry needs"))
     for name in requested:
         if name not in pins:
             refusals.append(six("MACHINERY_PIN_REQUIRED_MISSING",
