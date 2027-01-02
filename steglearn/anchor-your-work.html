@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Anchor Your Work — StegLearn</title>
+<link rel="alternate" type="application/json" href="/anchor-your-work.json">
+    <style>
+      :root {
+        --bg: #ffffff;
+        --ink: #141414;
+        --muted: #4d4d4d;
+        --line: #9a9a9a;
+        --panel: #f4f4f2;
+        --field: #ffffff;
+        --accent: #0b4f9e;
+        --accent-ink: #ffffff;
+        --ok: #14632c;
+        --fail: #a31515;
+        --warn: #7a4d00;
+        --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #131313;
+          --ink: #f0f0ee;
+          --muted: #b8b8b4;
+          --line: #5c5c58;
+          --panel: #1e1e1c;
+          --field: #1a1a18;
+          --accent: #6aa9e8;
+          --accent-ink: #0d1a29;
+          --ok: #7ed492;
+          --fail: #ff9a8a;
+          --warn: #f0c169;
+        }
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        font-size: 18px;
+        line-height: 1.5;
+        padding: 20px 16px max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      main { max-width: 720px; margin: 0 auto; }
+      h1 { font-size: 26px; line-height: 1.25; margin: 0 0 6px; font-weight: 700; }
+      h2 { font-size: 21px; margin: 34px 0 10px; font-weight: 700; }
+      p { margin: 0 0 12px; }
+      .device-note { color: var(--muted); font-size: 16px; margin-bottom: 16px; }
+      .recipe {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 12px 14px;
+        font-size: 16px;
+        margin-bottom: 24px;
+      }
+      label { display: block; font-weight: 600; margin-bottom: 6px; }
+      input[type="text"], input[type="number"] {
+        width: 100%;
+        font: inherit;
+        font-size: 18px;
+        color: var(--ink);
+        background: var(--field);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 12px;
+        min-height: 48px;
+        margin-bottom: 14px;
+      }
+      input[type="file"] { font: inherit; font-size: 16px; margin-bottom: 14px; }
+      input:focus, button:focus-visible { outline: 3px solid var(--accent); outline-offset: 1px; }
+      button {
+        font: inherit;
+        font-weight: 600;
+        color: var(--accent-ink);
+        background: var(--accent);
+        border: 1px solid var(--accent);
+        border-radius: 8px;
+        padding: 12px 18px;
+        min-height: 48px;
+        cursor: pointer;
+        margin: 4px 8px 10px 0;
+      }
+      button.secondary { background: var(--field); color: var(--ink); border-color: var(--line); }
+      .panel {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 12px 14px;
+        margin: 12px 0 18px;
+      }
+      .mono { font-family: var(--mono); font-size: 14px; word-break: break-all; }
+      pre.mono { white-space: pre-wrap; margin: 0; }
+      .verdict { font-weight: 700; }
+      .ok { color: var(--ok); }
+      .fail { color: var(--fail); }
+      .warn { color: var(--warn); }
+      .row { margin: 0 0 6px; }
+      .hidden { display: none; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>StegLearn — Anchor Your Work</h1>
+      <p class="device-note">Everything is computed on this device. Nothing is uploaded.</p>
+      <p class="recipe">Your whole part, as the owner, is one act: submit the file. The automation derives the free intro snippet, seals the full work, builds the manifest that names you as its creator, and computes the anchor that fixes the work in a public record. Anyone who wants the full work performs the acts you named; the key then releases, and every replay pays you.</p>
+
+      <p>A work you made is yours. Anchoring it does not sell it, license it away, or hand it to a platform. It fixes three things in a record anyone can recompute: that this work existed in exactly this form, that you are its creator, and the terms on which the full work may be replayed. In this lesson you play both parts — owner first, then replayer — on your own device, with a file of your own.</p>
+      <p>Ownership never moves. What a replayer gains is a retained capability: once they have accomplished the acts you named, they can replay the full work, again and again, and each replay is receipted with its compensation to you.</p>
+
+      <h2>1. Submit your work</h2>
+      <p>Pick any file — a song, a video, a document, a photograph. On the production door, the automation cuts the intro from the media itself. On this bench the intro is the file&rsquo;s first bytes, so any file can be rehearsed.</p>
+      <label for="ownerName">Your name, as the work&rsquo;s creator</label>
+      <input type="text" id="ownerName" placeholder="Your name" />
+      <label for="mediaFile">The work</label>
+      <input type="file" id="mediaFile" />
+      <p>Your terms, set once: the act a replayer must accomplish is a receipted payment of <strong>1.0 Steg</strong>, and each replay compensates you <strong>0.25 Steg</strong>. On this bench the payment is rehearsed in the page&rsquo;s own ledger — no money moves here. On the door, the same act settles on the real rails.</p>
+      <label for="headSeq">Anchor chain head — sequence</label>
+      <input type="number" id="headSeq" value="370" />
+      <label for="headHash">Anchor chain head — hash</label>
+      <input type="text" id="headHash" value="66d14f9ea26311ea30cf21b0159ab463fed5c177c77a1a84c2bfbeb173c54d1b" />
+      <p>The head above was the published anchor chain head when this lesson was written — the segment that anchored a creator&rsquo;s video as sequence 370. Paste a newer head from the public chain manifest and the preview below computes against it instead.</p>
+      <button id="submitBtn">Submit the file</button>
+      <div id="submitOut" class="hidden">
+        <div class="panel">
+          <p class="row"><span class="verdict ok">Submitted.</span> <span id="workIdOut" class="mono"></span></p>
+          <p class="row">Manifest digest: <span id="digestOut" class="mono"></span></p>
+          <p class="row">Anchor payload preview — sequence <span id="anchorSeqOut"></span>, entry hash <span id="anchorHashOut" class="mono"></span></p>
+          <p class="row">On the door, this payload is staged for the establishment loop, which issues it onto the chain. Here it is computed only, exactly as the door computes it, and not issued.</p>
+        </div>
+        <pre id="manifestOut" class="mono panel"></pre>
+      </div>
+
+      <h2>2. The named acts</h2>
+      <p>Now change chairs. As the replayer, you want the full work. The owner&rsquo;s terms name one act. Nothing about the work, the owner, or this page can waive it: the key releases against receipted acts, or it does not release.</p>
+      <button id="actBtn" class="secondary">Record the act — a rehearsal payment of 1.0 Steg</button>
+      <div id="actsOut" class="panel hidden">
+        <p class="row verdict">The acts ledger — every entry folded into the next by hash</p>
+        <pre id="actsLedger" class="mono"></pre>
+      </div>
+
+      <h2>3. Release the key</h2>
+      <p>Try it in the wrong order first: press release before recording the act, and watch the door refuse. The refusal is not a policy someone enforces. It is the shape of the mechanism — there is nothing to release against.</p>
+      <button id="releaseBtn">Release the key</button>
+      <div id="releaseOut" class="hidden"></div>
+
+      <h2>4. Replay the full work</h2>
+      <p>With the key released, the sealed segment opens and its bytes are checked against the hash in the manifest before anything is shown. Replay it twice: the capability is retained, and each replay pays the owner again. Then tamper — flip one byte of the sealed copy — and replay once more.</p>
+      <button id="replayBtn">Replay the full work</button>
+      <button id="tamperBtn" class="secondary">Flip one byte in the sealed copy</button>
+      <button id="restoreBtn" class="secondary hidden">Restore the sealed copy from the mirror</button>
+      <div id="replayOut" class="hidden"></div>
+      <p id="tallyOut" class="row hidden">Owner compensation so far: <strong id="tallyVal">0</strong> Steg</p>
+
+      <h2>5. Verify everything</h2>
+      <p>Nothing in this lesson asked you to trust it. Recompute the manifest digest, both segment hashes, and all three ledgers — acts, releases, replays — from the start, and compare.</p>
+      <button id="verifyBtn">Verify</button>
+      <div id="verifyOut" class="hidden"></div>
+
+      <h2>What you just did</h2>
+      <p>You ran the work-product anchor leg in miniature. The production form differs in its furniture, not its shape: the door route stages the anchor payload for the establishment loop that issues it onto the published chain; the key is held in sealed custody and delivered inside StegMessage, which tracks every submission&rsquo;s status; settlement runs on the real rails, by card or stablecoin; and the owner reads every interaction, sale, and split from their own projection. The ledgers on this page stood in for the published chains, and the custody was this page&rsquo;s memory. The acts, the refusals, and the receipts were real.</p>
+      <p>Created by its owner, anchored under their name, replayed under their terms. That is the whole mechanism.</p>
+    </main>
+    <script>
+      'use strict';
+      const $ = (id) => document.getElementById(id);
+      const enc = new TextEncoder();
+      function canon(o) {
+        if (o === null || typeof o !== 'object') return JSON.stringify(o);
+        if (Array.isArray(o)) return '[' + o.map(canon).join(',') + ']';
+        return '{' + Object.keys(o).sort().map((k) => JSON.stringify(k) + ':' + canon(o[k])).join(',') + '}';
+      }
+      async function sha256Hex(data) {
+        const buf = typeof data === 'string' ? enc.encode(data) : data;
+        const h = await crypto.subtle.digest('SHA-256', buf);
+        return [...new Uint8Array(h)].map((b) => b.toString(16).padStart(2, '0')).join('');
+      }
+      const digestOf = (o) => sha256Hex(canon(o));
+      const foldHash = (prev, e) => sha256Hex(prev + '\n' + canon(e));
+      function b64(bytes) {
+        let out = ''; const CH = 0x8000;
+        for (let i = 0; i < bytes.length; i += CH) out += String.fromCharCode(...bytes.subarray(i, i + CH));
+        return btoa(out);
+      }
+      const unb64 = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
+      async function ledgerAppend(entries, fields) {
+        const prev = entries.length ? entries[entries.length - 1].hash : 'GENESIS';
+        const e = { seq: entries.length + 1, prev, ...fields };
+        e.hash = await foldHash(prev, e);
+        entries.push(e);
+        return e;
+      }
+      async function ledgerVerify(entries) {
+        let prev = 'GENESIS';
+        for (const e of entries) {
+          const { hash, ...rest } = e;
+          if (e.prev !== prev || (await foldHash(prev, rest)) !== hash) return 'MISMATCH';
+          prev = hash;
+        }
+        return 'MATCH';
+      }
+      function panel(html) { const d = document.createElement('div'); d.className = 'panel'; d.innerHTML = html; return d; }
+      function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
+
+      const state = {
+        manifest: null, sealedPristine: null, sealedLive: null, keyB64: null,
+        acts: [], releases: [], replays: [], compensation: 0,
+      };
+      const ACTS_REQUIRED = [{ kind: 'payment', amount_steg: 1.0 }];
+      const PER_REPLAY = 0.25;
+
+      $('submitBtn').addEventListener('click', async () => {
+        const file = $('mediaFile').files[0];
+        const name = $('ownerName').value.trim();
+        if (!file || !name) { alert('Name yourself as the creator, and pick the work.'); return; }
+        const media = new Uint8Array(await file.arrayBuffer());
+        const plainSha = await sha256Hex(media);
+        const workId = 'WP-' + plainSha.slice(0, 12);
+        const snippet = media.slice(0, Math.min(8192, media.length));
+        const key = await crypto.subtle.generateKey({ name: 'AES-GCM', length: 256 }, true, ['encrypt', 'decrypt']);
+        const iv = crypto.getRandomValues(new Uint8Array(12));
+        const sealed = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, media));
+        state.keyB64 = b64(new Uint8Array(await crypto.subtle.exportKey('raw', key)));
+        state.sealedPristine = sealed; state.sealedLive = sealed;
+        const manifest = {
+          schema: 'stegverse.work-product-manifest/v2',
+          work: { id: workId, title: file.name, media_sha256: plainSha, media_size: media.length },
+          owner: { nodeid: 'this device', attribution: name },
+          segments: {
+            snippet: { role: 'intro', free_replay: true, size: snippet.length, sha256: await sha256Hex(snippet), seconds: null },
+            full: { role: 'full-segment', sealed: true, cipher: 'aes-256-gcm', iv_b64: b64(iv), sealed_size: sealed.length, sealed_sha256: await sha256Hex(sealed), plaintext_sha256: plainSha },
+          },
+          rights: { acts_required: ACTS_REQUIRED, per_replay_compensation_steg: PER_REPLAY, proceeds_nodeid: 'this device',
+            terms: 'Replay capability only; ownership does not transfer. The capability is retained once the named acts stand accomplished.' },
+          offer: null,
+        };
+        manifest.manifest_digest = await digestOf(manifest);
+        state.manifest = manifest;
+        const headSeq = parseInt($('headSeq').value, 10) || 0;
+        const headHash = $('headHash').value.trim();
+        const staged = { seq: headSeq + 1, prev_hash: headHash, kind: 'work-product', digest: manifest.manifest_digest, owner_nodeid: 'this device', payment: 'NONE' };
+        staged.entry_hash_preview = await foldHash(headHash, staged);
+        $('workIdOut').textContent = workId;
+        $('digestOut').textContent = manifest.manifest_digest;
+        $('anchorSeqOut').textContent = staged.seq;
+        $('anchorHashOut').textContent = staged.entry_hash_preview;
+        $('manifestOut').textContent = JSON.stringify(manifest, null, 2);
+        $('submitOut').classList.remove('hidden');
+      });
+
+      function renderActs() {
+        $('actsLedger').textContent = state.acts.map((e) => '#' + e.seq + '  ' + e.act.kind + '  ' + e.act.amount_steg + ' Steg  →  ' + e.hash.slice(0, 16) + '…').join('\n');
+        $('actsOut').classList.remove('hidden');
+      }
+      $('actBtn').addEventListener('click', async () => {
+        if (!state.manifest) { alert('Submit the work first.'); return; }
+        const e = await ledgerAppend(state.acts, {
+          kind: 'act_accomplished', work_id: state.manifest.work.id, manifest_digest: state.manifest.manifest_digest,
+          replayer_nodeid: 'this device', act: { kind: 'payment', amount_steg: 1.0, rail: 'REHEARSAL' },
+        });
+        renderActs();
+        const p = panel('<span class="verdict ok">Act receipted.</span> Receipt <span class="mono">' + e.hash + '</span>');
+        $('actsOut').appendChild(p);
+      });
+
+      function actsSatisfied() {
+        return ACTS_REQUIRED.every((req) => state.acts.some((a) => a.act.kind === req.kind && a.act.amount_steg >= req.amount_steg));
+      }
+      $('releaseBtn').addEventListener('click', async () => {
+        const out = $('releaseOut'); out.classList.remove('hidden'); out.innerHTML = '';
+        if (!state.manifest) { out.appendChild(panel('<span class="verdict fail">NOTHING_TO_RELEASE</span> — submit the work first.')); return; }
+        if (!actsSatisfied()) {
+          out.appendChild(panel('<span class="verdict fail">ACTS_NOT_ACCOMPLISHED</span> — the named acts do not yet stand receipted, so the key does not release. Record the act in step 2 and try again.'));
+          return;
+        }
+        const e = await ledgerAppend(state.releases, {
+          kind: 'key_released', work_id: state.manifest.work.id, manifest_digest: state.manifest.manifest_digest,
+          to_nodeid: 'this device', against: 'acts ledger verified in the act',
+        });
+        out.appendChild(panel('<span class="verdict ok">Key released.</span> Release receipt <span class="mono">' + e.hash + '</span><br/>The key itself: <span class="mono">' + state.keyB64 + '</span><br/>On the door it travels to the replayer inside StegMessage, against this receipt. Here, both chairs are yours.'));
+      });
+
+      $('tamperBtn').addEventListener('click', () => {
+        if (!state.sealedLive) { alert('Submit the work first.'); return; }
+        const t = Uint8Array.from(state.sealedLive); t[Math.min(10, t.length - 1)] ^= 0xff;
+        state.sealedLive = t;
+        $('restoreBtn').classList.remove('hidden');
+        const out = $('replayOut'); out.classList.remove('hidden');
+        out.appendChild(panel('<span class="verdict warn">One byte flipped</span> in the sealed copy this page holds. The manifest still names the true hash. Replay now.'));
+      });
+      $('restoreBtn').addEventListener('click', () => {
+        state.sealedLive = state.sealedPristine;
+        $('restoreBtn').classList.add('hidden');
+        const out = $('replayOut');
+        out.appendChild(panel('Sealed copy restored from the mirror. Mirrors hold the same sealed bytes; restoring from one is ordinary, and the manifest check is what makes it safe.'));
+      });
+
+      $('replayBtn').addEventListener('click', async () => {
+        const out = $('replayOut'); out.classList.remove('hidden');
+        if (!state.manifest) { out.appendChild(panel('<span class="verdict fail">NOTHING_TO_REPLAY</span> — submit the work first.')); return; }
+        if (!state.releases.length) {
+          out.appendChild(panel('<span class="verdict fail">KEY_NOT_RELEASED</span> — no key has been released to this replayer, so the sealed segment stays sealed.'));
+          return;
+        }
+        let plain;
+        try {
+          const key = await crypto.subtle.importKey('raw', unb64(state.keyB64), { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
+          plain = new Uint8Array(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: unb64(state.manifest.segments.full.iv_b64) }, key, state.sealedLive));
+        } catch (_) {
+          out.appendChild(panel('<span class="verdict fail">FULL_SEGMENT_INTEGRITY</span> — the sealed segment does not open against the manifest. A changed byte anywhere in it fails the whole segment, by design.'));
+          return;
+        }
+        if ((await sha256Hex(plain)) !== state.manifest.segments.full.plaintext_sha256) {
+          out.appendChild(panel('<span class="verdict fail">FULL_SEGMENT_INTEGRITY</span> — the opened bytes do not match the hash the manifest anchored.'));
+          return;
+        }
+        const e = await ledgerAppend(state.replays, {
+          kind: 'replay', work_id: state.manifest.work.id, manifest_digest: state.manifest.manifest_digest,
+          replayer_nodeid: 'this device', compensation_steg: PER_REPLAY, proceeds_nodeid: 'this device',
+        });
+        state.compensation += PER_REPLAY;
+        $('tallyVal').textContent = state.compensation.toFixed(2);
+        $('tallyOut').classList.remove('hidden');
+        const url = URL.createObjectURL(new Blob([plain]));
+        out.appendChild(panel('<span class="verdict ok">Replayed.</span> The opened bytes match the anchored hash exactly. Replay receipt <span class="mono">' + e.hash + '</span> — compensation ' + PER_REPLAY.toFixed(2) + ' Steg to the owner. <a href="' + url + '" download="' + esc(state.manifest.work.title) + '">Download the replayed work</a>'));
+      });
+
+      $('verifyBtn').addEventListener('click', async () => {
+        const out = $('verifyOut'); out.classList.remove('hidden'); out.innerHTML = '';
+        if (!state.manifest) { out.appendChild(panel('Submit the work first.')); return; }
+        const m = state.manifest;
+        const { manifest_digest, ...rest } = m;
+        const rows = [];
+        rows.push(['Manifest digest recomputes', (await digestOf(rest)) === manifest_digest]);
+        const file = $('mediaFile').files[0];
+        const media = new Uint8Array(await file.arrayBuffer());
+        const snippet = media.slice(0, Math.min(8192, media.length));
+        rows.push(['Snippet hash matches the file in hand', (await sha256Hex(snippet)) === m.segments.snippet.sha256]);
+        rows.push(['Sealed hash matches the pristine sealed copy', (await sha256Hex(state.sealedPristine)) === m.segments.full.sealed_sha256]);
+        rows.push(['Acts ledger folds MATCH', (await ledgerVerify(state.acts)) === 'MATCH']);
+        rows.push(['Releases ledger folds MATCH', (await ledgerVerify(state.releases)) === 'MATCH']);
+        rows.push(['Replays ledger folds MATCH', (await ledgerVerify(state.replays)) === 'MATCH']);
+        const allOk = rows.every((r) => r[1]);
+        out.appendChild(panel(rows.map((r) => '<p class="row">' + (r[1] ? '<span class="ok">✓</span>' : '<span class="fail">✗</span>') + ' ' + esc(r[0]) + '</p>').join('') +
+          '<p class="row verdict ' + (allOk ? 'ok' : 'fail') + '">' + (allOk ? 'MATCH' : 'MISMATCH') + '</p>' +
+          '<p class="row">Replays: ' + state.replays.length + ' — owner compensation total: ' + state.compensation.toFixed(2) + ' Steg</p>'));
+      });
+    </script>
+  </body>
+</html>
