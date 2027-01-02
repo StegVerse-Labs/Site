@@ -12,8 +12,8 @@
  *
  * An intent carries: the work and manifest it pays toward, the act it
  * satisfies, the amount and rail, the split legs computed by core.js
- * (percentages; dual-receipt and margin cost lines stand outside the
- * split), and the agreement it settles under. Its state is INTENT until
+ * (whole-act cycle counts; dual-receipt and margin cost lines stand
+ * outside the split), and the agreement it settles under. Its state is INTENT until
  * settlement evidence is presented to /acts, which is what makes the
  * corresponding act_accomplished entry.
  */
@@ -29,7 +29,7 @@ export async function createIntent(store, { workId, manifestDigest, actKind, amo
     act: { kind: actKind, amount, currency, rail },
     agreement_id: agreementId || null,
     split: split || RAMP_UP_SPLIT,
-    legs_steg: legs,
+    legs_acts: legs,
     state: 'INTENT',
   });
   return entry;

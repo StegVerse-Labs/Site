@@ -7,7 +7,8 @@
  * KEY_NOT_RELEASED; ACTS_NOT_ACCOMPLISHED; act receipted; key released;
  * two byte-identical replays with the capability retained; tamper
  * refused FULL_SEGMENT_INTEGRITY; final verification MATCH with owner
- * compensation 2 x 0.25 = 0.5 Steg.
+ * compensation 2 x 1 = 2 acts (Steg figures are act counts throughout;
+ * fractional Stegs do not exist — seq 226 determination).
  *
  * The production set exercises what the demo did not have: NodeID
  * verification, duplicate refusal, the offer descriptor's rail honesty,
@@ -62,8 +63,8 @@ const check = (name, ok, detail = '') => { results.push({ name, ok, detail }); i
 const media = new Uint8Array(45000).map((_, i) => (i * 7) % 251);
 const snippet = media.slice(0, 15000);
 
-const defaults = { acts_required: [{ kind: 'payment', amount_steg: 1.0 }], per_replay_compensation_steg: 0.25 };
-const offer = { agreement_id: 'AGR-DEMO-001', price: { amount: 3, currency: 'USD' }, split: { owner_pct: 100, ecosystem_pct: 0, partner_pct: 0 } };
+const defaults = { acts_required: [{ kind: 'payment', amount_acts: 1 }], per_replay_compensation_acts: 1 };
+const offer = { agreement_id: 'AGR-DEMO-001', price: { amount: 3, currency: 'USD' }, split: { owner_acts: 1, ecosystem_acts: 0, partner_acts: 0 } };
 
 // -- parity 1–4: the one act, and everything the automation derives
 const sub = await call('POST', '/submit', {
@@ -84,7 +85,7 @@ const earlyRelease = await call('POST', '/release', { work_id: manifest.work.id,
 check('6 release before acts refused ACTS_NOT_ACCOMPLISHED', earlyRelease.predicate === 'ACTS_NOT_ACCOMPLISHED', JSON.stringify(earlyRelease));
 
 // -- parity 7–8: the named act, receipted; the key released against it
-const act = await call('POST', '/acts', { work_id: manifest.work.id, replayer_nodeid: REPLAYER, act: { kind: 'payment', amount_steg: 1.0, rail: 'SCRATCH' } });
+const act = await call('POST', '/acts', { work_id: manifest.work.id, replayer_nodeid: REPLAYER, act: { kind: 'payment', amount_acts: 1, rail: 'SCRATCH' } });
 check('7 named act receipted', !!act.act_receipt, JSON.stringify(act));
 const rel = await call('POST', '/release', { work_id: manifest.work.id, replayer_nodeid: REPLAYER });
 check('8 key released against the acts', rel.released === true && !!rel.key_b64, JSON.stringify(rel).slice(0, 160));
@@ -111,9 +112,9 @@ const verifies = {
   releases: await ledgerVerify(store, 'releases:' + manifest.work.id),
   replays: await ledgerVerify(store, 'replays:' + manifest.work.id),
 };
-check('11 verification MATCH; owner compensation 2 x 0.25 = 0.5 Steg',
+check('11 verification MATCH; owner compensation 2 x 1 = 2 acts',
   verifies.manifest && verifies.acts.verdict === 'MATCH' && verifies.releases.verdict === 'MATCH' &&
-  verifies.replays.verdict === 'MATCH' && workRow && workRow.sales_steg === 0.5 && workRow.legs_total.owner === 0.5,
+  verifies.replays.verdict === 'MATCH' && workRow && workRow.sales_acts === 2 && workRow.legs_total.owner === 2,
   JSON.stringify({ verifies, workRow }));
 
 // -- production checks (beyond the demo's 11)
@@ -134,8 +135,8 @@ check('P3 offer advertises only wired rails', Array.isArray(off.rails_available)
 // by derivation; a cure entry for that sale restores it.
 const badSale = await ledgerAppend(store, 'agreement:AGR-DEMO-001', {
   kind: 'sale', work_id: manifest.work.id, manifest_digest: manifest.manifest_digest,
-  gross_steg: 0.25, split: { owner_pct: 100, ecosystem_pct: 0, partner_pct: 0 },
-  legs: { owner: 0.2, ecosystem: 0.05, partner: 0 }, replay_receipt: 'crafted-divergence',
+  gross_acts: 1, split: { owner_acts: 1, ecosystem_acts: 0, partner_acts: 0 },
+  legs: { owner: 0, ecosystem: 1, partner: 0 }, replay_receipt: 'crafted-divergence',
 });
 const halted = await call('POST', '/replay', { work_id: manifest.work.id, replayer_nodeid: REPLAYER, key_b64: rel.key_b64 });
 check('P4 divergence halts the segment (SEGMENT_HALTED)', halted.predicate === 'SEGMENT_HALTED', JSON.stringify(halted).slice(0, 200));
