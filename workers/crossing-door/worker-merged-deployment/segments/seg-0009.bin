@@ -1,0 +1,346 @@
+ddress,
+//     and the presented signature's SHA-256 — and the signature
+//     itself must recover, under the bundle's verified
+//     secp256k1 core, to the specimen's pinned public address.
+//     A cure is not a pass and a component check is not the
+//     outer path: this is the whole verification a requester
+//     runs, run where the requester stands.
+//
+//   GET /skap-release/health — this surface's own state: the
+//     executor face's health, read through at query time.
+
+
+const SKAP_DATA = "https://stegverse.org/skap/data";
+const EXECUTOR_FACE = "https://skap-release.stegverse.org";
+const PINNED_ADDRESS =
+  "0x7721aB66161e60fCcA59CCe2A86817cbdd9b16Be";
+
+function json(obj, status = 200) {
+  return new Response(JSON.stringify(obj, null, 1), {
+    status,
+    headers: { "content-type": "application/json",
+               "access-control-allow-origin": "*" },
+  });
+}
+
+function hexToBytes(hex) {
+  const h = hex.startsWith("0x") ? hex.slice(2) : hex;
+  const out = new Uint8Array(h.length / 2);
+  for (let i = 0; i < out.length; i++) {
+    out[i] = parseInt(h.slice(i * 2, i * 2 + 2), 16);
+  }
+  return out;
+}
+
+function derBytesToBigInt(bytes) {
+  let v = 0n;
+  for (const b of bytes) v = (v << 8n) | BigInt(b);
+  return v;
+}
+
+// DER-encoded ECDSA signature -> {r, s}, or null. The signing
+// operation's signature form (DER hex), distinct from the
+// door's 65-byte presenter form recoverSigner takes.
+function derParse(sig) {
+  if (sig[0] !== 0x30 || (sig[1] & 0x80)) return null;
+  let i = 2;
+  if (sig[i] !== 0x02) return null;
+  const rLen = sig[i + 1];
+  const r = derBytesToBigInt(sig.slice(i + 2, i + 2 + rLen));
+  i += 2 + rLen;
+  if (sig[i] !== 0x02) return null;
+  const sLen = sig[i + 1];
+  const s = derBytesToBigInt(sig.slice(i + 2, i + 2 + sLen));
+  return { r, s };
+}
+
+async function present(request) {
+  const body = await request.text();
+  const res = await fetch(EXECUTOR_FACE + "/present", {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body,
+  });
+  return new Response(await res.text(), {
+    status: res.status,
+    headers: { "content-type": "application/json",
+               "access-control-allow-origin": "*" },
+  });
+}
+
+async function verify(request) {
+  const body = await request.json();
+  const pd = body.payload_digest;
+  const sigHex = body.signature;
+  const pairId = body.pair_id;
+  const checks = {};
+  // the signature side: recovery to the pinned address
+  let recovered = [];
+  try {
+    const sig = hexToBytes(sigHex);
+    const parsed = derParse(sig);
+    checks.signature_is_der = parsed !== null;
+    if (parsed) {
+      const digestBytes = hexToBytes(pd);
+      for (const recid of [0, 1]) {
+        const addr = recoverAddress(
+          digestBytes, parsed.r, parsed.s, recid);
+        if (addr) recovered.push(addr);
+      }
+    }
+  } catch (e) {
+    checks.signature_is_der = false;
+  }
+  checks.signature_recovers_pinned_address = recovered.some(
+    a => a.toLowerCase() === PINNED_ADDRESS.toLowerCase());
+  // the fold side: the pair against the published record
+  const [expRes, manRes] = await Promise.all([
+    fetch(SKAP_DATA + "/export.ndjson"),
+    fetch(SKAP_DATA + "/manifest.json"),
+  ]);
+  const text = await expRes.text();
+  const manifest = await manRes.json();
+  const lines = text.split("\n").filter(l => l.trim());
+  let prev = "GENESIS";
+  let foldOk = true;
+  const pairs = {};
+  let i = 0;
+  for (const line of lines) {
+    const e = JSON.parse(line);
+    i += 1;
+    if (e.i !== i || e.prev !== prev) foldOk = false;
+    const d = await entryDigest(e.prev, e.content);
+    if (d !== e.hash) foldOk = false;
+    prev = e.hash;
+    (pairs[e.content.pair_id] =
+      pairs[e.content.pair_id] || []).push(e.content);
+  }
+  checks.fold_recomputes = foldOk;
+  checks.fold_entries = i;
+  checks.fold_pairs = Object.keys(pairs).length;
+  checks.fold_head = prev;
+  checks.manifest_agrees =
+    manifest.entries === i &&
+    manifest.pairs === Object.keys(pairs).length &&
+    manifest.terminal_anchor === prev;
+  const members = pairs[pairId] || [];
+  checks.pair_in_published_fold = members.length === 2;
+  if (members.length === 2) {
+    const c0 = members.find(m => m.index_in_pair === 0);
+    checks.pair_binds_payload_digest =
+      c0.payload_digest === pd;
+    checks.pair_names_pinned_address =
+      c0.public_address === PINNED_ADDRESS;
+    checks.pair_binds_signature =
+      (await sha256Hex(hexToBytes(sigHex))) ===
+      c0.signature_sha256;
+    checks.pair_disposition_allow =
+      c0.disposition === "ALLOW";
+  }
+  const verdict = Object.values(checks).every(
+    v => v === true || typeof v === "number" ||
+         typeof v === "string")
+    && checks.signature_recovers_pinned_address
+    && checks.fold_recomputes && checks.manifest_agrees
+    && checks.pair_in_published_fold
+    && checks.pair_binds_payload_digest
+    && checks.pair_names_pinned_address
+    && checks.pair_binds_signature
+    && checks.pair_disposition_allow
+    ? "MATCH" : "MISMATCH";
+  return json({
+    verdict, pair_id: pairId, checks,
+    recovered_addresses: recovered,
+    pinned_address: PINNED_ADDRESS,
+    verified_from: "the requester surface (this Worker), "
+      + "against the published fold at " + SKAP_DATA,
+  });
+}
+
+async function handleSkapRelease(request, url) {
+  if (!url.pathname.startsWith("/skap-release")) return null;
+  try {
+    if (url.pathname === "/skap-release/present" &&
+        request.method === "POST") {
+      return await present(request);
+    }
+    if (url.pathname === "/skap-release/verify" &&
+        request.method === "POST") {
+      return await verify(request);
+    }
+    if (url.pathname === "/skap-release/health" &&
+        request.method === "GET") {
+      const res = await fetch(EXECUTOR_FACE + "/health");
+      return json({
+        status: "ok", surface: "skap-release (requester)",
+        executor_face: EXECUTOR_FACE,
+        executor: await res.json(),
+      });
+    }
+  } catch (e) {
+    return json({ error: String(e) }, 502);
+  }
+  return json({ error: "not found" }, 404);
+}
+
+
+// ===== chain-exports (as deployed) =====
+// chain-exports Worker (merged, DOOR__CONVERSION__05 step 5)
+// One script, three route families:
+//  - ac.stegverse.org/anchor/chain*   -> published AC chain JSON
+//  - dcac.stegverse.org/dcac/chain*   -> published DCAC chain JSON
+//  - 8374.stegverse.org/chain*        -> the four chain8374 read-door
+//    paths served from the Site-published export; every other path
+//    on that host passes through to origin untouched (router, skap,
+//    witness, verify_all_chains.py stay on the host service).
+const SOURCES = {
+  "ac.stegverse.org": { "/anchor/chain": "https://stegverse.org/recheck/data/ac-chain.json" },
+  "dcac.stegverse.org": { "/dcac/chain": "https://stegverse.org/recheck/data/dcac-chain.json" }
+};
+
+const SRC8374 = "https://stegverse.org/chain8374/data";
+const ORIGIN8374 = "https://8374.stegverse.org";
+
+async function fetchSrc8374(path) {
+  return fetch(SRC8374 + path, { cf: { cacheTtl: 30, cacheEverything: true } });
+}
+
+function cors8374(headers) {
+  headers.set("access-control-allow-origin", "*");
+  return headers;
+}
+
+async function sha256HexCE(buf) {
+  const d = await crypto.subtle.digest("SHA-256", buf);
+  return [...new Uint8Array(d)].map(b => b.toString(16).padStart(2, "0")).join("");
+}
+
+async function handle8374(request, url) {
+  const path = url.pathname;
+  if (path === "/chain/manifest.json") {
+    const res = await fetchSrc8374("/manifest.json");
+    const h = cors8374(new Headers());
+    h.set("content-type", "application/json");
+    h.set("cache-control", "public, max-age=30");
+    return new Response(res.body, { status: res.status, headers: h });
+  }
+  if (path === "/chain/verifier.py") {
+    const res = await fetchSrc8374("/verifier.py");
+    const h = cors8374(new Headers());
+    h.set("content-type", "text/x-python; charset=utf-8");
+    h.set("cache-control", "public, max-age=30");
+    return new Response(res.body, { status: res.status, headers: h });
+  }
+  if (path === "/chain/export.ndjson") {
+    const res = await fetchSrc8374("/export.ndjson");
+    if (!res.ok) return new Response("export unavailable", { status: 502 });
+    let buf = new Uint8Array(await res.arrayBuffer());
+    const offset = url.searchParams.get("offset");
+    const limit = url.searchParams.get("limit");
+    if (offset !== null || limit !== null) {
+      const off = parseInt(offset || "0", 10);
+      const lim = limit === null ? null : parseInt(limit, 10);
+      if (Number.isNaN(off) || off < 0 || (lim !== null && (Number.isNaN(lim) || lim < 0))) {
+        return new Response(JSON.stringify({ error: "offset/limit must be non-negative integers" }),
+          { status: 400, headers: cors8374(new Headers({ "content-type": "application/json" })) });
+      }
+      const text = new TextDecoder().decode(buf);
+      const lines = text.split("\n").filter(l => l.length);
+      if (off > lines.length) {
+        return new Response(JSON.stringify({ error: "window out of range" }),
+          { status: 400, headers: cors8374(new Headers({ "content-type": "application/json" })) });
+      }
+      const win = lines.slice(off, lim === null ? undefined : off + lim);
+      buf = new TextEncoder().encode(win.length ? win.join("\n") + "\n" : "");
+    }
+    const h = cors8374(new Headers());
+    h.set("content-type", "application/x-ndjson; charset=utf-8");
+    h.set("cache-control", "public, max-age=30");
+    h.set("accept-ranges", "bytes");
+    const range = request.headers.get("Range") || "";
+    const m = /^bytes=(\d+)-(\d*)$/.exec(range);
+    if (m) {
+      const start = parseInt(m[1], 10);
+      const end = m[2] ? Math.min(parseInt(m[2], 10), buf.length - 1) : buf.length - 1;
+      if (start > end || start >= buf.length) {
+        h.set("content-range", `bytes */${buf.length}`);
+        return new Response(null, { status: 416, headers: h });
+      }
+      const part = buf.slice(start, end + 1);
+      h.set("content-range", `bytes ${start}-${end}/${buf.length}`);
+      h.set("content-length", String(part.length));
+      return new Response(part, { status: 206, headers: h });
+    }
+    h.set("content-length", String(buf.length));
+    return new Response(buf, { status: 200, headers: h });
+  }
+  if (path === "/chain" || path === "/chain/") {
+    const mres = await fetchSrc8374("/manifest.json");
+    if (!mres.ok) return new Response("manifest unavailable", { status: 502 });
+    const manifest = await mres.json();
+    const vres = await fetchSrc8374("/verifier.py");
+    const vbuf = await vres.arrayBuffer();
+    const doc = {
+      service: "8374 chain export",
+      what: "the production receipt chain behind https://8374.stegverse.org/crossing, exported for independent recompute: fetch the export, run the verifier, and the replay verdict and terminal anchor are yours, not the server's",
+      rules: manifest.rules,
+      entries: manifest.entries,
+      pairs: manifest.pairs,
+      terminal_anchor: manifest.terminal_anchor,
+      export_url: ORIGIN8374 + "/chain/export.ndjson",
+      manifest_url: ORIGIN8374 + "/chain/manifest.json",
+      verifier: {
+        name: "verify_chain.py",
+        url: ORIGIN8374 + "/chain/verifier.py",
+        sha256: await sha256HexCE(vbuf),
+        usage: "python3 verify_chain.py " + ORIGIN8374 + "/chain",
+        requires: "Python 3, standard library only"
+      },
+      patent_pending: manifest.patent_pending,
+      served: "the chain8374 establishment loop's published export, served at the edge (read-door move, DOOR__CONVERSION__05 step 5)"
+    };
+    const h = cors8374(new Headers());
+    h.set("content-type", "application/json");
+    h.set("cache-control", "public, max-age=30");
+    return new Response(JSON.stringify(doc, null, 1), { status: 200, headers: h });
+  }
+  // Every other /chain/* path on this host (router, skap, witness,
+  // verify_all_chains.py, and anything else the host serves) passes
+  // through to origin exactly as before this route existed.
+  return fetch(request);
+}
+
+const chainExportsHandler = {
+  async fetch(request) {
+    const url = new URL(request.url);
+    if (url.hostname === "8374.stegverse.org") {
+      return handle8374(request, url);
+    }
+    const byPath = SOURCES[url.hostname];
+    const src = byPath && byPath[url.pathname];
+    if (!src) return new Response("not found", { status: 404 });
+    const res = await fetch(src, { cf: { cacheTtl: 30, cacheEverything: true } });
+    const headers = new Headers();
+    headers.set("content-type", "application/json");
+    headers.set("access-control-allow-origin", "*");
+    headers.set("cache-control", "public, max-age=30");
+    return new Response(res.body, { status: res.status, headers });
+  }
+};
+
+
+// ===== combined entry =====
+export default {
+  async fetch(request, env, ctx) {
+    const url = new URL(request.url);
+    if (url.hostname === "8374.stegverse.org") {
+      const released = await handleSkapRelease(request, url);
+      if (released) return released;
+      const crossed = await handleCrossing(request, url);
+      if (crossed) return crossed;
+      const noncrossed = await handleNoncrossing(request, url);
+      if (noncrossed) return noncrossed;
+    }
+    return chainExportsHandler.fetch(request, env, ctx);
+  }
+};

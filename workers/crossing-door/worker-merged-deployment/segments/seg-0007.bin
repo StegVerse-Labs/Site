@@ -1,0 +1,411 @@
+{
+        negatedRec: r, refundPairId,
+        refundRec: refundRec0, ts, governingRule }));
+    }
+  }
+  return contents;
+}
+
+// AUTHORIZATION — _authorize's record and
+// issue_authorization_pair's assignment of the id and the
+// effective interval from the record. Tier validity and the
+// cap are the surface's determinations (see the header):
+// the act names its tier and its cap; the tier must stand
+// on the fold.
+function constructAuthorizationPair(
+  { fold, record, ts }) {
+  const pairId = nextPairId(fold.recs);
+  const pairSeq = pairNumberOf(pairId);
+  let count = 0;
+  for (const r of fold.recs) {
+    const c = r.content;
+    if (c.pair_class === "AUTHORIZATION"
+        && c.index_in_pair === 0) count += 1;
+  }
+  const authorization = { ...record };
+  authorization.authorization_id =
+    "AUTH-" + String(count + 1).padStart(6, "0");
+  authorization.authorization_pair_id = pairId;
+  authorization.effective_from_pair_seq = pairSeq;
+  let span = authorization.validity_pair_span;
+  if (span === undefined || span === null) {
+    span = DEFAULT_AUTHORIZATION_PAIR_SPAN;
+  }
+  authorization.expires_pair_seq = pairSeq + Number(span);
+  const base = pairBase(pairId, "AUTHORIZATION",
+    "AUTHORIZED", ts, TRACE_GOVERNING_RULE,
+    ZK_BACK_ABSENT, ZK_NOT_INDETERMINATE);
+  base.authorization = authorization;
+  const a = { ...base, kind: "AUTHORIZATION_ENDPOINT_SIDE",
+    index_in_pair: 0, side: "endpoint",
+    recorded_by: SURFACE_RECORDED_BY };
+  const b = { ...base, kind: "AUTHORIZATION_PAYER_SIDE",
+    index_in_pair: 1, side: "payer",
+    recorded_by: authorization.payer
+      || "UNBOUND (the first presenter binds)",
+    pair_anchor: null };
+  return { pairId, a, b, authorization };
+}
+
+// REVOCATION — _revoke's decision, ported whole: the fold,
+// the scheme loop (ECDSA recovery, then the payer's own
+// contract under EIP-1271), the issued pair, and every
+// refusal receipted in the refusal-pair form with the
+// endpoint's exact six-field details. Async for the
+// EIP-1271 Base read.
+async function decideRevocation(
+  { fold, authorizationId, signature, scheme, ts }) {
+  const schemes = scheme ? [scheme]
+    : ["EIP191_PERSONAL", "EIP712_TYPED"];
+  const sigBytes = ncHexToBytes(signature || "")
+    || new Uint8Array(0);
+  const sigDigest = "sha256:" + await sha256Hex(sigBytes);
+  const signer0 = recoverSignerOverDigest(
+    revocationDigest(authorizationId), signature);
+  const attempts = [];
+  const refuse = (code, predicate, repair, retry, nxt) => {
+    const detail = sixField(code, predicate, repair, retry,
+                            nxt, OWNING_GOAL_Q18);
+    const request = { authorization_id: authorizationId,
+                      signer: signer0,
+                      signature_digest: sigDigest };
+    if (attempts.length) {
+      request.signature_checks = attempts.map(x => ({ ...x }));
+      for (const att of attempts) {
+        if (att.eip1271_check) {
+          request.eip1271_check = { ...att.eip1271_check };
+          break;
+        }
+      }
+    }
+    const members = constructRefusalPair({
+      fold, pairClass: "REVOCATION",
+      disposition: "FAIL_CLOSED",
+      requestKey: "revocation_request", request, detail,
+      ts, governingRule: TRACE_GOVERNING_RULE,
+      back: { authorization_id: request.authorization_id,
+        relation: "the authorization the refused revocation "
+          + "named" }
+    });
+    return { outcome: "REFUSED", disposition: "FAIL_CLOSED",
+             failure_code: code, detail, members };
+  };
+  const folded = authorizationFold(fold.recs, authorizationId,
+                                   ts, 0);
+  if (!folded.found) {
+    return refuse("AUTHORIZATION_NOT_FOUND",
+      "the authorization the revocation names stands on "
+      + "the receipt chain",
+      "name an authorization issued at POST /authorize",
+      "POST /revoke naming an issued authorization",
+      "caller names an issued authorization");
+  }
+  if (folded.state === "REVOKED") {
+    return refuse("AUTHORIZATION_ALREADY_REVOKED",
+      "the authorization stands unrevoked at revocation "
+      + "time (it was revoked by "
+      + folded.revocation.pair_id + ")",
+      "the authorization already stands revoked; no second "
+      + "revocation binds",
+      "POST /revoke naming a standing authorization",
+      "no further act — the revocation already stands");
+  }
+  if (folded.state === "EXPIRED") {
+    return refuse("AUTHORIZATION_EXPIRED",
+      "the authorization stands unexpired at revocation "
+      + "time (it expired at "
+      + folded.authorization.expires_ts + ")",
+      "an expired authorization binds nothing and needs "
+      + "no revocation; issue a fresh authorization for "
+      + "later crossings",
+      "POST /authorize for a fresh authorization",
+      "no revocation is required or possible");
+  }
+  if (!folded.bound_payer) {
+    return refuse("AUTHORIZATION_PAYER_UNBOUND",
+      "the authorization has a bound payer of record whose "
+      + "signature a revocation must carry (it was issued "
+      + "unbound and no presenter has bound it)",
+      "revocation becomes possible once a payer is bound: "
+      + "named at issuance, or by the first presenter under "
+      + "the authorization",
+      "POST /revoke after a payer binds",
+      "the first presenter binds, then may revoke");
+  }
+  const boundPayer = String(folded.bound_payer);
+  let verification = null, signatureScheme = null;
+  let signer = signer0;
+  for (const sch of schemes) {
+    const digest = revocationSchemeDigest(sch,
+                                           authorizationId);
+    const att = { scheme: sch,
+                  digest: "0x" + bytesHex(digest) };
+    const rec = recoverSignerOverDigest(digest, signature);
+    att.recovered_signer = rec;
+    if (rec !== null
+        && rec.toLowerCase() === boundPayer.toLowerCase()) {
+      att.verification = "ECDSA_RECOVERY";
+      attempts.push(att);
+      verification = "ECDSA_RECOVERY";
+      signatureScheme = sch;
+      signer = rec;
+      break;
+    }
+    const [ok1271, detail1271] = await eip1271Valid(
+      boundPayer, digest, sigBytes);
+    att.eip1271_check = { attempted: true, valid: ok1271,
+                          detail: detail1271 };
+    attempts.push(att);
+    if (ok1271) {
+      att.verification = "EIP1271_CONTRACT";
+      verification = "EIP1271_CONTRACT";
+      signatureScheme = sch;
+      signer = boundPayer;
+      break;
+    }
+  }
+  if (verification === null) {
+    const legs = attempts.map(att =>
+      att.scheme + ": ECDSA recovery did not yield the "
+      + "bound payer, and the EIP-1271 contract check did "
+      + "not validate the signature — "
+      + ((att.eip1271_check || {}).detail)).join("; ");
+    return refuse("REVOCATION_SIGNATURE_INVALID",
+      "the revocation is signed by the bound payer of the "
+      + "authorization it names (" + boundPayer + "): "
+      + legs,
+      "sign the revocation with the bound payer's wallet "
+      + "under either signature scheme — the canonical "
+      + "revocation payload (action REVOKE_AUTHORIZATION, "
+      + "the authorization id, rail 8374) as an EIP-191 "
+      + "personal-sign, or as the Revocation typed data "
+      + "under the StegVerse Trace EIP-712 domain (a smart "
+      + "wallet's signature is verified against its own "
+      + "contract under EIP-1271)",
+      "POST /revoke with the bound payer's signature",
+      "the bound payer signs and re-presents");
+  }
+  const revocation = {
+    authorization_id: authorizationId,
+    authorization_pair_id: folded.authorization_pair_id,
+    authorization_digest: folded.authorization_digest,
+    signer, verification, signature_scheme: signatureScheme,
+    schemes_attempted: attempts.map(x => x.scheme),
+    signature_digest: sigDigest,
+    payload: revocationPayload(authorizationId),
+    payload_digest: "0x" + bytesHex(revocationSchemeDigest(
+      signatureScheme, authorizationId)),
+    binds: "from this pair forward, never backward"
+  };
+  if (signatureScheme === "EIP712_TYPED") {
+    revocation.typed_data = revocationTypedData(
+      authorizationId);
+  }
+  const pairId = nextPairId(fold.recs);
+  const authMembers = fold.recs.filter(r =>
+    r.content.pair_id === folded.authorization_pair_id)
+    .sort((x, y) => (x.content.index_in_pair || 0)
+      - (y.content.index_in_pair || 0));
+  const base = pairBase(pairId, "REVOCATION", "REVOKED", ts,
+    TRACE_GOVERNING_RULE,
+    { authorization_pair_id: folded.authorization_pair_id,
+      authorization_id: authorizationId,
+      member_hashes: authMembers.map(m => m.hash),
+      relation: "the AUTHORIZATION pair this revocation "
+        + "withdraws, from this pair forward" },
+    ZK_NOT_INDETERMINATE);
+  base.authorization_id = authorizationId;
+  base.revocation = revocation;
+  const a = { ...base, kind: "REVOCATION_ENDPOINT_SIDE",
+    index_in_pair: 0, side: "endpoint",
+    recorded_by: SURFACE_RECORDED_BY };
+  const b = { ...base, kind: "REVOCATION_PAYER_SIDE",
+    index_in_pair: 1, side: "payer",
+    recorded_by: revocation.signer, pair_anchor: null };
+  return { outcome: "REVOKED", pairId,
+           members: { pairId, a, b }, revocation,
+           evidence: { revocation_signature: signature } };
+}
+
+// TRANSCRIPT — issue_transcript_pair's construction over
+// the run the closing act presents.
+function constructTranscriptPair({ fold, run, ts }) {
+  const pairId = nextPairId(fold.recs);
+  const steps = [...(run.steps || [])];
+  const named = [...new Set(steps.map(s => s.pair_id)
+    .filter(x => x !== undefined && x !== null))].sort();
+  const back = named.length
+    ? { run_id: run.run_id, pair_ids: named,
+        relation: "the governed pairs this transcript's "
+          + "steps record, in the order they stand" }
+    : ZK_BACK_ABSENT;
+  const transcript = {
+    run_id: run.run_id, item: run.item, steps,
+    step_count: steps.length, closed_ts: ts
+  };
+  const base = pairBase(pairId, "TRANSCRIPT",
+    "TRACE_TRANSCRIPT", ts, TRACE_GOVERNING_RULE, back,
+    ZK_NOT_INDETERMINATE);
+  base.transcript = transcript;
+  const a = { ...base, kind: "TRANSCRIPT_ENDPOINT_SIDE",
+    index_in_pair: 0, side: "endpoint",
+    recorded_by: SURFACE_RECORDED_BY };
+  const b = { ...base, kind: "TRANSCRIPT_PARENT_ANCHOR",
+    index_in_pair: 1, side: "parent_anchor",
+    recorded_by: SURFACE_RECORDED_BY, pair_anchor: null };
+  return { pairId, a, b, transcript };
+}
+
+
+// ===== noncrossing-surface.js =====
+// noncrossing-surface.js — the non-crossing classes as one
+// fetch-routed surface over the published record
+// (DOOR-NONCROSSING-CLASSES-001), assembled beside the
+// crossing surface (surface.js) in the same merged Worker:
+// the FOLD, SIGNATURE, REFUND, AUTHORIZATION, REVOCATION and
+// TRANSCRIPT pair classes and the DOWNSTREAM singletons,
+// executing in noncrossing.js's ported forms.
+//
+// The surface holds no state, exactly as the crossing
+// surface does. Every act names its inputs: the published
+// fold (fetched and hash-recomputed per act), the staged
+// run carried in the act from its custody projection, the
+// act's own presentation, and the act time (ts, supplied by
+// the caller in the endpoint's ISO form; the surface's own
+// clock when the act does not name one). Each act verifies
+// its constructed pair with the door's ported verifiers
+// before the pair stages, extends the run, and returns the
+// extended run's custody projection in the same act — the
+// staged-write half is part of the act, not a later filing.
+//
+// Decision refusals (a refund refused, a revocation refused)
+// are acts that executed: their refusal pair stages like any
+// other product, and the surface answers 422 with the
+// six-field detail and the staged records both. Verification
+// refusals (a malformed or ungradeable presentation) stage
+// nothing and answer the Refuse body.
+
+
+const SUBLANE_FORM = /^[A-Z0-9]{2}$/;
+const ADDRESS_FORM = /^0x[0-9a-fA-F]{40}$/;
+
+async function ncLoadAct(body) {
+  const { fold, exportUrl, entries } =
+    await loadPublishedFold();
+  const staged = body.staged_records || [];
+  const actFold = staged.length
+    ? await buildFold([...entries, ...staged]) : fold;
+  return { fold, exportUrl, staged, actFold };
+}
+
+async function ncProjection(body, fold, staged, newRecords) {
+  const newStaged = [...staged, ...newRecords];
+  const projection = await buildCustodyProjection({
+    chain: body.chain || "parent",
+    baseHead: fold.head, stagedRecords: newStaged
+  });
+  const check = await verifyCustodyProjection(projection);
+  if (!check.ok) {
+    throw new Error("the surface's own custody projection "
+      + "does not verify: " + check.failures.join("; "));
+  }
+  return { projection, stagedHead: check.stagedHead };
+}
+
+function ncActTs(body) {
+  return body.ts || new Date().toISOString();
+}
+
+// ---------------- the acts -----------------------------------
+
+async function ncActHealth() {
+  const { fold, exportUrl } = await loadPublishedFold();
+  const gov = governanceFromFold(fold);
+  return jsonResponse(200, {
+    status: "ok",
+    service: "crossing-door (worker form, non-crossing "
+      + "surface)",
+    leg: "DOOR-NONCROSSING-CLASSES-001",
+    classes: ["FOLD", "SIGNATURE", "REFUND", "AUTHORIZATION",
+              "REVOCATION", "TRANSCRIPT",
+              "DOWNSTREAM_PURCHASE_CONFIRMATION",
+              "DOWNSTREAM_NEGATION"],
+    fold: { source: exportUrl, entries: fold.entries,
+            pairs: fold.pairs, head: fold.head },
+    governance: gov,
+    recorded_by: SURFACE_RECORDED_BY
+  });
+}
+
+async function ncActFold(body) {
+  const name = body.sublane;
+  if (typeof name !== "string" || !SUBLANE_FORM.test(name)) {
+    throw new Refuse("NONCROSSING_SUBLANE_FORM",
+      "the fold act names a sublane: two characters from "
+      + "A-Z and 0-9, the chain's sublane grammar",
+      "name the sublane whose open segment seals");
+  }
+  const { fold, staged, actFold } = await ncLoadAct(body);
+  const sub = await fetchSublaneExport(name);
+  const subStaged = body.sublane_staged_records || [];
+  const subFold = await buildFold(
+    [...sub.entries, ...subStaged]);
+  const gov = governanceFromFold(fold);
+  const ts = ncActTs(body);
+  const { pairId, a, b, seal } = await constructFoldPair({
+    fold: actFold, sublaneFold: subFold, sublane: name,
+    closeTrigger: body.close_trigger, ts,
+    governingRule: gov.governing_rule
+  });
+  await verifyNoncrossingPair(actFold, subFold, a, b);
+  const records = await constructPairRecords(actFold, a, b);
+  const { projection, stagedHead } = await ncProjection(
+    body, fold, staged, records);
+  return jsonResponse(200, {
+    pair_id: pairId, pair_class: "FOLD",
+    disposition: "SEAL_FOLD", seal, records,
+    staged_head: stagedHead, base_head: fold.head,
+    custody_projection: projection, custody_verified: true
+  });
+}
+
+async function ncActSignSegment(body) {
+  const record = body.segment_signature;
+  if (!record || typeof record !== "object") {
+    throw new Refuse("DOOR_SIGNATURE_MALFORMED",
+      "a signature pair carries its segment signature record",
+      "present the record the custody operation returned");
+  }
+  const { fold, staged, actFold } = await ncLoadAct(body);
+  const gov = governanceFromFold(fold);
+  const ts = ncActTs(body);
+  const { pairId, a, b } = constructSignaturePair({
+    fold: actFold, record, ts,
+    governingRule: gov.governing_rule
+  });
+  await verifyNoncrossingPair(actFold, null, a, b);
+  const records = await constructPairRecords(actFold, a, b);
+  const { projection, stagedHead } = await ncProjection(
+    body, fold, staged, records);
+  return jsonResponse(200, {
+    pair_id: pairId, pair_class: "SIGNATURE",
+    disposition: "ALLOW",
+    seal_digest: record.seal_digest,
+    fold_pair_id: record.fold_pair_id, records,
+    staged_head: stagedHead, base_head: fold.head,
+    custody_projection: projection, custody_verified: true
+  });
+}
+
+async function ncActRefund(body) {
+  if (typeof body.pair_id !== "string" || !body.pair_id) {
+    throw new Refuse("NONCROSSING_REFUND_TARGET_ABSENT",
+      "a refund act names the pair it is requested against",
+      "present pair_id — the pair the refund is requested "
+      + "against");
+  }
+  if (typeof body.payer !== "string" || !body.payer) {
+    throw new Refuse("NONCROSSING_REFUND_PAYER_ABSENT",
+      "a refund act names its requesting payer — a refund "
+      + "is requested from the same payer that paid the pair",
+      "present payer — t

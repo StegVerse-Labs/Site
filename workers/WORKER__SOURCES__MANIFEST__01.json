@@ -1,0 +1,186 @@
+{
+  "already_carried_elsewhere": [
+    {
+      "cloudflare_script_name": "steglearn",
+      "state": "Source already stands in this repository on main at steglearn/worker/steglearn-worker.js (141,828 bytes), carried by the StegLearn offload (discharged 2026-12-27). Nothing owed for this script."
+    }
+  ],
+  "carried_by": "Muse lane, VM-IMMUNITY-ROUND-03 (legs 2-4), 2026-12-31; receipt-chain leg 2027-01-01",
+  "crossing_door_build_tree": {
+    "note": "The build tree of the crossing-door Worker set (the chain-exports family: /crossing, /noncrossing, /chain, /skap-release routes). The DEPLOYED chain-exports script is an earlier assembled generation; its assembled text is not a workspace file \u2014 the parts below are its build tree, and worker-merged-deployment.js is the later, UNDEPLOYED rebuild assembled from them. Generations are carried as distinct, labeled sets, never merged silently.",
+    "parts": [
+      {
+        "carried_path": "workers/crossing-door/build-merged.js",
+        "file": "build-merged.js",
+        "sha256": "eb34103aa3ca5dba263e8786d9508e0ff6bb2696b4e44534d939c7b3cee4c6f4",
+        "size": 4068
+      },
+      {
+        "carried_path": "workers/crossing-door/canon.js",
+        "file": "canon.js",
+        "sha256": "d62ec9bd8ba710dfdd8785d7c4562481ff77d705db35a12df6446ad7a5841c3a",
+        "size": 2768
+      },
+      {
+        "carried_path": "workers/crossing-door/custody.js",
+        "file": "custody.js",
+        "sha256": "f75cf3ce5e814bcea24c368507e6f9cd9d7c7c733c9f56a4021ab2245215c9c3",
+        "size": 4677
+      },
+      {
+        "carried_path": "workers/crossing-door/evaluate.js",
+        "file": "evaluate.js",
+        "sha256": "5bc825fc13612fdd336899d8dba305435559428cc67458bd4f01b624493acea1",
+        "size": 9979
+      },
+      {
+        "carried_path": "workers/crossing-door/fold.js",
+        "file": "fold.js",
+        "sha256": "a78725c1950721028b28fe9654b1b6c8b127a87dc114f0e51fd10335e9ad79b3",
+        "size": 5708
+      },
+      {
+        "carried_path": "workers/crossing-door/keccak.js",
+        "file": "keccak.js",
+        "sha256": "0a82acb35fde46e8496a4f06a274a10e66200b7aa188599e1b90c57bdbab1e75",
+        "size": 3153
+      },
+      {
+        "carried_path": "workers/crossing-door/noncrossing-surface.js",
+        "file": "noncrossing-surface.js",
+        "sha256": "73b9278a7bf2e96d33c972a6fc0fcd0f227d49d08b0c871bada6ca4ac6a1f2f1",
+        "size": 21039
+      },
+      {
+        "carried_path": "workers/crossing-door/noncrossing.js",
+        "file": "noncrossing.js",
+        "sha256": "b57ad509c87a72503b81fbd98b5107bb0c7308fb545440c99987d0991a8a2a82",
+        "size": 57056
+      },
+      {
+        "carried_path": "workers/crossing-door/rehearse-step2.js",
+        "file": "rehearse-step2.js",
+        "sha256": "c97229915d56baa73244c803c8949ce337e61bc6bad944debf0e33f5d16abe4d",
+        "size": 6856
+      },
+      {
+        "carried_path": "workers/crossing-door/rehearse-step3.js",
+        "file": "rehearse-step3.js",
+        "sha256": "681e1472be0f84784f1d2ded08cb7c6c92c586efa78b2538ec63559d02526b7f",
+        "size": 14690
+      },
+      {
+        "carried_path": "workers/crossing-door/rehearse.js",
+        "file": "rehearse.js",
+        "sha256": "c4f92ec81eea88988bdf9a426a34d261289ce3ce4cf87562cb1e7db5706cd328",
+        "size": 5710
+      },
+      {
+        "carried_path": "workers/crossing-door/reservation.js",
+        "file": "reservation.js",
+        "sha256": "335c4f9c9bc0a95d31c3f1fb39fe7473f83f0f4a8cc915b2b53b6f53c6ca1495",
+        "size": 6122
+      },
+      {
+        "carried_path": "workers/crossing-door/secp256k1.js",
+        "file": "secp256k1.js",
+        "sha256": "638c72a1c70f9d12a473e76e35e4b9bebdf80c5a7c9aade27b62156f402fa8d8",
+        "size": 4033
+      },
+      {
+        "carried_path": "workers/crossing-door/sign.js",
+        "file": "sign.js",
+        "sha256": "80221cc33588d7415bce5b13b27e7b6cd255e6e7c9c255640d4495748fd53c2e",
+        "size": 4097
+      },
+      {
+        "carried_path": "workers/crossing-door/skaprelease.js",
+        "file": "skaprelease.js",
+        "sha256": "15526e3881816886af0392c418d050acc476f42259d6afcaf979e6f6112fcea9",
+        "size": 8065
+      },
+      {
+        "carried_path": "workers/crossing-door/surface.js",
+        "file": "surface.js",
+        "sha256": "215e374c514a21606a9418afd6398fd8c2aa5fef4321c7865ad5be607326c761",
+        "size": 15624
+      },
+      {
+        "carried_path": "workers/crossing-door/worker.js",
+        "file": "worker.js",
+        "sha256": "0940c69c8e1f0c83f76480974744b59f9396596e2162c1b7b76e51fe3cb0d25f",
+        "size": 1337
+      }
+    ],
+    "undeployed_rebuild": {
+      "carriage_form": "Diathesis receipt chain (segment payloads + hash-chained receipts + terminal anchor)",
+      "carried_path": "workers/crossing-door/worker-merged-deployment/",
+      "file": "worker-merged-deployment.js",
+      "receipts_path": "workers/crossing-door/worker-merged-deployment/receipts.jsonl",
+      "reconstructor_path": "workers/crossing-door/worker-merged-deployment/reconstruct.py",
+      "segment_count": 9,
+      "segment_size_max": 16384,
+      "sha256": "8e57f77729c8b2ede6f5cf8ab7de0c6be0b7b8a00ca5e8afa95cabc9b391c25b",
+      "size": 144305,
+      "state": "CARRIED 2027-01-01 as a Diathesis receipt chain \u2014 the size predicate in the v02/v03 state was a property of the single-call carriage route, not of the content. The file stands under workers/crossing-door/worker-merged-deployment/ as 11 receipts (genesis + 9 segment receipts + terminal anchor) over 9 segment payloads of at most 16,384 bytes each. Reconstruction is the fold of the segments in seq order, verified against the genesis receipt's source_sha256 (the sha256 recorded in this entry); at filing the fold was performed from the carried pack alone and landed byte-identical. Nothing in this carriage deploys or changes any route.",
+      "terminal_anchor": "df4e6e3a36b673c9aac40602c2cfa83b989eb53a613e290c73751ceaa7587d49",
+      "workspace_source": "~/workspace/crossing-door/worker-form/worker-merged-deployment.js"
+    }
+  },
+  "document": "WORKER__SOURCES__MANIFEST__01",
+  "not_yet_carried": [
+    {
+      "cloudflare_script_name": "stegnode-projection",
+      "state": "NO SOURCE FORM STANDS IN THE COORDINATOR WORKSPACE: a full-workspace search finds no JS file carrying its logic (its signature error string 'kv_not_attached' appears in no workspace JS file), and the StegVerse-Labs/StegNode repo holds no Worker source. The only standing copy is the deployed bytes on the Cloudflare account. Carriage predicate: fetch the deployed bytes from the account (the connector execute grammar for that read is currently unestablished \u2014 see leg 3 note on issue #2006) or recover the source from the lane surface that deployed Worker v5 (2026-12-29)."
+    },
+    {
+      "cloudflare_script_name": "stegverse-kv-review-v3-8a901fd",
+      "state": "No workspace JS source inventoried (full-workspace name/content search, 2026-12-31). Same carriage predicate as stegnode-projection."
+    },
+    {
+      "cloudflare_script_name": "site",
+      "state": "No single workspace source file inventoried (the stegverse.org face itself is GitHub Pages from this repository; the 'site' Worker's glue source was not located). Same carriage predicate as stegnode-projection."
+    }
+  ],
+  "purpose": "Carriage of the Cloudflare Worker sources that serve StegVerse names, out of the Muse coordinator workspace and into the Site repository \u2014 VM-IMMUNITY (FU-000018), issue #2006 remainder. Carriage only: nothing in this branch deploys or changes any route.",
+  "scripts": [
+    {
+      "carried_path": "workers/anchor-verify.js",
+      "cloudflare_script_name": "anchor-verify",
+      "sha256": "2cf9e6c9cc31e007bcd4478f03e2cf870560f80b1f0a8d35c3f3dd74869ab22b",
+      "size": 5886,
+      "source_file": "anchor-verify.js",
+      "state": "DEPLOYED 2026-12-31; carried in leg 2 of this round."
+    },
+    {
+      "carried_path": "workers/surface-redirects.js",
+      "cloudflare_script_name": "surface-redirects",
+      "sha256": "ba105e4f771b6e9c443a3e06f54ceb3591fc74becc4c96908a1aae632d8adee8",
+      "size": 3345,
+      "source_file": "surface-redirects.js",
+      "state": "DEPLOYED 2026-12-31; carried in leg 2 of this round."
+    },
+    {
+      "carried_path": "workers/anchor-door.js",
+      "cloudflare_script_name": "anchor-door",
+      "note": "Source found in the coordinator workspace scratch tree (~/workspace/tmp/anchor-door-worker.js). Carried as found.",
+      "sha256": "2702bb2b17385c34f5c2e93664abbdae2aa5218ac2176636b49490c3758520d0",
+      "size": 14191
+    },
+    {
+      "carried_path": "workers/wiksi.js",
+      "cloudflare_script_name": "wiksi",
+      "note": "Source stands in its build tree (~/workspace/wiksi-build/wiksi-worker.js). Carried as found.",
+      "sha256": "ce5f359dadc8d54923c577bdb493d07f28b9f32f660c1359c55805c873faaf86",
+      "size": 15984
+    },
+    {
+      "carried_path": "workers/purpose-holding-gen02.mjs",
+      "cloudflare_script_name": "stegverse-purpose-holding-20261122",
+      "note": "GEN 02 source (coordinator build, 2026-11-28), found at ~/workspace/revenue-census/worker_gen02.mjs; its header names GEN 01's source as filed in the Ecosystem KV (activation record CODEX__DOMAIN_ACTIVATIONS__RECORD__01). Carried as found.",
+      "sha256": "f8f2c7f886483f21a485db260b80b4851f160ffb1a34048e277b0f2326fca3d2",
+      "size": 5373
+    }
+  ],
+  "version": "04"
+}
