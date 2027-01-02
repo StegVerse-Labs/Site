@@ -13,22 +13,26 @@
   .entry { border: 1px solid #9994; border-radius: 8px; padding: 0.5rem 0.7rem; margin: 0.4rem 0; }
   .seg { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.05em; opacity: 0.7; }
   .ok { color: #0a7d2c; font-weight: 600; } .bad { color: #b00020; font-weight: 600; }
-  #log { white-space: pre-wrap; }
+  #log, #comparison { white-space: pre-wrap; }
 </style>
 </head>
 <body>
 <h1>StegCoin — Specimen Demonstration</h1>
-<p>1 StegCoin = 1 unit of compute. 1 compute = the receipt of action. The coin
-is its own complete record: every use is dual receipted to the action receipt.
-Run the lifecycle, replay it, then try to spend a copy without a receipt.</p>
+<p>Follow one simulated unit of compute through two actions and its return
+to the treasury. The exercise runs in this browser. No money moves and
+no StegCoin is issued or offered for sale.</p>
+<p><strong>DCAC 14 records a different specimen.</strong> Both the genesis
+and final hash differ from this example. The original record file is
+unavailable here. Inspect the <a href="demo-comparison.json">comparison and
+complete demo data</a> or <a href="../recheck/data/dcac-entries.json">DCAC entry 14</a>.</p>
 
 <div>
-  <button id="b-genesis">1. Genesis (purchase $0.99)</button>
+  <button id="b-genesis">1. Simulate $0.99 genesis</button>
   <button id="b-dist" disabled>2. First distribution</button>
   <button id="b-use1" disabled>3. Use: graded determination</button>
   <button id="b-use2" disabled>4. Use: anchor placement</button>
   <button id="b-treasury" disabled>5. Return to treasury</button>
-  <button id="b-replay" disabled>6. Replay and verify</button>
+  <button id="b-replay" disabled>6. Verify local records</button>
   <button id="b-tamper" disabled>7. Tamper test: unreceipted taking</button>
 </div>
 
@@ -38,14 +42,27 @@ Run the lifecycle, replay it, then try to spend a copy without a receipt.</p>
 <h2>The action chain</h2>
 <div id="actions"><p class="seg">No receipts yet.</p></div>
 
-<h2>Verdict</h2>
-<div id="log" class="mono">Waiting.</div>
+<h2>Local replay</h2>
+<div id="log" class="mono" role="status">Waiting.</div>
+<h2>Historical comparison</h2>
+<div id="comparison" class="mono" role="status">Run steps 1–6 to compare the computed hashes with DCAC 14.</div>
 
 <script>
+// Fixed public references keep the demonstration usable offline.
+const dcac14 = {
+  "seq": 14,
+  "entry_hash": "f8141a846b69665bbf3925fa0e18415a07ab486ddb35a2f2a03d5e92566afd01",
+  "genesis": "3c039a15d4cfd08da811ee1df8a08fbcc8b708a50e2335d57190fbba9f493f51",
+  "head": "a54709096dc1133ff8fcb837b6b5431e725fd53a469528a0039c085646b6412f"
+};
+const demo = {
+  "genesis": "221a13019b232fcee7aef8cf032e1a9bfa522bd4f968ac3727c133b810771708",
+  "head": "2dfdb6524e140bb903e399611db78392065ab6c1ed89b9cc3bee287d520acc58",
+  "actionHead": "591c40d3b0988df5760bc285c1b47e091e3b04213b6fef2d4bd44f023b98c7c8"
+};
 const ZERO = "0".repeat(64);
 const enc = new TextEncoder();
 async function H(obj) {
-  const blob = JSON.stringify(obj, Object.keys(obj).sort());
   // canonical: rebuild with sorted keys recursively
   const canon = (o) => Array.isArray(o) ? o.map(canon)
     : (o && typeof o === "object"
@@ -76,23 +93,50 @@ async function useCoin(action) {
     action_chain: chain.name, action_receipt: receipt.hash, action_seq: receipt.seq });
 }
 async function replay(entries, chains) {
-  const problems = []; let prev = ZERO;
-  for (const e of entries) {
-    if (e.prev !== prev) problems.push("link break at seq " + e.seq);
-    const hh = await H({ seq: e.seq, kind: e.kind, prev: e.prev, payload: e.payload });
-    if (hh !== e.hash) problems.push("hash mismatch at seq " + e.seq);
-    prev = e.hash;
-    if (e.kind === "ACTION_USE") {
-      const r = chains[e.payload.action_chain].entries.find(x => x.hash === e.payload.action_receipt);
-      if (!r) problems.push("seq " + e.seq + ": action receipt absent — use not dual receipted (unreceipted taking)");
-      else {
-        if (r.payload.coin !== coin.id) problems.push("seq " + e.seq + ": receipt names another coin");
-        const prior = e.seq ? entries[e.seq - 1].hash : ZERO;
-        if (r.payload.coin_head_before_use !== prior) problems.push("seq " + e.seq + ": receipt does not commit to the coin head before the use");
-      }
+  const problems = [];
+  const actions = chains[chain.name]?.entries;
+  if (!Array.isArray(actions)) return ["action chain missing"];
+  const kinds = ["GENESIS", "DISTRIBUTION", "ACTION_USE", "ACTION_USE", "TREASURY_RETURN"];
+  if (entries.length !== kinds.length || actions.length !== 2) problems.push("incomplete or extra records");
+  for (const [name, rows] of [["coin", entries], ["action", actions]]) {
+    let prev = ZERO;
+    for (const [i, row] of rows.entries()) {
+      const { hash, ...body } = row;
+      if (body.seq !== i || body.prev !== prev || await H(body) !== hash)
+        problems.push(name + " sequence, predecessor or digest mismatch at " + i);
+      prev = hash;
     }
   }
+  const used = new Set();
+  for (const [i, e] of entries.entries()) {
+    if (e.kind !== kinds[i]) problems.push("unexpected coin entry at " + i);
+    if (e.kind !== "ACTION_USE") continue;
+    const p = e.payload;
+    const r = actions[p.action_seq];
+    if (p.action_chain !== chain.name || !r || r.seq !== p.action_seq || r.hash !== p.action_receipt) {
+      problems.push("missing action receipt at " + i);
+      continue;
+    }
+    if (used.has(r.seq)) problems.push("reused action receipt at " + i);
+    used.add(r.seq);
+    if (r.payload.coin !== coin.id || r.payload.coin_head_before_use !== entries[i - 1]?.hash ||
+        p.action !== r.payload.action || p.actor_avatar !== r.payload.actor_avatar)
+      problems.push("action link mismatch at " + i);
+  }
+  if (used.size !== actions.length) problems.push("unreferenced action receipt");
+  if (entries[0]?.hash !== demo.genesis || head(entries) !== demo.head || head(actions) !== demo.actionHead)
+    problems.push("unexpected demonstration hashes");
   return problems;
+}
+function compareHistory(entries) {
+  const genesis = entries[0].hash, terminal = head(entries);
+  return [
+    "Browser genesis  " + genesis, "DCAC 14 genesis  " + dcac14.genesis,
+    "Browser head     " + terminal, "DCAC 14 head     " + dcac14.head,
+    "Genesis " + (genesis === dcac14.genesis ? "matches" : "differs") +
+      ". Head " + (terminal === dcac14.head ? "matches" : "differs") + ".",
+    "Historical record replay remains unverified."
+  ].join("\n");
 }
 function render() {
   const seg = (e) => e.seq < 2 ? "Segment 1" : "Segment 2";
@@ -104,13 +148,19 @@ function render() {
     : '<p class="seg">No receipts yet.</p>';
 }
 const $ = (id) => document.getElementById(id);
-const log = (t, cls) => { const el = $("log"); el.innerHTML = t; el.className = "mono " + (cls || ""); };
-$("b-genesis").onclick = async () => { await coinAppend("GENESIS", { coin: coin.id, buyer_avatar: "avatar:rigel-personal", fiat_paid: "0.99", unit: "1 unit of compute" }); $("b-genesis").disabled = true; $("b-dist").disabled = false; log("Genesis receipted. The permission to compute is open."); };
-$("b-dist").onclick = async () => { await coinAppend("DISTRIBUTION", { to_avatar: "avatar:rigel-personal" }); $("b-dist").disabled = true; $("b-use1").disabled = false; log("First distribution receipted. Segment 1 is complete: genesis + first distribution."); };
-$("b-use1").onclick = async () => { await useCoin("graded determination: specimen case 1"); $("b-use1").disabled = true; $("b-use2").disabled = false; log("Use receipted twice: once in the coin, once on the action chain, cross-bound."); };
+const log = (t, cls) => { const el = $("log"); el.textContent = t; el.className = "mono " + (cls || ""); };
+$("b-genesis").onclick = async () => { await coinAppend("GENESIS", { coin: coin.id, buyer_avatar: "avatar:rigel-personal", fiat_paid: "0.99", unit: "1 unit of compute" }); $("b-genesis").disabled = true; $("b-dist").disabled = false; log("Simulated genesis recorded."); };
+$("b-dist").onclick = async () => { await coinAppend("DISTRIBUTION", { to_avatar: "avatar:rigel-personal" }); $("b-dist").disabled = true; $("b-use1").disabled = false; log("First distribution recorded."); };
+$("b-use1").onclick = async () => { await useCoin("graded determination: specimen case 1"); $("b-use1").disabled = true; $("b-use2").disabled = false; log("The first use links the coin and action records."); };
 $("b-use2").onclick = async () => { await useCoin("anchor placement: specimen weld"); $("b-use2").disabled = true; $("b-treasury").disabled = false; log("Second use dual receipted."); };
-$("b-treasury").onclick = async () => { await coinAppend("TREASURY_RETURN", { treasury: "stegverse-treasury" }); $("b-treasury").disabled = true; $("b-replay").disabled = false; log("Spent coin entered the treasury. It was not burned. Segment 2's tail is the last record of action."); };
-$("b-replay").onclick = async () => { const p = await replay(coin.entries, { [chain.name]: chain }); $("b-tamper").disabled = false; log(p.length ? "FAIL: " + p.join("; ") : "REPLAY: MATCH. Both chains recompute; every use is dual receipted in both directions; the segment carry reconstructs the coin.", p.length ? "bad" : "ok"); };
+$("b-treasury").onclick = async () => { await coinAppend("TREASURY_RETURN", { treasury: "stegverse-treasury" }); $("b-treasury").disabled = true; $("b-replay").disabled = false; log("Simulated return to treasury recorded."); };
+$("b-replay").onclick = async () => {
+  const problems = await replay(coin.entries, { [chain.name]: chain });
+  $("b-tamper").disabled = problems.length !== 0;
+  $("comparison").textContent = problems.length ? "Local replay failed." : compareHistory(coin.entries);
+  log(problems.length ? "Local replay failed. " + problems.join(", ") :
+    "Local replay passed for five coin entries and two linked action receipts.", problems.length ? "bad" : "ok");
+};
 $("b-tamper").onclick = async () => {
   const stolen = JSON.parse(JSON.stringify(coin));
   const e = { seq: stolen.entries.length, kind: "ACTION_USE", prev: head(stolen.entries),
@@ -118,8 +168,23 @@ $("b-tamper").onclick = async () => {
   e.hash = await H({ seq: e.seq, kind: e.kind, prev: e.prev, payload: e.payload });
   stolen.entries.push(e);
   const p = await replay(stolen.entries, { [chain.name]: chain });
-  log("TAMPERED COPY: " + (p.length ? "BREAK DETERMINED — " + p.join("; ") : "passed (this must never happen)"), p.length ? "bad" : "ok");
+  const rejected = p.includes("missing action receipt at 5");
+  log(rejected ? "The copy was rejected because the extra use has no receipt." :
+    "The missing receipt was undetected.", rejected ? "ok" : "bad");
 };
+for (const id of ["genesis", "dist", "use1", "use2", "treasury", "replay", "tamper"]) {
+  const button = $("b-" + id);
+  const run = button.onclick;
+  button.onclick = async () => {
+    if (button.disabled) return;
+    button.disabled = true;
+    try {
+      await run();
+    } catch {
+      log("Verification stopped. Reload this page in a secure browser context to restart.", "bad");
+    }
+  };
+}
 </script>
 </body>
 </html>

@@ -1,0 +1,59 @@
+{
+  "registry_fragment_type": "stegverse_session_work_claim_registry_fragment",
+  "schema_version": "1.0.0",
+  "repository": "StegVerse-Labs/Site",
+  "claims": [
+    {
+      "claim_id": "CODEX-SITE-RECHECK-INTEGRITY-20261225",
+      "session_worker_id": "Codex:recheck-integrity-20261225",
+      "task_id": "SITE-RECHECK-INTEGRITY-20261225",
+      "originating_goal": "Site-only proposal to repair public verification of the anchor and DCAC records following the round 3 review. Related program QUANTUM-RESILIENCE-001 remains PROPOSED. This local task does not transition the program.",
+      "repository": "StegVerse-Labs/Site",
+      "branch": "codex/recheck-integrity-20261225",
+      "role": "IMPLEMENTATION",
+      "state": "CLAIMED_FOR_IMPLEMENTATION",
+      "normalized_work_key": "site:recheck-integrity-20261225",
+      "dependency_surface_keys": [
+        "site:public-recheck-integrity",
+        "site:dcac-14-demo-equivalence"
+      ],
+      "claimed_paths": [
+        "recheck/index.html",
+        "recheck/recheck.js",
+        "recheck/verify_all.py",
+        "recheck/verify_heads.py",
+        "recheck/heads/index.html",
+        "recheck/history/verify_all-wave-c.py.txt",
+        "recheck/tests/*",
+        "stegcoin/*",
+        "README.md",
+        "docs/SITE_MIRROR_HANDOFF.md",
+        "data/session-work-claims.d/CODEX-SITE-RECHECK-INTEGRITY-20261225.json",
+        "data/cosv/task-vector-index.json",
+        "data/cosv/active-claim-projections.json"
+      ],
+      "handoff": "docs/SITE_MIRROR_HANDOFF.md",
+      "handoff_revision": "PROPOSED_PENDING_CLAIM_REGISTRY_LANE_APPROVAL",
+      "claim_created_at": "2026-12-26T03:49:16+00:00",
+      "claim_expires_when": "Release on closure without merge or on verified post-merge checks. Preserve remaining gaps if verification fails.",
+      "expected_evidence": [
+        "Independent review and ratification of this Site-local proposal before merge.",
+        "Validate the scoped replay and regression tests, including historical exceptions and rejection of altered inputs.",
+        "Verify the exact PR head and post-merge checks, then confirm served bytes and behavior independently."
+      ],
+      "collision_boundaries": [
+        "Shared README and handoff edits are limited to this proposal. Shared COSV files only reflect the actual active registry. No exclusive claim over shared files.",
+        "Do not change unrelated ownership, signed records, chain entries, projections of custody, workflow guards or task admission.",
+        "Source proposal only. No payment, issuance, credential, runtime, merge, deployment or publication authority."
+      ],
+      "next_task_after_release": "Reconcile observed checks and public verification results with the Site owner. Retain any outstanding evidence gaps.",
+      "credential_authority": "TV/TVC",
+      "credential_requirement": "NONE_IN_SITE_SOURCE_OR_CI",
+      "github_token_runtime_authority": "NONE",
+      "non_tv_tvc_secret_or_token_used": false,
+      "authority_effect": false,
+      "activation_effect": false,
+      "admission_basis": "PROPOSED_PENDING_CLAIM_REGISTRY_LANE_APPROVAL. The local claim projects this proposed scope for independent ratification. No WorkerCoordinator claim or fence is asserted. No self-approval."
+    }
+  ]
+}
