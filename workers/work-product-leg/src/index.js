@@ -101,7 +101,7 @@ async function submit(req, env, store) {
     attribution: body.attribution,
     rights: {
       acts_required: defaults.acts_required || [],
-      per_replay_compensation_steg: defaults.per_replay_compensation_steg || 0,
+      per_replay_compensation_acts: defaults.per_replay_compensation_acts || 0,
     },
     offer: body.offer || null,
   });
@@ -138,7 +138,7 @@ async function acts(req, env, store) {
   const e = await ledgerAppend(store, 'acts:' + body.work_id, {
     kind: 'act_accomplished', work_id: body.work_id, manifest_digest: manifest.manifest_digest,
     replayer_nodeid: body.replayer_nodeid,
-    act: { kind: body.act.kind, amount_steg: Number(body.act.amount_steg || 0), rail: body.act.rail || null, settlement_ref: body.act.settlement_ref || null },
+    act: { kind: body.act.kind, amount_acts: Number(body.act.amount_acts || 0), rail: body.act.rail || null, settlement_ref: body.act.settlement_ref || null },
   });
   return json({ act_receipt: e.hash, seq: e.seq });
 }
@@ -191,21 +191,21 @@ async function replay(req, env, store) {
   }
   if ((await sha256Hex(plain)) !== manifest.segments.full.plaintext_sha256) return refuse('FULL_SEGMENT_INTEGRITY');
 
-  const compensation = Number(manifest.rights.per_replay_compensation_steg || 0);
+  const compensation = Number(manifest.rights.per_replay_compensation_acts || 0);
   const split = (manifest.offer && manifest.offer.split) || RAMP_UP_SPLIT;
   const legs = splitLegs(compensation, split);
   const e = await ledgerAppend(store, 'replays:' + body.work_id, {
     kind: 'replay', work_id: body.work_id, manifest_digest: manifest.manifest_digest, replayer_nodeid: body.replayer_nodeid,
-    compensation_steg: compensation, legs, proceeds_nodeid: manifest.rights.proceeds_nodeid,
+    compensation_acts: compensation, legs, proceeds_nodeid: manifest.rights.proceeds_nodeid,
   });
   if (agreementId) {
     await ledgerAppend(store, 'agreement:' + agreementId, {
       kind: 'sale', work_id: body.work_id, manifest_digest: manifest.manifest_digest,
-      gross_steg: compensation, split, legs, replay_receipt: e.hash,
+      gross_acts: compensation, split, legs, replay_receipt: e.hash,
     });
   }
-  await emitStatus(store, env, { work_id: body.work_id, owner_nodeid: manifest.owner.nodeid, state: 'sold', detail: { replay_receipt: e.hash, compensation_steg: compensation, legs } });
-  return json({ replayed: true, replay_receipt: e.hash, compensation_steg: compensation, legs, media_b64: b64(plain) });
+  await emitStatus(store, env, { work_id: body.work_id, owner_nodeid: manifest.owner.nodeid, state: 'sold', detail: { replay_receipt: e.hash, compensation_acts: compensation, legs } });
+  return json({ replayed: true, replay_receipt: e.hash, compensation_acts: compensation, legs, media_b64: b64(plain) });
 }
 
 async function offer(req, env, store) {
@@ -225,7 +225,7 @@ async function offer(req, env, store) {
     price_in_force: priceRecord ? priceRecord.price : (manifest.offer ? manifest.offer.price || null : null),
     rails_available: rails, // only rails wired at this node are advertised (§3)
     acts_required: manifest.rights.acts_required,
-    per_replay_compensation_steg: manifest.rights.per_replay_compensation_steg,
+    per_replay_compensation_acts: manifest.rights.per_replay_compensation_acts,
     delivery: 'sealed full segment; key released against receipted acts; replay capability retained, ownership unmoved',
   });
 }
@@ -242,12 +242,12 @@ async function projection(req, env, store) {
     const acts = await ledgerRead(store, 'acts:' + s.work_id);
     const releases = await ledgerRead(store, 'releases:' + s.work_id);
     const replays = await ledgerRead(store, 'replays:' + s.work_id);
-    const compensation = replays.reduce((sum, r) => sum + Number(r.compensation_steg || 0), 0);
+    const compensation = replays.reduce((sum, r) => sum + Number(r.compensation_acts || 0), 0);
     totalCompensation += compensation;
     works.push({
       work_id: s.work_id, title: manifest ? manifest.title : null, manifest_digest: s.manifest_digest,
       interactions: { acts: acts.length, releases: releases.length, replays: replays.length },
-      sales_steg: compensation,
+      sales_acts: compensation,
       legs_total: replays.reduce((acc, r) => ({
         owner: acc.owner + (r.legs ? r.legs.owner : 0),
         ecosystem: acc.ecosystem + (r.legs ? r.legs.ecosystem : 0),
@@ -260,7 +260,7 @@ async function projection(req, env, store) {
     owner_nodeid: owner,
     derived_from: 'the leg staging ledgers, folded at read time',
     works,
-    totals: { works: works.length, compensation_steg: totalCompensation },
+    totals: { works: works.length, compensation_acts: totalCompensation },
     status_events: outbox.filter((e) => e.owner_nodeid === owner).length,
     ledgers_verify: {
       submissions: await ledgerVerify(store, 'submissions'),

@@ -101,6 +101,12 @@ export async function openSegment(sealedBytes, iv, rawKey) {
 // ---------------------------------------------------------------- manifest
 
 export async function buildManifest({ workId, title, mediaBytes, snippetBytes, snippetSeconds, ownerNodeid, attribution, rights, offer }) {
+  // Steg figures are counts of acts (seq 226 determination): a compensation
+  // term stated in fractional Stegs is refused here, never rounded.
+  const compActs = rights.per_replay_compensation_acts;
+  if (compActs !== undefined && (!Number.isInteger(compActs) || compActs < 0)) {
+    throw new Error('STEG_NOT_INTEGRAL');
+  }
   const plainSha = await sha256Hex(mediaBytes);
   const manifest = {
     schema: MANIFEST_SCHEMA,
@@ -112,7 +118,7 @@ export async function buildManifest({ workId, title, mediaBytes, snippetBytes, s
     },
     rights: {
       acts_required: rights.acts_required,
-      per_replay_compensation_steg: rights.per_replay_compensation_steg,
+      per_replay_compensation_acts: rights.per_replay_compensation_acts,
       proceeds_nodeid: ownerNodeid,
       terms: 'Replay capability only; ownership does not transfer. The capability is retained once the named acts stand accomplished.',
     },
@@ -144,29 +150,47 @@ export function actsSatisfied(actsEntries, manifest, replayerNodeid) {
     (a) => a.kind === 'act_accomplished' && a.replayer_nodeid === replayerNodeid && a.manifest_digest === manifest.manifest_digest
   );
   return manifest.rights.acts_required.every((req) =>
-    acts.some((a) => a.act.kind === req.kind && Number(a.act.amount_steg) >= Number(req.amount_steg))
+    acts.some((a) => a.act.kind === req.kind && Number(a.act.amount_acts) >= Number(req.amount_acts))
   );
 }
 
 // ---------------------------------------------------------------- splits
-// Splits are percentages throughout (Valuation Census check (c): no
-// amount-denominated split exists in the record). The ecosystem leg is 0
-// during ramp-up; the anchoring and payment-rail dual receipts plus margin
-// stand OUTSIDE the split as cost lines (§5.2), never as a percentage.
+// Splits allocate whole acts (seq 226 determination: a Steg is a count of
+// acts; there is no fractional Steg, and a percentage of a count is where
+// fractions crept in — percentages are out entirely). A split states whole
+// acts per cycle — {owner_acts, ecosystem_acts, partner_acts} — and the
+// gross count is allocated act by act in cycle order: act i takes the
+// party whose block of the cycle covers position (i mod cycle length).
+// Allocation is per act, never a division, so the legs are integers
+// summing exactly to the gross for every gross; no remainder rule exists
+// because no remainder can arise. The ecosystem leg is 0 during ramp-up;
+// the anchoring and payment-rail dual receipts plus margin stand OUTSIDE
+// the split as cost lines (§5.2), never as a share of the count.
 
-export function splitLegs(grossSteg, split) {
-  // split: {owner_pct, ecosystem_pct, partner_pct} — must total 100.
-  const legs = {
-    owner: (grossSteg * split.owner_pct) / 100,
-    ecosystem: (grossSteg * split.ecosystem_pct) / 100,
-    partner: (grossSteg * (split.partner_pct || 0)) / 100,
-  };
-  const total = legs.owner + legs.ecosystem + legs.partner;
-  if (Math.abs(total - grossSteg) > 1e-9) throw new Error('SPLIT_DOES_NOT_TOTAL');
+export function splitLegs(grossActs, split) {
+  if (!Number.isInteger(grossActs) || grossActs < 0) throw new Error('STEG_NOT_INTEGRAL');
+  const blocks = [
+    ['owner', split.owner_acts || 0],
+    ['ecosystem', split.ecosystem_acts || 0],
+    ['partner', split.partner_acts || 0],
+  ];
+  for (const [, n] of blocks) {
+    if (!Number.isInteger(n) || n < 0) throw new Error('STEG_NOT_INTEGRAL');
+  }
+  const cycle = blocks.reduce((sum, [, n]) => sum + n, 0);
+  if (cycle <= 0) throw new Error('SPLIT_EMPTY_CYCLE');
+  const legs = { owner: 0, ecosystem: 0, partner: 0 };
+  for (let i = 0; i < grossActs; i++) {
+    let pos = i % cycle;
+    for (const [party, n] of blocks) {
+      if (pos < n) { legs[party]++; break; }
+      pos -= n;
+    }
+  }
   return legs;
 }
 
-export const RAMP_UP_SPLIT = { owner_pct: 100, ecosystem_pct: 0, partner_pct: 0 };
+export const RAMP_UP_SPLIT = { owner_acts: 1, ecosystem_acts: 0, partner_acts: 0 };
 
 // ------------------------------------------------------- replay-gating (§6)
 // The halt is by derivation, never a stored switch: reconcile folds the
@@ -181,11 +205,11 @@ export async function reconcileAgreement(store, agreementId) {
   const cures = new Set(entries.filter((e) => e.kind === 'cure').map((e) => e.sale_seq));
   const divergences = [];
   for (const s of sales) {
-    const expected = splitLegs(s.gross_steg, s.split);
+    const expected = splitLegs(s.gross_acts, s.split);
     const accurate =
-      Math.abs(expected.owner - s.legs.owner) <= 1e-9 &&
-      Math.abs(expected.ecosystem - s.legs.ecosystem) <= 1e-9 &&
-      Math.abs(expected.partner - s.legs.partner) <= 1e-9;
+      expected.owner === s.legs.owner &&
+      expected.ecosystem === s.legs.ecosystem &&
+      expected.partner === s.legs.partner;
     if (!accurate && !cures.has(s.seq)) divergences.push({ sale_seq: s.seq, expected, recorded: s.legs });
   }
   return { agreement: agreementId, sales: sales.length, divergences, halted: divergences.length > 0 };
