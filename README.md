@@ -829,3 +829,5 @@ implementation claim is released through the separate registry-only follow-up;
 its Site-local projection is historical and does not establish native Goal/COSV
 admission. Final central settlement and native-binding disposition are recorded
 on `StegVerse-Labs/.github#3471` (paired #3472).
+
+**Native domain-node claim maintenance (2026-12-24):** The historical Site #1713 merge, named final-head validator success, and independent live 306/306 HTTP continuity census support terminalizing `SITE-DOMAIN-NODE-CONNECTION-20261119` through the existing claim-only maintenance rule. No new claim, runtime authority, or COSV projection is created. [Replayable release evidence](docs/COSV_SITE_ADOPTION_MIRROR_HANDOFF.md#site-domain-node-connection-release-2026-12-24); the original #1713 domain handoff remains historical. Current-main Bootstrap is verified separately after merge.
