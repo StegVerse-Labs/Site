@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 39: Network Security · StegLearn</title>
+</head>
+<body>
+<main>
+<h1>Lesson 39: Network Security</h1>
+<p>This lesson stands in the StegLearn pay-as-you-go series. The reading and the practice on your own device are free. The workstation part stands behind the resource gate described on this page, under the series&#x27; boundary rule: as free as it can be up to the point where additional resources must be presented for the lesson. Its subject is the roadmap&#x27;s network-security bullet: segmentation, firewalls, DNS, TLS certificates, proxies, and secure remote access. Its fixture is a five-line firewall ruleset (SHA-256 3e1847e5307db4538f0e2c565060c8e7ca02ca4e3d986c0f7ced873737cea6e7). No packet is sent anywhere in this lesson; the network is a stated map and a stated ruleset, and every act decides against them.</p>
+<h2>Zones, rules, and first match</h2>
+<p>Segmentation divides the map into zones so a crossing can be governed: the fixture&#x27;s map places a web host in a DMZ, an API in an application zone, a database in a data zone, and a workstation in an office zone. Five flows are drawn over it; all five cross a zone line or leave the mapped zones, and one of them runs directly from the office zone to the data zone, the flow a segmentation review exists to find. The firewall is the boundary&#x27;s rulebook, read first match wins: of five stated packets, three are allowed and two denied. The two instructive decisions are the remote-access pair: SSH from the internet is denied by an explicit rule, and SSH from the admin network is allowed by the rule that follows it, which is secure remote access stated as a source-bound decision rather than a port left open.</p>
+<table>
+<tr><th>StegArchitecture form</th><th>Traditional-runtime counterpart</th></tr>
+<tr><td>A flow drawn over a zone map and its crossing decided against a stated ruleset, the decision receipted</td><td>A firewall or security-group rule evaluation, the same first-match act</td></tr>
+<tr><td>A name resolving to an address inside a stated range, the resolution standing in the record</td><td>A DNS zone file or a resolver answer, the same mapping</td></tr>
+<tr><td>A certificate minted for a name inside the instance, its subject and names standing in the receipt</td><td>A CA-issued certificate for a public name, the same artefact with an issuer&#x27;s vouching added</td></tr>
+<tr><td>Traffic that never crossed this map: the record holds the stated flows and no entry for the flows nobody drew (ABSENT_NAMED)</td><td>No counterpart: a firewall logs the packets it saw; the undrawn flow is not in its log either</td></tr>
+</table>
+<h2>The pieces, in words</h2>
+<p>DNS is the map&#x27;s naming layer, and its security is in what a name resolves to. The lesson&#x27;s four synthetic internal names resolve three to the private 10.x range and one, old.internal, to a public address, which the act names as the finding: an internal name pointing outside the boundary is a flow nobody drew, discovered in the naming record. TLS certificates bind a name to a key: the workstation mints a self-signed certificate for localhost with the name carried as a subject alternative name, the same artefact Lesson 36 introduced, here read as network infrastructure: what a client checks before it trusts a channel to a name.</p>
+<p>A proxy is an intermediary that makes requests on a client&#x27;s behalf, and its security content is that the crossing becomes one governed place: policy, logging, and the allowlist decision of Lesson 38 all live naturally at a proxy, which is why the roadmap lists proxies beside firewalls. The lesson performs no proxying; it names the form, a stated intermediary deciding stated requests, and the assessment asks for the form rather than a deployment. Secure remote access, in the ruleset&#x27;s own terms, is the pair of SSH decisions above plus the principle they encode: administration enters from a named network, through a governed crossing, or not at all.</p>
+<p>The tools of the roadmap&#x27;s network list that this lesson does not run, Wireshark among them, observe real traffic, and real traffic belongs to real networks with owners; the lesson&#x27;s stated map is the form that can be taught without anyone else&#x27;s packets. Observation of a network you own, with the zone map in hand, is the named remainder this lesson leaves for the learner&#x27;s own environment.</p>
+<h2>Practice on your own device</h2>
+<p>These five acts run on any machine you already hold. Nothing additional is presented, so under the series&#x27; boundary rule they are free.</p>
+<p>1. State the four zones and which flow the segmentation review exists to find.</p>
+<p>2. Decide the five packets against the ruleset by hand, first match wins, and state the allowed and denied counts.</p>
+<p>3. Which internal name resolves outside the private range, and why is that a finding rather than a curiosity?</p>
+<p>4. What does a TLS certificate bind, and what does the workstation&#x27;s certificate carry as its subject alternative name?</p>
+<p>5. State what a proxy is and one security act that lives naturally at a proxy.</p>
+<section class="gate">
+<h2>The resource gate</h2>
+<p>Here the lesson changes kind. Everything above ran on a machine you already hold. The workstation part provisions a StegVM for your Node ID: an additional resource, presented for this lesson. Under the boundary rule, as free as it can be up to the point where additional resources must be presented for the lesson, the payment begins exactly here, at the act that provisions the workstation, and the stack it must cover stands on this face, derived, not stipulated.</p>
+<p>Receipted actions: the workstation part receipts fourteen crossings at the receipt rung of 0.0005 (spin-up, twelve acts, teardown) and one full evaluation at 0.015, the evaluation that folds the lesson&#x27;s chain and grades its state entire: 14 x 0.0005 + 1 x 0.015 = 0.0220, in USDT on the 4LPH4 rail, mirrored in USDC on the 8374 router.</p>
+<p>Compute, measured, not priced from a table: on this host, spin-up with replay of the 14 receipts took between 0.140 and 0.149 seconds across three trials, and the full cycle (spin-up, the twelve acts, teardown) between 1.52 and 2.64 seconds (PHASE3__MEASUREMENTS.md, stegvm folder, this series). A production hosting measures the same quantities on its own substrate and derives its compute term from its reconciled payables pool, by the ledger&#x27;s stated allocation rule.</p>
+<p>Margin: MARGIN_TERM, a percentage of the derived stack, always collected, covering StegVerse LLC&#x27;s payables. The percentage is the company&#x27;s to state; it is not invented on this page. The price you are quoted at the gate is the derived stack with the margin term applied, and the derivation travels with the quote.</p>
+<p>The $0.50 validation act stands separate and optional, as everywhere in this series: a graded determination of the lesson&#x27;s assessment, receipted against your Node ID, feeding the series&#x27; badges. It is not part of the gate stack.</p>
+</section>
+<h2>The workstation: zones, rules, names, and certificates, receipted</h2>
+<p>The workstation is a StegVM: an ephemeral instance provisioned for your Node ID when the gate&#x27;s crossing settles. Every act inside it is receipted into a hash chain under your Node ID. The instance is stateless; the record is the state. Spin a new instance up and it replays your receipts to the last available receipt and materializes the same folded state; teardown destroys the instance and loses nothing, because nothing lived only in the instance. The twelve acts:</p>
+<p>1. Write the fixture, rules.txt (the five-line ruleset), into the instance.<br>
+2. Name it: its SHA-256, which must read 3e1847e5307db4538f0e2c565060c8e7ca02ca4e3d986c0f7ced873737cea6e7.<br>
+3. Write segment.py: the zone map and its five flows.<br>
+4. Run it: four hosts zoned, five flows, one direct office-to-data flow.<br>
+5. Write firewall.py: first-match evaluation of the five packets.<br>
+6. Run it: allowed 3, denied 2; SSH denied from the internet, allowed from the admin network.<br>
+7. Write certdns.py: a self-signed localhost certificate with its SAN, and the DNS record check.<br>
+8. Run it: SAN names localhost; three names resolve privately, old.internal resolves outside.<br>
+9. Write verify.py: the two SSH and HTTPS decisions recomputed independently.<br>
+10. Run it: SSH from the internet denied, HTTPS allowed, agreement printed.<br>
+11. Write the lesson&#x27;s card, network-card.json, and run it.<br>
+12. Hash the state entire.</p>
+<p>On completion the instance holds the fixture, the three scripts, the certificate artefacts, the verification, and the card. Your chain stands at 14 receipts, and the folded state is the lab&#x27;s manifest.</p>
+<h2>What this lesson proves, and what it does not prove</h2>
+<p>It proves that the stated ruleset and map decide the stated packets, flows, and names as printed, recomputed in the verification act.</p>
+<p>It does not prove any real network is segmented or reachable as drawn; no packet was sent and no host was contacted. The certificate is self-signed for localhost and carries no trust beyond the instance.</p>
+<h2>Assessment</h2>
+<p>1. State the allowed and denied counts and the rule order principle that decides them.</p>
+<p>2. The two SSH packets receive opposite decisions. What differs between them, and what principle does the pair encode?</p>
+<p>3. Name the DNS finding and the address range the other three names resolve into.</p>
+<p>4. What does the certificate&#x27;s SAN carry, and what would a CA add to the same artefact?</p>
+<p>5. In the workstation run, which act receipts the ruleset&#x27;s hash, and what does that hash let a later reader check about the decisions?</p>
+<p>6. Name the ABSENT_NAMED row and what kind of flow it concerns.</p>
+</main>
+</body>
+</html>
